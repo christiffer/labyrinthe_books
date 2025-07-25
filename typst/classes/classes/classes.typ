@@ -1,4 +1,4 @@
-#import  "../functions.typ": json_to_class
+#import  "../../functions.typ": json_to_class
 
 = Multiclass Options
 

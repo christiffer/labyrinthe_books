@@ -126,7 +126,7 @@
     },
     {
       "available": "ALL",
-      "desc": "Bound to the City – The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city",
+      "desc": "Bound to the City - The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city",
       "cost": "100"
     },
     {
@@ -156,7 +156,7 @@
     },
     {
       "available": "ALL bar Warrior Subclass",
-      "desc": "st extra level of tblp/loc, take able only once on this table (grants max of 1 +5/2). This is calculated based on the character's class with the highest life scale that can buy this ability.",
+      "desc": "1st extra level of tblp/loc, take able only once on this table (grants max of 1 +5/2). This is calculated based on the character's class with the highest life scale that can buy this ability.",
       "cost": "40"
     },
     {

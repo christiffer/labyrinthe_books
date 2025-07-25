@@ -1,7 +1,7 @@
 #import table: cell, header
 
 #let json_to_table(data) = {
-    let col_widths = (15%,70%,15%)
+    let col_widths = (13%,77%,10%)
     table(
       columns: col_widths,
       table.header(
@@ -11,7 +11,7 @@
       align(center + horizon)[*Cost*],
       ),
       ..data.map( row =>
-        (row.available, row.desc, row.cost)
+        (block(breakable: false, row.available), block(breakable: false, row.desc), block(breakable: false, align(center, row.cost)))
       )
       .flatten()
     )
@@ -31,8 +31,8 @@
           align(center + horizon)[*Description*],
       ),
       ..data.levels.pairs().map(row => (
-        text()[#row.at(0)],
-        text()[#row.at(1).Description],
+        block(breakable: false, text()[#row.at(0)]),
+        block(breakable: false, text()[#row.at(1).Description]),
       )).flatten(),
       )
 

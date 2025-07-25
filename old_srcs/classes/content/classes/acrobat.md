@@ -16,4 +16,4 @@ Although most acrobats earn their livings through their athletic skills, it is n
 |  | This blow has a maximum of 24pt Quad. Only one blow may be struck during a single Leap    |
 |  | using this ability. Lightning Reactions grants immunity to this blow.        |
 
-Post 6th: Agility – DAC gained at level 1 will now go above Max AC 12, and is still considered AC. Cost: 50
+Post 6th: Agility - DAC gained at level 1 will now go above Max AC 12, and is still considered AC. Cost: 50

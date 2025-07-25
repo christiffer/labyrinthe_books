@@ -1,9 +1,8 @@
 name: Build Rulebooks
 
 on:
-  push:
-    branches:
-      - main
+  release:
+    types: [created]
 
 jobs:
   build:
@@ -13,7 +12,7 @@ jobs:
         book: [classes]
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: Setup Typst
         uses: typst-community/setup-typst@v1
@@ -21,12 +20,17 @@ jobs:
           version: '0.6.0'
 
       - name: Build rulebook
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
-          cd typst/${{ matrix.book }}
-          typst compile main.typ
+          cd typst/
+          echo '#let release_tag = "${RELEASE_TAG}"' > version.typ
+          typst compile ${{ matrix.book }}.typ
 
-      - name: Upload PDF
-        uses: actions/upload-artifact@v2
+      - name: Upload PDF to release
+        uses: actions/upload-release-asset@v1
         with:
-          name: rulebook-${{ matrix.book }}
-          path: typst/${{ matrix.book }}/main.pdf
+          upload_url: ${{ github.event.release.upload_url }}
+          asset_path: typst/${{ matrix.book }}/main.pdf
+          asset_name: rulebook-${{ matrix.book }}.pdf
+          asset_content_type: application/pdf

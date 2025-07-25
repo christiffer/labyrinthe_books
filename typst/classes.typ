@@ -7,18 +7,16 @@
   "classes/evolution_classes.jpeg",
   [
     #include "classes/intro.typ"
+    #pagebreak()
     #include "classes/tables/tables.typ"
 
-    = Multi-Classing Rules
-
+    #pagebreak()
     #include("classes/multiclass.typ")
 
-    == Pathing and Multi-Classing between Priest and Wizard
+    #pagebreak()
+    #include("classes/pathing.typ")
 
-    #lorem(100)
-
-    == Multiclass Options
-
+    #pagebreak()
     #include("classes/classes/classes.typ")
   ]
 )

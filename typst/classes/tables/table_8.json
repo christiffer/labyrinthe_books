@@ -81,7 +81,7 @@
       "": "",
       "available": "All bar Wizard",
       "cost": "40*",
-      "desc": "Strike to Stun, as Halt miracle, but it is physical in origin, it will \"Halt\" a target of 9 levels or lower for ten seconds or until struck. Requires a non damaging blow to inflict, immunity to halt applies."
+      "desc": "Strike to Stun, as Halt miracle, but it is physical in origin, it will \"Halt\" a target of 9 levels or lower for ten seconds or until struck.\nRequires a non damaging blow to inflict, immunity to halt applies."
     },
     {
       "": "",
@@ -92,8 +92,8 @@
     {
       "": "",
       "available": "ALL bar Wizard",
-      "cost": "+125                           damage. Must have Distancing Combat and use a B-class weapon",
-      "desc": "Enhanced Distancing Combat. Unarmed attacks reduced from -6 pts  damage to -9pts damage. O-class weapon attack reduced by -3 pts"
+      "cost": "+125",
+      "desc": "Enhanced Distancing Combat. Unarmed attacks reduced from -6 pts  damage to -9pts damage. O-class weapon attack reduced by -3 pts damage.\nMust have Distancing Combat and use a B-class weapon"
     },
     {
       "": "",

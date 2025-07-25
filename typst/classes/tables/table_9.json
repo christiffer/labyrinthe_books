@@ -1,0 +1,27 @@
+[
+    {
+      "available": "ALL",
+      "cost": "50",
+      "desc": "Answer 'Clear' to Auric Colour - must be able to 'cast' Auric Colour"
+    },
+    {
+      "available": "ALL",
+      "cost": "125",
+      "desc": "Monk Locational Curing, if already possessed, now also heals a like amount of tblp damage"
+    },
+    {
+      "available": "ALL",
+      "cost": "100",
+      "desc": "Immunity to Blast Effects which ignore MAC, such as Super Missile or similar spell, not Sabre Blasts."
+    },
+    {
+      "available": "ALL Good/Evil",
+      "cost": "+50",
+      "desc": "Immunity to Blast Effects which ignore MAC, such as Super Missile or similar spell, from Immunity to Sabre Blasts."
+    },
+    {
+      "available": "Devout Believer or Mancer",
+      "cost": "50",
+      "desc": "Now gains standard priestly discerns as a priest."
+    }
+  ]

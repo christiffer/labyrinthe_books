@@ -1,0 +1,22 @@
+[
+    {
+      "available": "ALL",
+      "cost": "35",
+      "desc": "Casting Stamina 1. +6 tblp for damage due to casting only. This can be applied to any self-inflicted \"casting\" damage (e.g. Determination etc.)"
+    },
+    {
+      "available": "ALL",
+      "cost": "100",
+      "desc": "9th Level Resistance to Spirits and Magic"
+    },
+    {
+      "available": "ALL",
+      "cost": "120",
+      "desc": "See through all forms of supernatural darkness"
+    },
+    {
+      "available": "ALL bar War. Subclass",
+      "cost": "+45",
+      "desc": "2nd extra level of tblp/loc., take able only once on this table (max +5/2)"
+    }
+  ]

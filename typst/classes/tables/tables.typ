@@ -1,4 +1,4 @@
-#import  "../functions.typ": json_to_table
+#import  "../../functions.typ": json_to_table
 
 = Post-8th Abilities for All or Most
 #for (t) in array.range(1, 12) {

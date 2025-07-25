@@ -27,7 +27,7 @@
 | ALL    | Ancient Blessing - Gains a Fortified Spirit and Immunity to Slayer and like abilities, but dies permanently if they do anything or convinces another to do anything that would permanently slay anyone, including raising as undead.                      | 50 |
 | ALL    | Fated Hero - will succeed any TOD survival roll, if there is any chance at all of success (still costs res chance as normal). Restore Life type effects performed off dungeon cost 10% less (to a minimum of 10%)                         | 50 |
 | ALL    | Stockiness - Character gains Resistance to Sever/Location to Zero as per Table 3, but dies if any location is severed due to damage. Dwarves with this quirk are knocked unconscious by any location being reduced to 0 LOC or below.                      | 60 |
-| ALL    | Bound to the City – The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city                     | 100 |
+| ALL    | Bound to the City - The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city                     | 100 |
 | All bar Ogre and Troll | "Brute" - Character is very stupid (akin to ½ Ogre intelligence) and may not cast any form of supernatural effect, including spells, miracles, neuronics, earthpower or ki powers even from items. Character gains +1 stackable Strength (max. +2),+6/2 life and +1 innate PAC.                | 50 |
 | All bar Silverfolk  | Animal Friend - Character will not attack normal (not giant) animals save in purest self-defence, and will encourage others not to do so. No normal animal will attack the character save in self-defence.                         | 90 |
 | All bar Imperial Yeomanry | Paranoia - Character is incurably insane, and gains Sixth Sense, Traitor's Shield and Discern Poison skill. Character may not join any guilds, and automatically leaves those he is currently in. Character will not willingly accept aid from anyone, trusting only themselves and their divine patron, if they have one.           | 20 |
@@ -64,7 +64,7 @@
 | ALL  | Immunity to Supernatural Deafness                                                                                   | 40  |
 | ALL  | May utilise strength with a non physical melee weapon                                                                              | 40  |
 | ALL  | Immunity to Call Location Shot, and related abilities                                                                              | 40  |
-| ALL  | Personal Wards – May use informational powers on self regardless of informational immunities possessed.                                                                                   | 40 |
+| ALL  | Personal Wards - May use informational powers on self regardless of informational immunities possessed.                                                                                   | 40 |
 | ALL | 9th Level Resistance to all bar Neuronics, from 9th level resistance to magic and spirits                                                                                       | +40  |
 | ALL  | Lay Believer, may count as a member of a priest professional guild, for the sole purpose of counting as a guild member for that Church's guild special adventures, does not gain any of the guild benefits, but must obey the ethos and restrictions of the guild and be of the same alignment \[G/N/E\] of the Church. This may not be bought if the character is already a member of a priest professional guild. This does not allow the character to use guild items for the Church. N.B. This ability may never be set with ISP either permanent or temporary.
 | ALL | Hanger On, Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master's permission to buy this ability. N.B. This ability may never be set with ISP either permanent or temporary.                                                                        | 40* |
@@ -81,7 +81,7 @@
 | ALL  | 9th level resistance to Neuronics                                                                                   | 60  |
 | ALL  | Immunity to Subdue Damage due to toughened skull                                                                               | 60  |
 | ALL  | Immunity to Emotion attacks (not Fear or Insanity)                                                                              | 60  |
-| ALL  | Lightning Reactions – Grants Immunity to all Attacks that occur in a Time-Freeze situation                                                                     | 60  |
+| ALL  | Lightning Reactions - Grants Immunity to all Attacks that occur in a Time-Freeze situation                                                                     | 60  |
 | ALL  | Immunity to Blindness (all forms)                                                                                  | 70  |
 | ALL  | Stability - don't fall over due to Earth Tremor type effects                                                                           | 70  |
 | ALL  | Immunity to Backstab                                                                                      | 75  |
@@ -185,7 +185,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 | Available To | Description                                     | Cost |
 |--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
-| ALL  | Total Immunity to Neuronics – From Psionic Retardation. Character may not use and may not benefit in any manner from any use of neuronics - although it is of course possible to indirectly affect them, such as by using Neuro Mastery Air and carrying them, or using Displacement on their weapons | +225 |
+| ALL  | Total Immunity to Neuronics - From Psionic Retardation. Character may not use and may not benefit in any manner from any use of neuronics - although it is of course possible to indirectly affect them, such as by using Neuro Mastery Air and carrying them, or using Displacement on their weapons | +225 |
 
 ## Table 7 (650pts)
 
@@ -197,7 +197,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 | ALL      | Casting Stamina 4 +24 tblp (from +18) for casting damage only                                      | +50 |
 | ALL      | Live to -6 tblp                                           | 50 |
 | ALL      | ½ Damage from Minor and Major Ward of Power                                        | 60 |
-| ALL      | Sixth Sense – Prohibits the need for the character to role-play something that appears in the characters rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6). | 100 |
+| ALL      | Sixth Sense - Prohibits the need for the character to role-play something that appears in the characters rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6). | 100 |
 | ALL      | 10th Level Resistance to Magic and Spirits, from 9th level                                      | +120 |
 | ALL      | only, from 10th level 11th level Resistance to Magic                                       | +100 |
 | ALL bar Wizard    | "War Cry" negates one listed stopping effect and grants immunity to that effect for the following five minutes x1/day (NB this ability can no longer be purchased multiple times)                       | 50 |
@@ -249,10 +249,10 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 | Available To | Description                                                                                                   | Cost |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL   | 2nd Resistance to Spirit Bolt miracles                                                                                            | 30 |
-| ALL   | Vitae Perception – 10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. Costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.             | 40 |
+| ALL   | Vitae Perception - 10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. Costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.             | 40 |
 | ALL   | 2nd Resistance to Causing miracles                                                                                             | 50 |
 | ALL   | 2nd Resistance to Touch of Death and Suspend Life. Touch of Death now goes to Cause Grievous, and Suspend Life to Cause Serious.                                                                      | 50 |
-| ALL   | Survival of a Mercenary – From Enhanced Rebirth upon rebirthing may now choose to retain 10% of their points.                                                                           | 50 |
+| ALL   | Survival of a Mercenary - From Enhanced Rebirth upon rebirthing may now choose to retain 10% of their points.                                                                           | 50 |
 | ALL   | From Active (including 10 innate neuronic penetrations) and Passive Neuronic Trees gains Utilise Neuronic Items.                                                                           | 50 |
 | ALL   | Immunity to all Dying Effects. Must have Immunity to Bless/Curse and Resistance to Avenging Spirit. This means that upon taking a dying effect and becoming aware of what it is they may, instead of taking the dying effect, choose to be unconscious for 5 minutes. It should be noted the choice must be made at the point of taking the dying effect, not after working out how much damage it might do. | 90 |
 | ALL   | +1 (total) Strength                                                                                                   | 100 |
@@ -267,11 +267,11 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 | Available To | Description                                                                                        | Cost |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL   | Survival of a Hero: from Survival of a Mercenary, may now choose to rebirth at 20% of points as current class and race (inc. non-standard rebirths). Must be used within 4 weeks of death. If the person already has a non-standard rebirth then they may choose to keep it upon re birthing though this will be counted against the ISP limit of the new rebirth. | +50 |
-| ALL   | Focussed Determination – From Determination. Determination no longer triggers if immune to a stopping effect due to its level of effect. e.g. if 9th level resistance is possessed a 'Sleep 8 levels' causes no damage.                                     | +50 |
-| ALL   | Enhanced Traitors Shield – From Traitors Shield now gains 12 points off the first two blows from behind and 6 points off all blows from behind. The conditions for this to apply are as Traitor's Shield.                                         | +100 |
-| ALL   | Spiritually Cloaked – From Immunity to informational Miracles gains immunity to Spiritual informational effects except rec. spirit.                                                           | +80 |
-| ALL   | Magically Cloaked – From Immunity to information spells gains immunity to Magical informational effects except rec. mana, which only reveals Yes/No.                                                      | +80 |
-| ALL   | Undecided Destiny – From Fated Hero. Gains Immunity to Destiny Maker and similar abilities.                                                                     | +100 |
+| ALL   | Focussed Determination - From Determination. Determination no longer triggers if immune to a stopping effect due to its level of effect. e.g. if 9th level resistance is possessed a 'Sleep 8 levels' causes no damage.                                     | +50 |
+| ALL   | Enhanced Traitors Shield - From Traitors Shield now gains 12 points off the first two blows from behind and 6 points off all blows from behind. The conditions for this to apply are as Traitor's Shield.                                         | +100 |
+| ALL   | Spiritually Cloaked - From Immunity to informational Miracles gains immunity to Spiritual informational effects except rec. spirit.                                                           | +80 |
+| ALL   | Magically Cloaked - From Immunity to information spells gains immunity to Magical informational effects except rec. mana, which only reveals Yes/No.                                                      | +80 |
+| ALL   | Undecided Destiny - From Fated Hero. Gains Immunity to Destiny Maker and similar abilities.                                                                     | +100 |
 | ALL   | Max Damage Quin in B.                                                                                        | 175 |
 
 #### Table 12 (7500pts)

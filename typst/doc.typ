@@ -1,8 +1,17 @@
-#let document(title, body) = {
+#let document(title, version, image-path, body) = {
   // Set the page properties.
   set page(
     paper: "a4",
-    header: align(right + horizon, title),
+    header: context {
+      if counter(page).get().first() > 1 {
+        align(right, title)
+      }
+    },
+    footer: context {
+      if counter(page).get().first() > 1 {
+        align(center, counter(page).display())
+      }
+    },
   )
 
   // Set the paragraph and text properties.
@@ -13,7 +22,9 @@
   )
 
   // Center the title on the first page.
-  align(center, text(17pt)[*#title*])
+  // align(center,text(17pt)[*#title*])
+  image(image-path, width: 100%)
+  align(center,text(13pt)[Version: #version])
 
   // Define how headings should be displayed.
   show heading: it => [
@@ -30,5 +41,6 @@
   ]
 
   // Display the document's body.
+  pagebreak()
   body
 }

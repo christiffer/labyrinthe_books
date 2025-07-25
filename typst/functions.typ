@@ -11,7 +11,10 @@
       align(center + horizon)[*Cost*],
       ),
       ..data.map( row =>
-        (block(breakable: false, row.available), block(breakable: false, row.desc), block(breakable: false, align(center, row.cost)))
+        (
+          block(breakable: false, row.available),
+          block(breakable: false, row.desc.split("\n").join(linebreak())),
+          block(breakable: false, align(center, row.cost)))
       )
       .flatten()
     )
@@ -19,8 +22,8 @@
 
 
 #let json_to_class(data) = {
-    let col_widths = (15%,85%)
-    heading(level: 3)[#data.title]
+    let col_widths = (10%,90%)
+    heading(level: 2)[#data.title]
     text()[#data.description]
 
     table(
@@ -30,10 +33,15 @@
           align(center + horizon)[*Level*],
           align(center + horizon)[*Description*],
       ),
-      ..data.levels.pairs().map(row => (
-        block(breakable: false, text()[#row.at(0)]),
-        block(breakable: false, text()[#row.at(1).Description]),
-      )).flatten(),
+      ..data.levels.pairs()
+      .map(row => (
+              align(center + horizon, strong(row.at(0))),
+            block(
+              breakable: false,
+              text()[#row.at(1).Description]
+            ),
+          )
+        ).flatten(),
       )
 
     text(style: "italic")[*Post 6th*]

@@ -1,3 +1,4 @@
+= Multi-Classing Rules
 To multiclass you must be at least 450 points past 8th level. You may only take additional multi-classes at a rate of 1 per 1000 points past this threshold you have reached.
 
 #align(center)[

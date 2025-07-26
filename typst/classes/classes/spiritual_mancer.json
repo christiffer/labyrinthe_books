@@ -25,9 +25,8 @@
     {
       "name": "Devotee of Power",
       "desc": "Allows all published advanced miracles owned (of the characters own alignment) to be cast mantically.",
-      "cost": "250",
-      "max": "-",
-      "table": "1"
+      "cost": "250"
+
     }
   ]
 }

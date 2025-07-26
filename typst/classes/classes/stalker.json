@@ -26,15 +26,11 @@
       "name": "Additional Stealth Innate",
       "desc": "May buy additional stealth innates.",
       "cost": "40",
-      "max": "-",
       "table": "6"
     },
     {
       "name": "Advanced Stealth Abilities",
-      "desc": "May acquire 'Even Greater Stealth', 'Stealthy' and 'Hidden Assailant' one table earlier than normal.",
-      "cost": "-",
-      "max": "-",
-      "table": "-"
+      "desc": "May acquire 'Even Greater Stealth', 'Stealthy' and 'Hidden Assailant' one table earlier than normal."
     }
   ]
 }

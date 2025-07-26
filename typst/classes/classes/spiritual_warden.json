@@ -24,17 +24,16 @@
   "post_6th": [
     {
       "name": "Advanced Innates",
-      "desc": "May buy innates of 'advanced' Warding Sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned.",
-      "cost": "10/7",
-      "max": "-",
-      "table": "1"
+      "desc": "May buy innates of 'advanced' Warding Sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
+
+
     },
     {
       "name": "Enfolded by the Spirits",
       "desc": "Last line (as level 4) may now be used at will.",
-      "cost": "100",
-      "max": "-",
-      "table": "1"
+      "cost": "100"
+
+
     }
   ]
 }

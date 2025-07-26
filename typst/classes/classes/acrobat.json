@@ -24,9 +24,7 @@
   "post_6th": [
     {
       "name": "Agility",
-      "desc": "DAC gained at level 1 will now go above Max AC 12, and is still considered AC.",
-      "cost": "50",
-      "table": "1"
+      "desc": "DAC gained at level 1 will now go above Max AC 12, and is still considered AC."
     }
   ]
 }

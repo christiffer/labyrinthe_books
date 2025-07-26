@@ -3,22 +3,22 @@
   "description": "All mercenaries naturally learn what things might be useful for them to have; a scroll here, a potion there, and the odd trinket. However a few are so prepared they keep a chest of these things at home, or make contacts with those able to provide them so they can pull them out whenever they head off on the mercenary trail.",
   "levels": {
     "1": {
-      "Description": "Gains Well Equipped with 2 power of standard scrolls per level of this class. These can be magical or spiritual. All objects in this class must have appropriate phys reps."
+      "description": "Gains Well Equipped with 2 power of standard scrolls per level of this class. These can be magical or spiritual. All objects in this class must have appropriate phys reps."
     },
     "2": {
-      "Description": "Well Equipped with two 6 point healing potions per level of this class"
+      "description": "Well Equipped with two 6 point healing potions per level of this class"
     },
     "3": {
-      "Description": "Contacts - Starts the dungeon with 6 ISP of standard items. These may clearly not benefit from once ever uses or similar reductions, and are personalised to the owner."
+      "description": "Contacts - Starts the dungeon with 6 ISP of standard items. These may clearly not benefit from once ever uses or similar reductions, and are personalised to the owner."
     },
     "4": {
-      "Description": "Seen it all before 1/day - Acts as a knowledge based major prayer about a ward/creature/similar that mercenaries may have chatted about in the tavern (40,3)"
+      "description": "Seen it all before 1/day - Acts as a knowledge based major prayer about a ward/creature/similar that mercenaries may have chatted about in the tavern (40,3)"
     },
     "5": {
-      "Description": "Word of Warning - Acts as a pre-dungeon lucky idea about what equipment would be useful to have."
+      "description": "Word of Warning - Acts as a pre-dungeon lucky idea about what equipment would be useful to have."
     },
     "6": {
-      "Description": "Contacts now grants 12 ISP of equipment"
+      "description": "Contacts now grants 12 ISP of equipment"
     }
   },
   "post_6th": [

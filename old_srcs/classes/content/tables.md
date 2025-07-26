@@ -1,6 +1,6 @@
 ## Table 1 (0pts)
 
-| Available To | Description                                                                              | Cost |
+| Available To | description                                                                              | Cost |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL  | Rebirth - player character can restart character at 1st level with same memories but with no abilities | 10 |
 | ALL  | Buy specialist skill of own character class not already acquired. May be bought only once per skill.                                                                    | 40* |
@@ -40,7 +40,7 @@
 
 # Table 2 (200pts)
 
-| Available To  | Description                 | Cost |
+| Available To  | description                 | Cost |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL   | Casting Stamina 1. +6 tblp for damage due to casting only. This can be applied to any self-inflicted "casting" damage (e.g. Determination etc.) | 35 |
 | ALL   | 9th Level Resistance to Spirits and Magic              | 100 |
@@ -49,7 +49,7 @@
 
 ## Table 3 (250pts)
 
-| Available To | Description                                                                                       | Cost |
+| Available To | description                                                                                       | Cost |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | ALL  | Resistance to Death Rune (blade rune spell) suffer ½ damage inflicted by the rune upon discharge, and fall unconscious for only 30 seconds per 6 points of damage taken, from 1 minute. Further purchases of the resistance do not lessen the time per 6 pts of damage, but if the damage taken becomes less than 6 points the character does not fall unconscious. | 35*  |
 | ALL  | +1 additional Resistance Level to Thrall spells                                                                                | 20*  |
@@ -154,7 +154,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 ## Table 4 (275pts)
 
-| Available To | Description        | Cost |
+| Available To | description        | Cost |
 |-----------------|--------------------------------------------------------------------------------|------|
 | ALL  | Character is well equipped with a single suit of standard (may be master crafted) armour.         | 20* |
 | ALL  | Character is well equipped (no cards issued) with the basic (not enhanced for being spiritless etc.) potion allowance. | 20 |
@@ -174,7 +174,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 ### Table 5 (450pts)
 
-| Available To | Description                 | Cost |
+| Available To | description                 | Cost |
 |--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL  | Distinctive Odour, when sensed by use of another character or monster's discern smell ability, comes up as character name, as opposed to species. | 30 |
 | ALL  | ½ Damage from Words of Pain spell               | 100 |
@@ -183,13 +183,13 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 ## Table 6 (600pts)
 
-| Available To | Description                                     | Cost |
+| Available To | description                                     | Cost |
 |--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL  | Total Immunity to Neuronics - From Psionic Retardation. Character may not use and may not benefit in any manner from any use of neuronics - although it is of course possible to indirectly affect them, such as by using Neuro Mastery Air and carrying them, or using Displacement on their weapons | +225 |
 
 ## Table 7 (650pts)
 
-| Available To | Description                              | Cost |
+| Available To | description                              | Cost |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | ALL  | Discern remaining daily innate abilities                           | 40 |
 | ALL  | "Kin", Two characters must purchase this ability simultaneously. It enables each character to use touch range discerns on each other up to line of sight, both characters know of each other's approximate location, and if they are alive or dead. | 50 each |
@@ -213,7 +213,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 ## Table 8 (1000pts)
 
-| Available To                           | Description                         | Cost                                                       |
+| Available To                           | description                         | Cost                                                       |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ALL                            | Enhance Rebirth to rebirth at 8th level.                     | +20                                                       |
 | ALL                            | Immunity to destruction by Hand of Purity/Putrefaction                    | 45                                                       |
@@ -236,7 +236,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 #### Table 9 (1500pts)
 
-| Available To     | Description                          | Cost |
+| Available To     | description                          | Cost |
 |------------------------------|-----------------------------------------------------------------------------------------------------------------------|------|
 | ALL       | Answer 'Clear' to Auric Colour - must be able to 'cast' Auric Colour           | 50 |
 | ALL       | Monk Locational Curing, if already possessed, now also heals a like amount of tblp damage      | 125 |
@@ -246,7 +246,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 ## Table 10 (3000pts)
 
-| Available To | Description                                                                                                   | Cost |
+| Available To | description                                                                                                   | Cost |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL   | 2nd Resistance to Spirit Bolt miracles                                                                                            | 30 |
 | ALL   | Vitae Perception - 10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. Costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.             | 40 |
@@ -264,7 +264,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 ## Table 11 (5250pts)
 
-| Available To | Description                                                                                        | Cost |
+| Available To | description                                                                                        | Cost |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL   | Survival of a Hero: from Survival of a Mercenary, may now choose to rebirth at 20% of points as current class and race (inc. non-standard rebirths). Must be used within 4 weeks of death. If the person already has a non-standard rebirth then they may choose to keep it upon re birthing though this will be counted against the ISP limit of the new rebirth. | +50 |
 | ALL   | Focussed Determination - From Determination. Determination no longer triggers if immune to a stopping effect due to its level of effect. e.g. if 9th level resistance is possessed a 'Sleep 8 levels' causes no damage.                                     | +50 |
@@ -276,7 +276,7 @@ Please note that if a particular neutrality is ever broken regardless of the sou
 
 #### Table 12 (7500pts)
 
-| Available To | Description                                                                                  | Cost |
+| Available To | description                                                                                  | Cost |
 |--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | ALL   | Supreme Sacrifice, by meditating quietly for five minutes the character may lose ten per cent restore life chance, and regain all life points, power points and own daily innates. Each purchase is for a once ever use.                              | 20* |
 | ALL   | 3rd Resistance to Spirit Bolt                                                                             | 30 |

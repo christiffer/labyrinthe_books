@@ -1,0 +1,30 @@
+{
+  "title": "Disenchanter",
+  "description": "Although the abilities developed by those wizards who follow this class are ideal for use in combat against other wizards, not all who study this art use their powers for killing - the talents learnt here are equally suited to defence. This class is available only to 1st-class Wizards who have not left the Wizard bracket, and once it is purchased they may not then do so. Non-Grey wizards who purchase this class may not also purchase the ability 2nd Colour from the tables - Grey Wizards may however do so.",
+  "levels": {
+    "1": {
+      "description": "Gains +1 casting level for purposes of Dispels and Negation only. If not a 1st-Colour Grey Wizard, gains 2nd-Colour Grey, in all ways as tables (may not purchase Elemental Apprentice series, the character's base 5 specialist slots are replace by 3 specialist glyphs of each elemental colour bar opposite, etc.)."
+    },
+    "2": {
+      "description": "Gains Dispel 11-15 glyphs. +1 MAC."
+    },
+    "3": {
+      "description": "Gains 0 mana Grey cantrip Release Power - verbal 'Mana I release thee', range 1\", which releases any currently active spell previously cast by the Disenchanter. +2 casting levels for Dispels as above (total)."
+    },
+    "4": {
+      "description": "Gains Dispel 16-20 glyphs."
+    },
+    "5": {
+      "description": "+2 MAC (total). +3 casting levels for Dispels as above (total)."
+    },
+    "6": {
+      "description": "Gains Deny Power glyph - 6 mana Grey spell, verbal 'I deny thee power', range 20', which negates one non-'self' spell \"as it is cast\" (within 2 seconds of incantation of verbal), entirely preventing the spell's functioning. E.g. would negate a Fireblade, Plate(o), or Catalepsy, but not a Rockskin as it has range self only. Deny Power itself cannot be negated by Deny Power."
+    }
+  },
+  "post_6th": [
+    {
+      "name": "Grey Wizard Ability",
+      "desc": "May buy one ability as if 1st-colour Grey Wizard."
+    }
+  ]
+}

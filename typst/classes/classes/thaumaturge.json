@@ -1,0 +1,25 @@
+{
+  "title": "Thaumaturge",
+  "description": "The Thaumaturge class represents the development of a dedicated wizard's magical powers - a wizard who is a full Thaumaturge can truly claim to be a master of magic. Wizards who purchase this class cannot ever enter the Warrior or Scout brackets.",
+  "levels": {
+    "1": {
+      "description": "Gains 3 points of Casting Stamina per level of this multi-class, cumulative with Casting Stamina acquired elsewhere."
+    },
+    "2": {
+      "description": "+1 casting level for spells."
+    },
+    "3": {
+      "description": "+1 grade meditation rate for mana (x1->x2->x3, etc.)."
+    },
+    "4": {
+      "description": "Overcasting on mana no longer slays the Thaumaturge outright - instead his maximum tblp is reduced by 3 points for each point of mana overspent, for the rest of the day only, and cannot in any way be healed or restored except by Supreme Sacrifice until that point. This reduction is not damage, but voluntarily accepted weakening. Reducing tblp to 0 or below still kills the character even if Live to Minus is owned."
+    },
+    "5": {
+      "description": "+2 casting levels (total) for casting spells."
+    },
+    "6": {
+      "description": "When buying new glyphs (not innates) with points, now pays: 5 points per mana point for spells of 10 mana or less, or 50 + 3 points per mana point above 10 for higher level spells. This replaces the tables Buy New Glyph Ability - so acquiring the Incineration glyph would cost a Red Thaumaturge 50 + 3x7 = 71 points, rather than 95."
+    }
+  },
+  "post_6th": []
+}

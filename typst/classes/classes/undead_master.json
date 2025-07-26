@@ -24,31 +24,25 @@
   "post_6th": [
     {
       "name": "Advanced Innates",
-      "desc": "May now buy 'advanced' miracle innates from the Necromancy Sphere, at 10pts/spirit, or 7pts/spirit if either Devotion is owned.",
-      "cost": "10/7",
-      "max": "-",
-      "table": "1"
+      "desc": "May now buy 'advanced' miracle innates from the Necromancy Sphere, at 10pts/spirit, or 7pts/spirit if either Devotion is owned."
     },
     {
       "name": "Corruption",
       "desc": "Once a body is 'Slayered', the Undead Master may cause the flesh to instantly rot from its bones, allowing it to be used for the animation of skeletal undead. A corpse so stripped of its flesh must benefit from a physical or magical Regeneration effect before it can be resurrected (as well as the effects of Slayer). Slayer is a prerequisite.",
-      "cost": "60",
-      "max": "-",
-      "table": "1"
+      "cost": "60"
     },
     {
       "name": "Embody the Dead",
       "desc": "1/day - Allows the caster to draw one summoned handbook undead that they control into themselves, effectively they become the undead. While active their stats become as the undead, except they retain Release Own miracle. This lasts 5 minutes, and when it ends the undead fades. If the undead is slain during this time then the caster appears where it died and suffers an un-resistible halt. (Effectively this is a play your own undead ability).",
       "cost": "40*",
-      "max": "6",
-      "table": "1"
+      "max": "6"
+
     },
     {
       "name": "Dead Called",
       "desc": "Enhances a Single use of Embody the Dead so that it may be used with any published Undead.",
       "cost": "40*",
-      "max": "3",
-      "table": "1"
+      "max": "3"
     }
   ]
 }

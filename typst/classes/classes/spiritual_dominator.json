@@ -24,17 +24,14 @@
   "post_6th": [
     {
       "name": "Advanced Innates",
-      "desc": "May buy innates of 'advanced' Dominion sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned.",
-      "cost": "10/7",
-      "max": "-",
-      "table": "1"
+      "desc": "May buy innates of 'advanced' Dominion sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
+
     },
     {
       "name": "Eye for Weakness",
       "desc": "From Gauge spirit. Costs 3 TBLP and reveals a targets level of resistance to Dominion miracles.",
-      "cost": "60",
-      "max": "-",
-      "table": "1"
+      "cost": "60"
+
     }
   ]
 }

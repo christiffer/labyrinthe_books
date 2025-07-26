@@ -24,10 +24,7 @@
   "post_6th": [
     {
       "name": "Warlord's Stamina",
-      "desc": "Grants Goblins +4/2 life, Orcs and Barbarians +6/3, and Ogres, Trolls +7/4.",
-      "cost": "60",
-      "max": "-",
-      "table": "1"
+      "desc": "Grants Goblins +4/2 life, Orcs and Barbarians +6/3, and Ogres, Trolls +7/4."
     }
   ]
 }

@@ -46,7 +46,15 @@
 
     text(style: "italic")[*Post 6th*]
     for ability in data.post_6th {
+      let max = if "max" in ability.keys() {
+        [*Max:* #ability.max]
+      } else {[]}
        align(left)[*#ability.name*: #ability.desc]
-       align(left)[*Cost:* #ability.cost\pts #h(5%) *Table:* #ability.table]
+       grid(
+        columns: (auto, auto, auto),
+        pad([*Cost:* #ability.cost\pts], right: 50%),
+//        pad([*Table:* #ability.table], right: 50%),
+        pad(max, right: 50%)
+       )
     }
 }

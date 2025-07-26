@@ -1,0 +1,33 @@
+{
+  "title": "Spiritual Exorcist",
+  "description": "Priests often face undead in the course of their mercenary missions, and Exorcists are adept at dealing with them. To begin this class a priest must have all Handbook Dismissal Tree Miracles on their list and Major Sphere Dismissal.",
+  "levels": {
+    "1": {
+      "description": "Gains 3 spirits (or 4 spirits worth of innates) per level for use on Dismissal Tree/Sphere miracles."
+    },
+    "2": {
+      "description": "Gains 1 spirit off casting Handbook Dismissal Sphere miracles."
+    },
+    "3": {
+      "description": "When Dismissing undead no longer needs to close to within 9ft to complete the dismiss. Word of Banishment 1/day - May cast a handbook dismissal miracle so it effects all undead with the chosen name within 20ft. Costs triple spirits to cast and does not require them to be backed to a wall. (75,1)"
+    },
+    "4": {
+      "description": "No Damage Casting Dismissal Sphere miracles."
+    },
+    "5": {
+      "description": "Now gains 1 spirit off all Dismissal Sphere miracles."
+    },
+    "6": {
+      "description": "All \"Dismiss\" miracles now have a range of 20ft."
+    }
+  },
+  "post_6th": [
+    {
+      "name": "Advanced Innates",
+      "desc": "May buy innates of advanced Dismissal Sphere miracles at 10 points per spirit point, or 7 points per spirit point if either form of Devotion is owned.",
+      "cost": "10/7",
+      "max": "-",
+      "table": "1"
+    }
+  ]
+}

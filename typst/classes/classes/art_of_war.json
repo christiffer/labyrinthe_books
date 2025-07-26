@@ -7,22 +7,22 @@
   ],
   "levels": {
     "1": {
-      "Description": "Gains 3 casting stamina per level for use with flick of the wrist only."
+      "description": "Gains 3 casting stamina per level for use with flick of the wrist only."
     },
     "2": {
-      "Description": "May now use Flick of the Wrist 1/10 minutes."
+      "description": "May now use Flick of the Wrist 1/10 minutes."
     },
     "3": {
-      "Description": "Stunning Blow from Flick of the Wrist is no longer level based."
+      "description": "Stunning Blow from Flick of the Wrist is no longer level based."
     },
     "4": {
-      "Description": "May now use Flick of the Wrist to inflict a non-level based flesh and blood Silence lasting 10 seconds."
+      "description": "May now use Flick of the Wrist to inflict a non-level based flesh and blood Silence lasting 10 seconds."
     },
     "5": {
-      "Description": "May now use Flick of the Wrist twice per 10 minutes; however the second use costs 6 TBLP extra."
+      "description": "May now use Flick of the Wrist twice per 10 minutes; however the second use costs 6 TBLP extra."
     },
     "6": {
-      "Description": "May now use Flick of the Wrist to inflict Shattering Blow for 6 extra life."
+      "description": "May now use Flick of the Wrist to inflict Shattering Blow for 6 extra life."
     }
   },
   "post_6th": [

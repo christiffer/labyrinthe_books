@@ -13,8 +13,7 @@
     "Elves/Draves/Fairies - May continue to use their base 1st to 8th racial innates (including Double and Triple) but not any additional innates above 5th level purchased post 8th.",
     "Unlike most multi-classes the different class variants may each be purchased by the same character."
   ],
-  "versions": {
-    "o_class": {
+  "versions": [ {
       "title": "'O' Class Version",
       "description": "The first and most common is that which requires the use of an 'O' class weapon of at least 'broad' length in one hand, and typically a shield on the other arm. Unless a shield is used the other hand must remain empty, although unarmed combat may be used.",
       "levels": {
@@ -37,8 +36,7 @@
           "description": "Max. damage is now Quin with one weapon in one hand, as above."
         }
       }
-    },
-    "b_class": {
+    },{
       "title": "'B' Class version",
       "description": "Where detailed both in this book and other rules publications, a B class weapon is only a B class weapon when wielded in both hands. Many weapons can only be wielded in two hands, but some weapons can be wielded as a bastard weapon. These bastard weapons only count as B class when wielded in both hands.",
       "levels": {
@@ -61,9 +59,9 @@
           "description": "Base damage with weapon is increased a further 3 pts to 15pts if a bastard weapon or 18 pts if a full B class weapon."
         }
       }
-    },
-    "e_skill": {
+    }, {
       "title": "'E' Skill Version",
+      "description": "The E class version requires a weapon in either hand",
       "levels": {
         "1": {
           "description": "No abilities are gained except when 'O'-class weapons are being used in each hand. Warrior's Eye - at will, after 10 seconds of study within 20' may judge a target's physical hits only."
@@ -84,8 +82,7 @@
           "description": "May now utilise Enhanced Distancing skill when using weapons as described at 1st level - Enhanced Distancing must still be purchased as normal. Grand Weapon Break x1/day May enhance one innate Weapon Break such that it works as per a Grand Breaking Blow [Grand Tanashiwara] but only against weapons, shields or armour. (75,1)"
         }
       }
-    }
-  },
+    }],
   "post_6th": [
     {
       "name": "Greater Blade-Fury",

@@ -1,0 +1,33 @@
+{
+  "title": "Spiritual Mancer",
+  "description": "As wizards have learnt to bind spirits to their mana without becoming priests so too have priests begun to develop the art. This allows a priest to cast their spirits mantically, without obtaining mana. Restrictions are still suffered as normal for Pathing, meaning the priest can only cast miracles of their own alignment. When choosing this route the priest should select the colour of magic bound to their spirits. It must be one that is appropriate to their alignment using the Wizards' Colour alignment restricitons.",
+  "levels": {
+    "1": {
+      "description": "Now has 1/6 of total spirits for use on mantic miracles. All of the priests discerns become mantic. Casting spirits mantically costs double tblp."
+    },
+    "2": {
+      "description": "1/3 of total spirits now mantic."
+    },
+    "3": {
+      "description": "1/2 total spirits now mantic."
+    },
+    "4": {
+      "description": "2/3 total spirits now mantic."
+    },
+    "5": {
+      "description": "5/6 total spirits now mantic."
+    },
+    "6": {
+      "description": "All Priests spirits may now be cast mantically."
+    }
+  },
+  "post_6th": [
+    {
+      "name": "Devotee of Power",
+      "desc": "Allows all published advanced miracles owned (of the characters own alignment) to be cast mantically.",
+      "cost": "250",
+      "max": "-",
+      "table": "1"
+    }
+  ]
+}

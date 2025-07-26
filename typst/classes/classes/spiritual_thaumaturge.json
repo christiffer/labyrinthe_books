@@ -20,6 +20,5 @@
     "6": {
       "description": "When buying new miracles (not innates) with points, now pays: 5 points per spirit point for miracles of 10 spirits or less, or 50 + 3 points per spirit point above 10 for higher level miracles. This replaces the tables Buy New Miracle Ability - so acquiring the Commune with the Gods miracle would cost a priest 50 + 3x6 = 68 points, rather than 90."
     }
-  },
-  "post_6th": []
+  }
 }

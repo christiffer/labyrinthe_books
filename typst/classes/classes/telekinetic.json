@@ -20,6 +20,5 @@
     "6": {
       "description": "May now use any of Neuronic Penetration, Neuronic Blast, or Neuronic Flare as a telekinetic power; this means that they affect the physical world only rather than the neuronic, so inflict physical damage. Innate PAC (only) may be applied to this damage - e.g. a Telekinetic Penetration inflicts 6 tblp, 6 loc to the head - innate PAC 4 means 2 loc head, 2 tblp is taken, while PAC 1 means that 5 loc head and 5 tblp is taken. Telekinetic XXXXX must be declared for the effect to function. Base casting damage for these telekinetics is doubled before applying Neural Foci and other abilities to the final casting life cost."
     }
-  },
-  "post_6th": []
+  }
 }

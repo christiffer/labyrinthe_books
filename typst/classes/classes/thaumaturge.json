@@ -20,6 +20,5 @@
     "6": {
       "description": "When buying new glyphs (not innates) with points, now pays: 5 points per mana point for spells of 10 mana or less, or 50 + 3 points per mana point above 10 for higher level spells. This replaces the tables Buy New Glyph Ability - so acquiring the Incineration glyph would cost a Red Thaumaturge 50 + 3x7 = 71 points, rather than 95."
     }
-  },
-  "post_6th": []
+  }
 }

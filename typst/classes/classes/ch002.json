@@ -1,0 +1,25 @@
+{
+  "title": "Alchemist",
+  "description": "Potion-makers with wizardly talents who experiment with binding magic to the potions they brew are known as Alchemists - the potions that Alchemists can learn to make are unstable but magically potent. This class is available only to multi-classed Wizard/Scout-subclass combinations, who have Discern and Make General Potions skill to at least 5th level.",
+  "levels": {
+    "1": {
+      "Description": "May choose one glyph of grey or own colour of up to 3rd level (following restrictions set out below) and make one potion of this glyph per level of skill in Make General Potions, per day, at a cost of 150 Grulls per dose."
+    },
+    "2": {
+      "Description": "May choose another glyph exactly as level 1 above to manufacture, with the same restrictions."
+    },
+    "3": {
+      "Description": "May choose another glyph exactly as level 1 above to manufacture, with the same restrictions, except that this glyph may additionally be a specialist glyph known by the alchemist, if desired."
+    },
+    "4": {
+      "Description": "May choose one glyph of grey or own colour of up to 4th level and make one potion of this glyph for each two levels of skill as above, per day, at a cost of 200 Grulls per dose."
+    },
+    "5": {
+      "Description": "May choose one glyph of grey or own colour of up to 6th level and make one potion of this glyph for each two levels of skill as above, per day, at a cost of 300 Grulls per dose."
+    },
+    "6": {
+      "Description": "May choose one glyph of grey or own colour of up to 8th level and make one potion of this glyph for each three levels of skill as above, per day, at a cost of 400 Grulls per day."
+    }
+  },
+  "post_6th": []
+}

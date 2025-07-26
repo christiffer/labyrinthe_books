@@ -1,0 +1,32 @@
+{
+  "title": "Wound Bringer",
+  "description": "As the priests of light have their proponents of the healing powers, so too do those of Evil have their masters at bringing harm and death. The causing spirits are most easily used at close range, and as many a priest has found getting close enough to touch the enemy can be very dangerous. As such, those who use this technique often tend to develop a little more stamina. This class is available to any priest who has Major Sphere Causing and all the causing tree miracles on their miracle list.",
+  "levels": {
+    "1": {
+      "Description": "27/9 +3 spirits for use on causing miracles only (these spirits do not stack with those granted by any other multi-class), or 4 spirits of causing innates."
+    },
+    "2": {
+      "Description": "31/11 +6 spirits total, as above, or 8 spirits of innates. Causing miracles that would normally 'hang' on hands now hang for twice as long (usually 1 minute or until discharged)."
+    },
+    "3": {
+      "Description": "35/12 +9 spirits total, as above, or 12 spirits of innates. The Protection from Spirits miracle necessary for Touch of Death now costs no spirits - the Protection is only '0th' level however, and serves no other purpose."
+    },
+    "4": {
+      "Description": "39/13 +12 spirits total, as above, or 16 spirits of innates. No Damage Casting Causing miracles (tree and sphere)"
+    },
+    "5": {
+      "Description": "43/14 +15 spirits total, as above, or 20 spirits of innates. No longer needs to shout the verbals to any causing miracle (e.g. TOD), as long as words are spoken clearly and audibly."
+    },
+    "6": {
+      "Description": "47/16 +18 spirits total, as above, or 24 spirits of innates. May cast multiple causing miracles to hang simultaneously, each hangs as normal until discharged with a separate and distinct touch. This may be used in combination with the ability from level 2 above."
+    }
+  },
+  "post_6th": [
+    {
+      "name": "Post-6th: May buy 'advanced' Causing Sphere miracle innates for 10pts/spirit, or 7pts/spirit if either form of Devotion is owned. Harbinger of Harm",
+      "desc": "Gains 1 spirit off casting Causing Sphere/Tree miracles (minimum 1). Spirit warriors and wayfinders may use this reduction when assigning causing innates from Wound Bringer, or similar classes. Cost 75. Focussed Causing 1/day a Handbook Causing miracle will change so it now inflicts damage to tblp as normal, but half damage to the touched (or chosen if using Lesser Wings of Darkness), e.g. a Cause Grievous would inflict 36 tblp/18 to the location. In this case SAC applies at 2/1 per point. Immunity to Call Locational Shot applies. 50\\* Max: 6. Truly Focussed - From six innates of Focussed Causing may now use it at will.",
+      "cost": "50",
+      "table": "1"
+    }
+  ]
+}

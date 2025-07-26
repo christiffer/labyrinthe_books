@@ -1,0 +1,25 @@
+{
+  "title": "Weapons-Priest",
+  "description": "Priests dedicated to battle in the name of their beliefs, who spend their time in weapons-training but are not willing to compromise their time spent in worship enough to train fully as Warriors are called Weapons-Priests. This class is available to Warrior Priests, Battle Priests, or Crusading Priests. If this class is possessed the character may not also enter the Warrior Bracket. . The life scale gained below applies only to priests with base Human life - for priests of other races, they instead gain life by level as would a warrior of their own race.",
+  "levels": {
+    "1": {
+      "Description": "30/10 May only ever use Staff or Unarmed as weapons. Gains 'O' and 'B' skill with Staff."
+    },
+    "2": {
+      "Description": "36/12"
+    },
+    "3": {
+      "Description": "42/14 Base spirits per level of original class change to 3 (i.e. 8th level priest now has base 24 spirits)."
+    },
+    "4": {
+      "Description": "48/16 Base spirits per level of original class change to 4 (i.e. 8th level priest now has base 32 spirits)."
+    },
+    "5": {
+      "Description": "54/18"
+    },
+    "6": {
+      "Description": "60/20 +1 cumulative mastery in Staff."
+    }
+  },
+  "post_6th": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Devout Priest",
+  "description": "Priests, like other groups, have varying degrees of dedication to their beliefs. By entering deep meditation and reflection on the cause of their faith a few priests will start to form a stronger link with their patron, the strongest links being formed by the most devout followers. Those who are most devout in their beliefs are called Devout Priests, and are favoured by their gods - their spiritual power is greater than others. This class is available to any 1st class priest bar Spirit Warriors or Wayfinders.",
+  "levels": {
+    "1": {
+      "Description": "+3 spirits (these spirits do not stack with those granted by any other multi-class), or 4 spirits worth of innates."
+    },
+    "2": {
+      "Description": "+6 spirits total, or 8 spirits worth of innates total."
+    },
+    "3": {
+      "Description": "+9 spirits total, or 12 spirits worth of innates total."
+    },
+    "4": {
+      "Description": "+12 spirits total, or 16 spirits worth of innates total."
+    },
+    "5": {
+      "Description": "+15 spirits total, or 20 spirits worth of innates total."
+    },
+    "6": {
+      "Description": "+18 spirits total, or 24 spirits worth of innates total. +1 stacking grade of meditation."
+    }
+  },
+  "post_6th": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Magical Artisan",
+  "description": "Most Wizards can learn to craft artefacts. A few however excel at this, binding the elements as not just mere trinkets but as true objects of power.",
+  "levels": {
+    "1": {
+      "Description": "Gains + 1% chance per level for crafting Magical Items (Not teaching Scrolls)"
+    },
+    "2": {
+      "Description": "½ level loss from crafting Magical items."
+    },
+    "3": {
+      "Description": "The cost of each roll is reduced by 10%"
+    },
+    "4": {
+      "Description": "Place of Power - The artisan has their own place of power. Reducing the number of successful rolls needed by 1 (to a minimum of 1). Does not stack with the CC benefit Place of Power."
+    },
+    "5": {
+      "Description": "The cost of each roll is now reduced by 20% total."
+    },
+    "6": {
+      "Description": "Reciprocates Binding no longer has a 5% penalty if making the item for self."
+    }
+  },
+  "post_6th": []
+}

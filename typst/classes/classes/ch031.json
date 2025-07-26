@@ -1,0 +1,25 @@
+{
+  "title": "Guardian of Nature",
+  "description": "This multi-class is similar to the priest class Weapons Priest. It is available to Druids and Forest Guardians only. If this class is possessed then the character may not also enter the Warrior Bracket.",
+  "levels": {
+    "1": {
+      "Description": "30/10 May only ever use weapons made from wood, bone or stone and Unarmed Combat. Druid max ac increases to 8. Forest Guardian max ac increases to 9."
+    },
+    "2": {
+      "Description": "36/12"
+    },
+    "3": {
+      "Description": "42/14 Base Earthpower per level of original class changes to 3 for Forest Guardians i.e. 8th level Forest Guardian now has 24EP or to 5 for Druids, i.e. an 8th level Druid now has 40EP"
+    },
+    "4": {
+      "Description": "48/16 Gains Draw Earthpower 1/day as per the Alfar ability \\[80,2\\]"
+    },
+    "5": {
+      "Description": "54/18"
+    },
+    "6": {
+      "Description": "60/20 Warrior Specialist of choice"
+    }
+  },
+  "post_6th": []
+}

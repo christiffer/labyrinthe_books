@@ -1,0 +1,25 @@
+{
+  "title": "Para-Psychic",
+  "description": "This is the second of the two main paths followed by those studying neuronics in later life (see Clairvoyant). This class is dedicated to more combatant neuronics - as such no character may purchase it until they have bought all abilities available to them on the active neuronics table, including ten Neuronic Penetrations (unless already possessed from their class). Otherwise this class is available to any non-tribal character and Farfolk, unless that character is restricted from acquiring neuronics. All life costs are as published abilities. This class is in the neuronic bracket.",
+  "levels": {
+    "1": {
+      "Description": "Neuronic Penetration x2/level. If not already in the neuronic bracket gains potion restrictions as a neuronic class based on levels in this class."
+    },
+    "2": {
+      "Description": "Neuronic Flash x1/2 levels."
+    },
+    "3": {
+      "Description": "Telekinesis x1/2 levels."
+    },
+    "4": {
+      "Description": "Neuronic Flare x1/3 levels."
+    },
+    "5": {
+      "Description": "Neuronic Blast x1/3 levels."
+    },
+    "6": {
+      "Description": "Neuronic Whip x1/3 levels."
+    }
+  },
+  "post_6th": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Smith",
+  "description": "Many have long wanted to master the art of making blades or armour, now the secrets are more accessible.",
+  "levels": {
+    "1": {
+      "Description": "Gains + 1% chance per level for crafting Physical Items."
+    },
+    "2": {
+      "Description": "½ level loss from crafting Physical items."
+    },
+    "3": {
+      "Description": "The cost of each roll is reduced by 10%."
+    },
+    "4": {
+      "Description": "Apprentice - Provides an additional 5% when making physical items. Does not stack with the CC benefit extra pair of hands."
+    },
+    "5": {
+      "Description": "The cost of each roll is now reduced by 20% total."
+    },
+    "6": {
+      "Description": "Level 4 Apprentice now grants an additional 10% chance total."
+    }
+  },
+  "post_6th": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "One with Nature",
+  "description": "Closely tied to the world the Druid is able to draw power from the natural world about them.",
+  "levels": {
+    "1": {
+      "Description": "Gains 2 Earthpower per level that forms a separate pool of Earthpower. This can only be used to cast evocations on the Druid's base list."
+    },
+    "2": {
+      "Description": "Earthpower from this pool regenerates at 1pt/60 minutes. This is not cumulative with any other power regen or meditation."
+    },
+    "3": {
+      "Description": "Power drawn ½ levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the druid's own normal Earthpower."
+    },
+    "4": {
+      "Description": "Earthpower now regenerates at 1/30 minutes."
+    },
+    "5": {
+      "Description": "Earthpower now regenerates at 1/15 minutes."
+    },
+    "6": {
+      "Description": "Earthpower now regenerates at a rate of 1/5 minutes."
+    }
+  },
+  "post_6th": []
+}

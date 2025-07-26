@@ -1,0 +1,25 @@
+{
+  "title": "Bounty Hunter",
+  "description": "Many adventurers look for ways to make money in addition to the basic payment for missions for which they are hired. Those public-spirited mercenaries, who find the actions of mercenaries who slay their comrades, or otherwise act directly against the interests of the relevant authorities, often turn to official bounty-hunting as a way of supplementing their income. These people become wily in the ways of legal bureaucracy, and can often get a greater reward for such an outlaw than the official one. This class is available only to Warriors, Rangers, Archers, scout sub-classes and Forest Guardians.",
+  "levels": {
+    "1": {
+      "Description": "Gains Discern Criminal at will, takes 3 seconds inspection, 20' range, discerns degree of outlawhood (e.g. racially outlawed, 'wolfshead'). This is a physical discern."
+    },
+    "2": {
+      "Description": "Gains Tracking skill as Ranger."
+    },
+    "3": {
+      "Description": "Gains Sniff skill, and can always identify the smell of a racially outlawed race. Now paid double the normal reward for non-racial Outlaws."
+    },
+    "4": {
+      "Description": "Gains Acute Hearing skill."
+    },
+    "5": {
+      "Description": "Gains +1 cumulative Mastery in one weapon of choice."
+    },
+    "6": {
+      "Description": "Gains Enhanced Tracking skill whereby individual tracks can be distinguished from others of same race - takes 'Zombie speed' inspection of area."
+    }
+  },
+  "post_6th": []
+}

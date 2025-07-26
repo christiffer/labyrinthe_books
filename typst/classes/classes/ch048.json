@@ -1,0 +1,25 @@
+{
+  "title": "Priest of the Runes",
+  "description": "All priests are given basic education in the use of spiritual runes. Some study far enough to learn more potent forms such as the Rune of Transgression, or to use the power that runes lend to strengthen miracles such as the Minor Ward of Power. Few however have the luck to have teachers who know the greater mysteries of the runes. This class is available to any priest who can use neutral miracles, Minor Warding sphere miracles and has the Rune of Power miracle.",
+  "levels": {
+    "1": {
+      "Description": "May now cast the Enhance Rune of Power miracle with full verbal and gesture but for 0 spirits, in this case costing 3 tblp, must first have the miracle on their list."
+    },
+    "2": {
+      "Description": "Rune of Power may now be used to cause any 'other-affecting' miracle of 4th level or below on the priest's list, instead of its normal effect - e.g. a goodly Priest could cause the Rune to trigger a Bless, or an Evil one a Cause Disease. All non-damaging offensive effects are still level-based as normal for Rune of Power. Runes cast in this way last at most 24 hours. If used in this way the en-runed miracle ceases to be a standard miracle."
+    },
+    "3": {
+      "Description": "Throwing the Runes - x1/2 levels, may throw the runes. This requires an excellent phys rep of rune inscribed stones. The priest may specify a question for which they seek guidance, or simply ask their allied spirits for advice. The runes will reveal a message in reply in a similar manner to a single Communication II question. The spirits will never lie, but the ref may choose to be cryptic or not, as desired - it is possible at the ref's discretion to foretell the future with these replies (30, 4)."
+    },
+    "4": {
+      "Description": "Enruned Weapon - may now inscribe a Rune of Power upon the shaft of a physical weapon. The next blow struck with that weapon will trigger the appropriate effect upon the target. The user of the weapon need not be able to use spiritual items, but if they are of the opposite alignment to the power bound into the weapon they also suffer the effect if disbeneficial. This ability cannot be used with Enhance Rune of Power, nor with Greater Rune of Power below. Enruned Weapons must be wielded as a weapon and be an actual weapon phys-rep, so are not usable by pure priests."
+    },
+    "5": {
+      "Description": "Rune of Warding - may now inscribe a Rune of Warding upon any piece of armour, or shield, or a weapon. On shields and weapons the inscription imbues the object with a warding spirit which allows the user to block purely spiritual blows (but not inflict spiritual damage themselves). On a piece of armour the rune will mean that the armour applies against purely spiritual weapon blows - additionally if the wearer can use neutral spiritual items additionally SAC up to ½ the PAC value (round down) of the armour. A separate rune is required for each armour location covered. Each such Rune of Warding costs the inscriber 1 spirit and associated casting damage and lasts 24 hours."
+    },
+    "6": {
+      "Description": "May now inscribe Runes of Transgression in the air itself - in this case they last only 15 minutes. These runes are visible, glowing even in the darkness. May now inscribe Greater Runes of Power - these cost 8 spirits and may bind any 'other-affecting' miracle on the priest's list of 6th level or below. They are non-level based."
+    }
+  },
+  "post_6th": []
+}

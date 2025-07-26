@@ -1,0 +1,25 @@
+{
+  "title": "Spiritual Summoner",
+  "description": "It is not difficult for a priest to summon Undead, indeed many can conjure Ghouls or Wights, but the Summoner has found ways to reach beyond the simple acts of calling the dead and has mastered the art. Must be able to cast all handbook necromancy miracle and be major sphere necromancy.",
+  "levels": {
+    "1": {
+      "Description": "Gains 3 spirits (or 4 spirits worth of innates) per level for use on Necromancy tree/sphere miracles."
+    },
+    "2": {
+      "Description": "Gains 1 spirit off handbook Necromancy miracles."
+    },
+    "3": {
+      "Description": "Undead raised/summoned by the Summoner are now controlled at his control level, rather than 1st."
+    },
+    "4": {
+      "Description": "No Damage Casting Necromancy miracles."
+    },
+    "5": {
+      "Description": "Now gains 1 spirit off all Necromancy Sphere/Tree miracles."
+    },
+    "6": {
+      "Description": "Focussed Command 1/3 Levels - The control on one published summoned/raised undead will now last until it is destroyed. (40,2)"
+    }
+  },
+  "post_6th": []
+}

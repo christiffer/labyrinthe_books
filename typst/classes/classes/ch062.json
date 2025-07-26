@@ -1,0 +1,25 @@
+{
+  "title": "Spiritual Mancer",
+  "description": "As wizards have learnt to bind spirits to their mana without becoming priests so too have priests begun to develop the art. This allows a priest to cast their spirits mantically, without obtaining mana. Restrictions are still suffered as normal for Pathing, meaning the priest can only cast miracles of their own alignment. For more information see the section on Pathing earlier in the book. When choosing this route the priest should select the colour of magic bound to their spirits. It must be one that is appropriate to their alignment using the Wizards' Colour alignment restricitons.",
+  "levels": {
+    "1": {
+      "Description": "Now has 1/6 of total spirits for use on mantic miracles. All of the priests discerns become mantic. Casting spirits mantically costs double tblp."
+    },
+    "2": {
+      "Description": "1/3 of total spirits now mantic."
+    },
+    "3": {
+      "Description": "1/2 total spirits now mantic."
+    },
+    "4": {
+      "Description": "2/3 total spirits now mantic."
+    },
+    "5": {
+      "Description": "5/6 total spirits now mantic."
+    },
+    "6": {
+      "Description": "All Priests spirits may now be cast mantically."
+    }
+  },
+  "post_6th": []
+}

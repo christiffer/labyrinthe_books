@@ -1,0 +1,25 @@
+{
+  "title": "Fury Within",
+  "description": "Warriors often find focussing their inner anger and unleashing it helps against the most powerful foes. Those that give in to this rage often die rapidly, but those that master it find that is can become their most powerful tool. Those that take this class may not also be a Berserker.",
+  "levels": {
+    "1": {
+      "Description": "While Raging can distinguish between friend and foe. As such only has to attack those that are directly hostile to the character."
+    },
+    "2": {
+      "Description": "While Raging gains +6/2 temp life. Does not stack with supernatural temp life, but does with other physical temp life (e.g. Life from Adrenal Surge). This life is only gained for the first Rage of each 5 minute period."
+    },
+    "3": {
+      "Description": "Cold Rage (as per the Warrior specialist skill) Once per 30 minutes."
+    },
+    "4": {
+      "Description": "When using a 50% or greater rage gains + 1 Max Damage as per Adrenal Surge, so not stacking with it."
+    },
+    "5": {
+      "Description": "Now gains +12/4 temp life (from +6/2)."
+    },
+    "6": {
+      "Description": "May now stack two Rages together. If using two 25% Rages gains a 33% Rage, if using a 50% Rage and a 25% gains a 66% Rage, and finally if using two 50% Rages then gains a 75% Rage. At least one of these Rages must be an innate Rage (e.g. cannot stack 2 at will, or permanent rages)."
+    }
+  },
+  "post_6th": []
+}

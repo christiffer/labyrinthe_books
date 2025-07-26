@@ -1,0 +1,25 @@
+{
+  "title": "Arch-Druid",
+  "description": "The Arch-Druid is a Druid who has reached a senior level of importance in the eyes of Nature. Other Druids naturally defer to their judgement, and their place in the druidic hierarchy is unchallenged.",
+  "levels": {
+    "1": {
+      "Description": "+6 EP, non-cumulative with other EP from multi-classes, or gains 8 EP of innates. Recognise Arch-Druid at will, line-of-sight range."
+    },
+    "2": {
+      "Description": "+12 EP (total), or 16 EP of innates as above. Command (Non-Arch) Druid x1/day as per an earthpower, non-level based VOP of up to 3 words in length. This Command cannot be suicidal in nature, and must take into account the respect all Druids have for each other (50, 6)."
+    },
+    "3": {
+      "Description": "+18 EP (total), or 24EP of innates as above."
+    },
+    "4": {
+      "Description": "+24 EP (total), or 32 EP of innates as above. Total Neutrality to normal and giant animals and plants - loses all multi-class benefits if ever broken."
+    },
+    "5": {
+      "Description": "+30 EP (total), or 40 EP of innates as above."
+    },
+    "6": {
+      "Description": "+36 EP (total), or 48 EP of nnates as above. May buy Chosen of the Horned Man and Chosen of Mother Nature at half-cost."
+    }
+  },
+  "post_6th": []
+}

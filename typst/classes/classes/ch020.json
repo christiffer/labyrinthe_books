@@ -1,0 +1,25 @@
+{
+  "title": "Demon Slayer",
+  "description": "Many mothers frighten their children with tales of Demons when they behave badly; the incidence of corruption and Evil within the Empire and other places means that the summonation or loosing of such creatures is regrettably common. As a result, it is quite common for mercenary types, or those whose religion opposes them to demonkind, to train in ways specially designed for the combating of demons. There are many goodly powers only too willing to lend their might to any who choose to slay their enemies, even if the Demon-Slayer does not worship them directly. It should be remembered that the Baronies demon-descended races (Blauz, Ggrutuck and Duidoin) are not demonkind. This class is available to any goodly weapons-using character.",
+  "levels": {
+    "1": {
+      "Description": "Now gains only half points for the adventure if a Demonkind which could be harmed by the Demon Slayer is left alive on adventure (this restriction doesn't apply if the Demonkind fled out of reach). Gains +1 base damage increase with any weapons used when combating an enemy they know to be Demonkind, due to greater inspiration. Gains Discern Demonkind at will, as tables."
+    },
+    "2": {
+      "Description": "Slayer's Blow x1/2 levels. May strike a single blow (or empower a single damaging spell/ miracle) such that it will harm any Demonkind which was capable of harming the Demon-Slayer, unless the Demonkind can only be harmed by a specific/unique weapon or technique - for example, the blow would inflict ranged, light-based damage, but would not inflict 'Laserbolt', nor count as 'The Runed Great Axe of King Sharmyn' (30, )."
+    },
+    "3": {
+      "Description": "Righteous Fury x1/3 levels - may enter a 33% rage against Demonkind only, in which may continue to use any offensive abilities possessed against the Demonkind (50, 3)."
+    },
+    "4": {
+      "Description": "Banishment x1/3 levels - Banishes one Demonkind to its original plane of existence, which it then cannot leave for 24 hours. Caster takes 8 TBLP per resistance level of the Demonkind, but if this damage kills him he is not dead perm - (the Demonkind is also not slain, and may apply Immunity to Involuntary Mystical Transportation or Immunity to Hand of Purity to be immune to the effect entirely). If the demon is not banished then the innate is used but no life is taken. (95, 3)."
+    },
+    "5": {
+      "Description": "Shield of Purity x1/day - all 'demonic' damage, whether it comes from demon-bound weapons, or spells or miracles cast with demonic power, is reduced by ¼, lasts 5 minutes or the length of combat with a specific Demonkind (whichever is longer) (75, 2)."
+    },
+    "6": {
+      "Description": "Summon Weapon of Retribution x1/day - summons a weapon of choice into the caster's hands which will inflict 'holy' (good spirit/white mana) damage versus one chosen Demonkind only; this weapon may be either pure or physical, as decided when summoned. It cannot harm creatures other than the chosen Demonkind, but against them has +1 maximum damage, and may only be wielded by the summoner (60, 2)."
+    }
+  },
+  "post_6th": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Very Well Equipped",
+  "description": "Scouts of all sorts are often the best people to get potion supplies from - if they can't manufacture the necessary type themselves, they often know someone who can. Needless to say those with such contacts are always very wellequipped themselves. There are three branches of this multi-class, one branch each for healing, general potions and poisons. These classes are only available to scout sub-classes and Witches, and the poison branch may not be purchased by Goodly characters.",
+  "levels": {
+    "1": {
+      "Description": "Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion antidotes (as handbook) per level of multiclass, which are adventure temp only (no cards issued) (5, ). Potions from this class may be distilled if the Distilling skill is owned."
+    },
+    "2": {
+      "Description": "Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion (as handbook) per level of multiclass, as above (5, )."
+    },
+    "3": {
+      "Description": "Starts each adventure with two doses of any of Strength, Dexterity or Endurance potions per level of multiclass, as above. (20, )."
+    },
+    "4": {
+      "Description": "Starts each adventure with one dose of any of Deadening Elixir, Hyper Action, or Super Endurance potions, detailed below, per level of multiclass, as above (additional doses may be bought at 20 points each, to a maximum of four of each type)."
+    },
+    "5": {
+      "Description": "Starts each adventure with one dose of Assisted Climb potion which is a salve functioning as per a single use of the tables ability Assisted Climb per level of multiclass, as above. (20, )."
+    },
+    "6": {
+      "Description": "Starts each adventure with one dose of Protection from Psionics potion (25, 3)."
+    }
+  },
+  "post_6th": []
+}

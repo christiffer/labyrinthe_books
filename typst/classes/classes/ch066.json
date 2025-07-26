@@ -1,0 +1,25 @@
+{
+  "title": "Stalker",
+  "description": "This class enhances the natural stealth of the scout, making him an expert in sneaking, stalking and remaining unseen. It may be learnt by Assassins, Pathfinders, Beggars, and Thugs.",
+  "levels": {
+    "1": {
+      "Description": "Gains one additional Stealth innate per level of this class. (40,6)"
+    },
+    "2": {
+      "Description": "No longer needs to use Stealth innates against a wall, may instead be used against any surface."
+    },
+    "3": {
+      "Description": "Gains Greater Stealth 1/day (60,2) which allows the scout to move at slow zombie speed without breaking the effect of the Stealth innate, it is still broken should the scout break any other condition, such as talking, attacking etc."
+    },
+    "4": {
+      "Description": "Itchy Feet may perform up to three self only distinct actions whilst within an innate Stealth without breaking it. 1 step would be an action, so would rotating 180 degrees, as would be drawing a sword. Such action should be performed at a max of Zombie speed."
+    },
+    "5": {
+      "Description": "Gains Loiter 1/day that will enhance an innate Stealth such that it is non-durational. This may not be enhanced further by such abilities as Greater Stealth. (70,1)"
+    },
+    "6": {
+      "Description": "Gains 'Hidden' 1/day whilst under the effects of an innate Stealth gains immunity to all supernatural sights as long as remains stationary. (30,3) This innate must be used as the innate Stealth is used."
+    }
+  },
+  "post_6th": []
+}

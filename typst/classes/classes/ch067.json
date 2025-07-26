@@ -1,0 +1,26 @@
+{
+  "title": "Stealth Mage",
+  "description": "The Stealth Mage class is the culmination of many Scouts' interest in magic and grants the studying Scout various magical talents, without requiring them to be as dedicated to magic (and thus as limited) as a Wizard. This class is available to Pathfinders, Assassins, Rogues, Beggars, Spies and Thugs only. It is solely within the scout bracket. Read Glyphs and Languages scout skills are prerequisites for Stealth Mage.",
+  "levels": {
+    "1": {
+      "Description": "Must select a Wizard colour from the list below appropriate to character's alignment, recorded on card when level 1 is bought. May cast Detect Magic at will, as Wizard, also gains the cantrip of own colour (if applicable). If Ivory is selected then Ivory code restrictions are gained. Casting level for reading mana scrolls is increased by half the multi-class level, rounded up - this is also the Stealth Mage's casting level for the innates from this class."
+    },
+    "2": {
+      "Description": "Gains innate 'A' as below x1/2 levels."
+    },
+    "3": {
+      "Description": "Gains innate 'B' as below x1/2 levels. 4"
+    },
+    "5": {
+      "Description": "Gains innate 'C' as below x1/3 levels. 6 Innate 'A' Innate 'B' Innate 'C' Any 1st-3rd Any 3rd-4th Dispel 5-6, Silence (1 rune per innate) Disintegrate(r), Extinguish(r), Darkness(r), Animate Blackblade, Summon Shade Scarecrow, Walk on Darkness '6', Catalepsy (1 rune per innate), Talk to Shades Shatter(r), Mend(r),Jump(s) Stormblast, Walk on Air(o), Blink, Talk to Sylphs, Sleep Telekinesis (1 rune per innate) Warp(r), Reshape(t), Walk on Earth(o), Plate(o), SuperMissile, Talk to Passwall, Chameleon(o), Wall Gnomes, Summon Gnome '6' of Stone, Bind Unlock(r), Rust(r), Passive Passive Illusion, Programmed Semi-Active Illusion, Slow (1 Illusion, Summon Undine '4', rune per innate), Talk to Walk on/thru Water(o) Undines, Summon Undine '6' Ignite(r), Shock, Fireblast, Fireblast, Melt, Fireblade Summon Salamander '6', Sword of Power, Talk to Salamanders Farsee, Walk on Light(s), Walk on Light(o), Wall of Ice, Talk to Sprites, Sabre of Light Light(r) & Truth, Summon Sprite '6', Freeze (1 rune / innate) Shield (S), Shield (o) Shield (o), Lesser Forcewall Hearten (S), Strength (S), Strengthen (O) Tell Power, Tell Colour, Tell Inquiry, Tell Form, Tell True Sight Wounds Limb Thrall (1 rune), Shudder Shudder Thrall (One rune) Pain, Confusion (One rune), Spell Shield, Spasm (1 rune) Might (S) Might (O), Traitors Shield Freedom of the Drake Strength Within, Strengthen the Body Revive the Body, Empower Form, Eternal Life, Renew the Body. Nature of the Child as if cast Decay the form Frailty of Age with 3 mana (e.g. 1 DAC)"
+    }
+  },
+  "post_6th": [
+    {
+      "name": "Post-6th: May buy standard innates of glyphs of selected colour at a cost of 10 points per mana point. A Stealth Mage may also buy double innates from multiclass at a cost of 200 points, and triple innates from 2x for 225 points. Magical Adept",
+      "desc": "Rather than set innates the Stealth Mage gains 36 mana that may be assigned to standard innates of their chosen colour. Innates may not be higher than their skill level in read scrolls. If Double/Triple innates are owned then the amount of mana is not increased, but the number of chosen innates is (e.g. if they had double innates they could assign their 36 mana to 2 blinks, 4 walk on air (s) and 6 shatter (r). They would then double the innates gained).",
+      "cost": "60",
+      "table": "1"
+    }
+  ]
+}

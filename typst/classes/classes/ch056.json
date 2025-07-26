@@ -1,0 +1,25 @@
+{
+  "title": "Spiritual Celebrant",
+  "description": "A priestly specialist in the arts of Benediction miracles. In order to take this class the priest must possess all Handbook Benediction Tree Miracles and Major Sphere Benediction.",
+  "levels": {
+    "1": {
+      "Description": "Gains +3 spirits /level solely for the use of Benediction Tree and Sphere miracles - these spirits are not cumulative with any other multiclass, OR gains 4 spirits /level of innates chosen at the start of the day from any Benediction Tree or Sphere miracle possessed."
+    },
+    "2": {
+      "Description": "Expertise Bless: If casts Bless for 3 spirits (not reduced, nor from scrolls or innates) it can act as a Paladinic Bless rather than its normal effect, as such the duration is reduced to 5 minutes."
+    },
+    "3": {
+      "Description": "-1 Spirit cost casting handbook Benediction tree miracles, non cumulative with any other reduction in spirit cost. Minimum 1 spirit. This reduction may be used by spirit warriors/wayfinders when assigning innates using spirits in this class or similar."
+    },
+    "4": {
+      "Description": "Blessed Touch - 1/3 levels If spends 30secs in touch contact with a living goodly spirit and then casts a Bless for 3 spirits (not reduced, nor from scrolls or innates) rather than its normal effect it will negate one on-going evil active miracle that is normally released on the caster's death. For example would apply to remove a Suspend Life or Cause Disease. In the case of non-standard miracles it operates at the ref's discretion. (80,3)"
+    },
+    "5": {
+      "Description": "No Damage Casting Benediction Tree and Sphere miracles"
+    },
+    "6": {
+      "Description": "How counts as a Hospitaller when casting Blesses, so that may cast permanent Blesses as detailed in Words from Above. Level 3 spirit reduction now equally applies to any Benediction Sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost."
+    }
+  },
+  "post_6th": []
+}

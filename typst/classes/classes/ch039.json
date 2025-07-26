@@ -1,0 +1,25 @@
+{
+  "title": "Master at Arms",
+  "description": "Some Warriors have learnt to draw on their inner strength to infuse weapons with power, becoming a Master at Arms and dedicated to their chosen weapon. As they infuse their weapons with their own power the weapon becomes more and more one with the warrior, allowing them to perform greater feats with their weapon of choice. This class is open to any Monks, Kensai, Budoka, Fighters and Blade Masters who have acquired the 'Weapon Master' ability. Other Warrior classes may only acquire it once they have also completed the Battlemaster multi-class. This class is solely within the 'Warrior' bracket, it is not possible to acquire this class and be able to buy outside of the Warrior bracket. The character must be table 10 (3000pts) in order to buy this class.",
+  "levels": {
+    "1": {
+      "Description": "One weapon-type of choice (written on card when 1st level bought) is now immune to Shatter/Disintegrate/Warp/Rust/Melt and similar spells, including Auras of Defence, and Vanish, while wielded by the Master at Arms. Referred to as 'weapon of choice' for the rest of this class."
+    },
+    "2": {
+      "Description": "Counts as having +1 additional mastery for purposes of Disarms only."
+    },
+    "3": {
+      "Description": "Weapon of choice now inflicts magical damage at all times while wielded by the Master at Arms. Weapon itself is not magical however."
+    },
+    "4": {
+      "Description": "Base damage inflicted by weapon of choice is increased by 3 points. These increases do stack with those in BattleMaster."
+    },
+    "5": {
+      "Description": "+1 additional mastery (+2 total) for purposes of Disarms only."
+    },
+    "6": {
+      "Description": "Base damage inflicted by weapon of choice is increased by a further 3 points (6 points total) and now inflicts magical or spiritual damage by choice at all times while wielded by the Master at Arms (not combined mantic damage however). The weapon itself is not spiritual or magical however. This grants the ability to utilise spiritual item for the purposes of using this class, but nothing else. The weapon may be used to parry purely magical or spiritual weapons."
+    }
+  },
+  "post_6th": []
+}

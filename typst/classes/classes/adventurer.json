@@ -24,11 +24,15 @@
   "post_6th": [
     {
       "name": "Extra Power",
-      "desc": "+2 power of scrolls"
+      "desc": "+2 power of scrolls",
+      "cost": "20",
+      "max": "5"
     },
     {
       "name": "Extra ISP",
-      "desc": "+2 ISP for Contacts"
-    }
+      "desc": "+2 ISP for Contacts",
+      "cost": "20",
+      "max": "3"
+       }
   ]
 }

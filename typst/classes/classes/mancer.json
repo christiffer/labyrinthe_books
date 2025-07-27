@@ -39,7 +39,6 @@
       "desc": "Purchased per colour owned. This allows the character to cast all published advanced spells owned of the chosen colour (which clearly they must have) mantically. It may be purchased for as many colours as are owned."
     },
     {
-      "name": "Learn Mantic Glyphs",
       "desc": "Alternatively they may learn to cast any published glyph that they know (of their own colour) at a cost of 5 points per mana point or 30 points for a cantrip. Non-standard spells must be applied for individually."
     }
   ]

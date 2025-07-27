@@ -1,22 +1,21 @@
 #import table: cell, header
 
 #let json_to_table(data) = {
-    let col_widths = (13%,77%,10%)
+    let col_widths = (15%,75%,10%)
     table(
       columns: col_widths,
       table.header(
         repeat:true,
           align(center + horizon)[*Available To*],
-      align(center + horizon)[*description*],
+      align(center + horizon)[*Description*],
       align(center + horizon)[*Cost*],
       ),
-      ..data.map( row =>
-        (
-          block(breakable: false, row.available),
+      ..data.map( row => (
+          align(center)[#block(breakable: false, row.available)],
           block(breakable: false, row.desc.split("\n").join(linebreak())),
-          block(breakable: false, align(center, row.cost)))
-      )
-      .flatten()
+          align(center)[#block(breakable: false, row.cost)],
+        )
+      ).flatten()
     )
 }
 
@@ -94,16 +93,15 @@
     }
 
     if "post_6th" in data.keys() {
-      linebreak()
-      linebreak()
+
       text(style: "italic")[*Post 6th*]
       for ability in data.post_6th {
         let name = if "name" in ability.keys() {
-          pad([*#ability.name*:], right: 10%)
+          align(left)[*#ability.name*:]
         } else {[]}
 
         let desc = if "desc" in ability.keys() {
-          [#ability.desc]
+          align(left)[#ability.desc]
         } else {[]}
 
         let max = if "max" in ability.keys() {
@@ -118,16 +116,21 @@
           pad([*Table:* #ability.table], right: 50%)
         } else {[]}
 
-        if name != [] and desc != [] {
+        if name != [] {
           grid(
-            columns: (auto, auto),
+            columns: (20%, 80%),
             name,desc,
+          )
+        } else {
+          grid(
+            columns: (auto),
+            desc
           )
         }
 
         if cost != [] and table != [] and max != [] {
           grid(
-            columns: (auto, auto, auto),
+            columns: (30%, 30%, 30%),
             cost,
             table,
             max

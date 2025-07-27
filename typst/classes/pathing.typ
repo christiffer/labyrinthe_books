@@ -14,30 +14,30 @@ As previously, pathed characters can only cast (using their own power) spells or
 
 As before certain neutral miracles are also translated into a good/evil version for use by the pathing character. These are detailed below - no other neutral miracles change to good/evil versions.
 
-==== Good Aligned Path Option:
+#block(breakable: false)[
+  #heading(level:4, [Good Aligned Path Option:])
+  #table(
+    columns: (auto, 1fr),
+    [Halt], [This now only affects evil target],
+    [Stasis], [This now only affects evil target],
+    [Protection From Spirits], [This can only be cast against evil spirits],
+    [Spirit Bolt], [This now only harms evil creatures],
+    [Voice of Power], [This can only affect evil targets],
+    [Remove Voice of Power], [Becomes goodly, but otherwise remains unchanged.],
+    [Talk To Spirits], [This can only be used in conjunction with another goodly miracle, such as a Dismiss Undead or a Restore Life.],
+  )]
 
-#table(
-  columns: (auto, 1fr),
-  [Halt], [This now only affects evil target],
-  [Stasis], [This now only affects evil target],
-  [Protection From Spirits], [This can only be cast against evil spirits],
-  [Spirit Bolt], [This now only harms evil creatures],
-  [Voice of Power], [This can only affect evil targets],
-  [Remove Voice of Power], [Becomes goodly, but otherwise remains unchanged.],
-  [Talk To Spirits], [This can only be used in conjunction with another goodly miracle, such as a Dismiss Undead or a Restore Life.],
-)
-
-==== Evil Aligned Path Option:
-
-#table(
-  columns: (auto, 1fr),
-  [Control Undead], [Remains unchanged],
-  [Halt], [This only affects the goodly.],
-  [Stasis], [This only affects the goodly.],
-  [Protection From Spirits], [This can now only be cast against good spirits.],
-  [Talk To Spirits], [This can only be used in conjunction with another evil miracle, such as a Control Undead.],
-  [Voice of Power], [This only affects the goodly.],
-)
+#block(breakable: false)[
+  #heading(level:4, [Evil Aligned Path Option:])
+  #table(
+    columns: (auto, 1fr),
+    [Control Undead], [Remains unchanged],
+    [Halt], [This only affects the goodly.],
+    [Stasis], [This only affects the goodly.],
+    [Protection From Spirits], [This can now only be cast against good spirits.],
+    [Talk To Spirits], [This can only be used in conjunction with another evil miracle, such as a Control Undead.],
+    [Voice of Power], [This only affects the goodly.],
+  )]
 
 When creating a scroll or item of power for these pathed neutral miracles it needs to state on the description card that the effect is pathed good/evil version. E.g. Protection versus Evil Spirits (goodly path).
 
@@ -149,24 +149,24 @@ While it is possible for an Elf to use mantics (or other creature immune to spir
 
 The following examples assume that the spell is cast mantically using the Mancer multi-class option (see later for details) and not via an item or guild-granted type ability. Mantic effects used by those that are not mancers / priests suffer from the need to still require 'utilise spirit item' in order to inflict effects against a solely spiritual creature, though they could still affect a mantic only creature.
 
-Grey: Plate [s] ~ Now grants 5 MAC/ 5 SAC / 5 PAC, would apply versus a solely spiritual attack. e.g. Sprit Bolt by using the relevant AC. Would apply against a mantic Plasma Bolt - stopping all its effect.
+*Grey*: _Plate [S]_ ~ Now grants 5 MAC/ 5 SAC / 5 PAC, would apply versus a solely spiritual attack. e.g. Sprit Bolt by using the relevant AC. Would apply against a mantic Plasma Bolt - stopping all its effect.
 
-Black: Darkness [R] ~ Now requires the ability to see through [supernatural] mantic darkness in order to see. a normal see through darkness spell will not help at all - unless the caster is an Elf. It is not negated by normal Light spells or normal dispels - a Mantic Light would banish it and a Mantic Twilight would override it.
+*Black*: _Darkness [R]_ ~ Now requires the ability to see through [supernatural] mantic darkness in order to see. a normal see through darkness spell will not help at all - unless the caster is an Elf. It is not negated by normal Light spells or normal dispels - a Mantic Light would banish it and a Mantic Twilight would override it.
 
-Blue: Dancing Sword ~ Now the weapon imbued becomes +2 mantic, it would have the skill to strike at a spirit formed priest and affect him, and would not be vanished by a normal Vanish spell.
+*Blue*: _Dancing Sword_ ~ Now the weapon imbued becomes +2 mantic, it would have the skill to strike at a spirit formed priest and affect him, and would not be vanished by a normal Vanish spell.
 
-Brown:Magnetise ~ Now this spell will work on an object containing a spirit - it still needs to be metal - so would not work on a purely spiritual mace, but would on a Holy Sword.
+*Brown*: _Magnetise_ ~ Now this spell will work on an object containing a spirit - it still needs to be metal - so would not work on a purely spiritual mace, but would on a Holy Sword.
 
-Green: Summon Undine ~ Now the undine has a spirit - and additionally sees with Spiritual Sight, as well as Elemental Sight. As stated previously, as it was created by mantic means it cannot be dispelled, nor will it negate, or be negated by, a non-mantic elemental. It could not be embodied [except mantically] - nor would a Bind Elemental work on it, unless that was also mantic.
+*Green*: _Summon Undine_ ~ Now the undine has a spirit - and additionally sees with Spiritual Sight, as well as Elemental Sight. As stated previously, as it was created by mantic means it cannot be dispelled, nor will it negate, or be negated by, a non-mantic elemental. It could not be embodied [except mantically] - nor would a Bind Elemental work on it, unless that was also mantic.
 
-Red: Disruption ~ Now this spell inflicts mantic damage and thus could kill a Wraith, the lowest of the targets MAC /SAC would apply - Immunity to Fire [as Table 3] would still apply - since that resistance grants 1/2 effect from supernatural fire.
+*Red*: _Disruption_ ~ Now this spell inflicts mantic damage and thus could kill a Wraith, the lowest of the targets MAC /SAC would apply - Immunity to Fire [as Table 3] would still apply - since that resistance grants 1/2 effect from supernatural fire.
 
-White: Sabre of Light and Truth ~ This spell would causes spiritual damage as well as magical - and thus harm a priest in spirit form, as a side effect it would also allow the weilder to see through mantic darknesses.
+*White*: _Sabre of Light and Truth_ ~ This spell would causes spiritual damage as well as magical - and thus harm a priest in spirit form, as a side effect it would also allow the weilder to see through mantic darknesses.
 
-Gold: Shield [Other] ~ This spell would grant +2 PAC /+2MAC /+2 SAC which would stack with their own innate defences- e.g. their ability of +4SAC- it would protect against mantic effects, magical and spiritual ones as appropriate..
+*Gold*: _Shield [Other]_ ~ This spell would grant +2 PAC /+2MAC /+2 SAC which would stack with their own innate defences- e.g. their ability of +4SAC- it would protect against mantic effects, magical and spiritual ones as appropriate..
 
-Silver: Inquiry ~ This would also ask questions of any spirits in the area. Living spirits, or those of intelligent undead would be able to answer as they desire.
+*Silver*: _Inquiry_ ~ This would also ask questions of any spirits in the area. Living spirits, or those of intelligent undead would be able to answer as they desire.
 
-Ebony:Pass Unknown ~ It would also prevent detection by spiritual sight, undead active spirit sight and other visual detections by creatures made by magic / spirits / mantics without minds (e.g. statues, and undead not elves and humans).
+*Ebony*: _Pass Unknown_ ~ It would also prevent detection by spiritual sight, undead active spirit sight and other visual detections by creatures made by magic / spirits / mantics without minds (e.g. statues, and undead not elves and humans).
 
-Ivory: Sanctuary ~ The benefits of a Sanctuary spell would now extend against purely spiritual attacks, increase the resistance level to 9th versus spirits, and the Chosen of the Drake effect would affect a spiritual only marked ally.
+*Ivory*: _Sanctuary_ ~ The benefits of a Sanctuary spell would now extend against purely spiritual attacks, increase the resistance level to 9th versus spirits, and the Chosen of the Drake effect would affect a spiritual only marked ally.

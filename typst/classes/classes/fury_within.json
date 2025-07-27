@@ -23,8 +23,13 @@
   },
   "post_6th": [
     {
-      "name": "Cold Rage Upgrade",
-      "desc": "May upgrade the Cold Rage from level three to once per 15 minutes for 150 points on Table 9, and to at will for a further 150 points on table 10."
+      "name": "Cold Rage 1/X minutes",
+      "cost": "9",
+      "table": "150"
+    },{
+      "name": "Cold Rage @ Will",
+      "cost": "150",
+      "table": "10"
     },
     {
       "name": "Rage Within",

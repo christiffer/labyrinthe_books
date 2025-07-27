@@ -17,6 +17,6 @@
     #include("classes/pathing.typ")
 
     #pagebreak()
-    #include("classes/classes/classes.typ")
+    #include("classes/classes.typ")
   ]
 )

@@ -1,0 +1,35 @@
+{
+  "title": "War-Dancer",
+  "description": "The Elven races are well-known for their natural grace and deftness, and this is exemplified by their elite warriors' training techniques. Many of the best of the warriors of elvenkind choose to follow the path of the War-Dancer - the combat style of a War-Dancer is immediately identifiable to the experienced eye by their flowing motions, attack flowing flawlessly into counter into riposte, into a prodigious leap to the other side of the battlefield. Many elven children grow up dreaming of one day being a War-Dancer. This class is available to any Elf (including Drowe), Faerie, Drave or Alfar warrior.",
+  "levels": {
+    "1": {
+      "description": "+1 DAC. May no longer use physical armour. May only battleboard up to 3 items, all of which must be physical or magical and of the Elf's own colour. Alfar may use earthpower items if they are capable of doing so, instead of magical.",
+      "life": "28/9"
+    },
+    "2": {
+      "description": "+2 DAC (total). Salmon Leap x1/2 levels.",
+      "life": "33/11"
+    },
+    "3": {
+      "description": "25% Calm Fury x1/3 levels. As Cold Rage, however War-Dancer need not berserk and may instead act as he will - Fury lasts 5 minutes or until War-Dancer leaves combat, whichever is less (65, 2)",
+      "life": "38/13"
+    },
+    "4": {
+      "description": "+3 DAC (total).",
+      "life": "43/15"
+    },
+    "5": {
+      "description": "+4 DAC (total).\nSpeed of Thought - during another's Leap, may take 2 paces in addition to or instead of striking a blow - this can include turning round, etc.",
+      "life": "48/16"
+    },
+    "6": {
+      "description": "Flurry of Blades x1/day - when using at least 2 weapons, may fight in a confusing and unorthodox manner such that any non-War-Dancer cannot apply more than 1 mastery to blows struck against the War-Dancer, lasting 5 minutes. Not a visual attack. (110, 2)",
+      "life": "53/18"
+    }
+  },
+  "post_6th": [
+    {
+      "desc": "War-Dancers may buy abilities available to monks of all orders (not 1st-class) - i.e. those monk abilities which monks of any order could buy. A War-Dancer may buy up to 3 abilities as if a 1st Class Monk. However in doing so they lose one item slot for each ability purchased."
+    }
+  ]
+}

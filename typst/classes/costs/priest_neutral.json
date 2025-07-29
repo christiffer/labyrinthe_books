@@ -1,0 +1,17 @@
+{
+    "title": "Priest (Neutral)",
+    "options": [
+        {
+            "class": "Priest of the Runes",
+            "costs": {
+                "1": 40,
+                "2": 75,
+                "3": 100,
+                "4": 175,
+                "5": 195,
+                "6": 310
+            },
+            "notes": null
+        }
+    ]
+}

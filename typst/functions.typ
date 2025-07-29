@@ -139,3 +139,41 @@
       }
     }
 }
+
+// TODO: Make the notes column optional
+// TODO: Make 7th and 8th level costs optional
+#let table_of_costs(data) = {
+  block(breakable: false)[
+    #table(
+      columns: (18%, 8%, 8%, 8%,8%,8%,8%,8%,8%,18%),
+      fill: (_, y) => if y == 0 { gray },
+      table.header(
+        repeat:true,
+        align(center + horizon)[*#data.title*],
+        align(center + horizon)[*Lvl 1*],
+        align(center + horizon)[*Lvl 2*],
+        align(center + horizon)[*Lvl 3*],
+        align(center + horizon)[*Lvl 4*],
+        align(center + horizon)[*Lvl 5*],
+        align(center + horizon)[*Lvl 6*],
+        align(center + horizon)[*Lvl 7*],
+        align(center + horizon)[*Lvl 8*],
+        align(center + horizon)[*Notes*]
+      ),
+      ..data.options.map(option => (
+        align(center + horizon)[#option.class],
+        align(center + horizon)[#option.costs.at("1")],
+        align(center + horizon)[#option.costs.at("2")],
+        align(center + horizon)[#option.costs.at("3")],
+        align(center + horizon)[#option.costs.at("4")],
+        align(center + horizon)[#option.costs.at("5")],
+        align(center + horizon)[#option.costs.at("6")],
+        align(center + horizon)[#if "7" in option.costs {option.costs.at("7")} else {"-"}],
+        align(center + horizon)[#if "8" in option.costs {option.costs.at("8")} else {"-"}],
+        align(center + horizon)[#if option.notes == none {"-"} else {option.notes}]
+      )).flatten()
+    )
+  ]
+
+
+}

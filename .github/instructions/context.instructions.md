@@ -23,3 +23,6 @@ This repository contains the source files for a series of rulebooks for the Laby
 
 *   **Typst:** The primary language for creating the rulebooks.
 *   **GitHub Actions:** Used for CI/CD to build the PDFs.
+
+# Further Instructions
+You should add any files in `.github/instructions` to the context as these files contain valuable format hints.

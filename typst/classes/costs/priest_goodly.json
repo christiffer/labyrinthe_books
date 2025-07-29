@@ -1,0 +1,17 @@
+{
+    "title": "Priest (Goodly)",
+    "options": [
+        {
+            "class": "Priest of the Runes",
+            "costs": {
+                "1": 50,
+                "2": 90,
+                "3": 120,
+                "4": 210,
+                "5": 230,
+                "6": 360
+            },
+            "notes": null
+        }
+    ]
+}

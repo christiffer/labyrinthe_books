@@ -18,5 +18,11 @@
 
     #pagebreak()
     #include("classes/classes.typ")
+
+    #pagebreak()
+    #include("classes/costs.typ")
+
+    #pagebreak()
+    #include("classes/acknowledgement.typ")
   ]
 )

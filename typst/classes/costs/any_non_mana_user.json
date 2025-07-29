@@ -1,0 +1,17 @@
+{
+    "title": "Any Non Mana User",
+    "options": [
+        {
+            "class": "Devout Believer",
+            "costs": {
+                "1": 10,
+                "2": 40,
+                "3": 60,
+                "4": 70,
+                "5": 100,
+                "6": 250
+            },
+            "notes": null
+        }
+    ]
+}

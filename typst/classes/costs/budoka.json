@@ -17,17 +17,17 @@
             "notes": null
         },
         {
-            "class": "Battlemaster – B",
+            "class": "Battlemaster - B",
             "costs": { "1": 70, "2": 120, "3": 180, "4": 295, "5": 355, "6": 580 },
             "notes": null
         },
         {
-            "class": "Battlemaster – O",
+            "class": "Battlemaster - O",
             "costs": { "1": 60, "2": 110, "3": 170, "4": 270, "5": 330, "6": 610 },
             "notes": null
         },
         {
-            "class": "Battlemaster – E",
+            "class": "Battlemaster - E",
             "costs": { "1": 70, "2": 120, "3": 170, "4": 270, "5": 330, "6": 610 },
             "notes": null
         },

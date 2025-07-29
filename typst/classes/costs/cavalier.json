@@ -2,12 +2,12 @@
     "title": "Cavalier",
     "options": [
         {
-            "class": "Battlemaster – O",
+            "class": "Battlemaster - O",
             "costs": { "1": 70, "2": 130, "3": 190, "4": 320, "5": 370, "6": 670 },
             "notes": null
         },
         {
-            "class": "Battemaster – B",
+            "class": "Battemaster - B",
             "costs": { "1": 60, "2": 110, "3": 170, "4": 300, "5": 360, "6": 590 },
             "notes": null
         },

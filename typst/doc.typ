@@ -15,7 +15,11 @@
   )
 
   // Set the paragraph and text properties.
-  set par(justify: true)
+  set par(
+    justify: false,
+    linebreaks: "optimized",
+  )
+
   set text(
     font: "Liberation Serif",
     size: 12pt,

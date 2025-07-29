@@ -17,7 +17,7 @@
   // Set the paragraph and text properties.
   set par(justify: true)
   set text(
-    font: "Times New Roman",
+    font: "Liberation Serif",
     size: 12pt,
   )
 

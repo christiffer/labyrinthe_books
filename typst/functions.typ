@@ -42,7 +42,7 @@
       )
 
       if has_life {
-        let life = align(center,
+        let life = align(center + horizon,
           if "life" in row.at(1).keys() {
             text()[#row.at(1).life]
           } else {

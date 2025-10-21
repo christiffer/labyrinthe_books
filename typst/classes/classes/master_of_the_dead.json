@@ -1,0 +1,34 @@
+{
+  "title": "Master of the Dead",
+  "description": "Most priests can learn to control the dead, and those that summon them tend to focus on this, and few goodly priests even gain knowledge of it. However a few seek to master this art, regardless of their moral outlook, and understand the power that can be gained from controlling the dead. A priest must have all of the Control Undead tree on their miracle list to buy this class.",
+  "levels": {
+    "1": {
+      "description": "Gains 3 spirits (or 4 spirits of innates) per level for use on miracles on the Control Undead tree."
+    },
+    "2": {
+      "description": "No Damage Casting Control Undead miracles."
+    },
+    "3": {
+      "description": "Gains 1 Spirit off Control Undead miracles."
+    },
+    "4": {
+      "description": "Counts as 9th level for purposes of controlling undead. I am the master 1/day - One control miracle is cast as if an infinite level priest. (50,2)"
+    },
+    "5": {
+      "description": "Now gains 2 spirits off Control Undead miracles if the only order given is to return to the netherworld."
+    },
+    "6": {
+      "description": "Must have the ability Remember Unknown Undead Name and Reveal Undead Name on their miracle list to use this level, may now cast Reveal Undead Name for 0 spirits but costing 4 TBLP."
+    }
+  },
+  "post_6th": [
+    {
+      "desc": "May learn Command Undead as a Control Tree neutral miracle. All abilities in the class apply equally to it."
+    },
+    {
+      "name": "Natural Command",
+      "cost": "75",
+      "desc": "May control level 1 undead at will with full verbal for 3 TBLP."
+    }
+  ]
+}

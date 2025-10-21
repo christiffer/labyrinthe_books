@@ -1,0 +1,36 @@
+{
+  "title": "Spiritual Healer",
+  "description": "Many goodly priests devote their lives to healing the woes of others, whether tending solely for the wounds of their own religious brothers or going out into the world to heal any who need help. The world being what it is, this role is a difficult one to fill, and priestly healers tend to build some stamina and combat wariness simply through trying to help others involved in combats. This class is available to any priest whose own miracle list includes every Healing-Tree Miracle, and has Major Sphere Healing. Vivomancers may also purchase this class - however if they do so, they gain no additional life points but instead gain 3 mana per level which may only be used to cast beneficial 'other' spells or mantic healing. They may instead take 4 manas worth of beneficial innates per level if they wish.",
+  "levels": {
+    "1": {
+      "description": "+3 spirits for use on healing miracles only these spirits are not cumulative with any other multi-class, OR gains 4 spirits /level of innates chosen at the start of the day from any Healing Tree or Sphere miracle possessed."
+    },
+    "2": {
+      "description": "+6 spirits total, as above. Healing miracles now 'hang' on hands for 30 seconds, in a similar way to causing miracles."
+    },
+    "3": {
+      "description": "+9 spirits total, as above. The Protection from Spirits miracle necessary for Restore Life now costs no spirits - the Protection is only '0th' level however, and serves no other purpose."
+    },
+    "4": {
+      "description": "+12 spirits total, as above. No Damage Casting curing miracles."
+    },
+    "5": {
+      "description": "+15 spirits total, as above."
+    },
+    "6": {
+      "description": "+18 spirits total, as above. When casting a Restore Life the priest does not need to know/use the name of the person being restored to life."
+    }
+  },
+  "post_6th": [
+    {
+      "desc": "May buy innates of 'advanced' Healing Sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
+    },
+    {
+      "name": "Talented Healer",
+      "desc": "Grants 1 Spirit off (minimum one) all Healing Sphere/Tree miracles. This reduction may be used by spirit warriors and wayfinders when assigning innates using spirits in this class or similar.",
+      "cost": "75"
+
+
+    }
+  ]
+}

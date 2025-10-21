@@ -1,6 +1,7 @@
 #import table: cell, header
+#import "@preview/in-dexter:0.7.2": index
 
-#let json_to_table(data) = {
+#let json_to_table(data, t) = {
     let col_widths = (15%,75%,10%)
     table(
       columns: col_widths,
@@ -11,7 +12,10 @@
       align(center + horizon)[*Cost*],
       ),
       ..data.map( row => (
-          align(center)[#block(breakable: false, row.available)],
+          align(center)[#block(breakable: false,
+          [
+            #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
+          #row.available])],
           block(breakable: false, row.desc.split("\n").join(linebreak())),
           align(center)[#block(breakable: false, row.cost)],
         )

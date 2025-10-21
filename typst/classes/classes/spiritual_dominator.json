@@ -1,0 +1,36 @@
+{
+  "title": "Spiritual Dominator",
+  "description": "A priestly specialist in the arts of Dominion miracles. In order to take this class the priest must possess all Handbook Dominion Tree Miracles and Major Sphere Domination.",
+  "levels": {
+    "1": {
+      "description": "Gains +3 spirits /level solely for the sole use of Dominion Tree and Sphere miracles these spirits are not cumulative with any other multi-class, OR gains 4 spirits /level of innates chosen at the start of the day from any Dominion Tree or Sphere miracle possessed."
+    },
+    "2": {
+      "description": "Expertise Cursing: May stack the effects of one Damn [Temp Curse] with the effects of one Curse, applies to both the malign and benign castings."
+    },
+    "3": {
+      "description": "-1 Spirit cost casting handbook Dominion Tree miracles, non cumulative with any other reduction in spirit cost. Minimum 1 spirit. This reduction may be used by spirit warriors or wayfinders when assigning innates using spirits in this class or similar."
+    },
+    "4": {
+      "description": "Skilled Dominion: 1/3 levels one published level based Dominion Tree or Sphere miracle may be cast as if non-level based. (80,3)"
+    },
+    "5": {
+      "description": "No Damage Casting Dominion Tree and Sphere miracles."
+    },
+    "6": {
+      "description": "Whispered Secrets: May Spiritually Message at will, (for 3tblp/use) any target under the priest's Dominion Tree or Sphere miracles. Note that this would allow the caster to pass on orders to those under his sway, or messages to those under his Cursings, and even taunt those under his Fear miracles. Level 3 spirit reduction now equally applies to any Dominion Tree or Sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost."
+    }
+  },
+  "post_6th": [
+    {
+      "desc": "May buy innates of 'advanced' Dominion sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
+
+    },
+    {
+      "name": "Eye for Weakness",
+      "desc": "From Gauge spirit. Costs 3 TBLP and reveals a targets level of resistance to Dominion miracles.",
+      "cost": "60"
+
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-#let document(title, version, image-path, body) = {
+#let document(title, version, date, image-path, body) = {
   // Set the page properties.
   set page(
     paper: "a4",
@@ -15,16 +15,30 @@
   )
 
   // Set the paragraph and text properties.
-  set par(justify: true)
+  set par(
+    justify: false,
+    linebreaks: "optimized",
+  )
+
   set text(
-    font: "Times New Roman",
+    font: "Liberation Serif",
     size: 12pt,
   )
 
   // Center the title on the first page.
   // align(center,text(17pt)[*#title*])
-  image(image-path, width: 100%)
-  align(center,text(13pt)[Version: #version])
+  align(center, image(image-path, width: 90%))
+    align(center, image("labyrinthe.jpeg", width: 15%))
+  text(17pt, weight: "bold", align(center, smallcaps([Labyrinthe])))
+  align(center, par([
+      #text(13pt)[*#title*]
+      #linebreak()
+      #text(12pt)[Edition: #version]
+      #linebreak()
+      #text(12pt)[#date]
+      #linebreak()
+      #text(12pt)[© The Labyrinthe Club Ltd]
+    ]))
 
   // Define how headings should be displayed.
   show heading: it => [

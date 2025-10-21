@@ -1,0 +1,34 @@
+{
+  "title": "Clairvoyant",
+  "description": "Most people have the latent neuronic ability that is only seen fully developed in a rare few. Even late in life, with training it is possible to unlock the mind's hidden talents - although those who have started study past adolescence have little hope of ever fully mastering such paths.\n\nThere are two main branches of study followed by such people, of which the first, dedicated to divination and investigation, is the Clairvoyant. To represent the dedication to learning this new art, before any character may begin purchasing this class they must be 'fully passive', having bought all abilities available to them from the passive neuronics table.",
+  "notes": [
+    "This class is available to any non-tribal character and to Farfolk, unless the character is restricted from acquiring neuronics.",
+    "All life costs for neuronic abilities are as per the published abilities.",
+    "This class is, of course, in the neuronic class bracket."
+  ],
+  "levels": {
+    "1": {
+      "description": "Auric Colour at will (may skip Auric Colour on the active neuronics table). If not already in the neuronic bracket gains potion restrictions as a neuronic class based on levels in this class."
+    },
+    "2": {
+      "description": "Clairvoyance x1/level."
+    },
+    "3": {
+      "description": "Psi-Scan x1/level."
+    },
+    "4": {
+      "description": "Minor Precognition x1/2 levels."
+    },
+    "5": {
+      "description": "Probe x1/3 levels."
+    },
+    "6": {
+      "description": "Major Precognition x1/6 levels."
+    }
+  },
+  "post_6th": [
+    {
+      "desc": "May buy as Seer 3 tables lower than they currently are. This includes additional uses post-6th of the above innates, and of Seer 1st-8th innates from Oraculum Insight. Neuronic classes who purchase this class may buy as Seer up to their own table however."
+    }
+  ]
+}

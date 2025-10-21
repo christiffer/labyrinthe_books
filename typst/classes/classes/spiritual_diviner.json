@@ -1,0 +1,43 @@
+{
+  "title": "Spiritual Diviner",
+  "description": "A priestly specialist in the arts of Communication miracles. In order to take this class the priest must possess all Handbook Communication Tree Miracles and Major Sphere Communication.",
+  "levels": {
+    "1": {
+      "description": "Gains +3 spirits /level solely for the use of Communication Tree and Sphere miracles these spirits are not cumulative with any other multi-class, OR gains 4 spirits /level of innates chosen at the start of the day from any Communication Tree or Sphere miracle possessed."
+    },
+    "2": {
+      "description": "Expertise Communication: The duration in which the questions from Communication and Greater Communication have to be asked is now increased to 15 minutes."
+    },
+    "3": {
+      "description": "-1 Spirit cost casting handbook Communication Tree miracles, non cumulative with any other reduction in spirit cost. Minimum 1 spirit. This reduction may be used by spirit warriors or wayfinders when assigning innates using spirits in this class or similar."
+    },
+    "4": {
+      "description": "Wisdom 1/3 levels; Answers gained from a single Communication miracle can be one word rather than Yes/No. This will not function with Questioning Spirits."
+    },
+    "5": {
+      "description": "No Damage Casting Communication Tree and Sphere miracles."
+    },
+    "6": {
+      "description": "From Level 2 ability - duration is now increased to 60 minutes. Level 3 spirit reduction now equally applies to any Communication Tree or Sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost."
+    }
+  },
+  "post_6th": [
+    {
+      "desc": "May buy innates of 'advanced' Communication sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
+
+
+    },
+    {
+      "name": "Greater Wisdom",
+      "desc": "upgrades the level 4 ability Wisdom to at will.",
+      "cost": "100",
+      "table": "10"
+    },
+    {
+      "name": "Assess Spiritual Strength",
+      "desc": "From Gauge spirit. Costs 3 TBLP and reveals a targets level of resistance to spirits.",
+      "cost": "60"
+
+    }
+  ]
+}

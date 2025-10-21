@@ -1,0 +1,24 @@
+{
+  "title": "Mana Vortex",
+  "description": "Some wizards find a way to draw directly on the mana within the air, and the world around them. This mana is fresh and weaker than that gained through the more focussed means, but is plentiful.",
+  "levels": {
+    "1": {
+      "description": "Gains 2 mana per level that forms a separate pool of Mana. This mana can only be used to cast standard spells."
+    },
+    "2": {
+      "description": "Mana from this pool regenerates at 1pt/60 minutes. This is not cumulative with any other power regen or meditation."
+    },
+    "3": {
+      "description": "Power drawn ½ levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the wizards normal mana pool."
+    },
+    "4": {
+      "description": "Mana now regenerates at 1/30 minutes."
+    },
+    "5": {
+      "description": "Mana now regenerates at 1/15 minutes."
+    },
+    "6": {
+      "description": "Mana now regenerates at a rate of 1/5 minutes."
+    }
+  }
+}

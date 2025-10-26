@@ -18,12 +18,9 @@ jobs:
         uses: typst-community/setup-typst@v4
 
       - name: Build rulebook
-        env:
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           cd typst/
-          echo '#let release_tag = "${RELEASE_TAG}"' > version.typ
-          typst compile ${{ matrix.book }}.typ
+          typst compile ${{ matrix.book }}.typ --input version=${{ github.event.release.tag_name }}
 
       - name: Upload PDF to release
         uses: actions/upload-release-asset@v1

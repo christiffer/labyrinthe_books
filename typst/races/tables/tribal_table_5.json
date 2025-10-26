@@ -1,0 +1,58 @@
+{
+  "title": "Tribal Table 5",
+  "prerequisite": "450pts",
+  "entries": [
+    {
+      "available": "Orc",
+      "desc": "Vandalism- as Warp (t) 1/day but it takes the Half Orc 30 seconds of extreme weaponless violence to warp the object.",
+      "cost": "15*"
+    },
+    {
+      "available": "Orc, Ogre, Troll, Goblin",
+      "desc": "Insensitive Brain - permanent Mind Bar, as the Monk specialist. Character at 1 D.A.C. and -1 Max. AC.",
+      "cost": "60"
+    },
+    {
+      "available": "Orc, Goblin",
+      "desc": "Talk to Orc/Goblin - may talk to the appropriate species for 30 seconds. At the end of this time they may tell whether or not it is another species in a disguise - this is a physical informational ability",
+      "cost": "40"
+    },
+    {
+      "index": "2",
+      "available": "Troll",
+      "desc": "Triple Regeneration rate, from double",
+      "cost": "+100"
+    },
+    {
+      "index": "3",
+      "available": "1st Race Troll",
+      "desc": "Regeneration is now increased to each location, this does not increase the amount of TBLP regained, only locations, from Triple Regeneration rate.",
+      "cost": "+100"
+    },
+    {
+      "available": "Troll Shaman",
+      "desc": "May now cast miracles of any level, from may cast up to 6th level",
+      "cost": "+50"
+    },
+    {
+      "available": "Troll Witch Doctor",
+      "desc": "May now cast spells of any level, from may cast up to ¾ of casting level",
+      "cost": "+50"
+    },
+    {
+      "available": "1st Race Tribal Creature",
+      "desc": "Count as an additional tribe member for calculation of the Shaman's spirit point Allowance, the character does not contribute to the Witch Doctors allowance",
+      "cost": "125"
+    },
+    {
+      "available": "1st Race Tribal Creature",
+      "desc": "Count as an additional tribe member for calculation of the Witch Doctor's mana point allowance, the character does not contribute to the Shamans allowance",
+      "cost": "125"
+    },
+    {
+      "available": "Goblin",
+      "desc": "May Chameleon (self) in woodland surroundings 1/day",
+      "cost": "50*"
+    }
+  ]
+}

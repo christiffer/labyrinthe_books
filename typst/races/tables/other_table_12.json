@@ -1,0 +1,16 @@
+{
+  "title": "Other Table 12",
+  "prerequisite": "7500pts",
+  "entries": [
+    {
+      "available": "All Primal Humans",
+      "desc": "Pure Humanity 3 – See Table 1 for description",
+      "cost": "+75"
+    },
+    {
+      "available": "All Primal Non-Humans",
+      "desc": "Scion of Primus 3 – See Table 1 for description",
+      "cost": "+75"
+    }
+  ]
+}

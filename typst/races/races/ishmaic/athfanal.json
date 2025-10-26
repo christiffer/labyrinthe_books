@@ -1,0 +1,23 @@
+{
+  "title": "Athfanal",
+  "alignment": "Must be one of: Chaotic Evil, Lawful Evil, Neutral Evil, Neutral, or Chaotic Neutral",
+  "description": "Athfanal are indigenous to Ishma, living here long before the people that formed the Confederacy arrived, and it is believed they lived here during the First Age. A brutal race of tribal elves, they are by and large savage and only care for themselves and their Hetyans. They are primitive and barbaric, subsisting on the mana that flows about the Land of the Seven Winds. Whether in the sands and steppes held by the Ishmaics, the forests and hills about the Afthash Ban Mir, or the great caverns beneath both, they are able to subsist without food and water on the mana they tap from the world around them.",
+  "classes": [
+    "Wizard",
+    "Pathfinder",
+    "Assassin",
+    "Warrior",
+    "Archer"
+  ],
+  "makeup": "While in the Land of the Seven Winds, Athfanal do not have to wear all-covering face-paint and hair colour. They are required to have visible markings in the colour of their chosen element on at least half their visible skin (though these are not all-covering). Athfanal are expected to look the part, their costume being of light coverage and primitive in look with feathers and other 'totemic' accessories in great abundance. Should they adventure away from the Land of the Seven Winds, they will be affected by the make-up restrictions of the colour they are allied to as if they were an Elf of that element.",
+  "levels": {
+    "1": {
+      "description": "Choose an element from the seven primary elements (not Drowe, Wood, or Winter). Gain innate magical abilities as per an Elf of that element (written on character card). If element requires goodly alignment, must be pure neutral and goodly-requiring spells (such as Sabre of Light and Truth) are not available."
+    },
+    "6": {
+      "description": "Gain Skinning ability"
+    }
+  },
+  "life": "Athfanal have life as a Winter Elf of their class. Vaidlemir (Witch Doctors) gain life as a Wizard.",
+  "notes": "**Flesh and Blood:** Count in all ways as elves and use the same rules and restrictions on flesh and blood as their Labyrinthian counterparts.\n\n**Spirit World:** Athfanal do not have a spirit in the same way as their Labyrinthian counterparts, the Elves, do not.\n\n**Elements:** Each Athfanal is dedicated to an element and gains abilities as an Elf of that element. May only choose one of the seven primary elements.\n\n**Wizard Classes:** May be wizards only of their own racial colour or grey, but may second colour to any colour appropriate to their alignment.\n\n**Guilds:** May join professional guilds with guild master's permission. May only belong to Athfanal social or political guilds.\n\n**Legal Status:** Ostracised by the Ishmaic Confederacy. While within these lands, they are not protected by law and may freely be killed. However, killing them anywhere else is still an outlawing offence.\n\n**Culture:** Barbaric and can acquire abilities available to tribal creatures. Abilities not available to tribal creatures are not available to them.\n\n**Armour Restrictions:** May wear no armour other than skins/furs.\n\n**Hetyan (Tribe):** Athfanal are tribal and must form a Hetyan as barbarian players form a tribe. Each Hetyan may gain Guild Benefits and may have a Vaidlemir (Witch Doctor) who functions as a tribal Witch Doctor but can choose any of the seven prime colours of magic (must be their own racial colour).\n\n**Vaidlemir Ability:** Vaidlemir can absorb mana from a fallen enemy/sacrifice, gaining back 1 mana per level of the victim's base magical class (e.g., 8 from an 8th level wizard, 6 from an 8th level warrior who multi-classed 6th level wizard). Takes thirty seconds of role-played 'feeding' within a minute of the person being killed. Usable once every three hours but has no gain from a victim/sacrifice with no magic-using ability. (Definition: A mana user is a class or race with innate magical power.)\n\n**Post 8th Development:** Buy as an Elf of their colour. May also buy the Yashtar Domination glyph (as listed under Crol). May also buy relevant tribal abilities."
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Spiritless Table 1",
+  "prerequisite": "0pts",
+  "entries": [
+    {
+      "available": "Drowe Elf",
+      "desc": "Double number of Drowe abilities (not returner)",
+      "cost": "80"
+    },
+    {
+      "available": "Drowe, Dark Elf",
+      "desc": "See through all forms of Supernatural Darkness at all times",
+      "cost": "80"
+    },
+    {
+      "available": "Elf",
+      "desc": "Skill level in Make Lembas increased by +1 (total)",
+      "cost": "25"
+    },
+    {
+      "available": "Elf",
+      "desc": "Skill level in Make Lembas increased by +2 (total) from +1",
+      "cost": "+30"
+    },
+    {
+      "available": "Elf/Faerie except Drowe",
+      "desc": "Double number of times Elf may use handbook Elven abilities. Also doubles racial bonuses, e.g. Light Elves gain an additional point of DAC",
+      "cost": "60"
+    },
+    {
+      "available": "Elf/Faerie",
+      "desc": "Magical Form - Is now fully immune to flesh and blood effects (this includes potions, pain etc.) except Lembas",
+      "cost": "100"
+    },
+    {
+      "available": "Elf/Faerie",
+      "desc": "Mortal Body – Is now fully affected by flesh and blood effects, including druidic healing. This means the Elf now needs to breathe.",
+      "cost": "40"
+    }
+  ]
+}

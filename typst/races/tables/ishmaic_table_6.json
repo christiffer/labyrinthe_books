@@ -1,0 +1,11 @@
+{
+  "title": "Ishmaic Table 6",
+  "prerequisite": "600pts",
+  "entries": [
+    {
+      "available": "All Ishmaics",
+      "desc": "The Fourth Wind (From the Fifth wind) – Now gains + 4 MAC (Total)",
+      "cost": "+100"
+    }
+  ]
+}

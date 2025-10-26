@@ -1,0 +1,26 @@
+{
+  "title": "Spiritless Table 5",
+  "prerequisite": "450pts",
+  "entries": [
+    {
+      "available": "Faerie",
+      "desc": "1st level Innate in both initial colours x 1/level",
+      "cost": "80"
+    },
+    {
+      "available": "Faerie",
+      "desc": "Cantrip in both initial colours x 1/level",
+      "cost": "80"
+    },
+    {
+      "available": "Faerie",
+      "desc": "Chaos - Innates (but not colours) are chosen at the beginning of each adventure.",
+      "cost": "80"
+    },
+    {
+      "available": "Faerie",
+      "desc": "4th level Innate in both initial colours x 1/4 levels",
+      "cost": "160"
+    }
+  ]
+}

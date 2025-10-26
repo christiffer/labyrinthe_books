@@ -1,0 +1,16 @@
+{
+  "title": "Ishmaic Table 3",
+  "prerequisite": "250pts",
+  "entries": [
+    {
+      "available": "Buladajn Clan members",
+      "desc": "Touched by Venom - Having repeatedly come into contact with Venom from a very early age, no poison can inflict more than 3 TBLP damage upon this character, whatever its previous function was. Poison special effects (e.g. Poison Paralysis) instead cause 3 TBLP damage.",
+      "cost": "60"
+    },
+    {
+      "available": "Ishmaic Warrior",
+      "desc": "Swift Glaive – May use a glaive for distancing even if it is less than 30inches in length.",
+      "cost": "50"
+    }
+  ]
+}

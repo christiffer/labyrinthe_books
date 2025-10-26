@@ -1,0 +1,146 @@
+{
+  "title": "Spiritless Table 3",
+  "prerequisite": "250pts",
+  "entries": [
+    {
+      "available": "Elf/Faerie",
+      "desc": "½ (previous) effect Dispel Magic on Elf's body",
+      "cost": "55*"
+    },
+    {
+      "available": "Faerie",
+      "desc": "Discern own remaining magical innates",
+      "cost": "40"
+    },
+    {
+      "available": "Fire Elf",
+      "desc": "Immunity to double-damage effect from Snowball",
+      "cost": "50"
+    },
+    {
+      "available": "Fire Elf",
+      "desc": "Complete Immunity to all forms of Fire (From Triple Elven Innates)",
+      "cost": "60"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "9th Level resistance to magic only",
+      "cost": "65"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Resistance to TOD and Suspend Life",
+      "cost": "30"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Resistance to Cause miracles",
+      "cost": "30"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Resistance to Spirit-Bolt",
+      "cost": "20"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "½ Effect Halt and Stasis",
+      "cost": "20*"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Informational Miracles",
+      "cost": "80"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Protection from Spirits",
+      "cost": "40"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Strongholds from Protections",
+      "cost": "+20"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Level Drain",
+      "cost": "80"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Voice of Power",
+      "cost": "60"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Voice of Retribution from above",
+      "cost": "+40"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Rune of Power",
+      "cost": "60"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Degeneration miracle",
+      "cost": "75"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Incarna Mortis miracle",
+      "cost": "100"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Resistance to Destruction miracle",
+      "cost": "75"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Bless / Curse",
+      "cost": "60"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Diminish Spirit miracle",
+      "cost": "75"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Freeze",
+      "cost": "60"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Paralysis",
+      "cost": "90"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Petrification",
+      "cost": "60"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Beguile, Befriend, Spiritual Mastery",
+      "cost": "75"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Resistance (1/2 effect) Soul Lance",
+      "cost": "40*"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Foul Touch",
+      "cost": "40"
+    },
+    {
+      "available": "ALL Spiritless",
+      "desc": "Immunity to Disease",
+      "cost": "60"
+    }
+  ]
+}

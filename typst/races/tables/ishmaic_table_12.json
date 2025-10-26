@@ -1,0 +1,11 @@
+{
+  "title": "Ishmaic Table 12",
+  "prerequisite": "7500pts",
+  "entries": [
+    {
+      "available": "All Ishmaics",
+      "desc": "The First Wind (From the Second Wind) – May now choose whether to be affected by a non-level based and non-damaging magical effect. If the effect has a damaging and non-damaging component this can be applied to the non-damaging aspect. If the effect has additional power bases then this may only be applied IF the owner is immune to the other power bases. Mana users may not benefit from this.",
+      "cost": "+130"
+    }
+  ]
+}

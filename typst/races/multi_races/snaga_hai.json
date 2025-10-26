@@ -1,0 +1,25 @@
+{
+  "title": "Snaga Hai",
+  "description": "These are those Orcs who have hearkened back to their dark roots, following in the footsteps of their ancestors who lived deep in dark tunnels, emerging only at night to steal livestock, slaying from behind without ever being seen.\n\nThis race is available only to Half-Orc scouts and assassins.",
+  "levels": {
+    "1": {
+      "description": "Now always counts as if benefiting from the black Ally Darkness spell - Darkness(r) spells targeted on the Half-Orc move with them. May now see through all forms of supernatural darkness.\n\nMust now incorporate black shadows/woad into make-up worn."
+    },
+    "2": {
+      "description": "Now gains +2 DAC (total) in darkness."
+    },
+    "3": {
+      "description": "Unassisted Climb - all Assisted Climbs used now need only two points of contact, last as long as the character keeps climbing, and may be at full speed (no running or fighting however)."
+    },
+    "4": {
+      "description": "+1 stacking Backstab skill, stacking only with published Backstab."
+    },
+    "5": {
+      "description": "Now gains +3 DAC (total) in darkness.\n\nBladelick x1/day - after licking the blade of a physical edged weapon, the next blow struck with that weapon within the next 5 minutes will inflict a physical Disease, otherwise as the Cause Disease miracle (50, 3)."
+    },
+    "6": {
+      "description": "Now has Sense Motion skill except in direct daylight or magical light.\n\nMust possess Perception and Supernatural Perception to use this ability."
+    }
+  },
+  "post_6th": "Post 6th: Snaga Hai can purchase Backstabs as a 1st Class Assassin. If already a 1st Class Assassin they can buy them 1 table earlier."
+}

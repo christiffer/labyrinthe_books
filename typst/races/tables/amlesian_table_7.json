@@ -1,0 +1,31 @@
+{
+  "title": "Amlesian Table 7",
+  "prerequisite": "650pts",
+  "entries": [
+    {
+      "available": "ALL",
+      "desc": "Speak to Ancestral Spirit. As Major Precognition (e.g. it is a neuronic talent and does cost life) usable 1/day",
+      "cost": "100"
+    },
+    {
+      "available": "ALL",
+      "desc": "Duty and Honour – If defending a fallen (unconscious, incapacitated or dead) individual of a higher social caste gains +6/2 life and a War Cry, lasts 5 minutes or until the individual recovers. May be used once per day per person.",
+      "cost": "100"
+    },
+    {
+      "available": "ALL",
+      "desc": "Take Killing Blow – Allows the user to take the effects of a weapon blows that would kill a member of their own clan. Damage is suffered as per the person being saved. Must be used at the time of death. Cannot stop the Rite of Seppuku.",
+      "cost": "100*"
+    },
+    {
+      "available": "ALL",
+      "desc": "Take Killing Blow (above only) may now be used for effects as well as blows.",
+      "cost": "50"
+    },
+    {
+      "available": "ALL",
+      "desc": "Twins Protection – If a user would die from use of Take Killing Blow (above only) then instead falls unconscious for 5 minutes.",
+      "cost": "50"
+    }
+  ]
+}

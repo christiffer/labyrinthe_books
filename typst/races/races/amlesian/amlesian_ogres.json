@@ -1,0 +1,30 @@
+{
+  "title": "Amlesian Ogres",
+  "base_race": "Ogres (as per Empire)",
+  "description": "Within Amles there are three types of Ogres, each with specific requirements and restrictions that differentiate them from their Imperial counterparts.",
+  "variants": {
+    "ogre_magi": {
+      "name": "Ogre Magi",
+      "description": "These function as normal Ogres from the Empire but with mandatory post-8th requirements.",
+      "requirements": "MUST purchase level one of the Ogre Magi multi-race as the first ability bought post 8th",
+      "restrictions": "May not belong to a tribe"
+    },
+    "fortunes": {
+      "name": "Fortune Ogres",
+      "description": "Ogres that have achieved Fortune status within Amlesian society.",
+      "requirements": "Must purchase the Fortune Status",
+      "restrictions": "Subject to Fortune status requirements and benefits"
+    },
+    "oni": {
+      "name": "Oni",
+      "description": "A distinct variant of Amlesian Ogres with unique characteristics.",
+      "requirements": "Standard Oni requirements apply",
+      "restrictions": "Subject to Oni-specific limitations"
+    }
+  },
+  "class_changes": {
+    "witch_doctor": "Witch Doctors become Wizards",
+    "shaman": "Shaman become Pure Priests"
+  },
+  "notes": "All three variants exist within Amles, each representing different paths and social standings within Amlesian culture. The class conversions reflect the different magical traditions of the region."
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Tribal Table 11",
+  "prerequisite": "5250pts",
+  "entries": [
+    {
+      "available": "Tribal (not Druid, Witch Doctor or Shaman)",
+      "desc": "Tribal (Anti) Hero, no longer counts as a member of any tribe for any tribal benefits, but will grant power points to all Druids, Witch Doctors and Shaman of his race, also gains neutrality to tribal creatures of his race. May not be permanently blessed by any Shaman.",
+      "cost": "200"
+    },
+    {
+      "available": "Ogre",
+      "desc": "Immunity to All listed Stopping Effects (such as Freeze, Paralysis etc.) when fighting an edible target. Must eat target after end of combat for at least 5 mins",
+      "cost": "200"
+    }
+  ]
+}

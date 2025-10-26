@@ -1,0 +1,25 @@
+{
+  "title": "Shadow Daimon",
+  "description": "While the Lords of the Hells are well known for their use of the destructive power of fire, many prefer to use more subtle powers to bring woe to their enemies. The users of shadow and stealth are less flamboyant than Fire Daimons, but their might is as great nonetheless - and the pacts they swear to gain their power are just as damaging to their souls. This race is available to any evil non-elven, non-tribal character. Half-Elves and Half-Draves may purchase this race at normal cost.",
+  "levels": {
+    "1": {
+      "description": "Must wear dark/black makeup at all times covering at least ½ of exposed skin. May Extinguish lights within 10' at will, with full verbal as per the cantrip. Now has a permanent mantic Ally Darkness (see Wizard's Grimoire) except it does not grant the ability to see through darkness.\n\nCounts as Daemonkind in all ways."
+    },
+    "2": {
+      "description": "May Shadowmeld x1/level when not within 5' of a light-source or in direct daylight or supernatural light, as per Chameleon(s). Once used is broken by the presence of supernatural light, but not natural light-sources (25,)."
+    },
+    "3": {
+      "description": "Must purchase the ability \"See Through Supernatural Darkness at all times\" before buying this level.\n\nMantic Darkness(s) x1/2 levels (40, 6)."
+    },
+    "4": {
+      "description": "Mantic Shadowblade (see Wizard's Grimoire) x1/3 levels - blade inflicts magical and evil spiritual damage when used by the Daimon or any person able to use Evil spirit weapons, otherwise inflicting magic mantic damage only (75, 4)."
+    },
+    "5": {
+      "description": "Cloak of Darkness x1/3 levels. As Invisibility, with the additional restriction that it cannot be used under the conditions listed for Shadowmeld above - immediately goes down if within 5' of any light-source (80, 2)."
+    },
+    "6": {
+      "description": "Shadowshift x1/day as Wizard's Grimoire spell (60, 3)."
+    }
+  },
+  "post_6th": "Post-6th: may buy:\n\nMagical Shadows: Whilst using Cloak of Darkness or Shadowmeld, becomes Immune to Mana and Elemental Sight if has Immunity to Informational Spells. Cost: 80 pts.\n\nSpiritual Shadows: Whilst using Cloak of Darkness or Shadowmeld becomes Immune to Spirit Sight if has Immunity to Informational Miracles. Cost: 90 pts."
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Samila",
+  "alignment": "Any",
+  "description": "The power of the Seven Winds is not the only force at work within the Great Sink. Much as it does elsewhere, the Primal Spirit feels a need to assist its children. Samila are more closely related to the City Spirits of the Empire than its human population, born of the desire for Primus to express itself, the Samila are the spirits of the wide and empty places of the desert and the labyrinthine caverns beneath.\n\nThus events within their territory draw the attention of the governing Samila, producing the folk tales of robed strangers leading weary and parched strangers to hidden oasis, or in the case of the more malign Samila, offering promises of aid only to deposit the foolish wayfarer in the most inhospitable dustbowl which can be found.\n\nEach Samila, when forming its sentience, lays claim to vast areas of land drawing on and complementing the intuitive wishes of the few creatures that live within those places. It is this territorialism, developed in the pre-sentient stage (called by the Samila their \"Pulaim\"), which breeds the lack of co-operation between them in later years.\n\nPulaic Samila (Pulaim) are less distinct in their appearance than their elder kin, often completely insubstantial and wielding wild Earthpower evocations without control or conscious intent, simply meeting its immediate needs. A Pulaim is a child without conscience, lacking more than a few words, but frightening in its command of the natural world.\n\nPlayer Character Samila have achieved their adulthood (Iquish), and would be extremely wary of entering the territory of a Pulaim, knowing that the Pulaim will view this as a challenge, and, with its connection to the belief of the primal land it controls, it could best any lone traveller less potent than a legendary Samila.\n\nThe process of developing intelligence severs the power to use most of these abilities, making a newly created adult Samila the weakest it has ever been in the mystical powers it possesses, but now armed with a cunning and intelligence it never had before. Never armed, and without the strength to wear armour, the Samila are garbed in long flowing robes, ragged and torn by the sands borne upon the desert winds, they constantly travel seeking out lost travellers and wayward children, either to lead back to safety, or torment and drive mad in the deep wastes. Their lives are lonely ones, they have no need to meet others of their kind, their lives being created spontaneously in the caverns around the Great Sink by the raw Earthpower therein contained, and often two Samila will simply take a dislike to each other for no reason other than they are both Samila.",
+  "classes": [
+    "Druid"
+  ],
+  "makeup": "Samila always wear robes, but apart from the rather earthen faces have no other make up requirement. Their precise costume details should vary depending on the nature of the location they were created in, which should be built into the character background.\n\nA large Samila may well have been created near a mountain and the props carried and colour of the costume may reflect that, whilst a slender and short Samila may well be from the deep desert and wear lighter coloured robes and have deep crow's feet around the eyes.",
+  "levels": {
+    "1": {
+      "description": "Passwall 1/day",
+      "tblp": 22,
+      "loc": 7
+    },
+    "2": {
+      "description": "",
+      "tblp": 23,
+      "loc": 7
+    },
+    "3": {
+      "description": "Earth Shift 1/4 levels",
+      "tblp": 24,
+      "loc": 7
+    },
+    "4": {
+      "description": "Passwall 2/day (from once)",
+      "tblp": 25,
+      "loc": 8
+    },
+    "5": {
+      "description": "Meld With Stone 1/day",
+      "tblp": 26,
+      "loc": 8
+    },
+    "6": {
+      "description": "",
+      "tblp": 27,
+      "loc": 8
+    },
+    "7": {
+      "description": "",
+      "tblp": 28,
+      "loc": 9
+    },
+    "8": {
+      "description": "",
+      "tblp": 29,
+      "loc": 9
+    }
+  },
+  "life": "Samila may be Druids only, with the life points listed in the levels table (despite any references to High Druids).",
+  "notes": "## Innate Earthpower Talents\n\nSamila gain the following abilities and life points as they reach each level, some of these abilities mimic magical spell innates but are not, they are, in fact, Earthpower abilities. They have no verbal but require an OOC declaration.\n\n## 'Of Strange Form'\n\nThe Samila has a strange form, physically frail, but strong with power.\n\n- They have no spirit.\n- They suffer only half effect from magic as per a Dwarf.\n- They have no mind as such to be targeted or caught by neuronic abilities.\n- They are however fully flesh and blood and effected fully by physical and Earthpower effects.\n\n## ...But Frail Form\n\nThey may not acquire grades of Strength, nor may they wear armour.\n\n## Guilds\n\nSamila may freely join a professional guild, but may not standardly join any social or political guilds.\n\n## Post Eighth Level Development\n\nA Samila can acquire abilities as a normal 1st Class High Druid.\n\nA Samila always uses their base life points as detailed above for the purposes of life-capping even if they multi-class or raise their base life points in any fashion.\n\nThey may never acquire the ability to use weapons of any type.\n\nThey may not leave the Druid bracket."
+}

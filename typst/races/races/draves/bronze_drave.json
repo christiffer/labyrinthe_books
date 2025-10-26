@@ -1,0 +1,27 @@
+{
+  "title": "Bronze Drave",
+  "alignment": "Any Evil or CN",
+  "description": "Draves are the living followers of the Drakes, similar in many regards to the Elves but with innate magical powers that reflect the Drake who is their master or mistress. The rules for playing Draves are identical to those for playing Elves except where indicated.",
+  "classes": "A Drave may be a Warrior, Archer, Pathfinder or Wizard. Wizards are limited to being of their own colour only, though they may acquire second colours freely.",
+  "makeup": "A Drave must always wear pointed ears and complete facial makeup appropriate to their colour (bronze). In addition a Bronze Drave must have black hair. All exposed skin, including hands, must be made up in their colour.",
+  "equipment": "All equipment used by Draves must be specially constructed and enchanted. This special construction does not mean it is master crafted, and confers no benefits to the equipment except that it is suitable for use by Draves. It costs double the normal amount to purchase Drave equipment from the desk, make costs for players are not affected by this. In addition Drave equipment must also be enchanted.",
+  "magical_nature": "Due to their magical nature they are unaffected by certain Flesh and Blood effects. They do not need to breathe and certain Earthpower Evocations (notably healing) do not affect them. They are also, upon reaching 6th level, able to manufacture Lembas. They may make as many Lembas as they have levels. Each permanent Lembas costs 150 grulls to make while temporary Lembas (which will become stale and unusable after 6 days) are made at 100 grulls per biscuit. Each Drave creates their own type of Lembas and can use any of this type.",
+  "deaths_and_dispels": "A Drave is held together by a spell of a mana level equal to half its current maximum total body life points. A Dispel n spell when cast at a Drave reduces its total body life points by 2 times n (So a dispel 5 inflicts 10TBLP), to which MAC does not apply. When a Drave has a location severed the smaller section immediately turns into its original element. If a Drave dies it turns into a lump of its original element. This lump is totally inert.",
+  "levels": {
+    "2": {
+      "ability": "Tell Strength",
+      "uses": "1/level"
+    },
+    "4": {
+      "ability": "Limb Thrall",
+      "uses": "1/4 levels",
+      "notes": "(effects at Drave's level)"
+    },
+    "6": {
+      "ability": "Shudder",
+      "uses": "1/2 levels"
+    }
+  },
+  "life": "As Elf of same class",
+  "notes": "Bronze Draves follow the Drake of Bronze. They share the same advantages and restrictions as Children of Magic. Post-8th development follows the same rules as Elves."
+}

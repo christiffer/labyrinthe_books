@@ -37,7 +37,7 @@
       #linebreak()
       #text(12pt)[#date]
       #linebreak()
-      #text(12pt)[© The Labyrinthe Club Ltd]
+      #text(12pt)[© The Labyrinthe Club Ltd.]
     ]))
 
   // Define how headings should be displayed.
@@ -54,7 +54,15 @@
     #block(smallcaps(it.body))
   ]
 
+  // Define a specific style for level 6 headings.
+  show heading.where(level: 6): it => block(width: 100%)[
+    #set align(left)
+    #set text(12pt, weight: "medium", style: "italic")
+    #block(smallcaps(it.body))
+  ]
+
   // Display the document's body.
   pagebreak()
+
   body
 }

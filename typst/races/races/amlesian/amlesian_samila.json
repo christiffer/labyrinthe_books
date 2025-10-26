@@ -1,0 +1,16 @@
+{
+  "title": "Amlesian Samila",
+  "base_race": "Samila (as per Ishmaic equivalent)",
+  "alternative_names": "Known by various names",
+  "description": "These strange creatures exist within Amles. They function as per their Ishmaic equivalent, with specific ability purchase restrictions.",
+  "mechanics": "Function as per their Ishmaic equivalent",
+  "ability_purchases": {
+    "samila_abilities": "May buy Samila related abilities as normal",
+    "ishmaic_abilities": "May NOT buy Ishmaic specific abilities"
+  },
+  "guild_membership": {
+    "allowed": false,
+    "restriction": "May not join any guilds at all"
+  },
+  "notes": "Amlesian Samila are isolated from both guild structures and Ishmaic-specific powers, representing a distinct regional variant of these strange creatures."
+}

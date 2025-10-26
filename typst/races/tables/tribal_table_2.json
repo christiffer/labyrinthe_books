@@ -1,0 +1,42 @@
+{
+  "title": "Tribal Table 2",
+  "prerequisite": "200pts",
+  "entries": [
+    {
+      "available": "Orc",
+      "desc": "Human Heritage - lose all Orc tribal abilities, gain human life appropriate to class",
+      "cost": "75"
+    },
+    {
+      "index": "1",
+      "available": "Troll",
+      "desc": "Double Regeneration rate",
+      "cost": "100"
+    },
+    {
+      "available": "Goblin",
+      "desc": "Vicious Strike 1/day - using the Backstab skill the Goblin may physically Halt 8 levels/24 hits as the target reels in pain (as per the miracle).",
+      "cost": "40*"
+    },
+    {
+      "available": "Goblin",
+      "desc": "No maximum armour class when solely running away screaming (not verbals!)",
+      "cost": "50"
+    },
+    {
+      "available": "Goblin",
+      "desc": "Immunity to Backstab",
+      "cost": "50"
+    },
+    {
+      "available": "Goblin",
+      "desc": "+2 Backstab",
+      "cost": "100"
+    },
+    {
+      "available": "Shaman, Witch Doctor",
+      "desc": "Casting Out - if a member of the tribe commits a serious crime against the tribe then they may be cast out. The result is normally a -2 curse and loss of All points abilities until forgiven but the precise penalty is actioned by deity (Desk). If misused then the Shaman/Witch Doctor is cast out instead",
+      "cost": "150"
+    }
+  ]
+}

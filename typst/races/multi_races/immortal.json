@@ -1,0 +1,25 @@
+{
+  "title": "Immortal",
+  "description": "Some individuals are just powerful and filled with mystical energies. The Mortal World is beneath them and they are touched by the mystical.",
+  "levels": {
+    "1": {
+      "description": "Suffers 1/6th less damage from physical attacks per level of this race (e.g. at 6th level is Immune to Physical Damage).\n\nImmunity to Flesh and Blood Effects (Including Potions, Poisons, and Pain)."
+    },
+    "2": {
+      "description": "Immortal Defence 1/2 Levels - Gains ¼ off all damage with a physical component. (75, 3)"
+    },
+    "3": {
+      "description": "Immunity to Ageing. Now only receives half effect from beneficial physical effects."
+    },
+    "4": {
+      "description": "Empowered Defence 1/3 levels – Upgrades an Immortal Defence so that it grants 1/3 off damage. (25, 2)"
+    },
+    "5": {
+      "description": "Form of the Immortal 1/day – Grants complete Immunity to Physical Effects. Lasts 5 minutes."
+    },
+    "6": {
+      "description": "Immortal Armour 1/day – Upgrades an Empowered Defence so that it grants a \"Rockskin\" style reduction vs. all damage with a physical component. (25,1)"
+    }
+  },
+  "post_6th": "Post-6th: True Immortal – Gains complete Immunity to Physical at all times. 100 points."
+}

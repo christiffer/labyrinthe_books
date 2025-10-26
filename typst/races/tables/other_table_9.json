@@ -1,0 +1,71 @@
+{
+  "title": "Other Table 9",
+  "prerequisite": "1500pts",
+  "entries": [
+    {
+      "available": "Alfar",
+      "desc": "Affinity with Nature - If 10 seconds preparation to receive the earthpower is spent in natural surroundings of any sort, the next Druidic Heal cures 24/24 on self, from any source. This is non-stacking with any other increase in base effect",
+      "cost": "40"
+    },
+    {
+      "available": "Undead",
+      "desc": "Resistance (1/2 effect) Light of Purity",
+      "cost": "30*"
+    },
+    {
+      "available": "Undead",
+      "desc": "Immunity to Cage of Light",
+      "cost": "50"
+    },
+    {
+      "available": "All Primal humans",
+      "desc": "Pure Humanity 2 – See Table 1 ability for details.",
+      "cost": "+75"
+    },
+    {
+      "available": "All Primal Non-humans",
+      "desc": "Scion of Primus 2 – See Table 1 ability for more details",
+      "cost": "+75"
+    },
+    {
+      "available": "Angel of War, Angel of Mercy, or Servant of the Spirits.",
+      "desc": "Spiritual Evolution: May multi-class to the race \"Spiritual Vessel\". Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Shadow or Fire Demon",
+      "desc": "Immortality: May multi-class to the race Immortal. Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Angel of War",
+      "desc": "Immortality: May multi-class to the race Immortal. Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Aligned Elf",
+      "desc": "Draconic Binding: May Multi-class to the race Vessel of the Dragons. Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Full Elf",
+      "desc": "Draconic Binding: May Multi-class to the race Vessel of the Dragons. Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Undead Wight or Undead Wraith",
+      "desc": "Spiritual Evolution: May multi-class to the race \"Spiritual Vessel\". Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Child of the Pines",
+      "desc": "Fey Like Nature: May multi-class to the race \"Elder Fey\". Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    },
+    {
+      "available": "Frost Giant, Greater Ogre, Uruk-Hai or Rock Troll",
+      "desc": "Titanic: May multi-class to the race \"Titan\". Loses the ability to take a race to 8th level.",
+      "cost": "50"
+    }
+  ]
+}

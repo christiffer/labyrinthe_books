@@ -1,0 +1,46 @@
+{
+  "title": "Spiritless Table 4",
+  "prerequisite": "275pts",
+  "entries": [
+    {
+      "available": "Drowe Elf",
+      "desc": "Triple Drowe Innates (from double)",
+      "cost": "+95"
+    },
+    {
+      "available": "Elf",
+      "desc": "Chameleon (self) in own element 3/day",
+      "cost": "100"
+    },
+    {
+      "available": "Elf/Faerie bar Drowe",
+      "desc": "Triple Elven Innates (from double)",
+      "cost": "+70"
+    },
+    {
+      "available": "Faerie",
+      "desc": "Additional 3rd Level Innate - usable once per 2 levels. Bought in one colour only",
+      "cost": "60"
+    },
+    {
+      "available": "Faerie",
+      "desc": "Additional 4th Level Innate - usable once per 2 levels. Bought in one colour only.",
+      "cost": "80"
+    },
+    {
+      "available": "Faerie",
+      "desc": "Tri-Colour Faerie - one extra non-opposite colour with innates as supplement (2nd level spell x1/2 levels, 3rd level spell x1/2 levels). May not be multiplied above base number.",
+      "cost": "120"
+    },
+    {
+      "available": "Silver & Bronze Draves",
+      "desc": "Judgement of Strength - From Double and Triple innates gains the ability to cast the Tell Strength cantrip at will with no casting cost. If the character has mana points then may buy this at half cost (i.e. 20pts)",
+      "cost": "40"
+    },
+    {
+      "available": "Ebony Elf",
+      "desc": "From Triple Elven Innates. Gains Immunity to Informational Spells.",
+      "cost": "30"
+    }
+  ]
+}

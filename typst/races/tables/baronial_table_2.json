@@ -1,0 +1,11 @@
+{
+  "title": "Baronial Table 2",
+  "prerequisite": "200pts",
+  "entries": [
+    {
+      "available": "Ggrutuck",
+      "desc": "Leathery Skin - A Ggrutuck's tough, leathery skin is almost as good as armour. Once this ability is bought the character's skin is counted as innate PAC 2 which however does not stack with any armour worn.",
+      "cost": "40"
+    }
+  ]
+}

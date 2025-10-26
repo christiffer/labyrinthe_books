@@ -1,0 +1,397 @@
+{
+  "title": "Imperial Noble",
+  "type": "status",
+  "description": "Represents an individual's social standing within Imperial society. Available to characters from the Labyrinthian Empire. On reaching a new table post 8th, the relevant status rank must be the first thing purchased.",
+  "subtypes": {
+    "noble_of_the_blood": {
+      "title": "Noble of the Blood",
+      "description": "Only Humans may be Nobles of the Blood. An individual is free to start a single Noble of the Blood. If this character perm dies or otherwise ceases to be a Noble they may not start another.",
+      "restrictions": "Only Humans may be Nobles of the Blood"
+    },
+    "noble_by_deed": {
+      "title": "Noble by Deed",
+      "description": "It is possible for an individual to acquire the rank of Noble by Deed after starting play. This can be done via CC contract, or it is possible to receive it as a reward when the Senate's New Year's Honours are listed, or from other powerful Noble characters.",
+      "restrictions": "Can be acquired after starting play through in-game actions"
+    },
+    "noble_repudiare": {
+      "title": "Noble Repudiare",
+      "description": "A Noble from a disgraced or dishonored family who seeks to restore their family's reputation.",
+      "restrictions": "Players are free to start Noble Repudiare as often as they like"
+    },
+    "noble_antiquitus": {
+      "title": "Noble Antiquitus",
+      "description": "Ancient nobility from barbarian or half-orc lineages, following the old ways.",
+      "restrictions": "Only Barbarians and Half Orcs may be Noble Antiquitus"
+    },
+    "noble_exhumanitas": {
+      "title": "Noble Exhumanitas",
+      "description": "Non-human nobles who have been granted noble status by the Empire for exceptional service.",
+      "restrictions": "Humans and Tribals cannot be Noble Exhumanitus"
+    }
+  },
+  "general_ranks": {
+    "1": {
+      "name": "Rank 1",
+      "effects": [
+        "Character begins each adventure with a single set of armour as per the phys rep worn (adventure temporary)",
+        "Must wear excellent costume displaying heraldry in full, including shields bearing family emblem and full tabards or formal dress",
+        "May elect to purchase 'Younger Sibling' ability (prevents further rank purchases until older sibling dies or disappears)",
+        "Right to peace knot weapons rather than surrender them in noble homes or imperial agencies (except Inner City of Halgar)",
+        "Knowledge of the Ruling Classes: Gains Discern Noble Rank at will (30 seconds use, reveals STATUS rank of nobles)",
+        "Noble Antiquitus must be recognizable with heraldry as detailed as other nobles"
+      ],
+      "notes": "A player who does not wear the required costume loses all benefits of ranks acquired, but retains all disadvantages. Costume requirement can be bypassed through 'Younger Sibling' ability."
+    },
+    "2": {
+      "name": "Rank 2",
+      "effects": []
+    },
+    "3": {
+      "name": "Rank 3",
+      "effects": []
+    },
+    "4": {
+      "name": "Rank 4",
+      "effects": []
+    },
+    "5": {
+      "name": "Rank 5",
+      "effects": [
+        "Righteous Indignation: +1 level of resistance to all Domination effects",
+        "If charged with a crime, can request Trial by Peers rather than normal Covenant officials",
+        "If Trial by Peers is requested, must accept outcome or forfeit all titles, be banished from Empire and Ostracised (lose all Noble rank benefits)",
+        "Speaking with Authority: +1 level of effect with all Domination effects (only stacks with published increases)"
+      ]
+    },
+    "6": {
+      "name": "Rank 6",
+      "effects": []
+    },
+    "7": {
+      "name": "Rank 7",
+      "effects": []
+    },
+    "8": {
+      "name": "Rank 8",
+      "effects": []
+    },
+    "9": {
+      "name": "Rank 9",
+      "effects": []
+    },
+    "10": {
+      "name": "Rank 10",
+      "effects": []
+    },
+    "11": {
+      "name": "Rank 11",
+      "effects": []
+    },
+    "12": {
+      "name": "Rank 12",
+      "effects": []
+    }
+  },
+  "noble_of_the_blood_ranks": {
+    "1": {
+      "name": "Rank 1",
+      "effects": [
+        "May chose to carry appropriate documentation to prove they are a Noble of the Blood"
+      ]
+    },
+    "2": {
+      "name": "Rank 2",
+      "effects": [
+        "Privilege: Permitted to enter the Convention of Nobility, entitled to speak and call forth issues for resolution",
+        "Benefits of Estates: Starts each adventure with an additional adventure temporary herbal 6pt healing potion for each rank achieved in this status",
+        "Now a Noble of the Empire: If carrying with appropriate decorum and upholding all aspects of the Great Freedom, will be considered by peons and lesser personages with considerable respect",
+        "Gains Noble Society 1/day: Grants a 3 word answer on a matter from noble upbringing, noble circles, or full and proper education",
+        "Aptitude to Ritualism: Counts as a power user for performing rituals, only suffers 1/2 level loss from rituals (including restore life or similar)",
+        "Befriend Peon at will after 10 seconds introduction: Affects peons of up to half the character's own level, no side-effects, considered an emotion effect",
+        "Knowledge of the Blood: Gains recognize Noble of the Blood 3' range (Y/N only), cannot be deceived, immunity to physical informational effects does not apply",
+        "Recognize Primus: After 30 seconds concentrating can tell if on the plane of Primus and which direction the Throne is located; if in Halgar, can tell direction to Throne Room; if also Yeoman, can generally find way back to Primus from mittlenacht or similar"
+      ]
+    },
+    "3": {
+      "name": "Rank 3",
+      "effects": [
+        "Gains a second innate Noble Society"
+      ]
+    },
+    "5": {
+      "name": "Rank 5",
+      "effects": [
+        "Knowledge of the Blood: Gains kin and true kin with all other Nobles of the Blood on adventure",
+        "Noble Society now gives full 7 word answers, and extras may be purchased at 40 points each"
+      ]
+    },
+    "6": {
+      "name": "Rank 6",
+      "effects": []
+    },
+    "7": {
+      "name": "Rank 7",
+      "effects": []
+    },
+    "8": {
+      "name": "Rank 8",
+      "effects": []
+    },
+    "9": {
+      "name": "Rank 9",
+      "effects": []
+    },
+    "10": {
+      "name": "Rank 10",
+      "effects": []
+    },
+    "11": {
+      "name": "Rank 11",
+      "effects": []
+    },
+    "12": {
+      "name": "Rank 12",
+      "effects": []
+    }
+  },
+  "noble_by_deed_ranks": {
+    "1": {
+      "name": "Rank 1",
+      "effects": [
+        "May carry appropriate paperwork to prove the character is a Noble by Deed"
+      ]
+    },
+    "2": {
+      "name": "Rank 2",
+      "effects": [
+        "Privilege: Permitted to enter the Convention of Nobility, entitled to speak and call forth issues for resolution",
+        "Benefits of Estates: Starts each adventure with an additional 1 adventure temporary herbal 6pt healing potion for each rank achieved in this status",
+        "Now a Noble of the Empire: If carrying with appropriate decorum and upholding all aspects of the Great Freedom, will be considered by peons and lesser personages with considerable respect",
+        "Gains an innate of Daring Deed (as per the warrior ability) 1/day",
+        "Gains an innate Intimidation (as bully boy) but only functions vs. enemies of the Empire (includes Outlaws)",
+        "Befriend Peon at will after 10 seconds introduction: Affects peons of up to half the character's own level, no side-effects, considered an emotion effect",
+        "Inspiration: If during adventure any others present have 'Noble Families Retainer' ability regarding this Noble's family, those retainers gain a single use of War Cry ability; if no such individuals present, one chosen individual may be inspired (5 minutes) and gains an innate war cry usable that day"
+      ]
+    },
+    "4": {
+      "name": "Rank 4",
+      "effects": [
+        "Gains a second Daring Deeds innate"
+      ]
+    },
+    "5": {
+      "name": "Rank 5",
+      "effects": []
+    },
+    "6": {
+      "name": "Rank 6",
+      "effects": []
+    },
+    "7": {
+      "name": "Rank 7",
+      "effects": []
+    },
+    "8": {
+      "name": "Rank 8",
+      "effects": []
+    },
+    "10": {
+      "name": "Rank 10",
+      "effects": []
+    },
+    "11": {
+      "name": "Rank 11",
+      "effects": []
+    },
+    "12": {
+      "name": "Rank 12",
+      "effects": [
+        "Gains a Second Intimidation innate as rank seven"
+      ]
+    }
+  },
+  "noble_repudiare_ranks": {
+    "2": {
+      "name": "Rank 2",
+      "effects": [
+        "May use a plain black shield or a plain wooden shield in place of one bearing familial heraldry",
+        "May wear a simple black tabard rather than one bearing heraldry",
+        "Cautious Approach: Acts as a physical psi scan 1/day",
+        "Noble's membership of their family (including if part of noble's name) is immune to informational effects unless noble specifically chooses to allow them to function"
+      ]
+    },
+    "6": {
+      "name": "Rank 6",
+      "effects": [
+        "Gains a second use of Cautious Approach",
+        "Unspoken Approval: Use of Noble's family name no longer draws disdainful looks from other Nobles; actions of Noble have redefined popular noble opinion of family's status",
+        "If desired, may now purchase in rising order the ranks of Noble by Deed up to Rank 11 (can miss ranks but cannot return to purchase skipped ranks later)"
+      ],
+      "notes": "Expected to build into character profile why certain ranks were skipped and maintain internal logic (e.g. Noble Repudiare whose family estates were destroyed may elect to skip Benefits of Estates)"
+    },
+    "9": {
+      "name": "Rank 9",
+      "effects": []
+    },
+    "11": {
+      "name": "Rank 11",
+      "effects": []
+    },
+    "12": {
+      "name": "Rank 12",
+      "effects": []
+    }
+  },
+  "noble_antiquitus_ranks": {
+    "6": {
+      "name": "Rank 6",
+      "effects": [
+        "Recognise Primus: After 30 seconds concentrating can tell if on plane of Primus and which direction the Nagrech Crystal (The Throne of Glass) is located",
+        "The Old Ways: Gains a lucky idea answer to something that has relevance to history (Not 'How do I kill this twisted one' but potentially 'How were twisted ones killed in the past?')",
+        "Knowledge of the Blood: Gains recognize Noble of the Blood 3' range (Y/N only), also recognizes Nobles Antiquitus, cannot be deceived, immunity to physical informational effects does not apply"
+      ],
+      "notes": "A specific immunity to this mystical informational effect may be acquired for 100pts on table 11 by a Noble of the Blood or Noble Antiquitus"
+    },
+    "7": {
+      "name": "Rank 7",
+      "effects": [
+        "Gains a second use of The Old Ways, and both will now give a seven word answer"
+      ]
+    },
+    "10": {
+      "name": "Rank 10",
+      "effects": [
+        "Knowledge of the Blood: Gains kin and true kin with all other Noble Antiquitus & Nobles of the Blood on adventure"
+      ]
+    },
+    "11": {
+      "name": "Rank 11",
+      "effects": []
+    },
+    "12": {
+      "name": "Rank 12",
+      "effects": []
+    }
+  },
+  "noble_exhumanitas_ranks": {
+    "1": {
+      "name": "Rank 1",
+      "effects": [
+        "May carry appropriate paperwork to prove the character is a Noble of the Empire"
+      ]
+    },
+    "6": {
+      "name": "Rank 6",
+      "effects": [
+        "The Empire Defended 1/day: Gains a seven word answer regarding a broad course of action and how it impacts on the Empire",
+        "Renown: Gains Ward Pact (as Ancient Folk) vs. members of their original race at 4 levels (except for Ancient Folk when it effects at their normal pact level)",
+        "Recognized as a Noble of the Empire: If carrying with appropriate decorum and upholding all aspects of the Great Freedom, will be considered by peons and lesser personages with considerable respect",
+        "Privilege: Permitted to enter the Convention of Nobility, entitled to speak and call forth issues for resolution"
+      ]
+    },
+    "7": {
+      "name": "Rank 7",
+      "effects": [
+        "Gains a second The Empire Defended",
+        "Befriend Peon at will after 10 seconds introduction: Affects peons of up to half the character's own level, no side-effects, considered an emotion effect"
+      ]
+    },
+    "8": {
+      "name": "Rank 8",
+      "effects": []
+    },
+    "10": {
+      "name": "Rank 10",
+      "effects": []
+    },
+    "11": {
+      "name": "Rank 11",
+      "effects": []
+    },
+    "12": {
+      "name": "Rank 12",
+      "effects": []
+    }
+  },
+  "costs": {
+    "description": "These costs are a running total, not a cost for each level. If an individual is already a Noble and acquires the ability to buy Noble by Deed then they may do so at half cost, however duplicated benefits are not gained.",
+    "antiquitus": {
+      "1": 10,
+      "2": 20,
+      "3": 40,
+      "4": 60,
+      "5": 80,
+      "6": 100,
+      "7": 120,
+      "8": 140,
+      "9": 160,
+      "10": 180,
+      "11": 200,
+      "12": 250
+    },
+    "blood": {
+      "1": 10,
+      "2": 20,
+      "3": 40,
+      "4": 60,
+      "5": 80,
+      "6": 100,
+      "7": 120,
+      "8": 140,
+      "9": 160,
+      "10": 180,
+      "11": 200,
+      "12": 250
+    },
+    "deed": {
+      "1": 10,
+      "2": 20,
+      "3": 40,
+      "4": 60,
+      "5": 80,
+      "6": 100,
+      "7": 120,
+      "8": 140,
+      "9": 160,
+      "10": 180,
+      "11": 200,
+      "12": 250
+    },
+    "exhumanitas": {
+      "1": 10,
+      "2": 20,
+      "3": 40,
+      "4": 60,
+      "5": 80,
+      "6": 100,
+      "7": 120,
+      "8": 140,
+      "9": 160,
+      "10": 180,
+      "11": 200,
+      "12": 250
+    },
+    "repudiare": {
+      "1": 10,
+      "2": 20,
+      "3": 40,
+      "4": 60,
+      "5": 80,
+      "6": 100,
+      "7": 120,
+      "8": 140,
+      "9": 160,
+      "10": 180,
+      "11": 200,
+      "12": 250
+    }
+  },
+  "notes": [
+    "These status represent an individual's social standing within a society. On reaching a new table post 8th the relevant status rank must be the first thing purchased.",
+    "An individual may select as many relevant status as they wish, but must purchase all of them upon obtaining a new table.",
+    "If they have several abilities they are required to buy then they may choose which they purchase first, but all must be purchased before any other abilities are.",
+    "Should a character rise in points in such a fashion as to gain several tables in one adventure, each rank must be bought in order before any other abilities can be acquired.",
+    "These status do not in any way count as multiclasses or races.",
+    "When starting a Noble character you should choose or create a Noble House to be part of, how to do this is detailed in The Realm of Glass."
+  ]
+}

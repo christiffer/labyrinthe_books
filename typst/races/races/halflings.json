@@ -1,0 +1,11 @@
+{
+  "1": {
+    "description": "+1 DAC"
+  },
+  "3": {
+    "description": "+2 DAC (from +1)"
+  },
+  "4": {
+    "description": "May learn a cumulative Weapon Mastery in a throwing or machine propelled weapon"
+  }
+}

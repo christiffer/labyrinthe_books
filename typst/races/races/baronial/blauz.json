@@ -1,0 +1,39 @@
+{
+  "title": "Blauz",
+  "alignment": "Goodly or Evil only (may not be Neutral)",
+  "description": "The Blauz are the slyest of the naturalised Daemonkind in the southern Baronies, even their visage is only just about discernible as not human, with tiny horns upon the forehead being the only clue.\n\nThe Blauz are perhaps the most diplomatic of the Daemonkind within the southern Baronies, and their species carved this role using their natural talents in concealing the truth and manipulating those with whom they are negotiating.\n\nIt would therefore be easy to dismiss the Blauz as completely untrustworthy and impossible to have any form of dealings with, if it were not for the fact that they do often hold information or objects, treaties or rituals which other groups would need and are capable of trading for them.\n\nBlauz are clever, clever enough to know that mixing some truth in with the lies makes them much more dangerous, and much more difficult to dismiss out of hand.\n\nWith the shifting desires of the Blauz they have in recent years evolved and become dramatically opposed. Blauz may be either Goodly or Evil in alignment, they may not be Neutral.",
+  "classes": [
+    "Warrior",
+    "Assassin",
+    "Wizard (any colour except Ivory)",
+    "Pure Priest (Hermit - ex-Spiter servants or Shining Rael)"
+  ],
+  "makeup": "Tiny horns upon the forehead. Otherwise human-like in appearance. Note that the Disguise skill cannot remove the Blauz' characteristic horns from their heads, so elaborate concealments would be necessary to hide their race. Among the Blauz, this skill is most often used simply to disguise themselves as a different Blauz!",
+  "levels": {
+    "3": {
+      "description": "Conceal Lie 1/2 levels"
+    },
+    "6": {
+      "description": "Beguile 1/4 levels"
+    },
+    "8": {
+      "description": "Terror Scream 1/day"
+    }
+  },
+  "innate_abilities": {
+    "conceal_lie": "Enables the Blauz to lie to any ability which detects lies. It lasts for 5 minutes, and is considered to be both magical and spiritual in power - if the target is affected by either of these they are influenced by the ability, even if the Lie Detection power they are using is neuronic, for example.",
+    "beguile": "Influences one target within 20' in a similar manner to the Beguile Spirit miracle. It affects any target with a resistance level of up to the user's own level, and is considered to be from a magical and spiritual source. The Beguile lasts 5 minutes, during which time the target must role-play as if the user is their closest and most trusted friend, despite any evidence to the contrary, and will generally do anything they can to aid the user. Their alignment is not changed, so that they may still find some acts repugnant, for example, and they are unlikely to be willing to commit suicidal acts, but will otherwise act to the best of their ability to do as the user wants.",
+    "terror_scream": "Causes fear (in a similar way to the miracle) in all creatures of the Blauz's level or below for one minute. This effect is 'physical' and does not affect mindless creatures, such as zombies or elementals. It will however affect non-physical creatures capable of hearing the sound, as long as they are not mindless. This scream does not affect other Blauz."
+  },
+  "daemonic_traits": {
+    "flesh_and_blood": "Ggrutuck, Blauz and Duidoin are considered flesh and blood creatures, however even though they are native to Primus, beneficial Earthpower effects like Druidic Heal, Cure Disease, Slow Poison and Neutralise Poison do not affect them as the power of nature still rejects them as unnatural to her realm.",
+    "planar_natives": "Having been born on this world, Blauz are not susceptible to effects which target creatures from other worlds. Effects which target Daemonkind do not affect Blauz unless that ability specifically names their species in its description. They may look like daemons but they are natives to this world, second or later generation immigrants and as such the world of Primus does not rule them to be other worldly servants in any fashion."
+  },
+  "guilds": {
+    "social": "Able to join social guilds as Baronial Humans",
+    "political": "May join political guilds that are open to Baronial characters",
+    "professional": "Blauz are generally untrusted and as such only gain professional guild tiers 2 tables later"
+  },
+  "life": "As per Human equivalent for their class",
+  "notes": "If Wizards, their statistics are exactly as normal Human Wizards, although they may not ever have a colour of Ivory.\n\nPure Priests may either be Hermit Priests that served the Spiter (and thus are Evil) but now have no god or serve Shining Rael (and thus are goodly).\n\nAlthough descended from true Daemonkind, those that now inhabit the Baronies have not grown up or been shaped in the same environment, and so will generally have more 'balanced' outlooks than might be expected of a true demon.\n\nExisting characters are unaffected by alignment restrictions (grandfathered in)."
+}

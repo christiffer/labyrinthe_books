@@ -1,0 +1,16 @@
+{
+  "title": "Tribal Table 4",
+  "prerequisite": "275pts",
+  "entries": [
+    {
+      "available": "Troll",
+      "desc": "Attract Flesh 1/day",
+      "cost": "50*"
+    },
+    {
+      "available": "Ogre",
+      "desc": "Repel Inedible 1/day",
+      "cost": "50*"
+    }
+  ]
+}

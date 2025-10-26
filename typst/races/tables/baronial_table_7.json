@@ -1,0 +1,21 @@
+{
+  "title": "Baronial Table 7",
+  "prerequisite": "650pts",
+  "entries": [
+    {
+      "available": "Duidoin",
+      "desc": "Additional uses of Consume Primal Vitae",
+      "cost": "25*"
+    },
+    {
+      "available": "Blauz",
+      "desc": "Loud Screamer – Terror scream ability is no longer level based.",
+      "cost": "60"
+    },
+    {
+      "available": "Ggrutuck",
+      "desc": "Mighty Thews – The Ggrutuck are a strong and naturally resilient race. Once purchased a Ggrutuck's locational life is calculated as half their permanent TBLP (before Items and temporary abilities).",
+      "cost": "80"
+    }
+  ]
+}

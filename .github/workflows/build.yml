@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        book: [classes]
+        book: [classes, races]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,6 +26,6 @@ jobs:
         uses: actions/upload-release-asset@v1
         with:
           upload_url: ${{ github.event.release.upload_url }}
-          asset_path: typst/${{ matrix.book }}/main.pdf
+          asset_path: typst/${{ matrix.book }}.pdf
           asset_name: rulebook-${{ matrix.book }}.pdf
           asset_content_type: application/pdf

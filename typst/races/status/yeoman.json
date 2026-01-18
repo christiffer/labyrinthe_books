@@ -1,21 +1,101 @@
 {
-  "title": "Yeoman",
-  "type": "status",
-  "description": "Imperial commoner status representing loyal citizens of the Labyrinthian Empire. Only available to normal non-tribal characters from the Labyrinthian Empire. Oddly Faeries cannot buy the status, nor may Elysians or other races not natural to Primus. Clearly Outlaws may not buy this status.",
-  "restrictions": [
-    "Only available to normal non-tribal characters from the Labyrinthian Empire",
-    "Faeries cannot purchase this status",
-    "Elysians and other races not natural to Primus cannot purchase this status",
-    "Outlaws may not buy this status",
-    "An Imperial Yeoman needs to have his race written on his card at 1st level as Imperial Yeoman",
-    "The Yeoman may not use a multi-race option under any circumstances",
-    "May not belong to any Political or Social Guild that is not tied directly to the Yeomanry",
-    "May now join professional guilds freely"
-  ],
+  "costs": {
+    "description": "Costs vary by character bracket (class type)",
+    "druid": {
+      "1": 10,
+      "10": 240,
+      "11": 250,
+      "12": 340,
+      "2": 20,
+      "3": 30,
+      "4": 50,
+      "5": 60,
+      "6": 80,
+      "7": 110,
+      "8": 200,
+      "9": 210
+    },
+    "neuronicist": {
+      "1": 10,
+      "10": 280,
+      "11": 290,
+      "12": 380,
+      "2": 20,
+      "3": 25,
+      "4": 45,
+      "5": 55,
+      "6": 75,
+      "7": 100,
+      "8": 250,
+      "9": 260
+    },
+    "pathfinder": {
+      "1": 10,
+      "10": 270,
+      "11": 280,
+      "12": 370,
+      "2": 20,
+      "3": 30,
+      "4": 50,
+      "5": 60,
+      "6": 80,
+      "7": 110,
+      "8": 230,
+      "9": 240
+    },
+    "priest": {
+      "1": 10,
+      "10": 290,
+      "11": 300,
+      "12": 390,
+      "2": 20,
+      "3": 30,
+      "4": 50,
+      "5": 60,
+      "6": 80,
+      "7": 110,
+      "8": 260,
+      "9": 270
+    },
+    "warrior": {
+      "1": 10,
+      "10": 280,
+      "11": 300,
+      "12": 390,
+      "2": 20,
+      "3": 40,
+      "4": 60,
+      "5": 70,
+      "6": 90,
+      "7": 110,
+      "8": 230,
+      "9": 250
+    },
+    "wizard": {
+      "1": 10,
+      "10": 310,
+      "11": 320,
+      "12": 410,
+      "2": 20,
+      "3": 25,
+      "4": 45,
+      "5": 55,
+      "6": 75,
+      "7": 100,
+      "8": 280,
+      "9": 290
+    }
+  },
   "costume_requirements": "The Yeoman's costume should include either the Imperial Arrow symbol, the emblem of their home city or the coat of arms of a Major Imperial Noble house to whom they are either a member or a family retainer. A player who does not wear the required costume loses all benefits of ranks acquired, but retains all disadvantages.",
+  "description": "Imperial commoner status representing loyal citizens of the Labyrinthian Empire. Only available to normal non-tribal characters from the Labyrinthian Empire. Oddly Faeries cannot buy the status, nor may Elysians or other races not natural to Primus. Clearly Outlaws may not buy this status.",
+  "notes": [
+    "On reaching a new table post 8th the relevant status rank must be the first thing purchased.",
+    "An individual may select as many relevant status as they wish, but must purchase all of them upon obtaining a new table.",
+    "Should a character rise in points in such a fashion as to gain several tables in one adventure, each rank must be bought in order before any other abilities can be acquired.",
+    "These status do not in any way count as multiclasses or races."
+  ],
   "ranks": {
     "1": {
-      "name": "Rank 1",
       "effects": [
         "Gains Rebirth",
         "Should an Imperial Yeoman become outlawed, they must hand themselves in at the end of the adventure, they have no desire to do otherwise; if for some reason they cannot, they will do so at the earliest opportunity and before doing ANYTHING else",
@@ -26,168 +106,88 @@
         "Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life) to a minimum of 4/1",
         "Recognise Primus: After 30 seconds concentrating the Yeoman can tell if they are on the plane of Primus and in which direction the Nagrech Crystal (The Throne of Glass) is located",
         "Knowledge of the Lines: Gains recognise type of Noble 3' range after 30 seconds conversation"
-      ]
+      ],
+      "name": "Rank 1"
+    },
+    "10": {
+      "effects": [
+        "Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), to a minimum of 4/1"
+      ],
+      "name": "Rank 10"
+    },
+    "11": {
+      "effects": [],
+      "name": "Rank 11"
+    },
+    "12": {
+      "effects": [
+        "Vitae of the Nagrech: Should the Yeoman rebirth then an additional 10% of points are retained",
+        "Those points must be spent on this Status, and all Ranks (including this one) must be bought regardless of table",
+        "Any excess points (if any) out of that 10% may be spent as the Yeoman desires"
+      ],
+      "name": "Rank 12"
     },
     "2": {
-      "name": "Rank 2",
       "effects": [
         "One weapon or other piece of equipment carried by the Yeoman is filled with the raw power of the Nagrech crystal, and considered 'Master Status' (Disarms still function as normal)",
         "Yeoman Wizards may instead chose to gain a small crystal that grants +1 Level of Casting",
         "Priests and Druids may gain a Major Prayer to the Throne about Spirit/Earthpower matters",
         "Neuronic classes may choose to gain a precognition"
-      ]
+      ],
+      "name": "Rank 2"
     },
     "3": {
-      "name": "Rank 3",
       "effects": [
         "Patriot: Should a Noble of the Empire die or become incapacitated within their sight, the Yeoman gains the benefits of a War Cry and +6/2 life for the next five minutes as they seek to protect their fallen social superior (they do not gain these benefits for themselves)"
-      ]
+      ],
+      "name": "Rank 3"
     },
     "4": {
-      "name": "Rank 4",
-      "effects": []
+      "effects": [],
+      "name": "Rank 4"
     },
     "5": {
-      "name": "Rank 5",
       "effects": [
         "Strength of the Nagrech: Gains an extra level of skill for power calculation and casting purposes if a 1st class power user or neuronicist",
         "Priests cast as if 9th level in effect and gain one extra level of spirits",
         "Wizards calculate their mana and casting level as if one level higher",
         "Neuronicists calculate their innates as if one level higher and count as 9th level when using level based neuronic effects",
         "Non 1st class power users now gain either a burst or strength, war cry or discipline once per 3 hours"
-      ]
+      ],
+      "name": "Rank 5"
     },
     "6": {
-      "name": "Rank 6",
       "effects": [
         "Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), again to a minimum of 4/1"
-      ]
+      ],
+      "name": "Rank 6"
     },
     "7": {
-      "name": "Rank 7",
       "effects": [
         "Knowledge of the Blood: Gains recognize Noble of the Blood 3' range (Y/N only), cannot be deceived, immunity to physical informational effects does not apply"
       ],
+      "name": "Rank 7",
       "notes": "A specific immunity to this Mystical informational effect may be acquired for 100pts on table 11 by a Noble of the Blood or Noble Antiquitus"
     },
     "8": {
-      "name": "Rank 8",
-      "effects": []
+      "effects": [],
+      "name": "Rank 8"
     },
     "9": {
-      "name": "Rank 9",
-      "effects": []
-    },
-    "10": {
-      "name": "Rank 10",
-      "effects": [
-        "Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), to a minimum of 4/1"
-      ]
-    },
-    "11": {
-      "name": "Rank 11",
-      "effects": []
-    },
-    "12": {
-      "name": "Rank 12",
-      "effects": [
-        "Vitae of the Nagrech: Should the Yeoman rebirth then an additional 10% of points are retained",
-        "Those points must be spent on this Status, and all Ranks (including this one) must be bought regardless of table",
-        "Any excess points (if any) out of that 10% may be spent as the Yeoman desires"
-      ]
+      "effects": [],
+      "name": "Rank 9"
     }
   },
-  "costs": {
-    "description": "Costs vary by character bracket (class type)",
-    "warrior": {
-      "1": 10,
-      "2": 20,
-      "3": 40,
-      "4": 60,
-      "5": 70,
-      "6": 90,
-      "7": 110,
-      "8": 230,
-      "9": 250,
-      "10": 280,
-      "11": 300,
-      "12": 390
-    },
-    "wizard": {
-      "1": 10,
-      "2": 20,
-      "3": 25,
-      "4": 45,
-      "5": 55,
-      "6": 75,
-      "7": 100,
-      "8": 280,
-      "9": 290,
-      "10": 310,
-      "11": 320,
-      "12": 410
-    },
-    "druid": {
-      "1": 10,
-      "2": 20,
-      "3": 30,
-      "4": 50,
-      "5": 60,
-      "6": 80,
-      "7": 110,
-      "8": 200,
-      "9": 210,
-      "10": 240,
-      "11": 250,
-      "12": 340
-    },
-    "priest": {
-      "1": 10,
-      "2": 20,
-      "3": 30,
-      "4": 50,
-      "5": 60,
-      "6": 80,
-      "7": 110,
-      "8": 260,
-      "9": 270,
-      "10": 290,
-      "11": 300,
-      "12": 390
-    },
-    "pathfinder": {
-      "1": 10,
-      "2": 20,
-      "3": 30,
-      "4": 50,
-      "5": 60,
-      "6": 80,
-      "7": 110,
-      "8": 230,
-      "9": 240,
-      "10": 270,
-      "11": 280,
-      "12": 370
-    },
-    "neuronicist": {
-      "1": 10,
-      "2": 20,
-      "3": 25,
-      "4": 45,
-      "5": 55,
-      "6": 75,
-      "7": 100,
-      "8": 250,
-      "9": 260,
-      "10": 280,
-      "11": 290,
-      "12": 380
-    }
-  },
-  "notes": [
-    "On reaching a new table post 8th the relevant status rank must be the first thing purchased.",
-    "An individual may select as many relevant status as they wish, but must purchase all of them upon obtaining a new table.",
-    "Should a character rise in points in such a fashion as to gain several tables in one adventure, each rank must be bought in order before any other abilities can be acquired.",
-    "These status do not in any way count as multiclasses or races."
-  ]
+  "restrictions": [
+    "Only available to normal non-tribal characters from the Labyrinthian Empire",
+    "Faeries cannot purchase this status",
+    "Elysians and other races not natural to Primus cannot purchase this status",
+    "Outlaws may not buy this status",
+    "An Imperial Yeoman needs to have his race written on his card at 1st level as Imperial Yeoman",
+    "The Yeoman may not use a multi-race option under any circumstances",
+    "May not belong to any Political or Social Guild that is not tied directly to the Yeomanry",
+    "May now join professional guilds freely"
+  ],
+  "title": "Yeoman",
+  "type": "status"
 }

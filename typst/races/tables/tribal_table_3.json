@@ -1,26 +1,26 @@
 {
-  "title": "Tribal Table 3",
-  "prerequisite": "250pts",
   "entries": [
     {
       "available": "Orc",
-      "desc": "Immunity to +/- D.A.C. in light or darkness",
-      "cost": "30"
+      "cost": "30",
+      "desc": "Immunity to +/- D.A.C. in light or darkness"
     },
     {
       "available": "Orc",
-      "desc": "See through All forms of Supernatural Darkness",
-      "cost": "60"
+      "cost": "60",
+      "desc": "See through All forms of Supernatural Darkness"
     },
     {
       "available": "Orc, Ogre, Troll",
-      "desc": "Insensitive Skin - touch/contact poisons and potions have no effect",
-      "cost": "50"
+      "cost": "50",
+      "desc": "Insensitive Skin - touch/contact poisons and potions have no effect"
     },
     {
       "available": "Orc, Ogre, Troll",
-      "desc": "Immunity to Poison - from Insensitive Skin",
-      "cost": "+80"
+      "cost": "+80",
+      "desc": "Immunity to Poison - from Insensitive Skin"
     }
-  ]
+  ],
+  "prerequisite": "250pts",
+  "title": "Tribal Table 3"
 }

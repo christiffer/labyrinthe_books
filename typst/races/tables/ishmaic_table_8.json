@@ -1,21 +1,21 @@
 {
-  "title": "Ishmaic Table 8",
-  "prerequisite": "1000pts",
   "entries": [
     {
       "available": "All Ishmaics",
-      "desc": "The Third Wind (From the Fourth Wind) – Now Gains ½ damage from all purely magical attacks. Mana users may not benefit from this.",
-      "cost": "+110"
+      "cost": "+110",
+      "desc": "The Third Wind (From the Fourth Wind) \u2013 Now Gains \u00bd damage from all purely magical attacks. Mana users may not benefit from this."
     },
     {
       "available": "Samila",
-      "desc": "Enhanced Passwall – Passwall is now at will, this costs 6 TBLP per use.",
-      "cost": "80"
+      "cost": "80",
+      "desc": "Enhanced Passwall \u2013 Passwall is now at will, this costs 6 TBLP per use."
     },
     {
       "available": "Samila",
-      "desc": "Mastery of Passwall – One use of Passwall now allows the Samila to walk through earth/stone walls (this includes worked stones) for 5 minutes.",
-      "cost": "80"
+      "cost": "80",
+      "desc": "Mastery of Passwall \u2013 One use of Passwall now allows the Samila to walk through earth/stone walls (this includes worked stones) for 5 minutes."
     }
-  ]
+  ],
+  "prerequisite": "1000pts",
+  "title": "Ishmaic Table 8"
 }

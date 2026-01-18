@@ -1,5 +1,4 @@
 {
-  "title": "Angel of Mercy",
   "description": "Although many Goodly Churches and religions are warlike, there are often individuals who are not willing or able to fight alongside their brethren. For these an accepted role is that of the healing priest who try their best to keep the life-force of their allies strong against all opposition. When such an individual is chosen for the honour of ascension to the ranks of the Angels, the powers granted them differ subtly from those given to their warlike comrades.\n\nThis race is available to any Goodly aligned Priest.\n\nCharacters with half a spirit pay double for this race.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "Touch removes Fear from non-Evil targets with a spirit, for 3 TBLP, at will."
     }
-  }
+  },
+  "title": "Angel of Mercy"
 }

@@ -1,21 +1,21 @@
 {
-  "title": "Baronial Table 4",
-  "prerequisite": "275pts",
   "entries": [
     {
       "available": "Blauz",
-      "desc": "Liar – Now has a Conceal Lie (as racial ability) active at all times.",
-      "cost": "80"
+      "cost": "80",
+      "desc": "Liar \u2013 Now has a Conceal Lie (as racial ability) active at all times."
     },
     {
       "available": "Blauz",
-      "desc": "Gains the first grade of backstab, as Assassin ability.",
-      "cost": "45"
+      "cost": "45",
+      "desc": "Gains the first grade of backstab, as Assassin ability."
     },
     {
       "available": "Baronial Human",
-      "desc": "Strengthening the Blood Ties - Some have closer levels of kinship with their powerful ancestors than others; each purchase of this ability grants one more daily use of their ancestor's power as gained at 6th level. It may only be purchased once for every 1000pts or fraction thereof the character possesses.",
-      "cost": "50*"
+      "cost": "50*",
+      "desc": "Strengthening the Blood Ties - Some have closer levels of kinship with their powerful ancestors than others; each purchase of this ability grants one more daily use of their ancestor's power as gained at 6th level. It may only be purchased once for every 1000pts or fraction thereof the character possesses."
     }
-  ]
+  ],
+  "prerequisite": "275pts",
+  "title": "Baronial Table 4"
 }

@@ -1,16 +1,16 @@
 {
-  "title": "Ishmaic Table 2",
-  "prerequisite": "200pts",
   "entries": [
     {
       "available": "All Ishmaics",
-      "desc": "The Sixth Wind (From the Seventh Wind) – Gains + 2 (Total) MAC",
-      "cost": "+80"
+      "cost": "+80",
+      "desc": "The Sixth Wind (From the Seventh Wind) \u2013 Gains + 2 (Total) MAC"
     },
     {
       "available": "Galabhad Clan member",
-      "desc": "Improved Laminar – Laminar armour worn now grants an additional point of PAC",
-      "cost": "30"
+      "cost": "30",
+      "desc": "Improved Laminar \u2013 Laminar armour worn now grants an additional point of PAC"
     }
-  ]
+  ],
+  "prerequisite": "200pts",
+  "title": "Ishmaic Table 2"
 }

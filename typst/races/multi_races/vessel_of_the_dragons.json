@@ -1,5 +1,4 @@
 {
-  "title": "Vessel of the Dragons",
   "description": "As Wizards begin to master the elements of the world some seek to devoid themselves of their physical forms and instead become a thing of pure magic.",
   "levels": {
     "1": {
@@ -21,5 +20,6 @@
       "description": "Is now completely immune to all bar Magic."
     }
   },
-  "post_6th": "Post 6th: May buy Resistance to Dispels as an Elf/Mantic Effects as an Elf.\n\nFormless Being – No longer suffers damage to locations. Effects that inflict damage based on locational life (e.g. Sever) are calculated as if the character's locations were 1/3rd of their TBLP. Now has a maximum permanent TBLP ever of 48 with any above this becoming live to minus. Cost: 250 points, table 10."
+  "post_6th": "Post 6th: May buy Resistance to Dispels as an Elf/Mantic Effects as an Elf.\n\nFormless Being \u2013 No longer suffers damage to locations. Effects that inflict damage based on locational life (e.g. Sever) are calculated as if the character's locations were 1/3rd of their TBLP. Now has a maximum permanent TBLP ever of 48 with any above this becoming live to minus. Cost: 250 points, table 10.",
+  "title": "Vessel of the Dragons"
 }

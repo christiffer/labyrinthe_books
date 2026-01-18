@@ -1,5 +1,4 @@
 {
-  "title": "Uruk-Hai",
   "description": "This is the race of Black Orcs, those Orcs tougher and meaner than others in a fight. They are naturally feisty, substantially more aggressive than their weaker cousins.\n\nUruk-Hai require 'dirty' makeup, an exaggerated version of the normal Half-Orc make-up requirements. This multi-race is available only to Half-Orc warriors and thugs.",
   "levels": {
     "1": {
@@ -26,5 +25,6 @@
       "description": "+3 PAC (total).\n\nBlack Fury - 50% berserk rage which also grants immunity to listed stopping effects for the duration of 5 minutes x1/day (100,2).",
       "life": "68/23"
     }
-  }
+  },
+  "title": "Uruk-Hai"
 }

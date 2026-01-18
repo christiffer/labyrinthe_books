@@ -1,51 +1,51 @@
 {
-  "title": "Tribal Table 7",
-  "prerequisite": "650pts",
   "entries": [
     {
       "available": "Ogre",
-      "desc": "Toughened skin, gives the Ogre +1 P.A.C. innate",
-      "cost": "50"
+      "cost": "50",
+      "desc": "Toughened skin, gives the Ogre +1 P.A.C. innate"
     },
     {
       "available": "Ogre",
-      "desc": "Toughened skin, gives the Ogre +2 (total) P.A.C. innate from +1",
-      "cost": "+65"
+      "cost": "+65",
+      "desc": "Toughened skin, gives the Ogre +2 (total) P.A.C. innate from +1"
     },
     {
       "available": "Ogre",
-      "desc": "+2 locational hits to abdomen",
-      "cost": "20"
+      "cost": "20",
+      "desc": "+2 locational hits to abdomen"
     },
     {
       "available": "Ogre",
-      "desc": "+4 (total) from +2 locational hits to abdomen",
-      "cost": "+25"
+      "cost": "+25",
+      "desc": "+4 (total) from +2 locational hits to abdomen"
     },
     {
       "available": "Ogre",
-      "desc": "+6 (total) from +4 locational hits to abdomen",
-      "cost": "+30"
+      "cost": "+30",
+      "desc": "+6 (total) from +4 locational hits to abdomen"
     },
     {
       "available": "Orc",
-      "desc": "Toughened skin, gives the Orc +1 P.A.C. innate",
-      "cost": "30"
+      "cost": "30",
+      "desc": "Toughened skin, gives the Orc +1 P.A.C. innate"
     },
     {
       "available": "Orc",
-      "desc": "Toughened skin, gives the Orc +2 (total) P.A.C. innate from +1",
-      "cost": "+75"
+      "cost": "+75",
+      "desc": "Toughened skin, gives the Orc +2 (total) P.A.C. innate from +1"
     },
     {
       "available": "Troll",
-      "desc": "+7 PAC from +6 PAC",
-      "cost": "+60"
+      "cost": "+60",
+      "desc": "+7 PAC from +6 PAC"
     },
     {
       "available": "Goblin",
-      "desc": "Immunity to Bruising using only DAC",
-      "cost": "125"
+      "cost": "125",
+      "desc": "Immunity to Bruising using only DAC"
     }
-  ]
+  ],
+  "prerequisite": "650pts",
+  "title": "Tribal Table 7"
 }

@@ -1,25 +1,25 @@
 {
-  "title": "Titan",
   "description": "The Champions of Combat. Bound to battle the Titans stand head and shoulders above most men. They walk the line between Mortal and Immortal on the battlefield.",
   "levels": {
     "1": {
       "description": "Immunity to Pain in all forms.\n\n+ 1 Stacking Strength (Max +3)"
     },
     "2": {
-      "description": "+3/1 Base life.\n\nForm of the Titan 1/2 Levels – Grants +36/12 temp life for 5 minutes, does not stack with supernatural temp life but does with physical temp life. (65, 2)"
+      "description": "+3/1 Base life.\n\nForm of the Titan 1/2 Levels \u2013 Grants +36/12 temp life for 5 minutes, does not stack with supernatural temp life but does with physical temp life. (65, 2)"
     },
     "3": {
       "description": "1/6th off Weapon Blows. This will stack with the Battle-Master abilities. Greater Blade Fury to 1/4 off and with Eye for an Opponent 1/3 off weapon blows."
     },
     "4": {
-      "description": "+6/2 (from 3/1) Base life.\n\nTitan's Strength 1/day – May remain conscious while in live to minus (providing some is owned) while in combat. Lasts 5 minutes. (50,1)"
+      "description": "+6/2 (from 3/1) Base life.\n\nTitan's Strength 1/day \u2013 May remain conscious while in live to minus (providing some is owned) while in combat. Lasts 5 minutes. (50,1)"
     },
     "5": {
       "description": "Immunity to Supernatural Ageing effects.\n\n1/4 off weapon blows (from 1/6th). Greater Blade fury now grants 1/3rd off and Eye for an Opponent 1/2 effect."
     },
     "6": {
-      "description": "+9/3 (from 6/2) base life.\n\nTitan's Endurance 1/day – Locations will continue to function until severed while in combat. Lasts 5 minutes. (75,1)"
+      "description": "+9/3 (from 6/2) base life.\n\nTitan's Endurance 1/day \u2013 Locations will continue to function until severed while in combat. Lasts 5 minutes. (75,1)"
     }
   },
-  "post_6th": "Post 6th: Titan's Stamina – From Sleep off Perm. Permanent/incurable wounds can now be healed normally. Cost: 100 points, table 11.\n\nTitans Body – Now gains 1/3 off weapon blows. Greater Blade Fury will stack with this to 1/2 effect weapon blows and Eye for an Opponent grants a Rockskin style defence vs. the chosen opponent. Cost: 250, table 10."
+  "post_6th": "Post 6th: Titan's Stamina \u2013 From Sleep off Perm. Permanent/incurable wounds can now be healed normally. Cost: 100 points, table 11.\n\nTitans Body \u2013 Now gains 1/3 off weapon blows. Greater Blade Fury will stack with this to 1/2 effect weapon blows and Eye for an Opponent grants a Rockskin style defence vs. the chosen opponent. Cost: 250, table 10.",
+  "title": "Titan"
 }

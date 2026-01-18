@@ -1,9 +1,8 @@
 {
-  "title": "Fire Daimon",
   "description": "Many are the dark powers that bide their time in the nether planes, waiting for some foolish mortal to call upon them. It is easy for the foolhardy, desperate or simply power-hungry to make pacts with these forces - but the price is high... Although the friends and colleagues of the unfortunate mortal may suspect something is wrong, it is usually not until the body bursts irrevocably into flames that never consume it that the truth is finally realised. Nevertheless, it remains the mind and thoughts of the supplicant which direct this fearsome combination of mortal man and denizen of the underworld. This race is available to any Evil non-Elven character. Half-Elves and Half-Draves need pay only normal cost to purchase this race.",
   "levels": {
     "1": {
-      "description": "Must now wear red/black, 'flaming' makeup at all times. May Ignite by touch at will as per the Red cantrip. Now gains ½ Effect Supernatural Fire, and Immunity to Natural Fire. Counts fully as Daemonkind in all ways."
+      "description": "Must now wear red/black, 'flaming' makeup at all times. May Ignite by touch at will as per the Red cantrip. Now gains \u00bd Effect Supernatural Fire, and Immunity to Natural Fire. Counts fully as Daemonkind in all ways."
     },
     "2": {
       "description": "Mantic Shock x1/2 levels, inflicts both magical and evil spirit damage (30,)."
@@ -21,5 +20,6 @@
       "description": "Mantic Fire Bolt x1/day, inflicts both magical and evil spirit damage (70, 4). 'Mantic Sword of Power x1/3 levels, (90, 2).\n\nMantic Disruption x1/day, inflicts both magical and evil spirit damage (95, 3)."
     }
   },
-  "post_6th": "Post-6th: May buy Immolation x1/day, for 100 points. All creatures within 20' receive 24/4 mantic flaming damage, and the Daimon is healed 36pts of damage to TBLP and loc. (cf. Heal)."
+  "post_6th": "Post-6th: May buy Immolation x1/day, for 100 points. All creatures within 20' receive 24/4 mantic flaming damage, and the Daimon is healed 36pts of damage to TBLP and loc. (cf. Heal).",
+  "title": "Fire Daimon"
 }

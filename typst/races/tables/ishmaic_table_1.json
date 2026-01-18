@@ -1,106 +1,106 @@
 {
-  "title": "Ishmaic Table 1",
-  "prerequisite": "0pts",
   "entries": [
     {
       "available": "Calabrim",
-      "desc": "Facility with the Touch – Gains an additional innate of the racial ability The Touch. This may be purchased once per table post 8th.",
-      "cost": "20*"
+      "cost": "20*",
+      "desc": "Facility with the Touch \u2013 Gains an additional innate of the racial ability The Touch. This may be purchased once per table post 8th."
     },
     {
       "available": "Yashtar Crol",
-      "desc": "Freedom- This means that they do not need to adventure with an Athfanal master. They can still be dominated by an Athfanal in the normal means but by the next adventure is considered to be free again.",
-      "cost": "50"
+      "cost": "50",
+      "desc": "Freedom- This means that they do not need to adventure with an Athfanal master. They can still be dominated by an Athfanal in the normal means but by the next adventure is considered to be free again."
     },
     {
       "available": "All Ishmaics",
-      "desc": "The Seventh Wind – Grants + 1 MAC",
-      "cost": "70"
+      "cost": "70",
+      "desc": "The Seventh Wind \u2013 Grants + 1 MAC"
     },
     {
       "available": "Buladajn Clan member",
-      "desc": "Conceal lie 1/day - as per the evil miracle but is physical in nature and applies to all power bases of detect lie (not reveal truth)",
-      "cost": "30*"
+      "cost": "30*",
+      "desc": "Conceal lie 1/day - as per the evil miracle but is physical in nature and applies to all power bases of detect lie (not reveal truth)"
     },
     {
       "available": "Benhai Clan members",
-      "desc": "Discern Nature of Undead - as the priest ability but is physical in nature so does not function vs. etheric undead.",
-      "cost": "40"
+      "cost": "40",
+      "desc": "Discern Nature of Undead - as the priest ability but is physical in nature so does not function vs. etheric undead."
     },
     {
       "available": "Benhai Clan member in the Scout bracket",
-      "desc": "Loot Smith – Any treasure gained from adventure is increased in value by 25%",
-      "cost": "50"
+      "cost": "50",
+      "desc": "Loot Smith \u2013 Any treasure gained from adventure is increased in value by 25%"
     },
     {
       "available": "Benhai Clan member",
-      "desc": "Loot Smith – As above ability.",
-      "cost": "100"
+      "cost": "100",
+      "desc": "Loot Smith \u2013 As above ability."
     },
     {
       "available": "Rainfinder",
-      "desc": "Life's Waters 1/day – By Magically reading the \"Water\" in a target within 20ft the persons Alignment, Level of Resistance to magic, and surface thoughts (as per Psi-Scan) are revealed. This is a magical informational effect.",
-      "cost": "20*"
+      "cost": "20*",
+      "desc": "Life's Waters 1/day \u2013 By Magically reading the \"Water\" in a target within 20ft the persons Alignment, Level of Resistance to magic, and surface thoughts (as per Psi-Scan) are revealed. This is a magical informational effect."
     },
     {
       "available": "Rainfinder",
-      "desc": "Life's Earth 1/day – By magically reading the \"Earth\" in a target within 20ft the targets number of physical or magical hits is revealed. This is a magical informational effect.",
-      "cost": "20*"
+      "cost": "20*",
+      "desc": "Life's Earth 1/day \u2013 By magically reading the \"Earth\" in a target within 20ft the targets number of physical or magical hits is revealed. This is a magical informational effect."
     },
     {
       "available": "Any Ishmaic",
-      "desc": "Chosen Glaive – One glaive owned by the Ishmaic is immune to Shatter, Warp, Melt, and all other weapon destroying effects, even those that would function on supernatural objects. If the Glaive is lost then the character gains no achievement points for the dungeon, but a new one is gained for the next dungeon.",
-      "cost": "20"
+      "cost": "20",
+      "desc": "Chosen Glaive \u2013 One glaive owned by the Ishmaic is immune to Shatter, Warp, Melt, and all other weapon destroying effects, even those that would function on supernatural objects. If the Glaive is lost then the character gains no achievement points for the dungeon, but a new one is gained for the next dungeon."
     },
     {
       "available": "Any Ishmaic",
-      "desc": "Glaive Mastery – Provides the 1st Weapon mastery in Glaive. If this is already owned then the characters base damage with a glaive is increased by 3 points.",
-      "cost": "40"
+      "cost": "40",
+      "desc": "Glaive Mastery \u2013 Provides the 1st Weapon mastery in Glaive. If this is already owned then the characters base damage with a glaive is increased by 3 points."
     },
     {
       "available": "Samila",
-      "desc": "Call the Stone Golem – Rather than animating trees the Samila instead awakens bare earth turning it into a Golem. This requires bare un-worked earth/stone/rock to function. Any \"Enhance Tree\" evocation owned will function on Stone Golems instead.",
-      "cost": "50"
+      "cost": "50",
+      "desc": "Call the Stone Golem \u2013 Rather than animating trees the Samila instead awakens bare earth turning it into a Golem. This requires bare un-worked earth/stone/rock to function. Any \"Enhance Tree\" evocation owned will function on Stone Golems instead."
     },
     {
       "available": "Samila",
-      "desc": "Additional Innate Earth Shift as 1st to 8th abilities. 1/day, Max: 2",
-      "cost": "75*"
+      "cost": "75*",
+      "desc": "Additional Innate Earth Shift as 1st to 8th abilities. 1/day, Max: 2"
     },
     {
       "available": "Samila",
-      "desc": "Additional Innate Meld with Stone as 1st to 8th abilities. 1/day, Max: 2",
-      "cost": "75*"
+      "cost": "75*",
+      "desc": "Additional Innate Meld with Stone as 1st to 8th abilities. 1/day, Max: 2"
     },
     {
       "available": "Any Ishmaic",
-      "desc": "Casyak Proficiency – Grants + 1 Innate PAC to the head, and grants Immunity to Sand Storms and similar effects. Must obviously be wearing a full Casyak.",
-      "cost": "40"
+      "cost": "40",
+      "desc": "Casyak Proficiency \u2013 Grants + 1 Innate PAC to the head, and grants Immunity to Sand Storms and similar effects. Must obviously be wearing a full Casyak."
     },
     {
       "available": "Afthanal with the Pasha Status",
-      "desc": "Gains Elemental Resistance (as power master) vs. their own element. May be purchased once per Pasha Status owned.",
-      "cost": "100*"
+      "cost": "100*",
+      "desc": "Gains Elemental Resistance (as power master) vs. their own element. May be purchased once per Pasha Status owned."
     },
     {
       "available": "Ishmaic Human",
-      "desc": "Emir - Has acquired the status of Emir within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.",
-      "cost": "20"
+      "cost": "20",
+      "desc": "Emir - Has acquired the status of Emir within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts."
     },
     {
       "available": "Ishmaic Human",
-      "desc": "Pasha – Is considered a Pasha within the Confederacy and should be treated with such respect. If an individual is already an Emir then the cost of this ability is reduce by 20 points. This status must be acquired through CC contracts.",
-      "cost": "40"
+      "cost": "40",
+      "desc": "Pasha \u2013 Is considered a Pasha within the Confederacy and should be treated with such respect. If an individual is already an Emir then the cost of this ability is reduce by 20 points. This status must be acquired through CC contracts."
     },
     {
       "available": "Ishmaic Human",
-      "desc": "BayPasha (from Pasha) - Has acquired the status of BayPasha within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.",
-      "cost": "+ 30"
+      "cost": "+ 30",
+      "desc": "BayPasha (from Pasha) - Has acquired the status of BayPasha within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts."
     },
     {
       "available": "Ishmaic human",
-      "desc": "Bashaw (from BayPasha) - Has acquired the status of Bashaw within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.",
-      "cost": "+30"
+      "cost": "+30",
+      "desc": "Bashaw (from BayPasha) - Has acquired the status of Bashaw within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts."
     }
-  ]
+  ],
+  "prerequisite": "0pts",
+  "title": "Ishmaic Table 1"
 }

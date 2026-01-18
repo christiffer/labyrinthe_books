@@ -1,5 +1,4 @@
 {
-  "title": "Ogre Magi",
   "description": "Although Ogres are regarded as incredibly stupid and this is generally true, a rare few specimens naturally inherit genes of a magical nature, from a time in the distant past. Thought to be the product of some magical accident or ritual, Ogre-Magi are born with an innate natural, feral cunning far greater than that of their brothers, and an aptitude for magic that cannot be explained.\n\nIt is assumed that whoever was responsible for the creation of the race was a blue wizard, as their talents lie mainly in the blue mana area. It is actually true, however, that there are other versions of the Ogre Magi in the world aligned to the other elements. Those tied to blue mana are more commonly encountered though since they can use their talents to travel far and wide.\n\nThis race is available to any Half-Ogre who has not entered the priest bracket (e.g. any shaman). There is no alignment requirement.",
   "levels": {
     "1": {
@@ -21,5 +20,6 @@
       "description": "Lightning Bolt x1/3 levels innate (55, 6). Now completely Immune to all Electrical Attacks."
     }
   },
-  "post_6th": "Post-6th: Ogre-Magi can additionally buy innates of other standard blue spells of 6th level or below at a cost of 10 points per mana point (e.g. 20 points for an innate Mend(r)), to a maximum of 3 of any one spell. May acquire a second colour from red, green, grey, black or white (alignment not relevant) for 50 points, may then buy innates of standard spells of that colour in the same way as blue above."
+  "post_6th": "Post-6th: Ogre-Magi can additionally buy innates of other standard blue spells of 6th level or below at a cost of 10 points per mana point (e.g. 20 points for an innate Mend(r)), to a maximum of 3 of any one spell. May acquire a second colour from red, green, grey, black or white (alignment not relevant) for 50 points, may then buy innates of standard spells of that colour in the same way as blue above.",
+  "title": "Ogre Magi"
 }

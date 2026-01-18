@@ -1,60 +1,44 @@
 {
-  "title": "Amlesian Humans",
-  "subtitle": "The People of Amles (Previously Orientals)",
   "alignment": "Any alignment",
-  "description": "Humans from Amles come from lands to the east of the Labyrinthian Empire that have recently experienced significant upheavals, including an Emperor raised within the Labyrinthian Empire. However, the core of their society remains unchanged, centered around a rigid Caste System and the ideals of the Jade Code (previously known as the Code of Bushido).",
+  "benefits": "Humans from Amles may be any class they may normally be and be of any alignment.",
+  "caste_system": {
+    "castes": [
+      {
+        "description": "The lowest of the low. They have no position, no honour, and no regard. It is impossible for one of this Caste to rise beyond their starting position. They perform the most menial of tasks.",
+        "name": "Eta"
+      },
+      {
+        "cost": "10 points",
+        "description": "The class of the masses. Many fall within the Caste, even those with great talents. It is common, and although all but the Eta are above their station they are important within the social system.",
+        "name": "Peasant"
+      },
+      {
+        "cost": "20 points",
+        "description": "From a family of trade or talent the family will have money and some respect. They are rarely skilled in arms or the mystical arts, but they serve a valued role.",
+        "name": "Artisan"
+      },
+      {
+        "description": "A Priest, Wizard or similar. They are respected for their wisdom and power, though seen as less important than warriors in a land dominated by martial talent.",
+        "name": "Mystical One"
+      },
+      {
+        "description": "The Warriors of the land. They serve and protect the people and clans. Their duty is to ensure the Empire remains intact and its power strong.",
+        "name": "Protector"
+      },
+      {
+        "description": "The highest standing an individual can start with. They sit beneath the clan heads, and are considered the most honourable within the lands. An individual of Samurai standing is bound by the Code of Jade and if they fail to fulfil it are expected to commit Seppuku. Those seeking to start at the Samurai caste must buy the Honoured One Status unless they are a warrior and have purchased the Samurai tradition.",
+        "name": "Samurai"
+      }
+    ],
+    "description": "Due to the rigid Caste System, individuals must, upon starting, select a Caste to belong to, and purchase the relevant ability post 8th as the first ability bought. Once selected, an individual's Caste can only change as a result of a CC contract, or by becoming the head of an Amlesian Clan/Family.",
+    "progression": "Should an individual rise in social rank they must buy their new caste ability, but any points spent on previous castes reduce the cost of this (So a Peasant, 10 points, rising to Artisan, 20 points, would only have to pay an additional 10 points)."
+  },
   "classes": [
     "Any class normally available to humans"
   ],
-  "makeup": "All individuals from Amles must have appropriate costume (free flowing garb and the like), and an appropriate accent (it should broadly be Far Eastern in nature, without being comical or offensive).",
-  "caste_system": {
-    "description": "Due to the rigid Caste System, individuals must, upon starting, select a Caste to belong to, and purchase the relevant ability post 8th as the first ability bought. Once selected, an individual's Caste can only change as a result of a CC contract, or by becoming the head of an Amlesian Clan/Family.",
-    "castes": [
-      {
-        "name": "Eta",
-        "description": "The lowest of the low. They have no position, no honour, and no regard. It is impossible for one of this Caste to rise beyond their starting position. They perform the most menial of tasks."
-      },
-      {
-        "name": "Peasant",
-        "cost": "10 points",
-        "description": "The class of the masses. Many fall within the Caste, even those with great talents. It is common, and although all but the Eta are above their station they are important within the social system."
-      },
-      {
-        "name": "Artisan",
-        "cost": "20 points",
-        "description": "From a family of trade or talent the family will have money and some respect. They are rarely skilled in arms or the mystical arts, but they serve a valued role."
-      },
-      {
-        "name": "Mystical One",
-        "description": "A Priest, Wizard or similar. They are respected for their wisdom and power, though seen as less important than warriors in a land dominated by martial talent."
-      },
-      {
-        "name": "Protector",
-        "description": "The Warriors of the land. They serve and protect the people and clans. Their duty is to ensure the Empire remains intact and its power strong."
-      },
-      {
-        "name": "Samurai",
-        "description": "The highest standing an individual can start with. They sit beneath the clan heads, and are considered the most honourable within the lands. An individual of Samurai standing is bound by the Code of Jade and if they fail to fulfil it are expected to commit Seppuku. Those seeking to start at the Samurai caste must buy the Honoured One Status unless they are a warrior and have purchased the Samurai tradition."
-      }
-    ],
-    "progression": "Should an individual rise in social rank they must buy their new caste ability, but any points spent on previous castes reduce the cost of this (So a Peasant, 10 points, rising to Artisan, 20 points, would only have to pay an additional 10 points)."
-  },
-  "outside_caste_system": [
-    {
-      "type": "Dishonoured One",
-      "description": "These are people who have failed to adhere to the strict caste system of Amles and refused to submit to justice. They may be dishonoured warriors, rebel heroes, or bandits. Those choosing this route must purchase the Dishonoured One Status rather than a caste ability. Dishonoured Ones are all Ostracised within Amles."
-    },
-    {
-      "type": "Fortune",
-      "description": "A servant of the Celestial Realms. An individual choosing this path must purchase the Fortune Status rather than a Caste. Fortunes often move through Amles keeping their identities a secret to avoid the Oni that hunt them."
-    },
-    {
-      "type": "Oni",
-      "description": "A creature born from the Shadowlands. They purchase the Oni Status rather than a Caste. It is important to note that Oni are hunted within Amles and may be killed on sight."
-    }
-  ],
+  "description": "Humans from Amles come from lands to the east of the Labyrinthian Empire that have recently experienced significant upheavals, including an Emperor raised within the Labyrinthian Empire. However, the core of their society remains unchanged, centered around a rigid Caste System and the ideals of the Jade Code (previously known as the Code of Bushido).",
+  "guilds": "Subject to Caste system and Jade Code requirements. Dishonoured Ones are cast out of Clans (including Guilds).",
   "jade_code": {
-    "title": "The Jade Code (previously the Code of Bushido)",
     "description": "Those within Amles loyal to the Jade Empire strive to follow the Jade Code, a set of ideals that uphold the spirit of the Empire of Jade. The Code should be followed in spirit more than letter. Those with the Samurai Tradition or the Honoured One Status must follow this code, and to fail to do so means they must commit Seppuku before the end of the dungeon they break it on.",
     "principles": [
       "Always display your clan/family symbol",
@@ -66,16 +50,32 @@
       "Never let an insult go un-avenged",
       "Do not break a promise",
       "Never betray your Lord, Clan or friends"
-    ]
+    ],
+    "title": "The Jade Code (previously the Code of Bushido)"
   },
-  "seppuku": {
-    "description": "Where an individual bound by the Jade Code has failed to live up to its ideals they must commit Seppuku (ritual suicide) to purge the dishonour. This must be completed on the dungeon where the breach occurred. Individuals committing Seppuku permanently die, though they may rebirth.",
-    "alternative": "Alternatively if an individual refuses to commit Seppuku they become dishonoured and must immediately begin purchasing the Dishonoured One Status. This will result in them being cast out of their Clans (including Guilds)."
-  },
-  "benefits": "Humans from Amles may be any class they may normally be and be of any alignment.",
-  "restrictions": "Must select and purchase a Caste ability post 8th as the first ability bought (or purchase Dishonoured One, Fortune, or Oni Status instead). Caste can only change via CC contract or by becoming head of an Amlesian Clan/Family.",
-  "guilds": "Subject to Caste system and Jade Code requirements. Dishonoured Ones are cast out of Clans (including Guilds).",
-  "social_systems": "The rigid Caste System defines social standing and progression. The Jade Code governs honor and behavior for Samurai and those with Honoured One Status. Fortune and Oni statuses represent supernatural alignments with the Celestial Realms or Shadowlands respectively.",
   "life": "Life points as per standard Human class tables",
-  "notes": "Recent upheavals have brought an Emperor raised within the Labyrinthian Empire, but core society remains unchanged. Previously referred to as 'Oriental' races. The society is dominated by martial talent and honor codes. Clan/Family structures are important to social standing and identity. Seppuku (ritual suicide) is expected of those who fail to uphold the Jade Code. The Empire of Jade is also known as the Jade Empire."
+  "makeup": "All individuals from Amles must have appropriate costume (free flowing garb and the like), and an appropriate accent (it should broadly be Far Eastern in nature, without being comical or offensive).",
+  "notes": "Recent upheavals have brought an Emperor raised within the Labyrinthian Empire, but core society remains unchanged. Previously referred to as 'Oriental' races. The society is dominated by martial talent and honor codes. Clan/Family structures are important to social standing and identity. Seppuku (ritual suicide) is expected of those who fail to uphold the Jade Code. The Empire of Jade is also known as the Jade Empire.",
+  "outside_caste_system": [
+    {
+      "description": "These are people who have failed to adhere to the strict caste system of Amles and refused to submit to justice. They may be dishonoured warriors, rebel heroes, or bandits. Those choosing this route must purchase the Dishonoured One Status rather than a caste ability. Dishonoured Ones are all Ostracised within Amles.",
+      "type": "Dishonoured One"
+    },
+    {
+      "description": "A servant of the Celestial Realms. An individual choosing this path must purchase the Fortune Status rather than a Caste. Fortunes often move through Amles keeping their identities a secret to avoid the Oni that hunt them.",
+      "type": "Fortune"
+    },
+    {
+      "description": "A creature born from the Shadowlands. They purchase the Oni Status rather than a Caste. It is important to note that Oni are hunted within Amles and may be killed on sight.",
+      "type": "Oni"
+    }
+  ],
+  "restrictions": "Must select and purchase a Caste ability post 8th as the first ability bought (or purchase Dishonoured One, Fortune, or Oni Status instead). Caste can only change via CC contract or by becoming head of an Amlesian Clan/Family.",
+  "seppuku": {
+    "alternative": "Alternatively if an individual refuses to commit Seppuku they become dishonoured and must immediately begin purchasing the Dishonoured One Status. This will result in them being cast out of their Clans (including Guilds).",
+    "description": "Where an individual bound by the Jade Code has failed to live up to its ideals they must commit Seppuku (ritual suicide) to purge the dishonour. This must be completed on the dungeon where the breach occurred. Individuals committing Seppuku permanently die, though they may rebirth."
+  },
+  "social_systems": "The rigid Caste System defines social standing and progression. The Jade Code governs honor and behavior for Samurai and those with Honoured One Status. Fortune and Oni statuses represent supernatural alignments with the Celestial Realms or Shadowlands respectively.",
+  "subtitle": "The People of Amles (Previously Orientals)",
+  "title": "Amlesian Humans"
 }

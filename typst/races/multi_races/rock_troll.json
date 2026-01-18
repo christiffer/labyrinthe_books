@@ -1,5 +1,4 @@
 {
-  "title": "Rock Troll",
   "description": "Those Half-Trolls who are descended from the hardier Rock Troll branch of the troll families are prone to their trollish nature being dominant over their human side. Rock Trolls are well-known for their slow, simple nature - almost as well known as for their incredible durability.\n\nThis race is available to any Troll.",
   "levels": {
     "1": {
@@ -15,10 +14,11 @@
       "description": "+4 PAC (total).\n\nAll stone weapons striking the troll inflict damage as if the troll were benefiting from a Rockskin spell, at all times (i.e. 1pt per damage grade ignoring AC and all other reductions). Innate PAC may always be applied to all weapon-blows with a physical component."
     },
     "5": {
-      "description": "+5 PAC (total).\n\nRegeneration is now enhanced as follows:\n• For warriors, permanent damage can be healed by natural regen only, except for that from fire or spirit\n• For shaman, spirit damage can be healed as normal by regen\n• For Witch Doctors, fire damage can be healed as normal by regen."
+      "description": "+5 PAC (total).\n\nRegeneration is now enhanced as follows:\n\u2022 For warriors, permanent damage can be healed by natural regen only, except for that from fire or spirit\n\u2022 For shaman, spirit damage can be healed as normal by regen\n\u2022 For Witch Doctors, fire damage can be healed as normal by regen."
     },
     "6": {
       "description": "+5 PAC (total) - no change from level 5.\n\nRegeneration enhancement continues as per level 5."
     }
-  }
+  },
+  "title": "Rock Troll"
 }

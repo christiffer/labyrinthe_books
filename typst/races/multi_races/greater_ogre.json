@@ -1,5 +1,4 @@
 {
-  "title": "Greater Ogre",
   "description": "Many Half-Ogres take more after one parent than the other - and Ogre nature being what it is it is commonly the ogre side that dominates. Greater Ogres are, if possible, even bigger, greedier and stupider than their half-breed children. This race is available to any Half-Ogre.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "+3 PAC (total). +1 Strength, stacking to +3 maximum."
     }
-  }
+  },
+  "title": "Greater Ogre"
 }

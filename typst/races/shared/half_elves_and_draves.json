@@ -1,13 +1,13 @@
 {
-  "title": "Half Elves and Draves",
   "description": "A Half Elf often seeks to emulate the elven side of their ancestry. Thus they tend to dress in a similar manner to a full elf of the same colour. This means all their equipment costs are doubled. Half Draves follow similar rules.",
-  "makeup": "A Half Elf's skin tone will also indicate their elven component, with at least half of their visible skin that colour.",
   "equipment": "All their equipment costs are doubled.",
-  "life_and_stats": "Half Elves have the same life points and statistics as Humans, except that they take half effect from spirits. This means they resist miracles at twice their level. However if a 2nd level Half Elf was halted by a fifth level priest the maximum duration of effect would still be 10 seconds, a fourth level priest would be unable, of course, to halt the half elf.",
-  "spirit_effects": "Since a Half Elf only has half a spirit, the miracle Total Heal (and variants which perform a similar effect) only cures 72 points of total body life points, and 72 points of locational life points if calmly prepared (and 36 if not). Healing hand is limited to 36 points of damage if prepared, and wound staunch 72 TBLP.",
-  "priests": "If they are priests they only receive half the normal amount of spirits. Half elven priests take twice as many adventures to advance their priestly level, twice as many points to purchase spiritual/priestly abilities post eighth and cannot cast eighth level miracles. This increase in cost also applies to spiritual abilities purchased as a Paladin, or similar.",
-  "lembas": "Half-Elves may eat and benefit from Lembas at a reduced effect, curing only 2 TBLP. They do not however gain the ability to make it.",
   "innate_abilities": "Half Elves do NOT receive any of the elven innate abilities.",
+  "lembas": "Half-Elves may eat and benefit from Lembas at a reduced effect, curing only 2 TBLP. They do not however gain the ability to make it.",
+  "life_and_stats": "Half Elves have the same life points and statistics as Humans, except that they take half effect from spirits. This means they resist miracles at twice their level. However if a 2nd level Half Elf was halted by a fifth level priest the maximum duration of effect would still be 10 seconds, a fourth level priest would be unable, of course, to halt the half elf.",
+  "makeup": "A Half Elf's skin tone will also indicate their elven component, with at least half of their visible skin that colour.",
+  "notes": "The same rules apply to Half Draves as to Half Elves, with appropriate substitution of Drave for Elf references.",
+  "priests": "If they are priests they only receive half the normal amount of spirits. Half elven priests take twice as many adventures to advance their priestly level, twice as many points to purchase spiritual/priestly abilities post eighth and cannot cast eighth level miracles. This increase in cost also applies to spiritual abilities purchased as a Paladin, or similar.",
+  "spirit_effects": "Since a Half Elf only has half a spirit, the miracle Total Heal (and variants which perform a similar effect) only cures 72 points of total body life points, and 72 points of locational life points if calmly prepared (and 36 if not). Healing hand is limited to 36 points of damage if prepared, and wound staunch 72 TBLP.",
   "spirit_possession": "Half Elves clearly do have a spirit.",
-  "notes": "The same rules apply to Half Draves as to Half Elves, with appropriate substitution of Drave for Elf references."
+  "title": "Half Elves and Draves"
 }

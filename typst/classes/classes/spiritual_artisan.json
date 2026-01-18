@@ -1,12 +1,11 @@
 {
-  "title": "Spiritual Artisan",
   "description": "Most Priests can learn to craft artefacts. A few however excel at this, binding the spirits as not just mere trinkets but as true objects of power.",
   "levels": {
     "1": {
       "description": "Gains + 1% chance per level for crafting Spiritual Items (Not teaching scriptures)."
     },
     "2": {
-      "description": "½ level loss from crafting Spiritual items."
+      "description": "\u00bd level loss from crafting Spiritual items."
     },
     "3": {
       "description": "The cost of each roll is reduced by 10%."
@@ -23,10 +22,11 @@
   },
   "post_6th": [
     {
-      "name": "True Spiritual Craftsman",
       "cost": "100",
-      "table": "10",
-      "desc": "May manufacture items with innates of Advanced WFA miracles. The % penalty is twice that of standard items (e.g. 2% per Spirit point) and the number of rolls is doubled as well (e.g. a 4 spirit miracle requires 8 successes)."
+      "desc": "May manufacture items with innates of Advanced WFA miracles. The % penalty is twice that of standard items (e.g. 2% per Spirit point) and the number of rolls is doubled as well (e.g. a 4 spirit miracle requires 8 successes).",
+      "name": "True Spiritual Craftsman",
+      "table": "10"
     }
-  ]
+  ],
+  "title": "Spiritual Artisan"
 }

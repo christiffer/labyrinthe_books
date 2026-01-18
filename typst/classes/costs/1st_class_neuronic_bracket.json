@@ -1,17 +1,17 @@
 {
-    "title": "1st Class Neuronic Bracket",
-    "options": [
-        {
-            "class": "Artisan of the Mind",
-            "costs": {
-                "1": 40,
-                "2": 130,
-                "3": 270,
-                "4": 370,
-                "5": 400,
-                "6": 500
-            },
-            "notes": null
-        }
-    ]
+  "options": [
+    {
+      "class": "Artisan of the Mind",
+      "costs": {
+        "1": 40,
+        "2": 130,
+        "3": 270,
+        "4": 370,
+        "5": 400,
+        "6": 500
+      },
+      "notes": null
+    }
+  ],
+  "title": "1st Class Neuronic Bracket"
 }

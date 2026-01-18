@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Summoner",
   "description": "It is not difficult for a priest to summon Undead, indeed many can conjure Ghouls or Wights, but the Summoner has found ways to reach beyond the simple acts of calling the dead and has mastered the art. Must be able to cast all handbook necromancy miracle and be major sphere necromancy.",
   "levels": {
     "1": {
@@ -25,5 +24,6 @@
     {
       "desc": "May buy innates of advance Necromancy miracles at 10 points per spirit point, or 7 points if either form of Devotion is owned."
     }
-  ]
+  ],
+  "title": "Spiritual Summoner"
 }

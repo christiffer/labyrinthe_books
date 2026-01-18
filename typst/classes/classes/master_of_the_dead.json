@@ -1,5 +1,4 @@
 {
-  "title": "Master of the Dead",
   "description": "Most priests can learn to control the dead, and those that summon them tend to focus on this, and few goodly priests even gain knowledge of it. However a few seek to master this art, regardless of their moral outlook, and understand the power that can be gained from controlling the dead. A priest must have all of the Control Undead tree on their miracle list to buy this class.",
   "levels": {
     "1": {
@@ -26,9 +25,10 @@
       "desc": "May learn Command Undead as a Control Tree neutral miracle. All abilities in the class apply equally to it."
     },
     {
-      "name": "Natural Command",
       "cost": "75",
-      "desc": "May control level 1 undead at will with full verbal for 3 TBLP."
+      "desc": "May control level 1 undead at will with full verbal for 3 TBLP.",
+      "name": "Natural Command"
     }
-  ]
+  ],
+  "title": "Master of the Dead"
 }

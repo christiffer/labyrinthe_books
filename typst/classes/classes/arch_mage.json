@@ -1,5 +1,4 @@
 {
-  "title": "Arch-Mage",
   "description": "The Archmage class is a simple progression along the path of magical power, as wizards train their minds to bend greater amounts of power to their will. The mana gained from this class is not cumulative with mana gained from any other multiclass. This class may be purchased by any Wizard, including High Wizard.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "+36 mana (total), or 48 mana of innates. +2 levels for casting spells (total)."
     }
-  }
+  },
+  "title": "Arch-Mage"
 }

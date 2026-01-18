@@ -1,5 +1,4 @@
 {
-  "title": "Bounty Hunter",
   "description": "Many adventurers look for ways to make money in addition to the basic payment for missions for which they are hired. Those public-spirited mercenaries, who find the actions of mercenaries who slay their comrades, or otherwise act directly against the interests of the relevant authorities, often turn to official bounty-hunting as a way of supplementing their income. These people become wily in the ways of legal bureaucracy, and can often get a greater reward for such an outlaw than the official one. This class is available only to Warriors, Rangers, Archers, scout sub-classes and Forest Guardians.",
   "levels": {
     "1": {
@@ -23,9 +22,10 @@
   },
   "post_6th": [
     {
-      "name": "Enhanced Discern Outlaw",
+      "cost": "50",
       "desc": "May purchased Enhanced Discern Outlaw (as Scout ability).",
-      "cost": "50"
+      "name": "Enhanced Discern Outlaw"
     }
-  ]
+  ],
+  "title": "Bounty Hunter"
 }

@@ -1,12 +1,11 @@
 {
-  "title": "Spiritual Calligrapher",
   "description": "All but a few priests use Scriptures of the Faith, often they may a handsome living writing them, and a few decide that this is a way to ensure they make enough money to become extremely rich.",
   "levels": {
     "1": {
       "description": "Gains + 1% chance per level for wiring Scriptures of the Faith."
     },
     "2": {
-      "description": "½ level loss from writing scriptures of the faith."
+      "description": "\u00bd level loss from writing scriptures of the faith."
     },
     "3": {
       "description": "The cost of each roll is reduced by 10%."
@@ -20,5 +19,6 @@
     "6": {
       "description": "Gains + 5% to making a scripture of the faith if the miracle has been learnt with points."
     }
-  }
+  },
+  "title": "Spiritual Calligrapher"
 }

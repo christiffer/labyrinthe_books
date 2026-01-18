@@ -1,590 +1,590 @@
 [
-    {
-      "available": "ALL",
-      "cost": "35*",
-      "index": "Resistance!Death Rune",
-      "desc": "Resistance to Death Rune (blade rune spell) suffer ½ damage inflicted by the rune upon discharge, and fall unconscious for only 30 seconds per 6 points of damage taken, from 1 minute. Further purchases of the resistance do not lessen the time per 6 pts of damage, but if the damage taken becomes less than 6 points the character does not fall unconscious."
-    },
-    {
-      "available": "ALL",
-      "cost": "20*",
-      "index": "Resistance!Thrall Spells!+1",
-      "desc": "+1 additional Resistance Level to Thrall spells"
-    },
-    {
-      "available": "ALL",
-      "cost": "30*",
-      "index": "Discern Guild Membership",
-      "desc": "Discern if target is member of a specific guild, bought per guild"
-    },
-    {
-      "available": "ALL",
-      "cost": "30*",
-      "index": "Body Purge",
-      "desc": "Body Purge - As Budoka/Monk ability"
-    },
-    {
-      "available": "ALL",
-      "cost": "40*",
-      "index": "Resistance!Power-words!+1",
-      "desc": "+1 Level of Resistance to Power-words"
-    },
-    {
-      "available": "ALL",
-      "cost": "50*",
-      "index": "Resistance!Pain",
-      "desc": "½ (previous) effect from Pain (the 2 MP Ebony spell only)"
-    },
-    {
-      "available": "ALL",
-      "cost": "60*",
-      "index": "Resistance!Soul Lance",
-      "desc": "Resistance to Soul Lance (½ previous effect)"
-    },
-    {
-      "available": "ALL",
-      "cost": "* 60",
-      "index": "Resistance!Halt and Stasis",
-      "desc": "½ (previous) effect from Halt and Stasis"
-    },
-    {
-      "available": "ALL",
-      "cost": "100*",
-      "index": "Resistance!Victims Revenge",
-      "desc": "Resistance (½ damage) Victims Revenge"
-    },
-    {
-      "available": "ALL",
-      "cost": "30",
-      "index": "Resistance!Spirit Bolt",
-      "desc": "1st Resistance to Spirit Bolt (½ (previous) effect))"
-    },
-    {
-      "available": "ALL",
-      "cost": "40",
-      "index": "Immunity!Supernatural Deafness",
-      "desc": "Immunity to Supernatural Deafness"
-    },
-    {
-      "available": "ALL",
-      "cost": "40",
-      "index": "Use Strength with Non-Physical Melee",
-      "desc": "May utilise strength with a non physical melee weapon"
-    },
-    {
-      "available": "ALL",
-      "cost": "40",
-      "index": "Immunity!Call Location Shot",
-      "desc": "Immunity to Call Location Shot, and related abilities"
-    },
-    {
-      "available": "ALL",
-      "cost": "40",
-      "index": "Personal Wards",
-      "desc": "Personal Wards - May use informational powers on self regardless of informational immunities possessed."
-    },
-    {
-      "available": "ALL",
-      "cost": "+40",
-      "index": "Resistance!All but Neuronics!9th Level",
-      "desc": "9th Level Resistance to all bar Neuronics, from 9th level resistance to magic and spirits"
-    },
-    {
-      "available": "ALL",
-      "cost": "",
-      "index": "Lay Believer",
-      "desc": "Lay Believer, may count as a member of a priest professional guild, for the sole purpose of counting as a guild member for that Church's guild special adventures, does not gain any of the guild benefits, but must obey the ethos and restrictions of the guild and be of the same alignment \\[G/N/E\\] of the Church. This may not be bought if the character is already a member of a priest professional guild. This does not allow the character to use guild items for the Church. N.B. This ability may never be set with ISP either permanent or temporary."
-    },
-    {
-      "available": "ALL",
-      "cost": "40*",
-      "index": "Hanger On",
-      "desc": "Hanger On, Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master's permission to buy this ability. N.B. This ability may never be set with ISP either permanent or temporary."
-    },
-    {
-      "available": "ALL",
-      "cost": "50",
-      "index": "Resistance!Touch of Death/Suspend Life",
-      "desc": "1st Resistance to Touch of Death and Suspend Life - T.O.D. goes to a Suspend Life and a Suspend Life goes to a Cause Grievous, etc. SAC/Resistances to Causing may not be applied to the final effect."
-    },
-    {
-      "available": "ALL",
-      "cost": "50",
-      "index": "Resistance!Cause Wound",
-      "desc": "1st Resistance to Cause Wound miracles (½ (previous) effect)"
-    },
-    {
-      "available": "ALL",
-      "cost": "50",
-      "index": "Resistance!Empathic Harm",
-      "desc": "Resistance (½ effect) to Empathic Harm"
-    },
-    {
-      "available": "ALL",
-      "cost": "50",
-      "index": "Immunity!Foul Touch",
-      "desc": "Immunity to Foul Touch"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Immunity!Supernatural Fumble/Disarm",
-      "desc": "Immunity to Supernatural Fumble/Disarm effects"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Immunity!Information Spells",
-      "desc": "Immunity to Information spells (All forms except Detect Magic)"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Immunity!Spiritual Freedom",
-      "desc": "Immunity to Spiritual Freedom (!)"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Immunity!Protection from Spirits",
-      "desc": "Immunity to Protection from Spirits"
-    },
-    {
-      "available": "ALL",
-      "cost": "+30",
-      "index": "Immunity!Stronghold/Hatred",
-      "desc": "Immunity to Stronghold of Good/Hatred from Immunity to Protection  from Spirits"
-    },
-    {
-      "available": "ALL",
-      "cost": "+100",
-      "index": "Immunity!Bar Spirit",
-      "desc": "From Immunity to Strongholds gains immunity to Bar Spirit"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Resistance!Neuronics!9th Level",
-      "desc": "9th level resistance to Neuronics"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Immunity!Subdue Damage",
-      "desc": "Immunity to Subdue Damage due to toughened skull"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Immunity!Emotion Attacks",
-      "desc": "Immunity to Emotion attacks (not Fear or Insanity)"
-    },
-    {
-      "available": "ALL",
-      "cost": "60",
-      "index": "Lightning Reactions",
-      "desc": "Lightning Reactions - Grants Immunity to all Attacks that occur in a Time-Freeze situation"
-    },
-    {
-      "available": "ALL",
-      "cost": "70",
-      "index": "Immunity!Blindness",
-      "desc": "Immunity to Blindness (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "70",
-      "index": "Stability",
-      "desc": "Stability - don't fall over due to Earth Tremor type effects"
-    },
-    {
-      "available": "ALL",
-      "cost": "75",
-      "index": "Immunity!Backstab",
-      "desc": "Immunity to Backstab"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Forget",
-      "desc": "Immunity to Forget (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Natural Cold",
-      "desc": "Immunity to Natural Cold (½ effect supernatural cold effects, not  resistance levels )"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Natural Lightning",
-      "desc": "Immunity to Natural Lightning (½ effect supernatural lightning and blue   mana, not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Brown!½",
-      "desc": "½ Effect from Brown Mana (not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Bronze!½",
-      "desc": "½ Effect from Bronze Mana (not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Green!½",
-      "desc": "½ Effect from Green Mana (not resistance levels or fluids)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Ebony!½",
-      "desc": "½ Effect from Ebony Mana (not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Fear",
-      "desc": "Immunity to Fear (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Petrifaction",
-      "desc": "Immunity to Petrifaction (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Freeze",
-      "desc": "Immunity to Freeze (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Strength Drain",
-      "desc": "Immunity to Strength Drain (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Dexterity Drain",
-      "desc": "Immunity to Dexterity Drain (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Wither",
-      "desc": "Immunity to Wither"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Bless and Curse",
-      "desc": "Immunity to Bless and Curse"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Shadow Plate",
-      "desc": "Immunity to Shadow Plate (6mp black)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Linear Accelerator",
-      "desc": "Immunity to Linear Accelerator"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Rune of Power",
-      "desc": "Immunity to Rune of Power"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Insanity",
-      "desc": "Immunity to Insanity (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Trip and Slip",
-      "desc": "Immunity to Trip and Slip"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Immunity!Induce Spasm",
-      "desc": "Immunity to Induce Spasm"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Silver!½",
-      "desc": "½ Effect Silver Mana"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Jade!½",
-      "desc": "½ Effect Jade Mana"
-    },
-    {
-      "available": "ALL",
-      "cost": "80",
-      "index": "Mana Effect!Gold!½",
-      "desc": "½ Effect Gold Mana"
-    },
-    {
-      "available": "ALL",
-      "cost": "90",
-      "index": "Immunity!Voice of Power",
-      "desc": "Immunity to Voice of Power"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Natural Fire",
-      "desc": "Immunity to Natural Fire (½ effect supernatural fire, not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Involuntary Shape Shifting",
-      "desc": "Immunity to Involuntary Shape Shifting"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Natural Light",
-      "desc": "Immunity to Natural Light (½ effect supernatural light, not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Level Drain",
-      "desc": "Immunity to Level Drain (except from own casting)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Disease",
-      "desc": "Immunity to Disease (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Informational Neuronics",
-      "desc": "Immunity to Informational Neuronics (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Beguile/Befriend/Spiritual Mastery",
-      "desc": "Immunity to Beguile, Befriend and Spiritual Mastery"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Baneful Holy/Unholy Word",
-      "desc": "Immunity to Baneful Holy and Unholy Word (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Natural Acid",
-      "desc": "Immunity to Natural Acid (½ effect supernatural acid)"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Opponent's Aura of Defence",
-      "desc": "Immunity to Opponents \"Aura of Defence\" Spell"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Diminish Spirit",
-      "desc": "Immunity to Diminish Spirit miracle"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Slayer Ability",
-      "desc": "Immunity to Slayer Ability"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Earthpower Informational",
-      "desc": "Immunity to Earthpower informational effects"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Physical Informational",
-      "desc": "Immunity to Physical informational effects"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Immunity!Degeneration Miracle",
-      "desc": "Immunity Degeneration Miracle"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Resistance!Destruction Miracle",
-      "desc": "Resistance (½ effect) to \"Destruction\" Miracle"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Recover Permanent Damage",
-      "desc": "Recover permanent damage after a good night's sleep"
-    },
-    {
-      "available": "ALL",
-      "cost": "100",
-      "index": "Mana Effect!Onyx!½",
-      "desc": "½ Effect Onyx Mana"
-    },
-    {
-      "available": "ALL",
-      "cost": "120",
-      "index": "Immunity!Sleep and Catalepsy",
-      "desc": "Immunity to Sleep and Catalepsy (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "120",
-      "index": "Immunity!Information Miracles",
-      "desc": "Immunity to Information miracles (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "120",
-      "index": "Immunity!Paralysis",
-      "desc": "Immunity to Paralysis (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "120",
-      "index": "Mana Effect!Ivory!½",
-      "desc": "½ Effect Ivory Mana"
-    },
-    {
-      "available": "ALL",
-      "cost": "125",
-      "index": "Mana Effect!Black!½",
-      "desc": "½ Effect from Black Mana (not resistance levels)"
-    },
-    {
-      "available": "ALL",
-      "cost": "125",
-      "index": "Immunity!Loss of Weapon Masteries",
-      "desc": "Immunity to Loss of Weapon Masteries due to visual environment"
-    },
-    {
-      "available": "ALL",
-      "cost": "125",
-      "index": "Immunity!Involuntary Mystical Transportation",
-      "desc": "Immunity to Involuntary Mystical Transportation, e.g. blink other, banishment, void etc."
-    },
-    {
-      "available": "ALL",
-      "cost": "125",
-      "index": "Immunity!Hurricane",
-      "desc": "Immunity to the 10mp blue spell Hurricane"
-    },
-    {
-      "available": "ALL",
-      "cost": "125",
-      "index": "Immunity!Incarna Mortis",
-      "desc": "Immunity to \"Incarna Mortis\" Miracle"
-    },
-    {
-      "available": "ALL",
-      "cost": "130",
-      "index": "Immunity!Silence/Dumbness/Slow",
-      "desc": "Immunity to Silence/Dumbness and Slow (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "140",
-      "index": "Immunity!Poison",
-      "desc": "Immunity to Poison (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "150",
-      "index": "Resistance!Sever/Loc to Zero",
-      "desc": "st Resistance to Sever/Loc to Zero. Sever now inflicts Location to Zero, 1 and Loc to Zero now inflicts half of a location's current life. Note the damage suffered is based on the remaining life of a location not the starting value."
-    },
-    {
-      "available": "ALL",
-      "cost": "150",
-      "index": "Mana Effect!Grey!½",
-      "desc": "½ Effect Grey Mana"
-    },
-    {
-      "available": "ALL",
-      "cost": "150",
-      "index": "Immunity!Repels",
-      "desc": "Immunity to Repels (all forms)"
-    },
-    {
-      "available": "ALL",
-      "cost": "225",
-      "index": "Immunity!Non-Published Dispelling",
-      "desc": "Immunity to Non Published Dispelling Effects targeted on Self or targeted on spells cast on self, or summoned things to be used by self, but not embodiments"
-    },
-    {
-      "available": "ALL bar Ancient Folk",
-      "cost": "100",
-      "index": "Resistance!Ward Pacts",
-      "desc": "Resistance to Ward Pacts - if broken the character is merely unconscious for one hour (if the effect was meant to be death) or they just take half the normal effect"
-    },
-    {
-      "available": "ALL bar Priest",
-      "cost": "50",
-      "index": "Arcane Celerity",
-      "desc": "Arcane Celerity - MAC always applies vs. purely magical weapon blows"
-    },
-    {
-      "available": "ALL bar Wizard",
-      "cost": "50",
-      "index": "Dextrous Celerity",
-      "desc": "Dextrous Celerity - DAC always applies vs. weapons blows if the character is able to move his body by his own free will."
-    },
-    {
-      "available": "ALL bar Wizard",
-      "cost": "60",
-      "index": "Distancing Combat",
-      "desc": "Distancing Combat - whilst using a weapon of at least 30\" in length the character can reduce damage from an opponent's unarmed combat (or monster's hand attack) by 6 points."
-    },
-    {
-      "available": "ALL bar Wizard",
-      "cost": "80",
-      "index": "Spiritual Celerity",
-      "desc": "Spiritual Celerity - SAC always applies vs. purely spiritual weapon blows"
-    },
-    {
-      "available": "ALL bar Wizard",
-      "cost": "125",
-      "index": "Fortitude",
-      "desc": "Fortitude - PAC always applies vs. weapons blows with a physical component"
-    },
-    {
-      "available": "ALL Good/Evil",
-      "cost": "50",
-      "index": "Immunity!Sabre Blast",
-      "desc": "Immunity to the blast effect of Sabre of Darkness & Deceit or Sabre of Light & Truth"
-    }
-  ]
+  {
+    "available": "ALL",
+    "cost": "35*",
+    "desc": "Resistance to Death Rune (blade rune spell) suffer \u00bd damage inflicted by the rune upon discharge, and fall unconscious for only 30 seconds per 6 points of damage taken, from 1 minute. Further purchases of the resistance do not lessen the time per 6 pts of damage, but if the damage taken becomes less than 6 points the character does not fall unconscious.",
+    "index": "Resistance!Death Rune"
+  },
+  {
+    "available": "ALL",
+    "cost": "20*",
+    "desc": "+1 additional Resistance Level to Thrall spells",
+    "index": "Resistance!Thrall Spells!+1"
+  },
+  {
+    "available": "ALL",
+    "cost": "30*",
+    "desc": "Discern if target is member of a specific guild, bought per guild",
+    "index": "Discern Guild Membership"
+  },
+  {
+    "available": "ALL",
+    "cost": "30*",
+    "desc": "Body Purge - As Budoka/Monk ability",
+    "index": "Body Purge"
+  },
+  {
+    "available": "ALL",
+    "cost": "40*",
+    "desc": "+1 Level of Resistance to Power-words",
+    "index": "Resistance!Power-words!+1"
+  },
+  {
+    "available": "ALL",
+    "cost": "50*",
+    "desc": "\u00bd (previous) effect from Pain (the 2 MP Ebony spell only)",
+    "index": "Resistance!Pain"
+  },
+  {
+    "available": "ALL",
+    "cost": "60*",
+    "desc": "Resistance to Soul Lance (\u00bd previous effect)",
+    "index": "Resistance!Soul Lance"
+  },
+  {
+    "available": "ALL",
+    "cost": "* 60",
+    "desc": "\u00bd (previous) effect from Halt and Stasis",
+    "index": "Resistance!Halt and Stasis"
+  },
+  {
+    "available": "ALL",
+    "cost": "100*",
+    "desc": "Resistance (\u00bd damage) Victims Revenge",
+    "index": "Resistance!Victims Revenge"
+  },
+  {
+    "available": "ALL",
+    "cost": "30",
+    "desc": "1st Resistance to Spirit Bolt (\u00bd (previous) effect))",
+    "index": "Resistance!Spirit Bolt"
+  },
+  {
+    "available": "ALL",
+    "cost": "40",
+    "desc": "Immunity to Supernatural Deafness",
+    "index": "Immunity!Supernatural Deafness"
+  },
+  {
+    "available": "ALL",
+    "cost": "40",
+    "desc": "May utilise strength with a non physical melee weapon",
+    "index": "Use Strength with Non-Physical Melee"
+  },
+  {
+    "available": "ALL",
+    "cost": "40",
+    "desc": "Immunity to Call Location Shot, and related abilities",
+    "index": "Immunity!Call Location Shot"
+  },
+  {
+    "available": "ALL",
+    "cost": "40",
+    "desc": "Personal Wards - May use informational powers on self regardless of informational immunities possessed.",
+    "index": "Personal Wards"
+  },
+  {
+    "available": "ALL",
+    "cost": "+40",
+    "desc": "9th Level Resistance to all bar Neuronics, from 9th level resistance to magic and spirits",
+    "index": "Resistance!All but Neuronics!9th Level"
+  },
+  {
+    "available": "ALL",
+    "cost": "",
+    "desc": "Lay Believer, may count as a member of a priest professional guild, for the sole purpose of counting as a guild member for that Church's guild special adventures, does not gain any of the guild benefits, but must obey the ethos and restrictions of the guild and be of the same alignment \\[G/N/E\\] of the Church. This may not be bought if the character is already a member of a priest professional guild. This does not allow the character to use guild items for the Church. N.B. This ability may never be set with ISP either permanent or temporary.",
+    "index": "Lay Believer"
+  },
+  {
+    "available": "ALL",
+    "cost": "40*",
+    "desc": "Hanger On, Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master's permission to buy this ability. N.B. This ability may never be set with ISP either permanent or temporary.",
+    "index": "Hanger On"
+  },
+  {
+    "available": "ALL",
+    "cost": "50",
+    "desc": "1st Resistance to Touch of Death and Suspend Life - T.O.D. goes to a Suspend Life and a Suspend Life goes to a Cause Grievous, etc. SAC/Resistances to Causing may not be applied to the final effect.",
+    "index": "Resistance!Touch of Death/Suspend Life"
+  },
+  {
+    "available": "ALL",
+    "cost": "50",
+    "desc": "1st Resistance to Cause Wound miracles (\u00bd (previous) effect)",
+    "index": "Resistance!Cause Wound"
+  },
+  {
+    "available": "ALL",
+    "cost": "50",
+    "desc": "Resistance (\u00bd effect) to Empathic Harm",
+    "index": "Resistance!Empathic Harm"
+  },
+  {
+    "available": "ALL",
+    "cost": "50",
+    "desc": "Immunity to Foul Touch",
+    "index": "Immunity!Foul Touch"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Immunity to Supernatural Fumble/Disarm effects",
+    "index": "Immunity!Supernatural Fumble/Disarm"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Immunity to Information spells (All forms except Detect Magic)",
+    "index": "Immunity!Information Spells"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Immunity to Spiritual Freedom (!)",
+    "index": "Immunity!Spiritual Freedom"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Immunity to Protection from Spirits",
+    "index": "Immunity!Protection from Spirits"
+  },
+  {
+    "available": "ALL",
+    "cost": "+30",
+    "desc": "Immunity to Stronghold of Good/Hatred from Immunity to Protection  from Spirits",
+    "index": "Immunity!Stronghold/Hatred"
+  },
+  {
+    "available": "ALL",
+    "cost": "+100",
+    "desc": "From Immunity to Strongholds gains immunity to Bar Spirit",
+    "index": "Immunity!Bar Spirit"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "9th level resistance to Neuronics",
+    "index": "Resistance!Neuronics!9th Level"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Immunity to Subdue Damage due to toughened skull",
+    "index": "Immunity!Subdue Damage"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Immunity to Emotion attacks (not Fear or Insanity)",
+    "index": "Immunity!Emotion Attacks"
+  },
+  {
+    "available": "ALL",
+    "cost": "60",
+    "desc": "Lightning Reactions - Grants Immunity to all Attacks that occur in a Time-Freeze situation",
+    "index": "Lightning Reactions"
+  },
+  {
+    "available": "ALL",
+    "cost": "70",
+    "desc": "Immunity to Blindness (all forms)",
+    "index": "Immunity!Blindness"
+  },
+  {
+    "available": "ALL",
+    "cost": "70",
+    "desc": "Stability - don't fall over due to Earth Tremor type effects",
+    "index": "Stability"
+  },
+  {
+    "available": "ALL",
+    "cost": "75",
+    "desc": "Immunity to Backstab",
+    "index": "Immunity!Backstab"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Forget (all forms)",
+    "index": "Immunity!Forget"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Natural Cold (\u00bd effect supernatural cold effects, not  resistance levels )",
+    "index": "Immunity!Natural Cold"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Natural Lightning (\u00bd effect supernatural lightning and blue   mana, not resistance levels)",
+    "index": "Immunity!Natural Lightning"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect from Brown Mana (not resistance levels)",
+    "index": "Mana Effect!Brown!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect from Bronze Mana (not resistance levels)",
+    "index": "Mana Effect!Bronze!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect from Green Mana (not resistance levels or fluids)",
+    "index": "Mana Effect!Green!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect from Ebony Mana (not resistance levels)",
+    "index": "Mana Effect!Ebony!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Fear (all forms)",
+    "index": "Immunity!Fear"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Petrifaction (all forms)",
+    "index": "Immunity!Petrifaction"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Freeze (all forms)",
+    "index": "Immunity!Freeze"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Strength Drain (all forms)",
+    "index": "Immunity!Strength Drain"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Dexterity Drain (all forms)",
+    "index": "Immunity!Dexterity Drain"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Wither",
+    "index": "Immunity!Wither"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Bless and Curse",
+    "index": "Immunity!Bless and Curse"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Shadow Plate (6mp black)",
+    "index": "Immunity!Shadow Plate"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Linear Accelerator",
+    "index": "Immunity!Linear Accelerator"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Rune of Power",
+    "index": "Immunity!Rune of Power"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Insanity (all forms)",
+    "index": "Immunity!Insanity"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Trip and Slip",
+    "index": "Immunity!Trip and Slip"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "Immunity to Induce Spasm",
+    "index": "Immunity!Induce Spasm"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect Silver Mana",
+    "index": "Mana Effect!Silver!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect Jade Mana",
+    "index": "Mana Effect!Jade!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "80",
+    "desc": "\u00bd Effect Gold Mana",
+    "index": "Mana Effect!Gold!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "90",
+    "desc": "Immunity to Voice of Power",
+    "index": "Immunity!Voice of Power"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Natural Fire (\u00bd effect supernatural fire, not resistance levels)",
+    "index": "Immunity!Natural Fire"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Involuntary Shape Shifting",
+    "index": "Immunity!Involuntary Shape Shifting"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Natural Light (\u00bd effect supernatural light, not resistance levels)",
+    "index": "Immunity!Natural Light"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Level Drain (except from own casting)",
+    "index": "Immunity!Level Drain"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Disease (all forms)",
+    "index": "Immunity!Disease"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Informational Neuronics (all forms)",
+    "index": "Immunity!Informational Neuronics"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Beguile, Befriend and Spiritual Mastery",
+    "index": "Immunity!Beguile/Befriend/Spiritual Mastery"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Baneful Holy and Unholy Word (all forms)",
+    "index": "Immunity!Baneful Holy/Unholy Word"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Natural Acid (\u00bd effect supernatural acid)",
+    "index": "Immunity!Natural Acid"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Opponents \"Aura of Defence\" Spell",
+    "index": "Immunity!Opponent's Aura of Defence"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Diminish Spirit miracle",
+    "index": "Immunity!Diminish Spirit"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Slayer Ability",
+    "index": "Immunity!Slayer Ability"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Earthpower informational effects",
+    "index": "Immunity!Earthpower Informational"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity to Physical informational effects",
+    "index": "Immunity!Physical Informational"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Immunity Degeneration Miracle",
+    "index": "Immunity!Degeneration Miracle"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Resistance (\u00bd effect) to \"Destruction\" Miracle",
+    "index": "Resistance!Destruction Miracle"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "Recover permanent damage after a good night's sleep",
+    "index": "Recover Permanent Damage"
+  },
+  {
+    "available": "ALL",
+    "cost": "100",
+    "desc": "\u00bd Effect Onyx Mana",
+    "index": "Mana Effect!Onyx!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "120",
+    "desc": "Immunity to Sleep and Catalepsy (all forms)",
+    "index": "Immunity!Sleep and Catalepsy"
+  },
+  {
+    "available": "ALL",
+    "cost": "120",
+    "desc": "Immunity to Information miracles (all forms)",
+    "index": "Immunity!Information Miracles"
+  },
+  {
+    "available": "ALL",
+    "cost": "120",
+    "desc": "Immunity to Paralysis (all forms)",
+    "index": "Immunity!Paralysis"
+  },
+  {
+    "available": "ALL",
+    "cost": "120",
+    "desc": "\u00bd Effect Ivory Mana",
+    "index": "Mana Effect!Ivory!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "125",
+    "desc": "\u00bd Effect from Black Mana (not resistance levels)",
+    "index": "Mana Effect!Black!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "125",
+    "desc": "Immunity to Loss of Weapon Masteries due to visual environment",
+    "index": "Immunity!Loss of Weapon Masteries"
+  },
+  {
+    "available": "ALL",
+    "cost": "125",
+    "desc": "Immunity to Involuntary Mystical Transportation, e.g. blink other, banishment, void etc.",
+    "index": "Immunity!Involuntary Mystical Transportation"
+  },
+  {
+    "available": "ALL",
+    "cost": "125",
+    "desc": "Immunity to the 10mp blue spell Hurricane",
+    "index": "Immunity!Hurricane"
+  },
+  {
+    "available": "ALL",
+    "cost": "125",
+    "desc": "Immunity to \"Incarna Mortis\" Miracle",
+    "index": "Immunity!Incarna Mortis"
+  },
+  {
+    "available": "ALL",
+    "cost": "130",
+    "desc": "Immunity to Silence/Dumbness and Slow (all forms)",
+    "index": "Immunity!Silence/Dumbness/Slow"
+  },
+  {
+    "available": "ALL",
+    "cost": "140",
+    "desc": "Immunity to Poison (all forms)",
+    "index": "Immunity!Poison"
+  },
+  {
+    "available": "ALL",
+    "cost": "150",
+    "desc": "st Resistance to Sever/Loc to Zero. Sever now inflicts Location to Zero, 1 and Loc to Zero now inflicts half of a location's current life. Note the damage suffered is based on the remaining life of a location not the starting value.",
+    "index": "Resistance!Sever/Loc to Zero"
+  },
+  {
+    "available": "ALL",
+    "cost": "150",
+    "desc": "\u00bd Effect Grey Mana",
+    "index": "Mana Effect!Grey!\u00bd"
+  },
+  {
+    "available": "ALL",
+    "cost": "150",
+    "desc": "Immunity to Repels (all forms)",
+    "index": "Immunity!Repels"
+  },
+  {
+    "available": "ALL",
+    "cost": "225",
+    "desc": "Immunity to Non Published Dispelling Effects targeted on Self or targeted on spells cast on self, or summoned things to be used by self, but not embodiments",
+    "index": "Immunity!Non-Published Dispelling"
+  },
+  {
+    "available": "ALL bar Ancient Folk",
+    "cost": "100",
+    "desc": "Resistance to Ward Pacts - if broken the character is merely unconscious for one hour (if the effect was meant to be death) or they just take half the normal effect",
+    "index": "Resistance!Ward Pacts"
+  },
+  {
+    "available": "ALL bar Priest",
+    "cost": "50",
+    "desc": "Arcane Celerity - MAC always applies vs. purely magical weapon blows",
+    "index": "Arcane Celerity"
+  },
+  {
+    "available": "ALL bar Wizard",
+    "cost": "50",
+    "desc": "Dextrous Celerity - DAC always applies vs. weapons blows if the character is able to move his body by his own free will.",
+    "index": "Dextrous Celerity"
+  },
+  {
+    "available": "ALL bar Wizard",
+    "cost": "60",
+    "desc": "Distancing Combat - whilst using a weapon of at least 30\" in length the character can reduce damage from an opponent's unarmed combat (or monster's hand attack) by 6 points.",
+    "index": "Distancing Combat"
+  },
+  {
+    "available": "ALL bar Wizard",
+    "cost": "80",
+    "desc": "Spiritual Celerity - SAC always applies vs. purely spiritual weapon blows",
+    "index": "Spiritual Celerity"
+  },
+  {
+    "available": "ALL bar Wizard",
+    "cost": "125",
+    "desc": "Fortitude - PAC always applies vs. weapons blows with a physical component",
+    "index": "Fortitude"
+  },
+  {
+    "available": "ALL Good/Evil",
+    "cost": "50",
+    "desc": "Immunity to the blast effect of Sabre of Darkness & Deceit or Sabre of Light & Truth",
+    "index": "Immunity!Sabre Blast"
+  }
+]

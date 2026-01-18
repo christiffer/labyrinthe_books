@@ -1,5 +1,4 @@
 {
-  "title": "One with Nature",
   "description": "Closely tied to the world the Druid is able to draw power from the natural world about them.",
   "levels": {
     "1": {
@@ -9,7 +8,7 @@
       "description": "Earthpower from this pool regenerates at 1pt/60 minutes. This is not cumulative with any other power regen or meditation."
     },
     "3": {
-      "description": "Power drawn ½ levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the druid's own normal Earthpower."
+      "description": "Power drawn \u00bd levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the druid's own normal Earthpower."
     },
     "4": {
       "description": "Earthpower now regenerates at 1/30 minutes."
@@ -20,5 +19,6 @@
     "6": {
       "description": "Earthpower now regenerates at a rate of 1/5 minutes."
     }
-  }
+  },
+  "title": "One with Nature"
 }

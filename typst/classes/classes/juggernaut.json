@@ -1,5 +1,4 @@
 {
-  "title": "Juggernaut",
   "description": "Some are focussed on never giving in, never surrendering, so determined they will push through almost anything thrown at them. These become unstoppable Juggernauts.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "Focussed Determination now lasts 30 seconds."
     }
-  }
+  },
+  "title": "Juggernaut"
 }

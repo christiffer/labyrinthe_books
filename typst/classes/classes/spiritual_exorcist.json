@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Exorcist",
   "description": "Priests often face undead in the course of their mercenary missions, and Exorcists are adept at dealing with them. To begin this class a priest must have all Handbook Dismissal Tree Miracles on their list and Major Sphere Dismissal.",
   "levels": {
     "1": {
@@ -25,5 +24,6 @@
     {
       "desc": "May buy innates of advanced Dismissal Sphere miracles at 10 points per spirit point, or 7 points per spirit point if either form of Devotion is owned."
     }
-  ]
+  ],
+  "title": "Spiritual Exorcist"
 }

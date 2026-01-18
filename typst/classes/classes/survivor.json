@@ -1,5 +1,4 @@
 {
-  "title": "Survivor",
   "description": "Mercenaries are hardy bunch, hard to kill and even harder to keep dead. However a few out there truly cling to life with every inch of their body and being.",
   "levels": {
     "1": {
@@ -23,10 +22,11 @@
   },
   "post_6th": [
     {
-      "name": "Recuperate (At Will)",
-      "desc": "Recuperate becomes at will.",
       "cost": "100",
+      "desc": "Recuperate becomes at will.",
+      "name": "Recuperate (At Will)",
       "table": "9"
     }
-  ]
+  ],
+  "title": "Survivor"
 }

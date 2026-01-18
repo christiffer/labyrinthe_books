@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Dominator",
   "description": "A priestly specialist in the arts of Dominion miracles. In order to take this class the priest must possess all Handbook Dominion Tree Miracles and Major Sphere Domination.",
   "levels": {
     "1": {
@@ -24,13 +23,12 @@
   "post_6th": [
     {
       "desc": "May buy innates of 'advanced' Dominion sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
-
     },
     {
-      "name": "Eye for Weakness",
+      "cost": "60",
       "desc": "From Gauge spirit. Costs 3 TBLP and reveals a targets level of resistance to Dominion miracles.",
-      "cost": "60"
-
+      "name": "Eye for Weakness"
     }
-  ]
+  ],
+  "title": "Spiritual Dominator"
 }

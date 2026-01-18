@@ -1,12 +1,11 @@
 {
-  "title": "Artisan of the Mind",
   "description": "Only recently have those with powers of the mind learnt to bind their powers to crystals for others to use them, but with those secrets being unlocked some have chosen to master them.",
   "levels": {
     "1": {
       "description": "Gains + 1% chance per level for crafting Neuronic items."
     },
     "2": {
-      "description": "½ level loss from crafting Neuronic items."
+      "description": "\u00bd level loss from crafting Neuronic items."
     },
     "3": {
       "description": "The cost of each roll is reduced by 10%."
@@ -23,9 +22,10 @@
   },
   "post_6th": [
     {
-      "name": "True Craftsman",
+      "cost": "100",
       "desc": "May now make items with innates of any published neuronic ability. These however have double the normal percentage penalty and require twice as many rolls as normal.",
-      "cost": "100"
+      "name": "True Craftsman"
     }
-  ]
+  ],
+  "title": "Artisan of the Mind"
 }

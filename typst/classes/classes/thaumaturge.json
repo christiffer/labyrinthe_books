@@ -1,5 +1,4 @@
 {
-  "title": "Thaumaturge",
   "description": "The Thaumaturge class represents the development of a dedicated wizard's magical powers - a wizard who is a full Thaumaturge can truly claim to be a master of magic. Wizards who purchase this class cannot ever enter the Warrior or Scout brackets.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "When buying new glyphs (not innates) with points, now pays: 5 points per mana point for spells of 10 mana or less, or 50 + 3 points per mana point above 10 for higher level spells. This replaces the tables Buy New Glyph Ability - so acquiring the Incineration glyph would cost a Red Thaumaturge 50 + 3x7 = 71 points, rather than 95."
     }
-  }
+  },
+  "title": "Thaumaturge"
 }

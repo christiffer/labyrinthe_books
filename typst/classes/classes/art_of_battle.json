@@ -1,10 +1,5 @@
 {
-  "title": "Art of Battle",
   "description": "Many warriors learn how to evade arrows, or remain steady on an uneven floor, or even avoid blows. However those that master these ways can turn these tricks to their advantage in combat.",
-  "notes": [
-    "Must have Daring Deed.",
-    "May not leave the Warrior Bracket."
-  ],
   "levels": {
     "1": {
       "description": "Gains 3 casting stamina per level for use with Daring Deed only."
@@ -25,11 +20,16 @@
       "description": "Daring Deed may now be used for Force Majeure vs. one opponent."
     }
   },
+  "notes": [
+    "Must have Daring Deed.",
+    "May not leave the Warrior Bracket."
+  ],
   "post_6th": [
     {
-      "name": "Extra Wary",
+      "cost": "80",
       "desc": "Trap Wary gained from level four may now be enhanced to Enhanced Trap Wary for an extra 6 TBLP.",
-      "cost": "80"
+      "name": "Extra Wary"
     }
-  ]
+  ],
+  "title": "Art of Battle"
 }

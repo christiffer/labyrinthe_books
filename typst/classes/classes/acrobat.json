@@ -1,5 +1,4 @@
 {
-  "title": "Acrobat",
   "description": "Although most acrobats earn their livings through their athletic skills, it is not uncommon for naturally agile adventurers to spend a little time learning acrobatic skills to enhance their physical prowess.",
   "levels": {
     "1": {
@@ -23,9 +22,10 @@
   },
   "post_6th": [
     {
-      "name": "Agility",
+      "cost": "50",
       "desc": "DAC gained at level 1 will now go above Max AC 12, and is still considered AC.",
-      "cost": "50"
+      "name": "Agility"
     }
-  ]
+  ],
+  "title": "Acrobat"
 }

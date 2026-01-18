@@ -1,17 +1,17 @@
 {
-    "title": "Any of Goodly Alignment",
-    "options": [
-        {
-            "class": "Demon-Slayer",
-            "costs": {
-                "1": 100,
-                "2": 140,
-                "3": 190,
-                "4": 325,
-                "5": 405,
-                "6": 650
-            },
-            "notes": null
-        }
-    ]
+  "options": [
+    {
+      "class": "Demon-Slayer",
+      "costs": {
+        "1": 100,
+        "2": 140,
+        "3": 190,
+        "4": 325,
+        "5": 405,
+        "6": 650
+      },
+      "notes": null
+    }
+  ],
+  "title": "Any of Goodly Alignment"
 }

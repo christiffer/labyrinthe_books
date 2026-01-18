@@ -1,44 +1,80 @@
 {
-  "title": "Very Well Equipped",
   "description": "Scouts of all sorts are often the best people to get potion supplies from - if they can't manufacture the necessary type themselves, they often know someone who can. Needless to say those with such contacts are always very wellequipped themselves. There are three branches of this multi-class, one branch each for healing, general potions and poisons. These classes are only available to scout sub-classes and Witches, and the poison branch may not be purchased by Goodly characters.",
-  "versions": [
-    {
-      "title": "Healing",
-      "levels": {
-        "1": { "description": "Starts each adventure with three doses of adventure temp 6pt cure potions per level of multi class (no cards issued). Potions from this class may be distilled if the Distilling skill is owned." },
-        "2": { "description": "Starts adventure with two doses of 2pt locational cure potions (cure no tblp) per level of multiclass, as above. (15, ∞) for each batch of two." },
-        "3": { "description": "Starts adventure with three doses of 12pt tblp cure potions per level of multiclass, as above. (30, ∞) for each batch of three." },
-        "4": { "description": "Starts adventure with one dose of Resuscitation Balm per level of multiclass, as above (10, ∞)." },
-        "5": { "description": "Starts adventure with one dose of 18pt tblp cure potion per level of multiclass, as above (10, ∞)." },
-        "6": { "description": "Starts adventure with one dose of Anti Venom True which negates any and all poisons in the system of the drinker before they have kicked-in, and also removes any ongoing poison effects such as Blindness, per two levels of multiclass, as above (20, 6)." }
-      }
-    },
-    {
-      "title": "Poison",
-      "levels": {
-        "1": { "description": "Starts each adventure with two doses of Blade or Ingestive Venom '4' per level of multi-class, which are adventure temp (no cards issued) (15,∞). Potions from this class may be distilled if the Distilling skill is owned." },
-        "2": { "description": "Starts each adventure with one dose of Nerve Venom or Wooden Horse per level of multi-class, as above (15, ∞)" },
-        "3": { "description": "Starts each adventure with two doses of Blade or Ingestive Venom '6' per level (20, ∞)." },
-        "4": { "description": "Starts each adventure with one dose of Coating Poison '6' per level (15, 6)" },
-        "5": { "description": "Starts each adventure with one dose of Blade or Ingestive Venom '8' per level (25, 6)." },
-        "6": { "description": "Starts each adventure with one dose of Ingestive Death Poison, which slays the drinker 30 seconds after ingestion, as above (40, 3)." }
-      }
-    },
-    {
-      "title": "General",
-      "levels": {
-        "1": { "description": "Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion antidotes (as handbook) per level of multiclass, which are adventure temp only (no cards issued) (5, ∞). Potions from this class may be distilled if the Distilling skill is owned." },
-        "2": { "description": "Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion (as handbook) per level of multiclass, as above (5, ∞)." },
-        "3": { "description": "Starts each adventure with two doses of any of Strength, Dexterity or Endurance potions per level of multiclass, as above. (20, ∞)." },
-        "4": { "description": "Starts each adventure with one dose of any of Deadening Elixir, Hyper Action, or Super Endurance potions, detailed below, per level of multiclass, as above (additional doses may be bought at 20 points each, to a maximum of four of each type)." },
-        "5": { "description": "Starts each adventure with one dose of Assisted Climb potion which is a salve functioning as per a single use of the tables ability Assisted Climb per level of multiclass, as above. (20, ∞)." },
-        "6": { "description": "Starts each adventure with one dose of Protection from Psionics potion (25, 3)." }
-      }
-    }
-  ],
   "post_6th": [
     {
       "desc": "May for 10pts per Difficulty Level of a potion type gain a Well Equipped Batch of that type. This cost is halved if the purchaser possesses the recipe already themselves."
+    }
+  ],
+  "title": "Very Well Equipped",
+  "versions": [
+    {
+      "levels": {
+        "1": {
+          "description": "Starts each adventure with three doses of adventure temp 6pt cure potions per level of multi class (no cards issued). Potions from this class may be distilled if the Distilling skill is owned."
+        },
+        "2": {
+          "description": "Starts adventure with two doses of 2pt locational cure potions (cure no tblp) per level of multiclass, as above. (15, \u221e) for each batch of two."
+        },
+        "3": {
+          "description": "Starts adventure with three doses of 12pt tblp cure potions per level of multiclass, as above. (30, \u221e) for each batch of three."
+        },
+        "4": {
+          "description": "Starts adventure with one dose of Resuscitation Balm per level of multiclass, as above (10, \u221e)."
+        },
+        "5": {
+          "description": "Starts adventure with one dose of 18pt tblp cure potion per level of multiclass, as above (10, \u221e)."
+        },
+        "6": {
+          "description": "Starts adventure with one dose of Anti Venom True which negates any and all poisons in the system of the drinker before they have kicked-in, and also removes any ongoing poison effects such as Blindness, per two levels of multiclass, as above (20, 6)."
+        }
+      },
+      "title": "Healing"
+    },
+    {
+      "levels": {
+        "1": {
+          "description": "Starts each adventure with two doses of Blade or Ingestive Venom '4' per level of multi-class, which are adventure temp (no cards issued) (15,\u221e). Potions from this class may be distilled if the Distilling skill is owned."
+        },
+        "2": {
+          "description": "Starts each adventure with one dose of Nerve Venom or Wooden Horse per level of multi-class, as above (15, \u221e)"
+        },
+        "3": {
+          "description": "Starts each adventure with two doses of Blade or Ingestive Venom '6' per level (20, \u221e)."
+        },
+        "4": {
+          "description": "Starts each adventure with one dose of Coating Poison '6' per level (15, 6)"
+        },
+        "5": {
+          "description": "Starts each adventure with one dose of Blade or Ingestive Venom '8' per level (25, 6)."
+        },
+        "6": {
+          "description": "Starts each adventure with one dose of Ingestive Death Poison, which slays the drinker 30 seconds after ingestion, as above (40, 3)."
+        }
+      },
+      "title": "Poison"
+    },
+    {
+      "levels": {
+        "1": {
+          "description": "Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion antidotes (as handbook) per level of multiclass, which are adventure temp only (no cards issued) (5, \u221e). Potions from this class may be distilled if the Distilling skill is owned."
+        },
+        "2": {
+          "description": "Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion (as handbook) per level of multiclass, as above (5, \u221e)."
+        },
+        "3": {
+          "description": "Starts each adventure with two doses of any of Strength, Dexterity or Endurance potions per level of multiclass, as above. (20, \u221e)."
+        },
+        "4": {
+          "description": "Starts each adventure with one dose of any of Deadening Elixir, Hyper Action, or Super Endurance potions, detailed below, per level of multiclass, as above (additional doses may be bought at 20 points each, to a maximum of four of each type)."
+        },
+        "5": {
+          "description": "Starts each adventure with one dose of Assisted Climb potion which is a salve functioning as per a single use of the tables ability Assisted Climb per level of multiclass, as above. (20, \u221e)."
+        },
+        "6": {
+          "description": "Starts each adventure with one dose of Protection from Psionics potion (25, 3)."
+        }
+      },
+      "title": "General"
     }
   ]
 }

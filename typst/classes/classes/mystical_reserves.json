@@ -1,5 +1,4 @@
 {
-  "title": "Mystical Reserves",
   "description": "Often in the life of a mercenary they are required to draw on their own fortitude and stamina, be it to cast spells, surge through pain, or other reasons. Some find deeper reserves they can tap into.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "Casting Stamina now recovers at a rate of 1 per 5 minutes."
     }
-  }
+  },
+  "title": "Mystical Reserves"
 }

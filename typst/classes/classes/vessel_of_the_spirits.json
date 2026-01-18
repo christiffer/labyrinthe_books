@@ -1,5 +1,4 @@
 {
-  "title": "Vessel of the Spirits",
   "description": "While all priests are able to use and channel spirits a few learn to draw upon them in a different way. They call the spirits tied closely to their patron so they can draw them back as needed.",
   "levels": {
     "1": {
@@ -9,7 +8,7 @@
       "description": "Spirits from this pool regenerate at 1pt/60 minutes. This is not cumulative with any other power regen or meditation."
     },
     "3": {
-      "description": "Power drawn ½ levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the priests own normal spirits."
+      "description": "Power drawn \u00bd levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the priests own normal spirits."
     },
     "4": {
       "description": "Spirits now regenerate at 1/30 minutes."
@@ -20,5 +19,6 @@
     "6": {
       "description": "Spirits now regenerate at a rate of 1/5 minutes."
     }
-  }
+  },
+  "title": "Vessel of the Spirits"
 }

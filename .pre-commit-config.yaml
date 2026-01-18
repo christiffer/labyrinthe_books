@@ -1,0 +1,15 @@
+repos:
+  # JSON validation
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-json
+        name: Validate JSON files
+      - id: pretty-format-json
+        name: Format JSON files
+        args: [--autofix, --indent, "2"]
+      - id: end-of-file-fixer
+        name: Fix end of file
+      - id: trailing-whitespace
+        name: Trim trailing whitespace
+

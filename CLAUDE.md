@@ -1,0 +1,84 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project Overview
+
+This repository contains Typst source files for Labyrinthe live role-playing game rulebooks. Each book is a self-contained Typst document in the `typst/` directory.
+
+## Build Commands
+
+Build a specific rulebook locally:
+```sh
+cd typst/
+typst compile classes.typ           # Build Evolution (Classes) book
+typst compile races.typ             # Build Evolution (Races) book
+```
+
+With version metadata (as used in CI):
+```sh
+typst compile classes.typ --input version=1.0.0 --input date="Jan 2026"
+```
+
+## Architecture
+
+### Book Entry Points
+Each book has a root `.typ` file in `typst/`:
+- `typst/classes.typ` - Evolution (Classes) rulebook
+- `typst/races.typ` - Evolution (Races) rulebook
+
+These import the shared `doc.typ` template and include chapter files from their respective subdirectories.
+
+### Shared Components
+- `typst/doc.typ` - Document template (page layout, headers, footers, heading styles)
+- `typst/functions.typ` - Reusable functions for rendering content:
+  - `json_to_table()` - Renders ability tables from JSON
+  - `json_to_class()` - Renders complete class definitions from JSON
+  - `class_table()` - Renders class level progression tables
+  - `table_of_costs()` - Renders cost comparison tables
+- `typst/version.typ` - Version/date handling via `sys.inputs`
+
+### Data-Driven Content
+Class and ability data is stored in JSON files and rendered programmatically:
+- `typst/classes/classes/*.json` - Individual class definitions
+- `typst/classes/tables/*.json` - Ability tables
+- `typst/classes/costs/*.json` - Class cost tables
+
+JSON structure for classes includes `title`, `description`, `levels` (keyed by level number), optional `versions` for class variants, optional `notes`, and optional `post_6th` abilities.
+
+### Dependencies
+Uses the `in-dexter` package (`@preview/in-dexter:0.7.2`) for index generation.
+
+## Typst Conventions
+
+- Keep content and styling separate; styles are defined in `doc.typ`
+- Use JSON data files for repetitive content like class abilities
+- Encapsulate reusable layouts in functions (see `functions.typ`)
+- Use labels and references (`<label>`, `@label`) for cross-references
+
+## Directory Structure Note
+
+- `old_srcs/` - Legacy rulebook sources being converted from; do not edit
+
+## Agentic Workflow
+
+This project uses **beads** (`bd`) for task tracking. Key commands:
+
+```sh
+bd ready              # Find available work
+bd show <id>          # View issue details
+bd update <id> --status in_progress  # Claim work
+bd close <id>         # Complete work
+bd sync               # Sync with git
+```
+
+See `AGENTS.md` for session completion instructions ("landing the plane").
+
+## Pre-commit Hooks
+
+Pre-commit hooks run automatically on commit:
+- JSON validation and formatting
+- Trailing whitespace removal
+- End-of-file fixing
+
+Run manually with: `pre-commit run --all-files`

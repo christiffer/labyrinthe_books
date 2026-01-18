@@ -1,5 +1,4 @@
 {
-  "title": "Wound Bringer",
   "description": "As the priests of light have their proponents of the healing powers, so too do those of Evil have their masters at bringing harm and death. The causing spirits are most easily used at close range, and as many a priest has found getting close enough to touch the enemy can be very dangerous. As such, those who use this technique often tend to develop a little more stamina. This class is available to any priest who has Major Sphere Causing and all the causing tree miracles on their miracle list.",
   "levels": {
     "1": {
@@ -32,28 +31,29 @@
       "desc": "May buy 'advanced' Causing Sphere miracle innates for 10pts/spirit, or 7pts/spirit if either form of Devotion is owned."
     },
     {
-      "name": "Harbinger of Harm",
       "cost": "75",
-      "desc": "Gains 1 spirit off casting Causing Sphere/Tree miracles (minimum 1). Spirit warriors and wayfinders may use this reduction when assigning causing innates from Wound Bringer, or similar classes."
+      "desc": "Gains 1 spirit off casting Causing Sphere/Tree miracles (minimum 1). Spirit warriors and wayfinders may use this reduction when assigning causing innates from Wound Bringer, or similar classes.",
+      "name": "Harbinger of Harm"
     },
     {
-      "name": "Focussed Causing",
       "cost": "50*",
+      "desc": "1/day a Handbook Causing miracle will change so it now inflicts damage to tblp as normal, but half damage to the touched (or chosen if using Lesser Wings of Darkness), e.g. a Cause Grievous would inflict 36 tblp/18 to the location. In this case SAC applies at 2/1 per point. Immunity to Call Locational Shot applies.",
       "max": 6,
-      "desc": "1/day a Handbook Causing miracle will change so it now inflicts damage to tblp as normal, but half damage to the touched (or chosen if using Lesser Wings of Darkness), e.g. a Cause Grievous would inflict 36 tblp/18 to the location. In this case SAC applies at 2/1 per point. Immunity to Call Locational Shot applies."
+      "name": "Focussed Causing"
     },
     {
-      "name": "Truly Focussed",
       "cost": "50",
-      "table": 10,
-      "desc": "From six innates of Focussed Causing may now use it at will."
+      "desc": "From six innates of Focussed Causing may now use it at will.",
+      "name": "Truly Focussed",
+      "table": 10
     },
     {
-      "name": "Empowered Focussed Causing",
       "cost": "50*",
+      "desc": "Enhanced a single use of Focussed Causing so that it may be used with any published Causing miracle.",
       "max": 3,
-      "table": 11,
-      "desc": "Enhanced a single use of Focussed Causing so that it may be used with any published Causing miracle."
+      "name": "Empowered Focussed Causing",
+      "table": 11
     }
-  ]
+  ],
+  "title": "Wound Bringer"
 }

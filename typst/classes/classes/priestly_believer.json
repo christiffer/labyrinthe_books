@@ -1,5 +1,4 @@
 {
-  "title": "Priestly Believer",
   "description": "This class represents a degree of further devotion from people such as Spirit Warriors and Wayfinders, who are restrained from the full priesthood by their use of bladed weapons. It allows more flexible manipulation of spirits, although not the complete versatility of power points. It is only available to characters in the priest bracket who have no spirit points, nor may they gain such later on. The priestly ability Spiritual Choice is a prerequisite for this class.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "Now has 24 spirits worth of innates as above."
     }
-  }
+  },
+  "title": "Priestly Believer"
 }

@@ -1,5 +1,4 @@
 {
-  "title": "Stalker",
   "description": "This class enhances the natural stealth of the scout, making him an expert in sneaking, stalking and remaining unseen. May be learnt by Assassins, Pathfinders, Beggars, and Thugs.",
   "levels": {
     "1": {
@@ -23,13 +22,14 @@
   },
   "post_6th": [
     {
-      "name": "Additional Stealth Innate",
-      "desc": "May buy additional stealth innates.",
       "cost": "40",
+      "desc": "May buy additional stealth innates.",
+      "name": "Additional Stealth Innate",
       "table": "6"
     },
     {
       "desc": "May acquire 'Even Greater Stealth', 'Stealthy' and 'Hidden Assailant' one table earlier than normal."
     }
-  ]
+  ],
+  "title": "Stalker"
 }

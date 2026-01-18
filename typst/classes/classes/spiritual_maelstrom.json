@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Maelstrom",
   "description": "A priestly specialist in the arts of Force miracles. In order to take this class the priest must possess all Handbook Force Tree Miracles and Major Sphere Force.",
   "levels": {
     "1": {
@@ -24,6 +23,7 @@
   "post_6th": [
     {
       "desc": "May buy innates of 'advanced' Force sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
-}
-  ]
+    }
+  ],
+  "title": "Spiritual Maelstrom"
 }

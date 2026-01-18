@@ -1,12 +1,39 @@
 {
-  "title": "Berserker",
   "description": "The Berserker is a warrior-subclass - Fighters that are totally obsessed with combat. Whenever they see a fight going on they will join in, regardless of injury or the fact that they might die. Until the combat is over and there is nothing left to fight they will attempt to kill everything animate before them.\n\nThe Berserking Spirit is often one way of explaining the powers of these fighters - a vicious and savage spirit that takes hold of a warrior. Some embrace this way of life, while others try to hide this facet of their personality. Many claim not to remember what has happened to them whilst the 'frenzy' has taken them, while some have been known to break down in tears at the terrible things they have done. As part of their nature they are a superstitious class - who beyond all things fear the supernatural especially Magic.",
+  "levels": {
+    "1": {
+      "description": "Max AC 9 Berserk Rage: As per the Warrior Specialist skill 'Cold Rage', but gains a 50% reduction from damage suffered. However in this frenzy the Berserker is unable to differentiate friend from foe, and will attack any who look hostile or aggressive. It is not possible to use any non-weapon blow active skill whilst Berserking. i.e. An ability you need to will into effect - thus they could continue to use DAC, but not use Warrior's Eye. Obviously this does not apply to abilities mentioning the use of this skill. This is a permanent ability; as noted above the Berserker has no choice about the use of this ability and must engage whenever they are faced with combat or hostile situation.",
+      "life": "30/10"
+    },
+    "2": {
+      "life": "36/12"
+    },
+    "3": {
+      "description": "+1 grade of strength whilst Berserking [max 2]",
+      "life": "42/14"
+    },
+    "4": {
+      "life": "48/16"
+    },
+    "5": {
+      "life": "54/18"
+    },
+    "6": {
+      "description": "Berserker Specialist: Stamina / Unarmed Combat / Enhanced Berserker Spirit",
+      "life": "60/20"
+    }
+  },
   "notes": [
     "This class is only available to Tribal Characters, Alfar, Dwarves, and Ggrutuck. Anyone that has already taken it can remain a Berserker, but it is not possible for new characters to multi-class to this class unless they fulfill the above requirements.",
     "The life scale is for Human Berserkers - other races follow the life scale of Warriors of their race.",
     "Stamina and Unarmed Combat are as per the Warrior Specialist Skills.",
     "Strength is as per the tables ability - this grade applies at all times, still max 2.",
     "Enhanced Berserker Spirit: This ability makes the Berserker, whilst raging, immune to the following physical and spiritual effects: Paralysis, Freeze and Fear."
+  ],
+  "post_6th": [
+    {
+      "desc": "Berserkers may buy abilities as Berserker."
+    }
   ],
   "restrictions": [
     "Berserkers must be Chaotic in alignment",
@@ -16,32 +43,5 @@
     "Berserkers may not leave combat until it is over, baring rule 2 above.",
     "Berserkers failing to fulfill their role will find the Berserking Spirit leave them in disgust resulting in them dying, with the only option available being Rebirth - i.e. no resurrection effect will work."
   ],
-  "levels": {
-    "1": {
-      "life": "30/10",
-      "description": "Max AC 9 Berserk Rage: As per the Warrior Specialist skill 'Cold Rage', but gains a 50% reduction from damage suffered. However in this frenzy the Berserker is unable to differentiate friend from foe, and will attack any who look hostile or aggressive. It is not possible to use any non-weapon blow active skill whilst Berserking. i.e. An ability you need to will into effect - thus they could continue to use DAC, but not use Warrior's Eye. Obviously this does not apply to abilities mentioning the use of this skill. This is a permanent ability; as noted above the Berserker has no choice about the use of this ability and must engage whenever they are faced with combat or hostile situation."
-    },
-    "2": {
-      "life": "36/12"
-    },
-    "3": {
-      "life": "42/14",
-      "description": "+1 grade of strength whilst Berserking [max 2]"
-    },
-    "4": {
-      "life": "48/16"
-    },
-    "5": {
-      "life": "54/18"
-    },
-    "6": {
-      "life": "60/20",
-      "description": "Berserker Specialist: Stamina / Unarmed Combat / Enhanced Berserker Spirit"
-    }
-  },
-  "post_6th": [
-    {
-      "desc": "Berserkers may buy abilities as Berserker."
-    }
-  ]
+  "title": "Berserker"
 }

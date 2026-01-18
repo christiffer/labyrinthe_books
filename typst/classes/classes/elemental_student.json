@@ -1,5 +1,4 @@
 {
-  "title": "Elemental Student",
   "description": "Rogues are most often those who in early life sought apprenticeship as wizards but found the limited, scholarly life too restrictive for their temperaments and left with only a basic grounding in magical studies. However, their wizardly training is still far greater than that possessed by most people, and as such it is easier for them to pick up further glyphs and techniques. This class does not require the same long hours of bookish devotion as true wizards. Elemental Student is available to any Rogue.",
   "levels": {
     "1": {
@@ -25,5 +24,6 @@
     {
       "desc": "May now buy fully as Wizard."
     }
-  ]
+  ],
+  "title": "Elemental Student"
 }

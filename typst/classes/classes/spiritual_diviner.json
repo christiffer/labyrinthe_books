@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Diviner",
   "description": "A priestly specialist in the arts of Communication miracles. In order to take this class the priest must possess all Handbook Communication Tree Miracles and Major Sphere Communication.",
   "levels": {
     "1": {
@@ -24,20 +23,18 @@
   "post_6th": [
     {
       "desc": "May buy innates of 'advanced' Communication sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
-
-
     },
     {
-      "name": "Greater Wisdom",
-      "desc": "upgrades the level 4 ability Wisdom to at will.",
       "cost": "100",
+      "desc": "upgrades the level 4 ability Wisdom to at will.",
+      "name": "Greater Wisdom",
       "table": "10"
     },
     {
-      "name": "Assess Spiritual Strength",
+      "cost": "60",
       "desc": "From Gauge spirit. Costs 3 TBLP and reveals a targets level of resistance to spirits.",
-      "cost": "60"
-
+      "name": "Assess Spiritual Strength"
     }
-  ]
+  ],
+  "title": "Spiritual Diviner"
 }

@@ -1,5 +1,4 @@
 {
-  "title": "Focal Mage",
   "description": "Whilst many wizards use a magical focus to assist them in the casting of more difficult spells, a few dedicated individuals have taken the development of such a crutch to even greater levels. To acquire this multi-class first the tables ability of Magical Focus must be possessed. This object is called the Primary Magical Focus and must be an excellent phys rep (prop) which when seen is obviously a tool for mage craft. The Focus may not be 'worn'. i.e. the Primary Focus cannot be a ring or an item of clothing, but something specifically held in the hand, like a wand, a box, a complex scroll examined during use or a staff. The player can choose another type of phys rep which meets these restrictions when the multi-class is begun. This class is only available to Wizards, including High Wizards.",
   "levels": {
     "1": {
@@ -23,14 +22,16 @@
   },
   "post_6th": [
     {
-      "name": "Channelling",
+      "cost": "20",
       "desc": "If Focal Mage \"Weapon\" has been selected then the Mage may buy innates that allow them to 1/day channel a touch range spell through their focus for 20 points per use. If the spell requires two handed contact then both hands must be on the focus when used.",
-      "cost": "20"
+      "name": "Channelling"
     },
-    {"name": "Greater Channelling",
-    "desc":"When 5 innates have been purchased this may be upgraded to at will",
-    "cost": "75",
-    "table": "10"
+    {
+      "cost": "75",
+      "desc": "When 5 innates have been purchased this may be upgraded to at will",
+      "name": "Greater Channelling",
+      "table": "10"
     }
-  ]
+  ],
+  "title": "Focal Mage"
 }

@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Warden",
   "description": "A priestly specialist in the arts of Warding miracles. In order to take this class the priest must possess all Handbook Warding Tree Miracles and Major Sphere Warding.",
   "levels": {
     "1": {
@@ -26,9 +25,10 @@
       "desc": "May buy innates of 'advanced' Warding Sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
     },
     {
-      "name": "Enfolded by the Spirits",
+      "cost": "100",
       "desc": "Last line (as level 4) may now be used at will.",
-      "cost": "100"
+      "name": "Enfolded by the Spirits"
     }
-  ]
+  ],
+  "title": "Spiritual Warden"
 }

@@ -1,5 +1,4 @@
 {
-  "title": "Weapons-Priest",
   "description": "Priests dedicated to battle in the name of their beliefs, who spend their time in weapons-training but are not willing to compromise their time spent in worship enough to train fully as Warriors are called Weapons-Priests.\n\nThis class is available to Warrior Priests, Battle Priests, or Crusading Priests. If this class is possessed the character may not also enter the Warrior Bracket.\n\nThe life scale gained below applies only to priests with base Human life - for priests of other races, they instead gain life by level as would a warrior of their own race.",
   "levels": {
     "1": {
@@ -29,14 +28,15 @@
   },
   "post_6th": [
     {
-      "name": "Warrior of the Faith",
       "cost": "100",
-      "desc": "This allows the Priest to buy Warriorsubclass published abilities from tables three below their own, as long as they are not in any class bracket bar Priest."
+      "desc": "This allows the Priest to buy Warriorsubclass published abilities from tables three below their own, as long as they are not in any class bracket bar Priest.",
+      "name": "Warrior of the Faith"
     },
     {
-      "name": "Chosen Weapon",
       "cost": "40",
-      "desc": "May be purchased before buying 1st level. Rather than Staff the Weapons Priest may select a different weapon. It must be specific (e.g. could be Hand Mace or Bastard Mace, but not Maces in general). All abilities in Weapons Priest now reference the chosen weapon rather than Staff."
+      "desc": "May be purchased before buying 1st level. Rather than Staff the Weapons Priest may select a different weapon. It must be specific (e.g. could be Hand Mace or Bastard Mace, but not Maces in general). All abilities in Weapons Priest now reference the chosen weapon rather than Staff.",
+      "name": "Chosen Weapon"
     }
-  ]
+  ],
+  "title": "Weapons-Priest"
 }

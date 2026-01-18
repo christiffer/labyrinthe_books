@@ -1,12 +1,11 @@
 {
-  "title": "Magical Calligrapher",
   "description": "All but a few wizards use teaching scrolls, often they may make a handsome living writing them, and a few decide that this is a way to ensure they make enough money to become extremely rich.",
   "levels": {
     "1": {
       "description": "Gains + 1% chance per level for writing teaching scrolls."
     },
     "2": {
-      "description": "½ level loss from writing teaching scrolls."
+      "description": "\u00bd level loss from writing teaching scrolls."
     },
     "3": {
       "description": "The cost of each roll is reduced by 10%."
@@ -20,5 +19,6 @@
     "6": {
       "description": "Gains + 5% to making a teaching scroll if the spell has been learnt with points."
     }
-  }
+  },
+  "title": "Magical Calligrapher"
 }

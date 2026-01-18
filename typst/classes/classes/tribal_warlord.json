@@ -1,5 +1,4 @@
 {
-  "title": "Tribal Warlord",
   "description": "As warriors within a tribal structure grow in experience and skill, other members of the tribe naturally look to them for advice and leadership. Eventually, it is common for such a Warrior to be granted the title of Tribal Warlord - this does not mean that the Warrior is the Chieftain, or even the only Warlord; only that the tribe deem the warrior capable of leading the tribe into battle. Available to any tribal warrior except Farfolk. It may not be purchased until the Totem Stamina ability on the tables is purchased.",
   "levels": {
     "1": {
@@ -12,7 +11,7 @@
       "description": "May be Commanded x1/day as per non-level based VOP of up to 3 words, by each of own tribe's Druid, Shaman and Witchdoctor."
     },
     "4": {
-      "description": "May Command x1/3 levels any member of own tribe except Druid, Shaman, Witchdoctor, Chieftain or other Warlord, as above (50, )."
+      "description": "May Command x1/3 levels any member of own tribe except Druid, Shaman, Witchdoctor, Chieftain or other Warlord, as above (50, \uf0a5)."
     },
     "5": {
       "description": "Now counts as two tribe-members for purposes of Shaman and Witchdoctor calculating power points. +1 level of resistance to all effects not originating from own Shaman/Witchdoctor or Chieftain."
@@ -23,9 +22,10 @@
   },
   "post_6th": [
     {
-      "name": "Warlord's Stamina",
+      "cost": "60",
       "desc": "Grants Goblins +4/2 life, Orcs and Barbarians +6/3, and Ogres, Trolls +7/4.",
-      "cost": "60"
+      "name": "Warlord's Stamina"
     }
-  ]
+  ],
+  "title": "Tribal Warlord"
 }

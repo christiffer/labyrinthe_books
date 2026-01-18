@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Healer",
   "description": "Many goodly priests devote their lives to healing the woes of others, whether tending solely for the wounds of their own religious brothers or going out into the world to heal any who need help. The world being what it is, this role is a difficult one to fill, and priestly healers tend to build some stamina and combat wariness simply through trying to help others involved in combats. This class is available to any priest whose own miracle list includes every Healing-Tree Miracle, and has Major Sphere Healing. Vivomancers may also purchase this class - however if they do so, they gain no additional life points but instead gain 3 mana per level which may only be used to cast beneficial 'other' spells or mantic healing. They may instead take 4 manas worth of beneficial innates per level if they wish.",
   "levels": {
     "1": {
@@ -26,11 +25,10 @@
       "desc": "May buy innates of 'advanced' Healing Sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
     },
     {
-      "name": "Talented Healer",
+      "cost": "75",
       "desc": "Grants 1 Spirit off (minimum one) all Healing Sphere/Tree miracles. This reduction may be used by spirit warriors and wayfinders when assigning innates using spirits in this class or similar.",
-      "cost": "75"
-
-
+      "name": "Talented Healer"
     }
-  ]
+  ],
+  "title": "Spiritual Healer"
 }

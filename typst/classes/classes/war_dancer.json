@@ -1,5 +1,4 @@
 {
-  "title": "War-Dancer",
   "description": "The Elven races are well-known for their natural grace and deftness, and this is exemplified by their elite warriors' training techniques. Many of the best of the warriors of elvenkind choose to follow the path of the War-Dancer - the combat style of a War-Dancer is immediately identifiable to the experienced eye by their flowing motions, attack flowing flawlessly into counter into riposte, into a prodigious leap to the other side of the battlefield. Many elven children grow up dreaming of one day being a War-Dancer. This class is available to any Elf (including Drowe), Faerie, Drave or Alfar warrior.",
   "levels": {
     "1": {
@@ -31,5 +30,6 @@
     {
       "desc": "War-Dancers may buy abilities available to monks of all orders (not 1st-class) - i.e. those monk abilities which monks of any order could buy. A War-Dancer may buy up to 3 abilities as if a 1st Class Monk. However in doing so they lose one item slot for each ability purchased."
     }
-  ]
+  ],
+  "title": "War-Dancer"
 }

@@ -1,11 +1,5 @@
 {
-  "title": "Armour Master",
   "description": "Many warriors use armour to defend themselves against blows, but few truly master it.",
-  "notes": [
-    "Abilities in this class only apply if a character is wearing Medium or Heavy Armour.",
-    "Must have Smithing skill.",
-    "May never leave the Warrior Bracket."
-  ],
   "levels": {
     "1": {
       "description": "Armour Mastery may now be applied vs. the relevant Pure Weapons (if the armour would normally apply to them) e.g. Armour Mastery vs. Sharp can apply vs. a Pure Sword."
@@ -26,12 +20,18 @@
       "description": "Now gains +3 (total) points of Armour Mastery vs. Sharp and Blunt, stacking with published Armour Masteries."
     }
   },
+  "notes": [
+    "Abilities in this class only apply if a character is wearing Medium or Heavy Armour.",
+    "Must have Smithing skill.",
+    "May never leave the Warrior Bracket."
+  ],
   "post_6th": [
     {
-      "name": "Empower Armour",
-      "desc": "Any master crafted armour worn is now considered to be +0 magic and + 0 Spirit. Requires 6th Level Master at Arms.",
       "cost": "150",
+      "desc": "Any master crafted armour worn is now considered to be +0 magic and + 0 Spirit. Requires 6th Level Master at Arms.",
+      "name": "Empower Armour",
       "table": "10"
     }
-  ]
+  ],
+  "title": "Armour Master"
 }

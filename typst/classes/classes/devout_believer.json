@@ -1,5 +1,4 @@
 {
-  "title": "Devout Believer",
   "description": "Devout Believer is a multi-class available only to non-priests who have already bought the Lay Believer ability from the points tables. It may only be purchased by characters who have not multi-classed or Pathed outside their original class bracket, and once bought the character may never in the future do so. However, characters may purchase this class and still count as 'pure' for purposes of restrictions that require the character never to leave their own class bracket - so a Warrior may multi-class Devout Believer and Battlemaster, for example. Half-Elves must pay double to purchase this class. This class is not available to spiritless characters such as Farfolk or Elves.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "Gains Utilise Spirit Item of own alignment (Good/Neutral/Evil) ability, otherwise as per Spirit Warrior of same alignment."
     }
-  }
+  },
+  "title": "Devout Believer"
 }

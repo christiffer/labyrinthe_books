@@ -1,7 +1,5 @@
 {
-  "title": "Arch-Druid",
   "description": "The Arch-Druid is a Druid who has reached a senior level of importance in the eyes of Nature. Other Druids naturally defer to their judgement, and their place in the druidic hierarchy is unchallenged.",
-  "notes": ["This class is available to Druids or High Druids, but not Forest Guardians or Leywalkers."],
   "levels": {
     "1": {
       "description": "+6 EP, non-cumulative with other EP from multi-classes, or gains 8 EP of innates. Recognise Arch-Druid at will, line-of-sight range."
@@ -21,5 +19,9 @@
     "6": {
       "description": "+36 EP (total), or 48 EP of nnates as above. May buy Chosen of the Horned Man and Chosen of Mother Nature at half-cost."
     }
-  }
+  },
+  "notes": [
+    "This class is available to Druids or High Druids, but not Forest Guardians or Leywalkers."
+  ],
+  "title": "Arch-Druid"
 }

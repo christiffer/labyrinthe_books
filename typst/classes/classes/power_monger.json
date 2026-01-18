@@ -1,5 +1,4 @@
 {
-  "title": "Power-Monger",
   "description": "Wizards on occasion feel the need to resort to more physical methods of achieving their aims than pure and simple use of mana. To deal with their frustration many mages multi-class Warrior or War Mage, but a few find another path, reliant only on their own personal power granted by their Dragon (or Drake), reaching a level of inner calm denied others - making them better able to control themselves in combat. Due to their mastery of their own power, these wizards are called Power-Mongers. This class is available only to 1st-class Wizards.",
   "levels": {
     "1": {
@@ -25,5 +24,6 @@
     {
       "desc": "Power-Mongers may buy as Monks."
     }
-  ]
+  ],
+  "title": "Power-Monger"
 }

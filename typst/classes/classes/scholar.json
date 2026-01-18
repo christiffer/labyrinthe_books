@@ -1,5 +1,10 @@
 {
-  "title": "Scholar",
+  "abilities": [
+    {
+      "description": "Familiar with the construction of languages, after at least five minutes exposure to an unknown language the user may communicate in that language in Pidgin speech. This involves hand-gestures, allowing the communication of onesyllable words at 'zombie speed' only - the user also understands words spoken at this speed. Faster speech than this remains unintelligible.",
+      "name": "Linguist"
+    }
+  ],
   "description": "The Scholar class represents study by the character to increase their general knowledge and store of arcane lore; the abilities granted are a natural consequence of this study. The Scholar multi-class can be followed by any non-tribal character. The Scholar class effectively remains within the same class bracket as the character's original class.",
   "levels": {
     "1": {
@@ -21,10 +26,5 @@
       "description": "Gains Recognise Power at will, as per Pathed characters (combined Rec. Mana and Rec. Spirit). These are supernatural abilities and require the Scholar to be able to interact with the powerbase, as the Scholar senses the unnatural. Also gains Linguist skill, as detailed below."
     }
   },
-  "abilities": [
-    {
-      "name": "Linguist",
-      "description": "Familiar with the construction of languages, after at least five minutes exposure to an unknown language the user may communicate in that language in Pidgin speech. This involves hand-gestures, allowing the communication of onesyllable words at 'zombie speed' only - the user also understands words spoken at this speed. Faster speech than this remains unintelligible."
-    }
-  ]
+  "title": "Scholar"
 }

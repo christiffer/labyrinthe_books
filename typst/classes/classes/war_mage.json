@@ -1,5 +1,4 @@
 {
-  "title": "War-Mage",
   "description": "The War-Mage class represents the path some wizards take to develop their skills as a combatant, typically using their powerful magic for direct personal enhancement in offence and defence, making them formidable warriors. This class is available to any (non-High) Wizard. The life-scale below is gained only by wizards with the standard human life-scale; characters with lower life-points (such as elves) gain life by level as would a Pathfinder of their race.",
   "levels": {
     "1": {
@@ -32,9 +31,10 @@
       "desc": "May now buy as Warrior sub-class, and as Warrior at +25% cost. May not buy extra levels of life based on the life in this class, as this class is in the Warrior bracket."
     },
     {
-      "name": "Metal Tolerance",
       "cost": "75",
-      "desc": "May carry an additional bastard sword's worth of metal per purchase."
+      "desc": "May carry an additional bastard sword's worth of metal per purchase.",
+      "name": "Metal Tolerance"
     }
-  ]
+  ],
+  "title": "War-Mage"
 }

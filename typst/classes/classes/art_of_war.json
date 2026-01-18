@@ -1,10 +1,5 @@
 {
-  "title": "Art of War",
   "description": "Many warriors learn how to disarm opponents, or stun them, or even knock them back. A few however seek to master these ways and take advantages of opponents' weaknesses.",
-  "notes": [
-    "Must have Flick of the Wrist.",
-    "May not leave the Warrior Bracket."
-  ],
   "levels": {
     "1": {
       "description": "Gains 3 casting stamina per level for use with flick of the wrist only."
@@ -25,12 +20,17 @@
       "description": "May now use Flick of the Wrist to inflict Shattering Blow for 6 extra life."
     }
   },
+  "notes": [
+    "Must have Flick of the Wrist.",
+    "May not leave the Warrior Bracket."
+  ],
   "post_6th": [
     {
-      "name": "Knock Down",
-      "desc": "Flick of the Wrist may now be used to Inflict Knock Down.",
       "cost": "75",
+      "desc": "Flick of the Wrist may now be used to Inflict Knock Down.",
+      "name": "Knock Down",
       "table": "10"
     }
-  ]
+  ],
+  "title": "Art of War"
 }

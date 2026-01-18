@@ -1,5 +1,4 @@
 {
-  "title": "Spiritual Celebrant",
   "description": "A priestly specialist in the arts of Benediction miracles. In order to take this class the priest must possess all Handbook Benediction Tree Miracles and Major Sphere Benediction.",
   "levels": {
     "1": {
@@ -23,8 +22,9 @@
   },
   "post_6th": [
     {
-      "name": "Advanced Innates",
-      "desc": "May buy innates of 'advanced' benediction sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned."
+      "desc": "May buy innates of 'advanced' benediction sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned.",
+      "name": "Advanced Innates"
     }
-  ]
+  ],
+  "title": "Spiritual Celebrant"
 }

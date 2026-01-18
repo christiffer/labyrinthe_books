@@ -1,65 +1,65 @@
 {
-    "title": "Any Warrior Subclass",
-    "options": [
-        {
-            "class": "Art of Battle",
-            "costs": {
-                "1": 10,
-                "2": 120,
-                "3": 175,
-                "4": 230,
-                "5": 380,
-                "6": 475
-            },
-            "notes": "Must own Daring Deed"
-        },
-        {
-            "class": "Art of War",
-            "costs": {
-                "1": 10,
-                "2": 120,
-                "3": 175,
-                "4": 250,
-                "5": 400,
-                "6": 500
-            },
-            "notes": "Must own Flick of the Wrist"
-        },
-        {
-            "class": "Armour Master",
-            "costs": {
-                "1": 40,
-                "2": 140,
-                "3": 180,
-                "4": 280,
-                "5": 400,
-                "6": 550
-            },
-            "notes": null
-        },
-        {
-            "class": "Fury Within",
-            "costs": {
-                "1": 40,
-                "2": 60,
-                "3": 200,
-                "4": 300,
-                "5": 375,
-                "6": 450
-            },
-            "notes": null
-        },
-        {
-            "class": "Smith",
-            "costs": {
-                "1": 40,
-                "2": 130,
-                "3": 270,
-                "4": 370,
-                "5": 400,
-                "6": 500
-            },
-            "notes": null
-        }
-    ]
+  "options": [
+    {
+      "class": "Art of Battle",
+      "costs": {
+        "1": 10,
+        "2": 120,
+        "3": 175,
+        "4": 230,
+        "5": 380,
+        "6": 475
+      },
+      "notes": "Must own Daring Deed"
+    },
+    {
+      "class": "Art of War",
+      "costs": {
+        "1": 10,
+        "2": 120,
+        "3": 175,
+        "4": 250,
+        "5": 400,
+        "6": 500
+      },
+      "notes": "Must own Flick of the Wrist"
+    },
+    {
+      "class": "Armour Master",
+      "costs": {
+        "1": 40,
+        "2": 140,
+        "3": 180,
+        "4": 280,
+        "5": 400,
+        "6": 550
+      },
+      "notes": null
+    },
+    {
+      "class": "Fury Within",
+      "costs": {
+        "1": 40,
+        "2": 60,
+        "3": 200,
+        "4": 300,
+        "5": 375,
+        "6": 450
+      },
+      "notes": null
+    },
+    {
+      "class": "Smith",
+      "costs": {
+        "1": 40,
+        "2": 130,
+        "3": 270,
+        "4": 370,
+        "5": 400,
+        "6": 500
+      },
+      "notes": null
+    }
+  ],
+  "title": "Any Warrior Subclass"
 }

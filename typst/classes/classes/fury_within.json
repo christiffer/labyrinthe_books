@@ -1,5 +1,4 @@
 {
-  "title": "Fury Within",
   "description": "Warriors often find focussing their inner anger and unleashing it helps against the most powerful foes. Those that give in to this rage often die rapidly, but those that master it find that is can become their most powerful tool. Those that take this class may not also be a Berserker.",
   "levels": {
     "1": {
@@ -23,19 +22,21 @@
   },
   "post_6th": [
     {
-      "name": "Cold Rage 1/X minutes",
       "cost": "9",
+      "name": "Cold Rage 1/X minutes",
       "table": "150"
-    },{
-      "name": "Cold Rage @ Will",
+    },
+    {
       "cost": "150",
+      "name": "Cold Rage @ Will",
       "table": "10"
     },
     {
-      "name": "Rage Within",
       "cost": "100",
-      "table": "10",
-      "desc": "Providing the Rage is the last damage reduction applied fractions will round down, to a minimum of 1 point suffered. Cannot leave the Warrior Subclass if this is purchased."
+      "desc": "Providing the Rage is the last damage reduction applied fractions will round down, to a minimum of 1 point suffered. Cannot leave the Warrior Subclass if this is purchased.",
+      "name": "Rage Within",
+      "table": "10"
     }
-  ]
+  ],
+  "title": "Fury Within"
 }

@@ -1,6 +1,37 @@
 {
-  "title": "Battlemaster",
   "description": "Although many Warriors tire of constantly killing and learning only the arts of war, so diversifying into other areas of skill, an equal number revel in the battle always, and do all they can to further their knowledge of tactics and combat techniques. Battlemaster is the title given to those who dedicate themselves entirely to this practise, to the exclusion of all other learning, pledging never to follow any path bar that of the Warrior.",
+  "notes": [
+    "Silver Folk - Retain their 1st to 8th Neuronics despite the above restrictions.",
+    "Elves/Draves/Fairies - May continue to use their base 1st to 8th racial innates (including Double and Triple) but not any additional innates above 5th level purchased post 8th.",
+    "Unlike most multi-classes the different class variants may each be purchased by the same character."
+  ],
+  "post_6th": [
+    {
+      "cost": "50",
+      "desc": "When using a Blade Fury may instead chose to gain 1/6th off Weapon Blows. This only applies to the innates gained from the basic class and not any points requests that do not specifically mention this ability.",
+      "name": "Greater Blade-Fury"
+    },
+    {
+      "cost": "50",
+      "desc": "From Greater Blade-Fury. When using Greater Blade-Fury the Opponent Study will now grant \u00bc off the chosen opponent. The Greater Blade fury continues to provide 1/6th off all other opponents.",
+      "name": "Eye for an Opponent"
+    },
+    {
+      "cost": "80",
+      "desc": "No longer needs to have a Blade-Fury active to use an Opponent Study vs. a target. This cannot be used in conjunction with Eye for an Opponent.",
+      "name": "One on One"
+    },
+    {
+      "cost": "50",
+      "desc": "Opponent Study no longer has any prep time.",
+      "name": "Always Prepared"
+    },
+    {
+      "cost": "40",
+      "desc": "Warrior's Eye will now reveal if the target has super-natural hits. It does not reveal the type of hits, or the number, just that they have them.",
+      "name": "Seen it Before"
+    }
+  ],
   "restrictions": [
     "They may never multi-class outside the Warrior bracket;",
     "They may never acquire the ability to buy outside the Warrior bracket;",
@@ -8,13 +39,9 @@
     "They may never acquire neuronics other than the Passive and Active trees on the tables;",
     "They may never utilise spell/miracle/evocation innates of above 5th level, except from items."
   ],
-  "notes": [
-    "Silver Folk - Retain their 1st to 8th Neuronics despite the above restrictions.",
-    "Elves/Draves/Fairies - May continue to use their base 1st to 8th racial innates (including Double and Triple) but not any additional innates above 5th level purchased post 8th.",
-    "Unlike most multi-classes the different class variants may each be purchased by the same character."
-  ],
-  "versions": [ {
-      "title": "'O' Class Version",
+  "title": "Battlemaster",
+  "versions": [
+    {
       "description": "The first and most common is that which requires the use of an 'O' class weapon of at least 'broad' length in one hand, and typically a shield on the other arm. Unless a shield is used the other hand must remain empty, although unarmed combat may be used.",
       "levels": {
         "1": {
@@ -35,9 +62,10 @@
         "6": {
           "description": "Max. damage is now Quin with one weapon in one hand, as above."
         }
-      }
-    },{
-      "title": "'B' Class version",
+      },
+      "title": "'O' Class Version"
+    },
+    {
       "description": "Where detailed both in this book and other rules publications, a B class weapon is only a B class weapon when wielded in both hands. Many weapons can only be wielded in two hands, but some weapons can be wielded as a bastard weapon. These bastard weapons only count as B class when wielded in both hands.",
       "levels": {
         "1": {
@@ -58,9 +86,10 @@
         "6": {
           "description": "Base damage with weapon is increased a further 3 pts to 15pts if a bastard weapon or 18 pts if a full B class weapon."
         }
-      }
-    }, {
-      "title": "'E' Skill Version",
+      },
+      "title": "'B' Class version"
+    },
+    {
       "description": "The E class version requires a weapon in either hand",
       "levels": {
         "1": {
@@ -81,33 +110,8 @@
         "6": {
           "description": "May now utilise Enhanced Distancing skill when using weapons as described at 1st level - Enhanced Distancing must still be purchased as normal. Grand Weapon Break x1/day May enhance one innate Weapon Break such that it works as per a Grand Breaking Blow [Grand Tanashiwara] but only against weapons, shields or armour. (75,1)"
         }
-      }
-    }],
-  "post_6th": [
-    {
-      "name": "Greater Blade-Fury",
-      "cost": "50",
-      "desc": "When using a Blade Fury may instead chose to gain 1/6th off Weapon Blows. This only applies to the innates gained from the basic class and not any points requests that do not specifically mention this ability."
-    },
-    {
-      "name": "Eye for an Opponent",
-      "cost": "50",
-      "desc": "From Greater Blade-Fury. When using Greater Blade-Fury the Opponent Study will now grant ¼ off the chosen opponent. The Greater Blade fury continues to provide 1/6th off all other opponents."
-    },
-    {
-      "name": "One on One",
-      "cost": "80",
-      "desc": "No longer needs to have a Blade-Fury active to use an Opponent Study vs. a target. This cannot be used in conjunction with Eye for an Opponent."
-    },
-    {
-      "name": "Always Prepared",
-      "cost": "50",
-      "desc": "Opponent Study no longer has any prep time."
-    },
-    {
-      "name": "Seen it Before",
-      "cost": "40",
-      "desc": "Warrior's Eye will now reveal if the target has super-natural hits. It does not reveal the type of hits, or the number, just that they have them."
+      },
+      "title": "'E' Skill Version"
     }
   ]
 }

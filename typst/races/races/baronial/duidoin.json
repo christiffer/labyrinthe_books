@@ -1,31 +1,35 @@
 {
-  "title": "Duidoin",
   "alignment": "Any Evil alignment or Chaotic Neutral only",
-  "description": "Duidoin have unnaturally pale skin slashed with dark 'tiger' stripes along the sides of their faces, arms and hands. They too are warlike, as is common to many Daemonkind, but unlike the Ggrutuck, the Duidoin aspire to beauty or grace and style in their acts, whether it be combat or otherwise. Their taste is often different to that of most others, and they are known for wearing bright, clashing colours which others consider gaudy. They may even paint their faces in this style to better match their attire. Although Duidoin tend to be tall, short members of their race are not unknown and there is no height restriction when playing a Duidoin.",
   "classes": [
     "Warlock (of colours fitting their alignment restrictions, life as per Human)",
     "Rovfugr (detailed in En-guard)"
   ],
-  "makeup": "Unnaturally pale skin slashed with dark 'tiger' stripes along the sides of their faces, arms and hands. Known for wearing bright, clashing colours which others consider gaudy. May paint their faces to match their attire. Tend to be tall, though no height restriction applies.",
+  "daemonic_traits": {
+    "flesh_and_blood": "Ggrutuck, Blauz and Duidoin are considered flesh and blood creatures, however even though they are native to Primus, beneficial Earthpower effects like Druidic Heal, Cure Disease, Slow Poison and Neutralise Poison do not affect them as the power of nature still rejects them as unnatural to her realm.",
+    "planar_natives": "Having been born on this world, Duidoin are not susceptible to effects which target creatures from other worlds. Effects which target Daemonkind do not affect Duidoin unless that ability specifically names their species in its description. They may look like daemons but they are natives to this world, second or later generation immigrants and as such the world of Primus does not rule them to be other worldly servants in any fashion."
+  },
+  "description": "Duidoin have unnaturally pale skin slashed with dark 'tiger' stripes along the sides of their faces, arms and hands. They too are warlike, as is common to many Daemonkind, but unlike the Ggrutuck, the Duidoin aspire to beauty or grace and style in their acts, whether it be combat or otherwise. Their taste is often different to that of most others, and they are known for wearing bright, clashing colours which others consider gaudy. They may even paint their faces in this style to better match their attire. Although Duidoin tend to be tall, short members of their race are not unknown and there is no height restriction when playing a Duidoin.",
+  "guilds": {
+    "political": "May join political guilds that are open to Baronial characters",
+    "professional": "Due to their arrogance are unable to join professional guilds since they are above such things",
+    "social": "Able to join social guilds as Baronial Humans"
+  },
+  "innate_abilities": {
+    "consume_primal_vitae": "Requires 30 seconds physical contact with a helpless or willing, living, fully flesh-and-blood target. The touch draws the strength from the victim and gives it to the Duidoin, leaving the victim suffering the first, five-minute stage of Disease for 15 minutes (i.e. they are unable to run, shout, cast, use DAC or fight. They may still walk and talk). Immunity to Disease grants immunity to the effect, as does Immunity to Flesh-and-Blood effects, even the limited immunity possessed by elves. If the target is affected, the Duidoin is cured 3 total body and 1 to the most injured location for each resistance level possessed by the victim - this resistance level is taken to be the lowest of their resistance to magic and spirits. Temporary power-ups or resistances such as the gold Hearten spell do not increase the curing received. No target may suffer the effects of a Consume Primal Vitae more than twice in a 24-hour period."
+  },
   "levels": {
     "1": {
       "description": "Consume Primal Vitae x1/2 levels"
     }
   },
-  "innate_abilities": {
-    "consume_primal_vitae": "Requires 30 seconds physical contact with a helpless or willing, living, fully flesh-and-blood target. The touch draws the strength from the victim and gives it to the Duidoin, leaving the victim suffering the first, five-minute stage of Disease for 15 minutes (i.e. they are unable to run, shout, cast, use DAC or fight. They may still walk and talk). Immunity to Disease grants immunity to the effect, as does Immunity to Flesh-and-Blood effects, even the limited immunity possessed by elves. If the target is affected, the Duidoin is cured 3 total body and 1 to the most injured location for each resistance level possessed by the victim - this resistance level is taken to be the lowest of their resistance to magic and spirits. Temporary power-ups or resistances such as the gold Hearten spell do not increase the curing received. No target may suffer the effects of a Consume Primal Vitae more than twice in a 24-hour period."
-  },
-  "daemonic_traits": {
-    "flesh_and_blood": "Ggrutuck, Blauz and Duidoin are considered flesh and blood creatures, however even though they are native to Primus, beneficial Earthpower effects like Druidic Heal, Cure Disease, Slow Poison and Neutralise Poison do not affect them as the power of nature still rejects them as unnatural to her realm.",
-    "planar_natives": "Having been born on this world, Duidoin are not susceptible to effects which target creatures from other worlds. Effects which target Daemonkind do not affect Duidoin unless that ability specifically names their species in its description. They may look like daemons but they are natives to this world, second or later generation immigrants and as such the world of Primus does not rule them to be other worldly servants in any fashion."
-  },
-  "guilds": {
-    "social": "Able to join social guilds as Baronial Humans",
-    "political": "May join political guilds that are open to Baronial characters",
-    "professional": "Due to their arrogance are unable to join professional guilds since they are above such things"
-  },
   "life": "Life as per Human for Warlocks",
+  "makeup": "Unnaturally pale skin slashed with dark 'tiger' stripes along the sides of their faces, arms and hands. Known for wearing bright, clashing colours which others consider gaudy. May paint their faces to match their attire. Tend to be tall, though no height restriction applies.",
+  "notes": "Although descended from true Daemonkind, those that now inhabit the Baronies have not grown up or been shaped in the same environment, and so will generally have more 'balanced' outlooks than might be expected of a true demon.\n\nThe Duidoin aspire to beauty, grace and style in all their acts, with aesthetic tastes that differ markedly from most other races. Their arrogance prevents them from joining professional guilds, as they consider themselves above such organizations.\n\nDuidoin share many characteristics with their fellow naturalised Daemonkind (Blauz and Ggrutuck), including immunity to effects targeting otherworldly creatures and rejection by beneficial Earthpower effects.",
   "post_8th_abilities": {
+    "table_10": {
+      "cost": "100 points (additional, requires Richness of Vitae)",
+      "description": "Pillage of Vitae (from Richness of Vitae) - Consume Primal Vitae may now be used to cure 6 TBLP and 6 points of locational damage (spread as desired) per resistance level of the target. This may not be used with Snatch Vitae"
+    },
     "table_7": {
       "cost": "25 points (repeatable)",
       "description": "Additional uses of Consume Primal Vitae"
@@ -37,11 +41,7 @@
     "table_9": {
       "cost": "60 points",
       "description": "Richness of Vitae - Consume Primal Vitae can now cure the user from any amount of disease or poison they are suffering, or it may cure 6/2 per level of resistance of the target. This may not be used in conjunction with Snatched Vitae"
-    },
-    "table_10": {
-      "cost": "100 points (additional, requires Richness of Vitae)",
-      "description": "Pillage of Vitae (from Richness of Vitae) - Consume Primal Vitae may now be used to cure 6 TBLP and 6 points of locational damage (spread as desired) per resistance level of the target. This may not be used with Snatch Vitae"
     }
   },
-  "notes": "Although descended from true Daemonkind, those that now inhabit the Baronies have not grown up or been shaped in the same environment, and so will generally have more 'balanced' outlooks than might be expected of a true demon.\n\nThe Duidoin aspire to beauty, grace and style in all their acts, with aesthetic tastes that differ markedly from most other races. Their arrogance prevents them from joining professional guilds, as they consider themselves above such organizations.\n\nDuidoin share many characteristics with their fellow naturalised Daemonkind (Blauz and Ggrutuck), including immunity to effects targeting otherworldly creatures and rejection by beneficial Earthpower effects."
+  "title": "Duidoin"
 }

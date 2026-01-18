@@ -1,5 +1,4 @@
 {
-  "title": "Servants of the Spirits (Previously Balance)",
   "description": "The Gods of Neutrality have as much need for loyal minions as any other, and the majority of these are, naturally enough, their priests.\n\nThose high in their God's favour are sometimes transformed to better enable them to act out their deity's will.\n\nThis class is available to any neutrally-aligned Priest who has bought the ability Passive Spirit Sight from the tables.",
   "levels": {
     "1": {
@@ -15,10 +14,11 @@
       "description": "Detect Lie at will, for 3 TBLP (full handbook verbals)."
     },
     "5": {
-      "description": "Insight of the Spirits 1/day – With 30 seconds concentration can gain the ability to cast any one published neutral miracle for the remainder of the dungeon. The miracle must be one that could normally be learnt (sphere wise etc.) (75, 2)."
+      "description": "Insight of the Spirits 1/day \u2013 With 30 seconds concentration can gain the ability to cast any one published neutral miracle for the remainder of the dungeon. The miracle must be one that could normally be learnt (sphere wise etc.) (75, 2)."
     },
     "6": {
       "description": "Commune with the Gods x1/day (140, 2)\n\nGains permanent fully active Spirit Sight, revealing the spirits' size and alignment."
     }
-  }
+  },
+  "title": "Servants of the Spirits (Previously Balance)"
 }

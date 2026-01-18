@@ -1,16 +1,16 @@
 {
-  "title": "Other Table 10",
-  "prerequisite": "3000pts",
   "entries": [
     {
       "available": "Ancient Folk",
-      "desc": "Ward Pacts now act at 10th level from 9th level",
-      "cost": "+90"
+      "cost": "+90",
+      "desc": "Ward Pacts now act at 10th level from 9th level"
     },
     {
       "available": "Undead",
-      "desc": "\"Foul Touch\", inflict by blow, a spiritual evil aligned touch effect inflicting damage equal to the undead dismiss level.",
-      "cost": "100"
+      "cost": "100",
+      "desc": "\"Foul Touch\", inflict by blow, a spiritual evil aligned touch effect inflicting damage equal to the undead dismiss level."
     }
-  ]
+  ],
+  "prerequisite": "3000pts",
+  "title": "Other Table 10"
 }

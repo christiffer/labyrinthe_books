@@ -1,106 +1,8 @@
 {
-  "title": "Pasha of Twilight",
-  "type": "status",
+  "costume": "The Pasha must wear appropriate colourations for their status in amongst their make-up (from Rank 2 onwards)",
+  "description": "Many Athfanal seek to become stronger over time, eventually attaining the status of Djinn or an Efreet. This growth is a choice made very early on in an Athfanal's life, in game terms once they reach 8th level. There are seven Status options which make up becoming a Djinn, an Athfanal may choose not to take one of these status or may choose to take one or even more. A player who does not wear the required make up loses all benefits of ranks acquired, but retains all disadvantages for their character. An Athfanal cannot take the Djinn status option for the colour opposite to their own aligned colour unless it is the seventh status they take.",
   "element": "Twilight",
   "mana_color": "Grey",
-  "description": "Many Athfanal seek to become stronger over time, eventually attaining the status of Djinn or an Efreet. This growth is a choice made very early on in an Athfanal's life, in game terms once they reach 8th level. There are seven Status options which make up becoming a Djinn, an Athfanal may choose not to take one of these status or may choose to take one or even more. A player who does not wear the required make up loses all benefits of ranks acquired, but retains all disadvantages for their character. An Athfanal cannot take the Djinn status option for the colour opposite to their own aligned colour unless it is the seventh status they take.",
-  "costume": "The Pasha must wear appropriate colourations for their status in amongst their make-up (from Rank 2 onwards)",
-  "ranks": {
-    "1": {
-      "name": "Rank 1",
-      "cost": 50,
-      "effects": [
-        "1pt of Resilience to grey magic only",
-        "Note that to enchant a weapon, a grey spell is used in almost all cases",
-        "Recognise Grey Mana at will (Y/N answer only)"
-      ]
-    },
-    "2": {
-      "name": "Rank 2",
-      "cost": 80,
-      "effects": [
-        "Total of 2pts of Resilience to grey magic only",
-        "+3 TBLP, +1 per location as the Pasha's body becomes intense with mystical power",
-        "The Pasha must now wear appropriate colourations for his status in amongst his make-up"
-      ]
-    },
-    "3": {
-      "name": "Rank 3",
-      "cost": 130,
-      "effects": [
-        "Total of 3pts of Resilience to grey magic only"
-      ]
-    },
-    "4": {
-      "name": "Rank 4",
-      "cost": 160,
-      "effects": [
-        "One innate Improved Detect Magic per 3 hours",
-        "The full verbal must be spoken in order to successfully use it",
-        "Total of 4pts of Resilience to grey magic only"
-      ]
-    },
-    "5": {
-      "name": "Rank 5",
-      "cost": 210,
-      "effects": [
-        "One innate Disrupt Essence spell per 3 hours",
-        "Total of 5pts of Resilience to grey magic only"
-      ]
-    },
-    "6": {
-      "name": "Rank 6",
-      "cost": 260,
-      "effects": [
-        "Total of 6pts of Resilience to grey magic only"
-      ]
-    },
-    "7": {
-      "name": "Rank 7",
-      "cost": 310,
-      "effects": [
-        "Total of 7pts of Resilience to grey magic only"
-      ]
-    },
-    "8": {
-      "name": "Rank 8",
-      "cost": 390,
-      "effects": [
-        "Total of 8pts of Resilience to grey magic only (inferred from progression pattern)"
-      ]
-    },
-    "9": {
-      "name": "Rank 9",
-      "cost": 440,
-      "effects": [
-        "Total of 9pts of Resilience to grey magic only (inferred from progression pattern)"
-      ]
-    },
-    "10": {
-      "name": "Rank 10",
-      "cost": 540,
-      "effects": [
-        "Total of 10pts of Resilience to grey magic only (inferred from progression pattern)"
-      ]
-    },
-    "11": {
-      "name": "Rank 11",
-      "cost": 590,
-      "effects": [
-        "Command 'Twilight User' (as a Magical three word Voice of Power cast at 9th level - affects 8th level) x 1/hour",
-        "This command cannot be used more than once on any given target per day, and its effects fade after three hours",
-        "Such a user is defined as a creature which is made of that element, or has racial innate abilities of that element, or a wizard with a spell of that element",
-        "Total of 11pts of Resilience to grey magic only (inferred from progression pattern)"
-      ]
-    },
-    "12": {
-      "name": "Rank 12",
-      "cost": 640,
-      "effects": [
-        "Total of 12pts of Resilience to grey magic only (inferred from progression pattern)"
-      ]
-    }
-  },
   "notes": [
     "Life from the Djinn Status does not stack with other Status Life, but will stack with life from each other",
     "Resilience to grey magic only - note that to enchant a weapon, a grey spell is used in almost all cases",
@@ -110,5 +12,103 @@
     "Since Resilience reflects the structure of the Athfanal, not a layer of armour, attacks which ignore armour are still reduced by the resilience - it can be considered as lacing the body of the Athfanal",
     "Two different types of resilience do not stack - always assume the highest is in effect",
     "Resilience is a numeric damage reduction and is not cumulative with other numeric damage reductions"
-  ]
+  ],
+  "ranks": {
+    "1": {
+      "cost": 50,
+      "effects": [
+        "1pt of Resilience to grey magic only",
+        "Note that to enchant a weapon, a grey spell is used in almost all cases",
+        "Recognise Grey Mana at will (Y/N answer only)"
+      ],
+      "name": "Rank 1"
+    },
+    "10": {
+      "cost": 540,
+      "effects": [
+        "Total of 10pts of Resilience to grey magic only (inferred from progression pattern)"
+      ],
+      "name": "Rank 10"
+    },
+    "11": {
+      "cost": 590,
+      "effects": [
+        "Command 'Twilight User' (as a Magical three word Voice of Power cast at 9th level - affects 8th level) x 1/hour",
+        "This command cannot be used more than once on any given target per day, and its effects fade after three hours",
+        "Such a user is defined as a creature which is made of that element, or has racial innate abilities of that element, or a wizard with a spell of that element",
+        "Total of 11pts of Resilience to grey magic only (inferred from progression pattern)"
+      ],
+      "name": "Rank 11"
+    },
+    "12": {
+      "cost": 640,
+      "effects": [
+        "Total of 12pts of Resilience to grey magic only (inferred from progression pattern)"
+      ],
+      "name": "Rank 12"
+    },
+    "2": {
+      "cost": 80,
+      "effects": [
+        "Total of 2pts of Resilience to grey magic only",
+        "+3 TBLP, +1 per location as the Pasha's body becomes intense with mystical power",
+        "The Pasha must now wear appropriate colourations for his status in amongst his make-up"
+      ],
+      "name": "Rank 2"
+    },
+    "3": {
+      "cost": 130,
+      "effects": [
+        "Total of 3pts of Resilience to grey magic only"
+      ],
+      "name": "Rank 3"
+    },
+    "4": {
+      "cost": 160,
+      "effects": [
+        "One innate Improved Detect Magic per 3 hours",
+        "The full verbal must be spoken in order to successfully use it",
+        "Total of 4pts of Resilience to grey magic only"
+      ],
+      "name": "Rank 4"
+    },
+    "5": {
+      "cost": 210,
+      "effects": [
+        "One innate Disrupt Essence spell per 3 hours",
+        "Total of 5pts of Resilience to grey magic only"
+      ],
+      "name": "Rank 5"
+    },
+    "6": {
+      "cost": 260,
+      "effects": [
+        "Total of 6pts of Resilience to grey magic only"
+      ],
+      "name": "Rank 6"
+    },
+    "7": {
+      "cost": 310,
+      "effects": [
+        "Total of 7pts of Resilience to grey magic only"
+      ],
+      "name": "Rank 7"
+    },
+    "8": {
+      "cost": 390,
+      "effects": [
+        "Total of 8pts of Resilience to grey magic only (inferred from progression pattern)"
+      ],
+      "name": "Rank 8"
+    },
+    "9": {
+      "cost": 440,
+      "effects": [
+        "Total of 9pts of Resilience to grey magic only (inferred from progression pattern)"
+      ],
+      "name": "Rank 9"
+    }
+  },
+  "title": "Pasha of Twilight",
+  "type": "status"
 }

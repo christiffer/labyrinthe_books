@@ -1,36 +1,36 @@
 {
-  "title": "Other Table 8",
-  "prerequisite": "1000pts",
   "entries": [
     {
       "available": "Elder Fey",
-      "desc": "Immunity to Gene-Coded venoms and Virulent Poisons, due to their unique nature",
-      "cost": "50"
+      "cost": "50",
+      "desc": "Immunity to Gene-Coded venoms and Virulent Poisons, due to their unique nature"
     },
     {
       "available": "Elder Fey",
-      "desc": "Make and Eat Lembas - as per Faerie ability. Non-stacking with original racial ability to make lembas, if possessed",
-      "cost": "60"
+      "cost": "60",
+      "desc": "Make and Eat Lembas - as per Faerie ability. Non-stacking with original racial ability to make lembas, if possessed"
     },
     {
       "available": "Angel of War, Angel of Mercy, or Servant of the Spirits.",
-      "desc": "Immunity to Ageing.",
-      "cost": "60"
+      "cost": "60",
+      "desc": "Immunity to Ageing."
     },
     {
       "available": "Halfling",
-      "desc": "Max damage Quin with H class weapon",
-      "cost": "75"
+      "cost": "75",
+      "desc": "Max damage Quin with H class weapon"
     },
     {
       "available": "Any with Pure Humanity",
-      "desc": "Pure Soul – Levels of Resistance from Pure Humanity now apply to all effects, including spiritual.",
-      "cost": "100"
+      "cost": "100",
+      "desc": "Pure Soul \u2013 Levels of Resistance from Pure Humanity now apply to all effects, including spiritual."
     },
     {
       "available": "Any with Scion of Primus",
-      "desc": "Primal Binding – Each level of Scion of Primus now grants + 1 level of resistance to all effects, rather than dependant on the owners base race.",
-      "cost": "100"
+      "cost": "100",
+      "desc": "Primal Binding \u2013 Each level of Scion of Primus now grants + 1 level of resistance to all effects, rather than dependant on the owners base race."
     }
-  ]
+  ],
+  "prerequisite": "1000pts",
+  "title": "Other Table 8"
 }

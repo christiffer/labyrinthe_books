@@ -1,5 +1,4 @@
 {
-  "title": "Snaga Hai",
   "description": "These are those Orcs who have hearkened back to their dark roots, following in the footsteps of their ancestors who lived deep in dark tunnels, emerging only at night to steal livestock, slaying from behind without ever being seen.\n\nThis race is available only to Half-Orc scouts and assassins.",
   "levels": {
     "1": {
@@ -21,5 +20,6 @@
       "description": "Now has Sense Motion skill except in direct daylight or magical light.\n\nMust possess Perception and Supernatural Perception to use this ability."
     }
   },
-  "post_6th": "Post 6th: Snaga Hai can purchase Backstabs as a 1st Class Assassin. If already a 1st Class Assassin they can buy them 1 table earlier."
+  "post_6th": "Post 6th: Snaga Hai can purchase Backstabs as a 1st Class Assassin. If already a 1st Class Assassin they can buy them 1 table earlier.",
+  "title": "Snaga Hai"
 }

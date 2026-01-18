@@ -1,35 +1,35 @@
 {
-  "title": "Ggrutuck",
   "alignment": "Any non-goodly alignment (Evil or Neutral)",
-  "description": "Ggrutuck are fierce, warlike creatures. They have green or grey skin, often with artistic designs tattooed or carved into it. They often have many protruding horns, teeth or tusks. Ggrutuck are known for their determined, one-track minds, which, once they get hold of an idea or a purpose, will not let it go until their final death throes. These are not stupid Daemons, Ggrutuck have a great capacity for admiring beauty and achievement, and can make formidable debating opponents when a passionate matter is at hand. The real problem is that they are powerfully strong warriors, and exceptionally developed culturally.",
   "classes": [
     "Warrior",
     "Warlock (of colours permitted by their alignment)",
     "Artificer",
     "Warrior Priest (hermit only)"
   ],
-  "makeup": "Green or grey skin with artistic designs tattooed or carved into it. Many protruding horns, teeth or tusks.",
+  "daemonic_traits": {
+    "flesh_and_blood": "Ggrutuck, Blauz and Duidoin are considered flesh and blood creatures, however even though they are native to Primus, beneficial Earthpower effects like Druidic Heal, Cure Disease, Slow Poison and Neutralise Poison do not affect them as the power of nature still rejects them as unnatural to her realm.",
+    "planar_natives": "Having been born on this world, Ggrutuck are not susceptible to effects which target creatures from other worlds. Effects which target Daemonkind do not affect Ggrutuck unless that ability specifically names their species in its description. They may look like daemons but they are natives to this world, second or later generation immigrants and as such the world of Primus does not rule them to be other worldly servants in any fashion."
+  },
+  "description": "Ggrutuck are fierce, warlike creatures. They have green or grey skin, often with artistic designs tattooed or carved into it. They often have many protruding horns, teeth or tusks. Ggrutuck are known for their determined, one-track minds, which, once they get hold of an idea or a purpose, will not let it go until their final death throes. These are not stupid Daemons, Ggrutuck have a great capacity for admiring beauty and achievement, and can make formidable debating opponents when a passionate matter is at hand. The real problem is that they are powerfully strong warriors, and exceptionally developed culturally.",
+  "guilds": {
+    "political": "May join political guilds that are open to Baronial characters",
+    "professional": "Ggrutuck may freely join professional guilds as their class allows",
+    "social": "Able to join social guilds as Baronial Humans"
+  },
+  "innate_abilities": "Gain first grade of strength at 6th level",
   "levels": {
     "6": {
       "description": "Gain first grade of strength"
     }
   },
-  "innate_abilities": "Gain first grade of strength at 6th level",
-  "daemonic_traits": {
-    "flesh_and_blood": "Ggrutuck, Blauz and Duidoin are considered flesh and blood creatures, however even though they are native to Primus, beneficial Earthpower effects like Druidic Heal, Cure Disease, Slow Poison and Neutralise Poison do not affect them as the power of nature still rejects them as unnatural to her realm.",
-    "planar_natives": "Having been born on this world, Ggrutuck are not susceptible to effects which target creatures from other worlds. Effects which target Daemonkind do not affect Ggrutuck unless that ability specifically names their species in its description. They may look like daemons but they are natives to this world, second or later generation immigrants and as such the world of Primus does not rule them to be other worldly servants in any fashion."
-  },
   "life": {
     "general": "Life as their Human equivalent, except for Warriors",
     "warrior": "Ggrutuck Warriors have life as per a Half Ogre (except the additional life to the abdomen), however they may not utilise a shield"
   },
-  "guilds": {
-    "social": "Able to join social guilds as Baronial Humans",
-    "political": "May join political guilds that are open to Baronial characters",
-    "professional": "Ggrutuck may freely join professional guilds as their class allows"
-  },
+  "makeup": "Green or grey skin with artistic designs tattooed or carved into it. Many protruding horns, teeth or tusks.",
+  "notes": "Warrior Priests must be hermits and may either be ex-servants of the Spiter (thus evil and now without a god), or L/N in alignment as servants of UK. The Ggrutuck's one-track determination makes them formidable opponents once they have set their mind on a purpose. They are exceptionally developed culturally and appreciate beauty and achievement. Although descended from true Daemonkind, those that now inhabit the Baronies have not grown up or been shaped in the same environment, and so will generally have more 'balanced' outlooks than might be expected of a true demon.",
   "restrictions": {
     "warrior_shield": "Ggrutuck Warriors may not utilise a shield"
   },
-  "notes": "Warrior Priests must be hermits and may either be ex-servants of the Spiter (thus evil and now without a god), or L/N in alignment as servants of UK. The Ggrutuck's one-track determination makes them formidable opponents once they have set their mind on a purpose. They are exceptionally developed culturally and appreciate beauty and achievement. Although descended from true Daemonkind, those that now inhabit the Baronies have not grown up or been shaped in the same environment, and so will generally have more 'balanced' outlooks than might be expected of a true demon."
+  "title": "Ggrutuck"
 }

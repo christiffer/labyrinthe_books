@@ -1,5 +1,4 @@
 {
-  "title": "Full Elf",
   "description": "Many Half-Elves (and Half-Draves), dissatisfied with their mixed heritage, spend their lives struggling to take after their elven parents.\n\nThose that succeed in fully emulating their elven forebears usually benefit greatly, as they maintain the more naturally hardy nature of their Human blood. This race is available to any Half-Elf.\n\nObviously, a Half-Elf may multi-race only to the type of Elf that matches their elven half.",
   "levels": {
     "1": {
@@ -21,5 +20,6 @@
       "description": "Loses spirit and all spiritual abilities - is now treated as an Elf for purposes of all abilities and restrictions - however retains human base TBLP and loc. as before. Is now injured by Dispels, etc."
     }
   },
-  "post_6th": "Post-6th: Buys as elf.\n\nIf Full Elf innates were bought previously, they are not cumulative with the innates and abilities granted by this multi-race until 6th level is reached, at which point they replace the tables Elf ability Double Elven Innates entirely (which ability may not then be bought)."
+  "post_6th": "Post-6th: Buys as elf.\n\nIf Full Elf innates were bought previously, they are not cumulative with the innates and abilities granted by this multi-race until 6th level is reached, at which point they replace the tables Elf ability Double Elven Innates entirely (which ability may not then be bought).",
+  "title": "Full Elf"
 }

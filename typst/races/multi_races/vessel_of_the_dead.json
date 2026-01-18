@@ -1,15 +1,14 @@
 {
-  "title": "Vessel of the Dead",
   "description": "A few poor souls are naturally tied to the Netherworld. While not undead themselves perhaps in a past life they were, or their bodies have once been tainted and the darkness never faded. Whatever the case they can oddly become undead while still alive.",
   "levels": {
     "1": {
       "description": "Is not tainted if raised as undead. If raised as undead then retains own personality."
     },
     "2": {
-      "description": "Twist the Form 1/2 levels – May have a published raise undead miracle cast on self (by self or another) that requires a body. This allows the user to become that undead (hits, powers, undead nature etc. effectively they are that undead's stats rather than their own) for 15 minutes or until the undead is slain. They are controlled by the individual that raised the undead as normal. If the undead is slain in that time then the person is halted regardless of resistances and effectively \"appears\" where they are. If the Undead is dismissed (or similar, including being controlled to return to their own place) then the user dies. (60,3)"
+      "description": "Twist the Form 1/2 levels \u2013 May have a published raise undead miracle cast on self (by self or another) that requires a body. This allows the user to become that undead (hits, powers, undead nature etc. effectively they are that undead's stats rather than their own) for 15 minutes or until the undead is slain. They are controlled by the individual that raised the undead as normal. If the undead is slain in that time then the person is halted regardless of resistances and effectively \"appears\" where they are. If the Undead is dismissed (or similar, including being controlled to return to their own place) then the user dies. (60,3)"
     },
     "3": {
-      "description": "Death's Form 1/3 Levels – Acts as per an Incarna Mortis, but on self only. Does not suffer the normal \"Kick out\" (80,3)"
+      "description": "Death's Form 1/3 Levels \u2013 Acts as per an Incarna Mortis, but on self only. Does not suffer the normal \"Kick out\" (80,3)"
     },
     "4": {
       "description": "Undead raised into the Vessel may now benefit from the physical armour and any grades of strength owned by it."
@@ -21,5 +20,6 @@
       "description": "Can now be animated as a zombie (as per Twist the Form) while alive once per hour."
     }
   },
-  "post_6th": "Post-6th: May upgrade level six ability so that it can be used 1/30 minutes on table 9 for 100 points and to 1/15 minutes on table 10 for a further 100 points."
+  "post_6th": "Post-6th: May upgrade level six ability so that it can be used 1/30 minutes on table 9 for 100 points and to 1/15 minutes on table 10 for a further 100 points.",
+  "title": "Vessel of the Dead"
 }

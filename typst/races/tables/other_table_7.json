@@ -1,16 +1,16 @@
 {
-  "title": "Other Table 7",
-  "prerequisite": "650pts",
   "entries": [
     {
       "available": "Dwarf",
-      "desc": "Toughened Skin, gives Dwarf +1 P.A.C. innate",
-      "cost": "30"
+      "cost": "30",
+      "desc": "Toughened Skin, gives Dwarf +1 P.A.C. innate"
     },
     {
       "available": "Dwarf",
-      "desc": "Toughened Skin, gives Dwarf +2 (total) P.A.C. innate from +1",
-      "cost": "+65"
+      "cost": "+65",
+      "desc": "Toughened Skin, gives Dwarf +2 (total) P.A.C. innate from +1"
     }
-  ]
+  ],
+  "prerequisite": "650pts",
+  "title": "Other Table 7"
 }

@@ -1,27 +1,27 @@
 {
-  "title": "Faeries",
   "alignment": "Any Chaotic",
-  "description": "Faeries are cousins to the Elf family. The race is a magical one and its members do not have spirits (in the same way as elves). Unlike elves however, there is a near infinite variety of Faerie types - each Faerie has a unique collection of magical abilities chosen at 1st level. Faeries may be good, neutral or evil, but they are all chaotic as their natures are those of the capricious who have never felt the firm hand of mastery by a single Dragon or force.\n\nFaeries are not the Tinkerbell-like, wand-wielding winged creatures of modern fairy tales. They are more akin to the wild, unpredictable fey creatures so feared in medieval times across Britain. All these creatures are very unpredictable and will likely have peculiar senses of humour.",
-  "classes": "They may be Warriors, Wizards or Pathfinders. If Wizards they may not start as a colour that is opposite to either of their initial colours, but can freely be any other colour.",
-  "makeup": "Faerie are of unusual appearance - their hair and face colours must be of different colours, matching the colours of the innate spells they have chosen. If the Faerie's chosen innates are black and grey, the face must be grey and the hair black, to distinguish them from Drowe. They all have pointed ears. Their hair cannot be the player's normal colour.",
-  "equipment": "Faerie equipment must be made and enchanted in the same way as elven equipment, thus costing double the price from the Desk.",
   "armour_restriction": "No Faerie of any class can wear armour heavier than light armour.",
-  "magical_nature": "Due to their magical nature they are unaffected by certain Flesh and Blood effects. They do not need to breathe and certain Earthpower Evocations (notably healing) do not affect them. They are also, upon reaching 6th level, able to manufacture Lembas. They may make as many Lembas as they have levels. Each permanent Lembas costs 150 grulls to make while temporary Lembas (which will become stale and unusable after 6 days) are made at 100 grulls per biscuit. Faeries can only benefit from Lembas made by themselves.",
+  "classes": "They may be Warriors, Wizards or Pathfinders. If Wizards they may not start as a colour that is opposite to either of their initial colours, but can freely be any other colour.",
   "deaths_and_dispels": "A Faerie is held together by a spell of a mana level equal to half its current maximum total body life points. A Dispel n spell when cast at a Faerie reduces its total body life points by 2 times n (So a dispel 5 inflicts 10TBLP), to which MAC does not apply. When a Faerie has a location severed the smaller section immediately turns into its original element. If a Faerie dies it turns into a lump of its original element.",
+  "description": "Faeries are cousins to the Elf family. The race is a magical one and its members do not have spirits (in the same way as elves). Unlike elves however, there is a near infinite variety of Faerie types - each Faerie has a unique collection of magical abilities chosen at 1st level. Faeries may be good, neutral or evil, but they are all chaotic as their natures are those of the capricious who have never felt the firm hand of mastery by a single Dragon or force.\n\nFaeries are not the Tinkerbell-like, wand-wielding winged creatures of modern fairy tales. They are more akin to the wild, unpredictable fey creatures so feared in medieval times across Britain. All these creatures are very unpredictable and will likely have peculiar senses of humour.",
+  "equipment": "Faerie equipment must be made and enchanted in the same way as elven equipment, thus costing double the price from the Desk.",
   "innate_abilities": "A Faerie gains the ability to cast certain spells as each level is reached, chosen by the player at the beginning of their career. From third level, they can cast any one standard 2nd level spell once per two levels. At sixth level they may cast a standard 3rd level spell once per 2 levels. These spells cannot be of the same colour, nor may they be of opposite colours.",
   "levels": {
     "3": {
       "ability": "One standard 2nd level spell (chosen at character creation)",
-      "uses": "1/2 levels",
-      "notes": "Cannot be same colour or opposite colour to each other"
+      "notes": "Cannot be same colour or opposite colour to each other",
+      "uses": "1/2 levels"
     },
     "6": {
       "ability": "One standard 3rd level spell (chosen at character creation)",
-      "uses": "1/2 levels",
-      "notes": "Cannot be same colour or opposite colour to the 3rd level spell"
+      "notes": "Cannot be same colour or opposite colour to the 3rd level spell",
+      "uses": "1/2 levels"
     }
   },
   "life": "Identical to those of a Drowe of the same class",
+  "magical_nature": "Due to their magical nature they are unaffected by certain Flesh and Blood effects. They do not need to breathe and certain Earthpower Evocations (notably healing) do not affect them. They are also, upon reaching 6th level, able to manufacture Lembas. They may make as many Lembas as they have levels. Each permanent Lembas costs 150 grulls to make while temporary Lembas (which will become stale and unusable after 6 days) are made at 100 grulls per biscuit. Faeries can only benefit from Lembas made by themselves.",
+  "makeup": "Faerie are of unusual appearance - their hair and face colours must be of different colours, matching the colours of the innate spells they have chosen. If the Faerie's chosen innates are black and grey, the face must be grey and the hair black, to distinguish them from Drowe. They all have pointed ears. Their hair cannot be the player's normal colour.",
+  "notes": "Faeries are Children of Magic and share common advantages and restrictions with Elves and Draves. Each Faerie is unique with their own combination of magical abilities.",
   "post_8th": "As elves of the same class, except that their light frames preclude them from developing strength and their chaotic nature prevents them from acquiring neuronics.",
-  "notes": "Faeries are Children of Magic and share common advantages and restrictions with Elves and Draves. Each Faerie is unique with their own combination of magical abilities."
+  "title": "Faeries"
 }

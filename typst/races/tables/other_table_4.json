@@ -1,11 +1,11 @@
 {
-  "title": "Other Table 4",
-  "prerequisite": "275pts",
   "entries": [
     {
       "available": "Alfar",
-      "desc": "May utilise Earthpower items",
-      "cost": "40"
+      "cost": "40",
+      "desc": "May utilise Earthpower items"
     }
-  ]
+  ],
+  "prerequisite": "275pts",
+  "title": "Other Table 4"
 }

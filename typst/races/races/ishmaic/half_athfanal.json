@@ -1,7 +1,5 @@
 {
-  "title": "Half Athfanal",
   "alignment": "No specific restrictions",
-  "description": "There are many amongst the Athfanal who have human blood, being born from slaves taken from both the Ishmaics and the First Comers. Half-Athfanal share characteristics of both their Athfanal and human heritage, though they do not gain the full magical abilities of their Athfanal parent.",
   "classes": [
     "Wizard",
     "Pathfinder",
@@ -11,8 +9,10 @@
     "Warlock",
     "Rogue"
   ],
-  "makeup": "Half-Athfanal share the same appearance as full Athfanal (elemental markings on at least half their visible skin) but do not gain any magical innates from that element. A Half-Athfanal away from the Land of the Seven Winds retains their normal appearance. Costume should be of light coverage and primitive in look with feathers and other 'totemic' accessories in great abundance.",
+  "description": "There are many amongst the Athfanal who have human blood, being born from slaves taken from both the Ishmaics and the First Comers. Half-Athfanal share characteristics of both their Athfanal and human heritage, though they do not gain the full magical abilities of their Athfanal parent.",
   "levels": {},
   "life": "Half-Athfanal gain life as a Human of their class.",
-  "notes": "**Spirit World:** Have half a spirit as with all Half-Elves.\n\n**Spirit Restrictions:** May never acquire by points or otherwise the ability to use spirits in any form. Suffer the Ishmaic disability as regards buying spiritual immunities.\n\n**Guilds:** May join any type of guild, but require the guild master's permission to do so.\n\n**Legal Status:** If a Half-Athfanal has decided to join an Athfanal Hetyan (tribe), they suffer the same ostracism as an Athfanal. If they have shunned their Athfanal parents, they are not ostracised.\n\n**Post Eighth Development:** Half Athfanal are tribal like their Athfanal cousins and can buy abilities available to tribal creatures of their class, and cannot acquire those abilities that are not available to tribal creatures. In all other ways, a Half Athfanal develops in the same fashion as an Ishmaic Human of their character class."
+  "makeup": "Half-Athfanal share the same appearance as full Athfanal (elemental markings on at least half their visible skin) but do not gain any magical innates from that element. A Half-Athfanal away from the Land of the Seven Winds retains their normal appearance. Costume should be of light coverage and primitive in look with feathers and other 'totemic' accessories in great abundance.",
+  "notes": "**Spirit World:** Have half a spirit as with all Half-Elves.\n\n**Spirit Restrictions:** May never acquire by points or otherwise the ability to use spirits in any form. Suffer the Ishmaic disability as regards buying spiritual immunities.\n\n**Guilds:** May join any type of guild, but require the guild master's permission to do so.\n\n**Legal Status:** If a Half-Athfanal has decided to join an Athfanal Hetyan (tribe), they suffer the same ostracism as an Athfanal. If they have shunned their Athfanal parents, they are not ostracised.\n\n**Post Eighth Development:** Half Athfanal are tribal like their Athfanal cousins and can buy abilities available to tribal creatures of their class, and cannot acquire those abilities that are not available to tribal creatures. In all other ways, a Half Athfanal develops in the same fashion as an Ishmaic Human of their character class.",
+  "title": "Half Athfanal"
 }

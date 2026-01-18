@@ -1,5 +1,4 @@
 {
-  "title": "Child of the Pines",
   "description": "It is known that some who call themselves human are not wholly so; all know of the half-elven, who cannot often hide their heritage thanks to the physical marks they carry from their forebears. However, not so many are aware that in the veins of some human lines runs the blood of fey creatures. The fey are so many and varied that it has been suggested that they are, in fact, many different races themselves - one of the most well-known types of fey is that known as dryads, or People of the Trees, or other names given them by superstitious wood-cutters and village-folk. They are very beautiful to look upon, and when one should have a child by some human lost in the woods, if that child should show too many human features it is left to be found by villagers. Still, it is not unknown for the offspring of such unions to begin to show signs of their parentage in early adulthood...\n\nThis race is available to Human, Half-Elf, Half-Drave, Alfar or Halfling who has an aspect of Neutral in their alignment (NG,NE,NN,LN,CN only).",
   "levels": {
     "1": {
@@ -9,7 +8,7 @@
       "description": "Now has a permanent Barkskin granting +1 PAC (stacking with other Barkskins). May spend 5 minutes in unmoving contact with 'fertile soil' (entirely at ref's discretion, a place where plants could grow) to be healed 1 tblp and 1 to worst loc. It is permissible to talk, cast and even fight during this period as long as contact with the earth is not broken, even for a split second."
     },
     "3": {
-      "description": "Now takes x2 damage from fire after all other calculations. If Immunity to Fire is possessed still takes ½ damage from normal fires. May never acquire complete immunity."
+      "description": "Now takes x2 damage from fire after all other calculations. If Immunity to Fire is possessed still takes \u00bd damage from normal fires. May never acquire complete immunity."
     },
     "4": {
       "description": "May Meld with Trees x1/2 levels, as per Meld with Stone. However, takes 1pt per grade of damage inflicted on the tree, and should tree be destroyed completely is left on 6/1 life. May end prematurely if desired (50,)."
@@ -20,5 +19,6 @@
     "6": {
       "description": "Forest-Shift x1/3 levels, as druidic evocation but no verbal required (75, 4). May be used with no tree present but takes 30 seconds to 'plant themselves' on appropriately earthen ground.\n\nNow takes 1/3rd less damage from blunt weapon-blows, due to woody consistency."
     }
-  }
+  },
+  "title": "Child of the Pines"
 }

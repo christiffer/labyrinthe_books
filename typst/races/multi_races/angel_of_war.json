@@ -1,5 +1,4 @@
 {
-  "title": "Angel of War",
   "description": "Many are the Goodly Gods who preach that the only way for peace to prevail is with the death of evil. Their followers tend to be of a martial nature and those who earn themselves the greatest favour of their deity are sometimes chosen to join the ranks of the heavenly Host of Angels that do their god's bidding. These favoured mortals naturally tend to be priests, but it is not unknown for an especially devout lay believer to be chosen for this honour. This race is available to all goodly, non-elf/drave/faerie classes. Characters with half a spirit pay double cost to purchase it. Tribal characters of a tribe with an evil Shaman may not purchase this race. Characters who are neither Priests nor Paladins must purchase the Devout Believer multi-class to level six before they can purchase beyond level one in this race.",
   "levels": {
     "1": {
@@ -20,5 +19,6 @@
     "6": {
       "description": "May summon a purely Spiritual weapon of their choice which only they may wield x1/day. This weapon is +0/+2 vs. Evil and cannot harm the Good aligned, lasts 15 minutes (60, 2)."
     }
-  }
+  },
+  "title": "Angel of War"
 }

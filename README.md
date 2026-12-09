@@ -2,13 +2,16 @@
 
 This repository contains the source files for a series of rulebooks for the Labyrinthe live role-playing game. The rulebooks are written in [Typst](https://typst.app/), a modern typesetting system.
 
-The first book being worked on is the "Evolution (Classes)" rulebook, with sources located in the `typst/classes` directory.
-
 ## Repository Structure
 
-*   `typst/`: This directory contains the source files for the new version of the rulebooks, organised into subdirectories for each book.
-    *   `typst/classes/`: Contains the source for the "Evolution (Classes)" rulebook.
-*   `old_srcs/`: This directory contains the source files for the old version of the rulebooks, which are being converted from.
+*   `books/`: one folder per rulebook.
+    *   `books/evolution-classes/`: "Evolution (Classes)".
+    *   `books/evolution-races/`: "Evolution (Races)".
+    *   Each book has a `main.typ` (title, cover and chapter order), `chapters/` (the text) and `data/` (tables and class data).
+    *   `books/lib/`: the template and components every book shares.
+*   `scripts/`: build and comparison scripts, run through Devbox (see below).
+
+To add a book, create `books/<name>/main.typ` that uses the shared `book()` template (copy an existing book's `main.typ`). The build and CI pick it up automatically.
 
 ## Building
 
@@ -19,8 +22,8 @@ The toolchain is managed with [Devbox](https://www.jetify.com/devbox). It pins t
 
 ```sh
 devbox run build            # build every book into build/<book>.pdf
-devbox run build classes    # build one book
-devbox run watch classes    # rebuild a book whenever a file changes
+devbox run build evolution-classes  # build one book
+devbox run watch evolution-classes  # rebuild a book whenever a file changes
 devbox run check            # run the formatting/validation hooks and build everything (warnings fail)
 devbox run compare          # show which rendered pages differ from origin/main (or: compare <ref>)
 ```

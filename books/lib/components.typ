@@ -170,9 +170,13 @@
       ..data
         .options
         .map(option => {
-          // costs: the cost of levels 1, 2, … in order (6 to 8 of them).
-          let costs = range(8).map(i => option.costs.at(i, default: "-"))
-          let notes = if "notes" in option { prose(option.notes) } else { "-" }
+          // costs: the cost of levels 1, 2, … in order. Levels 1-6 are
+          // required (at() fails the build without them); 7 and 8 are optional.
+          let costs = range(8).map(i => if i < 6 { option.costs.at(i) } else {
+            option.costs.at(i, default: "-")
+          })
+          let notes = option.at("notes", default: none)
+          let notes = if notes == none { "-" } else { prose(notes) }
           let cells = (option.class, ..costs, notes)
           cells.map(cell => align(center + horizon)[#cell])
         })

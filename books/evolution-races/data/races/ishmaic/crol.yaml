@@ -1,178 +1,119 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Crol
-alignment: No alignment restrictions (varies by caste)
-culture:
-  castes:
-    jaerseen:
-      description: |-
-        The second caste is the scholars and the wise folk of the race - the Jaerseen, these are the wizards and advisors. They are largely considered to be servants of the more aggressive warriors, both know that they are both needed but none have any doubt that the Kaerssor are essential - whereas the Jaerseen are, in some ways, a luxury. They are still taught to fight although they do not dedicate as much time as the others to it. Instead they undergo rigorous training about their arts and their customs. The species as a whole are worried about magic and have witnessed the evils of magic used against them (by the Athfanal) so their wizards are expected to know a great deal about their art before they cast any spells - foolish use of magic is a crime and is punishable by death. Some of the Jaerseen's magics are tied into the tattoos worn by the Crol and their more skilled ritualists inscribe potent tattoos on the most powerful warriors.
-    kaerssor:
-      description: |-
-        There are three castes of Crol - They are lead by the Warrior Caste, called the Kaerssor. This caste has a strict order to it and the strongest always rules with an iron fist. There is not much in-fighting but once a month there is a possibility to openly challenge the leader and fight them (to the death) to claim the position of Karak - Leader. They are trained from the age of two (or earlier if they are strong enough to hold a weapon before then) to fight and at four they are sent out into the desert for a week with only their trident and half a skin of water. If they survive this coming of age ritual they are given their first tattoo and are taken into the hunters to run with the others. This practice of leaving their young in the desert has of late become noticed by the Athfanal and thus has become a lot more dangerous and young Crol are often being sent out in pairs to enhance their chances of survival. The Athfanal have however captured a lot of new young slaves recently.
-    yashtar:
-      description: |-
-        The third caste of Crol is the Slaves - the Yashtar - those that have been born and bred in slavery to the Athfanal. They are treated incredibly badly and have a spell cast on them to dominate them into subservience. They perform all sorts of manual tasks for the Athfanal as well as guard duty and forming raiding parties. There is little to no resistance known of amongst the Yashtar as the spells that are cast on them are so potent - most of them do not even realise that they are slaves or that they could live in another way.
-  law: |-
-    The Crol have only one real law: You must not wrong the Crol. To do so is punishable by death. The decision of guilt or innocence is left to one person, the current Karak; if he deems the offender guilty he is also the executioner, although the guilty party does have the chance to defend themselves, albeit without weapons. The Crol tend to treat each other quite well because of this harsh judgment system - they rely on each other and generally respect another Crol's opinions. In general their temperament is quite passive and bland although they are known sometimes to fly into a rage at seemingly minor things. They tend to be quite stubborn and form impressions of other people quickly which they then keep to - first impressions last!
-makeup: |-
-  Crol have scaly hides - scales should be visible. They are frequently tattooed with bright colours. Their scales change colour as they mature, starting as yellowy green and darkening with age. Hair is usually slicked back with oils and lightens to white as they age. Slave Crol (Yashtar) are identifiable by their reptilian tails, while free Crol have their tails cut off at their ritual of Maturity.
-post_8th:
-  description: |-
-    Post 8th all the classes buy exactly as a Human of the same class but with the above restrictions. They are NOT tribal despite appearances.
-special_abilities:
-  acidic_blood: |-
-    Crol are inedible as far as natural creatures are concerned due to their acidic blood, and their blood grants creatures drinking it no benefits if normally it would.
-  cold_weakness: |-
-    Crol cannot acquire any form of immunity to cold and lose 4 DAC and 1 grade of strength (to a minimum of 0) in severe cold environments (ref's discretion)
-  poison_immunity: |-
-    They are also immune to poisons unless they are crafted specifically against the Crol race.
-  potion_immunity: |-
-    Crol gain no benefit from any form of potion as their physiology is just too different to drink them.
-talents:
-  jaerseen_talents:
-    major:
-      - name: Bask
-        description: Bask ~ The Crol gains regen as a troll whilst they are resting in sunlight
-      - name: Elementalist
-        description: |-
-          Elementalist~ Power Masters now calculate their mana as if they were a Warlock, Warlocks as if they were a Sorcerer and Wizards as if they were a High Wizard
-    medium:
-      - name: Self Heal
-        description: |-
-          Self Heal - 1/day ~ The Crol gains a Heal in their element but otherwise exactly as Power Master Self Heal. Whilst in contact with appropriate element, which means underground for earth, in a strong breeze for air, up to the waist in water for water, and within or near a bonfire-size blaze for fire, this effect heals up to 36 TBLP and up to 36 locational damage. The phrase "[element] come unto me" must be repeatedly chanted for two minutes to achieve the effect. During this time the Crol cannot fight, cast spells, move etc or the process is interrupted and the innate is wasted.
-      - name: Mystical Tattoos
-        description: Mystical Tattoos ~ The Crol gains 2 MAC vs. elemental attacks only
-    minor:
-      - name: Large Lung Capacity
-        description: Large Lung Capacity
-      - name: Bronze Jewellery
-        description: |-
-          Bronze Jewellery ~ Each piece of Bronze jewellery counts as a magical focus for a single spell, there must be one piece of jewellery per spell
-  kaerssor_talents:
-    major:
-      - name: Bask
-        description: Bask ~ The Crol gains regen as a troll whilst they are resting in sunlight.
-      - name: Potent Blood
-        description: |-
-          Potent Blood 2/day ~ the character may spit CV 6 at one target within 20' or when they have been struck, after the character takes the damage, the weapon they are struck with dissolves because of the acid (as disintegrate touch). The 'spit' must not be phys repped, it is deemed to automatically hit.
-    medium:
-      - name: Shed Skin
-        description: |-
-          Shed Skin 2/day ~ 12/2 cure which cures permanent and normal damage, but takes 10 seconds (e.g. may cure 12/2 damage which would otherwise be permanent as they lose the part of their body which is damaged)
-      - name: Acid Potions
-        description: |-
-          Acid Potions 2/day ~ May cut palm for 1 loc and 6 TBLP that is then useable as an acid potion.
-    minor:
-      - name: Large Lung Capacity
-        description: Large Lung Capacity
-      - name: Discern Smell
-        description: Discern Smell
-  progression:
-    - level: 2
-      description: Minor Talent
-    - level: 5
-      description: Medium Talent
-    - level: 8
-      description: Major Talent
-  yashtar_talents:
-    major:
-      - name: Stability
-        description: Stability
-      - name: Immunity to Poison
-        description: Immunity to Poison
-      - name: Immunity to Disease
-        description: Immunity to Disease
-      - name: Immunity to Acid
-        description: Immunity to Acid
-    medium:
-      - name: Insensitive Skin
-        description: Insensitive Skin
-      - name: Leg Sweep
-        description: Leg Sweep 2/day
-    minor:
-      - name: Toughened Feet
-        description: Toughened Feet
-      - name: Large Lung Capacity
-        description: Large Lung Capacity
-  description: |-
-    Each Caste has a range of options to choose from as they advance in levels - they gain a minor talent at 2nd, a medium talent at 5th and a major talent at 8th. These must be written on the cards when chosen. It is always possible to choose a lower level talent instead of a higher level one; it is only possible to choose a talent once however.
-variants:
-  jaerseen:
-    title: Jaerseen (Scholar Caste)
-    life: |-
-      Elven Pathfinder life if a Wizard or Human Pathfinder life if a Warlock or Power-Master
-    classes:
-      - Wizard
-      - Warlock
-      - Power Master
-    description: |-
-      The scholars and the wise folk of the race - the wizards and advisors. They are largely considered to be servants of the more aggressive warriors. Their magics are tied into the tattoos worn by the Crol and their more skilled ritualists inscribe potent tattoos on the most powerful warriors.
-    restrictions: |-
-      Must be of an elemental colour (Red, Green, Brown or Blue), may not second colour and may not cast grey spells. Gain no Innate PAC.
-    levels:
-      - level: 1
-        description: |-
-          Must be of an elemental colour (Red, Green, Brown or Blue), may not second colour and may not cast grey spells. Gain 1 casting level in their primary colour.
-  kaerssor:
-    title: Kaerssor (Warrior Caste)
-    life: Human life points
-    classes:
-      - Ranger
-      - Monk
-      - Warrior
-    description: |-
-      The Warrior Caste - the leaders and fighters of the Crol, ruled by the strongest in strict order with an iron fist.
-    levels:
-      - level: 5
-        description: 1 PAC
-      - level: 8
-        description: 2 PAC (total)
-  yashtar:
-    title: Yashtar (Slave Caste)
-    life: Same life points as Half Ogres of their class
-    classes:
-      - Warrior
-    domination:
-      glyph_verbal: |-
-        You will do as your master commands. The Athfanal are your master. You are ours now. (18th level grey glyph, only affects Yashtar, available to Athfanal)
-      undominated: |-
-        If a Yashtar is not dominated (i.e. has the above glyph dispelled) then they have brute level intelligence and will tend to follow orders shouted at them as they are used to it. It is assumed that in between dungeons the Yashtar is re-captured by the Athfanal and begins its next dungeon under the domination again.
-      description: |-
-        The Yashtar all have a magical glyph cast on them - it is an 18th level grey glyph which makes them obey the orders of any Athfanal. It also makes them obey the spirit of the order as well as the letter of it. They cannot attack, cause harm or provoke harm to any Athfanal while the glyph is active upon them (It is the spirit of this that is important - they are totally dominated by the Athfanal). If the glyph is removed / dispelled they will berserk rage gaining no benefit until 30 seconds after there are no Athfanal present.
-      restrictions: |-
-        Yashtar may only adventure if there is an Athfanal on the adventure with them. A Yashtar has 1st level resistance to Domination effects at all times but, if they are under the effects of the above glyph, can never be forced to attack an Athfanal.
-    description: |-
-      The Slaves - those that have been born and bred in slavery to the Athfanal. They are treated incredibly badly and have a spell cast on them to dominate them into subservience.
-    levels:
-      - level: 3
-        description: 1 Innate PAC
-      - level: 5
-        description: 2 Innate PAC (total)
-      - level: 7
-        description: 3 Innate PAC (total)
-      - level: 8
-        description: 4 Innate PAC (total)
 description: |-
   The Crol are a race of lizard men native to the lands of the Ishmaic Confederacy. Until sometime in the last Age, these huge, war-like lizard men lived in large temples and caverns beneath the deserts, emerging only to hunt the creatures native to the surface world and to perform their strange religious ceremonies to the Sun. During one such ceremony, a great many were set upon by the Athfanal, defeated and enslaved. For many Crol, slavery is the only life they have known.
 
   The Crol vary in size and shape a great deal, although they are generally either short and bulky or tall and wiry. From birth they have tails but those Crol who are not enslaved have taken to cutting their tails off at their ritual of Maturity. Slave Crol however are easily identifiable by their reptilian tails. They all have scales and are frequently tattooed with bright colours. Their scales change colour as they mature but they start as being a yellowy green and darken as they get older. Their hair colour varies but is usually slicked back with oils and lightens to white as they age.
 
-  The Crol favour tridents and spears as their weapons and will duel only with them, though for hunting however any weapon will suffice. The Crol enjoy fighting, often doing so for fun as much as for practice but they are almost always ready for a fight (they are taught the errors of their past well). The Crol are a fairly short-lived race (on average they mature at 4 years old and will die of natural causes at about 16 (should any of them survive)) when their scales have blackened to the colour of ash and their hair an ivory white.
-
+  The Crol favour tridents and spears as their weapons and will duel only with them, though for hunting however any weapon will suffice. The Crol enjoy fighting, often doing so for fun as much as for practice but they are almost always ready for a fight (they are taught the errors of their past well). The Crol are a fairly short-lived race (on average they mature at 4 years old and will die of natural causes at about 16 (should any of them survive)) when their scales have blackened to the colour of ash and their hair an ivory white.\
   The Crol worship the Sun and the Moon, the Wind and the Desert (which they refer to as the mother) and they perform regular ceremonies to these things. To not do so at least once a week is considered blasphemy - a crime punishable by death. Their ceremonies involve a simple, song-like chant, taking perhaps 5 minutes after a period of fasting, followed by a period of meditation and then a meal in the name of the aspect worshipped. They are primarily carnivores as other sources of food are rare for them, although those enslaved by the Athfanal are often fed reeds and grasses to keep them docile. There are tales of the slaves desiring meat so much that they have resorted to eating each other, although this is probably only rumour particularly as their blood is, in most cases, mildly acidic making them unappetising at best.
-restrictions:
-  armour: |-
-    No Crol can wear armour better than leather as it interferes with their scaly hides. Some of them do wear pieces of bronze metal but only for show not actually as armour.
-  guilds: |-
-    Crol may join professional guild freely but may only join Crol related political and social guilds.
-  neuronics: They may not acquire any form of neuronics.
-  shields: Crol may only use Small Shields of at most 24" in diameter.
-  weapons: |-
-    Crol are only trained in using the following weapons - clubs, spears, scimitars, tridents and glaives, they have a maximum damage of triple with any other weapon.
-notes: |-
-  The Crol are a complex race with three distinct castes, each with their own class options, life point progressions, and unique talent trees. The Yashtar are dominated slaves with high innate PAC, the Kaerssor are warriors with moderate PAC and regenerative abilities, and the Jaerseen are elemental spellcasters with casting bonuses and magical tattoos.
 
-  The Talents system is unique to the Crol - each caste gains talents at 2nd (minor), 5th (medium), and 8th (major) level. Players may choose a lower-tier talent instead of a higher one, but each talent can only be chosen once. This provides significant customization within each caste.
+  ### The Law
 
-  The Crol worship the Sun, Moon, Wind, and Desert, requiring weekly ceremonies. They are a short-lived race (4 years to maturity, 16 years natural death) with acidic blood, making them immune to most poisons and inedible to natural creatures. They have significant restrictions on armour (leather only), weapons (clubs, spears, scimitars, tridents, glaives), and cannot benefit from potions or neuronics.
+  The Crol have only one real law: You must not wrong the Crol. To do so is punishable by death. The decision of guilt or innocence is left to one person, the current Karak; if he deems the offender guilty he is also the executioner, although the guilty party does have the chance to defend themselves, albeit without weapons. The Crol tend to treat each other quite well because of this harsh judgment system – they rely on each other and generally respect another Crol's opinions. In general their temperament is quite passive and bland although they are known sometimes to fly into a rage at seemingly minor things. They tend to be quite stubborn and form impressions of other people quickly which they then keep to - first impressions last!
 
-  The Athfanal Dominion system for Yashtar creates a unique roleplaying challenge - they are magically dominated by an 18th level grey glyph and may only adventure with an Athfanal present. If freed from domination, they berserk rage and have brute-level intelligence.
+  ### Castes
+
+  #### Kaerssor
+
+  There are three castes of Crol - They are lead by the Warrior Caste, called the Kaerssor.\
+  This caste has a strict order to it and the strongest always rules with an iron fist. There is not much in-fighting but once a month there is a possibility to openly challenge the leader and fight them (to the death) to claim the position of Karak - Leader. They are trained from the age of two (or earlier if they are strong enough to hold a weapon before then) to fight and at four they are sent out into the desert for a week with only their trident and half a skin of water. If they survive this coming of age ritual they are given their first tattoo and are taken into the hunters to run with the others.
+
+  This practice of leaving their young in the desert has of late become noticed by the Athfanal and thus has become a lot more dangerous and young Crol are often being sent out in pairs to enhance their chances of survival. The Athfanal have however captured a lot of new young slaves recently.
+
+  #### Jaerseen
+
+  The second caste is the scholars and the wise folk of the race - the Jaerseen, these are the wizards and advisors. They are largely considered to be servants of the more aggressive warriors, both know that they are both needed but none have any doubt that the Kaerssor are essential - whereas the Jaerseen are, in some ways, a luxury. They are still taught to fight although they do not dedicate as much time as the others to it. Instead they undergo rigorous training about their arts and their customs. The species as a whole are worried about magic and have witnessed the evils of magic used against them (by the Athfanal) so their wizards are expected to know a great deal about their art before they cast any spells - foolish use of magic is a crime and is punishable by death.\
+  Some of the Jaerseen's magics are tied into the tattoos worn by the Crol and their more skilled ritualists inscribe potent tattoos on the most powerful warriors.
+
+  #### Yashtar
+
+  The third caste of Crol is the Slaves - the Yashtar - those that have been born and bred in slavery to the Athfanal. They are treated incredibly badly and have a spell cast on them to dominate them into subservience. They perform all sorts of manual tasks for the Athfanal as well as guard duty and forming raiding parties. There is little to no resistance known of amongst the Yashtar as the spells that are cast on them are so potent - most of them do not even realise that they are slaves or that they could live in another way.
+
+  ### Live Role Playing Rules
+
+  No Crol can wear armour better than leather as it interferes with their scaly hides. Some of them do wear pieces of bronze metal but only for show not actually as armour.\
+  Crol are only trained in using the following weapons - clubs, spears, scimitars, tridents and glaives, they have a maximum damage of triple with any other weapon.\
+  Crol may only use Small Shields of at most 24" in diameter.\
+  They may not acquire any form of neuronics.\
+  Crol may join professional guild freely but may only join Crol related political and social guilds.\
+  Crol gain no benefit from any form of potion as their physiology is just too different to drink them.\
+  They are also immune to poisons unless they are crafted specifically against the Crol race.\
+  Crol cannot acquire any form of immunity to cold and lose 4 DAC and 1 grade of strength (to a minimum of 0) in severe cold environments (ref's discretion)\
+  Crol are inedible as far as natural creatures are concerned due to their acidic blood, and their blood grants creatures drinking it no benefits if normally it would.
+
+  ### Yashtar
+
+  May only be Warriors, they gain 1 Innate PAC at 3rd, 2 (total) at 5th, 3 (total) at 7th and 4 (total) at 8th. They have the same life points as Half Ogres of their class.
+
+  ### Kaerssor
+
+  Can only be Rangers, Monks or Warriors, they gain 1 PAC at 5th and 2 PAC (total) at 8th. They have Human life.
+
+  ### Jaerseen
+
+  Can only be Wizards, Warlocks or Power Masters, they have to be of an elemental colour (Red, Green, Brown or Blue), they may not second colour and may not cast grey spells. They gain no Innate PAC. They have Elven Pathfinder life if a Wizard or Human Pathfinder life if a Warlock or Power-Master. They gain 1 casting level in their primary colour.
+
+  ### Talents
+
+  Each Caste has a range of options to choose from as they advance in levels - they gain a minor talent at 2nd, a medium talent at 5th and a major talent at 8th. These must be written on the cards when chosen. It is always possible to choose a lower level talent instead of a higher level one; it is only possible to choose a talent once however.
+
+  #### Yashtar
+
+  ***Minor Talents:***\
+  Toughened Feet\
+  Large Lung Capacity
+
+  ***Medium Talents:***\
+  Insensitive Skin\
+  Leg Sweep 2/day
+
+  ***Major Talents:***\
+  Stability\
+  Immunity to Poison\
+  Immunity to Disease\
+  Immunity to Acid
+
+  #### Kaerssor
+
+  ***Minor Talents:***\
+  Large Lung Capacity\
+  Discern Smell
+
+  ***Medium Talents:***\
+  Shed Skin 2/day ~ 12/2 cure which cures permanent and normal damage, but takes 10 seconds (e.g. may cure 12/2 damage which would otherwise be permanent as they lose the part of their body which is damaged)\
+  Acid Potions 2/day ~ May cut palm for 1 loc and 6 TBLP that is then useable as an acid potion.
+
+  ***Major Talents***\
+  Bask ~ The Crol gains regen as a troll whilst they are resting in sunlight.\
+  Potent Blood 2/day ~ the character may spit CV 6 at one target within 20' or when they have been struck, after the character takes the damage, the weapon they are struck with dissolves because of the acid (as disintegrate touch). The 'spit' must not be phys repped, it is deemed to automatically hit.
+
+  #### Jaerseen
+
+  ***Minor Talents:***\
+  Large Lung Capacity\
+  Bronze Jewellery ~ Each piece of Bronze jewellery counts as a magical focus for a single spell, there must be one piece of jewellery per spell
+
+  ***Medium Talents:***\
+  Self Heal - 1/day ~ The Crol gains a Heal in their element but otherwise exactly as Power Master Self Heal\*\
+  Mystical Tattoos ~ The Crol gains 2 MAC vs. elemental attacks only
+
+  ***Major Talents:***\
+  Bask ~ The Crol gains regen as a troll whilst they are resting in sunlight\
+  Elementalist~ Power Masters now calculate their mana as if they were a Warlock, Warlocks as if they were a Sorcerer and Wizards as if they were a High Wizard
+
+  \* The Self-Heal ability functions as follows. Whilst in contact with appropriate element, which means underground for earth, in a strong breeze for air, up to the waist in water for water, and within or near a bonfire-size blaze for fire, this effect heals up to 36 TBLP and up to 36 locational damage. The phrase "[element] come unto me" must be repeatedly chanted for two minutes to achieve the effect. During this time the Crol cannot fight, cast spells, move etc or the process is interrupted and the innate is wasted.
+
+  ### The Athfanal Dominion
+
+  The Yashtar all have a magical glyph cast on them - it is an 18th level grey glyph which makes them obey the orders of any Athfanal. It also makes them obey the spirit of the order as well as the letter of it. They cannot attack, cause harm or provoke harm to any Athfanal while the glyph is active upon them (It is the spirit of this that is important - they are totally dominated by the Athfanal) If the glyph is removed / dispelled they will berserk rage gaining no benefit until 30 seconds after there are no Athfanal present.\
+  Yashtar may only adventure if there is an Athfanal on the adventure with them. A Yashtar has 1st level resistance to Domination effects at all times but, if they are under the effects of the above glyph, can never be forced to attack an Athfanal\
+  If a Yashtar is not dominated (i.e. has the above glyph dispelled) then they have brute level intelligence and will tend to follow orders shouted at them as they are used to it. It is assumed that in between dungeons the Yashtar is re-captured by the Athfanal and begins its next dungeon under the domination again.
+
+  Athfanal may buy the above glyph as an 18th level grey glyph with the verbal:\
+  "You will do as your master commands. The Athfanal are your master. You are ours now."\
+  It will only affect the Yashtar
+
+  ### Post 8th Development
+
+  Post 8th all the classes buy exactly as a Human of the same class but with the above restrictions. They are NOT tribal despite appearances.

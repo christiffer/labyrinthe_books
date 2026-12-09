@@ -1,0 +1,1 @@
+See notes at beginning of book for further clarification. In this section of Evolution the option listed in the Header is the Multi-race being ***taken*** with the various ***starting*** options available listed beneath.

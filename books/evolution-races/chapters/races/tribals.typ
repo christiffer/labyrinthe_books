@@ -1,3 +1,6 @@
+#import "/books/lib/components.typ": race-entry
+#import "/books/lib/markdown.typ": prose
+
 === Tribals
 
 The tribes are made up of various races (detailed below) but all share some common ground. They gather in close knit families, sometimes numbering less than a hundred, other great tribes may reach as high as a thousand members.
@@ -13,10 +16,12 @@ Tribes are normally formed along racial lines, though as the lands of the tribes
 #include "tribals/barbarians.typ"
 #pagebreak()
 #include "tribals/ogres.typ"
-// #pagebreak()
-// #include("tribals/trolls.typ")
-// #pagebreak()
-// #include("tribals/goblins.typ")
-// #pagebreak()
-// #include("tribals/orcs.typ")
-// #pagebreak()
+#pagebreak()
+#race-entry(yaml("../../data/races/tribals/troll.yaml"), heading-level: 4)
+#pagebreak()
+#race-entry(yaml("../../data/races/tribals/goblin.yaml"), heading-level: 4)
+#pagebreak()
+#race-entry(yaml("../../data/races/tribals/orc.yaml"), heading-level: 4)
+#pagebreak()
+#race-entry(yaml("../../data/races/farfolk.yaml"), heading-level: 4)
+#prose(read("../../text/farfolk_neuronics.md"))

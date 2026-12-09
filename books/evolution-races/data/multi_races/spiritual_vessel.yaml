@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Spiritual Vessel
 description: |-
   The priest begins to embrace the spirits within them, strengthening the power they have over them, and abandoning the physical world.
@@ -16,16 +17,15 @@ levels:
       Can only be killed/have a location severed by spiritual means.
 
       Gains immunity to beneficial effects that are not spiritual in nature.
-  - level: 4
-    description: May no longer cast Spiritual Invisibility or otherwise become Immune to Spirit.
-  - level: 5
-    description: |-
-      Immunity to non-damaging effects which are not spiritual in nature.
 
-      Can only be knocked unconscious/have a location stop working through spiritual means
+      May no longer cast Spiritual Invisibility or otherwise become Immune to Spirit.
+  - level: 4
+    description: Immunity to non-damaging effects which are not spiritual in nature.
+  - level: 5
+    description: Can only be knocked unconscious/have a location stop working through spiritual means
   - level: 6
     description: Is now completely immune to all bar spirits.
 post_6th: |-
-  Post 6th: Spiritual Nature- Gains ½ effect all magic based mantics (e.g. a mantic disruption). Cost 200 points
+  **Post 6th: Spiritual Nature**- Gains ½ effect all magic based mantics (e.g. a mantic disruption). Cost **200 points**
 
-  Formless Being – No longer suffers damage to locations. Effects that inflict damage based on locational life (e.g. Sever) are calculated as if a person's locations were 1/3rd of their TBLP. Now has a maximum permanent TBLP ever of 48 with any above this becoming live to minus. Cost: 250 points, table 10.
+  **Formless Being** – No longer suffers damage to locations. Effects that inflict damage based on locational life (e.g. Sever) are calculated as if a person’s locations were 1/3rd of their TBLP. Now has a maximum permanent TBLP ever of 48 with any above this becoming live to minus. Cost: **250 points, table 10**.

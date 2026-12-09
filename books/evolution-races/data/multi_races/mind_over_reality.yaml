@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Mind Over Reality
 description: |-
   Those capable of controlling the powers of the mind to manipulate themselves sometimes advance so they can truly adjust how reality functions for them, twisting and changing their bodies to become impervious to the world.
@@ -21,17 +22,20 @@ levels:
       Can only be killed/have a location severed by Physical or Neuronic means.
 
       Now requires at least 3 permanent Neural Foci per level of this race.
+
+      Gains immunity to beneficial effects that are not Neuronic or Physical in nature.
   - level: 4
     description: |-
-      Gains immunity to beneficial effects that are not Neuronic or Physical in nature.
+      Disperse Mind 1/3 levels – Allows the target to enter a diffuse state. This acts as per a gaseous form except the user is only harmed by neuronics rather than miracles.
   - level: 5
     description: |-
-      Disperse Mind 1/3 levels – Allows the target to enter a diffuse state. This acts as per a gaseous form except the user is only harmed by neuronics rather than miracles.
+      Forced Reality 1/day – 1st time it is need each day gains a stacking live to minus 6 that is neuronic only.
   - level: 6
     description: |-
-      Forced Reality 1/day – 1st time it is need each day gains a stacking live to minus 6 that is neuronic only.
+      Alter Reality 1day – Counts as being in a *Purity of Mind* vs. one effect that just targeted them.
 
-      Alter Reality 1day – Counts as being in a Purity of Mind vs. one effect that just targeted them. Costs a level to use and must be declared within 2 seconds of suffering the effect.
+      Costs a level to use and must be declared within 2 seconds of suffering the effect.
 
       Must now have 4 permanent Neural Foci per level of this race (i.e. 24 to buy this level).
-post_6th: Post 6th may buy resistances as a spiritless creature.
+post_6th: |-
+  Post 6th may buy resistances as a spiritless creature.

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Hobgoblin
+options:
+  - class: Goblin Assassin
+    costs: [10, 40, 70, 120, 210, 290]
+  - class: Goblin Pathfinder
+    costs: [10, 40, 70, 120, 210, 290]
+  - class: Goblin Shaman
+    costs: [10, 20, 60, 110, 210, 290]
+  - class: Goblin Warrior
+    costs: [10, 50, 80, 140, 300, 410]
+  - class: Goblin Witch Doctor
+    costs: [10, 20, 60, 110, 210, 260]

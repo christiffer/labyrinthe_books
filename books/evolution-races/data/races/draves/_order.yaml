@@ -1,0 +1,4 @@
+# Order of the draves in the book, as printed. Every file in this folder must be listed
+# here (scripts/generate.sh checks it). Names are file names without the extension.
+- silver_drave
+- bronze_drave

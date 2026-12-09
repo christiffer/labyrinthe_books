@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 1
 prerequisite: 0pts
 entries:
@@ -32,9 +33,6 @@ entries:
   - available: Goblin Warrior
     cost: 40
     description: Able to wear studded leather armour
-  - available: Shaman
-    cost: 40
-    description: Neutrality to members of own tribe
-  - available: Witch Doctor
+  - available: Shaman, Witch Doctor
     cost: 40
     description: Neutrality to members of own tribe

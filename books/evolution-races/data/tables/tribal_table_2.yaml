@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 2
 prerequisite: 200pts
 entries:
@@ -5,10 +6,9 @@ entries:
     cost: 75
     description: |-
       Human Heritage - lose all Orc tribal abilities, gain human life appropriate to class
-  - index: "1"
-    available: Troll
+  - available: Troll
     cost: 100
-    description: Double Regeneration rate
+    description: "[1] Double Regeneration rate"
   - available: Goblin
     cost: 40*
     description: |-

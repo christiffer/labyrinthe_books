@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 9
 prerequisite: 1500pts
 entries:
@@ -10,13 +11,11 @@ entries:
   - available: Tribal Warrior
     cost: 70*
     description: Embody Shamanic Totem - gains +12/+4 life, and 25% Cold Rage. Lasts 5 mins 1/day
-  - index: "4"
-    available: 1st Race Troll
+  - available: 1st Race Troll
     cost: "+125"
     description: |-
-      Amount of tblp Regeneration gained now equals sum of damage cured to locations. From [3]
-  - index: "5"
-    available: 1st Race Troll
+      [4] Amount of tblp Regeneration gained now equals sum of damage cured to locations. From [3]
+  - available: 1st Race Troll
     cost: "+75"
     description: |-
-      Amount of tblp Regeneration gained now equals the amount of potential locational curing per 5mins, from [4] eg with x3 rate and 7 locs would equal 21tblp.
+      [5] Amount of tblp Regeneration gained now equals the amount of potential locational curing per 5mins, from [4] eg with x3 rate and 7 locs would equal 21tblp.

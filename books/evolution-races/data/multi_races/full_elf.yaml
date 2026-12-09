@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Full Elf
 description: |-
   Many Half-Elves (and Half-Draves), dissatisfied with their mixed heritage, spend their lives struggling to take after their elven parents.
@@ -21,6 +22,6 @@ levels:
     description: |-
       Loses spirit and all spiritual abilities - is now treated as an Elf for purposes of all abilities and restrictions - however retains human base TBLP and loc. as before. Is now injured by Dispels, etc.
 post_6th: |-
-  Post-6th: Buys as elf.
+  **Post-6th:** Buys as elf.
 
   If Full Elf innates were bought previously, they are not cumulative with the innates and abilities granted by this multi-race until 6th level is reached, at which point they replace the tables Elf ability Double Elven Innates entirely (which ability may not then be bought).

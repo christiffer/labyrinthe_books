@@ -1,21 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Fire Elf
-life: |-
-  See High Elf life point table - Elven Archer, Elven Scout Subclass, Elven Warrior, or Elven Wizard depending on class
 alignment: Any Chaotic
-makeup: |-
-  Red skin. Often red/orange hair. Wear colors appropriate to their element. Large pointed ears common.
 levels:
   - level: 2
     description: Body of Fire 1/level
   - level: 3
     description: Shock 1/2 levels
   - level: 6
-    description: Permanent Walk Through Fire (s), A Dispel 6 removes for 5 minutes
-notes: |-
-  Fire Elves are creatures magically constructed from fire. They are immune to spiritual effects as they have no spirit. They do not benefit from priestly curing. Body of Fire is an Affirm that grants +1 MAC and +1 PAC for 5 minutes. Verbal: 'I affirm my nature as that of Fire'. Affirms do not stack with other Affirms.
-
-  All elves share common traits: they don't need to breathe, certain Earthpower Evocations (notably healing) do not affect them. At 6th level they can manufacture Lembas (1/level, 150 grulls permanent or 100 grulls temporary lasting 6 days). Lembas cure 3 TBLP and 1 point to most injured location.
-
-  All elvish equipment must be specially constructed and enchanted, costing double normal purchase price.
-
-  Elves are held together by a spell of mana level equal to half their current maximum TBLP. A Dispel 'n' spell reduces TBLP by 2×n (MAC does not apply). When an elf has a location severed, the smaller section turns into its original element. When an elf dies, it turns into a 'lump' of its original element.
+    description: Perm Walk Through Fire (s), A Dispel 6 removes for 5 minutes

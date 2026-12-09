@@ -1,9 +1,0 @@
-# yaml-language-server: $schema=../../../../lib/schemas/level-table.schema.json
-- level: 1
-  description: Discern Nature of Edibility (10ft range)
-- level: 3
-  description: Skill to make skin armour (lasts one adventure)
-- level: 4
-  description: First grade of strength
-- level: 8
-  description: Second grade of strength (Warriors only)

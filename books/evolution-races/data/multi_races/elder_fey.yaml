@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Elder Fey
 description: |-
   It is hard to think of the Elder Fey as a composite race, and indeed they may not be one. The members of the Fey vary as much from individual to individual as do members of quite different races of the modern world, and it may be that what we call the Elder Fey are in fact a number of different remnants of ancient races who have grown together over the millennia. Extremely rare, not least because they cannot always be identified, the only things that unite this group as a race are the great age of their ancestry, their possession of half a spirit (by today's standards), and the wild and unpredictable powers they evince.
@@ -13,20 +14,15 @@ levels:
       +1 DAC.
   - level: 2
     description: |-
-      Character now has half a spirit as per Half-Elf in all ways, Eves are no longer harmed by Dispels and leave a body on death (but retain their 'non flesh-and-blood' nature).
-
-      Gains one Minor Talent as below - to be written on card at time of purchase.
+      Character now has half a spirit as per Half-Elf in all ways, Eves are no longer harmed by Dispels and leave a body on death (but retain their ‘non flesh-and-blood’ nature).
   - level: 3
-    description: |-
-      Now Immune to Ageing effects.
-
-      +2 DAC (total).
+    description: Gains one Minor Talent as below - to be written on card at time of purchase.
   - level: 4
-    description: Gains one Major Talent as below - to be written on card at time of purchase.
+    description: Now Immune to Ageing effects.
   - level: 5
-    description: ""
+    description: +2 DAC (total).
   - level: 6
-    description: ""
+    description: Gains one Major Talent as below - to be written on card at time of purchase.
 notes: |-
   Each Elder Fey has one Minor and one Major Talent, which must be selected from the options below. The Minor and Major Talents may not be selected from the same category. Mana-users and characters who were originally Elves may not select Spiritual Talents unless they have Pathed then they may choose talents of the appropriate alignment. Priests may not select Magical Talents unless they have Pathed, and then only of the colour of their Path. Characters prohibited from acquiring Neuronics may not select Neuronic Talents.
 
@@ -34,82 +30,92 @@ notes: |-
 
   One Elder Fey might have Acute Hearing and Probe three times a day, and elect to make themselves up with large pointy ears and a pale skin, while another may have six innate Control Animals and PAC 5, painting their skin in heavy brown, green and black colours - both are acceptable.
 
-  Minor Talents:
+  ### Minor Talents:
 
-  Magical
-  • Any 1st level standard spell innate x1/level (10, ).
-  • Any 2nd level standard spell innate x1/2 levels (20, ).
-  • Any 3rd level standard spell innate x1/3 levels (30, ).
-  • Any standard 0 mana cantrip at will for 1 TBLP per use.
-  • Enhanced Recognise Mana at will, 1" range - as Recognise Mana but also tells colour of any mana present.
-  • Affirm x1/level, grants +1 MAC and +1 DAC, verbal "I affirm the power of my blood". Otherwise as Elf Affirm in all ways (15,).
+  ***Magical***
 
-  Spiritual
-  • Any 1st level handbook miracle of own alignment innate x1/level (15,).
-  • Any 2nd level handbook miracle of own alignment innate x1/2 levels (25,).
-  • Any 3rd level handbook miracle of own alignment innate x1/3 levels (35,).
-  • Gauge Spirit at will as tables ability.
-  • Discern as handbook Undead type of choice.
-  • Discern Nature of Wounds by sight at will.
+  - Any 1st level standard spell innate x1/level (10, ∞).
+  - Any 2nd level standard spell innate x1/2 levels (20, ∞).
+  - Any 3rd level standard spell innate x1/3 levels (30, ∞).
+  - Any standard 0 mana cantrip at will for 1 TBLP per use.
+  - Enhanced Recognise Mana at will, 1" range - as Recognise Mana but also tells colour of any mana present.
+  - Affirm x1/level, grants +1 MAC and +1 DAC, verbal "*I affirm the power of my blood*". Otherwise as Elf Affirm in all ways (15,∞).
 
-  Earthpower
-  • Any 1st level basic evocation innate x1/level (10,).
-  • Any 2nd level basic evocation innate x1/2 levels (20,).
-  • Any 3rd level basic evocation innate x1/3 levels (30,).
-  • Recognise Earthpower to 20' range.
-  • Double effect Druidic Heal evocation only (now cures 24/24) with 30 seconds concentration. In the case of elves taking this talent, they now take normal (12/12) effect from Druidic Heal, and ½ effect from other druidic healing which would otherwise not affect them.
-  • Neutrality to Plants of all forms.
+  ***Spiritual***
 
-  Neuronic
-  • Auric Colour x2/level (to at will for 20 points).
-  • Neuronic Penetration x1/level (15, 8).
-  • Neuronic Blast x1/2 levels (35, 6).
-  • Detect Inanimate x1/2 levels (35, 6).
-  • Forget x1/3 levels (50, 4).
-  • Recognise Neuronics as tables ability.
+  - Any 1st level handbook miracle of own alignment innate x1/level (15,∞).
+  - Any 2nd level handbook miracle of own alignment innate x1/2 levels (25,∞).
+  - Any 3rd level handbook miracle of own alignment innate x1/3 levels (35,∞).
+  - Gauge Spirit at will as tables ability.
+  - Discern as handbook Undead type of choice.
+  - Discern Nature of Wounds by sight at will.
 
-  Physical
-  • Acute Hearing.
-  • Locational Sniff.
-  • Salmon Leap x1/level (15,).
-  • +2 innate PAC.
-  • +3 DAC for five minutes x1/2 levels (30, 8).
-  • Perception as per Ranger.
-  • Mindblock at all times.
+  ***Earthpower***
 
-  Major Talents:
+  - Any 1st level basic evocation innate x1/level (10,∞).
+  - Any 2nd level basic evocation innate x1/2 levels (20,∞).
+  - Any 3rd level basic evocation innate x1/3 levels (30,∞).
+  - Recognise Earthpower to 20' range.
+  - Double effect Druidic Heal evocation only (now cures 24/24) with 30 seconds concentration. In the case of elves taking this talent, they now take normal (12/12) effect from Druidic Heal, and ½ effect from other druidic healing which would otherwise not affect them.
+  - Neutrality to Plants of all forms.
 
-  Magical
-  • Any 4th level standard spell innate x1/2 levels (40,).
-  • Any 5th level standard spell innate x1/2 levels (50,).
-  • Any 6th level standard spell innate x1/3 levels (60, 6).
-  • Any 10th level standard spell innate x1/day (100, 6).
-  • 1/3 effect neutral purely spiritual damage (not cumulative with having half a spirit).
+  ***Neuronic***
 
-  Spiritual
-  • Any 4th level handbook miracle of own alignment innate x1/3 levels (60,).
-  • Any 5th level handbook miracle of own alignment innate x1/3 levels (75, 6).
-  • Any 6th level handbook miracle of own alignment innate x1/day (90, 6).
-  • Fear creatures of opposite alignment (select Good/Evil if Neutral) of 6th level resistance and below at will.
-  • 25% off purely 'mantic damage only, at all times.
+  - Auric Colour x2/level (to at will for 20 points).
+  - Neuronic Penetration x1/level (15, 8).
+  - Neuronic Blast x1/2 levels (35, 6).
+  - Detect Inanimate x1/2 levels (35, 6).
+  - Forget x1/3 levels (50, 4).
+  - Recognise Neuronics as tables ability.
 
-  Earthpower
-  • Any 4th level basic evocation innate x1/2 levels (40,).
-  • Any 5th level basic evocation innate x1/2 levels (50,).
-  • Any 6th level basic evocation innate x1/3 levels (60, 6).
-  • Neutrality to Plants and Animals (including Giant varieties).
-  • 6pt damage reduction vs. non-supernatural wooden weapons at all times.
+  ***Physical***
 
-  Neuronic
-  • Neuronic Bolt x1/3 levels (75, 2).
-  • Displacement x1/3 levels (75, 2).
-  • Psychic Crush x4/day (30, 6 for single uses).
-  • Neuro Sight x1/2 levels (40, 3).
-  • Psionic Probe x1/2 levels (50, 4).
+  - Acute Hearing.
+  - Locational Sniff.
+  - Salmon Leap x1/level (15,∞).
+  - +2 innate PAC.
+  - +3 DAC for five minutes x1/2 levels (30, 8).
+  - Perception as per Ranger.
+  - Mindblock at all times.
 
-  Physical
-  • 50% Rage x1/day (100, 2), 25% rage x1/day (50, 2).
-  • Assisted Climb at will.
-  • 3pt damage reduction vs. purely magical or spiritual weapons at all times.
-  • Enhanced Mind Block.
-  • +5 innate PAC.
+  ### Major Talents:
+
+  ***Magical***
+
+  - Any 4th level standard spell innate x1/2 levels (40,∞).
+  - Any 5th level standard spell innate x1/2 levels (50,∞).
+  - Any 6th level standard spell innate x1/3 levels (60, 6).
+  - Any 10th level standard spell innate x1/day (100, 6).
+  - 1/3 effect neutral purely spiritual damage (not cumulative with having half a spirit).
+
+  ***Spiritual***
+
+  - Any 4th level handbook miracle of own alignment innate x1/3 levels (60,∞).
+  - Any 5th level handbook miracle of own alignment innate x1/3 levels (75, 6).
+  - Any 6th level handbook miracle of own alignment innate x1/day (90, 6).
+  - Fear creatures of opposite alignment (select Good/Evil if Neutral) of 6th level resistance and below at will.
+  - 25% off purely 'mantic damage only, at all times.
+
+  ***Earthpower***
+
+  - Any 4th level basic evocation innate x1/2 levels (40,∞).
+  - Any 5th level basic evocation innate x1/2 levels (50,∞).
+  - Any 6th level basic evocation innate x1/3 levels (60, 6).
+  - Neutrality to Plants and Animals (including Giant varieties).
+  - 6pt damage reduction vs. non-supernatural wooden weapons at all times.
+
+  ***Neuronic***
+
+  - Neuronic Bolt x1/3 levels (75, 2).
+  - Displacement x1/3 levels (75, 2).
+  - Psychic Crush x4/day (30, 6 for *single* uses).
+  - Neuro Sight x1/2 levels (40, 3).
+  - Psionic Probe x1/2 levels (50, 4).
+
+  ***Physical***
+
+  - 50% Rage x1/day (100, 2), 25% rage x1/day (50, 2).
+  - Assisted Climb at will.
+  - 3pt damage reduction vs. purely magical or spiritual weapons at all times.
+  - Enhanced Mind Block.
+  - +5 innate PAC.

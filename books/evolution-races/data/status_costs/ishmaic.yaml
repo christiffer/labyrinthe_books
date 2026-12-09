@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../lib/schemas/status-costs.schema.json
+costs:
+  - class: Fire
+    costs: [30, 60, 90, 120, 150, 210, 240, 300, 330, 430, 460, 490]
+  - class: Air
+    costs: [30, 60, 90, 120, 150, 210, 240, 300, 330, 430, 460, 490]
+  - class: Earth
+    costs: [30, 60, 90, 140, 170, 210, 240, 300, 330, 430, 460, 490]
+  - class: Water
+    costs: [20, 50, 70, 100, 120, 180, 200, 260, 280, 380, 400, 420]
+  - class: Light
+    costs: [30, 60, 90, 120, 150, 210, 240, 300, 330, 430, 460, 490]
+  - class: Darkness
+    costs: [30, 60, 90, 120, 150, 210, 240, 300, 330, 430, 460, 490]
+  - class: Twilight
+    costs: [50, 80, 130, 160, 210, 260, 310, 390, 440, 540, 590, 640]
+  - class: True Djinn*
+    costs: [220, 430, 650, 880, 1100, 1490, 1710, 2150, 2370, 3070, 3290, 3510]
+notes: |-
+  \*This cost is not actually used, since each Status is bought separately, but is for ease of reference for a player considering taking all seven status and would be curious as to how the costs total! It works out that you have no option to choose an ability which is not a status until table 9 is reached!

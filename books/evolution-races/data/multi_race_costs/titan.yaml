@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Titan
+options:
+  - class: 1st Class Warrior Subclass
+    costs: [75, 290, 400, 530, 700, 900]
+  - class: 2nd Class Warrior Subclass
+    costs: [75, 330, 450, 620, 800, 1050]
+  - class: Spirit Warrior
+    costs: [75, 390, 510, 680, 860, 1130]

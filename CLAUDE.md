@@ -58,19 +58,13 @@ Uses the `in-dexter` package (`@preview/in-dexter:0.7.2`) for index generation.
 
 - `old_srcs/` - Legacy rulebook sources being converted from; do not edit
 
-## Agentic Workflow
+## Task Tracking
 
-This project uses **beads** (`bd`) for task tracking. Key commands:
+Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.
 
-```sh
-bd ready              # Find available work
-bd show <id>          # View issue details
-bd update <id> --status in_progress  # Claim work
-bd close <id>         # Complete work
-bd sync               # Sync with git
-```
-
-See `AGENTS.md` for session completion instructions ("landing the plane").
+- Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
+- Rules-content problems (typos, wording, suspect values, `TO DO`s) go in the content-pass issue (#14). Don't fix them in framework PRs.
+- Some data files were hallucinated by an old version of Copilot. Treat data files that no chapter references as suspect, and ask before including them.
 
 ## Pre-commit Hooks
 

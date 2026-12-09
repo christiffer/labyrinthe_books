@@ -29,15 +29,15 @@
   cost: "+120"
   description: +4 NAC (from + 3)
 - index: Immunity!Bruising (Magic)
-  available: ALL bar priest
+  available: ALL bar Priest
   cost: 50
   description: Immunity to Bruising using MAC and DAC vs. Pure Magic blows
 - index: MAC!3
-  available: ALL bar priest
+  available: ALL bar Priest
   cost: 175
   description: +3 MAC from +2 MAC
 - index: MAC!4
-  available: ALL bar priest
+  available: ALL bar Priest
   cost: 175
   description: +4 MAC from +3 MAC
 - index: Immunity!Bruising (SAC & DAC)

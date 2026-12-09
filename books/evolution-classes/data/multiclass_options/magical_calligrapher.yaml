@@ -4,7 +4,7 @@ description: |-
   All but a few wizards use teaching scrolls, often they may make a handsome living writing them, and a few decide that this is a way to ensure they make enough money to become extremely rich.
 levels:
   - level: 1
-    description: Gains + 1% chance per level for writing teaching scrolls.
+    description: Gains +1% chance per level for writing teaching scrolls.
   - level: 2
     description: ½ level loss from writing teaching scrolls.
   - level: 3

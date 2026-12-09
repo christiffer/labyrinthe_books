@@ -13,11 +13,11 @@ options:
     costs: [40, 85, 135, 185, 245, 310]
   - class: Battle Priest
     costs: [180, 250, 365, 475, 600, 760, 900, 1100]
-  - class: Battlemaster – ‘B’
+  - class: Battlemaster – B Class
     costs: [60, 110, 170, 300, 360, 590]
-  - class: Battlemaster – ‘E’
+  - class: Battlemaster – E Class
     costs: [60, 110, 170, 270, 330, 610]
-  - class: Battlemaster – ‘O’
+  - class: Battlemaster – O Class
     costs: [60, 110, 160, 300, 440, 660]
   - class: Berserker
     costs: [100, 110, 120, 130, 140, 150]

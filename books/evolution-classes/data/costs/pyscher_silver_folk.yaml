@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
-title: Pyscher (Silver Folk)
+title: Psycher (Silver Folk)
 options:
   - class: Adept
     costs: [40, 100, 160, 220, 280, 450]

@@ -40,7 +40,7 @@
   available: ALL
   cost: 150
   description: |-
-    Traitors Shield, 6pt non cumulative damage reduction to first three blows to the back in each combat, only works if the character was genuinely unaware of the existence of the assailant.
+    Traitor's Shield, 6pt non cumulative damage reduction to first three blows to the back in each combat, only works if the character was genuinely unaware of the existence of the assailant.
 - index: Determination
   available: ALL
   cost: 300
@@ -50,7 +50,7 @@
   available: ALL
   cost: "+40"
   description: |-
-    Enhanced Determination. When using Determination, should a character receive the same listed stopping affect simultaneously then only one use of determination is required.
+    Enhanced Determination. When using Determination, should a character receive the same listed stopping effect simultaneously then only one use of determination is required.
 - index: Utilise Mantic Items (Spiritual)
   available: Mancer
   cost: 50

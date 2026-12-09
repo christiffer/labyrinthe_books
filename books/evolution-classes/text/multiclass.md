@@ -18,11 +18,11 @@ It is not possible to standardly multi-class to a class not normally available t
 
 ## Standard Classes
 
-Standard classes are considered to be those which are available to be played from 1st level, rather than merely as multi-class options. A Sorceror is a standard class for example, while a Thaumaturge is not.
+Standard classes are considered to be those which are available to be played from 1st level, rather than merely as multi-class options. A Sorcerer is a standard class for example, while a Thaumaturge is not.
 
 ## Notes
 
-Extra levels of life can only ever be purchased from a class which is not solely in the Warrior bracket,- so a Warrior-Priest gone Warrior who buys levels of life gains them only at 2/1, not at 6/2. This is a universal rule. If a character who can buy extra levels of life multi-races and gains a higher base life, their extra levels of life may be as their multi-race. However, extra levels of life may never be more than 5/2 - even if your normal levels of life are greater than this.
+Extra levels of life can only ever be purchased from a class which is not solely in the Warrior bracket - so a Warrior-Priest gone Warrior who buys levels of life gains them only at 2/1, not at 6/2. This is a universal rule. If a character who can buy extra levels of life multi-races and gains a higher base life, their extra levels of life may be as their multi-race. However, extra levels of life may never be more than 5/2 - even if your normal levels of life are greater than this.
 
 Power-points from a second standard class do not ‘stack’ together; for example, a Wizard multi-classing to Warlock gains no additional mana. Instead, whichever mana total is higher is used – so if a Warlock multi-classed to 6th level wizard they would have 42 mana rather than 36. This applies equally to spirits and to earthpower.
 
@@ -41,7 +41,7 @@ Although it is not generally possible to follow a multi-class to a class unavail
 - Ancientfolk and Silverfolk may multiclass Archer, Warlock, or Assassin as per humans of the same class.
 - The Shaman and Witch-Doctor classes may only be taken by a tribal character who is in a tribe which has no current Shaman or Witch-Doctor as appropriate. Shamans and Witch-Doctors may multi-class as pure priests/wizards do, except where their race or tribal nature precludes them from doing so.
 - The abbreviation VWE: indicates a ‘Very Well Equipped’ multi-class of the appropriate type.
-- The Baronial classes, Valdstayn/Vochstelen/Artificer/Rofvugr, can only be taken by a character who could have begun as that class; i.e. a Baronies Human, a Ggrutuck, or a Duidoin, as appropriate. This is also true for other similar race-specific classes, including Sorceror, Slayer, Silverfolk Psycher, Awakener, and similar.
+- The Baronial classes, Valdstayn/Vochstelen/Artificer/Rofvugr, can only be taken by a character who could have begun as that class; i.e. a Baronies Human, a Ggrutuck, or a Duidoin, as appropriate. This is also true for other similar race-specific classes, including Sorcerer, Slayer, Silverfolk Psycher, Awakener, and similar.
 - When multi-classing to a class below that grants power or innates the innates are chosen at the start of each day and may be of any relevant miracle/spell the character can cast within the appropriate restrictions (e.g. healing only for Spiritual Healer).
 
 Where a multi-class is available in more than one way to a character (for example, Scholar multi-class could be bought under ‘Any’ or under ‘Wizard’ by a wizard), they may choose to buy the cheaper option as desired (so that a Wizard would probably choose to multi-class Scholar at the ‘Wizard’ cost rather than the ‘Any’ cost). If a character’s base class gives them a restriction on manufacturing, such as a Thug’s limitation of ‘May never make potions’, they keep this restriction even after multi-classing to a class without the restriction. However, if a character without that restriction multi-classes they do not acquire it – for example a Pathfinder who multi-classes Thug may retain their making capabilities.

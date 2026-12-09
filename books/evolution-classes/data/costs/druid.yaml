@@ -21,7 +21,7 @@ options:
     costs: [25, 125, 175, 225, 275, 300, 400, 525]
   - class: Natural Artisan
     costs: [40, 130, 270, 370, 400, 500]
-  - class: One With Nature
+  - class: One with Nature
     costs: [30, 150, 300, 400, 500, 600]
   - class: Pathfinder
     costs: [25, 125, 175, 225, 275, 350, 450, 600]

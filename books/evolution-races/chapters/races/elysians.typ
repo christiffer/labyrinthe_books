@@ -13,7 +13,9 @@ Due to their contemplative and peaceful nature, Elysians have developed a natura
 
 All Elysians are immune to alignment change of all forms, and all must be Lawful Good or Neutral Good. They gain half-effect poison, and against evil spiritual effects may double their resistance levels and halve the duration of any effect. Due to their weak bodies, all Elysians find strong medications and herbs difficult to ingest - they gain only half benefit from beneficial ingestive potions of all kinds, including healing potions.
 
-No Elysian may ever wield any form of weapon, even purely supernatural ones. They have a strong repugnance for violence, and will only cause direct harm to others in self-defence - if they willingly do so they gain no level or points for the adventure.
+No Elysian may ever wield *any* form of weapon, even purely supernatural ones. They have a strong repugnance for violence, and will only cause direct harm to others in self-defence - if they willingly do so they gain no level or points for the adventure.
+
+All Elysians gain the following neuronic powers:
 
 === Elysian Racial Neuronics
 #level-table(yaml("../../data/races/elysians.yaml"))

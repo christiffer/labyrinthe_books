@@ -8,7 +8,7 @@ This repository contains Typst source files for the Labyrinthe live role-playing
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
 ```sh
 devbox run build                       # all books -> build/<book>.pdf
 devbox run build evolution-classes     # one book (the folder name under books/)
@@ -18,6 +18,7 @@ devbox run site --serve                # build the site and serve it at http://l
 devbox run site --watch                # rebuild the pages on change, live reload at :3000 (no search or PDFs)
 devbox run check                       # pre-commit on all files + build everything and the site, STRICT=1 (warnings fail)
 devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
+devbox run changes [ref] [book…]       # books with rules changes since ref highlighted -> build/changes/ (default: latest release tag)
 devbox run generate                    # regenerate books/*/data/_files.yaml after adding/removing/renaming data files
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
@@ -25,7 +26,9 @@ VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition an
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up.
 
-CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. It also uploads the site as the `site` artifact. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`) and the zipped site (`site-<version>.zip`; not hosted anywhere yet, #20). Versions are CalVer `vYY.MM.N` (N = release within the month). Run the workflow on main (`gh workflow run release.yml`) to tag the next version automatically (`scripts/next-version.sh`), or push a `vYY.MM.N` tag by hand.
+`scripts/changes.sh` builds the "changes" PDFs (#24) for readers: added text in red, removed text struck through in red, a red bar in the margin beside each change, and a list of the changed pages after the cover. `scripts/changes.py` diffs the sources word by word against the base ref (data YAML, `text/*.md`, the prose lines of `chapters/*.typ`) and writes a marked copy of `books/` to a temporary root: deletions wrapped in U+E001…U+E002, insertions in U+E003…U+E004, markup kept outside the marks. Removed data files are put back, marked as deleted. `books/lib/changes.typ` renders the marks with regex show rules, enabled by `--input changes=<base>`, so ordinary builds are untouched. Typst code changes aren't marked.
+
+CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. It also uploads the site as the `site` artifact, and on PRs the changes PDFs against the base branch as `changes`. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`), each book's changes since the previous release (`<book>-<version>-changes.pdf`) and the zipped site (`site-<version>.zip`; not hosted anywhere yet, #20). Versions are CalVer `vYY.MM.N` (N = release within the month). Run the workflow on main (`gh workflow run release.yml`) to tag the next version automatically (`scripts/next-version.sh`), or push a `vYY.MM.N` tag by hand.
 
 ## Architecture
 
@@ -36,6 +39,7 @@ books/
     components.typ         rendering components for data files
     index.typ              pins the in-dexter version; re-exports index, make-index
     markdown.typ           pins the cmarker version; prose() renders Markdown fields
+    changes.typ            renders change marks in a changes PDF (scripts/changes.sh)
     schemas/*.schema.json  JSON Schema per data type (class, ability/cost/level table) and book.yaml
     site.css               the web site's stylesheet
     assets/labyrinthe.jpeg
@@ -66,7 +70,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - YAML, one file per entry. Prose fields (descriptions, notes, ability text) are **Markdown**, rendered with `prose()` from `books/lib/markdown.typ` (cmarker with smart quotes and raw Typst off). Write long prose as `|-` block scalars. A single newline is a soft break, so end a line with `\` for a line break, and leave a blank line for a new paragraph. Escape a line that starts with `+ `, `- `, `* `, `#` or `1. ` (`\+ 1 NAC`), or Markdown makes it a list or heading.
 - Values that aren't prose are structured fields: `cost` (an integer, or a string for notation like `"40*"`, `"+50"`, `"30/10"`), `table`, `max`, `life`, `index`.
 - Levels are lists: `levels: [{level: 1, life: "30/10", description: …}]`. Cost-table `costs` are a list of the level 1, 2, … costs.
-- Each file's first line declares its schema, for editors (yaml-language-server) and for `scripts/check-schemas.sh` (pre-commit and CI): `# yaml-language-server: $schema=../../../lib/schemas/class.schema.json`. Copy it into new files; a file without one isn't validated. Most races data has no schema yet (#8).
+- Each file's first line declares its schema, for editors (yaml-language-server) and for `scripts/check-schemas.sh` (pre-commit and CI): `# yaml-language-server: $schema=../../../lib/schemas/class.schema.json`. Copy it into new files; a file without one isn't validated.
 
 ### Shared lib
 - `book(title:, cover:, version:, date:)`: a show-rule template. It sets up the page, text, cover page, heading styles and table of contents. `version` and `date` default to `sys.inputs`.

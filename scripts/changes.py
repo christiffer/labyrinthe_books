@@ -1,0 +1,389 @@
+#!/usr/bin/env python3
+"""Mark what changed in the books since a base version, for the changes PDF.
+
+    changes.py OLD_BOOKS NEW_BOOKS OUT_BOOKS
+
+Copies NEW_BOOKS (a books/ folder) to OUT_BOOKS, then rewrites every source
+file that differs from OLD_BOOKS with its changes marked word by word:
+
+  data/**/*.yaml   every string and number in the data (written back as JSON,
+                   which Typst's yaml() reads); removed entries, rows and files
+                   are kept, marked as deleted
+  text/*.md        Markdown prose
+  chapters/*.typ   the prose lines of chapters (code lines are left alone)
+
+A deletion is wrapped in U+E001 … U+E002 and an insertion in U+E003 … U+E004.
+These private-use characters never appear in the sources; books/lib/changes.typ
+turns them into red, struck-through or plain, text. A marked run is always
+plain text within one line: Markdown or Typst markup next to a change stays
+outside the markers (an insertion keeps its formatting, a deletion drops it),
+so the marked sources still parse as they did.
+
+Uses only the standard library, plus yq (in devbox) to read YAML.
+"""
+
+import json
+import re
+import shutil
+import subprocess
+import sys
+from difflib import SequenceMatcher
+from pathlib import Path
+
+DEL = ("\ue001", "\ue002")
+INS = ("\ue003", "\ue004")
+# An empty insertion: "something changed here" where the change can't be
+# marked safely (it touches Typst code or markup). Still gets a change bar.
+CHANGED = INS[0] + INS[1]
+
+TOKEN = re.compile(r"\\.|[^\W_]+|\s+|.", re.S)  # `_` is markup, not part of a word
+
+# Characters that are markup, not text, when not escaped. A marked run never
+# contains them: they stay outside the markers (insertions) or are dropped
+# (deletions).
+MARKUP = {
+    "md": set("*_`[]<>|~"),
+    "typ": set("*_`[]<>$#@"),
+}
+# Markup that starts a line: list items, headings, quotes.
+LINE_START = {
+    "md": re.compile(r"[ \t]*(?:[-+*]|\d+[.)]|#{1,6}|>)[ \t]+"),
+    "typ": re.compile(r"[ \t]*(?:[-+/]|=+)[ \t]+"),
+}
+# In Typst, these make a run unsafe to mark at all (code, labels, maths).
+TYP_UNSAFE = set("#$@<>")
+
+
+def tokens(s):
+    return TOKEN.findall(s)
+
+
+def is_markup(tok, kind):
+    if tok.startswith("\\"):
+        # An escaped character is text; a backslash at a line end (or before
+        # a space, in Typst) is a line break. Lines are marked one at a time,
+        # so a line-end backslash arrives on its own.
+        return tok == "\\" or tok[1:].isspace()
+    return tok in MARKUP[kind]
+
+
+def wrap_line(text, op, kind):
+    """Mark one line's worth of changed text (no newlines in it)."""
+    if not text:
+        return ""
+    if op == "-" and text.isspace():
+        return ""  # deleted whitespace: nothing to show
+    if op == "+" and text.isspace():
+        return text
+    o, c = DEL if op == "-" else INS
+    out, run = [], []
+
+    def flush():
+        if run:
+            s = "".join(run)
+            core = s.strip()
+            if not core:
+                out.append(s)
+            else:
+                # Surrounding spaces stay outside, so they aren't struck out.
+                i = s.index(core)
+                out.append(s[:i] + o + core + c + s[i + len(core) :])
+            run.clear()
+
+    for tok in tokens(text):
+        if is_markup(tok, kind):
+            flush()
+            if op == "+":
+                out.append(tok)  # insertions keep their formatting
+        else:
+            run.append(tok)
+    flush()
+    return "".join(out)
+
+
+def wrap(text, op, kind, at_line_start):
+    """Mark changed text that may span lines; newlines stay unmarked."""
+    out = []
+    for i, line in enumerate(text.split("\n")):
+        if i > 0:
+            out.append("\n")
+        if i > 0 or at_line_start:
+            m = LINE_START[kind].match(line)
+            if m:
+                out.append(m.group(0))  # keep list and heading markers
+                line = line[m.end() :]
+        out.append(wrap_line(line, op, kind))
+    return "".join(out)
+
+
+def opcodes(a, b):
+    """Token-level diff of a and b, as (op, a_text, b_text) groups, op one of
+    '=' and '~' (a change: a_text deleted, b_text inserted). Short equal
+    stretches between two changes (a space, a one-letter word) join the change,
+    so a rewritten phrase reads as one deletion and one insertion."""
+    ta, tb = tokens(a), tokens(b)
+    sm = SequenceMatcher(None, ta, tb, autojunk=False)
+    groups = []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        x, y = "".join(ta[i1:i2]), "".join(tb[j1:j2])
+        groups.append(["=" if tag == "equal" else "~", x, y])
+    slide_to_boundaries(groups)
+    merged = []
+    for k, g in enumerate(groups):
+        between = 0 < k < len(groups) - 1
+        if (
+            g[0] == "="
+            and between
+            and len(g[1].strip()) <= 1
+            and "\n" not in g[1]
+            and merged
+            and merged[-1][0] == "~"
+        ):
+            merged[-1][1] += g[1]
+            merged[-1][2] += g[2]
+        elif g[0] == "~" and merged and merged[-1][0] == "~":
+            merged[-1][1] += g[1]
+            merged[-1][2] += g[2]
+        else:
+            merged.append(g)
+    return merged
+
+
+def boundary_score(left, right):
+    """How natural a place the boundary between left and right is for an edit
+    to start or end (after diff-match-patch's semantic cleanup)."""
+    if not left or not right:
+        return 6
+    if left.endswith("\n\n") or right.startswith("\n\n"):
+        return 5
+    if left.endswith("\n") or right.startswith("\n"):
+        return 4
+    if left[-1].isspace() or right[0].isspace():
+        return 2
+    if not left[-1].isalnum() or not right[0].isalnum():
+        return 1
+    return 0
+
+
+def slide_to_boundaries(groups):
+    """Slide each pure insertion or deletion between two equal stretches to the
+    most natural place it could be (in place): an added paragraph takes its own
+    full stop, not the previous paragraph's."""
+    for k in range(1, len(groups) - 1):
+        prev, g, nxt = groups[k - 1], groups[k], groups[k + 1]
+        if g[0] != "~" or prev[0] != "=" or nxt[0] != "=" or (g[1] and g[2]):
+            continue
+        side = 1 if g[1] else 2
+        before, edit, after = prev[1], g[side], nxt[1]
+        # Slide as far left as possible, then try each position to the right.
+        while before and edit and before[-1] == edit[-1]:
+            before, edit, after = before[:-1], before[-1] + edit[:-1], edit[-1] + after
+        best = (boundary_score(before, edit) + boundary_score(edit, after), before, edit, after)
+        while after and edit and edit[0] == after[0]:
+            before, edit, after = before + edit[0], edit[1:] + after[0], after[1:]
+            score = boundary_score(before, edit) + boundary_score(edit, after)
+            if score >= best[0]:
+                best = (score, before, edit, after)
+        _, before, edit, after = best
+        prev[1] = prev[2] = before
+        g[side] = edit
+        nxt[1] = nxt[2] = after
+
+
+def line_start(text, pos):
+    return pos == 0 or text[pos - 1] == "\n"
+
+
+def diff_text(old, new, kind="md", code_old=None, code_new=None):
+    """`new` with the changes from `old` marked. code_old/code_new: per-line
+    flags (True = a Typst code line); a change touching a code line is left
+    unmarked except for a change bar."""
+    out = []
+    pa = pb = 0  # positions in old and new
+    pending = False  # an unmarkable change on this line: flag it at the line end
+    for op, x, y in opcodes(old, new):
+        if op == "=":
+            if pending and "\n" in y:
+                i = y.index("\n")
+                y, pending = y[:i] + CHANGED + y[i:], False
+            out.append(y)
+        elif kind == "typ" and touches_code(old, pa, x, code_old, new, pb, y, code_new):
+            # Code changes are framework changes: shown as they are, unmarked.
+            out.append(y)
+        elif kind == "typ" and any(ch in TYP_UNSAFE for ch in x + y):
+            # Markup that can't be wrapped (labels, maths, inline code): show
+            # the new text, with a change bar for its line.
+            out.append(y)
+            pending = True
+        else:
+            d = wrap(x, "-", kind, line_start(old, pa))
+            i = wrap(y, "+", kind, line_start(new, pb))
+            # A space between a deletion and its replacement: "~~wirey~~ wiry".
+            gap = " " if DEL[1] in d and INS[0] in i and not d[-1:].isspace() and not i[:1].isspace() else ""
+            out.append(d + gap + i)
+        pa += len(x)
+        pb += len(y)
+    if pending:
+        out.append(CHANGED)
+    return "".join(out)
+
+
+def touches_code(old, pa, x, code_old, new, pb, y, code_new):
+    la, lb = old.count("\n", 0, pa), new.count("\n", 0, pb)
+    return any(code_old[la : la + x.count("\n") + 1]) or any(
+        code_new[lb : lb + y.count("\n") + 1]
+    )
+
+
+def typst_code_lines(src):
+    """Per line, whether it's Typst code: a line starting with `#` or `//`,
+    and the lines a code expression continues onto (open brackets)."""
+    flags, depth = [], 0
+    for line in src.split("\n"):
+        s = line.lstrip()
+        code = depth > 0 or s.startswith("#") or s.startswith("//")
+        flags.append(code)
+        if code:
+            stripped = re.sub(r'"(?:\\.|[^"\\])*"', '""', line)
+            stripped = re.sub(r"//.*", "", stripped)
+            depth += sum(stripped.count(ch) for ch in "([{")
+            depth -= sum(stripped.count(ch) for ch in ")]}")
+            depth = max(depth, 0)
+    return flags
+
+
+def mark_all(value, op):
+    """Mark every string and number in a value as inserted or deleted."""
+    if isinstance(value, dict):
+        return {k: mark_all(v, op) for k, v in value.items()}
+    if isinstance(value, list):
+        return [mark_all(v, op) for v in value]
+    if isinstance(value, bool) or value is None:
+        return value
+    if isinstance(value, (int, float, str)):
+        return wrap(str(value), op, "md", True)
+    return value
+
+
+def canon(value):
+    return json.dumps(value, sort_keys=True, ensure_ascii=False)
+
+
+def diff_list(old, new):
+    out = []
+    sm = SequenceMatcher(None, [canon(x) for x in old], [canon(x) for x in new], autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            out.extend(new[j1:j2])
+            continue
+        pairs = min(i2 - i1, j2 - j1)
+        out.extend(diff_value(old[i1 + k], new[j1 + k]) for k in range(pairs))
+        out.extend(mark_all(v, "-") for v in old[i1 + pairs : i2])
+        out.extend(mark_all(v, "+") for v in new[j1 + pairs : j2])
+    return out
+
+
+def diff_value(old, new):
+    if old == new and type(old) is type(new):
+        return new
+    if isinstance(old, dict) and isinstance(new, dict):
+        out = {k: diff_value(old[k], v) if k in old else mark_all(v, "+") for k, v in new.items()}
+        out.update({k: mark_all(v, "-") for k, v in old.items() if k not in new})
+        return out
+    if isinstance(old, list) and isinstance(new, list):
+        return diff_list(old, new)
+    scalar = (int, float, str)
+    if isinstance(old, scalar) and isinstance(new, scalar) and not isinstance(old, bool):
+        return diff_text(str(old), str(new))
+    return mark_all(new, "+")
+
+
+def load_yaml(path):
+    out = subprocess.run(["yq", "-o=json", ".", str(path)], check=True, capture_output=True, text=True)
+    return json.loads(out.stdout) if out.stdout.strip() else None
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def is_data(rel):
+    return rel.suffix == ".yaml" and "data" in rel.parts and not rel.name.startswith("_")
+
+
+def main(old_root, new_root, out_root):
+    old_root, new_root, out_root = Path(old_root), Path(new_root), Path(out_root)
+    if out_root.exists():
+        shutil.rmtree(out_root)
+    shutil.copytree(new_root, out_root)
+    counts = {"changed": 0, "added": 0, "removed": 0}
+
+    for new_path in sorted(new_root.rglob("*")):
+        rel = new_path.relative_to(new_root)
+        old_path = old_root / rel
+        kind = (
+            "data" if is_data(rel)
+            else "md" if rel.suffix == ".md" and "text" in rel.parts
+            else "typ" if rel.suffix == ".typ" and "chapters" in rel.parts
+            else None
+        )
+        if kind is None or not new_path.is_file():
+            continue
+        if old_path.is_file() and old_path.read_bytes() == new_path.read_bytes():
+            continue
+        if not (old_root / rel.parts[0]).is_dir():
+            continue  # a whole new book: nothing to compare it with
+        counts["changed" if old_path.is_file() else "added"] += 1
+        if kind == "data":
+            new = load_yaml(new_path)
+            value = diff_value(load_yaml(old_path), new) if old_path.is_file() else mark_all(new, "+")
+            write_json(out_root / rel, value)
+        else:
+            old = old_path.read_text(encoding="utf-8") if old_path.is_file() else ""
+            new = new_path.read_text(encoding="utf-8")
+            if kind == "typ":
+                text = diff_text(old, new, "typ", typst_code_lines(old), typst_code_lines(new))
+            else:
+                text = diff_text(old, new, "md")
+            (out_root / rel).write_text(text, encoding="utf-8")
+
+    # Data files removed since the base: put them back, marked as deleted, in
+    # their old place in each folder's file list.
+    for new_list in sorted(new_root.glob("*/data/_files.yaml")):
+        rel = new_list.relative_to(new_root)
+        old_list = old_root / rel
+        if not old_list.is_file():
+            continue
+        book = rel.parts[0]
+        old_files, new_files = load_yaml(old_list) or {}, load_yaml(new_list) or {}
+        merged = {}
+        for folder, paths in new_files.items():
+            before = old_files.get(folder, [])
+            out = []
+            sm = SequenceMatcher(None, before, paths, autojunk=False)
+            for tag, i1, i2, j1, j2 in sm.get_opcodes():
+                out.extend(paths[j1:j2])
+                for p in before[i1:i2]:
+                    if p in paths:
+                        continue
+                    # Paths are root-relative: /books/<book>/data/...
+                    src = old_root / Path(p).relative_to("/books")
+                    if src.is_file() and Path(p).parts[2] == book:
+                        write_json(out_root / Path(p).relative_to("/books"), mark_all(load_yaml(src), "-"))
+                        out.append(p)
+                        counts["removed"] += 1
+            merged[folder] = out
+        write_json(out_root / rel, merged)
+
+    print(
+        f"{counts['changed']} files changed, {counts['added']} added, "
+        f"{counts['removed']} data files removed",
+        file=sys.stderr,
+    )
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 4:
+        sys.exit(__doc__)
+    main(*sys.argv[1:])

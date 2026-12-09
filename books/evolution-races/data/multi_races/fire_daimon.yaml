@@ -1,0 +1,27 @@
+title: Fire Daimon
+description: |-
+  Many are the dark powers that bide their time in the nether planes, waiting for some foolish mortal to call upon them. It is easy for the foolhardy, desperate or simply power-hungry to make pacts with these forces - but the price is high... Although the friends and colleagues of the unfortunate mortal may suspect something is wrong, it is usually not until the body bursts irrevocably into flames that never consume it that the truth is finally realised. Nevertheless, it remains the mind and thoughts of the supplicant which direct this fearsome combination of mortal man and denizen of the underworld. This race is available to any Evil non-Elven character. Half-Elves and Half-Draves need pay only normal cost to purchase this race.
+levels:
+  - level: 1
+    description: |-
+      Must now wear red/black, 'flaming' makeup at all times. May Ignite by touch at will as per the Red cantrip. Now gains ½ Effect Supernatural Fire, and Immunity to Natural Fire. Counts fully as Daemonkind in all ways.
+  - level: 2
+    description: Mantic Shock x1/2 levels, inflicts both magical and evil spirit damage (30,).
+  - level: 3
+    description: |-
+      Now gains complete Immunity to Fire of all forms.
+
+      Must have bought the tables ability "Immunity to Natural Fire" before buying this level but this is upgraded to Complete Immunity to Fire.
+  - level: 4
+    description: |-
+      Mantic Fire Blast x1/3 levels, inflicts both magical and evil spirit damage (40, 6).
+  - level: 5
+    description: |-
+      May invoke the fires of evil to surround their body such that all non-supernatural weapons striking them are burnt or melted entirely as per an aura of melt. Unarmed damage is reduced by one grade unless the user is immune to normal fire. This lasts five minutes, and is usable once per day (80, 2).
+  - level: 6
+    description: |-
+      Mantic Fire Bolt x1/day, inflicts both magical and evil spirit damage (70, 4). 'Mantic Sword of Power x1/3 levels, (90, 2).
+
+      Mantic Disruption x1/day, inflicts both magical and evil spirit damage (95, 3).
+post_6th: |-
+  Post-6th: May buy Immolation x1/day, for 100 points. All creatures within 20' receive 24/4 mantic flaming damage, and the Daimon is healed 36pts of damage to TBLP and loc. (cf. Heal).

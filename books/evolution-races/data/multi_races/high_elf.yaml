@@ -1,0 +1,29 @@
+title: High Elf
+description: |-
+  Although it is generally accepted that elves are created by the mana dragons, there is some confusion as to their origin. Further confusing the issue are the High Elves - rarely seen, these creatures are often confused with half-breeds, but instead seem to be elves who have somehow achieved a different, more spiritual state, usually by some form of religious devotion (though not always). The Lady of the Stars in particular is known for granting elves who dedicate themselves to her High Elf status. This race may be purchased by any Half or Full Elf or Drave, including Drowe and Faeries.
+
+  Note: Faeries pay the same cost as Drowe, Ivory Draves as Winter Elves.
+levels:
+  - level: 1
+    description: |-
+      Now has a half-spirit, as Half-Elf. Is no longer injured by Dispels. Still Immune to Flesh and Blood effects to which an Elf is immune.
+
+      Half Elves taking this option are now Immune to Flesh and Blood effects to the extent of an elf.
+  - level: 2
+    description: +1 DAC.
+  - level: 3
+    description: Gains Rebirth at 8th level (must have already bought Rebirth).
+  - level: 4
+    description: +2 DAC (total).
+  - level: 5
+    description: |-
+      May now Rebirth at 8th keeping 1/3 of original points - must purchase High Elf first on rebirthing.
+
+      Those that were full Elves now have human life of same base class.
+
+      Those that were Half Elves may now buy as full elf of their type.
+  - level: 6
+    description: |-
+      All elven handbook innates become mantic, so that affirms grant SAC additionally, etc.
+notes: |-
+  It should be noted that High Elven Drowe returners stay solely magical. However for 40 points post-6th level they may be enhanced to be mantic, inflicting both spiritual and magical damage by purchasing Enhanced Returner.

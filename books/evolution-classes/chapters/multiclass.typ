@@ -2,9 +2,9 @@
 To multiclass you must be at least 450 points past 8th level. You may only take additional multi-classes at a rate of 1 per 1000 points past this threshold you have reached.
 
 #align(center)[
-0-449pts = 0 multi-class slots available;\
-450-1449pts = 1 multi-class slot available;\
-1450-2449pts = 2 multi-class slots available;\ etc...\
+  0-449pts = 0 multi-class slots available;\
+  450-1449pts = 1 multi-class slot available;\
+  1450-2449pts = 2 multi-class slots available;\ etc...\
 ]
 
 You may only multi-class as your original class, not as a class which you buy as. This does mean that a non-standard character, such as a rebirth which is a non-standard class, cannot buy any of these multi-class options without having first checked with the GSM for appropriateness. When pathing (see later) the cost of the class being pathed to is based on a character's primary class not a secondary class.

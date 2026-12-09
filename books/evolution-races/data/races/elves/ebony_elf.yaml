@@ -1,0 +1,23 @@
+title: Ebony Elf
+life: |-
+  See High Elf life point table - Elven Archer, Elven Scout Subclass, Elven Warrior, or Elven Wizard depending on class
+alignment: Any Chaotic
+makeup: |-
+  Ebony/black-colored skin. Often ebony-colored hair. Wear colors appropriate to their element. Large pointed ears common.
+levels:
+  - level: 2
+    description: Confusion 1/day (effects at Elf's level)
+  - level: 3
+    description: Pain 1/2 levels
+  - level: 4
+    description: Spell Shield 1/4 levels
+  - level: 6
+    description: Pass Unknown 1/4 levels
+notes: |-
+  Ebony Elves are creatures magically constructed from ebony. They are immune to spiritual effects as they have no spirit. They do not benefit from priestly curing.
+
+  All elves share common traits: they don't need to breathe, certain Earthpower Evocations (notably healing) do not affect them. At 6th level they can manufacture Lembas (1/level, 150 grulls permanent or 100 grulls temporary lasting 6 days). Lembas cure 3 TBLP and 1 point to most injured location.
+
+  All elvish equipment must be specially constructed and enchanted, costing double normal purchase price.
+
+  Elves are held together by a spell of mana level equal to half their current maximum TBLP. A Dispel 'n' spell reduces TBLP by 2×n (MAC does not apply). When an elf has a location severed, the smaller section turns into its original element. When an elf dies, it turns into a 'lump' of its original element.

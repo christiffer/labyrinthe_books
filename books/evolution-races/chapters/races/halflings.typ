@@ -10,4 +10,4 @@ Due to their hardiness they take only half effect from damaging magic and three-
 They may only ever wear light armour.
 
 ==== Halfling Abilities by Level
-#level-table(json("../../data/races/halflings.json"))
+#level-table(yaml("../../data/races/halflings.yaml"))

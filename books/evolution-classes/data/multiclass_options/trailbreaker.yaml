@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Trailbreaker
+description: |-
+  Scouts and Pathfinders vary individually as much as any other group; although many spend their life in cities, making profit from fast dealing and quick thinking, others choose to head out into the open, exploring lesser-known areas for adventure opportunities. Trailbreakers learn to be independent, fending for themselves in any situation. Available to any Pathfinder, or any scout class with the Loner tendency, only.
+levels:
+  - level: 1
+    description: Gains Survival as Ranger.
+  - level: 2
+    description: Gains Bind Wounds as Ranger, and Tell Wounds as Scout skill.
+  - level: 3
+    description: Gains Tell Direction as Druid.
+  - level: 4
+    description: Gains Tracking as Ranger.
+  - level: 5
+    description: Gains 1/3 tblp in Locational Curing, this stacks with tables ability First Aid.
+  - level: 6
+    description: Gains Perception as Scout skill.
+post_6th:
+  - name: Enhanced Perception
+    cost: 80
+    description: May buy Ranger ability Enhanced Perception.
+  - name: Improved Monk Loc
+    cost: 75
+    table: 9
+    description: May increase monk loc from 1/3 to 2/3.

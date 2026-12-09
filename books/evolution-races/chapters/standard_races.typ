@@ -4,19 +4,19 @@ In previous rule books the standard, starting, races have been spread over sever
 
 // Not super happy with these being JSON due to lack of formatting options
 #include "races/humans.typ"
-#include("races/halflings.typ")
+#include "races/halflings.typ"
 #pagebreak()
-#include("races/dwarves.typ")
+#include "races/dwarves.typ"
 #pagebreak()
-#include("races/ancient_folk.typ")
+#include "races/ancient_folk.typ"
 #pagebreak()
-#include("races/silver_folk.typ")
+#include "races/silver_folk.typ"
 #pagebreak()
-#include("races/elysians.typ")
+#include "races/elysians.typ"
 #pagebreak()
-#include("races/alfar.typ")
+#include "races/alfar.typ"
 #pagebreak()
-#include("races/ratfolk.typ")
+#include "races/ratfolk.typ"
 #pagebreak()
-#include("races/tribals.typ")
+#include "races/tribals.typ"
 #pagebreak()

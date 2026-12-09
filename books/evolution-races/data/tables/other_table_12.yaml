@@ -1,0 +1,9 @@
+title: Other Table 12
+prerequisite: 7500pts
+entries:
+  - available: All Primal Humans
+    cost: "+75"
+    description: Pure Humanity 3 – See Table 1 for description
+  - available: All Primal Non-Humans
+    cost: "+75"
+    description: Scion of Primus 3 – See Table 1 for description

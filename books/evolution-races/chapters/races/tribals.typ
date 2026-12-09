@@ -10,9 +10,9 @@ A tribal creature can only belong to one tribe at a time, and it is not possible
 
 Tribes are normally formed along racial lines, though as the lands of the tribes are driven back it has become more common to see the remains of tribes forming together as a new tribe.
 
-#include("tribals/barbarians.typ")
+#include "tribals/barbarians.typ"
 #pagebreak()
-#include("tribals/ogres.typ")
+#include "tribals/ogres.typ"
 // #pagebreak()
 // #include("tribals/trolls.typ")
 // #pagebreak()

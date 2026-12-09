@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Any Non Tribal
+options:
+  - class: Clairvoyant
+    costs: [50, 90, 180, 300, 395, 650]
+  - class: Para-Psychic
+    costs: [30, 90, 150, 285, 350, 695]
+  - class: Scholar
+    costs: [20, 40, 80, 105, 180, 340]

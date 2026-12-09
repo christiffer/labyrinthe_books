@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Adventurer
+description: |-
+  All mercenaries naturally learn what things might be useful for them to have; a scroll here, a potion there, and the odd trinket. However a few are so prepared they keep a chest of these things at home, or make contacts with those able to provide them so they can pull them out whenever they head off on the mercenary trail.
+levels:
+  - level: 1
+    description: |-
+      Gains Well Equipped with 2 power of standard scrolls per level of this class. These can be magical or spiritual. All objects in this class must have appropriate phys reps.
+  - level: 2
+    description: Well Equipped with two 6 point healing potions per level of this class
+  - level: 3
+    description: |-
+      Contacts - Starts the dungeon with 6 ISP of standard items. These may clearly not benefit from once ever uses or similar reductions, and are personalised to the owner.
+  - level: 4
+    description: |-
+      Seen it all before 1/day - Acts as a knowledge based major prayer about a ward/creature/similar that mercenaries may have chatted about in the tavern (40,3)
+  - level: 5
+    description: |-
+      Word of Warning - Acts as a pre-dungeon lucky idea about what equipment would be useful to have.
+  - level: 6
+    description: Contacts now grants 12 ISP of equipment
+post_6th:
+  - name: Extra Power
+    cost: 20
+    max: 5
+    description: +2 power of scrolls
+  - name: Extra ISP
+    cost: 20
+    max: 3
+    description: +2 ISP for Contacts

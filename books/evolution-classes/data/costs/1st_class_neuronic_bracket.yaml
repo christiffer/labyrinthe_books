@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: 1st Class Neuronic Bracket
+options:
+  - class: Artisan of the Mind
+    costs: [40, 130, 270, 370, 400, 500]

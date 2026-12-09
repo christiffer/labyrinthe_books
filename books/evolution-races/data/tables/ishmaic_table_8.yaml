@@ -1,0 +1,14 @@
+title: Ishmaic Table 8
+prerequisite: 1000pts
+entries:
+  - available: All Ishmaics
+    cost: "+110"
+    description: |-
+      The Third Wind (From the Fourth Wind) – Now Gains ½ damage from all purely magical attacks. Mana users may not benefit from this.
+  - available: Samila
+    cost: 80
+    description: Enhanced Passwall – Passwall is now at will, this costs 6 TBLP per use.
+  - available: Samila
+    cost: 80
+    description: |-
+      Mastery of Passwall – One use of Passwall now allows the Samila to walk through earth/stone walls (this includes worked stones) for 5 minutes.

@@ -1,0 +1,59 @@
+title: Spiritless Table 7
+prerequisite: 650pts
+entries:
+  - available: ½ Elf
+    cost: 60
+    description: Full benefit from eating lembas of own colour
+  - available: 1st Race Elf
+    cost: 350
+    description: |-
+      Magical Empower Weapon, makes any one O or B class weapon +0 magical whilst the character uses it.
+  - available: Dark Elf
+    cost: 60*
+    description: Extra Shadow Shift abilities - maximum of 3
+  - available: Dark Elf
+    cost: 40
+    description: +1 D.A.C. in darkness
+  - available: Drowe Elf
+    cost: 35
+    description: +1 D.A.C. in darkness
+  - available: Elf
+    cost: 80
+    description: |-
+      Neutrality to Elementals of own colour/element (not seasonal elves, draves, faery)
+  - available: Elf/Drave/Faerie
+    cost: 60
+    description: |-
+      Solidity - On death (unless caused by damage from Dispel Magics) body remains solid as when alive, and 'essence' remains bound to it, for 2 weeks, during which time may be 'mantically resurrected over the body rather than at site of death. After this time the essence and body dissipate completely, as normal
+  - available: Seasonal Elf
+    cost: 60
+    description: |-
+      Season's Greetings - during the 2 weeks leading up to the end of each season, has the base innates of each of the current and approaching season if double racial innates are possessed, or x2 innates of each of the two seasons if triple racial innates are possessed
+  - available: ALL Spiritless
+    cost: 40
+    description: ½ Damage Wards of Power
+  - available: ALL Spiritless
+    cost: "+75"
+    description: 10th Level Resistance to Magic only
+  - available: Elf
+    cost: 75
+    description: |-
+      Armour of "XXX" (e.g. Air for an Air Elf)- Affirms may now grants either 2 MAC or 2 PAC when used
+  - available: Elf
+    cost: 75
+    description: Layered Affirms - May now have two Affirms active at the same time.
+  - available: Gold Elf
+    cost: 100
+    description: Golden Shielding – May now stack 2 racial Shield Selves
+  - available: Elf
+    cost: 50
+    description: |-
+      Draw on Strength – May use racial Affirms to grant temp life. Each Affirm grants +3/1 temp life for 5 minutes rather than their normal benefit. These do not stack with other supernatural temp life. Layered/Greater Layered Defence may be used to allow 6/2 (or 9/3) life to be gained by using 2 (or 3) affirms at a time.
+  - available: Elf/Faerie
+    cost: 75
+    description: |-
+      Magic Biscuit – Lembas are no longer considered flesh and blood effects, they are just magic biscuits.
+  - available: Elf, Faerie, Elder Fey.
+    cost: 40
+    description: |-
+      Fearsome Fey - By suddenly and dramatically revealing themselves or their true appearance to a Barony Human may cause a one-minute-Fear in them of unlimited levels in effect. This may be used against more than one target simultaneously. However any target who is Immune to Fear may instead choose to enter a 25% rage against the user. An individual can only be affected by this ability once from any given fey.

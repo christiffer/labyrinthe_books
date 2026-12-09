@@ -1,0 +1,19 @@
+title: Spiritless Table 8
+prerequisite: 1000pts
+entries:
+  - available: ½ Drowe
+    cost: 100
+    description: Elven innates of race - may not select Double Innates ability
+  - available: ½ Elf bar ½ Drowe
+    cost: 80
+    description: Elven innates of race - may not select Double Innates ability
+  - available: ALL Spiritless
+    cost: 100*
+    description: |-
+      Resistance to 'Mantics which originate from a spiritual effect, character suffers only 1/2 damage, does not affect resistance levels or duration.
+  - available: Elf/Faerie/Drave
+    cost: 40
+    description: Magical Radiance, may use non enchanted equipment if class would permit it.
+  - available: ALL Spiritless
+    cost: 30
+    description: Resistance to Avenging Spirit

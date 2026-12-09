@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Beggar - Kallah
+options:
+  - class: Archer
+    costs: [20, 40, 60, 80, 100, 120, 200, 350]
+  - class: Assassin
+    costs: [20, 40, 60, 80, 120, 190, 250, 350]
+  - class: Beggar - Hanot
+    costs: [20, 40, 60, 80, 120, 140, 200, 250]
+  - class: Duelist
+    costs: [40, 80, 120, 160, 200, 300, 450, 600]
+  - class: Pathfinder
+    costs: [20, 40, 60, 80, 120, 190, 275, 450]
+  - class: Scholar
+    costs: [15, 30, 70, 85, 160, 270]
+  - class: Stalker
+    costs: [40, 120, 220, 310, 420, 490]
+  - class: Stealth Mage
+    costs: [90, 125, 185, 220, 300, 535]
+  - class: Thug
+    costs: [20, 40, 60, 80, 120, 190, 250, 350]
+  - class: 'VWE: General'
+    costs: [10, 40, 100, 215, 350, 495]
+  - class: 'VWE: Healing'
+    costs: [15, 75, 175, 280, 400, 560]
+  - class: 'VWE: Poison'
+    costs: [10, 50, 130, 270, 435, 560]
+  - class: Warrior
+    costs: [50, 75, 100, 200, 300, 500, 650, 850]

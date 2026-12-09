@@ -1,0 +1,87 @@
+title: Spiritless Table 3
+prerequisite: 250pts
+entries:
+  - available: Elf/Faerie
+    cost: 55*
+    description: ½ (previous) effect Dispel Magic on Elf's body
+  - available: Faerie
+    cost: 40
+    description: Discern own remaining magical innates
+  - available: Fire Elf
+    cost: 50
+    description: Immunity to double-damage effect from Snowball
+  - available: Fire Elf
+    cost: 60
+    description: Complete Immunity to all forms of Fire (From Triple Elven Innates)
+  - available: ALL Spiritless
+    cost: 65
+    description: 9th Level resistance to magic only
+  - available: ALL Spiritless
+    cost: 30
+    description: Resistance to TOD and Suspend Life
+  - available: ALL Spiritless
+    cost: 30
+    description: Resistance to Cause miracles
+  - available: ALL Spiritless
+    cost: 20
+    description: Resistance to Spirit-Bolt
+  - available: ALL Spiritless
+    cost: 20*
+    description: ½ Effect Halt and Stasis
+  - available: ALL Spiritless
+    cost: 80
+    description: Immunity to Informational Miracles
+  - available: ALL Spiritless
+    cost: 40
+    description: Immunity to Protection from Spirits
+  - available: ALL Spiritless
+    cost: "+20"
+    description: Immunity to Strongholds from Protections
+  - available: ALL Spiritless
+    cost: 80
+    description: Immunity to Level Drain
+  - available: ALL Spiritless
+    cost: 60
+    description: Immunity to Voice of Power
+  - available: ALL Spiritless
+    cost: "+40"
+    description: Immunity to Voice of Retribution from above
+  - available: ALL Spiritless
+    cost: 60
+    description: Immunity to Rune of Power
+  - available: ALL Spiritless
+    cost: 75
+    description: Immunity to Degeneration miracle
+  - available: ALL Spiritless
+    cost: 100
+    description: Immunity to Incarna Mortis miracle
+  - available: ALL Spiritless
+    cost: 75
+    description: Resistance to Destruction miracle
+  - available: ALL Spiritless
+    cost: 60
+    description: Immunity to Bless / Curse
+  - available: ALL Spiritless
+    cost: 75
+    description: Immunity to Diminish Spirit miracle
+  - available: ALL Spiritless
+    cost: 60
+    description: Immunity to Freeze
+  - available: ALL Spiritless
+    cost: 90
+    description: Immunity to Paralysis
+  - available: ALL Spiritless
+    cost: 60
+    description: Immunity to Petrification
+  - available: ALL Spiritless
+    cost: 75
+    description: Immunity to Beguile, Befriend, Spiritual Mastery
+  - available: ALL Spiritless
+    cost: 40*
+    description: Resistance (1/2 effect) Soul Lance
+  - available: ALL Spiritless
+    cost: 40
+    description: Immunity to Foul Touch
+  - available: ALL Spiritless
+    cost: 60
+    description: Immunity to Disease

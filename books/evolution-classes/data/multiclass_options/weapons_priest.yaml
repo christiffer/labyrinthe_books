@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Weapons-Priest
+description: |-
+  Priests dedicated to battle in the name of their beliefs, who spend their time in weapons-training but are not willing to compromise their time spent in worship enough to train fully as Warriors are called Weapons-Priests.
+
+  This class is available to Warrior Priests, Battle Priests, or Crusading Priests. If this class is possessed the character may not also enter the Warrior Bracket.
+
+  The life scale gained below applies only to priests with base Human life - for priests of other races, they instead gain life by level as would a warrior of their own race.
+levels:
+  - level: 1
+    life: 30/10
+    description: |-
+      May only ever use Staff or Unarmed as weapons.\
+      Gains 'O' and 'B' skill with Staff.
+  - level: 2
+    life: 36/12
+    description: ""
+  - level: 3
+    life: 42/14
+    description: |-
+      Base spirits per level of original class change to 3 (i.e. 8th level priest now has base 24 spirits).
+  - level: 4
+    life: 48/16
+    description: |-
+      Base spirits per level of original class change to 4 (i.e. 8th level priest now has base 32 spirits).
+  - level: 5
+    life: 54/18
+    description: ""
+  - level: 6
+    life: 60/20
+    description: +1 cumulative mastery in Staff.
+post_6th:
+  - name: Warrior of the Faith
+    cost: 100
+    description: |-
+      This allows the Priest to buy Warriorsubclass published abilities from tables three below their own, as long as they are not in any class bracket bar Priest.
+  - name: Chosen Weapon
+    cost: 40
+    description: |-
+      May be purchased before buying 1st level. Rather than Staff the Weapons Priest may select a different weapon. It must be specific (e.g. could be Hand Mace or Bastard Mace, but not Maces in general). All abilities in Weapons Priest now reference the chosen weapon rather than Staff.

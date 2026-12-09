@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Level table",
+  "description": "What each level gives, rendered by level-table() in books/lib/components.typ. Used for a race's levels and inside classes.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "level"
+    ],
+    "properties": {
+      "level": {
+        "description": "The level number. Levels may skip numbers where a level gives nothing.",
+        "type": "integer",
+        "minimum": 1
+      },
+      "life": {
+        "description": "Life at this level, e.g. \"30/10\". If any level has it, the table gets a Life column.",
+        "type": "string"
+      },
+      "description": {
+        "description": "What the level gives (Markdown).",
+        "type": "string"
+      }
+    }
+  }
+}

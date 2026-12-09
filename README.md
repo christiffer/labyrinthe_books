@@ -13,6 +13,12 @@ This repository contains the source files for a series of rulebooks for the Laby
 
 To add a book, create `books/<name>/main.typ` that uses the shared `book()` template (copy an existing book's `main.typ`). The build and CI pick it up automatically.
 
+### Data files
+
+Tables and classes live in YAML files under each book's `data/`, one file per entry. Descriptions, notes and other prose are [Markdown](https://commonmark.org/help/): `**bold**`, `*italic*`, a blank line between paragraphs, and `\` at the end of a line for a line break. Escape a line that starts with `+ `, `- ` or `* ` (`\+ 1 NAC`) so it doesn't turn into a list.
+
+Each file's first line names its schema (`books/lib/schemas/`). Editors with the YAML language server (e.g. VS Code's YAML extension) use it to autocomplete fields and flag mistakes, and the pre-commit hook and CI reject a file that doesn't match. Copy that line when you add a file.
+
 ## Building
 
 The toolchain is managed with [Devbox](https://www.jetify.com/devbox). It pins the Typst version and the fonts the books use, so everyone gets the same PDF as CI. It works on Linux, macOS and Windows (inside WSL2). You don't need to know Nix: the Devbox installer sets it up for you.

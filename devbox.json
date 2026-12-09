@@ -4,7 +4,8 @@
     "typst@0.15.0",
     "pre-commit@latest",
     "liberation_ttf@latest",
-    "poppler-utils@latest"
+    "poppler-utils@latest",
+    "yq-go@latest"
   ],
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"
@@ -21,7 +22,8 @@
         "pre-commit run --all-files --show-diff-on-failure",
         "STRICT=1 scripts/build.sh"
       ],
-      "compare": "scripts/compare.sh $@"
+      "compare": "scripts/compare.sh $@",
+      "generate": "scripts/generate.sh $@"
     }
   }
 }

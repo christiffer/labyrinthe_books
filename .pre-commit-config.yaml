@@ -14,3 +14,12 @@ repos:
         name: Fix end of file
       - id: trailing-whitespace
         name: Trim trailing whitespace
+
+  - repo: local
+    hooks:
+      - id: generate-file-lists
+        name: Generate data file lists (books/*/data/_files.yaml)
+        entry: scripts/generate.sh
+        language: system
+        pass_filenames: false
+        always_run: true # adding or deleting a data file must also trigger it

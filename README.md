@@ -7,7 +7,7 @@ This repository contains the source files for a series of rulebooks for the Laby
 *   `books/`: one folder per rulebook.
     *   `books/evolution-classes/`: "Evolution (Classes)".
     *   `books/evolution-races/`: "Evolution (Races)".
-    *   Each book has a `main.typ` (title, cover and chapter order), `chapters/` (the text) and `data/` (tables and class data).
+    *   Each book has a `main.typ` (title, cover and chapter order), `chapters/` (the text) and `data/` (tables and class data). Chapters such as the multiclass options include every file in their data folder automatically: add a file, run `devbox run generate` (the pre-commit hook does it too), and it appears in the book.
     *   `books/lib/`: the template and components every book shares.
 *   `scripts/`: build and comparison scripts, run through Devbox (see below).
 
@@ -26,6 +26,7 @@ devbox run build evolution-classes  # build one book
 devbox run watch evolution-classes  # rebuild a book whenever a file changes
 devbox run check            # run the formatting/validation hooks and build everything (warnings fail)
 devbox run compare          # show which rendered pages differ from origin/main (or: compare <ref>)
+devbox run generate         # after adding, removing or renaming a data file: update the generated file lists
 ```
 
 `devbox shell` gives you a shell with `typst` and `pre-commit` on the `PATH`. It also installs the git pre-commit hook the first time. If you use [direnv](https://direnv.net/), run `direnv allow` once and the environment loads automatically when you `cd` into the repo.

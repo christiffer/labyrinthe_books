@@ -1,0 +1,48 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # git describe and the base-branch comparison need history
+
+      - uses: jetify-com/devbox-install-action@v0.16.0
+        with:
+          enable-cache: true
+
+      - name: Lint and build all books
+        run: devbox run check
+
+      - name: Compare PDFs with the base branch
+        if: github.event_name == 'pull_request'
+        run: devbox run compare "origin/${{ github.base_ref }}"
+
+      - name: Upload PDFs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: rulebooks
+          path: build/*.pdf
+          if-no-files-found: ignore
+
+      - name: Upload changed pages
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: pdf-compare
+          path: build/compare/
+          if-no-files-found: ignore

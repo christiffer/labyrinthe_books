@@ -16,7 +16,7 @@
 #include "chapters/pathing.typ"
 
 #pagebreak()
-#include "chapters/classes.typ"
+#include "chapters/multiclass_options.typ"
 
 #pagebreak()
 #include "chapters/costs.typ"

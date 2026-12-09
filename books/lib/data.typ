@@ -6,13 +6,17 @@
 // `yaml("../data/_files.yaml")` and passes it in here.
 
 // Load a data file by path, whatever its format.
-#let load-data(path) = if path.ends-with(".json") { json(path) } else { yaml(path) }
+#let load-data(path) = if path.ends-with(".json") { json(path) } else {
+  yaml(path)
+}
 
 // The paths of the files in `folder` (e.g. "costs", "races/elves"), in book order.
 #let data-files(files, folder) = {
   assert(
     folder in files,
-    message: "no data folder \"" + folder + "\" in _files.yaml (run `devbox run generate`)",
+    message: "no data folder \""
+      + folder
+      + "\" in _files.yaml (run `devbox run generate`)",
   )
   files.at(folder)
 }

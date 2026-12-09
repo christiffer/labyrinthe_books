@@ -15,7 +15,7 @@ As previously, pathed characters can only cast (using their own power) spells or
 As before certain neutral miracles are also translated into a good/evil version for use by the pathing character. These are detailed below - no other neutral miracles change to good/evil versions.
 
 #block(breakable: false)[
-  #heading(level:4, [Good Aligned Path Option:])
+  #heading(level: 4, [Good Aligned Path Option:])
   #table(
     columns: (auto, 1fr),
     [Halt], [This now only affects evil target],
@@ -24,18 +24,23 @@ As before certain neutral miracles are also translated into a good/evil version 
     [Spirit Bolt], [This now only harms evil creatures],
     [Voice of Power], [This can only affect evil targets],
     [Remove Voice of Power], [Becomes goodly, but otherwise remains unchanged.],
-    [Talk To Spirits], [This can only be used in conjunction with another goodly miracle, such as a Dismiss Undead or a Restore Life.],
+    [Talk To Spirits],
+    [This can only be used in conjunction with another goodly miracle, such as a Dismiss Undead or a Restore Life.],
   )]
 
 #block(breakable: false)[
-  #heading(level:4, [Evil Aligned Path Option:])
+  #heading(level: 4, [Evil Aligned Path Option:])
   #table(
     columns: (auto, 1fr),
     [Control Undead], [Remains unchanged],
     [Halt], [This only affects the goodly.],
     [Stasis], [This only affects the goodly.],
-    [Protection From Spirits], [This can now only be cast against good spirits.],
-    [Talk To Spirits], [This can only be used in conjunction with another evil miracle, such as a Control Undead.],
+    [Protection From Spirits],
+    [This can now only be cast against good spirits.],
+
+    [Talk To Spirits],
+    [This can only be used in conjunction with another evil miracle, such as a Control Undead.],
+
     [Voice of Power], [This only affects the goodly.],
   )]
 

@@ -4,4 +4,9 @@
 = Multiclass Options
 
 // Every class in data/multiclass_options/, alphabetically. To add one, add a file there.
-#each-file(yaml("../data/_files.yaml"), "multiclass_options", class-entry, separator: pagebreak())
+#each-file(
+  yaml("../data/_files.yaml"),
+  "multiclass_options",
+  class-entry,
+  separator: pagebreak(),
+)

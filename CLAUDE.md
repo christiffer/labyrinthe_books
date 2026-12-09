@@ -21,7 +21,7 @@ VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition an
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up.
 
-CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`) when a `v*` tag is pushed.
+CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`). Versions are CalVer `vYY.MM.N` (N = release within the month). Run the workflow on main (`gh workflow run release.yml`) to tag the next version automatically (`scripts/next-version.sh`), or push a `vYY.MM.N` tag by hand.
 
 ## Architecture
 

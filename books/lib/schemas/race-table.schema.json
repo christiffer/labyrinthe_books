@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Race table",
+  "description": "A race's post-8th ability table, rendered by race-table() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "entries"
+  ],
+  "properties": {
+    "title": {
+      "description": "As printed, e.g. \"Tribal Table 2\".",
+      "type": "string"
+    },
+    "prerequisite": {
+      "description": "Points needed before the table can be bought from, e.g. \"200pts\".",
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "available",
+          "cost",
+          "description"
+        ],
+        "properties": {
+          "index": {
+            "description": "The index term, where the source gives one. \"!\" separates levels.",
+            "type": "string"
+          },
+          "available": {
+            "description": "Who can buy it.",
+            "type": "string"
+          },
+          "cost": {
+            "description": "Points. A string for costs with notation, e.g. \"40*\" or \"+50\".",
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "description": {
+            "description": "Markdown.",
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

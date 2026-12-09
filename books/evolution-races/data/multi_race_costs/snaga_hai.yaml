@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Snaga Hai
+options:
+  - class: Orc Assassin
+    costs: [75, 105, 190, 220, 270, 375]
+  - class: Orc Pathfinder
+    costs: [75, 105, 190, 220, 270, 375]

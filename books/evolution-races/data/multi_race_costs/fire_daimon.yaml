@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Fire Daimon
+options:
+  - class: Red Mana User
+    costs: [80, 105, 150, 250, 410, 690]
+  - class: Any Evil
+    costs: [120, 150, 200, 310, 480, 780]

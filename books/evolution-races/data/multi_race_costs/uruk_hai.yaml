@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Uruk Hai
+options:
+  - class: Orc Thug
+    costs: [40, 120, 160, 200, 230, 440]
+  - class: Orc Warrior
+    costs: [40, 120, 160, 200, 230, 440]

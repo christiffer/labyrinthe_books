@@ -1,18 +1,4 @@
-title: Amlesian Ratfolk
-base_race: Ratfolk (as per Empire, with modifications)
-key_differences:
-  breed_benefits: Do NOT gain benefits from Breed
-  clan_benefits: Do NOT gain benefits from Clan
-  guild_membership:
-    allowed: May join appropriate Amlesian guilds
-    restriction: May NOT join the normal human clans
-mechanics: |-
-  They function as normal Ratfolk except for the Breed/Clan differences noted above
-origin:
-  era: Mid-Second Age
-  method: Infused with the power of their totem
-  relation_to_empire: Unconnected - predates Imperial Ratfolk creation by Kahan
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Ratfolk
 description: |-
-  Unconnected to the Ratfolk of the Empire these are older beings, believed to have been infused with the power of their totem sometime in the mid-Second Age. Perhaps this is where Kahan found his plan to create them within the Empire.
-notes: |-
-  These ancient Ratfolk represent an independent origin of the race, created through totem magic rather than Kahan's experiments. Their guild access replaces the tribal structure of Imperial Ratfolk.
+  Unconnected to the Ratfolk of the Empire these are older beings, believed to have been infused with the power of their totem sometime in the mid-Second Age. Perhaps this is where Kahan found his plan to create them within the Empire. They function as normal Ratfolk except don’t gain benefits from Breed or Clan. Instead they can join appropriate Amlesian guilds, but not the normal human clans.

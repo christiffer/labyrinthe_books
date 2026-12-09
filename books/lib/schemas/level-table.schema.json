@@ -20,6 +20,36 @@
         "description": "Life at this level, e.g. \"30/10\". If any level has it, the table gets a Life column.",
         "type": "string"
       },
+      "tblp": {
+        "description": "Total body life points at this level, where the table has a TBLP column.",
+        "type": [
+          "integer",
+          "string"
+        ]
+      },
+      "loc": {
+        "description": "Life per location at this level, where the table has a LOC column.",
+        "type": [
+          "integer",
+          "string"
+        ]
+      },
+      "winter": {
+        "description": "Markdown: a Seasonal Elf's ability in winter.",
+        "type": "string"
+      },
+      "autumn": {
+        "description": "Markdown.",
+        "type": "string"
+      },
+      "spring": {
+        "description": "Markdown.",
+        "type": "string"
+      },
+      "summer": {
+        "description": "Markdown.",
+        "type": "string"
+      },
       "description": {
         "description": "What the level gives (Markdown).",
         "type": "string"

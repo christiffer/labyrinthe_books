@@ -1,24 +1,15 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Winter Elf
-life: |-
-  See High Elf life point table - Winter Elf Warrior for warriors, or use standard Elven life points for other classes (Winter Elf Archer, Winter Elf Pathfinder, Winter Elf Rogue, Winter Elf Wizard)
 alignment: Any Goodly
-makeup: |-
-  Ice/snow-colored skin (white/light blue). Often ice-colored hair. Wear colors appropriate to their element. Large pointed ears common.
 levels:
   - level: 2
     description: Body of Ice 1/level
   - level: 3
-    description: Immunity to all forms of cold which is not subject to dispel
+    description: Immunity to all forms of cold which is not subject to dispel.
   - level: 6
-    description: |-
-      Javelin of Ice 1/4 levels (range 20', does 8 hits to a monster or 24/4 points of damage to a character. Verbal: 'Into my hand I call forth Ice.......Javelin of Ice!')
+    description: Javelin of Ice 1/4 levels\*
 notes: |-
-  Winter Elves are creatures magically constructed from ice. They are immune to spiritual effects as they have no spirit. They do not benefit from priestly curing. Body of Ice is an Affirm that grants +1 MAC and +1 PAC for 5 minutes. Verbal: 'I affirm my nature as that of Ice'. Affirms do not stack with other Affirms.
+  \* This has a range of 20' and does 8 hits to a monster or 24/4 points of damage to a character.\
+  The verbal for this ability is "Into my hand I call forth Ice.......Javelin of Ice!"
 
   Winter Elves also gain the Skinning ability, but the only fur they will wear is that of bugbears. This does not prevent them from wearing other armour however.
-
-  All elves share common traits: they don't need to breathe, certain Earthpower Evocations (notably healing) do not affect them. At 6th level they can manufacture Lembas (1/level, 150 grulls permanent or 100 grulls temporary lasting 6 days). Lembas cure 3 TBLP and 1 point to most injured location.
-
-  All elvish equipment must be specially constructed and enchanted, costing double normal purchase price.
-
-  Elves are held together by a spell of mana level equal to half their current maximum TBLP. A Dispel 'n' spell reduces TBLP by 2×n (MAC does not apply). When an elf has a location severed, the smaller section turns into its original element. When an elf dies, it turns into a 'lump' of its original element.

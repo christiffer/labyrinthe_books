@@ -1,0 +1,33 @@
+# Order of the multi-race cost tables in the book, as printed (Evolution – Races pp. 100–102).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- aligned_elf
+- angel_of_mercy
+- angel_of_war
+- angel_touched
+- child_of_the_pines
+- demon_bound
+- elder_fey
+- elements_bound
+- fire_daimon
+- frost_giant
+- full_drowe
+- full_elf
+- golem
+- greater_ogre
+- high_elf
+- hob_goblin
+- immortal
+- mind_over_reality
+- ogre_magi
+- primal_soul
+- rock_troll
+- servants_of_the_spirits
+- shadow_daimon
+- snaga_hai
+- spiritual_vessel
+- titan
+- undead
+- uruk_hai
+- vessel_of_the_dead
+- vessel_of_the_dragons
+- winter_barbarian

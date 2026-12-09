@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Ishmaic Table 7
 prerequisite: 650pts
 entries:

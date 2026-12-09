@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Undead
+options:
+  - class: Any Evil
+    costs: [50, 170, 270, 350, 500, 560]
+  - class: Priest (Evil)
+    costs: [40, 140, 230, 300, 450, 500]
+  - class: Unholy Champion
+    costs: [40, 140, 230, 300, 450, 500]

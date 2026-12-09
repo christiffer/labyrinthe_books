@@ -1,0 +1,16 @@
+# Order of the elves in the book, as printed. Every file in this folder must be listed
+# here (scripts/generate.sh checks it). Names are file names without the extension.
+- light_elf
+- dark_elf
+- air_elf
+- earth_elf
+- fire_elf
+- aquatic_elf
+- twilight_elf
+- gold_elf
+- ivory_elf
+- ebony_elf
+- winter_elf
+- wood_elf
+- drowe
+- seasonal_elf

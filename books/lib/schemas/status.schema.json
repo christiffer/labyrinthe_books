@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Status",
+  "description": "A social status bought in ranks (Imperial Noble, Yeoman, a Ritter order, a Pasha, an Amles status), rendered by status-entry() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title"
+  ],
+  "oneOf": [
+    {
+      "required": [
+        "ranks"
+      ]
+    },
+    {
+      "required": [
+        "rank_tables"
+      ]
+    }
+  ],
+  "$defs": {
+    "ranks": {
+      "description": "The rank table's rows, in order. Ranks the source doesn't print are left out.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rank",
+          "effects"
+        ],
+        "properties": {
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "effects": {
+            "description": "Markdown.",
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "description": "Markdown: the text printed before the rank table.",
+      "type": "string"
+    },
+    "costs": {
+      "description": "The cost table, printed last: the cost of each rank by class (or by type).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "class",
+          "costs"
+        ],
+        "properties": {
+          "class": {
+            "description": "The row label as printed.",
+            "type": "string"
+          },
+          "costs": {
+            "description": "The cost of ranks 1, 2, … in order.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": [
+                "integer",
+                "string"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ranks": {
+      "$ref": "#/$defs/ranks"
+    },
+    "rank_tables": {
+      "description": "Several rank tables (e.g. Imperial Noble's general effects and one per kind of noble). Use instead of ranks.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "ranks"
+        ],
+        "properties": {
+          "title": {
+            "description": "The table's column header, e.g. \"General Effects\".",
+            "type": "string"
+          },
+          "description": {
+            "description": "Markdown printed before this table.",
+            "type": "string"
+          },
+          "ranks": {
+            "$ref": "#/$defs/ranks"
+          }
+        }
+      }
+    },
+    "notes": {
+      "description": "Markdown: the text printed after the rank tables, before the costs.",
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Elder Fey
+options:
+  - class: Any
+    costs: [50, 230, 290, 350, 400, 550]
+  - class: Alfar
+    costs: [50, 60, 120, 180, 230, 380]
+  - class: Drave
+    costs: [50, 130, 190, 240, 290, 440]
+  - class: Elf
+    costs: [50, 130, 190, 240, 290, 440]
+  - class: Faerie
+    costs: [50, 130, 190, 240, 290, 440]
+  - class: Half Elf
+    costs: [50, 60, 120, 180, 230, 380]

@@ -1,116 +1,58 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Yeoman
-costs:
-  druid: [10, 20, 30, 50, 60, 80, 110, 200, 210, 240, 250, 340]
-  neuronicist: [10, 20, 25, 45, 55, 75, 100, 250, 260, 280, 290, 380]
-  pathfinder: [10, 20, 30, 50, 60, 80, 110, 230, 240, 270, 280, 370]
-  priest: [10, 20, 30, 50, 60, 80, 110, 260, 270, 290, 300, 390]
-  warrior: [10, 20, 40, 60, 70, 90, 110, 230, 250, 280, 300, 390]
-  wizard: [10, 20, 25, 45, 55, 75, 100, 280, 290, 310, 320, 410]
-  description: Costs vary by character bracket (class type)
-costume_requirements: |-
-  The Yeoman's costume should include either the Imperial Arrow symbol, the emblem of their home city or the coat of arms of a Major Imperial Noble house to whom they are either a member or a family retainer. A player who does not wear the required costume loses all benefits of ranks acquired, but retains all disadvantages.
-type: status
 description: |-
-  Imperial commoner status representing loyal citizens of the Labyrinthian Empire. Only available to normal non-tribal characters from the Labyrinthian Empire. Oddly Faeries cannot buy the status, nor may Elysians or other races not natural to Primus. Clearly Outlaws may not buy this status.
-restrictions:
-  - Only available to normal non-tribal characters from the Labyrinthian Empire
-  - Faeries cannot purchase this status
-  - Elysians and other races not natural to Primus cannot purchase this status
-  - Outlaws may not buy this status
-  - |-
-    An Imperial Yeoman needs to have his race written on his card at 1st level as Imperial Yeoman
-  - The Yeoman may not use a multi-race option under any circumstances
-  - |-
-    May not belong to any Political or Social Guild that is not tied directly to the Yeomanry
-  - May now join professional guilds freely
+  This status option is only available to normal non-tribal characters from the Labyrinthian Empire. Oddly Faeries cannot buy the status, nor may Elysians or other races not natural to Primus. Clearly Outlaws may not buy this status.
+
+  A player who does not wear the required costume loses all benefits of ranks acquired, but retains all disadvantages for their character. An Imperial Yeoman needs to have his race written on his card at 1st level as Imperial Yeoman, the Yeoman may not use a multi-race option under any circumstances, nor may they belong to any Political or Social Guild that is not tied directly to the Yeomanry. They may now join professional guilds freely.
+costs:
+  - class: Warrior
+    costs: [10, 20, 40, 60, 70, 90, 110, 230, 250, 280, 300, 390]
+  - class: Wizard
+    costs: [10, 20, 25, 45, 55, 75, 100, 280, 290, 310, 320, 410]
+  - class: Druid
+    costs: [10, 20, 30, 50, 60, 80, 110, 200, 210, 240, 250, 340]
+  - class: Priest
+    costs: [10, 20, 30, 50, 60, 80, 110, 260, 270, 290, 300, 390]
+  - class: Pathfinder
+    costs: [10, 20, 30, 50, 60, 80, 110, 230, 240, 270, 280, 370]
+  - class: Neuronicist
+    costs: [10, 20, 25, 45, 55, 75, 100, 250, 260, 280, 290, 380]
 ranks:
-  - name: Rank 1
-    rank: 1
-    effects:
-      - Gains Rebirth
-      - |-
-        Should an Imperial Yeoman become outlawed, they must hand themselves in at the end of the adventure, they have no desire to do otherwise; if for some reason they cannot, they will do so at the earliest opportunity and before doing ANYTHING else
-      - |-
-        Starts each adventure with a suit of adventure temporary armour equal to the level of the phys rep worn by the character (not transferable, no card issued)
-      - |-
-        High Wizards gain a specialist slot that is filled with an immediately available spell
-      - Non-Armour wearing priests gain a handbook scroll of up to 3rd level
-      - |-
-        Neuronic classes unable to wear armour gain a focussing crystal (as the Make System, which grants +2 Foci)
-      - |-
-        Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life) to a minimum of 4/1
-      - |-
-        Recognise Primus: After 30 seconds concentrating the Yeoman can tell if they are on the plane of Primus and in which direction the Nagrech Crystal (The Throne of Glass) is located
-      - |-
-        Knowledge of the Lines: Gains recognise type of Noble 3' range after 30 seconds conversation
-  - name: Rank 2
-    rank: 2
-    effects:
-      - |-
-        One weapon or other piece of equipment carried by the Yeoman is filled with the raw power of the Nagrech crystal, and considered 'Master Status' (Disarms still function as normal)
-      - |-
-        Yeoman Wizards may instead chose to gain a small crystal that grants +1 Level of Casting
-      - |-
-        Priests and Druids may gain a Major Prayer to the Throne about Spirit/Earthpower matters
-      - Neuronic classes may choose to gain a precognition
-  - name: Rank 3
-    rank: 3
-    effects:
-      - |-
-        Patriot: Should a Noble of the Empire die or become incapacitated within their sight, the Yeoman gains the benefits of a War Cry and +6/2 life for the next five minutes as they seek to protect their fallen social superior (they do not gain these benefits for themselves)
-  - name: Rank 4
-    rank: 4
-    effects: []
-  - name: Rank 5
-    rank: 5
-    effects:
-      - |-
-        Strength of the Nagrech: Gains an extra level of skill for power calculation and casting purposes if a 1st class power user or neuronicist
-      - Priests cast as if 9th level in effect and gain one extra level of spirits
-      - Wizards calculate their mana and casting level as if one level higher
-      - |-
-        Neuronicists calculate their innates as if one level higher and count as 9th level when using level based neuronic effects
-      - |-
-        Non 1st class power users now gain either a burst or strength, war cry or discipline once per 3 hours
-  - name: Rank 6
-    rank: 6
-    effects:
-      - |-
-        Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), again to a minimum of 4/1
-  - name: Rank 7
-    rank: 7
-    effects:
-      - |-
-        Knowledge of the Blood: Gains recognize Noble of the Blood 3' range (Y/N only), cannot be deceived, immunity to physical informational effects does not apply
-    notes: |-
-      A specific immunity to this Mystical informational effect may be acquired for 100pts on table 11 by a Noble of the Blood or Noble Antiquitus
-  - name: Rank 8
-    rank: 8
-    effects: []
-  - name: Rank 9
-    rank: 9
-    effects: []
-  - name: Rank 10
-    rank: 10
-    effects:
-      - |-
-        Primal Stamina: Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), to a minimum of 4/1
-  - name: Rank 11
-    rank: 11
-    effects: []
-  - name: Rank 12
-    rank: 12
-    effects:
-      - |-
-        Vitae of the Nagrech: Should the Yeoman rebirth then an additional 10% of points are retained
-      - |-
-        Those points must be spent on this Status, and all Ranks (including this one) must be bought regardless of table
-      - Any excess points (if any) out of that 10% may be spent as the Yeoman desires
-notes:
-  - |-
-    On reaching a new table post 8th the relevant status rank must be the first thing purchased.
-  - |-
-    An individual may select as many relevant status as they wish, but must purchase all of them upon obtaining a new table.
-  - |-
-    Should a character rise in points in such a fashion as to gain several tables in one adventure, each rank must be bought in order before any other abilities can be acquired.
-  - These status do not in any way count as multiclasses or races.
+  - rank: 1
+    effects: |-
+      The Yeoman’s costume should include either the Imperial Arrow symbol, the emblem of their home city or the coat of arms of a Major Imperial Noble house to whom they are either a member or a family retainer.\
+      Gains Rebirth.\
+      Should an Imperial Yeoman become outlawed, they must hand themselves in at the end of the adventure, they have no desire to do otherwise. If for some reason they cannot, they will do so at the earliest opportunity and before doing ANYTHING else.
+  - rank: 2
+    effects: |-
+      Starts each adventure with a suit of adventure temporary armour equal to the level of the phys rep worn by the character. This armour is not transferable and no card is issued for it. High Wizards gain a specialist slot that is filled with an immediately available spell. Non-Armour wearing priests gain a handbook scroll of up to 3rd level, and neuronic classes unable to wear armour gain a focussing crystal (as the Make System, which grants + 2 Foci).
+  - rank: 3
+    effects: |-
+      Primal Stamina – Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life) to a minimum of 4/1.
+  - rank: 4
+    effects: |-
+      Recognise Primus. After 30 seconds concentrating the Yeoman can tell if they are on the plane of Primus and in which direction the Nagrech Crystal (The Throne of Glass) is located.
+  - rank: 5
+    effects: |-
+      Knowledge of the Lines, gains recognise type of Noble 3’ range after 30 seconds conversation.
+  - rank: 6
+    effects: |-
+      One weapon or other piece of equipment carried by the Yeoman is filled with the raw power of the Nagrech crystal, and considered ‘Master Status’. Disarms still function as normal. Yeoman Wizards may instead chose to gain a small crystal that grants + 1 Level of Casting, Priests and Druids may gain a Major Prayer to the Throne about Spirit/Earthpower matters, and Neuronic classes may choose to gain a precognition.
+  - rank: 7
+    effects: |-
+      Patriot – Should a Noble of the Empire die or become incapacitated within their sight, the Yeoman gains the benefits of a War Cry and +6/2 life for the next five minutes as they seek to protect their fallen social superior. They do not gain these benefits for themselves.
+  - rank: 8
+    effects: |-
+      Strength of the Nagrech – gains an extra level of skill for power calculation and casting purposes if a 1st class power user or neuronicist, so that priests cast as if 9th level in effect and gain one extra level of spirits and wizards calculate their mana and casting level as if one level higher. Neuronicists calculate their innates as if one level higher and count as 9th level when using level based neuronic effects. Non 1st class power users now gain either a burst or strength, war cry or discipline once per 3 hours
+  - rank: 9
+    effects: |-
+      Primal Stamina – Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), again to a minimum of 4/1.
+  - rank: 10
+    effects: |-
+      Knowledge of the Blood, gains recognize Noble of the Blood 3’ range, Y/N only. This ability cannot be deceived, nor does immunity to physical informational effects apply. A specific immunity to this Mystical informational effect may be acquired for 100pts on table 11 by a Noble of the Blood or Noble Antiquitus.
+  - rank: 11
+    effects: |-
+      Primal Stamina – Gains an Extra level of Life as per their 1st Class (for warrior subclasses this is 6/2 life), to a minimum of 4/1.
+  - rank: 12
+    effects: |-
+      Vitae of the Nagrech – should the Yeoman rebirth then an additional 10% of points are retained. Those points must be spent on this Status, and all Ranks (including this one) must be bought regardless of table – any excess points (if any) out of that 10% may be spent as the Yeoman desires.

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Dishonoured One
+description: |-
+  Again this may be purchased from first level if desired, via CC contract, or if an Honoured One ever refused to commit Seppuku when required. Dishonoured Ones maybe local heroes fighting corrupt and unfair lords, heroic figures seeking a just and fair society without the Caste system, or disgraced Samurai who have failed their lord, or even bandits or other villains. It is intentionally broad and people should use the abilities within to fit their character.
+ranks:
+  - rank: 1
+    effects: |-
+      Is now considered Ostracised while within the Lands of Amles. Gains well equipped with a suit of armour as per the phys rep worn.
+  - rank: 2
+    effects: |-
+      While within the lands of Amles the Dishonoured One is always able to find a way to flee. As such if they are out of real world sight of anyone not using this ability for 15 minutes they are considered to have escaped off dungeon and are safe.
+  - rank: 3
+    effects: |-
+      Gains the Disguise skill as scout.
+  - rank: 4
+    effects: |-
+      May reveal themselves to peasants within Amles 1/4 ranks. This will act as either a physical befriend or a physical cause fear (chosen by the user) vs. a single group.
+  - rank: 5
+    effects: |-
+      Ear to the Ground 1/day - Acts as a physical Comm 2 about events in Amles, or a single Major Prayer about events elsewhere. This is used before the adventure and the information will generally be useful.
+  - rank: 6
+    effects: |-
+      The rank two ability may now be used anywhere on Primus, or any reasonable other plane (e.g. yes on a world with normal people, but probably not on a demonic hell).
+  - rank: 7
+    effects: |-
+      If the Dishonoured One has fled using the rank two ability then they gain immunity to all informational effects used to find them/where they have fled to.
+  - rank: 8
+    effects: |-
+      The Disguise skill is upgraded to Change Appearance (as scout skill).
+  - rank: 9
+    effects: |-
+      "I will return" - If executed for their crimes within Amles they gains an additional 10% of their points on being reborn, but they must re-buy this Status.
+  - rank: 10
+    effects: |-
+      Gains immunity to informational effects if the user is not within line of sight. May buy the tables informational immunities at 3/4 cost.
+  - rank: 11
+    effects: |-
+      Rank 9 ‘I will return’ now applies as long as the Dishonoured One dies with res chance remaining. It must be used at the end of the dungeon the person died on.
+  - rank: 12
+    effects: |-
+      Glorious Death 1/day - When engaging someone from Amles that holds Samurai or greater status in combat the Dishonoured One gains the benefits of a final stand. If they die while using this ability then their death is permanent, but they always gain the benefits of I will return (even if they had no res chance remaining).

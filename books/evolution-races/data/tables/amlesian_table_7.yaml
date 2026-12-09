@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Amlesian Table 7
 prerequisite: 650pts
 entries:
@@ -10,7 +11,7 @@ entries:
     description: |-
       Duty and Honour – If defending a fallen (unconscious, incapacitated or dead) individual of a higher social caste gains +6/2 life and a War Cry, lasts 5 minutes or until the individual recovers. May be used once per day per person.
   - available: ALL
-    cost: 100*
+    cost: 100* Max 2
     description: |-
       Take Killing Blow – Allows the user to take the effects of a weapon blows that would kill a member of their own clan. Damage is suffered as per the person being saved. Must be used at the time of death. Cannot stop the Rite of Seppuku.
   - available: ALL

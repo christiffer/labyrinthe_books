@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Golem
+options:
+  - class: Mana User
+    costs: [75, 210, 340, 380, 690, 810]

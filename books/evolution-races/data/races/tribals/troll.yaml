@@ -1,16 +1,5 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Troll
-racial_abilities:
-  - level: 1
-    description: |-
-      Regeneration (1 TBLP and 1 to most injured location every 5 minutes, limbs regenerate after 12 hours, cannot regenerate fire or spiritual damage)
-  - level: 3
-    description: +1 PAC, Skinning Skill
-  - level: 5
-    description: +2 PAC (from +1)
-  - level: 6
-    description: 1st Grade of Strength
-  - level: 8
-    description: +3 PAC (from +2)
 description: |-
   An old and powerful race that has lost much of what it once was. Descended from once great creatures that used to build bridges across the worlds, a cataclysmic event caused them to regress to little more than animals. No one can truly be certain what this event was but its effects are still felt by most of the race today.
 
@@ -18,18 +7,31 @@ description: |-
 
   Trolls are often tall and make-up must be worn to produce a blotchy green/brown skin. A Half-Troll will not wear any physical armour, except skins. Any skins when worn by a Half-Troll last only one adventure, as Half-Trolls are too stupid to appreciate such things and are likely to chew on them when hungry, or try to hit people with them, generally damaging them more quickly than normal.
 
-  A Half-Troll constantly and slowly regenerates. It gets one total body life point and one to the most injured location back every five minutes of 'time in'. It cannot regenerate fire or spiritual damage however and neither can it regenerate once it is dead. Limbs will also regenerate if severed, after 12 hours. Additionally Trolls gain Skinning skill at 3rd level, a point of innate PAC at 3rd level, a second at 5th and third at 8th. Finally at 6th level they gain the first grade of strength.
+  A Half-Troll constantly and slowly regenerates. It gets one total body life point and one to the most injured location back every five minutes of ’time in’. It cannot regenerate fire or spiritual damage however and neither can it regenerate once it is dead. Limbs will also regenerate if severed, after 12 hours. Additionally Trolls gain Skinning skill at 3rd level, a point of innate PAC at 3rd level, a second at 5th and third at 8th. Finally at 6th level they gain the first grade of strength.
 
   Troll Shaman and Druids cast at half their character level, and Witch Doctors are only able to cast up to 4th level spells.
+levels:
+  - level: 1
+    description: Regeneration
+  - level: 3
+    description: |-
+      +1 PAC\
+      Skinning Skill
+  - level: 5
+    description: +2 PAC (from +1)
+  - level: 6
+    description: 1st Grade of Strength
+  - level: 8
+    description: +3 PAC (from +3)
+notes: |-
+  ### Post 8th Level Development
 
-  Post 8th Level Development:
+  Trolls are limited as to what they can multi-class to. They may only multi-class Berserker, Tribal Warlord, Fury Within, Juggernaut, Power House, Battlemaster, and Spirit Warrior (with Shaman’s permission) from published classes.
 
-  Trolls are limited as to what they can multi-class to. They may only multi-class Berserker, Tribal Warlord, Fury Within, Juggernaut, Power House, Battlemaster, and Spirit Warrior (with Shaman's permission) from published classes.
-
-  Trolls are restricted on what they can buy post 8th:
-  They may not acquire more than +3 DAC, or beyond the 2nd weapon mastery in any weapon.
-  They may not acquire any form of make skill, beyond the Skinning skill.
-  They may not purchase Strike Death Blow, Counter/Contra Mastery, Flick of the Wrist or Daring Deed. Nor may they acquire the ability to teach anything.
-  They may not gain Weapon Master or Accuracy related abilities, nor may they purchase Unique Fighting Style or Force Majeure.
-  They may not acquire neuronics.
-  Finally if Immunity to Fire is owned then it only grants 1/2 effect to natural fire, and in no way protects against damage from supernatural fire, though does protect against other effects (Such as having the eyes burnt out component of an incineration). They may never gain better resistance than this.
+  Trolls are restricted on what they can buy post 8th:\
+  They may not acquire more than +3 DAC, or beyond the 2nd weapon mastery in any weapon.\
+  They may not acquire any form of make skill, beyond the Skinning skill.\
+  They may not purchase Strike Death Blow, Counter/Contra Mastery, Flick of the Wrist or Daring Deed. Nor may they acquire the ability to teach anything.\
+  They may not gain Weapon Master or Accuracy related abilities, nor may they purchase Unique Fighting Style or Force Majeure.\
+  They may not acquire neuronics.\
+  Finally if Immunity to Fire is owned then it only grants ½ effect to natural fire, and in no way protects against damage from supernatural fire, though does protect against other effects (Such as having the eyes burnt out component of an incineration). They may never gain better resistance than this.

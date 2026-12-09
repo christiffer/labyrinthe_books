@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Status costs",
+  "description": "A cost table shared by several statuses (the Pashas, the Amles statuses), printed after them. Rendered by status-costs() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "costs"
+  ],
+  "properties": {
+    "costs": {
+      "description": "The cost table, printed last: the cost of each rank by class (or by type).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "class",
+          "costs"
+        ],
+        "properties": {
+          "class": {
+            "description": "The row label as printed.",
+            "type": "string"
+          },
+          "costs": {
+            "description": "The cost of ranks 1, 2, … in order.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": [
+                "integer",
+                "string"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "description": "Markdown printed under the table (footnotes).",
+      "type": "string"
+    }
+  }
+}

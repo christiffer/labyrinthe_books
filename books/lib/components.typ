@@ -14,7 +14,9 @@
     ..data
       .map(row => (
         align(center)[#block(breakable: false, [
-          #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
+          #if "index" in row [
+            #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
+          ]
           #row.available])],
         block(breakable: false, prose(row.description)),
         align(center)[#block(breakable: false)[#row.cost]],
@@ -23,26 +25,62 @@
   )
 }
 
-// `levels` is a list of `(level: 1, life: "30/10", description: "…")`; life and
-// description are optional.
-#let level-table(levels) = {
-  let has_life = levels.any(row => "life" in row)
+// The optional columns a level row can have, in table order, with headers.
+#let level-columns = (
+  ("life", "Life"),
+  ("tblp", "TBLP"),
+  ("loc", "LOC"),
+  ("winter", "Winter"),
+  ("autumn", "Autumn"),
+  ("spring", "Spring"),
+  ("summer", "Summer"),
+)
 
-  let col_widths = if has_life { (10%, 10%, 80%) } else { (10%, 90%) }
+// `levels` is a list of `(level: 1, life: "30/10", description: "…")`. Every
+// key but `level` is optional; a table gets a column for each key that some
+// row has (see level-columns), and a Description column unless the rows only
+// use the other columns. `life` is a row labelled "Life" printed above the
+// levels, as a dictionary of column values (e.g. a Seasonal Elf's life per
+// season).
+#let level-table(levels, life: none) = {
+  let rows = if life == none { levels } else {
+    ((level: "Life", ..life), ..levels)
+  }
+  let extras = level-columns.filter(((key, _)) => rows.any(row => key in row))
+  let has_description = (
+    extras.len() == 0
+      or levels.any(row => "description" in row)
+      or extras.all(((key, _)) => key in ("life", "tblp", "loc"))
+  )
 
-  let header_content = if has_life {
+  let col_widths = if extras.len() == 0 { (10%, 90%) } else if (
+    extras.len() == 1 and extras.first().first() == "life" and has_description
+  ) { (10%, 10%, 80%) } else {
     (
-      align(center + horizon)[*Level*],
-      align(center + horizon)[*Life*],
-      align(center + horizon)[*Description*],
+      10%,
+      ..extras.map(_ => if has_description { auto } else { 1fr }),
+      ..if has_description { (1fr,) },
     )
-  } else {
-    (align(center + horizon)[*Level*], align(center + horizon)[*Description*])
   }
 
-  let body_content = levels
+  let header_content = (
+    align(center + horizon)[*Level*],
+    ..extras.map(((_, name)) => align(center + horizon)[*#name*]),
+    ..if has_description { (align(center + horizon)[*Description*],) },
+  )
+
+  let body_content = rows
     .map(row => {
       let level = align(center + horizon, strong(str(row.level)))
+      let cells = extras.map(((key, _)) => align(
+        center + horizon,
+        if key in row {
+          // Life, TBLP and LOC are plain values; season cells are Markdown.
+          if key in ("life", "tblp", "loc") [#row.at(key)] else {
+            prose(row.at(key))
+          }
+        } else { text()[] },
+      ))
       let description = block(
         breakable: false,
         if "description" in row {
@@ -51,17 +89,7 @@
           text()[]
         },
       )
-
-      if has_life {
-        let life = align(center + horizon, if "life" in row {
-          text()[#row.life]
-        } else {
-          text()[]
-        })
-        return (level, life, description)
-      } else {
-        return (level, description)
-      }
+      (level, ..cells, ..if has_description { (description,) })
     })
     .flatten()
 
@@ -183,4 +211,118 @@
         .flatten(),
     )
   ]
+}
+
+// A race or multi-race: title, alignment and life, description, level table,
+// notes and post-6th text. Every field but the title is optional.
+#let race-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  // A life given per column (e.g. per season) is a row of the level table instead.
+  let life = data.at("life", default: none)
+  let life-row = if type(life) == dictionary { life }
+  if "alignment" in data [*Alignment:* #data.alignment \ ]
+  if type(life) == str [*Life:* #life \ ]
+  prose(data.at("description", default: none))
+  if "levels" in data { level-table(data.levels, life: life-row) }
+  prose(data.at("notes", default: none))
+  if "post_6th" in data {
+    text(style: "italic")[*Post 6th*]
+    prose(data.post_6th)
+  }
+  if "class_options" in data {
+    // Columns are the first row's keys; headers are the keys in Title Case.
+    let keys = data.class_options.first().keys()
+    let title-case(key) = key
+      .split("_")
+      .map(w => upper(w.first()) + w.slice(1))
+      .join(" ")
+    table(
+      columns: keys.len(),
+      align: (x, _) => if x == 0 { left } else { center },
+      table.header(repeat: true, ..keys.map(k => strong(title-case(k)))),
+      ..data
+        .class_options
+        .map(row => keys.map(k => row.at(k, default: "")))
+        .flatten()
+    )
+  }
+}
+
+// A race's post-8th ability table (`{title, prerequisite?, entries}`).
+#let race-table(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  if "prerequisite" in data [*Prerequisite:* #data.prerequisite]
+  ability-table(data.entries, data.title)
+}
+
+// A status's rank table: "Rank n" beside its effects.
+#let rank-table(ranks, title: "Effects") = table(
+  columns: (12%, 88%),
+  table.header(
+    repeat: true,
+    align(center + horizon)[*Rank*], align(center + horizon)[*#title*],
+  ),
+  ..ranks
+    .map(row => (
+      align(center + horizon, strong[Rank #row.rank]),
+      block(breakable: false, prose(row.effects)),
+    ))
+    .flatten(),
+)
+
+// A status cost table (`{costs: [{class, costs}], notes?}`): the cost of each
+// rank, a row per class (or kind), with notes (footnotes) under it.
+#let status-costs(data) = {
+  let n = calc.max(..data.costs.map(row => row.costs.len()))
+  block(breakable: false, table(
+    columns: (auto,) + (1fr,) * n,
+    align: center + horizon,
+    fill: (_, y) => if y == 0 { gray },
+    table.header(
+      repeat: true,
+      [],
+      ..range(1, n + 1).map(i => strong(str(i))),
+    ),
+    ..data
+      .costs
+      .map(row => (
+        row.class,
+        ..range(n).map(i => [#row.costs.at(i, default: "-")]),
+      ))
+      .flatten(),
+  ))
+  prose(data.at("notes", default: none))
+}
+
+// A status (`{title, description?, ranks | rank_tables, notes?, costs?}`), in
+// the order the source prints it: description, rank tables, notes, costs.
+#let status-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  prose(data.at("description", default: none))
+  if "ranks" in data { rank-table(data.ranks) }
+  for t in data.at("rank_tables", default: ()) {
+    prose(t.at("description", default: none))
+    rank-table(t.ranks, title: t.title)
+  }
+  prose(data.at("notes", default: none))
+  if "costs" in data { status-costs((costs: data.costs)) }
+}
+
+// A letter-substitution cipher: A–Z, each beside its glyph in `font`, in two
+// halves side by side (A–M, N–Z), as printed for the Calabrim 'Scratching
+// Tongue'. `font` must be one the build ships (books/lib/fonts/).
+#let cipher-table(font) = {
+  let letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
+  let cell(l) = (
+    text(size: 20pt, weight: "bold")[#l],
+    text(font: font, size: 20pt, fallback: false)[#l],
+  )
+  block(breakable: false, table(
+    columns: (1fr,) * 4,
+    align: center + horizon,
+    inset: 8pt,
+    ..range(13)
+      .map(i => (..cell(letters.at(i)), ..cell(letters.at(i + 13))))
+      .flatten(),
+  ))
 }

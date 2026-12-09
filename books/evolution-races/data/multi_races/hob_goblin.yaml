@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Hob-Goblin
 description: |-
   The biggest, most powerful Goblins naturally lord it over the smaller members of their race - Goblins have never been known for their compassion, and bullying comes naturally to them.
@@ -6,13 +7,15 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Base life gained from this race is equal to that of a Half-Orc of equal level to multi-race level. (e.g. 6th level Half-Orc life at 6th). If the life from the Goblin's base class now exceeds 48 as a result of this then it does increase their base life for life capping calculations.
+      Base life gained from this race is equal to that of a Half-Orc of equal level to multi-race level.\
+      (e.g. 6th level Half-Orc life at 6th). If the life from the Goblin’s base class now exceeds 48 as a result of this then it does increase their base life for life capping calculations.
   - level: 2
     description: |-
-      May now wear any armour permitted for a Human of same class (No change for Shaman/Witch Doctor).
+      May now wear any armour permitted for a Human of same class\
+      (No change for Shaman/Witch Doctor).
   - level: 3
     description: |-
-      +1 PAC, gains 'B' skill and loses Goblin weapon restrictions, and E-skill if acquired may be used with any weapon the Hob-Goblin may use.
+      +1 PAC, gains ‘B’ skill and loses Goblin weapon restrictions, and E-skill if acquired may be used with any weapon the Hob-Goblin may use.
   - level: 4
     description: |-
       Loses Goblin racial Backstab skill - now inflicts +6 pts of base damage on blows where Backstab would normally be usable (may still acquire Backstab in other ways).
@@ -25,4 +28,4 @@ levels:
     description: |-
       Taunt x1/day - after spending 30 seconds verbally taunting and not fighting a target who understands their language, while continuing to do so the Hob-Goblin takes only 1pt of damage per grade inflicted by blows from the target, regardless of all other reductions including AC (cf. Rockskin), for a maximum of 5 minutes, or until taunting is stopped, whichever is shorter (50, 3).
 post_6th: |-
-  Post-6th: May buy Immunity to Poison and Immunity to Disease at half cost. May buy ½ Orc racial abilities as a ½ Orc can (except Human Heritage), and may buy Strength ignoring Goblin restrictions.
+  **Post-6th:** May buy **Immunity to Poison** and **Immunity to Disease** at half cost. May buy ½ Orc racial abilities as a ½ Orc can (except Human Heritage), and may buy Strength ignoring Goblin restrictions.

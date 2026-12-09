@@ -7,8 +7,8 @@ description: |-
 ranks:
   - rank: 1
     effects: |-
-      The character gains well equipped with a suit of armour as per the phys rep worn. If a character ever gains 3 Notoriety (CC effect) within Amles in the same year they are immediately considered dishonoured. They may either chose to commit Seppuku or they must immediately begin buying the Status "Dishonoured One" with points spent on this status.\
-      Should an Honoured one ever be in a situation when they would be required to commit Seppuku they may choose not to, lose the benefits of this Status and immediately have to purchase the Dishonoured One Status.
+      The character gains well equipped with a suit of armour as per the phys rep worn. If a character ever gains 3 Notoriety (CC effect) within Amles in the same year they are immediately considered dishonoured. They may either choose to commit Seppuku or they must immediately begin buying the Status "Dishonoured One" with points spent on this status.\
+      Should an Honoured One ever be in a situation when they would be required to commit Seppuku they may choose not to, lose the benefits of this Status and immediately have to purchase the Dishonoured One Status.
   - rank: 2
     effects: |-
       Gifts of the Estates - Is well equipped with one 6pt healing potion per rank of Status obtained
@@ -38,7 +38,7 @@ ranks:
       Armour and weapons from this Status are now considered Master Status.
   - rank: 11
     effects: |-
-      The Honoured one may now judge anyone below the Samurai Caste.
+      The Honoured One may now judge anyone below the Samurai Caste.
   - rank: 12
     effects: |-
       Should the Honoured One commit Seppuku then they gain an additional 10% of their points when they rebirth. They must however buy as many ranks in this status as possible to gain this benefit (up to and including this rank, even if they could not normally do so due to table).

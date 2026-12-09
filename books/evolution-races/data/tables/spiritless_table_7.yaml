@@ -21,7 +21,7 @@ entries:
   - available: Elf
     cost: 80
     description: |-
-      Neutrality to Elementals of own colour/element (not seasonal elves, draves, faery)
+      Neutrality to Elementals of own colour/element (not seasonal elves, draves, faeries)
   - available: Elf/Drave/Faerie
     cost: 60
     description: |-
@@ -39,7 +39,7 @@ entries:
   - available: Elf
     cost: 75
     description: |-
-      Armour of "XXX" (e.g. Air for an Air Elf)- Affirms may now grants either 2 MAC or 2 PAC when used
+      Armour of "XXX" (e.g. Air for an Air Elf)- Affirms may now grant either 2 MAC or 2 PAC when used
   - available: Elf
     cost: 75
     description: Layered Affirms - May now have two Affirms active at the same time.

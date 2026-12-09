@@ -34,14 +34,17 @@ The cover shows `git describe` as the edition and the current month as the date.
 
 ## Releasing
 
-Push a version tag. CI builds every book and publishes a GitHub release with the PDFs attached. The cover shows the tag (minus the leading `v`) and the month of the tagged commit.
+Versions are calendar-based: `YY.MM.N`, where `N` counts the releases in that month (`26.12.1`, `26.12.2`, `27.01.1`, …). The cover shows the version and the month, e.g. "Edition: 26.12.1 / Dec 2026".
+
+To release whatever is on `main`, run the **Release** workflow (GitHub → Actions → Release → Run workflow), or:
 
 ```sh
-git tag v1.2.0
-git push origin v1.2.0
+gh workflow run release.yml
 ```
 
-A tag containing `-` (e.g. `v1.2.0-rc1`) is published as a pre-release. Every pull request also builds the books: the PDFs are a downloadable artifact of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch.
+It picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs attached (`<book>-<version>.pdf`). `scripts/next-version.sh` prints the version the next release would get.
+
+You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`). It must be `vYY.MM.N`. A suffix such as `-rc1` publishes it as a pre-release. Every pull request also builds the books: the PDFs are a downloadable artifact of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch.
 
 ## Contributing
 

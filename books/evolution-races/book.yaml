@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: Evolution (Races)
+cover: ../lib/assets/labyrinthe.jpeg # TODO: Add proper races cover image
+chapters:
+  - intro
+  - standard_races
+  - tribals
+  - children_of_magic
+  - ishmaic
+  - baronial
+  - amles
+  - social_status
+  - post_8th
+  - multi_races
+  - index
+  - acknowledgement

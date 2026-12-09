@@ -8,6 +8,10 @@ name: Release
 # `gh workflow run release.yml`). It picks the next version for the current
 # month, tags the commit, builds every book and publishes the release.
 #
+# Each release has every book's PDF (<book>-<version>.pdf) and the web site
+# (site-<version>.zip). Unzip it and serve the folder from any web server, e.g.
+# `python3 -m http.server -d site` (search doesn't work from plain files).
+#
 # Pushing a tag by hand also works (git tag v26.12.3 && git push origin v26.12.3).
 # The tag must be vYY.MM.N. A suffix such as -rc1 makes it a pre-release.
 on:
@@ -60,7 +64,7 @@ jobs:
         with:
           enable-cache: true
 
-      - name: Build all books
+      - name: Build all books and the web site
         env:
           VERSION: ${{ steps.version.outputs.version }}
           DATE: ${{ steps.version.outputs.date }}
@@ -69,6 +73,8 @@ jobs:
           for f in build/*.pdf; do
             mv "$f" "build/$(basename "$f" .pdf)-$VERSION.pdf"
           done
+          STRICT=1 devbox run site
+          (cd build && zip -qr "site-$VERSION.zip" site)
           ls -l build/
 
       - name: Publish release
@@ -77,9 +83,9 @@ jobs:
           TAG: ${{ steps.version.outputs.tag }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" build/*.pdf --clobber
+            gh release upload "$TAG" build/*.pdf build/site-*.zip --clobber
           else
             flags=(--title "$TAG" --generate-notes --verify-tag)
             [[ "$TAG" == *-* ]] && flags+=(--prerelease)
-            gh release create "$TAG" build/*.pdf "${flags[@]}"
+            gh release create "$TAG" build/*.pdf build/site-*.zip "${flags[@]}"
           fi

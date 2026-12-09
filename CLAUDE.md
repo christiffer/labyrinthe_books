@@ -8,35 +8,41 @@ This repository contains Typst source files for the Labyrinthe live role-playing
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
 ```sh
 devbox run build                       # all books -> build/<book>.pdf
 devbox run build evolution-classes     # one book (the folder name under books/)
 devbox run watch evolution-classes     # rebuild on change
-devbox run check                       # pre-commit on all files + build everything, STRICT=1 (warnings fail)
+devbox run site                        # the web site -> build/site/ (HTML pages, PDFs, search index)
+devbox run site --serve                # build the site and serve it at http://localhost:1414
+devbox run site --watch                # rebuild the pages on change, live reload at :3000 (no search or PDFs)
+devbox run check                       # pre-commit on all files + build everything and the site, STRICT=1 (warnings fail)
 devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
 devbox run generate                    # regenerate books/*/data/_files.yaml after adding/removing/renaming data files
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`.
+`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` (edition, date, font path, book list).
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up.
 
-CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`). Versions are CalVer `vYY.MM.N` (N = release within the month). Run the workflow on main (`gh workflow run release.yml`) to tag the next version automatically (`scripts/next-version.sh`), or push a `vYY.MM.N` tag by hand.
+CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. It also uploads the site as the `site` artifact. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`) and the zipped site (`site-<version>.zip`; not hosted anywhere yet, #20). Versions are CalVer `vYY.MM.N` (N = release within the month). Run the workflow on main (`gh workflow run release.yml`) to tag the next version automatically (`scripts/next-version.sh`), or push a `vYY.MM.N` tag by hand.
 
 ## Architecture
 
 ```
 books/
   lib/                     shared by every book
-    book.typ               book() template + book-index()
+    book.typ               book() template, book-index(), load-book(), book-pdf()
     components.typ         rendering components for data files
     index.typ              pins the in-dexter version; re-exports index, make-index
     markdown.typ           pins the cmarker version; prose() renders Markdown fields
-    schemas/*.schema.json  JSON Schema per data type (class, ability/cost/level table)
+    schemas/*.schema.json  JSON Schema per data type (class, ability/cost/level table) and book.yaml
+    site.css               the web site's stylesheet
     assets/labyrinthe.jpeg
+  site.typ                 the web site: every book as HTML (Typst bundle export)
   <book>/
-    main.typ               metadata (#show: book.with(...)) + ordered chapter includes
+    book.yaml              title, cover, chapter order (read by the PDF and the site)
+    main.typ               `#book-pdf("<book>")`: renders book.yaml as the PDF
     chapters/*.typ         prose chapters; they load data from ../data/
     data/<kind>/*.yaml     data rendered by components (one file per entry)
     data/<kind>/_order.yaml  optional: explicit order for that folder (must list every file)
@@ -47,7 +53,7 @@ books/
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
 - Inside a book, use relative paths: `yaml("../data/costs/any.yaml")`, `image("assets/cover.jpeg")`.
-- Pass the cover to `book()` as content (`image(...)`), not as a path string, so its path resolves relative to the book.
+- In `book.yaml`, `cover` is relative to the book's folder, and `chapters` names files in `chapters/` (without `.typ`), plus `index` for the index chapter.
 
 ### Auto-included data folders
 Typst can't list directories, so `scripts/generate.sh` writes `books/<book>/data/_files.yaml`. It maps every data folder (`"costs"`, `"races/elves"`, …) to its files as root-relative paths, in natural-sort order (`table_2` before `table_10`) or in the order of the folder's `_order.yaml`. Chapters read it with `yaml("../data/_files.yaml")` and the helpers in `books/lib/data.typ`:
@@ -64,12 +70,16 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 
 ### Shared lib
 - `book(title:, cover:, version:, date:)`: a show-rule template. It sets up the page, text, cover page, heading styles and table of contents. `version` and `date` default to `sys.inputs`.
-- `book-index()`: the Index chapter. Each book places it where it wants.
+- `book-index()`: the Index chapter. A book places it with `index` in its `book.yaml` chapters.
+- `load-book(name)` reads `books/<name>/book.yaml` and includes its chapters; `book-pdf(name)` renders it with `book()`, a page break between chapters.
 - `components.typ`:
   - `ability-table(data, n)`: an ability table (`[{index, available, cost, description}]`). It adds index entries.
   - `class-entry(data)`: a full class: title, description, levels or `versions`, `notes`, `post_6th`.
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
+
+### Web site (#20)
+`books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books. It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks and turn `grid` into a CSS grid; anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.
 
 ### Dependencies
 `@preview/in-dexter:0.7.2` for the index. Import it only through `books/lib/index.typ`.

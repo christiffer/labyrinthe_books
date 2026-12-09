@@ -8,7 +8,8 @@
     "yq-go@latest",
     "typstyle@latest",
     "yamlfmt@latest",
-    "check-jsonschema@latest"
+    "check-jsonschema@latest",
+    "pagefind@1.6.0"
   ],
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"
@@ -23,10 +24,12 @@
       "watch": "scripts/build.sh --watch $@",
       "check": [
         "pre-commit run --all-files --show-diff-on-failure",
-        "STRICT=1 scripts/build.sh"
+        "STRICT=1 scripts/build.sh",
+        "STRICT=1 scripts/site.sh"
       ],
       "compare": "scripts/compare.sh $@",
-      "generate": "scripts/generate.sh $@"
+      "generate": "scripts/generate.sh $@",
+      "site": "scripts/site.sh $@"
     }
   }
 }

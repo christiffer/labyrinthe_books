@@ -1,0 +1,255 @@
+// The web site: every book as HTML pages, built from the same book.yaml,
+// chapters, data and components as the PDFs. Typst's bundle export writes the
+// pages and assets (scripts/site.sh runs it; `devbox run site`).
+//
+//   index.html                  the books
+//   <book>/index.html           a book's cover, edition and chapters
+//   <book>/<chapter>.html       one chapter
+//   style.css, <book>/cover.*   assets
+//
+// Inputs (--input): `books` (comma-separated folder names under books/, as
+// Typst can't list directories), `version` and `date` (the edition), and
+// `pdfs` ("1" when scripts/site.sh puts each book's PDF in the site, at
+// <book>/<book>-<version>.pdf). The book's "index" chapter is left out: the
+// site has full-text search (Pagefind) instead.
+#import "/books/lib/book.typ": load-book
+
+#let site-title = "Labyrinthe Rulebooks"
+
+// Labels for the pages, so links between them resolve to relative paths.
+#let home-label = label("page:home")
+#let book-label(b) = label("page:" + b.name)
+#let chapter-label(b, c) = label("page:" + b.name + ":" + c.name)
+
+// A chapter's title: its first level-1 heading.
+#let chapter-title(body) = {
+  let found = none
+  let todo = (body,)
+  while found == none and todo.len() > 0 {
+    let it = todo.remove(0)
+    if (
+      it.func() == heading
+        and it.at("level", default: auto) == auto
+        and it.depth == 1
+    ) {
+      found = it.body
+    } else if it.has("children") {
+      todo = it.children + todo
+    } else if it.has("child") {
+      todo.insert(0, it.child)
+    }
+  }
+  assert(found != none, message: "a chapter has no level-1 heading")
+  found
+}
+
+// The chapters the site shows (all but the index), with their titles. A book
+// in `books` has them as `pages`.
+#let site-chapters(b) = {
+  b
+    .chapters
+    .filter(c => c.name != "index")
+    .map(c => (..c, title: chapter-title(c.body)))
+}
+
+#let books = (
+  sys
+    .inputs
+    .at("books", default: "")
+    .split(",")
+    .filter(b => b != "")
+    .map(load-book)
+    .map(b => (..b, pages: site-chapters(b)))
+)
+#let version = sys.inputs.at("version", default: "0.0.1")
+#let date = sys.inputs.at("date", default: "Jan 0000")
+#let pdfs = sys.inputs.at("pdfs", default: "0") == "1"
+#assert(
+  books.len() > 0,
+  message: "no books: pass --input books=<book>,<book>,…",
+)
+
+#let pdf-path(b) = b.name + "-" + version + ".pdf"
+
+// HTML export drops layout it can't express (with a warning) and its content
+// with it. On the site, alignment and columns are left to the stylesheet, page
+// breaks go, and a grid becomes a CSS grid with columns in the same proportions
+// (a 20% column is 20fr, so the gaps fit).
+#let site-rules(body) = {
+  show align: it => it.body
+  show columns: it => it.body
+  show pagebreak: none
+  show grid: it => {
+    let track(c) = if type(c) == fraction { repr(c) } else if (
+      type(c) == relative and c.length == 0pt
+    ) { "minmax(0, " + str(c.ratio / 1%) + "fr)" } else if type(c) == ratio {
+      "minmax(0, " + str(c / 1%) + "fr)"
+    } else { "auto" }
+    let cols = if type(it.columns) == int { ("1fr",) * it.columns } else {
+      it.columns.map(track)
+    }
+    html.elem(
+      "div",
+      attrs: (class: "grid", style: "grid-template-columns: " + cols.join(" ")),
+      it.children.map(cell => html.elem("div", cell.body)).join(),
+    )
+  }
+  body
+}
+
+// An HTML element; attributes that are `none` are left out.
+#let attrs-of(args) = {
+  let d = (:)
+  for (k, v) in args.named() { if v != none { d.insert(k, v) } }
+  d
+}
+#let el(tag, ..args, body) = html.elem(tag, attrs: attrs-of(args), body)
+#let void(tag, ..args) = html.elem(tag, attrs: attrs-of(args))
+
+// The sidebar: every book, the current one's chapters, search and the edition.
+#let sidebar(current-book, current-chapter, root) = el(
+  "nav",
+  class: "sidebar",
+  aria-label: "Books",
+)[
+  #el("p", class: "site-title", link(home-label, site-title))
+  #el("div", id: "search")[]
+  #el(
+    "ul",
+    class: "books",
+    books
+      .map(b => el(
+        "li",
+        class: if b.name == current-book { "book current" } else { "book" },
+        {
+          el(
+            "span",
+            class: if b.name == current-book and current-chapter == none {
+              "here"
+            } else { none },
+            link(book-label(b), b.title),
+          )
+          if b.name == current-book {
+            el(
+              "ul",
+              class: "chapters",
+              b
+                .pages
+                .map(c => el(
+                  "li",
+                  class: if c.name == current-chapter { "here" } else { none },
+                  link(chapter-label(b, c), c.title),
+                ))
+                .join(),
+            )
+          }
+        },
+      ))
+      .join(),
+  )
+  #el(
+    "p",
+    class: "edition",
+  )[Edition #version \ #date \ © The Labyrinthe Club Ltd.]
+]
+
+// A page: <head> with the stylesheet and search, the sidebar, and `body` as
+// the main pane. `root` is the relative path back to the site root.
+#let site-page(
+  path,
+  title: none,
+  root: "",
+  book: none,
+  chapter: none,
+  body,
+) = document(path)[
+  #el("html", lang: "en-GB")[
+    #el("head")[
+      #void("meta", charset: "utf-8")
+      #void(
+        "meta",
+        name: "viewport",
+        content: "width=device-width, initial-scale=1",
+      )
+      #el("title", if title == none { site-title } else [#title · #site-title])
+      #void("link", rel: "stylesheet", href: root + "style.css")
+      #void("link", rel: "stylesheet", href: root + "pagefind/pagefind-ui.css")
+      #el("script", src: root + "pagefind/pagefind-ui.js")[]
+      #el(
+        "script",
+        "window.addEventListener('DOMContentLoaded', () => { if (window.PagefindUI) new PagefindUI({ element: '#search', showSubResults: true, showImages: false }); });",
+      )
+    ]
+    #el("body")[
+      #void("input", type: "checkbox", id: "menu", class: "menu-toggle")
+      #el("header", class: "topbar")[
+        #html.elem("label", attrs: ("for": "menu", class: "menu-button"))[Menu]
+        #el("span", class: "topbar-title", link(home-label, site-title))
+      ]
+      #sidebar(book, chapter, root)
+      #el("main", data-pagefind-body: "")[#site-rules(body)]
+    ]
+  ]
+]
+
+// The landing page.
+#site-page("index.html", root: "")[
+  = #site-title
+  The Labyrinthe rulebooks, edition #version (#date).
+  #list(..books.map(b => link(book-label(b), b.title)))
+] #home-label
+
+#for b in books {
+  let ext = b.cover.split(".").last()
+  asset(b.name + "/cover." + ext, read(b.cover, encoding: none))
+  let cs = b.pages
+
+  // The book's front page.
+  [#site-page(
+      b.name + "/index.html",
+      title: b.title,
+      root: "../",
+      book: b.name,
+    )[
+      = #b.title
+      #el("p", class: "edition")[Edition #version · #date]
+      #if pdfs { el("a", href: pdf-path(b), class: "pdf")[Download the PDF] }
+      #void(
+        "img",
+        src: "cover." + ext,
+        alt: "Cover of " + b.title,
+        class: "cover",
+      )
+      == Chapters
+      #enum(..cs.map(c => link(chapter-label(b, c), c.title)))
+    ] #book-label(b)]
+
+  for (i, c) in cs.enumerate() {
+    [#site-page(
+        b.name + "/" + c.name + ".html",
+        title: c.title,
+        root: "../",
+        book: b.name,
+        chapter: c.name,
+      )[
+        #c.body
+        #el(
+          "nav",
+          class: "pager",
+          aria-label: "Chapters",
+          data-pagefind-ignore: "",
+        )[
+          #if i > 0 {
+            let p = cs.at(i - 1)
+            el("span", class: "prev", link(chapter-label(b, p))[← #p.title])
+          }
+          #if i + 1 < cs.len() {
+            let n = cs.at(i + 1)
+            el("span", class: "next", link(chapter-label(b, n))[#n.title →])
+          }
+        ]
+      ] #chapter-label(b, c)]
+  }
+}
+
+#asset("style.css", read("/books/lib/site.css"))

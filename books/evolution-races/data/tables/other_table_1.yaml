@@ -5,7 +5,7 @@ entries:
   - available: Alfar
     cost: 0
     description: |-
-      Tribal Heritage. Character now counts as tribal and can benefit from a Shaman/Witch Doctor as per tribal rules. May now buy abilities available to tribal characters but looses access to abilities denied to tribal characters.
+      Tribal Heritage. Character now counts as tribal and can benefit from a Shaman/Witch Doctor as per tribal rules. May now buy abilities available to tribal characters but loses access to abilities denied to tribal characters.
   - available: Alfar
     cost: 20
     description: Tell Time - in own environment only
@@ -37,4 +37,4 @@ entries:
   - available: Imperial Character
     cost: 25
     description: |-
-      Position of Power – The individual has acquired a position of power (through CC contract, previous dungeons, being awarded it or similar) and can produce documents to prove such. If the character loses their position then the ability becomes redundant until the gain a new one. One purchase of this ability covers as many positions of power as owned.
+      Position of Power – The individual has acquired a position of power (through CC contract, previous dungeons, being awarded it or similar) and can produce documents to prove such. If the character loses their position then the ability becomes redundant until they gain a new one. One purchase of this ability covers as many positions of power as owned.

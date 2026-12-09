@@ -14,7 +14,7 @@ Also, Ishmaic characters cannot multiclass to standard Spiritual classes unless,
 
 ### Guilds
 
-Ishmaic characters are restricted on the guilds they may join, but this is very much dependant on their initial race.
+Ishmaic characters are restricted on the guilds they may join, but this is very much dependent on their initial race.
 
 ### Armour
 

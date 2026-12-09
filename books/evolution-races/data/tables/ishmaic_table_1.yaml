@@ -57,7 +57,7 @@ entries:
     cost: 40
     description: |-
       Casyak Proficiency – Grants + 1 Innate PAC to the head, and grants Immunity to Sand Storms and similar effects. Must obviously be wearing a full Casyak.
-  - available: Afthanal with the Pasha Status
+  - available: Athfanal with the Pasha Status
     cost: 100*
     description: |-
       Gains Elemental Resistance (as power master) vs. their own element. May be purchased once per Pasha Status owned.
@@ -68,9 +68,9 @@ entries:
   - available: Ishmaic Human
     cost: 40
     description: |-
-      Pasha – Is considered a Pasha within the Confederacy and should be treated with such respect. If an individual is already an Emir then the cost of this ability is reduce by 20 points. This status must be acquired through CC contracts.
+      Pasha – Is considered a Pasha within the Confederacy and should be treated with such respect. If an individual is already an Emir then the cost of this ability is reduced by 20 points. This status must be acquired through CC contracts.
   - available: Ishmaic Human
-    cost: + 30
+    cost: +30
     description: |-
       BayPasha (from Pasha) - Has acquired the status of BayPasha within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.
   - available: Ishmaic human

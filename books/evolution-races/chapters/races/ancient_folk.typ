@@ -28,7 +28,7 @@ Over time two main Ancient Folk Houses have been established with slightly diffe
 
 The Cloud Way ~ Their great bastion sits in the Brandin Mountains and they have forged close ties with the Empire and the Baronies. The result is that those that choose to start as members of the Cloud Way are not Outlawed. However they are required to follow the traditions of the Way which means their basic pacts are chosen for them as Undead at 2nd level, Wyverns at 4th level, Dwarves at 6th level, and their 8th level pact may be selected freely. Pacts with Dwarves and Wyverns function in the same manner as other pacts, with Dwarves covering all subspecies of Dwarf.
 
-House D'treal ~ Found off the western coast of the Empire, this House has struck bargains with the Empress and the Throne of the Glass. The result is that members of the House gain Pact with Glass (as per the post 8th system) for free, though it takes a pact slot as normal. Members of the House must be Noble Exhumanitas (as detailed later), though it is possible to be a \"Younger Sibling\" to an already existing member of the House.
+House D'treal ~ Found off the western coast of the Empire, this House has struck bargains with the Empress and the Throne of the Glass. The result is that members of the House gain Pact with Glass (as per the post 8th system) for free, though it takes a pact slot as normal. Members of the House must be Noble Exhumanitas (as detailed later), though it is possible to be a "Younger Sibling" to an already existing member of the House.
 
 === Ward Pacts
 

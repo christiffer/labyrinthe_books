@@ -9,7 +9,7 @@ description: |-
 
   ### Noble Ranks
 
-  Only Humans may be Nobles of the Blood, and only Barbarians and Half Orcs may be Noble Antiquitus. Humans and Tribals cannot be Noble Exhumanitus. These are affected by the first purchase and this cannot be bypassed except through the purchase of the ability “Younger Sibling” detailed in Rank 2 of General Effects of Nobility.
+  Only Humans may be Nobles of the Blood, and only Barbarians and Half Orcs may be Noble Antiquitus. Humans and Tribals cannot be Noble Exhumanitas. These are affected by the first purchase and this cannot be bypassed except through the purchase of the ability “Younger Sibling” detailed in Rank 2 of General Effects of Nobility.
 
   A player who does not wear the required costume loses all benefits of ranks acquired, but retains all disadvantages for their character.
 costs:
@@ -38,7 +38,7 @@ rank_tables:
           A Noble of this rank has the right to peace knot their weapons rather than surrender them in the home of another Noble or any imperial agency, unless that location is the Inner City of Halgar. However enforcing this right is another matter. This is particularly true for Noble Antiquitus, since the Convention of Nobility seldom recognizes them as equals.
       - rank: 4
         effects: |-
-          Knowledge of the Ruling Classes – The character gains *Discern Noble Rank* at will. This ability takes 30 seconds to use. During this time the two nobles in question should be discussing their names and families. At the end of the 30 seconds the STATUS rank of the nobles becomes apparent to each other (even if only one of them had the discern ability. This does not tell the user what type of noble they are, simply what rank in this noble status they have achieved. This ability does not indicate which is the social superior, that is determined by their rank (Squire, Baron etc)
+          Knowledge of the Ruling Classes – The character gains *Discern Noble Rank* at will. This ability takes 30 seconds to use. During this time the two nobles in question should be discussing their names and families. At the end of the 30 seconds the STATUS rank of the nobles becomes apparent to each other (even if only one of them had the discern ability). This does not tell the user what type of noble they are, simply what rank in this noble status they have achieved. This ability does not indicate which is the social superior, that is determined by their rank (Squire, Baron etc)
       - rank: 5
         effects: |-
           Righteous Indignation: +1 level of resistance to all Domination effects.
@@ -54,7 +54,7 @@ rank_tables:
     ranks:
       - rank: 1
         effects: |-
-          May chose to carry appropriate documentation to prove they are a Noble of the Blood.
+          May choose to carry appropriate documentation to prove they are a Noble of the Blood.
       - rank: 2
         effects: |-
           Privilege – Is permitted to enter the Convention of Nobility, and is entitled to speak and call forth issues for resolution.
@@ -72,7 +72,7 @@ rank_tables:
           Aptitude to Ritualism – Counts as a power user for the purposes of performing rituals. Only suffers ½ level loss from rituals, this would include restore life or similar.
       - rank: 8
         effects: |-
-          The Noble gains Befriend Peon of up to half the characters own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.
+          The Noble gains Befriend Peon of up to half the character's own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.
       - rank: 9
         effects: |-
           Knowledge of the Blood, gains recognize Noble of the Blood 3’ range, Y/N only. This ability cannot be deceived, nor does immunity to physical informational effects apply. A specific immunity to this mystical informational effect may be acquired for 100pts on table 11.
@@ -107,13 +107,13 @@ rank_tables:
           Gains an innate Intimidation (as bully boy) but it only functions vs. enemies of the Empire, this includes Outlaws.
       - rank: 8
         effects: |-
-          The Noble gains Befriend Peon of up to half the characters own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.
+          The Noble gains Befriend Peon of up to half the character's own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.
       - rank: 10
         effects: |-
-          Inspiration –If during the course of an adventure any of the others present have acquired the ability ‘Noble Families Retainer’ with regards this Noble’s family, then those retainers gain a single use of the War Cry ability. If no such individuals are present then one chosen individual may be inspired (taking 5 minutes) and they gain an innate war cry usable that day.
+          Inspiration – If during the course of an adventure any of the others present have acquired the ability ‘Noble Families Retainer’ with regards this Noble’s family, then those retainers gain a single use of the War Cry ability. If no such individuals are present then one chosen individual may be inspired (taking 5 minutes) and they gain an innate war cry usable that day.
       - rank: 11
         effects: |-
-          Gains a second Daring Deeds innate.
+          Gains a second Daring Deed innate.
       - rank: 12
         effects: |-
           Gains a Second Intimidation innate as rank seven.
@@ -174,7 +174,7 @@ rank_tables:
           Gains a second The Empire Defended.
       - rank: 12
         effects: |-
-          The Noble gains Befriend Peon of up to half the characters own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.
+          The Noble gains Befriend Peon of up to half the character's own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.
 notes: |-
   ### Costs for Noble characters
 

@@ -1,0 +1,1 @@
+Humans are not the only people that inhabit Amles. Players may also start the races below. These are not part of the Caste structure (so do not need to, and cannot, buy a Caste Rank upon beginning play).

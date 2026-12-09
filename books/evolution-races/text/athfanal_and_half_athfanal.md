@@ -1,0 +1,1 @@
+Athfanal are indigenous to Ishma, here long before the people that formed the Confederacy arrived, and it is believed they lived here during the First Age. A brutal race of tribal elves they are, by and large, savage and only care for themselves and their Hetyans.

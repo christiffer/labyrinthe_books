@@ -1,4 +1,5 @@
 #import "/books/lib/components.typ": level-table
+#import "/books/lib/markdown.typ": prose
 
 === Elysians
 
@@ -25,5 +26,4 @@ Elysians are naturally psychic, and may buy neuronics as listed below. They may 
 
 Elysians of any class may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Elysians.
 
-==== Elysian Active & Passive trees
-* TO DO *
+#prose(read("../../text/elysian_neuronics.md"))

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Scholar
 description: |-
-  The Scholar class represents study by the character to increase their general knowledge and store of arcane lore; the abilities granted are a natural consequence of this study. The Scholar multi-class can be followed any non-tribal character. The Scholar class effectively remains within the same class bracket as the character’s original class.
+  The Scholar class represents study by the character to increase their general knowledge and store of arcane lore; the abilities granted are a natural consequence of this study. The Scholar multi-class can be followed by any non-tribal character. The Scholar class effectively remains within the same class bracket as the character’s original class.
 levels:
   - level: 1
     description: |-

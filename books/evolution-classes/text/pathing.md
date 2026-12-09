@@ -53,11 +53,11 @@ Otherwise it functions exactly as normal.
 
 Once 6th level has been attained in the path multi-class the pathed character can select abilities as both a Wizard and a Priest of the appropriate alignment. They may also purchase special abilities only available to pathed characters.
 
-Additionally the rules on learning advance spells and miracles have changed. A pathed character (including via the ‘Mancer classes) may purchase the following abilities:
+Additionally the rules on learning advanced spells and miracles have changed. A pathed character (including via the ‘Mancer classes) may purchase the following abilities:
 
 **Master of “Colour”** ~ Purchased per colour owned. This allows the character to cast all published advanced spells owned of the chosen colour (which they must have) mantically. It may be purchased for as many colours as are owned. It costs **250 points** per purchase.
 
-**Devotee of Power** ~ Allows all published advanced miracles owned of the characters own alignment to be cast mantically. It costs **250 points**.
+**Devotee of Power** ~ Allows all published advanced miracles owned of the character's own alignment to be cast mantically. It costs **250 points**.
 
 Pathed characters are free to **Second Colour** to any appropriate colour (alignment wise) for **130 points** on **table 8.**
 
@@ -103,7 +103,7 @@ A creature in mantic form can affect a spiritual only creature but it could appl
 
 ## Mantic Spirit Invis
 
-It is possible to cast mantic Spirit Invisibility, granting immunity to magic, spirit, and mantics for the duration. Elves and similar beings are unable to do so (if they somehow gain the ability) as it supresses the spell that keeps them alive, killing them.
+It is possible to cast mantic Spirit Invisibility, granting immunity to magic, spirit, and mantics for the duration. Elves and similar beings are unable to do so (if they somehow gain the ability) as it suppresses the spell that keeps them alive, killing them.
 
 ## Resisting Mantics
 
@@ -113,12 +113,12 @@ If you are completely immune to a power base then your resistance is deemed infi
 
 A Priest with SAC 2 and MAC 1 versus a Mantic Lightbolt\
 Spiritual: 24/4 vs SAC 2 = 12/2\
-Magical: 24/4 vs MAC 1= 18/3\
+Magical: 24/4 vs MAC 1 = 18/3\
 Therefore the Priest takes **18/3** damage.
 
 An Elf in MAC2 versus a Mantic Spirit Bolt\
-Spiritual: 18tblp vs infinite = 0\
-Magical: 18tblp vs MAC 2 = 16TBLP\
+Spiritual: 18 TBLP vs infinite = 0\
+Magical: 18 TBLP vs MAC 2 = 16 TBLP\
 Therefore the Elf takes **16 TBLP**
 
 ## Mantic Innates
@@ -148,24 +148,24 @@ While it is possible for an Elf to use mantics (or other creature immune to spir
 
 The following examples assume that the spell is cast mantically using the Mancer multi-class option (see *later* for details) and not via an item or guild-granted type ability. Mantic effects used by those that are not mancers / priests suffer from the need to still require 'utilise spirit item' in order to inflict effects against a solely spiritual creature, though they could still affect a mantic only creature.
 
-**Grey:** *Plate [s]* ~ Now grants 5 MAC/ 5 SAC / 5 PAC, would apply versus a solely spiritual attack. *e.g. Sprit Bolt by using the relevant AC.* Would apply against a mantic Plasma Bolt - stopping all its effect.
+**Grey:** *Plate [s]* ~ Now grants 5 MAC/ 5 SAC / 5 PAC, would apply versus a solely spiritual attack. *e.g. Spirit Bolt by using the relevant AC.* Would apply against a mantic Plasma Bolt - stopping all its effect.
 
-**Black:** *Darkness [R]* ~ Now requires the ability to see through [supernatural] mantic darkness in order to see. a normal see through darkness spell will not help at all - unless the caster is an Elf. It is not negated by normal Light spells or normal dispels - a Mantic Light would banish it and a Mantic Twilight would override it.
+**Black:** *Darkness [R]* ~ Now requires the ability to see through [supernatural] mantic darkness in order to see. A normal see through darkness spell will not help at all - unless the caster is an Elf. It is not negated by normal Light spells or normal dispels - a Mantic Light would banish it and a Mantic Twilight would override it.
 
 **Blue:** *Dancing Sword* ~ Now the weapon imbued becomes +2 mantic, it would have the skill to strike at a spirit formed priest and affect him, and would not be vanished by a normal Vanish spell.
 
-**Brown:**_Magnetise_ ~ Now this spell will work on an object containing a spirit - it still needs to be metal - so would not work on a purely spiritual mace, but would on a Holy Sword.
+**Brown:** *Magnetise* ~ Now this spell will work on an object containing a spirit - it still needs to be metal - so would not work on a purely spiritual mace, but would on a Holy Sword.
 
-**Green:** *Summon Undine* ~ Now the undine has a spirit - and additionally sees with Spiritual Sight, as well as Elemental Sight. As stated previously, as it was created by mantic means it cannot be dispelled, nor will it negate, or be negated by, a non-mantic elemental. It could not be embodied [except mantically] - nor would a Bind Elemental work on it, unless that was also mantic.
+**Green:** *Summon Undine* ~ Now the undine has a spirit - and additionally sees with Spiritual Sight, as well as Elemental Sight. As stated previously, as it was created by mantic means it cannot be dispelled, nor will it negate, nor be negated by, a non-mantic elemental. It could not be embodied [except mantically] - nor would a Bind Elemental work on it, unless that was also mantic.
 
 **Red:** *Disruption* ~ Now this spell inflicts mantic damage and thus could kill a Wraith, the lowest of the targets MAC /SAC would apply - Immunity to Fire [as Table 3] would still apply - since that resistance grants 1/2 effect from supernatural fire.
 
-**White:** *Sabre of Light and Truth* ~ This spell would causes spiritual damage as well as magical - and thus harm a priest in spirit form, as a side effect it would also allow the weilder to see through mantic darknesses.
+**White:** *Sabre of Light and Truth* ~ This spell would cause spiritual damage as well as magical - and thus harm a priest in spirit form, as a side effect it would also allow the wielder to see through mantic darknesses.
 
-**Gold:** *Shield [Other]* ~ This spell would grant +2 PAC /+2MAC /+2 SAC which would stack with their own innate defences- e.g. their ability of +4SAC- it would protect against mantic effects, magical and spiritual ones as appropriate..
+**Gold:** *Shield [Other]* ~ This spell would grant +2 PAC /+2MAC /+2 SAC which would stack with their own innate defences- e.g. their ability of +4SAC- it would protect against mantic effects, magical and spiritual ones as appropriate.
 
 **Silver:** *Inquiry* ~ This would also ask questions of any spirits in the area. Living spirits, or those of intelligent undead would be able to answer as they desire.
 
-**Ebony:**_Pass Unknown_ ~ It would also prevent detection by spiritual sight, undead active spirit sight and other visual detections by creatures made by magic / spirits / mantics without minds (e.g. statues, and undead not elves and humans).
+**Ebony:** *Pass Unknown* ~ It would also prevent detection by spiritual sight, undead active spirit sight and other visual detections by creatures made by magic / spirits / mantics without minds (e.g. statues, and undead not elves and humans).
 
 **Ivory:** *Sanctuary* ~ The benefits of a Sanctuary spell would now extend against purely spiritual attacks, increase the resistance level to 9th versus spirits, and the Chosen of the Drake effect would affect a spiritual only marked ally.

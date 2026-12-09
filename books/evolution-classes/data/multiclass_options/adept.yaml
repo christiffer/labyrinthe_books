@@ -13,7 +13,7 @@ levels:
       +1 NAC (Neuronic Armour Class) - this reduces incoming neuronic damage by 1pt to the head and 1pt tblp for each point of NAC possessed before any other reductions.
   - level: 3
     description: |-
-      May now use neuronics 30 seconds after suffering an Emotion effect (as per Oraculum Insight, rather than five minutes\*.
+      May now use neuronics 30 seconds after suffering an Emotion effect (as per Oraculum Insight, rather than five minutes)\*.
   - level: 4
     description: |-
       +2 NAC (total).

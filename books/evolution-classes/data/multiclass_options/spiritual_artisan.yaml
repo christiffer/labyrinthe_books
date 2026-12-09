@@ -5,7 +5,7 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains + 1% chance per level for crafting Spiritual Items (Not teaching scriptures)
+      Gains +1% chance per level for crafting Spiritual Items (Not teaching scriptures)
   - level: 2
     description: ½ level loss from crafting Spiritual items.
   - level: 3

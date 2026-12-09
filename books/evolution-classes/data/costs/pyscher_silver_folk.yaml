@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Pyscher (Silver Folk)
+options:
+  - class: Adept
+    costs: [40, 100, 160, 220, 280, 450]
+  - class: Pure Priest
+    costs: [120, 175, 225, 420, 540, 800, 950, 1150]
+  - class: Psycher
+    costs: [15, 90, 130, 295, 375, 750]
+  - class: Slayer
+    costs: [50, 100, 150, 200, 400, 550, 650, 800]
+  - class: Spy
+    costs: [75, 150, 225, 300, 375, 500, 600, 750]
+  - class: Telekinetic
+    costs: [60, 110, 130, 240, 330, 610]
+  - class: Wizard
+    costs: [200, 350, 500, 650, 800, 1000, 1300, 1600]

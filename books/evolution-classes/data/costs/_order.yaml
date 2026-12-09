@@ -1,5 +1,7 @@
-# Order of the cost tables in the book: the general "any" tables, then priests,
-# then the individual classes A–Z. Every file in this folder must be listed here
+# Order of the cost tables in the book, as printed (pp60–77): the general "any"
+# tables, then priests, then the individual classes roughly A–Z, with a few
+# group tables (Battlemaster [Any], Loner Tendency, Power Warrior of Jewel, …)
+# where the source puts them. Every file in this folder must be listed here
 # (scripts/generate.sh checks it). Names are file names without the extension.
 - any
 - any_of_goodly_alignment
@@ -17,8 +19,60 @@
 - artificer
 - assassin
 - awakener
+- battlemaster_any
 - battle_priest
 - beggar_hanot
 - beggar_kallah
 - budoka
 - cavalier
+- crusading_priest
+- druid
+- duelist
+- forest_guardian
+- friar
+- grey_knight
+- high_druid
+- high_wizard
+- hospitaller
+- kensai
+- leywalker
+- loner_tendency
+- mindweaver
+- monk
+- mystic
+- paladin
+- pathfinder
+- power_master
+- power_warrior
+- power_warrior_of_jewel
+- psi_drowe
+- psi_master
+- pure_priest
+- pyscher_silver_folk
+- ranger
+- rogue
+- rovfugr
+- scout_wizard
+- seer
+- shaman
+- silver_warden
+- slayer
+- sorcerer
+- spiritual_warrior
+- spy
+- thug
+- unholy_champion
+- valdstayn
+- vivomancer
+- vochstelen
+- warlock
+- warrior
+- warrior_priest
+- wayfinder
+- wind_dancer
+- witch
+- witchdoctor
+- wizard
+- wizard_scout
+- elysian
+- silverfolk

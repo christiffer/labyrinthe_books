@@ -11,7 +11,7 @@ levels:
     description: The cost of each roll is reduced by 10%.
   - level: 4
     description: |-
-      Apprentice - Provides an additional 5% when making physical items. Does not stack with the CC benefit extra pair of hands.
+      Apprentice – Provides an additional 5% when making physical items. Does not stack with the CC benefit extra pair of hands.
   - level: 5
     description: The cost of each roll is now reduced by 20% total.
   - level: 6

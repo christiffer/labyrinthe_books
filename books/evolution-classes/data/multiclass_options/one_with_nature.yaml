@@ -5,13 +5,13 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains 2 Earthpower per level that forms a separate pool of Earthpower. This can only be used to cast evocations on the Druid's base list.
+      Gains 2 Earthpower per level that forms a separate pool of Earthpower. This can only be used to cast evocations on the Druid’s base list.
   - level: 2
     description: |-
       Earthpower from this pool regenerates at 1pt/60 minutes. This is not cumulative with any other power regen or meditation.
   - level: 3
     description: |-
-      Power drawn ½ levels - With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the druid's own normal Earthpower.
+      Power drawn ½ levels – With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the druid’s own normal Earthpower.
   - level: 4
     description: Earthpower now regenerates at 1/30 minutes.
   - level: 5

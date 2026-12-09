@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Spiritual Warrior
+options:
+  - class: Archer
+    costs: [20, 40, 60, 80, 100, 120, 200, 350]
+  - class: Assassin
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Berserker
+    costs: [100, 110, 120, 150, 190, 250]
+  - class: Defender of the Faith
+    costs: [10, 20, 30, 40, 50, 75]
+  - class: Life's Avenger
+    costs: [50, 120, 130, 240, 300, 490]
+  - class: Monk
+    costs: [50, 100, 175, 275, 400, 500, 700, 950]
+  - class: Paladin
+    costs: [100, 210, 320, 430, 550, 660, 780, 950]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Priestly Believer
+    costs: [45, 90, 135, 180, 225, 280]
+  - class: Silverfolk Psycher
+    costs: [100, 200, 300, 450, 550, 700, 850, 1000]
+  - class: Spiritual Celebrant
+    costs: [40, 140, 220, 320, 460, 660]
+  - class: Spiritual Diviner
+    costs: [40, 140, 220, 290, 430, 590]
+  - class: Spiritual Dominator
+    costs: [40, 120, 200, 290, 430, 660]
+  - class: Spiritual Healer
+    costs: [30, 120, 240, 340, 415, 540]
+  - class: Spiritual Maelstrom
+    costs: [40, 140, 220, 310, 450, 610]
+  - class: Spiritual Warden
+    costs: [40, 120, 200, 280, 420, 640]
+  - class: Ranger
+    costs: [20, 40, 80, 120, 160, 300, 375, 550]
+  - class: Scholar
+    costs: [10, 30, 45, 70, 125, 250]
+  - class: Slayer
+    costs: [100, 200, 300, 400, 500, 600, 750, 900]
+  - class: Spy
+    costs: [25, 125, 175, 225, 275, 350, 450, 550]
+  - class: Thug
+    costs: [20, 115, 160, 200, 240, 310, 400, 525]
+  - class: Undead Master
+    costs: [90, 200, 290, 360, 470, 550]
+  - class: Unholy Champion
+    costs: [120, 240, 320, 460, 610, 825, 950, 1100]
+  - class: Warlock
+    costs: [100, 200, 300, 400, 550, 750, 950, 1100]
+    notes: Path
+  - class: Warrior
+    costs: [25, 50, 75, 100, 150, 300, 400, 600]
+  - class: Wayfinder
+    costs: [25, 115, 155, 195, 225, 300, 400, 500]
+  - class: Wizard
+    costs: [120, 175, 325, 500, 650, 890, 1150, 1400]
+    notes: Path

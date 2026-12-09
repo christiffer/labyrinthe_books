@@ -2,6 +2,8 @@
 title: Arch-Druid
 description: |-
   The Arch-Druid is a Druid who has reached a senior level of importance in the eyes of Nature. Other Druids naturally defer to their judgement, and their place in the druidic hierarchy is unchallenged.
+
+  This class is available to Druids or High Druids, but not Forest Guardians or Leywalkers.
 levels:
   - level: 1
     description: |-
@@ -10,15 +12,14 @@ levels:
     description: |-
       +12 EP (total), or 16 EP of innates as above. Command (Non-Arch) Druid x1/day as per an earthpower, non-level based VOP of up to 3 words in length. This Command cannot be suicidal in nature, and must take into account the respect all Druids have for each other (50, 6).
   - level: 3
-    description: +18 EP (total), or 24EP of innates as above.
+    description: |-
+      +18 EP (total), or 24EP of innates as above.
   - level: 4
     description: |-
       +24 EP (total), or 32 EP of innates as above. Total Neutrality to normal and giant animals and plants - loses all multi-class benefits if ever broken.
   - level: 5
-    description: +30 EP (total), or 40 EP of innates as above.
+    description: |-
+      +30 EP (total), or 40 EP of innates as above.
   - level: 6
     description: |-
       +36 EP (total), or 48 EP of nnates as above. May buy Chosen of the Horned Man and Chosen of Mother Nature at half-cost.
-notes:
-  - |-
-    This class is available to Druids or High Druids, but not Forest Guardians or Leywalkers.

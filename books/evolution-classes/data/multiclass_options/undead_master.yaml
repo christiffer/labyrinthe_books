@@ -1,14 +1,14 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Undead Master
 description: |-
-  Certain priests of dark powers dedicate their lives to furthering the creation and propagation of undead, learning how best to handle the evil spirits which form these creatures. These priests are known as Undead Masters. Available to any evil Priest with Major Sphere Necromancy, or Unholy Champion with an undead-raising based innates list. Half-elves must pay double to purchase this class.
+  Certain priests of dark powers dedicate their lives to furthering the creation and propagation of undead, learning how best to handle the evil spirits which form these creatures. These priests are known as Undead Masters. This class is available to any evil Priest with Major Sphere Necromancy, or Unholy Champion with an undead-raising based innates list. Half-elves must pay double to purchase this class.
 levels:
   - level: 1
     description: |-
       May now choose to count as the creation point for Undead of Priest's own creation. +1 level for the purposes of calculating the hits of created undead for each level of this multi-class bought.
   - level: 2
     description: |-
-      May Animate Zombies or Skeletons (as appropriate to the corpse's state) at will by touch, costing 3 tblp per touch for Zombie or 6 tblp for Skeleton.
+      May Animate Zombies or Skeletons (as appropriate to the corpse’s state) at will by touch, costing 3 tblp per touch for Zombie or 6 tblp for Skeleton.
   - level: 3
     description: |-
       Control Level 1 Undead at will, full verbal and control name required, for 3 tblp per use.
@@ -22,16 +22,14 @@ levels:
       The Protection from Good Spirits miracle required for undead summoning now costs no spirits - the Protection is only '0th' level however, and serves no other purpose.
 post_6th:
   - description: |-
-      May now buy 'advanced' miracle innates from the Necromancy Sphere, at 10pts/spirit, or 7pts/spirit if either Devotion is owned.
-  - name: Corruption
-    cost: 60
-    description: |-
-      Once a body is 'Slayered', the Undead Master may cause the flesh to instantly rot from its bones, allowing it to be used for the animation of skeletal undead. A corpse so stripped of its flesh must benefit from a physical or magical Regeneration effect before it can be resurrected (as well as the effects of Slayer). Slayer is a prerequisite.
+      May now buy ‘advanced’ miracle innates from the Necromancy Sphere, at 10pts/spirit, or 7pts/spirit if either Devotion is owned.
+  - description: |-
+      Undead Masters may buy **Corruption** for **60 points**, for which Slayer is also a prerequisite. Once a body is ‘Slayered’, the Undead Master may cause the flesh to instantly rot from its bones, allowing it to be used for the animation of skeletal undead. A corpse so stripped of its flesh must benefit from a physical or magical Regeneration effect before it can be resurrected (as well as the effects of Slayer).
   - name: Embody the Dead
     cost: 40*
     max: 6
     description: |-
-      1/day - Allows the caster to draw one summoned handbook undead that they control into themselves, effectively they become the undead. While active their stats become as the undead, except they retain Release Own miracle. This lasts 5 minutes, and when it ends the undead fades. If the undead is slain during this time then the caster appears where it died and suffers an un-resistible halt. (Effectively this is a play your own undead ability).
+      1/day – Allows the caster to draw one summoned handbook undead that they control into themselves, effectively they become the undead. While active their stats become as the undead, except they retain Release Own miracle. This lasts 5 minutes, and when it ends the undead fades. If the undead is slain during this time then the caster appears where it died and suffers an un-resistible halt. (Effectively this is a play your own undead ability).
   - name: Dead Called
     cost: 40*
     max: 3

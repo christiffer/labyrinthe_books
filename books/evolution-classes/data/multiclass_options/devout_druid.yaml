@@ -1,18 +1,24 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Devout Druid
 description: |-
-  This multi-class is very similar to the priest class 'Devout Priest' but instead allows the Druidic class to gain further Earthpower via deeper and more meaningful meditation and learnings. The Earthpower in this class does not stack with that from any other multi-class such as Arch Druid - but would stack with a MC that increased base levels of EP, e.g. Guardian of Nature above. This class is only available to Forest Guardians, Druids and High Druids.
+  This multi-class is very similar to the priest class ‘Devout Priest’ but instead allows the Druidic class to gain further Earthpower via deeper and more meaningful meditation and learnings. The Earthpower in this class does not stack with that from any other multi-class such as Arch Druid – but would stack with a MC that increased base levels of EP, e.g. Guardian of Nature above. This class is only available to Forest Guardians, Druids and High Druids.
 levels:
   - level: 1
-    description: Gains +4 Earthpower, or 5 EP worth of innates
+    description: |-
+      Gains +4 Earthpower, or 5 EP worth of innates
   - level: 2
-    description: Gains +4 (8 total) Earthpower, or 10 (total) EP worth of innates
+    description: |-
+      Gains +4 (8 total) Earthpower, or 10 (total) EP worth of innates
   - level: 3
-    description: Gains +4 (12 total) Earthpower, or 16 (total) EP worth of innates
+    description: |-
+      Gains +4 (12 total) Earthpower, or 16 (total) EP worth of innates
   - level: 4
-    description: Gains +4 (16 total) Earthpower, or 21 (total) EP worth of innates
+    description: |-
+      Gains +4 (16 total) Earthpower, or 21 (total) EP worth of innates
   - level: 5
-    description: Gains +4 (20 total) Earthpower, or 26 (total) EP worth of innates.
+    description: |-
+      Gains +4 (20 total) Earthpower, or 26 (total) EP worth of innates.
   - level: 6
     description: |-
-      Gains +4 (24 total) Earthpower, or 32 (total) EP worth of innates. Gains +1 x Meditation rate - fully stacking with any others but to a max of 5 ever.
+      Gains +4 (24 total) Earthpower, or 32 (total) EP worth of innates.\
+      Gains +1 x Meditation rate – fully stacking with any others but to a max of 5 ever.

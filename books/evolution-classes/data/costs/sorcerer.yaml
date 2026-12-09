@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Sorcerer
+options:
+  - class: Archmage
+    costs: [10, 50, 160, 250, 370, 550]
+  - class: Devout Believer
+    costs: [15, 50, 75, 90, 125, 280]
+  - class: Scholar
+    costs: [20, 30, 50, 75, 150, 250]
+  - class: Spiritual Warrior
+    costs: [150, 220, 240, 300, 440, 600, 725, 850]
+    notes: Path
+  - class: Warrior
+    costs: [50, 75, 100, 200, 300, 500, 625, 850]
+  - class: Warrior Priest
+    costs: [150, 225, 450, 525, 650, 800, 950, 1150]
+    notes: Path
+  - class: Wizard
+    costs: [100, 140, 180, 220, 260, 300, 450, 600]
+  - class: Unholy Champion
+    costs: [120, 175, 325, 500, 650, 890, 1000, 1200]
+    notes: Path

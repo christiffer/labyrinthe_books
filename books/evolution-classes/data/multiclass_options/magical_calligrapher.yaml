@@ -11,7 +11,7 @@ levels:
     description: The cost of each roll is reduced by 10%.
   - level: 4
     description: |-
-      Gains an additional "Slot" for using teaching scrolls per 2 levels of this class.
+      Gains an additional “Slot” for using teaching scrolls per 2 levels of this class.
   - level: 5
     description: The cost of each roll is now reduced by 20% total.
   - level: 6

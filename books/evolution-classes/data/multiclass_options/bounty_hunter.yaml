@@ -5,20 +5,22 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains Discern Criminal at will, takes 3 seconds inspection, 20' range, discerns degree of outlawhood (e.g. racially outlawed, 'wolfshead'). This is a physical discern.
+      Gains Discern Criminal at will, takes 3 seconds inspection, 20' range, discerns degree of outlawhood (e.g. racially outlawed, ‘wolfshead’). This is a physical discern.
   - level: 2
-    description: Gains Tracking skill as Ranger.
+    description: |-
+      Gains Tracking skill as Ranger.
   - level: 3
     description: |-
       Gains Sniff skill, and can always identify the smell of a racially outlawed race. Now paid double the normal reward for non-racial Outlaws.
   - level: 4
-    description: Gains Acute Hearing skill.
+    description: |-
+      Gains Acute Hearing skill.
   - level: 5
-    description: Gains +1 cumulative Mastery in one weapon of choice.
+    description: |-
+      Gains +1 cumulative Mastery in one weapon of choice.
   - level: 6
     description: |-
       Gains Enhanced Tracking skill whereby individual tracks can be distinguished from others of same race - takes 'Zombie speed' inspection of area.
 post_6th:
-  - name: Enhanced Discern Outlaw
-    cost: 50
-    description: May purchased Enhanced Discern Outlaw (as Scout ability).
+  - description: |-
+      May purchased **Enhanced Discern Outlaw** (as Scout ability) for **50 points**.

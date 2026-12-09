@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Wizard
+options:
+  - class: Archer
+    costs: [75, 150, 225, 300, 450, 600, 750, 950]
+  - class: Archmage
+    costs: [10, 50, 160, 250, 370, 550]
+  - class: Assassin
+    costs: [75, 150, 225, 300, 375, 500, 600, 750]
+  - class: Battle Priest
+    costs: [100, 140, 190, 370, 480, 740, 900, 1100]
+    notes: Path
+  - class: Crusading Priest
+    costs: [100, 140, 190, 370, 470, 720, 900, 1100]
+    notes: Path
+  - class: Devout Believer
+    costs: [15, 50, 75, 90, 125, 280]
+  - class: Disenchanter
+    costs: [40, 260, 330, 450, 610, 640]
+    notes: 1st Colour Grey
+  - class: Disenchanter
+    costs: [160, 400, 480, 600, 760, 800]
+  - class: Duelist
+    costs: [100, 180, 275, 350, 525, 700, 850, 1050]
+  - class: Focal Mage
+    costs: [30, 50, 125, 375, 450, 540]
+  - class: Magical Artisan
+    costs: [40, 130, 270, 370, 400, 500]
+  - class: Magical Calligrapher
+    costs: [30, 90, 165, 225, 300, 400]
+  - class: Mana Vortex
+    costs: [30, 150, 300, 400, 500, 600]
+  - class: Mancer
+    costs: [120, 240, 360, 500, 650, 800]
+    notes: Path
+  - class: Pathfinder
+    costs: [75, 150, 225, 300, 375, 500, 600, 750]
+  - class: Power Monger
+    costs: [20, 80, 155, 235, 350, 540]
+  - class: Silverfolk psycher
+    costs: [100, 225, 350, 475, 600, 800, 950, 1100]
+    notes: Silverfolk only
+  - class: Pure Priest
+    costs: [120, 175, 225, 420, 540, 800, 1000, 1250]
+    notes: Path
+  - class: Ranger
+    costs: [100, 200, 300, 400, 550, 700, 900, 1150]
+  - class: Scholar
+    costs: [20, 30, 50, 75, 150, 250]
+  - class: Sorcerer
+    costs: [50, 100, 175, 250, 325, 500, 600, 750]
+  - class: Spiritual Warrior
+    costs: [120, 130, 250, 270, 340, 500, 625, 825]
+    notes: Path
+  - class: Thaumaturge
+    costs: [30, 115, 200, 325, 410, 515]
+  - class: Thug
+    costs: [75, 150, 225, 300, 400, 560, 680, 800]
+  - class: Valdstayn
+    costs: [75, 150, 225, 300, 375, 500, 650, 800]
+  - class: Vochstelen
+    costs: [100, 150, 250, 325, 400, 500, 600, 700]
+  - class: Warmage
+    costs: [120, 180, 280, 405, 505, 720]
+  - class: Warrior
+    costs: [100, 350, 500, 650, 800, 1000, 1200, 1500]
+  - class: Warrior Priest
+    costs: [100, 150, 200, 390, 500, 760, 900, 1100]
+    notes: Path
+  - class: Witch
+    costs: [100, 140, 190, 370, 470, 700, 850, 1050]
+    notes: Path

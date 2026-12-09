@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Witchdoctor
+options:
+  - class: Assassin
+    costs: [75, 150, 225, 300, 375, 500, 600, 750]
+  - class: Pathfinder
+    costs: [75, 150, 225, 300, 375, 500, 600, 750]
+  - class: Ranger
+    costs: [200, 300, 400, 550, 700, 900, 1100, 1350]
+  - class: Shaman
+    costs: [125, 225, 450, 500, 650, 800, 1000, 1250]
+    notes: Path
+  - class: Thug
+    costs: [75, 150, 225, 300, 400, 560, 675, 800]
+  - class: Warrior
+    costs: [100, 350, 500, 650, 800, 1000, 1200, 1500]

@@ -1,7 +1,9 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Spiritual Mancer
 description: |-
-  As wizards have learnt to bind spirits to their mana without becoming priests so too have priests begun to develop the art. This allows a priest to cast their spirits mantically, without obtaining mana. Restrictions are still suffered as normal for Pathing, meaning the priest can only cast miracles of their own alignment. When choosing this route the priest should select the colour of magic bound to their spirits. It must be one that is appropriate to their alignment using the Wizards' Colour alignment restricitons.
+  As wizards have learnt to bind spirits to their mana without becoming priests so too have priests begun to develop the art. This allows a priest to cast their spirits mantically, without obtaining mana. Restrictions are still suffered as normal for Pathing, meaning the priest can only cast miracles of their own alignment. For more information see the section on Pathing earlier in the book.
+
+  When choosing this route the priest should select the colour of magic bound to their spirits. It must be one that is appropriate to their alignment using the Wizards’ Colour alignment restricitons.
 levels:
   - level: 1
     description: |-
@@ -16,8 +18,9 @@ levels:
     description: 5/6 total spirits now mantic.
   - level: 6
     description: All Priests spirits may now be cast mantically.
+notes:
+  - See the section above on Pathing for more details
 post_6th:
   - name: Devotee of Power
-    cost: 250
     description: |-
-      Allows all published advanced miracles owned (of the characters own alignment) to be cast mantically.
+      Allows all published advanced miracles owned (of the characters own alignment) to be cast mantically. It costs **250 points**.

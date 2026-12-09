@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Hospitaller
+options:
+  - class: Devout Priest
+    costs: [40, 80, 120, 160, 200, 320]
+  - class: Paladin
+    costs: [100, 200, 300, 450, 600, 800, 900, 1050]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Scholar
+    costs: [10, 30, 45, 70, 125, 240]
+  - class: Spiritual Healer
+    costs: [25, 110, 195, 290, 360, 510]
+  - class: Spiritual Celebrant
+    costs: [35, 130, 200, 300, 425, 580]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]
+    notes: Path

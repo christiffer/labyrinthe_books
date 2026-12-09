@@ -1,7 +1,6 @@
-#import table: cell, header
-#import "@preview/in-dexter:0.7.2": index
+#import "index.typ": index
 
-#let json_to_table(data, t) = {
+#let ability-table(data, t) = {
     let col_widths = (15%,75%,10%)
     table(
       columns: col_widths,
@@ -23,7 +22,7 @@
     )
 }
 
-#let class_table(class_data) = {
+#let level-table(class_data) = {
     let has_life = class_data.values().any(level => "life" in level.keys())
 
     let col_widths = if has_life { (10%, 10%, 80%) } else { (10%, 90%) }
@@ -69,7 +68,7 @@
     )
 }
 
-#let json_to_class(data) = {
+#let class-entry(data) = {
     heading(level: 2)[#data.title]
     text()[#data.description]
 
@@ -81,10 +80,10 @@
           if "description" in version.keys(){
             text()[#version.description]
           } else {[]}
-          class_table(version.levels)
+          level-table(version.levels)
         }
       } else {
-        class_table(data.levels)
+        level-table(data.levels)
       }
 
     // Notes and Post 6th Abilities
@@ -116,7 +115,7 @@
           pad([*Cost:* #ability.cost\pts], right: 50%)
         } else {[]}
 
-        let table = if "table" in ability.keys() {
+        let table-ref = if "table" in ability.keys() {
           pad([*Table:* #ability.table], right: 50%)
         } else {[]}
 
@@ -132,11 +131,11 @@
           )
         }
 
-        if cost != [] and table != [] and max != [] {
+        if cost != [] and table-ref != [] and max != [] {
           grid(
             columns: (30%, 30%, 30%),
             cost,
-            table,
+            table-ref,
             max
           )
         }
@@ -146,7 +145,7 @@
 
 // TODO: Make the notes column optional
 // TODO: Make 7th and 8th level costs optional
-#let table_of_costs(data) = {
+#let cost-table(data) = {
   block(breakable: false)[
     #table(
       columns: (18%, 8%, 8%, 8%,8%,8%,8%,8%,8%,18%),

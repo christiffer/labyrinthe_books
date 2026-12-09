@@ -1,4 +1,4 @@
-#import "../../functions.typ": class_table
+#import "/books/lib/components.typ": level-table
 
 === Alfar
 
@@ -47,7 +47,7 @@ Alfar can be Archers, Druids, High Druids, Forest Guardians, Leywalkers, Pathfin
 
 outdoors in the wilderness for Light Alfar, underground in natural tunnels for Dark Alfar, on mountains and hills for Mountain Alfar, and on or near the sea or other large bodies of water [within a mile or so] for Sea Alfar.
 ==== Alfar Abilities by Level
-#class_table(json("alfar.json"))
+#level-table(json("../../data/races/alfar.json"))
 
 Additionally once per day, when in their own environment [as described above], they may perform a \"Draw on Earthpower\" - spending one minute in inactive concentration drawing upon the natural force around them for assistance - this allows the Alfar to mimic any one Earthpower Evocation which is on the standard list (As detailed in The Druids Way) of their own level or below, using the appropriate gestures but without verbals.
 

@@ -1,4 +1,4 @@
-#import "../../../functions.typ": class_table
+#import "/books/lib/components.typ": level-table
 
 ==== Ogres
 
@@ -21,4 +21,4 @@ However Ogres do get + 2 life points on the abdomen and a grade of strength at 4
 Ogres can naturally tell if something is edible. The discern has 10ft range and will reveal if something is edible or not. It will not reveal if something has been poisoned (for example a chunk of beef would be edible even if poisoned) but would reveal if something naturally can't be eaten (e.g. a creature with acidic blood).
 
 
-#class_table(json("ogres.json"))
+#level-table(json("../../../data/races/tribals/ogres.json"))

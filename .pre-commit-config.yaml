@@ -8,8 +8,9 @@ repos:
       - id: pretty-format-json
         name: Format JSON files
         args: [--autofix, --indent, "2"]
+        # devbox writes these itself; .claude/ holds per-user settings.
+        exclude: ^(devbox\.(json|lock)|\.claude/.*)$
       - id: end-of-file-fixer
         name: Fix end of file
       - id: trailing-whitespace
         name: Trim trailing whitespace
-

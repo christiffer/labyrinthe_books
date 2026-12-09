@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: High Wizard
+options:
+  - class: Archmage
+    costs: [10, 50, 150, 240, 360, 530]
+  - class: Disenchanter
+    costs: [40, 240, 300, 420, 570, 600]
+    notes: 1st Colour Grey
+  - class: Disenchanter
+    costs: [140, 340, 400, 520, 670, 710]
+  - class: Devout Believer
+    costs: [15, 50, 75, 90, 125, 280]
+  - class: Focal Mage
+    costs: [30, 50, 125, 375, 450, 540]
+  - class: Magical Artisan
+    costs: [40, 130, 270, 370, 400, 500]
+  - class: Magical Calligrapher
+    costs: [30, 90, 165, 225, 300, 400]
+  - class: Mana Vortex
+    costs: [30, 150, 300, 400, 500, 600]
+  - class: ‘Mancer
+    costs: [120, 240, 360, 500, 650, 800]
+    notes: Path
+  - class: Pure Priest
+    costs: [120, 175, 225, 420, 540, 800, 975, 1200]
+    notes: Path
+  - class: Scholar
+    costs: [20, 30, 50, 75, 150, 250]
+  - class: Thaumaturge
+    costs: [30, 110, 190, 310, 390, 490]

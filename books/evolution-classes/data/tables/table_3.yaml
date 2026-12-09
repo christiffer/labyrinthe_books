@@ -19,7 +19,7 @@
 - index: Resistance!Power-words!+1
   available: ALL
   cost: 40*
-  description: +1 Level of Resistance to Power-words
+  description: \+ 1 Level of Resistance to Power-words
 - index: Resistance!Pain
   available: ALL
   cost: 50*
@@ -30,7 +30,7 @@
   description: Resistance to Soul Lance (½ previous effect)
 - index: Resistance!Halt and Stasis
   available: ALL
-  cost: '* 60'
+  cost: 60*
   description: ½ (previous) effect from Halt and Stasis
 - index: Resistance!Victims Revenge
   available: ALL
@@ -56,7 +56,7 @@
   available: ALL
   cost: 40
   description: |-
-    Personal Wards - May use informational powers on self regardless of informational immunities possessed.
+    Personal Wards – May use informational powers on self regardless of informational immunities possessed.
 - index: Resistance!All but Neuronics!9th Level
   available: ALL
   cost: "+40"
@@ -64,14 +64,16 @@
     9th Level Resistance to all bar Neuronics, from 9th level resistance to magic and spirits
 - index: Lay Believer
   available: ALL
-  cost: ""
+  cost: 40
   description: |-
-    Lay Believer, may count as a member of a priest professional guild, for the sole purpose of counting as a guild member for that Church's guild special adventures, does not gain any of the guild benefits, but must obey the ethos and restrictions of the guild and be of the same alignment \\[G/N/E\\] of the Church. This may not be bought if the character is already a member of a priest professional guild. This does not allow the character to use guild items for the Church. N.B. This ability may never be set with ISP either permanent or temporary.
+    Lay Believer, may count as a member of a priest professional guild, for the sole purpose of counting as a guild member for that Church’s guild special adventures, does not gain any of the guild benefits, but must obey the ethos and restrictions of the guild and be of the same alignment [G/N/E] of the Church. This may not be bought if the character is already a member of a priest professional guild. This does not allow the character to use guild items for the Church.\
+    **N.B. This ability may never be set with ISP either permanent or temporary.**
 - index: Hanger On
   available: ALL
   cost: 40*
   description: |-
-    Hanger On, Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master's permission to buy this ability. N.B. This ability may never be set with ISP either permanent or temporary.
+    Hanger On, Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master’s permission to buy this ability.\
+    **N.B. This ability may never be set with ISP either permanent or temporary.**
 - index: Resistance!Touch of Death/Suspend Life
   available: ALL
   cost: 50
@@ -80,7 +82,7 @@
 - index: Resistance!Cause Wound
   available: ALL
   cost: 50
-  description: 1st Resistance to Cause Wound miracles (½ (previous) effect)
+  description: 1st Resistance to Cause ..... Wound miracles (½ (previous) effect)
 - index: Resistance!Empathic Harm
   available: ALL
   cost: 50
@@ -108,7 +110,7 @@
 - index: Immunity!Stronghold/Hatred
   available: ALL
   cost: "+30"
-  description: Immunity to Stronghold of Good/Hatred from Immunity to Protection  from Spirits
+  description: Immunity to Stronghold of Good/Hatred from Immunity to Protection from Spirits
 - index: Immunity!Bar Spirit
   available: ALL
   cost: "+100"
@@ -129,7 +131,7 @@
   available: ALL
   cost: 60
   description: |-
-    Lightning Reactions - Grants Immunity to all Attacks that occur in a Time-Freeze situation
+    Lightning Reactions – Grants Immunity to all Attacks that occur in a Time-Freeze situation
 - index: Immunity!Blindness
   available: ALL
   cost: 70
@@ -150,12 +152,12 @@
   available: ALL
   cost: 80
   description: |-
-    Immunity to Natural Cold (½ effect supernatural cold effects, not  resistance levels )
+    Immunity to Natural Cold (½ effect supernatural cold effects, not resistance levels )
 - index: Immunity!Natural Lightning
   available: ALL
   cost: 80
   description: |-
-    Immunity to Natural Lightning (½ effect supernatural lightning and blue   mana, not resistance levels)
+    Immunity to Natural Lightning (½ effect supernatural lightning and blue mana, not resistance levels)
 - index: Mana Effect!Brown!½
   available: ALL
   cost: 80
@@ -361,7 +363,7 @@
   available: ALL
   cost: 150
   description: |-
-    st Resistance to Sever/Loc to Zero. Sever now inflicts Location to Zero, 1 and Loc to Zero now inflicts half of a location's current life. Note the damage suffered is based on the remaining life of a location not the starting value.
+    1st Resistance to Sever/Loc to Zero. Sever now inflicts Location to Zero, and Loc to Zero now inflicts half of a location’s current life. Note the damage suffered is based on the remaining life of a location not the starting value.
 - index: Mana Effect!Grey!½
   available: ALL
   cost: 150
@@ -393,7 +395,7 @@
   available: ALL bar Wizard
   cost: 60
   description: |-
-    Distancing Combat - whilst using a weapon of at least 30" in length the character can reduce damage from an opponent's unarmed combat (or monster's hand attack) by 6 points.
+    Distancing Combat - whilst using a weapon of at least 30" in length the character can reduce damage from an opponent’s unarmed combat (or monster’s hand attack) by 6 points.
 - index: Spiritual Celerity
   available: ALL bar Wizard
   cost: 80

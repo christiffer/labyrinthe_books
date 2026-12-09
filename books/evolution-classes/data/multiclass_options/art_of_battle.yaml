@@ -4,9 +4,13 @@ description: |-
   Many warriors learn how to evade arrows, or remain steady on an uneven floor, or even avoid blows. However those that master these ways can turn these tricks to their advantage in combat.
 levels:
   - level: 1
-    description: Gains 3 casting stamina per level for use with Daring Deed only.
+    description: |-
+      Must have Daring Deed.\
+      May not leave the Warrior Bracket.\
+      Gains 3 casting stamina per level for use with Daring Deed only.
   - level: 2
-    description: May now use Daring Deed 1/10 minutes.
+    description: |-
+      May now use Daring Deed 1/10 minutes.
   - level: 3
     description: |-
       Daring Deed may now be used in response to an attack costing 6 extra life and applying against this attack only. Must be declared within 2 seconds of the attack, and may not be used for Salmon Leap.
@@ -17,10 +21,8 @@ levels:
     description: |-
       May now use Daring Deed twice per 10 minutes; however the second use costs 6 TBLP extra.
   - level: 6
-    description: Daring Deed may now be used for Force Majeure vs. one opponent.
-notes:
-  - Must have Daring Deed.
-  - May not leave the Warrior Bracket.
+    description: |-
+      Daring Deed may now be used for Force Majeure vs. one opponent.
 post_6th:
   - name: Extra Wary
     cost: 80

@@ -1,14 +1,14 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Spiritual Maelstrom
 description: |-
-  A priestly specialist in the arts of Force miracles. In order to take this class the priest must possess all Handbook Force Tree Miracles and Major Sphere Force.
+  A priestly specialist in the arts of Force miracles. In order to take this class the priest must possess **All Handbook Force Tree Miracles** and **Major Sphere Force**.
 levels:
   - level: 1
     description: |-
-      Gains +3 spirits /level solely for the use of Force Tree and Sphere miracles these spirits are not cumulative with any other multiclass, OR gains 4 spirits /level of innates chosen at the start of the day from any Force Tree or Sphere miracle possessed.
+      Gains +3 spirits /level solely for the use of Force Tree and Sphere miracles these spirits are not cumulative with any other multiclass, **OR** gains 4 spirits /level of innates chosen at the start of the day from any Force Tree or Sphere miracle possessed.
   - level: 2
     description: |-
-      Expertise Spirit Bolt: After the casting of a Spirit Bolt miracle may add a 2nd Spirit Bolt to the end with just the verbal 'Spirit Bolt', which is also reduced in cost by 1spirit.
+      Expertise Spirit Bolt: After the casting of a Spirit Bolt miracle may add a 2nd Spirit Bolt to the end with just the verbal ‘Spirit Bolt’, which is also reduced in cost by 1spirit.
   - level: 3
     description: |-
       -1 Spirit cost casting handbook Force Tree miracles, non cumulative with any other reduction in cost, bar Expertise Spirit Bolt gained from this class. Minimum 1 spirit. This reduction may be used by spirit warriors/wayfinders when assigning innates using spirits in this class or similar.
@@ -19,7 +19,15 @@ levels:
     description: No damage casting Force Tree and Sphere miracles
   - level: 6
     description: |-
-      Level 3 spirit reduction now equally applies to any Force Tree or Sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost.
+      Expertise Spirit Bolt at level 2 may now be continued on as long as desired, (and the caster has the power remaining), casting is broken by a gap of more than 5 seconds or the caster suffering from any external damage. Level 3 spirit reduction now equally applies to any Force tree or sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost.
 post_6th:
   - description: |-
-      May buy innates of 'advanced' Force sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned.
+      May buy innates of ‘advanced’ force sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned.
+  - name: Weapon Mastery Spirit Bolt
+    cost: 50
+    description: |-
+      From above reductions Spirit Bolt now costs 2 spirits to cast at all times. For spirit warriors when assigning innates spirit bolts may be assigned as if 2 spirit miracles.
+  - name: Reveal Spiritual Might
+    cost: 60
+    description: |-
+      From Gauge Spirit. Costs 3 tblp and reveals a targets level of resistance to force spirits.

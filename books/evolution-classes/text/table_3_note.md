@@ -1,0 +1,1 @@
+*Please note that if a particular neutrality is ever broken **regardless** of the source (such as via an item or a points ability) then the neutrality will **never** be restored - it is lost forever and cannot be regained by **any** means imaginable. Even if an item of the same effect is found that item will not work for the transgressor.*

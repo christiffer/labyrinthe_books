@@ -1,16 +1,18 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Elemental Student
 description: |-
-  Rogues are most often those who in early life sought apprenticeship as wizards but found the limited, scholarly life too restrictive for their temperaments and left with only a basic grounding in magical studies. However, their wizardly training is still far greater than that possessed by most people, and as such it is easier for them to pick up further glyphs and techniques. This class does not require the same long hours of bookish devotion as true wizards. Elemental Student is available to any Rogue.
+  Rogues are most often those who in early life sought apprenticeship as wizards but found the limited, scholarly life too restrictive for their temperaments and left with only a basic grounding in magical studies. However, their wizardly training is still far greater than that possessed by most people, and as such it is easier for them to pick up further glyphs and techniques. This class does not require the same long hours of bookish devotion as true wizards.
+
+  Elemental Student is available to any Rogue.
 levels:
   - level: 1
     description: |-
-      Gains +3 mana per level (non-stacking with mana from other multi-classes/races) or 4 mana worth of standard innates per level. Gains the ability to cast an additional standard cantrip for each level in this class - these cantrips do not use specialist glyph slots. Gains 'Elemental Knowledge', an enhancement of Recognise Mana - after 10 seconds study, now determines the colours of mana present, and whether they fall into one of the following categories: "Defensive", "Animance", "Offensive", "Miscellaneous" or "Summoning".
+      Gains +3 mana per level (non-stacking with mana from other multi-classes/races) or 4 mana worth of standard innates per level. Gains the ability to cast an additional standard cantrip for each level in this class - these cantrips do not use specialist glyph slots. Gains ‘Elemental Knowledge’, an enhancement of Recognise Mana – after 10 seconds study, now determines the colours of mana present, and whether they fall into one of the following categories: “Defensive”, “Animance”, “Offensive”, “Miscellaneous” or “Summoning”.
   - level: 2
     description: +2 specialist glyph slots
   - level: 3
     description: |-
-      May fill one specialist glyph slot with any standard glyph of choice, considered to have been "picked up" somewhere along the way.
+      May fill one specialist glyph slot with any standard glyph of choice, considered to have been “picked up” somewhere along the way.
   - level: 4
     description: +2 (4 total) specialist glyph slots
   - level: 5

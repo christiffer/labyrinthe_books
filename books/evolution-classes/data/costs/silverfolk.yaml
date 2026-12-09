@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Silverfolk
+options:
+  - class: Clairvoyant
+    costs: [45, 80, 170, 285, 360, 600]
+  - class: Para-Psychic
+    costs: [30, 85, 140, 265, 320, 650]

@@ -1,13 +1,14 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Devout Believer
 description: |-
-  Devout Believer is a multi-class available only to non-priests who have already bought the Lay Believer ability from the points tables. It may only be purchased by characters who have not multi-classed or Pathed outside their original class bracket, and once bought the character may never in the future do so. However, characters may purchase this class and still count as 'pure' for purposes of restrictions that require the character never to leave their own class bracket - so a Warrior may multi-class Devout Believer and Battlemaster, for example. Half-Elves must pay double to purchase this class. This class is not available to spiritless characters such as Farfolk or Elves.
+  Devout Believer is a multi-class available only to non-priests who have already bought the Lay Believer ability from the points tables. It may only be purchased by characters who have not multi-classed *or* Pathed outside their original class bracket, and once bought the character may never in the future do so. However, characters may purchase this class and still count as 'pure' for purposes of restrictions that require the character never to leave their own class bracket - so a Warrior may multi-class Devout Believer and Battlemaster, for example. Half-Elves must pay double to purchase this class. This class is not available to spiritless characters such as Farfolk or Elves.
 levels:
   - level: 1
     description: |-
       If not claiming a different guild then the Devout Believer may benefit from church guild items if any are present.
   - level: 2
-    description: Gains Recognise Spirit at will, as Priest.
+    description: |-
+      Gains Recognise Spirit at will, as Priest.
   - level: 3
     description: |-
       Gains Discern Own Priest Guild-member at will. This is a spiritual discern, 20' range, and 'Own Guild' refers to the priest guild in which Lay Believer has been bought previously.
@@ -15,7 +16,8 @@ levels:
     description: |-
       Are now full members of the Church, including being able to claim guild benefits (Providing the character could normally claim guild benefits).
   - level: 5
-    description: Gains Discern Nature of Wounds at will, as Priest.
+    description: |-
+      Gains Discern Nature of Wounds at will, as Priest.
   - level: 6
     description: |-
       Gains Utilise Spirit Item of own alignment (Good/Neutral/Evil) ability, otherwise as per Spirit Warrior of same alignment.

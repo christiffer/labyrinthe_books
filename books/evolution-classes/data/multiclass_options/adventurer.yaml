@@ -5,26 +5,25 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains Well Equipped with 2 power of standard scrolls per level of this class. These can be magical or spiritual. All objects in this class must have appropriate phys reps.
+      Gains Well Equipped with 2 power of standard scrolls per level of this class. These can be magical or spiritual.\
+      All objects in this class must have appropriate phys reps.
   - level: 2
-    description: Well Equipped with two 6 point healing potions per level of this class
+    description: |-
+      Well Equipped with two 6 point healing potions per level of this class
   - level: 3
     description: |-
-      Contacts - Starts the dungeon with 6 ISP of standard items. These may clearly not benefit from once ever uses or similar reductions, and are personalised to the owner.
+      Contacts – Starts the dungeon with 6 ISP of standard items. These may clearly not benefit from once ever uses or similar reductions, and are personalised to the owner.
   - level: 4
     description: |-
-      Seen it all before 1/day - Acts as a knowledge based major prayer about a ward/creature/similar that mercenaries may have chatted about in the tavern (40,3)
+      Seen it all before 1/day – Acts as a knowledge based major prayer about a ward/creature/similar that mercenaries may have chatted about in the tavern (40,3)
   - level: 5
     description: |-
-      Word of Warning - Acts as a pre-dungeon lucky idea about what equipment would be useful to have.
+      Word of Warning – Acts as a pre-dungeon lucky idea about what equipment would be useful to have.
   - level: 6
-    description: Contacts now grants 12 ISP of equipment
+    description: |-
+      Contacts now grants 12 ISP of equipment
 post_6th:
-  - name: Extra Power
-    cost: 20
-    max: 5
-    description: +2 power of scrolls
-  - name: Extra ISP
-    cost: 20
-    max: 3
-    description: +2 ISP for Contacts
+  - description: |-
+      May buy extra power for scrolls at 20 points per 2 power, max 5.
+  - description: |-
+      May buy extra ISP for Contacts at 20 points per 2 ISP, max 3.

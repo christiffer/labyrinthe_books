@@ -5,29 +5,28 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Armour Mastery may now be applied vs. the relevant Pure Weapons (if the armour would normally apply to them) e.g. Armour Mastery vs. Sharp can apply vs. a Pure Sword.
+      Armour Mastery may now be applied vs. the relevant Pure Weapons (if the armour would normally apply to them) e.g. Armour Mastery vs. Sharp can apply vs. a Pure Sword. Abilities in this class only apply if a character is wearing Medium or Heavy Armour.\
+      Must have Smithing skill.\
+      May never leave the Warrior Bracket.
   - level: 2
     description: |-
       Gains + 1 point of Armour Mastery vs. Sharp and Blunt, stacking with published Armour Masteries.
   - level: 3
-    description: Taking the Hit 1/3 Levels - As the Warrior Ability. (40,2)
+    description: |-
+      Taking the Hit 1/3 Levels – As the Warrior Ability. (40,2)
   - level: 4
     description: |-
       \+ 2 Points (total) of Armour Mastery vs. Sharp and Blunt, stacking with published Armour Masteries.
   - level: 5
     description: |-
-      Armoured Defence 1/day - Grants a five minute Rockskin style reduction to any weapon blow that the user's armour applies vs. (100,1)
+      Armoured Defence 1/day – Grants a five minute Rockskin style reduction to any weapon blow that the user’s armour applies vs. (100,1)
   - level: 6
     description: |-
       Now gains +3 (total) points of Armour Mastery vs. Sharp and Blunt, stacking with published Armour Masteries.
-notes:
-  - |-
-    Abilities in this class only apply if a character is wearing Medium or Heavy Armour.
-  - Must have Smithing skill.
-  - May never leave the Warrior Bracket.
 post_6th:
+  - description: |-
+      If the Character is also a 6th Level Master at Arms they may purchase the following on table 10:
   - name: Empower Armour
     cost: 150
-    table: 10
     description: |-
-      Any master crafted armour worn is now considered to be +0 magic and + 0 Spirit. Requires 6th Level Master at Arms.
+      Any master crafted armour worn is now considered to be +0 magic and + 0 Spirit.

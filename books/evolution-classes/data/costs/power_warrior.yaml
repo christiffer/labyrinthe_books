@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Power Warrior
+options:
+  - class: Cavalier
+    costs: [120, 240, 350, 450, 550, 700, 900, 1100]
+  - class: Devout Believer
+    costs: [15, 50, 75, 90, 125, 280]
+  - class: Paladin
+    costs: [120, 240, 360, 480, 600, 750, 900, 1050]
+    notes: Jewel Only
+  - class: Unholy Champion
+    costs: [120, 240, 360, 480, 600, 750, 900, 1050]
+    notes: Gem Only
+  - class: Warlock
+    costs: [75, 150, 225, 300, 375, 450, 600, 750]
+    notes: of own colour only
+  - class: Warrior
+    costs: [50, 70, 90, 110, 180, 380, 500, 700]
+  - class: Wizard*
+    costs: [100, 180, 260, 340, 420, 675, 900, 1150]
+    notes: of own colour only

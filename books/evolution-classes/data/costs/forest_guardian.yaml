@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Forest Guardian
+options:
+  - class: Assassin
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Battle Priest
+    costs: [100, 145, 260, 370, 480, 575, 725, 950]
+  - class: Bounty Hunter
+    costs: [40, 50, 110, 180, 260, 310]
+  - class: Crusading Priest
+    costs: [90, 130, 220, 310, 380, 470, 570, 800]
+  - class: Defender of the Faith
+    costs: [50, 60, 70, 80, 90, 130]
+  - class: Devout Druid
+    costs: [50, 105, 160, 225, 280, 430]
+  - class: Druid
+    costs: [30, 50, 70, 90, 120, 160, 200, 275]
+  - class: Guardian of Nature
+    costs: [50, 60, 200, 280, 290, 350]
+  - class: Leywalker
+    costs: [25, 125, 175, 225, 275, 300, 400, 550]
+  - class: One with Nature
+    costs: [30, 150, 325, 425, 525, 650]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Ranger
+    costs: [50, 100, 150, 200, 250, 300, 350, 550]
+  - class: Spiritual Warrior
+    costs: [80, 90, 160, 170, 180, 280, 350, 550]
+  - class: Thug
+    costs: [25, 125, 170, 215, 260, 330, 400, 525]
+  - class: Warrior
+    costs: [40, 50, 70, 90, 120, 320, 450, 650]
+  - class: Warrior Priest
+    costs: [150, 200, 325, 450, 560, 685, 850, 1100]
+  - class: Wizard
+    costs: [110, 185, 310, 435, 580, 880, 1150, 1400]

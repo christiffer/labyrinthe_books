@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Thaumaturge
 description: |-
-  The Thaumaturge class represents the development of a dedicated wizard's magical powers - a wizard who is a full Thaumaturge can truly claim to be a master of magic. Wizards who purchase this class cannot ever enter the Warrior or Scout brackets.
+  The Thaumaturge class represents the development of a dedicated wizard's magical powers - a wizard who is a full Thaumaturge can truly claim to be a master of magic. As such, Wizards who purchase this class cannot ever enter the Warrior or Scout brackets.
 levels:
   - level: 1
     description: |-

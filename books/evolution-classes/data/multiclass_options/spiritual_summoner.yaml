@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Spiritual Summoner
 description: |-
-  It is not difficult for a priest to summon Undead, indeed many can conjure Ghouls or Wights, but the Summoner has found ways to reach beyond the simple acts of calling the dead and has mastered the art. Must be able to cast all handbook necromancy miracle and be major sphere necromancy.
+  It is not difficult for a priest to summon Undead, indeed many can conjure Ghouls or Wights, but the Summoner has found ways to reach beyond the simple acts of calling the dead and has mastered the art. **Must be able to cast all handbook necromancy miracle and be major sphere necromancy.**
 levels:
   - level: 1
     description: |-
@@ -17,7 +17,7 @@ levels:
     description: Now gains 1 spirit off all Necromancy Sphere/Tree miracles.
   - level: 6
     description: |-
-      Focussed Command: 1/3 Levels - The control on one published summoned/raised undead will now last until it is destroyed. (40,2)
+      Focussed Command 1/3 Levels – The control on one published summoned/raised undead will now last until it is destroyed. (40,2)
 post_6th:
   - description: |-
       May buy innates of advance Necromancy miracles at 10 points per spirit point, or 7 points if either form of Devotion is owned.

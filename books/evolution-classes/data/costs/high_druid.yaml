@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: High Druid
+options:
+  - class: Arch Druid
+    costs: [15, 90, 150, 280, 390, 580]
+  - class: Devout Druid
+    costs: [40, 85, 125, 165, 210, 350]
+  - class: Leywalker
+    costs: [25, 125, 175, 225, 275, 300, 400, 550]
+  - class: Natural Artisan
+    costs: [40, 130, 270, 370, 400, 500]
+  - class: One With Nature
+    costs: [30, 150, 300, 400, 500, 600]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Pure Priest
+    costs: [75, 150, 225, 300, 375, 500, 650, 850]
+  - class: Ranger
+    costs: [50, 100, 150, 200, 250, 300, 450, 650]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]

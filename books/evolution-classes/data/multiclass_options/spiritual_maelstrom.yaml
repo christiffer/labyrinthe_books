@@ -8,7 +8,7 @@ levels:
       Gains +3 spirits /level solely for the use of Force Tree and Sphere miracles these spirits are not cumulative with any other multiclass, **OR** gains 4 spirits /level of innates chosen at the start of the day from any Force Tree or Sphere miracle possessed.
   - level: 2
     description: |-
-      Expertise Spirit Bolt: After the casting of a Spirit Bolt miracle may add a 2nd Spirit Bolt to the end with just the verbal ‘Spirit Bolt’, which is also reduced in cost by 1spirit.
+      Expertise Spirit Bolt: After the casting of a Spirit Bolt miracle may add a 2nd Spirit Bolt to the end with just the verbal ‘Spirit Bolt’, which is also reduced in cost by 1 spirit.
   - level: 3
     description: |-
       -1 Spirit cost casting handbook Force Tree miracles, non cumulative with any other reduction in cost, bar Expertise Spirit Bolt gained from this class. Minimum 1 spirit. This reduction may be used by spirit warriors/wayfinders when assigning innates using spirits in this class or similar.
@@ -30,4 +30,4 @@ post_6th:
   - name: Reveal Spiritual Might
     cost: 60
     description: |-
-      From Gauge Spirit. Costs 3 tblp and reveals a targets level of resistance to force spirits.
+      From Gauge Spirit. Costs 3 tblp and reveals a target's level of resistance to force spirits.

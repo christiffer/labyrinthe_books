@@ -7,7 +7,7 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains +1 casting level for purposes of Dispels and Negation only. If not a 1st-Colour Grey Wizard, gains 2nd-Colour Grey, in all ways as tables (may not purchase Elemental Apprentice series, the character’s base 5 specialist slots are replace by 3 specialist glyphs of each elemental colour bar opposite, etc.).
+      Gains +1 casting level for purposes of Dispels and Negation only. If not a 1st-Colour Grey Wizard, gains 2nd-Colour Grey, in all ways as tables (may not purchase Elemental Apprentice series, the character’s base 5 specialist slots are replaced by 3 specialist glyphs of each elemental colour bar opposite, etc.).
   - level: 2
     description: |-
       Gains Dispel 11-15 glyphs. +1 MAC.

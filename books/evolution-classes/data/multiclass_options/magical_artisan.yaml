@@ -4,7 +4,7 @@ description: |-
   Most Wizards can learn to craft artefacts. A few however excel at this, binding the elements as not just mere trinkets but as true objects of power.
 levels:
   - level: 1
-    description: Gains + 1% chance per level for crafting Magical Items (Not teaching Scrolls)
+    description: Gains +1% chance per level for crafting Magical Items (Not teaching Scrolls)
   - level: 2
     description: ½ level loss from crafting Magical items.
   - level: 3

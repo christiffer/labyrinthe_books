@@ -10,7 +10,7 @@ levels:
     description: Gains 1 spirit off casting Handbook Dismissal Sphere miracles.
   - level: 3
     description: |-
-      When Dismissing undead no longer needs to close to within 9ft to complete the dismiss. Word of Banishment 1/day – May cast a handbook dismissal miracle so it effects all undead with the chosen name within 20ft. Costs triple spirits to cast and does not require them to be backed to a wall. (75,1)
+      When Dismissing undead no longer needs to close to within 9ft to complete the dismiss. Word of Banishment 1/day – May cast a handbook dismissal miracle so it affects all undead with the chosen name within 20ft. Costs triple spirits to cast and does not require them to be backed to a wall. (75,1)
   - level: 4
     description: No Damage Casting Dismissal Sphere miracles.
   - level: 5

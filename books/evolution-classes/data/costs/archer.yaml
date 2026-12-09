@@ -5,9 +5,9 @@ options:
     costs: [30, 55, 75, 190, 220, 450]
   - class: Assassin
     costs: [25, 125, 175, 225, 275, 350, 470, 600]
-  - class: Battle-Master – O Class
+  - class: Battlemaster – O Class
     costs: [60, 120, 190, 330, 480, 710]
-  - class: Battle-Master – E Class
+  - class: Battlemaster – E Class
     costs: [60, 120, 190, 300, 370, 660]
   - class: Bounty Hunter
     costs: [40, 100, 180, 260, 340, 400]

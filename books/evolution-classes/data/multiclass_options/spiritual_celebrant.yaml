@@ -19,7 +19,7 @@ levels:
     description: No Damage Casting Benediction Tree and Sphere miracles
   - level: 6
     description: |-
-      How counts as a Hospitaller when casting Blesses, so that may cast permanent Blesses as detailed in Words from Above. Level 3 spirit reduction now equally applies to any Benediction Sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost.
+      Now counts as a Hospitaller when casting Blesses, so that may cast permanent Blesses as detailed in Words from Above. Level 3 spirit reduction now equally applies to any Benediction Sphere miracle, to a minimum of 1 spirit, non cumulative with any other reduction in spirit cost.
 post_6th:
   - description: |-
       May buy innates of ‘advanced’ benediction sphere miracles at 10pts/spirit point, or 7pts/spirit point if either form of Devotion is owned.

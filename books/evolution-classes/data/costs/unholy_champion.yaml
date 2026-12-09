@@ -5,7 +5,7 @@ options:
     costs: [10, 20, 30, 40, 50, 100, 150, 200]
   - class: Assassin
     costs: [20, 115, 160, 205, 250, 325, 425, 550]
-  - class: Battlemaster - B Class
+  - class: Battlemaster – B Class
     costs: [80, 140, 210, 360, 435, 700]
   - class: Battlemaster – E Class
     costs: [80, 140, 210, 330, 405, 710]

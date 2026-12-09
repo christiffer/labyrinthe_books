@@ -5,7 +5,7 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains +3 spirits /level solely for the sole use of Dominion Tree and Sphere miracles these spirits are not cumulative with any other multi-class, **OR** gains 4 spirits /level of innates chosen at the start of the day from any Dominion Tree or Sphere miracle possessed.
+      Gains +3 spirits /level solely for the use of Dominion Tree and Sphere miracles these spirits are not cumulative with any other multi-class, **OR** gains 4 spirits /level of innates chosen at the start of the day from any Dominion Tree or Sphere miracle possessed.
   - level: 2
     description: |-
       Expertise Cursing: May stack the effects of one Damn [Temp Curse] with the effects of one Curse, applies to both the malign and benign castings.
@@ -27,4 +27,4 @@ post_6th:
   - name: Eye for Weakness
     cost: 60
     description: |-
-      From Gauge spirit. Costs 3 TBLP and reveals a targets level of resistance to Dominion miracles.
+      From Gauge spirit. Costs 3 TBLP and reveals a target's level of resistance to Dominion miracles.

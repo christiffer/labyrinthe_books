@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Art of War
 description: |-
-  Many warriors learn how to disarm opponents, or stun them, or even knock them back. A few however seek to master these ways and take advantages of opponents’ weaknesses.
+  Many warriors learn how to disarm opponents, or stun them, or even knock them back. A few however seek to master these ways and take advantage of opponents’ weaknesses.
 levels:
   - level: 1
     description: |-

@@ -5,7 +5,7 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Gains + 1% chance per level for crafting Neuronic items.
+      Gains +1% chance per level for crafting Neuronic items.
   - level: 2
     description: |-
       ½ level loss from crafting Neuronic items.

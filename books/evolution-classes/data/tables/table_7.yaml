@@ -29,7 +29,7 @@
   available: ALL
   cost: 100
   description: |-
-    Sixth Sense – Prohibits the need for the character to role-play something that appears in the characters rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6).
+    Sixth Sense – Prohibits the need for the character to role-play something that appears in the character's rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6).
 - index: Resistance!Magic/Spirits!10th Level
   available: ALL
   cost: "+120"
@@ -44,13 +44,13 @@
   description: |-
     “War Cry” negates one listed stopping effect and grants immunity to that effect for the following five minutes x1/day (NB this ability can no longer be purchased multiple times)
 - index: Extra TBLP/LOC!4th Level
-  available: ALL bar Warrior Sub class
+  available: ALL bar Warrior Subclass
   cost: "+50"
-  description: 4th Extra Level of tblp/loc., take able only once on this table (max +5/2)
+  description: 4th Extra Level of tblp/loc., takeable only once on this table (max +5/2)
 - index: Extra TBLP/LOC!5th Level
-  available: ALL bar Warrior Sub class
+  available: ALL bar Warrior Subclass
   cost: "+60"
-  description: 5th Extra Level of tblp/loc., take able only once on this table (max +5/2)
+  description: 5th Extra Level of tblp/loc., takeable only once on this table (max +5/2)
 - index: 'Live to Minus!2: 12 TBLP'
   available: ALL bar Wizard
   cost: "+50"

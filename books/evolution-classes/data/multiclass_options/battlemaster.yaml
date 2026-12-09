@@ -55,7 +55,7 @@ versions:
       - level: 3
         description: |-
           Base damage with weapon is increased by 3 pts, to 12 pts if a bastard weapon otherwise to 15 pts.\
-          Heroic Combat x 1/3 levels. Normal max damage is exceeded by the base damage increases gained from this class. This increase lasts 5minutes and works in combination with other published temp increases only.
+          Heroic Combat x 1/3 levels. Normal max damage is exceeded by the base damage increases gained from this class. This increase lasts 5 minutes and works in combination with other published temp increases only.
       - level: 4
         description: |-
           Disarm x1/2 levels (20, ∞). +1 mastery for the purpose of Disarms only.
@@ -88,11 +88,11 @@ versions:
           Grand Weapon Break x1/day May enhance one innate Weapon Break such that it works as per a Grand Breaking Blow [Grand Tanashiwara] but only against weapons, shields or armour. (75,1)
 post_6th:
   - description: |-
-      There are various post Battle-Master abilities listed in En-Garde, however below are some additional ones specific to the class abilities. They are available to any variant of Battle-Master.
+      There are various post Battlemaster abilities listed in En-Garde, however below are some additional ones specific to the class abilities. They are available to any variant of Battle-Master.
   - name: Greater Blade-Fury
     cost: 50
     description: |-
-      When using a Blade Fury may instead chose to gain 1/6th off Weapon Blows. This only applies to the innates gained from the basic class and not any points requests that do not specifically mention this ability.
+      When using a Blade Fury may instead choose to gain 1/6th off Weapon Blows. This only applies to the innates gained from the basic class and not any points requests that do not specifically mention this ability.
   - name: Eye for an Opponent
     cost: 50
     description: |-

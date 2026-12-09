@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Fury Within
 description: |-
-  Warriors often find focussing their inner anger and unleashing it helps against the most powerful foes. Those that give in to this rage often die rapidly, but those that master it find that is can become their most powerful tool. *Those that take this class may not also be a Berserker.*
+  Warriors often find focussing their inner anger and unleashing it helps against the most powerful foes. Those that give in to this rage often die rapidly, but those that master it find that it can become their most powerful tool. *Those that take this class may not also be a Berserker.*
 levels:
   - level: 1
     description: |-
@@ -13,7 +13,7 @@ levels:
     description: Cold Rage (as per the Warrior specialist skill) Once per 30 minutes.
   - level: 4
     description: |-
-      When using a 50% or greater rage gains + 1 Max Damage as per Adrenal Surge, so not stacking with it.
+      When using a 50% or greater rage gains +1 Max Damage as per Adrenal Surge, so not stacking with it.
   - level: 5
     description: Now gains +12/4 temp life (from +6/2).
   - level: 6

@@ -52,7 +52,7 @@
 - index: Extra TBLP/LOC!3rd Level
   available: ALL bar Warrior Subclass
   cost: "+50"
-  description: 3rd Extra Level of tblp/loc, take able only once on this table (max +5/2).
+  description: 3rd Extra Level of tblp/loc, takeable only once on this table (max +5/2).
 - index: Magical AC!1
   available: ALL bar Priest
   cost: 150

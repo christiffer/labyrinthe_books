@@ -5,7 +5,10 @@
     "pre-commit@latest",
     "liberation_ttf@latest",
     "poppler-utils@latest",
-    "yq-go@latest"
+    "yq-go@latest",
+    "typstyle@latest",
+    "yamlfmt@latest",
+    "check-jsonschema@latest"
   ],
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"

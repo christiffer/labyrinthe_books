@@ -26,8 +26,12 @@ status=0
 declare -A files_by_schema=()
 while IFS= read -r -d '' file; do
   [[ "$(head -n 1 "$file")" =~ ^#\ yaml-language-server:\ \$schema=(.+)$ ]] || continue
-  schema="$(realpath -m --relative-to=. "$(dirname "$file")/${BASH_REMATCH[1]}")"
+  # Normalise the path (without GNU-only realpath flags) so files that name
+  # the same schema are checked together.
+  schema="$(dirname "$file")/${BASH_REMATCH[1]}"
   if [[ -f "$schema" ]]; then
+    schema="$(cd "$(dirname "$schema")" && pwd)/$(basename "$schema")"
+    schema="${schema#"$root"/}"
     files_by_schema["$schema"]+="$file"$'\n'
   else
     echo "$file: no such schema: $schema" >&2

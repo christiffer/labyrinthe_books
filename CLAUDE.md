@@ -8,17 +8,15 @@ This repository contains Typst source files for Labyrinthe live role-playing gam
 
 ## Build Commands
 
-Build a specific rulebook locally:
+The toolchain (pinned typst, pre-commit, Liberation fonts) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
 ```sh
-cd typst/
-typst compile classes.typ           # Build Evolution (Classes) book
-typst compile races.typ             # Build Evolution (Races) book
+devbox run build              # all books -> build/<book>.pdf
+devbox run build classes      # one book (classes | races)
+devbox run watch classes      # rebuild on change
+devbox run check              # pre-commit on all files + build everything
+VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-
-With version metadata (as used in CI):
-```sh
-typst compile classes.typ --input version=1.0.0 --input date="Jan 2026"
-```
+`scripts/build.sh` does the actual work. It treats any top-level `typst/*.typ` file that calls `#document(` as a book.
 
 ## Architecture
 

@@ -1,0 +1,155 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-12-05T08:39:45Z",
+      "resolved": "github:NixOS/nixpkgs/81aaf405385a4a2b475fa9983647adf5e057f87b?lastModified=1796459985&narHash=sha256-AZFmkgxVzf8pAhn1IBXYyU2NJbHI5o0zg%2B6ptEIfHbA%3D"
+    },
+    "liberation_ttf@latest": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#liberation_ttf",
+      "source": "devbox-search",
+      "version": "2.1.5",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/l30dd9bzlsss4fayh0fq2rc8nkcha3p3-liberation-fonts-2.1.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/l30dd9bzlsss4fayh0fq2rc8nkcha3p3-liberation-fonts-2.1.5"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/rakqf45b2ywckffxsps0mzlxyvirkpf4-liberation-fonts-2.1.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/rakqf45b2ywckffxsps0mzlxyvirkpf4-liberation-fonts-2.1.5"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9wyznvhb5y705rxrg7qxg25qwy1xyffv-liberation-fonts-2.1.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/9wyznvhb5y705rxrg7qxg25qwy1xyffv-liberation-fonts-2.1.5"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/kp5lps9p6rz35cqqgjxm39qgb0bfdzf7-liberation-fonts-2.1.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/kp5lps9p6rz35cqqgjxm39qgb0bfdzf7-liberation-fonts-2.1.5"
+        }
+      }
+    },
+    "pre-commit@latest": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#pre-commit",
+      "source": "devbox-search",
+      "version": "4.7.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/8ggrd35gys8qljsjzpw2vca4ivq4dxc9-pre-commit-4.7.0",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/1fffdskg6p9cmz3dyq93844cbhn4idr2-pre-commit-4.7.0-dist"
+            }
+          ],
+          "store_path": "/nix/store/8ggrd35gys8qljsjzpw2vca4ivq4dxc9-pre-commit-4.7.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/vjz6xpc7gm1i6xzpwmdmb651dwmspaqy-pre-commit-4.7.0",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/06ph7h9gzb81d9sw2rch1kwphiid7qnm-pre-commit-4.7.0-dist"
+            }
+          ],
+          "store_path": "/nix/store/vjz6xpc7gm1i6xzpwmdmb651dwmspaqy-pre-commit-4.7.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/aysksyhjdyqpja2cbvhhgn1cqm3s5plm-pre-commit-4.7.0",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/1lljj8li2qhfbmqcl0yw9v56yai3r94v-pre-commit-4.7.0-dist"
+            }
+          ],
+          "store_path": "/nix/store/aysksyhjdyqpja2cbvhhgn1cqm3s5plm-pre-commit-4.7.0"
+        }
+      }
+    },
+    "typst@0.15.0": {
+      "last_modified": "2026-07-08T21:13:06Z",
+      "resolved": "github:NixOS/nixpkgs/389ed85304b281ca7f306cf8a1eb4378651ca44e#typst",
+      "source": "devbox-search",
+      "version": "0.15.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/696g01wqck7cl8g46x01vwwlp44yv7js-typst-0.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/696g01wqck7cl8g46x01vwwlp44yv7js-typst-0.15.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/cs51yy3n6gf7vn4fgcriga17w48793h0-typst-0.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/cs51yy3n6gf7vn4fgcriga17w48793h0-typst-0.15.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6pm5z01y3flsxch1p1vcrkmisqgiax2b-typst-0.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/6pm5z01y3flsxch1p1vcrkmisqgiax2b-typst-0.15.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/8k45s27wdvynygn8vdkbqv8mjchqz8xk-typst-0.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/8k45s27wdvynygn8vdkbqv8mjchqz8xk-typst-0.15.0"
+        }
+      }
+    }
+  }
+}

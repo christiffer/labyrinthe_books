@@ -1,0 +1,24 @@
+# Order of the cost tables in the book: the general "any" tables, then priests,
+# then the individual classes A–Z. Every file in this folder must be listed here
+# (scripts/generate.sh checks it). Names are file names without the extension.
+- any
+- any_of_goodly_alignment
+- any_herbalist_tendency
+- any_non_mana_user
+- any_non_tribal
+- 1st_class_neuronic_bracket
+- any_warrior_subclass
+- priest_any
+- priest_evil
+- priest_goodly
+- priest_neutral
+- archer
+- armoured_priest
+- artificer
+- assassin
+- awakener
+- battle_priest
+- beggar_hanot
+- beggar_kallah
+- budoka
+- cavalier

@@ -1,4 +1,4 @@
-=== Ancient Folk
+== Ancient Folk
 
 An ancient race which believes that it once ruled Labyrinthia, most Ancient Folk are now bitter wanderers who hate the upstart Empire and treat most other races with contempt. In all likelihood the Ancient Folk, as the citizens of Labyrinthia call them, are the result of Convergences where they were forced to drag their lands from other worlds which were on the brink of destruction to Primus.
 
@@ -22,17 +22,15 @@ Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Pr
 
 They however gain access to Ward Pacts, detailed below, that were forged in the years gone by.
 
-==== Ancient Folk Houses
+=== Ancient Folk Houses
 
 Over time two main Ancient Folk Houses have been established with slightly different stats to normal. The houses are:
 
-===== The Cloud Way
-Their great bastion sits in the Brandin Mountains and they have forged close ties with the Empire and the Baronies. The result is that those that choose to start as members of the Cloud Way are not Outlawed. However they are required to follow the traditions of the Way which means their basic pacts are chosen for them as Undead at 2nd level, Wyverns at 4th level, Dwarves at 6th level, and their 8th level pact may be selected freely. Pacts with Dwarves and Wyverns function in the same manner as other pacts, with Dwarves covering all subspecies of Dwarf.
+The Cloud Way ~ Their great bastion sits in the Brandin Mountains and they have forged close ties with the Empire and the Baronies. The result is that those that choose to start as members of the Cloud Way are not Outlawed. However they are required to follow the traditions of the Way which means their basic pacts are chosen for them as Undead at 2nd level, Wyverns at 4th level, Dwarves at 6th level, and their 8th level pact may be selected freely. Pacts with Dwarves and Wyverns function in the same manner as other pacts, with Dwarves covering all subspecies of Dwarf.
 
-===== House D'treal
-Found off the western coast of the Empire, this House has struck bargains with the Empress and the Throne of the Glass. The result is that members of the House gain Pact with Glass (as per the post 8th system) for free, though it takes a pact slot as normal. Members of the House must be Noble Exhumanitas (as detailed later), though it is possible to be a \"Younger Sibling\" to an already existing member of the House.
+House D'treal ~ Found off the western coast of the Empire, this House has struck bargains with the Empress and the Throne of the Glass. The result is that members of the House gain Pact with Glass (as per the post 8th system) for free, though it takes a pact slot as normal. Members of the House must be Noble Exhumanitas (as detailed later), though it is possible to be a \"Younger Sibling\" to an already existing member of the House.
 
-==== Ward Pacts
+=== Ward Pacts
 
 An Ancient Folk gains certain 'pacts' with other-worldly creatures as they gain levels. These pacts are gained at second, fourth, six and eighth level. They are gained at no cost, and once a player has chosen a level's pact it may never be changed.
 
@@ -54,7 +52,7 @@ The ward pacts standardly available to Ancient Folk are listed below. It is poss
 
 *Elvenkind* - May be any one of fire, air, earth, water, light, dark, drowe, winter, twilight or wood elves. Draves and Faeries may not be pacted, nor may Seasonal, Onyx or Jade Elves.
 
-==== Post 8th Level Development:
+=== Post 8th Level Development
 
 The Ancient Folk are the product of an old and tired gene pool, and thus do not have the ability to acquire neuronics. In addition, all costs for acquiring additional life points or strength are raised by 50%. It is not possible for them to acquire +2 strength.
 

@@ -1,4 +1,4 @@
-=== Dwarves
+== Dwarves
 An ancient race that normally lives in the hills and mountains. Some live within the tunnels that stretch across Primus. They are a hardy people, and while often short and broad this is not always the case.
 
 Dwarves are subject to the following restrictions:

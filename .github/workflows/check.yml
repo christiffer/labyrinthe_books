@@ -25,7 +25,7 @@ jobs:
         with:
           enable-cache: true
 
-      - name: Lint and build all books
+      - name: Lint and build all books and the web site
         run: devbox run check
 
       - name: Compare PDFs with the base branch
@@ -50,7 +50,7 @@ jobs:
             echo "$marker"
             cat build/compare/summary.md
             echo
-            echo "<sub>Commit ${HEAD_SHA::7}. PDFs and changed-page images are in the [Check run]($RUN_URL) artifacts (\`rulebooks\`, \`pdf-compare\`).</sub>"
+            echo "<sub>Commit ${HEAD_SHA::7}. PDFs, changed-page images and the web site are in the [Check run]($RUN_URL) artifacts (\`rulebooks\`, \`pdf-compare\`, \`site\`).</sub>"
           } >"$body"
           id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
             --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | tail -n1)
@@ -66,6 +66,15 @@ jobs:
         with:
           name: rulebooks
           path: build/*.pdf
+          if-no-files-found: ignore
+
+      - name: Upload the web site
+        # Download and serve it to preview (search needs a web server):
+        # unzip site.zip -d site && python3 -m http.server -d site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: build/site/
           if-no-files-found: ignore
 
       - name: Upload changed pages

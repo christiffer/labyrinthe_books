@@ -103,6 +103,44 @@
         }
       }
     },
+    "pagefind@1.6.0": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#pagefind",
+      "source": "devbox-search",
+      "version": "1.6.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/nr8bvfm09l9z96svvfxd350kyqlpq6m7-pagefind-extended-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/nr8bvfm09l9z96svvfxd350kyqlpq6m7-pagefind-extended-1.6.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/757drmnwlxb06ya7dd7fax84hcvjdxhd-pagefind-extended-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/757drmnwlxb06ya7dd7fax84hcvjdxhd-pagefind-extended-1.6.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/dm5rkcnxlbl3ls5gj38ny1r07pdp0h12-pagefind-extended-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/dm5rkcnxlbl3ls5gj38ny1r07pdp0h12-pagefind-extended-1.6.0"
+        }
+      }
+    },
     "poppler-utils@latest": {
       "last_modified": "2026-12-03T14:10:04Z",
       "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#poppler-utils",

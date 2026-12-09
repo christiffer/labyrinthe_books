@@ -7,11 +7,12 @@ This repository contains the source files for a series of rulebooks for the Laby
 *   `books/`: one folder per rulebook.
     *   `books/evolution-classes/`: "Evolution (Classes)".
     *   `books/evolution-races/`: "Evolution (Races)".
-    *   Each book has a `main.typ` (title, cover and chapter order), `chapters/` (the text) and `data/` (tables and class data). Chapters such as the multiclass options include every file in their data folder automatically: add a file, run `devbox run generate` (the pre-commit hook does it too), and it appears in the book.
+    *   Each book has a `book.yaml` (title, cover and chapter order), a `main.typ` that renders it as a PDF, `chapters/` (the text) and `data/` (tables and class data). Chapters such as the multiclass options include every file in their data folder automatically: add a file, run `devbox run generate` (the pre-commit hook does it too), and it appears in the book.
     *   `books/lib/`: the template and components every book shares.
+    *   `books/site.typ`: the web site, built from the same chapters and data.
 *   `scripts/`: build and comparison scripts, run through Devbox (see below).
 
-To add a book, create `books/<name>/main.typ` that uses the shared `book()` template (copy an existing book's `main.typ`). The build and CI pick it up automatically.
+To add a book, create `books/<name>/` with a `book.yaml`, a `main.typ` and its `chapters/` (copy an existing book's `book.yaml` and `main.typ`, and change the name in `main.typ`). The build, the web site and CI pick it up automatically.
 
 ### Data files
 
@@ -30,12 +31,21 @@ The toolchain is managed with [Devbox](https://www.jetify.com/devbox). It pins t
 devbox run build            # build every book into build/<book>.pdf
 devbox run build evolution-classes  # build one book
 devbox run watch evolution-classes  # rebuild a book whenever a file changes
+devbox run site             # build the web site into build/site/
+devbox run site --serve     # build the web site and open it at http://localhost:1414
+devbox run site --watch     # rebuild the web pages whenever a file changes (http://localhost:3000)
 devbox run check            # run the formatting/validation hooks and build everything (warnings fail)
 devbox run compare          # show which rendered pages differ from origin/main (or: compare <ref>)
 devbox run generate         # after adding, removing or renaming a data file: update the generated file lists
 ```
 
 `devbox shell` gives you a shell with `typst` and `pre-commit` on the `PATH`. It also installs the git pre-commit hook the first time. If you use [direnv](https://direnv.net/), run `direnv allow` once and the environment loads automatically when you `cd` into the repo.
+
+### Web site
+
+The same sources also build a web site: every book as HTML pages, one per chapter, with a sidebar listing the books, full-text search ([Pagefind](https://pagefind.app)) and a link to each book's PDF. The PDF stays the printable edition. The site only has to be readable, so it doesn't copy the PDF's layout.
+
+It uses Typst's experimental HTML export, so the build allows the "export is experimental" warning. Any other warning, such as "was ignored during HTML export", means a page lost content, and `devbox run check` fails on it. Search only works when the site is served (`--serve`), not when you open the files directly. In `--watch` mode, search and the PDF links don't work.
 
 The cover shows `git describe` as the edition and the current month as the date. To override them, set `VERSION` and `DATE`, e.g. `VERSION=1.0.0 DATE="Jan 2027" devbox run build`.
 
@@ -49,9 +59,9 @@ To release whatever is on `main`, run the **Release** workflow (GitHub → Actio
 gh workflow run release.yml
 ```
 
-It picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs attached (`<book>-<version>.pdf`). `scripts/next-version.sh` prints the version the next release would get.
+It picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs (`<book>-<version>.pdf`) and the web site (`site-<version>.zip`) attached. To read the site, unzip it and serve the folder, e.g. `python3 -m http.server -d site`. `scripts/next-version.sh` prints the version the next release would get.
 
-You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`). It must be `vYY.MM.N`. A suffix such as `-rc1` publishes it as a pre-release. Every pull request also builds the books: the PDFs are a downloadable artifact of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch.
+You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`). It must be `vYY.MM.N`. A suffix such as `-rc1` publishes it as a pre-release. Every pull request also builds the books: the PDFs and the web site are downloadable artifacts of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch.
 
 ## Contributing
 

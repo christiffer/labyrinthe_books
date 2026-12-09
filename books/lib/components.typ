@@ -328,7 +328,7 @@
     text(size: 20pt, weight: "bold")[#l],
     text(font: font, size: 20pt, fallback: false)[#l],
   )
-  block(breakable: false, table(
+  let t = block(breakable: false, table(
     columns: (1fr,) * 4,
     align: center + horizon,
     inset: 8pt,
@@ -336,4 +336,8 @@
       .map(i => (..cell(letters.at(i)), ..cell(letters.at(i + 13))))
       .flatten(),
   ))
+  // HTML can't use the font, so the web site shows the table as an SVG image.
+  context if target() == "html" { html.frame(block(width: 12cm, t)) } else {
+    t
+  }
 }

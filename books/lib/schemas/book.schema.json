@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Book",
+  "description": "A book's metadata (books/<book>/book.yaml), read by book-pdf() for the PDF and by books/site.typ for the web site.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "cover",
+    "chapters"
+  ],
+  "properties": {
+    "title": {
+      "description": "The book's title, on the cover, in the page header and in the site's sidebar.",
+      "type": "string"
+    },
+    "cover": {
+      "description": "The cover image, relative to the book's folder.",
+      "type": "string"
+    },
+    "chapters": {
+      "description": "The chapters in book order: the names of files in chapters/ without .typ. \"index\" is the book's index (PDF only; the site has search instead).",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$"
+      }
+    }
+  }
+}

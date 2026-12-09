@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: Evolution (Classes)
+cover: assets/cover.jpeg
+chapters:
+  - intro
+  - tables
+  - multiclass
+  - pathing
+  - multiclass_options
+  - costs
+  - index
+  - acknowledgement

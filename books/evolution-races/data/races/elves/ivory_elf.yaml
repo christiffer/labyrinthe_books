@@ -1,0 +1,25 @@
+title: Ivory Elf
+life: |-
+  See High Elf life point table - Elven Archer, Elven Scout Subclass, Elven Warrior, or Elven Wizard depending on class
+alignment: Any Lawful
+makeup: |-
+  Ivory/white-colored skin. Often ivory-colored hair. Wear colors appropriate to their element. Large pointed ears common.
+levels:
+  - level: 1
+    description: Gains Ivory Code Restriction (see Ivory Wizards)
+  - level: 2
+    description: Mark Ally @ will; Traitor's Shield @ will
+  - level: 3
+    description: Ivory Warrior (1 rune) 1/4 levels, may be cast separately or together
+  - level: 6
+    description: Mobility 1/day
+notes: |-
+  Ivory Elves are creatures magically constructed from ivory. They are immune to spiritual effects as they have no spirit. They do not benefit from priestly curing.
+
+  Ivory Elves gain the Ivory Code Restriction at 1st level (see Ivory Wizards section for details).
+
+  All elves share common traits: they don't need to breathe, certain Earthpower Evocations (notably healing) do not affect them. At 6th level they can manufacture Lembas (1/level, 150 grulls permanent or 100 grulls temporary lasting 6 days). Lembas cure 3 TBLP and 1 point to most injured location.
+
+  All elvish equipment must be specially constructed and enchanted, costing double normal purchase price.
+
+  Elves are held together by a spell of mana level equal to half their current maximum TBLP. A Dispel 'n' spell reduces TBLP by 2×n (MAC does not apply). When an elf has a location severed, the smaller section turns into its original element. When an elf dies, it turns into a 'lump' of its original element.

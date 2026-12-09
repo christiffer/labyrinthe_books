@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Defender of the Faith
+description: |-
+  Many priests are required to take up arms in the name of their religion.
+
+  However many hold their religious devotions important enough that they are not willing to spend the time needed to train fully in the arts of battle.
+
+  These 'second rank' warriors of their faiths have spent a little time increasing their martial knowledge, but do not regularly train as do true warriors.
+levels:
+  - level: 1
+    life: 30/10
+    description: Max. AC = 9. 'O' skill as Warrior.
+  - level: 2
+    life: 36/12
+  - level: 3
+    life: 42/14
+    description: '''E'' skill as Warrior.'
+  - level: 4
+    life: 48/16
+    description: '''B'' skill as Warrior.'
+  - level: 5
+    life: 54/18
+  - level: 6
+    life: 60/20
+    description: Warrior Specialist Skill (as Handbook).
+notes:
+  - This class is available to any weapons-using priest class bar Wayfinders.
+  - |-
+    The life scale gained below applies only to priests with base human life -priests of other races instead gain life by level as would a warrior of their own race.
+  - Once taken the priest cannot later multi-class into the warrior bracket.
+post_6th:
+  - name: Warrior of the Faith
+    cost: 60
+    description: |-
+      This allows them to buy Warrior-subclass abilities of up to three tables below their own while they are not in any class bracket bar Priest. However if this ability is bought by a Spirit Warrior, they may buy as Warrior up to three tables below their own, and as Warrior sub-class up to their own table, while they are not in any class bracket bar Priest.

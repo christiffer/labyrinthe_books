@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Art of War
+description: |-
+  Many warriors learn how to disarm opponents, or stun them, or even knock them back. A few however seek to master these ways and take advantages of opponents' weaknesses.
+levels:
+  - level: 1
+    description: Gains 3 casting stamina per level for use with flick of the wrist only.
+  - level: 2
+    description: May now use Flick of the Wrist 1/10 minutes.
+  - level: 3
+    description: Stunning Blow from Flick of the Wrist is no longer level based.
+  - level: 4
+    description: |-
+      May now use Flick of the Wrist to inflict a non-level based flesh and blood Silence lasting 10 seconds.
+  - level: 5
+    description: |-
+      May now use Flick of the Wrist twice per 10 minutes; however the second use costs 6 TBLP extra.
+  - level: 6
+    description: May now use Flick of the Wrist to inflict Shattering Blow for 6 extra life.
+notes:
+  - Must have Flick of the Wrist.
+  - May not leave the Warrior Bracket.
+post_6th:
+  - name: Knock Down
+    cost: 75
+    table: 10
+    description: Flick of the Wrist may now be used to Inflict Knock Down.

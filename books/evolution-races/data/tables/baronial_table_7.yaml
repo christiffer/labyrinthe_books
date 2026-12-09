@@ -1,0 +1,13 @@
+title: Baronial Table 7
+prerequisite: 650pts
+entries:
+  - available: Duidoin
+    cost: 25*
+    description: Additional uses of Consume Primal Vitae
+  - available: Blauz
+    cost: 60
+    description: Loud Screamer – Terror scream ability is no longer level based.
+  - available: Ggrutuck
+    cost: 80
+    description: |-
+      Mighty Thews – The Ggrutuck are a strong and naturally resilient race. Once purchased a Ggrutuck's locational life is calculated as half their permanent TBLP (before Items and temporary abilities).

@@ -1,0 +1,15 @@
+title: Tribal Table 3
+prerequisite: 250pts
+entries:
+  - available: Orc
+    cost: 30
+    description: Immunity to +/- D.A.C. in light or darkness
+  - available: Orc
+    cost: 60
+    description: See through All forms of Supernatural Darkness
+  - available: Orc, Ogre, Troll
+    cost: 50
+    description: Insensitive Skin - touch/contact poisons and potions have no effect
+  - available: Orc, Ogre, Troll
+    cost: "+80"
+    description: Immunity to Poison - from Insensitive Skin

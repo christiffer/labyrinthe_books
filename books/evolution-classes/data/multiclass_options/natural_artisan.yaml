@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Natural Artisan
+description: |-
+  With the dawning of the Third Age and the World Tree returning it became possible for Druids to find the powerful wood and plants they needed to craft trinkets, and now some have chosen to delve deeper into these arts.
+levels:
+  - level: 1
+    description: Gains + 1% chance per level for crafting Earthpower Items.
+  - level: 2
+    description: ½ level loss from crafting Earthpower items.
+  - level: 3
+    description: The cost of each roll is reduced by 10%
+  - level: 4
+    description: |-
+      Place of Power - The artisan has their own place of power. Reducing the number of successful rolls needed by 1 (to a minimum of 1). Does not stack with the CC benefit Place of Power.
+  - level: 5
+    description: The cost of each roll is now reduced by 20% total.
+  - level: 6
+    description: Reciprocates Binding no longer has a 5% penalty if making the item for self.
+post_6th:
+  - name: True Natural Craftsman
+    cost: 100
+    table: 10
+    description: |-
+      May manufacture items with innates of Advanced Evocations. The % penalty is twice that of standard items (e.g. 2% per EP) and the number of rolls is doubled as well (e.g. a 4 EP evocation requires 8 successes).

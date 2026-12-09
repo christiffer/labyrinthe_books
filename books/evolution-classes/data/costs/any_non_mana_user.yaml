@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Any Non Mana User
+options:
+  - class: Devout Believer
+    costs: [10, 40, 60, 70, 100, 250]

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Cavalier
+options:
+  - class: Battlemaster - O
+    costs: [70, 130, 190, 320, 370, 670]
+  - class: Battemaster - B
+    costs: [60, 110, 170, 300, 360, 590]
+  - class: Paladin
+    costs: [100, 200, 300, 400, 500, 600, 725, 850]
+  - class: Powerhouse
+    costs: [40, 85, 135, 185, 245, 310]
+  - class: Spiritual Warrior
+    costs: [120, 150, 220, 240, 350, 510, 600, 725]
+  - class: Valdstayn
+    costs: [50, 100, 150, 200, 250, 350, 500, 650]
+  - class: Vochstelen
+    costs: [50, 100, 175, 225, 350, 475, 600, 750]
+  - class: Warrior
+    costs: [10, 20, 30, 50, 75, 120, 175, 300]
+  - class: Warrior Priest
+    costs: [200, 300, 450, 600, 725, 850, 1000, 1250]

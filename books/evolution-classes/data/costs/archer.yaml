@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Archer
+options:
+  - class: Acrobat
+    costs: [30, 55, 75, 190, 220, 450]
+  - class: Assassin
+    costs: [25, 125, 175, 225, 275, 350, 470, 600]
+  - class: Battle-Master (O Class)
+    costs: [60, 120, 190, 330, 480, 710]
+  - class: Battle-Master (E Class)
+    costs: [60, 120, 190, 300, 370, 660]
+  - class: Bounty Hunter
+    costs: [40, 100, 180, 260, 340, 400]
+  - class: Druid
+    costs: [175, 280, 450, 550, 650, 800, 950, 1200]
+  - class: Duelist
+    costs: [20, 40, 60, 80, 100, 120, 150, 180]
+  - class: Forest Guardian
+    costs: [130, 250, 400, 500, 575, 650, 800, 1000]
+  - class: Monk
+    costs: [100, 200, 300, 400, 500, 700, 850, 1000]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 470, 600]
+  - class: Powerhouse
+    costs: [45, 90, 145, 200, 260, 320]
+  - class: Psi-Master
+    costs: [75, 150, 225, 300, 375, 450, 550, 650]
+  - class: Ranger
+    costs: [10, 20, 30, 40, 80, 120, 150, 180]
+  - class: Spiritual Warrior
+    costs: [130, 150, 220, 240, 350, 510, 600, 700]
+  - class: Thug
+    costs: [25, 120, 165, 210, 255, 325, 400, 500]
+  - class: Unholy Champion
+    costs: [100, 200, 300, 400, 500, 600, 700, 800]
+  - class: Warlock
+    costs: [100, 200, 300, 400, 500, 600, 700, 800]
+  - class: Warrior
+    costs: [25, 50, 100, 120, 180, 300, 350, 425]
+  - class: Witchdoctor
+    costs: [120, 190, 300, 450, 675, 900, 1050, 1200]
+  - class: Wizard
+    costs: [120, 190, 300, 450, 675, 900, 1050, 1200]

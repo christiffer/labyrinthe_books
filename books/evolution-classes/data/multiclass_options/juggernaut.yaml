@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Juggernaut
+description: |-
+  Some are focussed on never giving in, never surrendering, so determined they will push through almost anything thrown at them. These become unstoppable Juggernauts.
+levels:
+  - level: 1
+    description: |-
+      Must have Determination. Gains 6 casting stamina per level for determination damage.
+  - level: 2
+    description: |-
+      Focussed Determination 1/2 levels - Once determination has been applied to an effect, gains immunity to that effect for 10 seconds and no longer suffers determination damage from it. Must be declared within 2 seconds of the initial attack.
+  - level: 3
+    description: |-
+      Unstoppable 1/3 Levels - May apply determination as per the spell Mobility for 5 minutes. Any effect that would require a mobility (rather than normal determination) costs 12 TBLP per use.
+  - level: 4
+    description: Can now apply determination vs. Domination effects costing 18TBLP per use.
+  - level: 5
+    description: |-
+      Determination Damage can no longer kill, instead the effect that would cause death is instead taken at full effect.
+  - level: 6
+    description: Focussed Determination now lasts 30 seconds.

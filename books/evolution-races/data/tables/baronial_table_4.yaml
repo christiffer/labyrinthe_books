@@ -1,0 +1,13 @@
+title: Baronial Table 4
+prerequisite: 275pts
+entries:
+  - available: Blauz
+    cost: 80
+    description: Liar – Now has a Conceal Lie (as racial ability) active at all times.
+  - available: Blauz
+    cost: 45
+    description: Gains the first grade of backstab, as Assassin ability.
+  - available: Baronial Human
+    cost: 50*
+    description: |-
+      Strengthening the Blood Ties - Some have closer levels of kinship with their powerful ancestors than others; each purchase of this ability grants one more daily use of their ancestor's power as gained at 6th level. It may only be purchased once for every 1000pts or fraction thereof the character possesses.

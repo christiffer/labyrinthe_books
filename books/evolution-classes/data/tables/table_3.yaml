@@ -1,0 +1,409 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: Resistance!Death Rune
+  available: ALL
+  cost: 35*
+  description: |-
+    Resistance to Death Rune (blade rune spell) suffer ½ damage inflicted by the rune upon discharge, and fall unconscious for only 30 seconds per 6 points of damage taken, from 1 minute. Further purchases of the resistance do not lessen the time per 6 pts of damage, but if the damage taken becomes less than 6 points the character does not fall unconscious.
+- index: Resistance!Thrall Spells!+1
+  available: ALL
+  cost: 20*
+  description: +1 additional Resistance Level to Thrall spells
+- index: Discern Guild Membership
+  available: ALL
+  cost: 30*
+  description: Discern if target is member of a specific guild, bought per guild
+- index: Body Purge
+  available: ALL
+  cost: 30*
+  description: Body Purge - As Budoka/Monk ability
+- index: Resistance!Power-words!+1
+  available: ALL
+  cost: 40*
+  description: +1 Level of Resistance to Power-words
+- index: Resistance!Pain
+  available: ALL
+  cost: 50*
+  description: ½ (previous) effect from Pain (the 2 MP Ebony spell only)
+- index: Resistance!Soul Lance
+  available: ALL
+  cost: 60*
+  description: Resistance to Soul Lance (½ previous effect)
+- index: Resistance!Halt and Stasis
+  available: ALL
+  cost: '* 60'
+  description: ½ (previous) effect from Halt and Stasis
+- index: Resistance!Victims Revenge
+  available: ALL
+  cost: 100*
+  description: Resistance (½ damage) Victims Revenge
+- index: Resistance!Spirit Bolt
+  available: ALL
+  cost: 30
+  description: 1st Resistance to Spirit Bolt (½ (previous) effect))
+- index: Immunity!Supernatural Deafness
+  available: ALL
+  cost: 40
+  description: Immunity to Supernatural Deafness
+- index: Use Strength with Non-Physical Melee
+  available: ALL
+  cost: 40
+  description: May utilise strength with a non physical melee weapon
+- index: Immunity!Call Location Shot
+  available: ALL
+  cost: 40
+  description: Immunity to Call Location Shot, and related abilities
+- index: Personal Wards
+  available: ALL
+  cost: 40
+  description: |-
+    Personal Wards - May use informational powers on self regardless of informational immunities possessed.
+- index: Resistance!All but Neuronics!9th Level
+  available: ALL
+  cost: "+40"
+  description: |-
+    9th Level Resistance to all bar Neuronics, from 9th level resistance to magic and spirits
+- index: Lay Believer
+  available: ALL
+  cost: ""
+  description: |-
+    Lay Believer, may count as a member of a priest professional guild, for the sole purpose of counting as a guild member for that Church's guild special adventures, does not gain any of the guild benefits, but must obey the ethos and restrictions of the guild and be of the same alignment \\[G/N/E\\] of the Church. This may not be bought if the character is already a member of a priest professional guild. This does not allow the character to use guild items for the Church. N.B. This ability may never be set with ISP either permanent or temporary.
+- index: Hanger On
+  available: ALL
+  cost: 40*
+  description: |-
+    Hanger On, Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master's permission to buy this ability. N.B. This ability may never be set with ISP either permanent or temporary.
+- index: Resistance!Touch of Death/Suspend Life
+  available: ALL
+  cost: 50
+  description: |-
+    1st Resistance to Touch of Death and Suspend Life - T.O.D. goes to a Suspend Life and a Suspend Life goes to a Cause Grievous, etc. SAC/Resistances to Causing may not be applied to the final effect.
+- index: Resistance!Cause Wound
+  available: ALL
+  cost: 50
+  description: 1st Resistance to Cause Wound miracles (½ (previous) effect)
+- index: Resistance!Empathic Harm
+  available: ALL
+  cost: 50
+  description: Resistance (½ effect) to Empathic Harm
+- index: Immunity!Foul Touch
+  available: ALL
+  cost: 50
+  description: Immunity to Foul Touch
+- index: Immunity!Supernatural Fumble/Disarm
+  available: ALL
+  cost: 60
+  description: Immunity to Supernatural Fumble/Disarm effects
+- index: Immunity!Information Spells
+  available: ALL
+  cost: 60
+  description: Immunity to Information spells (All forms except Detect Magic)
+- index: Immunity!Spiritual Freedom
+  available: ALL
+  cost: 60
+  description: Immunity to Spiritual Freedom (!)
+- index: Immunity!Protection from Spirits
+  available: ALL
+  cost: 60
+  description: Immunity to Protection from Spirits
+- index: Immunity!Stronghold/Hatred
+  available: ALL
+  cost: "+30"
+  description: Immunity to Stronghold of Good/Hatred from Immunity to Protection  from Spirits
+- index: Immunity!Bar Spirit
+  available: ALL
+  cost: "+100"
+  description: From Immunity to Strongholds gains immunity to Bar Spirit
+- index: Resistance!Neuronics!9th Level
+  available: ALL
+  cost: 60
+  description: 9th level resistance to Neuronics
+- index: Immunity!Subdue Damage
+  available: ALL
+  cost: 60
+  description: Immunity to Subdue Damage due to toughened skull
+- index: Immunity!Emotion Attacks
+  available: ALL
+  cost: 60
+  description: Immunity to Emotion attacks (not Fear or Insanity)
+- index: Lightning Reactions
+  available: ALL
+  cost: 60
+  description: |-
+    Lightning Reactions - Grants Immunity to all Attacks that occur in a Time-Freeze situation
+- index: Immunity!Blindness
+  available: ALL
+  cost: 70
+  description: Immunity to Blindness (all forms)
+- index: Stability
+  available: ALL
+  cost: 70
+  description: Stability - don't fall over due to Earth Tremor type effects
+- index: Immunity!Backstab
+  available: ALL
+  cost: 75
+  description: Immunity to Backstab
+- index: Immunity!Forget
+  available: ALL
+  cost: 80
+  description: Immunity to Forget (all forms)
+- index: Immunity!Natural Cold
+  available: ALL
+  cost: 80
+  description: |-
+    Immunity to Natural Cold (½ effect supernatural cold effects, not  resistance levels )
+- index: Immunity!Natural Lightning
+  available: ALL
+  cost: 80
+  description: |-
+    Immunity to Natural Lightning (½ effect supernatural lightning and blue   mana, not resistance levels)
+- index: Mana Effect!Brown!½
+  available: ALL
+  cost: 80
+  description: ½ Effect from Brown Mana (not resistance levels)
+- index: Mana Effect!Bronze!½
+  available: ALL
+  cost: 80
+  description: ½ Effect from Bronze Mana (not resistance levels)
+- index: Mana Effect!Green!½
+  available: ALL
+  cost: 80
+  description: ½ Effect from Green Mana (not resistance levels or fluids)
+- index: Mana Effect!Ebony!½
+  available: ALL
+  cost: 80
+  description: ½ Effect from Ebony Mana (not resistance levels)
+- index: Immunity!Fear
+  available: ALL
+  cost: 80
+  description: Immunity to Fear (all forms)
+- index: Immunity!Petrifaction
+  available: ALL
+  cost: 80
+  description: Immunity to Petrifaction (all forms)
+- index: Immunity!Freeze
+  available: ALL
+  cost: 80
+  description: Immunity to Freeze (all forms)
+- index: Immunity!Strength Drain
+  available: ALL
+  cost: 80
+  description: Immunity to Strength Drain (all forms)
+- index: Immunity!Dexterity Drain
+  available: ALL
+  cost: 80
+  description: Immunity to Dexterity Drain (all forms)
+- index: Immunity!Wither
+  available: ALL
+  cost: 80
+  description: Immunity to Wither
+- index: Immunity!Bless and Curse
+  available: ALL
+  cost: 80
+  description: Immunity to Bless and Curse
+- index: Immunity!Shadow Plate
+  available: ALL
+  cost: 80
+  description: Immunity to Shadow Plate (6mp black)
+- index: Immunity!Linear Accelerator
+  available: ALL
+  cost: 80
+  description: Immunity to Linear Accelerator
+- index: Immunity!Rune of Power
+  available: ALL
+  cost: 80
+  description: Immunity to Rune of Power
+- index: Immunity!Insanity
+  available: ALL
+  cost: 80
+  description: Immunity to Insanity (all forms)
+- index: Immunity!Trip and Slip
+  available: ALL
+  cost: 80
+  description: Immunity to Trip and Slip
+- index: Immunity!Induce Spasm
+  available: ALL
+  cost: 80
+  description: Immunity to Induce Spasm
+- index: Mana Effect!Silver!½
+  available: ALL
+  cost: 80
+  description: ½ Effect Silver Mana
+- index: Mana Effect!Jade!½
+  available: ALL
+  cost: 80
+  description: ½ Effect Jade Mana
+- index: Mana Effect!Gold!½
+  available: ALL
+  cost: 80
+  description: ½ Effect Gold Mana
+- index: Immunity!Voice of Power
+  available: ALL
+  cost: 90
+  description: Immunity to Voice of Power
+- index: Immunity!Natural Fire
+  available: ALL
+  cost: 100
+  description: Immunity to Natural Fire (½ effect supernatural fire, not resistance levels)
+- index: Immunity!Involuntary Shape Shifting
+  available: ALL
+  cost: 100
+  description: Immunity to Involuntary Shape Shifting
+- index: Immunity!Natural Light
+  available: ALL
+  cost: 100
+  description: Immunity to Natural Light (½ effect supernatural light, not resistance levels)
+- index: Immunity!Level Drain
+  available: ALL
+  cost: 100
+  description: Immunity to Level Drain (except from own casting)
+- index: Immunity!Disease
+  available: ALL
+  cost: 100
+  description: Immunity to Disease (all forms)
+- index: Immunity!Informational Neuronics
+  available: ALL
+  cost: 100
+  description: Immunity to Informational Neuronics (all forms)
+- index: Immunity!Beguile/Befriend/Spiritual Mastery
+  available: ALL
+  cost: 100
+  description: Immunity to Beguile, Befriend and Spiritual Mastery
+- index: Immunity!Baneful Holy/Unholy Word
+  available: ALL
+  cost: 100
+  description: Immunity to Baneful Holy and Unholy Word (all forms)
+- index: Immunity!Natural Acid
+  available: ALL
+  cost: 100
+  description: Immunity to Natural Acid (½ effect supernatural acid)
+- index: Immunity!Opponent's Aura of Defence
+  available: ALL
+  cost: 100
+  description: Immunity to Opponents "Aura of Defence" Spell
+- index: Immunity!Diminish Spirit
+  available: ALL
+  cost: 100
+  description: Immunity to Diminish Spirit miracle
+- index: Immunity!Slayer Ability
+  available: ALL
+  cost: 100
+  description: Immunity to Slayer Ability
+- index: Immunity!Earthpower Informational
+  available: ALL
+  cost: 100
+  description: Immunity to Earthpower informational effects
+- index: Immunity!Physical Informational
+  available: ALL
+  cost: 100
+  description: Immunity to Physical informational effects
+- index: Immunity!Degeneration Miracle
+  available: ALL
+  cost: 100
+  description: Immunity Degeneration Miracle
+- index: Resistance!Destruction Miracle
+  available: ALL
+  cost: 100
+  description: Resistance (½ effect) to "Destruction" Miracle
+- index: Recover Permanent Damage
+  available: ALL
+  cost: 100
+  description: Recover permanent damage after a good night's sleep
+- index: Mana Effect!Onyx!½
+  available: ALL
+  cost: 100
+  description: ½ Effect Onyx Mana
+- index: Immunity!Sleep and Catalepsy
+  available: ALL
+  cost: 120
+  description: Immunity to Sleep and Catalepsy (all forms)
+- index: Immunity!Information Miracles
+  available: ALL
+  cost: 120
+  description: Immunity to Information miracles (all forms)
+- index: Immunity!Paralysis
+  available: ALL
+  cost: 120
+  description: Immunity to Paralysis (all forms)
+- index: Mana Effect!Ivory!½
+  available: ALL
+  cost: 120
+  description: ½ Effect Ivory Mana
+- index: Mana Effect!Black!½
+  available: ALL
+  cost: 125
+  description: ½ Effect from Black Mana (not resistance levels)
+- index: Immunity!Loss of Weapon Masteries
+  available: ALL
+  cost: 125
+  description: Immunity to Loss of Weapon Masteries due to visual environment
+- index: Immunity!Involuntary Mystical Transportation
+  available: ALL
+  cost: 125
+  description: |-
+    Immunity to Involuntary Mystical Transportation, e.g. blink other, banishment, void etc.
+- index: Immunity!Hurricane
+  available: ALL
+  cost: 125
+  description: Immunity to the 10mp blue spell Hurricane
+- index: Immunity!Incarna Mortis
+  available: ALL
+  cost: 125
+  description: Immunity to "Incarna Mortis" Miracle
+- index: Immunity!Silence/Dumbness/Slow
+  available: ALL
+  cost: 130
+  description: Immunity to Silence/Dumbness and Slow (all forms)
+- index: Immunity!Poison
+  available: ALL
+  cost: 140
+  description: Immunity to Poison (all forms)
+- index: Resistance!Sever/Loc to Zero
+  available: ALL
+  cost: 150
+  description: |-
+    st Resistance to Sever/Loc to Zero. Sever now inflicts Location to Zero, 1 and Loc to Zero now inflicts half of a location's current life. Note the damage suffered is based on the remaining life of a location not the starting value.
+- index: Mana Effect!Grey!½
+  available: ALL
+  cost: 150
+  description: ½ Effect Grey Mana
+- index: Immunity!Repels
+  available: ALL
+  cost: 150
+  description: Immunity to Repels (all forms)
+- index: Immunity!Non-Published Dispelling
+  available: ALL
+  cost: 225
+  description: |-
+    Immunity to Non Published Dispelling Effects targeted on Self or targeted on spells cast on self, or summoned things to be used by self, but not embodiments
+- index: Resistance!Ward Pacts
+  available: ALL bar Ancient Folk
+  cost: 100
+  description: |-
+    Resistance to Ward Pacts - if broken the character is merely unconscious for one hour (if the effect was meant to be death) or they just take half the normal effect
+- index: Arcane Celerity
+  available: ALL bar Priest
+  cost: 50
+  description: Arcane Celerity - MAC always applies vs. purely magical weapon blows
+- index: Dextrous Celerity
+  available: ALL bar Wizard
+  cost: 50
+  description: |-
+    Dextrous Celerity - DAC always applies vs. weapons blows if the character is able to move his body by his own free will.
+- index: Distancing Combat
+  available: ALL bar Wizard
+  cost: 60
+  description: |-
+    Distancing Combat - whilst using a weapon of at least 30" in length the character can reduce damage from an opponent's unarmed combat (or monster's hand attack) by 6 points.
+- index: Spiritual Celerity
+  available: ALL bar Wizard
+  cost: 80
+  description: Spiritual Celerity - SAC always applies vs. purely spiritual weapon blows
+- index: Fortitude
+  available: ALL bar Wizard
+  cost: 125
+  description: Fortitude - PAC always applies vs. weapons blows with a physical component
+- index: Immunity!Sabre Blast
+  available: ALL Good/Evil
+  cost: 50
+  description: |-
+    Immunity to the blast effect of Sabre of Darkness & Deceit or Sabre of Light & Truth

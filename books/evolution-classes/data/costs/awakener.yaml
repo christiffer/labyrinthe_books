@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Awakener
+options:
+  - class: Adept
+    costs: [40, 100, 160, 220, 280, 450]
+  - class: Pathfinder
+    costs: [20, 40, 60, 80, 120, 140, 240, 350]
+  - class: Scholar
+    costs: [15, 30, 70, 85, 160, 290]

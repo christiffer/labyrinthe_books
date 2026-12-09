@@ -15,7 +15,7 @@ All Elysians are immune to alignment change of all forms, and all must be Lawful
 No Elysian may ever wield any form of weapon, even purely supernatural ones. They have a strong repugnance for violence, and will only cause direct harm to others in self-defence - if they willingly do so they gain no level or points for the adventure.
 
 ==== Elysian Abilities by Level
-#level-table(json("../../data/races/elysians.json"))
+#level-table(yaml("../../data/races/elysians.yaml"))
 
 Elysians may be Pure Priests, High Wizards, Vivomancers or Mind Weavers.
 

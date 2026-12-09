@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Life's Avenger
+description: |-
+  Many Goodly gods desire their followers to destroy the tainted spirits of Undeath wherever they are encountered - priests who are charged to use any reasonable power within their grasp to destroy these foul creatures, are frequently granted additional powers to do so. Life's Avengers are those who have dedicated themselves specifically to this task.
+levels:
+  - level: 1
+    description: |-
+      At all times, when undead with an extended creation point, e.g. from an Undead Master, approaches within 5' of an Avenger, that undead's creation point is returned permanently to its normal base range. Protection from Evil Spirits miracles cast by the Priest one level higher against undead.
+  - level: 2
+    description: |-
+      Life's Cry x1/2 levels - may call the name of their god to grant immunity to any Undead touch effects for the next 5 minutes. This may be used within 2secs of suffering effect, as War Cry (75,3).
+  - level: 3
+    description: |-
+      Hand of Purification/Purity now costs only 8 TBLP per undead dismiss level to use, from 10.
+  - level: 4
+    description: |-
+      Life's Rage x1/3 levels - only usable against undead, applies versus all damage from undead and reduces the damage taken from using Hand of Purity, may still cast miracles on self or undead, otherwise as Cold Rage on tables (40,3).
+  - level: 5
+    description: Attract Undead x1/day (30,inf), Repel Undead x1/day (30,inf).
+  - level: 6
+    description: |-
+      Total immunity to all forms of Domination from an Undead source. No longer perm dies if dies due to the life suffered from the use of a Hand of Purity/Purification.
+notes:
+  - |-
+    This class is available to any goodly Priest or Paladin with Major Sphere Dismissal.
+  - Half-elves must pay double to purchase this class.
+post_6th:
+  - description: |-
+      May buy 'advanced' miracle innates of dismissal sphere miracles for 10pts/spirit, or 7pts/spirit if either form of Devotion is owned.
+  - name: Immunity to Non-handbook Undead Touch
+    cost: 50
+    table: 9
+    description: |-
+      Additionally from 6 innates of Life's Cry the Avenger may purchase immunity to Nonhandbook undead touch effects for 50 points on table 9, but all 6 innates are lost.

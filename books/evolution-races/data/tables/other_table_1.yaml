@@ -1,0 +1,37 @@
+title: Other Table 1
+prerequisite: 0pts
+entries:
+  - available: Alfar
+    cost: 0
+    description: |-
+      Tribal Heritage. Character now counts as tribal and can benefit from a Shaman/Witch Doctor as per tribal rules. May now buy abilities available to tribal characters but looses access to abilities denied to tribal characters.
+  - available: Alfar
+    cost: 20
+    description: Tell Time - in own environment only
+  - available: Ancient Folk
+    cost: 90
+    description: All Ward Pacts act at 9 levels of potency
+  - available: Ancient Folk
+    cost: 25
+    description: |-
+      Ward Pact with Glass: Is no longer outlawed by Race, this does not remove any class restrictions, or outlawhoods separately received. This ability additionally costs a Ward Pact.
+  - available: Dwarf
+    cost: 40
+    description: |-
+      Sturdy Stock – The Dwarf now calculates their locational life as half their permanent TBLP (Before items and temporary abilities)
+  - available: All Primal Humans
+    cost: 75
+    description: |-
+      Pure Humanity 1 - Acquisition of this ability precludes the purchase or possession of a multi-race, even a multi-race which is a 'pure' or 'enhanced' version of basic humanity. The ability is bought in three stages, and must be bought before other abilities are acquired once available. Should the character have several abilities with this requirement, then they may be bought in any order desired. With each acquisition of this ability the character gains +1 level of resistance to stopping effects of a Physical, Magical, Earthpower or Neuronic nature, but not against a Spiritual source. The character also gains one use of the War Cry ability per acquisition of Pure Humanity. Also a character with Pure Humanity gains the benefits of Fated Hero (As table 1 ability)
+  - available: All Primal Non-Humans
+    cost: 75
+    description: |-
+      Scion of Primus 1 –Restrictions as per Pure Humanity, benefits: With each acquisition of this ability the character gains +1 level of resistance to stopping effects of a power base for which racial innates are gained from 1st to 8th level as well as physical resistance levels. e.g. an Elf would apply this to Magic and Physical, a Farfolk would apply it to Neuronics and Physical. In the case of a race with no racial innate abilities (e.g. an Ogre) the benefit applies solely to Physical stopping effects but grants +2 resistance levels. Additionally all gain a use of the War Cry ability per acquisition of Scion of Primus. Also a character with Scion of Primus gains the benefit of Fated Hero (as per the Table 1 ability).
+  - available: Any Non-Noble Human
+    cost: 10
+    description: |-
+      Peon- This must be the first ability bought post 8th. If other abilities have been selected which must also be the first ability bought post 8th, then you may choose which order to purchase them in as long as all are bought before any other abilities are purchased. The character loses all restore to life chance remaining to them, no longer able to hold the vitae of Primus within themselves. May not rebirth or have been rebirthed. The character is so entwined with the fabric of Primus that should they be separated from Primus for more than fourteen days their memories twist and turn such that their new plane of existence appears to have been their home for as long as they can remember. To return to Primus does not cause a return of these lost memories, simply substituting another new set. Effectively the personality dies and is replaced with a new one, not played by the same player. If a peon achieves table 7, they may buy 20% vitae (restore to life chance) for 60 points, once for each table reached from table 7 upwards (i.e. a table 10 peon could have acquired 80% vitae). Such restorations must take place on Primus. It is not envisaged that many characters will take this option, but it is included here for completeness sake. Alternatively the character (as all conventional peons do) can choose to have 'peon' added to their race from 1st level, only paying the 10 points if they reach 8th level, at which time it must be the first ability they buy.
+  - available: Imperial Character
+    cost: 25
+    description: |-
+      Position of Power – The individual has acquired a position of power (through CC contract, previous dungeons, being awarded it or similar) and can produce documents to prove such. If the character loses their position then the ability becomes redundant until the gain a new one. One purchase of this ability covers as many positions of power as owned.

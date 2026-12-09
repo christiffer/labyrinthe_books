@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Master Scout
+description: |-
+  This class represents real devotion and study to the skills of the pathfinder, and long practice. To achieve this level of skill takes up enough time that it is not possible for a pathfinder who has taken this multi-class to leave the scout bracket, except to other classes that are at least in part in the scout bracket, e.g. could multi-class Rogue, but not Wizard. Only pathfinders can take this multi-class - other scout subclasses can instead multi-class pathfinder! Levels of skill in the standard skills gained below are calculated according to the multi-class level reached.
+levels:
+  - level: 1
+    description: Gains one standard pathfinder skill
+  - level: 2
+    description: Gains one standard pathfinder skill
+  - level: 3
+    description: |-
+      Gains +1 level of skill in one standard pathfinder skill already possessed (max skill level 12).
+  - level: 4
+    description: Gains one standard pathfinder skill
+  - level: 5
+    description: Gains one standard pathfinder skill
+  - level: 6
+    description: Gains one specialist pathfinder skill
+post_6th:
+  - description: The ability + 3 skill levels may now be purchased as many times as desired.

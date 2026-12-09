@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/level-table.schema.json
+- level: 1
+  description: Detect Possible Neuronic Activity at will
+- level: 3
+  description: Neuronic Penetration 1/level
+- level: 4
+  description: Neuro-Synaptic Jump 1/4 levels

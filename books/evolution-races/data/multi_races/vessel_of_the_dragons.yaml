@@ -1,0 +1,31 @@
+title: Vessel of the Dragons
+description: |-
+  As Wizards begin to master the elements of the world some seek to devoid themselves of their physical forms and instead become a thing of pure magic.
+levels:
+  - level: 1
+    description: |-
+      1/6th off all bar Magic per level.
+
+      Immunity to Flesh and Blood Effects (including Potions, Poison, and Pain).
+
+      Immunity to Ageing.
+
+      Can only be killed/have a location severed by magical means.
+  - level: 2
+    description: |-
+      Is now harmed by Dispels as an Elf and as such may no longer cast Mana Shield or otherwise become immune to magic, doing so results in death.
+  - level: 3
+    description: Gains Immunity to beneficial effects that are not magical in nature.
+  - level: 4
+    description: |-
+      Immunity to non-damaging effects that are not magical in nature.
+
+      Can only be knocked unconscious/have a location stop working through magical means.
+  - level: 5
+    description: Is now completely immune to all bar Magic.
+  - level: 6
+    description: Is now completely immune to all bar Magic.
+post_6th: |-
+  Post 6th: May buy Resistance to Dispels as an Elf/Mantic Effects as an Elf.
+
+  Formless Being – No longer suffers damage to locations. Effects that inflict damage based on locational life (e.g. Sever) are calculated as if the character's locations were 1/3rd of their TBLP. Now has a maximum permanent TBLP ever of 48 with any above this becoming live to minus. Cost: 250 points, table 10.

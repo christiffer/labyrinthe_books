@@ -1,0 +1,11 @@
+title: Baronial Table 10
+prerequisite: 3000pts
+entries:
+  - available: Duidoin
+    cost: "+100"
+    description: |-
+      Pillage of Vitae (from Richness of Vitae) – Consume Primal Vitae may now be used to cure 6 TBLP and 6 points of locational damage (spread as desired) per resistance level of the target. This may not be used with Snatch Vitae.
+  - available: Blauz
+    cost: 90*
+    description: |-
+      Master – Acts as a Mantic (Bronze and Evil Spirit) Spiritual Mastery effecting 8 levels and below, however it only lasts 5 minutes. Requires 30 seconds talking to the target to trigger.

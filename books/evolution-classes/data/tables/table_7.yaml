@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: Discern Innate Abilities
+  available: ALL
+  cost: 40
+  description: Discern remaining daily innate abilities
+- index: Kin
+  available: ALL
+  cost: 50 each
+  description: |-
+    "Kin", Two characters must purchase this ability simultaneously. It enables each character to use touch range discerns on each other up to line of sight, both characters know of each other's approximate location, and if they are alive or dead.
+- index: Kin!True
+  available: ALL
+  cost: +25 each
+  description: |-
+    "True Kin" from "Kin" the two characters may send messages (as per improved message the neuronic skill, but it is not neuronic in nature between each other at the cost of 3 tblp per use.
+- index: 'Casting Stamina!4: 24 TBLP'
+  available: ALL
+  cost: "+50"
+  description: Casting Stamina 4 +24 tblp (from +18) for casting damage only
+- index: 'Live to Minus!1: 6 TBLP'
+  available: ALL
+  cost: 50
+  description: Live to -6 tblp
+- index: Resistance!Ward of Power
+  available: ALL
+  cost: 60
+  description: ½ Damage from Minor and Major Ward of Power
+- index: Sixth Sense
+  available: ALL
+  cost: 100
+  description: |-
+    Sixth Sense - Prohibits the need for the character to role-play something that appears in the characters rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6).
+- index: Resistance!Magic/Spirits!10th Level
+  available: ALL
+  cost: "+120"
+  description: 10th Level Resistance to Magic and Spirits, from 9th level
+- index: Resistance!Magic!11th Level
+  available: ALL
+  cost: "+100"
+  description: only, from 10th level 11th level Resistance to Magic
+- index: War Cry
+  available: ALL bar Wizard
+  cost: 50
+  description: |-
+    "War Cry" negates one listed stopping effect and grants immunity to that effect for the following five minutes x1/day (NB this ability can no longer be purchased multiple times)
+- index: Extra TBLP/LOC!4th Level
+  available: ALL bar Warrior Sub class
+  cost: "+50"
+  description: 4th Extra Level of tblp/loc., take able only once on this table (max +5/2) 4
+- index: Extra TBLP/LOC!5th Level
+  available: ALL bar Warrior Sub class
+  cost: "+60"
+  description: 5th Extra Level of tblp/loc., take able only once on this table (max +5/2) 5
+- index: 'Live to Minus!2: 12 TBLP'
+  available: ALL bar Wizard
+  cost: "+50"
+  description: Live to -12 tblp. (from -6)
+- index: Enhanced Reflexes!3rd
+  available: ALL bar Wizard
+  cost: "+45"
+  description: Enhanced Reflexes +3 (total) from +2
+- index: Enhanced Reflexes!4th
+  available: ALL bar Wizard
+  cost: "+50"
+  description: Enhanced Reflexes +4 (total) from +3
+- index: Max AC!2
+  available: ALL bar Wizard
+  cost: "+70"
+  description: Max. AC. increased to +2 (total) from +1
+- index: Strength!1st
+  available: ALL bar ½-Orc Scout, Wizard, Halfling,
+  cost: 100
+  description: +1 (total) Strength
+- index: Magical Scholar
+  available: Scholar
+  cost: 60
+  description: |-
+    Magical Scholar: May now read and utilise magical scrolls with skill level based on the Scholar multiclass. Not available those in the Priest bracket. User must be able to utilise magic etc.
+- index: Spiritual Scholar
+  available: Scholar
+  cost: 100
+  description: |-
+    Spiritual Scholar: May now read and utilise spiritual scrolls up to 4th level of own alignment. Not available those in the Wizard bracket. User must possess a spirit etc.

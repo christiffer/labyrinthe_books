@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Artificer
+options:
+  - class: Scholar
+    costs: [15, 30, 70, 85, 160, 270]
+  - class: Warrior
+    costs: [50, 75, 100, 200, 300, 500, 650, 800]

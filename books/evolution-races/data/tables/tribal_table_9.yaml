@@ -1,0 +1,22 @@
+title: Tribal Table 9
+prerequisite: 1500pts
+entries:
+  - available: Ogre
+    cost: 100
+    description: ½ Damage when struck in abdomen
+  - available: Orc
+    cost: "+60"
+    description: +2 D.A.C. (total) in magical darkness from +1 in darkness
+  - available: Tribal Warrior
+    cost: 70*
+    description: Embody Shamanic Totem - gains +12/+4 life, and 25% Cold Rage. Lasts 5 mins 1/day
+  - index: "4"
+    available: 1st Race Troll
+    cost: "+125"
+    description: |-
+      Amount of tblp Regeneration gained now equals sum of damage cured to locations. From [3]
+  - index: "5"
+    available: 1st Race Troll
+    cost: "+75"
+    description: |-
+      Amount of tblp Regeneration gained now equals the amount of potential locational curing per 5mins, from [4] eg with x3 rate and 7 locs would equal 21tblp.

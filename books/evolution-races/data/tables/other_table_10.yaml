@@ -1,0 +1,10 @@
+title: Other Table 10
+prerequisite: 3000pts
+entries:
+  - available: Ancient Folk
+    cost: "+90"
+    description: Ward Pacts now act at 10th level from 9th level
+  - available: Undead
+    cost: 100
+    description: |-
+      "Foul Touch", inflict by blow, a spiritual evil aligned touch effect inflicting damage equal to the undead dismiss level.

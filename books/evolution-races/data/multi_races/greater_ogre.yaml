@@ -1,0 +1,17 @@
+title: Greater Ogre
+description: |-
+  Many Half-Ogres take more after one parent than the other - and Ogre nature being what it is it is commonly the ogre side that dominates. Greater Ogres are, if possible, even bigger, greedier and stupider than their half-breed children. This race is available to any Half-Ogre.
+levels:
+  - level: 1
+    description: |-
+      Ogres will always perceive any who give them existing food as friends, unless they or their tribe-members are attacked by them. +6/2 life. This life is stacking with all other published life-points abilities unless they specify otherwise, but not with non-standard abilities which do not specifically mention this life.
+  - level: 2
+    description: +1 PAC (total).
+  - level: 3
+    description: Immunity to all Domination effects. +12/4 life (total).
+  - level: 4
+    description: +2 PAC (total).
+  - level: 5
+    description: +18/6 life (total).
+  - level: 6
+    description: +3 PAC (total). +1 Strength, stacking to +3 maximum.

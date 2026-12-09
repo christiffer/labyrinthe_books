@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Magical Calligrapher
+description: |-
+  All but a few wizards use teaching scrolls, often they may make a handsome living writing them, and a few decide that this is a way to ensure they make enough money to become extremely rich.
+levels:
+  - level: 1
+    description: Gains + 1% chance per level for writing teaching scrolls.
+  - level: 2
+    description: ½ level loss from writing teaching scrolls.
+  - level: 3
+    description: The cost of each roll is reduced by 10%.
+  - level: 4
+    description: |-
+      Gains an additional "Slot" for using teaching scrolls per 2 levels of this class.
+  - level: 5
+    description: The cost of each roll is now reduced by 20% total.
+  - level: 6
+    description: Gains + 5% to making a teaching scroll if the spell has been learnt with points.

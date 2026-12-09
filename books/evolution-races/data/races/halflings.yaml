@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/level-table.schema.json
+- level: 1
+  description: +1 DAC
+- level: 3
+  description: +2 DAC (from +1)
+- level: 4
+  description: May learn a cumulative Weapon Mastery in a throwing or machine propelled weapon

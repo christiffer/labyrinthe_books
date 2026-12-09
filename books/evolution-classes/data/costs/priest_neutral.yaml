@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Priest (Neutral)
+options:
+  - class: Priest of the Runes
+    costs: [40, 75, 100, 175, 195, 310]

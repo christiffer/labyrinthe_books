@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Para-Psychic
+description: |-
+  This is the second of the two main paths followed by those studying neuronics in later life (see Clairvoyant). This class is dedicated to more combatant neuronics - as such no character may purchase it until they have bought all abilities available to them on the active neuronics table, including ten Neuronic Penetrations (unless already possessed from their class). Otherwise this class is available to any non-tribal character and Farfolk, unless that character is restricted from acquiring neuronics. All life costs are as published abilities. This class is in the neuronic bracket.
+levels:
+  - level: 1
+    description: |-
+      Neuronic Penetration x2/level. If not already in the neuronic bracket gains potion restrictions as a neuronic class based on levels in this class.
+  - level: 2
+    description: Neuronic Flash x1/2 levels.
+  - level: 3
+    description: Telekinesis x1/2 levels.
+  - level: 4
+    description: Neuronic Flare x1/3 levels.
+  - level: 5
+    description: Neuronic Blast x1/3 levels.
+  - level: 6
+    description: Neuronic Whip x1/3 levels.
+post_6th:
+  - description: |-
+      Para-Psychics may buy as Mystic at 3 tables lower. This includes further uses of the above innates, and Mystic 1st-8th innates. Neuronic classes (but not races) who purchase this class may buy Mystic abilities at their own table.

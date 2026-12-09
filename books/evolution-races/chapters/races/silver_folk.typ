@@ -25,7 +25,7 @@ Due to the loss of their ties to their home plane the cost of any post-8th abili
 Silver Folk of any class may skip some abilities on the active and passive neuronics trees and buy others at reduced cost due to already having limited innates of the ability. The following tables replace the standard active and passive neuronics trees for Silver Folk.
 
 ==== Silver Folk Abilities by Level
-#level-table(json("../../data/races/silver_folk.json"))
+#level-table(yaml("../../data/races/silver_folk.yaml"))
 
 ==== Silver Folk Active & Passive trees
 * TO DO *

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Any
+options:
+  - class: Adventurer
+    costs: [20, 60, 150, 230, 310, 400]
+  - class: Juggernaut
+    costs: [30, 100, 180, 450, 500, 600]
+  - class: Mystical Reserves
+    costs: [30, 100, 175, 275, 350, 450]
+  - class: Survivor
+    costs: [30, 100, 225, 260, 340, 520]

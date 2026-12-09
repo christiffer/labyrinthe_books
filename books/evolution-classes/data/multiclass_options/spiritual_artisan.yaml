@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Spiritual Artisan
+description: |-
+  Most Priests can learn to craft artefacts. A few however excel at this, binding the spirits as not just mere trinkets but as true objects of power.
+levels:
+  - level: 1
+    description: |-
+      Gains + 1% chance per level for crafting Spiritual Items (Not teaching scriptures).
+  - level: 2
+    description: ½ level loss from crafting Spiritual items.
+  - level: 3
+    description: The cost of each roll is reduced by 10%.
+  - level: 4
+    description: |-
+      Place of Power - The artisan has their own place of power. Reducing the number of successful rolls needed by 1 (to a minimum of 1). Does not stack with the CC benefit Place of Power.
+  - level: 5
+    description: The cost of each roll is now reduced by 20% total.
+  - level: 6
+    description: Reciprocates Binding no longer has a 5% penalty if making the item for self.
+post_6th:
+  - name: True Spiritual Craftsman
+    cost: 100
+    table: 10
+    description: |-
+      May manufacture items with innates of Advanced WFA miracles. The % penalty is twice that of standard items (e.g. 2% per Spirit point) and the number of rolls is doubled as well (e.g. a 4 spirit miracle requires 8 successes).

@@ -1,0 +1,30 @@
+title: Tribal Table 7
+prerequisite: 650pts
+entries:
+  - available: Ogre
+    cost: 50
+    description: Toughened skin, gives the Ogre +1 P.A.C. innate
+  - available: Ogre
+    cost: "+65"
+    description: Toughened skin, gives the Ogre +2 (total) P.A.C. innate from +1
+  - available: Ogre
+    cost: 20
+    description: +2 locational hits to abdomen
+  - available: Ogre
+    cost: "+25"
+    description: +4 (total) from +2 locational hits to abdomen
+  - available: Ogre
+    cost: "+30"
+    description: +6 (total) from +4 locational hits to abdomen
+  - available: Orc
+    cost: 30
+    description: Toughened skin, gives the Orc +1 P.A.C. innate
+  - available: Orc
+    cost: "+75"
+    description: Toughened skin, gives the Orc +2 (total) P.A.C. innate from +1
+  - available: Troll
+    cost: "+60"
+    description: +7 PAC from +6 PAC
+  - available: Goblin
+    cost: 125
+    description: Immunity to Bruising using only DAC

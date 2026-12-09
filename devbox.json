@@ -3,7 +3,8 @@
   "packages": [
     "typst@0.15.0",
     "pre-commit@latest",
-    "liberation_ttf@latest"
+    "liberation_ttf@latest",
+    "poppler-utils@latest"
   ],
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"
@@ -17,9 +18,10 @@
       "build": "scripts/build.sh $@",
       "watch": "scripts/build.sh --watch $@",
       "check": [
-        "pre-commit run --all-files",
-        "scripts/build.sh"
-      ]
+        "pre-commit run --all-files --show-diff-on-failure",
+        "STRICT=1 scripts/build.sh"
+      ],
+      "compare": "scripts/compare.sh $@"
     }
   }
 }

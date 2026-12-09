@@ -53,6 +53,56 @@
         }
       }
     },
+    "poppler-utils@latest": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#poppler-utils",
+      "source": "devbox-search",
+      "version": "26.11.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1hkyi946j0aqa46sn9x0wbsv29i9y4nq-poppler-utils-26.11.0",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/br0v184qz495nw3hrac979a709sw859w-poppler-utils-26.11.0-dev"
+            }
+          ],
+          "store_path": "/nix/store/1hkyi946j0aqa46sn9x0wbsv29i9y4nq-poppler-utils-26.11.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/n5x2xad2g36axibxprc34kpb2qsw7rs1-poppler-utils-26.11.0",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/660s7cwnfxmgszrbr7j90ma28406qdw3-poppler-utils-26.11.0-dev"
+            }
+          ],
+          "store_path": "/nix/store/n5x2xad2g36axibxprc34kpb2qsw7rs1-poppler-utils-26.11.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/014w41in0vvp4ndd693729lh2bz5lk1b-poppler-utils-26.11.0",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/p1ivqcd1i4nvnw1l5nzh7k4gm62013j7-poppler-utils-26.11.0-dev"
+            }
+          ],
+          "store_path": "/nix/store/014w41in0vvp4ndd693729lh2bz5lk1b-poppler-utils-26.11.0"
+        }
+      }
+    },
     "pre-commit@latest": {
       "last_modified": "2026-12-03T14:10:04Z",
       "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#pre-commit",

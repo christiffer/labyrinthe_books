@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Dishonoured One
 description: |-
-  Again this may be purchased from first level if desired, via CC contract, or if an Honoured One ever refused to commit Seppuku when required. Dishonoured Ones maybe local heroes fighting corrupt and unfair lords, heroic figures seeking a just and fair society without the Caste system, or disgraced Samurai who have failed their lord, or even bandits or other villains. It is intentionally broad and people should use the abilities within to fit their character.
+  Again this may be purchased from first level if desired, via CC contract, or if an Honoured One ever refused to commit Seppuku when required. Dishonoured Ones may be local heroes fighting corrupt and unfair lords, heroic figures seeking a just and fair society without the Caste system, or disgraced Samurai who have failed their lord, or even bandits or other villains. It is intentionally broad and people should use the abilities within to fit their character.
 ranks:
   - rank: 1
     effects: |-
@@ -29,10 +29,10 @@ ranks:
       The Disguise skill is upgraded to Change Appearance (as scout skill).
   - rank: 9
     effects: |-
-      "I will return" - If executed for their crimes within Amles they gains an additional 10% of their points on being reborn, but they must re-buy this Status.
+      "I will return" - If executed for their crimes within Amles they gain an additional 10% of their points on being reborn, but they must re-buy this Status.
   - rank: 10
     effects: |-
-      Gains immunity to informational effects if the user is not within line of sight. May buy the tables informational immunities at 3/4 cost.
+      Gains immunity to informational effects if the user is not within line of sight. May buy the table's informational immunities at 3/4 cost.
   - rank: 11
     effects: |-
       Rank 9 ‘I will return’ now applies as long as the Dishonoured One dies with res chance remaining. It must be used at the end of the dungeon the person died on.

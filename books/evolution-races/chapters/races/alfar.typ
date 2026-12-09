@@ -18,7 +18,7 @@ Whilst all Alfar have a tendency to be tall and slim, and most have pointed ears
 
 Light Alfar live outdoors in the fields and meadows, they tend to have pale skin and often have fair hair.
 
-Dark Alfar live beneath the earth, they are generally of dark completion and dark hair.
+Dark Alfar live beneath the earth, they are generally of dark complexion and dark hair.
 
 Sea Alfar tend to come from coastal regions and have a greenish tinge to their skin,
 
@@ -36,7 +36,7 @@ Sea Alfar may only be green wizards as their starting colour and these must be g
 
 Mountain Alfar wizards must initially be brown and follow the appropriate alignment restrictions for that colour, being any form of neutral alignment.
 
-Alfar wizards may second colour to any colour allowed by their alignment. Alfar who are become wizards by multi-classing are not limited in their choice of colour, other than by their alignment.
+Alfar wizards may second colour to any colour allowed by their alignment. Alfar who become wizards by multi-classing are not limited in their choice of colour, other than by their alignment.
 
 Alfar have only half a spirit, in the same manner as Half-Elves.
 
@@ -46,7 +46,7 @@ Alfar gain the ability to Recognise Earthpower within 1” range, at will, from 
 
 All Alfar gain +1 DAC at 6th level.
 
-Additionally once per day, when in their own environment [as described above], they may perform a \"Draw on Earthpower\" - spending one minute in inactive concentration drawing upon the natural force around them for assistance - this allows the Alfar to mimic any one Earthpower Evocation which is on the standard list (As detailed in The Druids Way) of their own level or below, using the appropriate gestures but without verbals.
+Additionally once per day, when in their own environment [as described above], they may perform a "Draw on Earthpower" - spending one minute in inactive concentration drawing upon the natural force around them for assistance - this allows the Alfar to mimic any one Earthpower Evocation which is on the standard list (As detailed in The Druids Way) of their own level or below, using the appropriate gestures but without verbals.
 
 Alfar must pay double cost for their equipment from the Desk, as a result of having it Alfar-made. This only applies to armour and weapons.
 

@@ -8,7 +8,7 @@
   available: ALL
   cost: 40*
   description: |-
-    Buy specialist skill of own character class not already acquired. May be bought only once per skill.
+    Buy specialist skill of own character class not already acquired. May be bought only once per ***skill***.
 - index: Max AC!In M/C Armour
   available: ALL
   cost: 15
@@ -47,7 +47,7 @@
   available: ALL
   cost: 25
   description: |-
-    Trusty Old Weapon - The first non-"item" weapon (of type specified when ability bought) that the character begins the adventure with is immune to Shatter, Rust, Melt, Disintegrate, Warp, and similar as if supernatural until the end of the adventure. If this weapon is somehow destroyed or lost before the end of the adventure, the character gains zero achievement points for the mission (but gains a new weapon for the next adventure).
+    Trusty Old Weapon - The first non-“item” weapon (of type specified when ability bought) that the character begins the adventure with is immune to Shatter, Rust, Melt, Disintegrate, Warp, and similar as if supernatural until the end of the adventure. If this weapon is somehow destroyed or lost before the end of the adventure, the character gains zero achievement points for the mission (but gains a new weapon for the next adventure).
 - index: Good Memory for Names
   available: ALL
   cost: 30
@@ -89,7 +89,7 @@
   available: ALL
   cost: 40
   description: |-
-    Superstitious Nature - Character may not use any form of magic spell, innate ability or item, but may sense magic 20' radius at will (Yes/No answer, not locational) and gains +1 MAC. Character is feared for 5 minutes if directly attacked by visible magic, to which Immunity to Fear does not apply.
+    Superstitious Nature - Character may not use any form of magic spell, innate ability or item, but may sense magic 20’ radius at will (Yes/No answer, not locational) and gains +1 MAC. Character is feared for 5 minutes if directly attacked by visible magic, to which Immunity to Fear does not apply.
 - index: Lucky Idea
   available: ALL
   cost: 50
@@ -104,7 +104,7 @@
   available: ALL
   cost: 50
   description: |-
-    Toxin Resistance - Character's advanced immune system duplicates the effects of Ant Venom 6 in his system once each hour and character falls unconscious for 5 minutes rather than dying from death poison. Character takes ½ effect from all beneficial ingestive potions.
+    Toxin Resistance - Character’s advanced immune system duplicates the effects of Ant Venom 6 in his system once each hour and character falls unconscious for 5 minutes rather than dying from death poison. Character takes ½ effect from all beneficial ingestive potions.
 - index: Ancient Blessing
   available: ALL
   cost: 50
@@ -124,29 +124,29 @@
   available: ALL
   cost: 100
   description: |-
-    Bound to the City - The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city
+    Bound to the City – The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city
 - index: Brute
-  available: ALL bar Ogre and Troll
+  available: All bar Ogre and Troll
   cost: 50
   description: |-
-    Brute - Character is very stupid (akin to ½ Ogre intelligence) and may not cast any form of supernatural effect, including spells, miracles, neuronics, earthpower or ki powers even from items. Character gains +1 stackable Strength (max. +2),+6/2 life and +1 innate PAC.
+    “Brute” - Character is very stupid (akin to ½ Ogre intelligence) and may not cast any form of supernatural effect, including spells, miracles, neuronics, earthpower or ki powers even from items. Character gains +1 stackable Strength (max. +2),+6/2 life and +1 innate PAC.
 - index: Animal Friend
-  available: ALL bar Silverfolk
+  available: All bar Silverfolk
   cost: 90
   description: |-
     Animal Friend - Character will not attack normal (not giant) animals save in purest self-defence, and will encourage others not to do so. No normal animal will attack the character save in self-defence.
 - index: Paranoia
-  available: ALL bar Imperial Yeomanry
+  available: All bar Imperial Yeomanry
   cost: 20
   description: |-
-    Paranoia - Character is incurably insane, and gains Sixth Sense, Traitor's Shield and Discern Poison skill. Character may not join any guilds, and automatically leaves those he is currently in. Character will not willingly accept aid from anyone, trusting only themselves and their divine patron, if they have one.
+    Paranoia - Character is incurably insane, and gains Sixth Sense, Traitor’s Shield and Discern Poison skill. Character may not join any guilds, and automatically leaves those he is currently in. Character will not willingly accept aid from anyone, trusting only themselves and their divine patron, if they have one.
 - index: Megalomania
-  available: ALL bar Imperial Yeomanry
+  available: All bar Imperial Yeomanry
   cost: 30
   description: |-
     Megalomania - Character gains +2 resistance levels to Domination effects, but is incurably insane. Due to lack of grip upon reality, character may not join any political guild, and automatically leaves any he is currently in
 - index: Naturally Suspicious
-  available: ALL bar Imperial Yeomanry
+  available: All bar Imperial Yeomanry
   cost: 50
   description: |-
     Naturally Suspicious - Character gains the Streetwise skill and Sixth Sense, but is a bit of a social outcast and thus cannot join any social guild, and automatically leaves any he is currently in.
@@ -154,12 +154,12 @@
   available: ALL bar Warrior Subclass
   cost: 40
   description: |-
-    1st extra level of tblp/loc, take able only once on this table (grants max of 1 +5/2). This is calculated based on the character's class with the highest life scale that can buy this ability.
+    1st extra level of tblp/loc, take able only once on this table (grants max of +5/2). This is calculated based on the character’s class with the highest life scale that can buy this ability.
 - index: Weapon Mastery!1st
   available: ALL bar Wiz
   cost: 40*
   description: |-
-    Weapon Mastery of one weapon - class is proficient with. May be bought only once per weapon.
+    Weapon Mastery of one weapon - class is proficient with. May be bought only once per ***weapon***.
 - index: Enhanced Reflexes!2nd
   available: ALL bar Wiz
   cost: "+40"
@@ -168,4 +168,8 @@
   available: ALL bar Noble
   cost: 90
   description: |-
-    Noble Family's Retainer - The noble family in question must be written on the card when the ability is acquired, and the family's head must countersign the ability. Such a retainer gains +1 level of resistance to domination effects not cast by a member of the family, but looses 1 level of resistance to ALL effects cast by a member of the family. Benign supernatural effects cast by a family member, if the family is ' Of the Blood' either have their duration increased by 50% or if the effect is numeric, grant a 50% increase in effect. In addition, if on adventure with a member of the family who possesses an immunity to a particular type of informational spell/miracle/neuronics or evocation, or other informational effects, then the Retainer is also so protected. Should the Retainer leave a family member behind on an adventure, and was not instructed to leave the adventure by a family member, the retainer suffers a permanent loss of 2pts of Dexterity Armour Class until forgiven by the abandoned Noble. Should a Family member leave a retainer behind on an adventure, and were not instructed to leave by another (senior) family member, then the family member suffers the loss of DAC as detailed above until forgiven by the retainer.
+    Noble Family’s Retainer - The noble family in question must be written on the card when the ability is acquired, and the family’s head must countersign the ability.\
+    Such a retainer gains +1 level of resistance to domination effects not cast by a member of the family, but looses 1 level of resistance to ALL effects cast by a member of the family.\
+    Benign supernatural effects cast by a family member, if the family is ‘ Of the Blood’ either have their duration increased by 50% or if the effect is numeric, grant a 50% increase in effect.\
+    In addition, if on adventure with a member of the family who possesses an immunity to a particular type of informational spell/miracle/neuronics or evocation, or other informational effects, then the Retainer is also so protected.\
+    Should the Retainer leave a family member behind on an adventure, and was not instructed to leave the adventure by a family member, the retainer suffers a permanent loss of 2pts of Dexterity Armour Class until forgiven by the abandoned Noble. Should a Family member leave a retainer behind on an adventure, and were not instructed to leave by another (senior) family member, then the family member suffers the loss of DAC as detailed above until forgiven by the retainer.

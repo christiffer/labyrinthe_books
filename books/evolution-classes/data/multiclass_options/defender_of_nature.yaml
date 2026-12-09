@@ -1,30 +1,31 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Defender of Nature
-description: ""
+description: |-
+  This Multi-Class is only in the Druidic Bracket. Once taken the Druid may not later multi-class into the warrior bracket.
 levels:
   - level: 1
     life: 30/10
-    description: Max. AC = 9. 'O' skill as Warrior.
+    description: |-
+      Max. AC = 9. 'O' skill as Warrior.
   - level: 2
     life: 36/12
   - level: 3
     life: 42/14
-    description: '''E'' skill as Warrior.'
+    description: |-
+      'E' skill as Warrior.
   - level: 4
     life: 48/16
-    description: '''B'' skill as Warrior.'
+    description: |-
+      'B' skill as Warrior.
   - level: 5
     life: 54/18
   - level: 6
     life: 60/20
-    description: Warrior Specialist Skill (as Handbook).
-notes:
-  - This Multi-Class is only in the Druidic Bracket.
-  - Once taken the Druid may not later multi-class into the warrior bracket.
-  - |-
-    The above life scale is for Humans - other races use their own Warrior life scales.
-post_6th:
-  - name: Warrior of Nature
-    cost: 60
     description: |-
-      This allows them to buy Warrior-subclass abilities of up to three tables below their own while they are not in any class bracket bar Druid. However if this ability is bought by a Forest Guardian, they may buy as Warrior up to three tables below their own, and as Warrior sub-class up to their own table, while they are not in any class bracket bar Druid.
+      Warrior Specialist Skill (as Handbook).
+notes:
+  - |-
+    *The above life scale is for Humans – other races use their own Warrior life scales.*
+post_6th:
+  - description: |-
+      Defenders of Nature may buy ‘**Warrior of Nature**’ for **60 points**. This allows them to buy Warrior-subclass abilities of up to three tables below their own while they are not in any class bracket bar Druid. However if this ability is bought by a Forest Guardian, they may buy as Warrior up to three tables below their own, and as Warrior sub-class up to their own table, while they are not in any class bracket bar Druid.

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Slayer
+options:
+  - class: Adept
+    costs: [40, 100, 160, 220, 280, 450]
+  - class: Silverfolk psycher
+    costs: [50, 100, 150, 200, 300, 400, 550, 700]
+  - class: Telekinetic
+    costs: [60, 110, 130, 240, 330, 610]
+  - class: Warrior
+    costs: [50, 100, 150, 200, 300, 500, 625, 850]

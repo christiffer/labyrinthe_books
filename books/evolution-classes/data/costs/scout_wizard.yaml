@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Scout-Wizard
+options:
+  - class: Alchemist
+    costs: [60, 130, 200, 360, 450, 580]

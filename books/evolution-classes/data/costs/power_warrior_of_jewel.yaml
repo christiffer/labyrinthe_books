@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Power Warrior of Jewel
+options:
+  - class: Demon-Slayer
+    costs: [85, 115, 165, 280, 355, 585]

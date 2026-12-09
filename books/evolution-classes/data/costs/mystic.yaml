@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Mystic
+options:
+  - class: Adept
+    costs: [40, 100, 160, 220, 280, 450]
+  - class: Psi-Master
+    costs: [50, 100, 150, 200, 250, 400, 575, 850]
+  - class: Psycher
+    costs: [15, 90, 130, 295, 375, 750]
+  - class: Pure Priest
+    costs: [120, 175, 225, 420, 540, 800, 1000, 1300]
+  - class: Seer
+    costs: [20, 60, 220, 300, 380, 550, 700, 900]
+  - class: Silver Warden
+    costs: [100, 150, 200, 250, 300, 375, 525, 750]
+  - class: Spy
+    costs: [75, 175, 225, 275, 325, 400, 500, 600]
+  - class: Telekinetic
+    costs: [85, 135, 155, 270, 360, 640]
+  - class: Wizard
+    costs: [150, 250, 350, 450, 550, 800, 1050, 1300]

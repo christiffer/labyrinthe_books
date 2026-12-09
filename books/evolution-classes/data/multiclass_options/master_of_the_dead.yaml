@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Master of the Dead
 description: |-
-  Most priests can learn to control the dead, and those that summon them tend to focus on this, and few goodly priests even gain knowledge of it. However a few seek to master this art, regardless of their moral outlook, and understand the power that can be gained from controlling the dead. A priest must have all of the Control Undead tree on their miracle list to buy this class.
+  Most priests can learn to control the dead, and those that summon them tend to focus on this, and few goodly priests even gain knowledge of it. However a few seek to master this art, regardless of their moral outlook, and understand the power that can be gained from controlling the dead. A priest must have **all of the Control Undead tree on their miracle list** to buy this class.
 levels:
   - level: 1
     description: |-
@@ -12,7 +12,8 @@ levels:
     description: Gains 1 Spirit off Control Undead miracles.
   - level: 4
     description: |-
-      Counts as 9th level for purposes of controlling undead. I am the master 1/day - One control miracle is cast as if an infinite level priest. (50,2)
+      Counts as 9th level for purposes of controlling undead.\
+      I am the master 1/day – One control miracle is cast as if an infinite level priest. (50,2)
   - level: 5
     description: |-
       Now gains 2 spirits off Control Undead miracles if the only order given is to return to the netherworld.

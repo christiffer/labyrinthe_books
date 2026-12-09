@@ -15,7 +15,8 @@ levels:
     description: |-
       Over casting on spirits no longer slays the Spiritual Thaumaturge outright - instead his maximum tblp is reduced by 3 points for each point of spirits overspent, for the rest of the day only, and cannot in any way be healed or restored except by Supreme Sacrifice until that point. This reduction is not damage, but voluntarily accepted weakening. Reducing tblp to 0 or below still kills the character (even if live to minus is owned).
   - level: 5
-    description: \+ 1 level of effect for miracles (stacks with other published increases).
+    description: |-
+      \+ 1 level of effect for miracles (stacks with other published increases).
   - level: 6
     description: |-
       When buying new miracles (not innates) with points, now pays: 5 points per spirit point for miracles of 10 spirits or less, or 50 + 3 points per spirit point above 10 for higher level miracles. This replaces the tables Buy New Miracle Ability - so acquiring the Commune with the Gods miracle would cost a priest 50 + 3x6 = 68 points, rather than 90.

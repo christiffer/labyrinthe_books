@@ -5,13 +5,16 @@ description: |-
 levels:
   - level: 1
     description: |-
-      +4 DAC only vs. blows struck while Leaping, Back Flipping or Hand Springing, which may exceed the Acrobat's normal max AC (not above 12). No abilities in this class may be used when wearing armour heavier than studded leather.
+      +4 DAC only vs. blows struck while Leaping, Back Flipping or Hand Springing, which may exceed the Acrobat’s normal max AC (not above 12). No abilities in this class may be used when wearing armour heavier than studded leather.
   - level: 2
-    description: Salmon Leap x1/2 levels (25,6) as tables.
+    description: |-
+      Salmon Leap x1/2 levels (25,6) as tables.
   - level: 3
-    description: Back Flip x1/2 levels (20,6) as tables.
+    description: |-
+      Back Flip x1/2 levels (20,6) as tables.
   - level: 4
-    description: +1 DAC.
+    description: |-
+      +1 DAC.
   - level: 5
     description: |-
       Hand Spring x1/3 levels (25,4) - this allows the acrobat to spring ten feet in any direction, as per a Leap, at the end of any other Jump or Back Flip (not after a Hand Spring). Must have one hand free when this is used.
@@ -21,4 +24,5 @@ levels:
 post_6th:
   - name: Agility
     cost: 50
-    description: DAC gained at level 1 will now go above Max AC 12, and is still considered AC.
+    description: |-
+      DAC gained at level 1 will now go above Max AC 12, and is still considered AC.

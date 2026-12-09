@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Mindweaver
+options:
+  - class: Adept
+    costs: [40, 100, 160, 220, 280, 450]
+  - class: Pure Priest
+    costs: [120, 175, 225, 420, 540, 800, 950, 1150]
+  - class: Telekinetic
+    costs: [110, 165, 190, 310, 410, 500]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]

@@ -1,9 +1,11 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Chi Warrior
 description: |-
-  The name Chi Warrior is somewhat of a misnomer, for this class is followed solely by Pure Priests - the name is in honour of the founder of the class, who learned its secrets by studying with certain Amlesian warriors - however the teachings are now more generally available.
+  The name Chi Warrior is somewhat of a misnomer, for this class is followed solely by Pure Priests - the name is in honour of the founder of the class, who learned its secrets by studying with certain Amlesian warriors – however the teachings are now more generally available.
 
   The Chi Warrior seeks to perfect the link between the spirit and the body, by studying the motion and flow of each and then combining them to a near perfect defensive martial art. Should a Chi Warrior attack any creature without first being attacked themselves they lose the dexterity and parrying skills of the class for the rest of the day.
+
+  Chi Warriors may fight with pure spirit weapons, but not with physical ones, even if after acquiring this multiclass they gain the ability to use such a weapon.
 levels:
   - level: 1
     life: 30/10
@@ -11,23 +13,27 @@ levels:
       +1 DAC. Base Max. AC is now 9. May now not use items (as Monk) bar spirit (only) items manufactured by self or another priest of the same church. They may still use guild items for their church.
   - level: 2
     life: 36/12
-    description: +2 DAC (total).
+    description: |-
+      +2 DAC (total).
   - level: 3
     life: 42/14
-    description: '''B'' skill as Monk (still may not use physical weapons however).'
+    description: |-
+      'B' skill as Monk (still may not use physical weapons however).
   - level: 4
     life: 48/16
-    description: +3 DAC (total).
+    description: |-
+      +3 DAC (total).
   - level: 5
     life: 54/18
-    description: +4 DAC (total).
+    description: |-
+      +4 DAC (total).
   - level: 6
     life: 60/20
-    description: Forearm Parry skill.
+    description: |-
+      Forearm Parry skill.
 notes:
-  - |-
-    Chi Warriors may fight with pure spirit weapons, but not with physical ones, even if after acquiring this multiclass they gain the ability to use such a weapon.
   - |-
     The life listed above is that gained by Pure Priests who have Human life by level. In the case of races whose life is less than that of Humans, such as Ancient Folk or Alfar, the life gained by level is instead that of a warrior of their own race.
 post_6th:
-  - description: May buy as Monk (may not acquire the ability to use physical weapons).
+  - description: |-
+      May buy as Monk (may not acquire the ability to use physical weapons).

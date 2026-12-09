@@ -1,33 +1,48 @@
 # yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
-title: Battle-Priest
+title: Battle Priest
 options:
-  - class: Adept
-    costs: [40, 100, 160, 220, 280, 450]
-  - class: Battle-Master - O
-    costs: [60, 120, 190, 330, 480, 710]
-  - class: Battle-Master - E
-    costs: [60, 120, 190, 300, 370, 660]
-  - class: Duelist
-    costs: [40, 80, 120, 180, 240, 350, 450, 600]
+  - class: Assassin
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Berserker
+    costs: [110, 140, 180, 210, 250, 300]
+  - class: Cavalier
+    costs: [50, 65, 80, 170, 250, 450, 650, 850]
+  - class: Defender of the Faith
+    costs: [40, 60, 80, 100, 160, 260]
+  - class: Devout Priest
+    costs: [45, 90, 135, 180, 225, 370]
+  - class: Life's Avenger
+    costs: [50, 120, 130, 240, 300, 490]
   - class: Paladin
-    costs: [100, 200, 300, 450, 600, 800, 900, 1000]
+    costs: [100, 200, 300, 450, 600, 720, 850, 1000]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
   - class: Scholar
-    costs: [15, 30, 70, 85, 160, 270]
-  - class: Spiritual Healer
-    costs: [30, 120, 210, 310, 385, 550]
+    costs: [10, 30, 45, 70, 125, 250]
   - class: Spiritual Warrior
-    costs: [20, 40, 60, 80, 120, 190, 250, 300]
+    costs: [50, 60, 70, 80, 100, 160, 250, 350]
   - class: Spiritual Celebrant
-    costs: [35, 130, 200, 300, 425, 620]
+    costs: [40, 140, 220, 320, 460, 660]
   - class: Spiritual Diviner
-    costs: [35, 130, 200, 370, 400, 550]
+    costs: [40, 140, 220, 290, 430, 590]
   - class: Spiritual Dominator
-    costs: [35, 110, 190, 275, 410, 625]
+    costs: [40, 120, 200, 290, 430, 660]
   - class: Spiritual Maelstrom
-    costs: [35, 130, 205, 290, 425, 580]
+    costs: [40, 140, 220, 310, 450, 610]
+  - class: Spiritual Healer
+    costs: [30, 120, 240, 340, 415, 540]
   - class: Spiritual Warden
-    costs: [35, 110, 185, 260, 395, 600]
+    costs: [40, 120, 200, 280, 420, 640]
+  - class: Thug
+    costs: [25, 125, 170, 215, 260, 330, 450, 600]
+  - class: Undead Master
+    costs: [90, 200, 290, 360, 470, 550]
+  - class: Unholy Champion
+    costs: [100, 160, 260, 360, 520, 800, 950, 1100]
   - class: Warrior
-    costs: [20, 40, 60, 80, 120, 190, 250, 300]
-  - class: Warrior Priest
-    costs: [20, 40, 60, 80, 120, 190, 250, 300]
+    costs: [50, 65, 80, 120, 220, 450, 600, 800]
+  - class: Weapons Priest
+    costs: [40, 60, 170, 290, 370, 505]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]
+    notes: Path

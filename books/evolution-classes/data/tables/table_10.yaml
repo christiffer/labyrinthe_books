@@ -7,7 +7,7 @@
   available: ALL
   cost: 40
   description: |-
-    Vitae Perception - 10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.
+    Vitae Perception – 10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. Costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.
 - index: Resistance!Causing!2nd
   available: ALL
   cost: 50
@@ -21,7 +21,7 @@
   available: ALL
   cost: 50
   description: |-
-    Survival of a Mercenary - From Enhanced Rebirth upon rebirthing may now choose to retain 10% of their points.
+    Survival of a Mercenary – From Enhanced Rebirth upon rebirthing may now choose to retain 10% of their points.
 - index: Utilise!Neuronic Items
   available: ALL
   cost: 50

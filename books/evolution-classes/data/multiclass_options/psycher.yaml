@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Psycher
 description: |-
-  All neuronicists to one degree or another have practised the technique of injuring others' minds with mental power (barring the pacifist Elysians). This class represents the further devotion of long study to the arts of manipulating another's mind to influence them, in more powerful or more subtle ways. It is available to Silver Folk Psychers. Mystics and Psi-Drowe. All innates are as described in the Oraculum Insight. It should be made clear that the Silver Folk Psycher class differs from the general Psycher in a number of areas, and should not be confused.
+  All neuronicists to one degree or another have practised the technique of injuring others’ minds with mental power (barring the pacifist Elysians). This class represents the further devotion of long study to the arts of manipulating another’s mind to influence them, in more powerful or more subtle ways. It is available to Silver Folk Psychers. Mystics and Psi-Drowe. All innates are as described in the Oraculum Insight. It should be made clear that the Silver Folk Psycher class differs from the general Psycher in a number of areas, and should not be confused.
 levels:
   - level: 1
     description: Neuronic Dart x2/level (10,∞).

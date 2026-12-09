@@ -12,7 +12,7 @@ levels:
     description: Casting Stamina now recovers at a rate of 1 per 30 minutes.
   - level: 4
     description: |-
-      Desperate Survival 1/day - Can OOC chose to use own Casting Stamina as additional Live to Minus. Any Casting Stamina used in this way is lost for the rest of the day. The additional Live to Minus lasts until the character is healed out of it or 5 minutes at most.
+      Desperate Survival 1/day – Can OOC chose to use own Casting Stamina as additional Live to Minus. Any Casting Stamina used in this way is lost for the rest of the day. The additional Live to Minus lasts until the character is healed out of it or 5 minutes at most.
   - level: 5
     description: Casting Stamina now recovers at a rate of 1 per 15 minutes.
   - level: 6

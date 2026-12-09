@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Vochstelen
+options:
+  - class: Archer
+    costs: [20, 40, 50, 70, 90, 100, 200, 375]
+  - class: Assassin
+    costs: [25, 125, 175, 225, 300, 400, 500, 650]
+  - class: Bounty Hunter
+    costs: [40, 50, 110, 180, 260, 310]
+  - class: Cavalier
+    costs: [50, 100, 150, 225, 300, 400, 600, 800]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 300, 400, 500, 650]
+  - class: Ranger
+    costs: [50, 100, 150, 200, 250, 350, 450, 625]
+  - class: Rogue
+    costs: [50, 100, 150, 200, 250, 300, 400, 550]
+  - class: Scholar
+    costs: [20, 30, 50, 75, 150, 275]
+  - class: Spirit Warrior
+    costs: [100, 150, 300, 360, 420, 500, 575, 750]
+    notes: Path
+  - class: Thug
+    costs: [25, 125, 175, 225, 300, 400, 475, 575]
+  - class: Valdstayn
+    costs: [50, 100, 150, 200, 250, 300, 400, 550]
+  - class: Warlock
+    costs: [80, 150, 200, 300, 400, 500, 650, 800]
+  - class: Warrior
+    costs: [20, 40, 60, 80, 130, 190, 300, 500]
+  - class: Warrior Priest
+    costs: [150, 225, 450, 500, 650, 800, 950, 1150]
+    notes: Path
+  - class: Wizard
+    costs: [100, 200, 300, 400, 550, 750, 950, 1150]

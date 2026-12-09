@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Power Master
+options:
+  - class: Devout Believer
+    costs: [15, 50, 75, 90, 125, 280]
+  - class: Mancer
+    costs: [100, 200, 300, 400, 500, 600]
+    notes: Path
+  - class: Scholar
+    costs: [20, 30, 50, 75, 150, 275]
+  - class: Warlock
+    costs: [50, 100, 150, 200, 250, 300, 375, 500]
+    notes: Of own colour only
+  - class: Warrior
+    costs: [50, 75, 100, 150, 250, 450, 600, 800]
+  - class: Wizard
+    costs: [100, 140, 180, 220, 280, 350, 525, 700]
+    notes: Of own colour only

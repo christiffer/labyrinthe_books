@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Psi-Master
+options:
+  - class: Acrobat
+    costs: [30, 55, 75, 190, 220, 450]
+  - class: Adept
+    costs: [40, 100, 200, 260, 320, 490]
+  - class: Archer
+    costs: [20, 40, 60, 80, 100, 120, 200, 300]
+  - class: Monk
+    costs: [75, 150, 225, 300, 375, 500, 675, 900]
+  - class: Mystic
+    costs: [30, 70, 90, 230, 335, 580, 700, 850]
+  - class: Ranger
+    costs: [50, 100, 150, 200, 250, 350, 450, 625]
+  - class: Seer
+    costs: [25, 75, 250, 330, 435, 600, 725, 850]
+  - class: Silver Warden
+    costs: [25, 50, 100, 150, 200, 300, 400, 500]
+  - class: Telekinetic
+    costs: [60, 110, 130, 240, 330, 610]
+  - class: Warrior
+    costs: [50, 60, 70, 100, 200, 400, 525, 725]

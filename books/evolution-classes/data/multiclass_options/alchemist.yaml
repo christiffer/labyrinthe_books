@@ -23,25 +23,21 @@ levels:
       May choose one glyph of grey or own colour of up to 8th level and make one potion of this glyph for each three levels of skill as above, per day, at a cost of 400 Grulls per day.
 notes:
   - |-
-    Glyphs chosen as above must be recorded on the character card at the time of choice, and may not be changed.
+    Glyphs chosen as above must be recorded on the character card at the time of choice, and may not be changed. Potions may only be made of ‘self’ range glyphs, summonations, or touch-range glyphs, in which case they are considered salves in the manner of blade venom and must be applied to the target directly. The potions created by this class as above are all considered to be adventure-temporary only, and no cards are ever issued, unless ‘Permanence’ below is bought.
   - |-
-    Potions may only be made of 'self' range glyphs, summonations, or touch-range glyphs, in which case they are considered salves in the manner of blade venom and must be applied to the target directly.
+    To make any of the above potions, the Alchemist *must* have the appropriate glyph (specialists count); potions made through this multiclass are adventure temp, i.e. no cards are issued for them, and they are usable only on the adventure for which they are paid for, on which the Alchemist must be present.
   - |-
-    The potions created by this class as above are all considered to be adventure-temporary only, and no cards are ever issued, unless 'Permanence' below is bought.
+    Magical potions radiate a passive mana level equal to the glyph which they mimic, and may be dispelled as such.
+  - |-
+    Whoever opens a potion of Summon Elemental summons it, and has control of the elemental for its duration. This also applies to other summon spells, *e.g. Summon Scarecrow, Dancing Sword, Unseen Servant.*
+  - |-
+    Grulls for the manufacture of these potions are payable to the battle boarding Ref.
 post_6th:
   - description: |-
-      The Alchemist may buy the ability to make potions of any standard 'self' or 'summoning' spell at a cost of 5pts per mana point of the spell to acquire the recipe, and 50 grulls per mana point per dose to manufacture. Not more than one dose of each such potion may be made per day for each three levels of skill in Make General Potions the Alchemist has.
-  - description: |-
+      The Alchemist may buy the ability to make potions of any standard 'self' or ‘summoning’ spell at a cost of 5pts per mana point of the spell to acquire the recipe, and 50 grulls per mana point per dose to manufacture.
+
+      Not more than one dose of each such potion may be made per day for each three levels of skill in Make General Potions the Alchemist has.
+
       Advanced or non-published spells, whether self or otherwise, may not be learnt in this way.
   - description: |-
-      To make any of the above potions, the Alchemist must have the appropriate glyph (specialists count); potions made through this multiclass are adventure temp, i.e. no cards are issued for them, and they are usable only on the adventure for which they are paid for, on which the Alchemist must be present.
-  - description: |-
-      Magical potions radiate a passive mana level equal to the glyph which they mimic, and may be dispelled as such.
-  - description: |-
-      Whoever opens a potion of Summon Elemental summons it, and has control of the elemental for its duration. This also applies to other summon spells, e.g. Summon Scarecrow, Dancing Sword, Unseen Servant.
-  - description: |-
-      Grulls for the manufacture of these potions are payable to the battle boarding Ref.
-  - name: Permanence
-    cost: 60
-    description: |-
-      Any magical potion which can be made by the Alchemist can now be made as a permanent potion on a card. The chance of success is calculated as for normal potions with a Difficulty Level equal to the spell level. The maximum which can be made in one weekend is as per numbers described above (e.g. Chameleon(s) max of 1 per skill level). Only one type of magical potion may be made in a weekend, and this uses up all available 'making time' for the Alchemist. The cost is five times the cost of an adventure-temporary version, 250 Grulls per mana point of the spell. Alchemical Preparation cannot be used in conjunction with this ability.
+      May learn ‘**Permanence**’ for **60 points**. Any magical potion which can be made by the Alchemist can now be made as a permanent potion on a card. The chance of success is calculated as for normal potions with a Difficulty Level equal to the spell level. The maximum which can be made in one weekend is as per numbers described above (e.g. Chameleon(s) max of 1 per skill level). Only one type of magical potion may be made in a weekend, and this uses up all available ‘making time’ for the Alchemist. The cost is five times the cost of an adventure-temporary version, 250 Grulls per mana point of the spell. Alchemical Preparation cannot be used in conjunction with this ability.

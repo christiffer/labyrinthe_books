@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Rogue
+options:
+  - class: Acrobat
+    costs: [40, 65, 85, 205, 235, 465]
+  - class: Alchemist
+    costs: [60, 130, 200, 360, 450, 580]
+  - class: Assassin
+    costs: [25, 50, 75, 100, 150, 200, 300, 450]
+  - class: Bounty Hunter
+    costs: [40, 100, 150, 210, 290, 350]
+  - class: Devout Believer
+    costs: [15, 50, 75, 90, 125, 280]
+  - class: Elemental Student
+    costs: [50, 125, 190, 265, 330, 410]
+  - class: Pathfinder
+    costs: [20, 40, 60, 80, 120, 190, 290, 425]
+  - class: Scholar
+    costs: [15, 30, 70, 85, 160, 260]
+  - class: Spy
+    costs: [30, 60, 90, 120, 175, 230, 300, 400]
+  - class: Stealth Mage
+    costs: [50, 90, 110, 160, 220, 410]
+  - class: Thug
+    costs: [50, 100, 150, 200, 250, 350, 450, 575]
+  - class: Wizard
+    costs: [100, 150, 200, 250, 300, 350, 500, 650]

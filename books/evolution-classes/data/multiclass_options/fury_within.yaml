@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Fury Within
 description: |-
-  Warriors often find focussing their inner anger and unleashing it helps against the most powerful foes. Those that give in to this rage often die rapidly, but those that master it find that is can become their most powerful tool. Those that take this class may not also be a Berserker.
+  Warriors often find focussing their inner anger and unleashing it helps against the most powerful foes. Those that give in to this rage often die rapidly, but those that master it find that is can become their most powerful tool. *Those that take this class may not also be a Berserker.*
 levels:
   - level: 1
     description: |-
@@ -20,14 +20,8 @@ levels:
     description: |-
       May now stack two Rages together. If using two 25% Rages gains a 33% Rage, if using a 50% Rage and a 25% gains a 66% Rage, and finally if using two 50% Rages then gains a 75% Rage. At least one of these Rages must be an innate Rage (e.g. cannot stack 2 at will, or permanent rages).
 post_6th:
-  - name: Cold Rage 1/X minutes
-    cost: 9
-    table: 150
-  - name: Cold Rage @ Will
-    cost: 150
-    table: 10
+  - description: |-
+      May upgrade the Cold Rage from level three to once per 15 minutes for **150 points** on **Table 9**, and to at will for a further **150 points** on **table 10.**
   - name: Rage Within
-    cost: 100
-    table: 10
     description: |-
-      Providing the Rage is the last damage reduction applied fractions will round down, to a minimum of 1 point suffered. Cannot leave the Warrior Subclass if this is purchased.
+      Providing the Rage is the last damage reduction applied fractions will round down, to a minimum of 1 point suffered. Cannot leave the Warrior Subclass if this is purchased. This costs **100 points** on **table 10.**

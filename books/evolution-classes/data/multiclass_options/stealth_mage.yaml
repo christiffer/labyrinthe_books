@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Stealth Mage
+description: |-
+  The Stealth Mage class is the culmination of many Scouts' interest in magic and grants the studying Scout various magical talents, without requiring them to be as dedicated to magic (and thus as limited) as a Wizard.
+
+  This class is available to Pathfinders, Assassins, Rogues, Beggars, Spies and Thugs only. It is solely within the scout bracket. Read Glyphs and Languages scout skills are prerequisites for Stealth Mage.
+levels:
+  - level: 1
+    description: |-
+      Must select a Wizard colour from the list below appropriate to character's alignment, recorded on card when level 1 is bought. May cast Detect Magic at will, as Wizard, also gains the cantrip of own colour (if applicable). If Ivory is selected then Ivory code restrictions are gained.\
+      Casting level for reading mana scrolls is increased by half the multi-class level, rounded up - this is also the Stealth Mage’s casting level for the innates from this class.
+  - level: 2
+    description: Gains innate 'A' as below x1/2 levels.
+  - level: 3
+    description: Gains innate 'B' as below x1/2 levels.
+  - level: 4
+  - level: 5
+    description: Gains innate 'C' as below x1/3 levels.
+  - level: 6
+notes:
+  - |-
+    **Innates:** On purchasing the relevant level of Stealth Mage, the character must elect to learn one of a choice of possible innates, and this choice must be recorded on his card and signed by a Referee. This innate must be one of the colour selected by the Stealth Mage. The buyer must pick one innate in each column of their chosen colour.
+  - |-
+    | Colour | Innate 'A' | Innate 'B' | Innate 'C' |
+    | --- | --- | --- | --- |
+    | Grey | Any 1st-3rd | Any 3rd-4th | Dispel 5-6, Silence (1 rune per innate) |
+    | Black | Disintegrate(r), Extinguish(r), Darkness(s), Walk on Darkness | Darkness(r), Animate Scarecrow, Walk on Darkness | Blackblade, Summon Shade '6', Catalepsy (1 rune per innate), Talk to Shades |
+    | Blue | Shatter(r), Mend(r),Jump(s) Stormblast, Walk on Air(s) | Stormblast, Walk on Air(o), Telekinesis | Blink, Talk to Sylphs, Sleep (1 rune per innate) |
+    | Brown | Warp(r), Reshape(t), Entangle, Bind, Walk on Earth(s), Magic Missile | Walk on Earth(o), Plate(o), Passwall, Chameleon(o), Wall of Stone, Bind | SuperMissile, Talk to Gnomes, Summon Gnome '6' |
+    | Green | Unlock(r), Rust(r), Passive Illusion, Unseen Servant, Walk on/thru Water(s) | Passive Illusion, Programmed Illusion, Summon Undine '4', Walk on/thru Water(o) | Semi-Active Illusion, Slow (1 rune per innate), Talk to Undines, Summon Undine '6' |
+    | Red | Ignite(r), Shock, Fireblast, Walk thru Fire(s) | Fireblast, Melt, Fireblade | Summon Salamander '6', Sword of Power, Talk to Salamanders |
+    | White | Farsee, Walk on Light(s), Light(s), Snowball | Walk on Light(o), Wall of Ice, Light(r) | Talk to Sprites, Sabre of Light & Truth, Summon Sprite '6', Freeze (1 rune / innate) |
+    | Gold | Shield (S), Shield (o) | Shield (o), Lesser Forcewall | Hearten (S), Strength (S), Strengthen (O) |
+    | Silver | Tell Power, Tell Colour, Tell Tracks, Inquiry | Inquiry, Tell Form, Tell Wounds | True Sight |
+    | Bronze | Limb Thrall (1 rune), Shudder | Shudder | Thrall (One rune) |
+    | Ebony | Pain, | Confusion (One rune), | Spell Shield, Spasm (1 rune) |
+    | Ivory | Might (S) | Might (O), Traitors Shield | Freedom of the Drake |
+    | Jade | Strength Within, | Strengthen the Body | Revive the Body, Empower Form, Eternal Life, Renew the Body. |
+    | Onyx | Nature of the Child as if cast with 3 mana (e.g. 1 DAC) | Decay the form | Frailty of Age |
+post_6th:
+  - description: |-
+      May buy standard innates of glyphs of selected colour at a cost of 10 points per mana point. A Stealth Mage may also buy **double innates** from multiclass at a cost of **200 points**, and **triple innates** from 2x for 225 **points**.
+  - name: Magical Adept
+    cost: 60
+    table: 9
+    description: |-
+      Rather than set innates the Stealth Mage gains 36 mana that may be assigned to standard innates of their chosen colour. Innates may not be higher than their skill level in read scrolls. If Double/Triple innates are owned then the amount of mana is not increased, but the number of chosen innates is (e.g. if they had double innates they could assign their 36 mana to 2 blinks, 4 walk on air (s) and 6 shatter (r). They would then double the innates gained).

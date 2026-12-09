@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.22.0/.schema/devbox.schema.json",
+  "packages": [
+    "typst@0.15.0",
+    "pre-commit@latest",
+    "liberation_ttf@latest"
+  ],
+  "env": {
+    "TYPST_IGNORE_SYSTEM_FONTS": "true"
+  },
+  "shell": {
+    "init_hook": [
+      "export TYPST_FONT_PATHS=\"$DEVBOX_PACKAGES_DIR/share/fonts\"",
+      "pre-commit install --install-hooks >/dev/null"
+    ],
+    "scripts": {
+      "build": "scripts/build.sh $@",
+      "watch": "scripts/build.sh --watch $@",
+      "check": [
+        "pre-commit run --all-files",
+        "scripts/build.sh"
+      ]
+    }
+  }
+}

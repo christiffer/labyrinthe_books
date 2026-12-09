@@ -12,16 +12,21 @@ The first book being worked on is the "Evolution (Classes)" rulebook, with sourc
 
 ## Building
 
-To build the rulebooks, you will need to have Typst installed. You can find installation instructions on the [Typst website](https://typst.app/docs/install/).
+The toolchain is managed with [Devbox](https://www.jetify.com/devbox). It pins the Typst version and the fonts the books use, so everyone gets the same PDF as CI. It works on Linux, macOS and Windows (inside WSL2). You don't need to know Nix: the Devbox installer sets it up for you.
 
-Once you have Typst installed, you can build a specific rulebook by running the following command. For example, to build the "Evolution (Classes)" book:
+1. [Install Devbox](https://www.jetify.com/docs/devbox/installing_devbox/).
+2. From the repository root:
 
 ```sh
-cd typst/classes
-typst compile main.typ
+devbox run build            # build every book into build/<book>.pdf
+devbox run build classes    # build one book
+devbox run watch classes    # rebuild a book whenever a file changes
+devbox run check            # run the formatting/validation hooks and build everything
 ```
 
-This will create a PDF file named `main.pdf` in the `typst/classes/` directory.
+`devbox shell` gives you a shell with `typst` and `pre-commit` on the `PATH`. It also installs the git pre-commit hook the first time. If you use [direnv](https://direnv.net/), run `direnv allow` once and the environment loads automatically when you `cd` into the repo.
+
+The cover shows `git describe` as the edition and the current month as the date. To override them, set `VERSION` and `DATE`, e.g. `VERSION=1.0.0 DATE="Jan 2027" devbox run build`.
 
 ## Contributing
 

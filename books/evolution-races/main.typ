@@ -8,10 +8,10 @@
 #include "chapters/intro.typ"
 #pagebreak()
 
-#book-index()
+#include "chapters/standard_races.typ"
 
 #pagebreak()
-#include "chapters/standard_races.typ"
+#include "chapters/tribals.typ"
 
 #pagebreak()
 #include "chapters/children_of_magic.typ"
@@ -33,6 +33,9 @@
 
 #pagebreak()
 #include "chapters/multi_races.typ"
+
+#pagebreak()
+#book-index()
 
 #pagebreak()
 #include "chapters/acknowledgement.typ"

@@ -9,7 +9,7 @@ levels:
       Base Max. AC = 9. Gains +3 mana per level of this class, usable only on combat related spells as normal (non-stacking with mana granted by other multi-classes), or 4 mana worth of innates per level.
   - level: 2
     life: 36/12
-    description: Base mana now calculated as Sorceror.
+    description: Base mana now calculated as Sorcerer.
   - level: 3
     life: 42/14
     description: |-

@@ -11,7 +11,7 @@ levels:
       Mana from this pool regenerates at 1pt/60 minutes. This is not cumulative with any other power regen or meditation.
   - level: 3
     description: |-
-      Power drawn ½ levels – With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the wizards normal mana pool.
+      Power drawn ½ levels – With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the wizard's normal mana pool.
   - level: 4
     description: Mana now regenerates at 1/30 minutes.
   - level: 5

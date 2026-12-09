@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Survivor
 description: |-
-  Mercenaries are hardy bunch, hard to kill and even harder to keep dead. However a few out there truly cling to life with every inch of their body and being.
+  Mercenaries are a hardy bunch, hard to kill and even harder to keep dead. However a few out there truly cling to life with every inch of their body and being.
 levels:
   - level: 1
     description: |-

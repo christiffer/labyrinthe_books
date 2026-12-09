@@ -18,7 +18,7 @@ options:
     costs: [30, 90, 165, 225, 300, 400]
   - class: Mana Vortex
     costs: [30, 150, 300, 400, 500, 600]
-  - class: ‘Mancer
+  - class: Mancer
     costs: [120, 240, 360, 500, 650, 800]
     notes: Path
   - class: Pure Priest

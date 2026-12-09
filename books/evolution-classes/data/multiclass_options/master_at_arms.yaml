@@ -18,7 +18,7 @@ levels:
     description: +1 additional mastery (+2 total) for purposes of Disarms only.
   - level: 6
     description: |-
-      Base damage inflicted by weapon of choice is increased by a further 3 points (6 points total) and now inflicts magical or spiritual damage by choice at all times while wielded by the Master at Arms (not combined mantic damage however). The weapon itself is not spiritual or magical however. This grants the ability to utilise spiritual item for the purposes of using this class, but nothing else. The weapon may be used to parry purely magical or spiritual weapons.
+      Base damage inflicted by weapon of choice is increased by a further 3 points (6 points total) and now inflicts magical or spiritual damage by choice at all times while wielded by the Master at Arms (not combined mantic damage however). The weapon itself is not spiritual or magical however. This grants the ability to utilise spiritual items for the purposes of using this class, but nothing else. The weapon may be used to parry purely magical or spiritual weapons.
 post_6th:
   - name: Combination
     description: On **Table 10** - May spend **100 points** to inflict mantic damage at will as above.

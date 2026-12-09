@@ -6,13 +6,13 @@ levels:
   - level: 1
     life: 30/10
     description: |-
-      May only ever use weapons made from wood, bone or stone and Unarmed Combat. Druid max ac increases to 8. Forest Guardian max ac increases to 9.
+      May only ever use weapons made from wood, bone or stone and Unarmed Combat. Druid max AC increases to 8. Forest Guardian max AC increases to 9.
   - level: 2
     life: 36/12
   - level: 3
     life: 42/14
     description: |-
-      Base Earthpower per level of original class changes to 3 for Forest Guardians i.e. 8th level Forest Guardian now has 24EP or to 5 for Druids, i.e. an 8th level Druid now has 40EP
+      Base Earthpower per level of original class changes to 3 for Forest Guardians i.e. 8th level Forest Guardian now has 24 EP or to 5 for Druids, i.e. an 8th level Druid now has 40EP
   - level: 4
     life: 48/16
     description: Gains Draw Earthpower 1/day as per the Alfar ability [80,2]

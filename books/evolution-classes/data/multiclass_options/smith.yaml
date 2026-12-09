@@ -4,7 +4,7 @@ description: |-
   Many have long wanted to master the art of making blades or armour, now the secrets are more accessible.
 levels:
   - level: 1
-    description: Gains + 1% chance per level for crafting Physical Items.
+    description: Gains +1% chance per level for crafting Physical Items.
   - level: 2
     description: ½ level loss from crafting Physical items.
   - level: 3

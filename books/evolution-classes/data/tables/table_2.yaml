@@ -13,6 +13,6 @@
   cost: 120
   description: See through all forms of supernatural darkness
 - index: Extra TBLP/LOC!2nd Level
-  available: ALL bar War. Subclass
+  available: ALL bar Warrior Subclass
   cost: "+45"
-  description: 2 nd extra level of tblp/loc., take able only once on this table (max +5/2)
+  description: 2nd extra level of tblp/loc., takeable only once on this table (max +5/2)

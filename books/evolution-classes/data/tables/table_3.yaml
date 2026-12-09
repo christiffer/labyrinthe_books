@@ -32,14 +32,14 @@
   available: ALL
   cost: 60*
   description: ½ (previous) effect from Halt and Stasis
-- index: Resistance!Victims Revenge
+- index: Resistance!Victim's Revenge
   available: ALL
   cost: 100*
-  description: Resistance (½ damage) Victims Revenge
+  description: Resistance (½ damage) Victim's Revenge
 - index: Resistance!Spirit Bolt
   available: ALL
   cost: 30
-  description: 1st Resistance to Spirit Bolt (½ (previous) effect))
+  description: 1st Resistance to Spirit Bolt (½ (previous) effect)
 - index: Immunity!Supernatural Deafness
   available: ALL
   cost: 40
@@ -301,7 +301,7 @@
 - index: Immunity!Degeneration Miracle
   available: ALL
   cost: 100
-  description: Immunity Degeneration Miracle
+  description: Immunity to Degeneration Miracle
 - index: Resistance!Destruction Miracle
   available: ALL
   cost: 100

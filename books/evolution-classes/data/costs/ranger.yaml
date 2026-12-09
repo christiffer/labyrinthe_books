@@ -3,11 +3,11 @@ title: Ranger
 options:
   - class: Archer
     costs: [10, 20, 30, 40, 50, 60, 100, 150]
-  - class: Battlemaster B Class
+  - class: Battlemaster – B Class
     costs: [80, 140, 215, 350, 425, 670]
-  - class: Battlemaster E Class
+  - class: Battlemaster – E Class
     costs: [80, 140, 215, 315, 400, 675]
-  - class: Battlemaster O Class
+  - class: Battlemaster – O Class
     costs: [80, 140, 215, 350, 400, 700]
   - class: Bounty Hunter
     costs: [30, 40, 100, 170, 250, 300]

@@ -4,6 +4,10 @@
 #
 #   scripts/compare.sh [base-ref]    # default base: origin/main
 #
+# If books were renamed since the base, map the old names to the new ones so the
+# PDFs are paired up:
+#   RENAMED="classes=evolution-classes races=evolution-races" scripts/compare.sh
+#
 # Both sides are built with the same fixed cover edition and date, so a page
 # only counts as changed when its rendered pixels differ. Output goes to
 # build/compare/:
@@ -40,6 +44,10 @@ echo "Building base ($base_ref @ $base_sha)…"
 OUT_DIR="$work/base" "$work/base-src/scripts/build.sh" >/dev/null
 # Older build scripts ignore OUT_DIR and write to build/ in their own tree.
 [[ -d "$work/base" ]] || mv "$work/base-src/build" "$work/base"
+for pair in ${RENAMED:-}; do
+  old="${pair%%=*}" new="${pair#*=}"
+  [[ -f "$work/base/$old.pdf" ]] && mv "$work/base/$old.pdf" "$work/base/$new.pdf"
+done
 echo "Building head (working tree)…"
 OUT_DIR="$work/head" "$root/scripts/build.sh" >/dev/null
 

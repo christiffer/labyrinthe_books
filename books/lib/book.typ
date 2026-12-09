@@ -1,11 +1,13 @@
 // Shared template for every Labyrinthe rulebook.
 //
-// In a book's main.typ:
-//   #import "/books/lib/book.typ": book, book-index
-//   #show: book.with(title: [Evolution (Classes)], cover: image("assets/cover.jpeg"))
+// A book is a folder books/<book>/ with a book.yaml (title, cover, chapter
+// order) and a main.typ that renders it as a PDF:
+//   #import "/books/lib/book.typ": book-pdf
+//   #book-pdf("evolution-classes")
+// The web site (books/site.typ) reads the same book.yaml through load-book().
 //
-// It sets up the page, the text, the cover page, the heading styles and the
-// table of contents. Everything after the `#show` line is the book's body.
+// `book` sets up the page, the text, the cover page, the heading styles and the
+// table of contents, as a show rule over the book's body.
 #import "index.typ": make-index
 
 #let book(
@@ -115,3 +117,31 @@
     outlined: true,
   )]
 ]
+
+// A book's metadata and chapters, from books/<name>/book.yaml:
+// `(name, title, cover, chapters: ((name, body), ..))`. `cover` is the image's
+// root-relative path. A chapter's body is its chapters/<name>.typ, and the
+// chapter "index" is book-index().
+#let load-book(name) = {
+  let dir = "/books/" + name + "/"
+  let meta = yaml(dir + "book.yaml")
+  (
+    name: name,
+    title: meta.title,
+    cover: dir + meta.cover,
+    chapters: meta.chapters.map(chapter => (
+      name: chapter,
+      body: if chapter == "index" { book-index() } else {
+        include dir + "chapters/" + chapter + ".typ"
+      },
+    )),
+  )
+}
+
+// The PDF of books/<name>/: the cover, contents and chapters, each chapter
+// starting on a new page.
+#let book-pdf(name) = {
+  let b = load-book(name)
+  show: book.with(title: b.title, cover: image(b.cover))
+  b.chapters.map(chapter => chapter.body).join(pagebreak())
+}

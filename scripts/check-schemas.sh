@@ -6,7 +6,7 @@
 # A data file declares its schema on its first line, which also gives editors
 # with the YAML language server (VS Code, Neovim, Zed, …) autocomplete:
 #   # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
-# Files without that line aren't checked (data that has no schema yet, #8), so
+# Each book's book.yaml is checked the same way. Files without that line aren't checked (data that has no schema yet, #8), so
 # copy it into new files.
 set -euo pipefail
 
@@ -37,7 +37,7 @@ while IFS= read -r -d '' file; do
     echo "$file: no such schema: $schema" >&2
     status=1
   fi
-done < <(find books -path '*/data/*' \( -name '*.yaml' -o -name '*.yml' \) ! -name '_*' -print0 | sort -z)
+done < <(find books \( -path "*/data/*" -o -path "books/*/book.yaml" \) \( -name "*.yaml" -o -name "*.yml" \) ! -name "_*" -print0 | sort -z)
 
 for schema in "${!files_by_schema[@]}"; do
   mapfile -t files < <(printf '%s' "${files_by_schema[$schema]}")

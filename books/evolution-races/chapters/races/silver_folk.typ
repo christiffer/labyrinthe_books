@@ -1,4 +1,5 @@
 #import "/books/lib/components.typ": level-table
+#import "/books/lib/markdown.typ": prose
 
 === Silver Folk
 
@@ -27,5 +28,4 @@ Silver Folk of any class may skip some abilities on the active and passive neuro
 ==== Silver Folk Abilities by Level
 #level-table(yaml("../../data/races/silver_folk.yaml"))
 
-==== Silver Folk Active & Passive trees
-* TO DO *
+#prose(read("../../text/silver_folk_neuronics.md"))

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Priest (Evil)
+options:
+  - class: Priest of the Runes
+    costs: [50, 90, 120, 210, 230, 360]
+  - class: Wound Bringer
+    costs: [30, 120, 210, 310, 385, 550]

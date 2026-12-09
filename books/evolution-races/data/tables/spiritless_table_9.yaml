@@ -1,0 +1,22 @@
+title: Spiritless Table 9
+prerequisite: 1500pts
+entries:
+  - available: Elf
+    cost: 100
+    description: |-
+      Immortal body – Loses 8 Affirms, but gains a permanent Affirm. A Dispel 2 removes this for 5 minutes. This may not be used with Armour of XXX or Draw on Strength.
+  - available: Elf/Faerie
+    cost: Special*
+    description: Purchase further innates of own colour (standard) - 12pts/mana-pt
+  - available: Elf
+    cost: 80
+    description: |-
+      Lembas Dependency - Must eat at least eight lembas per day (or four per section on non- double-lengths), or loses all strength and two levels of life till next eats. Lembas now cure 3/3.
+  - available: Drowe
+    cost: 80
+    description: |-
+      Vengeful Essence - The Drowe's Returner can now only be harmed by magical damage and may use any of the basic Drowe racial innates (1st – 8th Drowe abilities) which the Drowe had remaining unused at the time of death. The Returner's damage is now also magical and can only be reduced by Magical Armour Class rather than other forms of AC.
+  - available: Elf
+    cost: "+100"
+    description: |-
+      Greater Layered Defence – From Layered Defence, may now stack 3 affirms at a time.

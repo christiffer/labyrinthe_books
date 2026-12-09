@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cost table",
+  "description": "Multi-class costs by level for one base class, rendered by cost-table() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "options"
+  ],
+  "properties": {
+    "title": {
+      "description": "The base class (or group of classes) the costs apply to.",
+      "type": "string"
+    },
+    "options": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "class",
+          "costs"
+        ],
+        "properties": {
+          "class": {
+            "description": "The class to multi-class into.",
+            "type": "string"
+          },
+          "costs": {
+            "description": "The cost of levels 1, 2, … in order.",
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 8,
+            "items": {
+              "type": "integer"
+            }
+          },
+          "notes": {
+            "description": "Markdown.",
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

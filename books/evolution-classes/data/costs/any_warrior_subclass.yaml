@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Any Warrior Subclass
+options:
+  - class: Art of Battle
+    costs: [10, 120, 175, 230, 380, 475]
+    notes: Must own Daring Deed
+  - class: Art of War
+    costs: [10, 120, 175, 250, 400, 500]
+    notes: Must own Flick of the Wrist
+  - class: Armour Master
+    costs: [40, 140, 180, 280, 400, 550]
+  - class: Fury Within
+    costs: [40, 60, 200, 300, 375, 450]
+  - class: Smith
+    costs: [40, 130, 270, 370, 400, 500]

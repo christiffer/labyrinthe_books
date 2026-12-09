@@ -1,0 +1,11 @@
+title: Amlesian Barbarians
+base_race: Barbarians (as per Empire)
+differences: No mechanical differences from Imperial Barbarians
+social_status: They are considered raiders and dangerous by most within the lands of Amles
+tribe_membership:
+  allowed: true
+  restriction: Must be Amlesian tribes only
+description: |-
+  These function exactly as per the Imperial Equivalent, including membership of tribes (though they must clearly be Amlesian tribes).
+notes: |-
+  While mechanically identical to their Imperial counterparts, Amlesian Barbarians exist within a different cultural context and are viewed with suspicion by the general Amlesian population.

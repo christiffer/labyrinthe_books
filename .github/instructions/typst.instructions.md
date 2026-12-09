@@ -46,10 +46,10 @@ When working with Typst files (`.typ`), please adhere to the following best prac
         ```
 
 4.  **Data-driven Content**:
-    *   For tables and repetitive content, use data files (like JSON or YAML) to store the data.
-    *   Typst can import this data and programmatically generate content. For example, the `classes` directory contains JSON files for class data.
+    *   For tables and repetitive content, use YAML data files (prose fields are Markdown; see CLAUDE.md).
+    *   Typst can import this data and programmatically generate content. For example, `data/multiclass_options/` contains one YAML file per class.
         ```typst
-        #let class-data = json("acrobat.json")
+        #let class-data = yaml("../data/multiclass_options/acrobat.yaml")
         // now use class-data to build tables and descriptions
         ```
 

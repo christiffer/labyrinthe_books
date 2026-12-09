@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Mystical Reserves
+description: |-
+  Often in the life of a mercenary they are required to draw on their own fortitude and stamina, be it to cast spells, surge through pain, or other reasons. Some find deeper reserves they can tap into.
+levels:
+  - level: 1
+    description: Gains + 3 Casting Stamina per level of this class.
+  - level: 2
+    description: |-
+      Casting Stamina now recovers slowly, healing at a rate of 1 per hour, not stacking with other forms of regeneration
+  - level: 3
+    description: Casting Stamina now recovers at a rate of 1 per 30 minutes.
+  - level: 4
+    description: |-
+      Desperate Survival 1/day - Can OOC chose to use own Casting Stamina as additional Live to Minus. Any Casting Stamina used in this way is lost for the rest of the day. The additional Live to Minus lasts until the character is healed out of it or 5 minutes at most.
+  - level: 5
+    description: Casting Stamina now recovers at a rate of 1 per 15 minutes.
+  - level: 6
+    description: Casting Stamina now recovers at a rate of 1 per 5 minutes.

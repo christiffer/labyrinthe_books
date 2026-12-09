@@ -1,0 +1,24 @@
+title: Winter Barbarian
+description: |-
+  Winter elves, unlike most other elven races, spent the childhood years of their race isolated from the rest of the world, living alone in the icy wastes which best suit their nature. As any who have encountered one will know, they have still not entirely overcome their barbaric nature, but some groups still function entirely as barbarian tribes, to as great an extent as any other tribal community. Individuals who favour this view of life are called Winter Barbarians. Wizards who buy this multi-race become Witch Doctors of level equal to their base wizard level immediately on buying 1st level Winter Barbarian, as explained below. This race is available to any Winter Elf.
+levels:
+  - level: 1
+    description: |-
+      Counts in all ways as a Tribal character from this point; may join a Winter Barbarian tribe only. Life now as Human of same base class by level, so at 6th would have 6th level Human life.
+  - level: 2
+    description: Gains Survival as Ranger in cold environments only.
+  - level: 3
+    description: Gains one innate Slip x1/2 levels (30,).
+  - level: 4
+    description: Gains one innate Wall of Ice x1/3 levels (40, 6).
+  - level: 5
+    description: Gains Perception skill as Ranger in ice/snow surroundings only.
+  - level: 6
+    description: |-
+      Gains innate Freeze (t) x1/day as per non-level based version of the Freeze glyph at touch range (50, 3).
+post_6th: |-
+  Post-6th: Winter Barbarians now buy as tribal creatures. May gain life as 8th level Human for 100pts.
+
+  Witch Doctor Winter Barbarians are able to draw mana from all non-Drowe & Dark Elves (not Draves or Faeries), on adventure with them, at a rate of 2 mana per wizard level. This is enhanced to 4 mana per wizard level if the Elf in question is a Winter Barbarian in their tribe.
+
+  Winter Barbarian Witch Doctors may buy Fetches for mana, each granting 2 mana per wizard level, in the same way as other Witch Doctors.

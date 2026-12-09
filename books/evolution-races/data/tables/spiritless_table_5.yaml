@@ -1,0 +1,15 @@
+title: Spiritless Table 5
+prerequisite: 450pts
+entries:
+  - available: Faerie
+    cost: 80
+    description: 1st level Innate in both initial colours x 1/level
+  - available: Faerie
+    cost: 80
+    description: Cantrip in both initial colours x 1/level
+  - available: Faerie
+    cost: 80
+    description: Chaos - Innates (but not colours) are chosen at the beginning of each adventure.
+  - available: Faerie
+    cost: 160
+    description: 4th level Innate in both initial colours x 1/4 levels

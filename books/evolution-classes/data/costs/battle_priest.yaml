@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Battle-Priest
+options:
+  - class: Adept
+    costs: [40, 100, 160, 220, 280, 450]
+  - class: Battle-Master - O
+    costs: [60, 120, 190, 330, 480, 710]
+  - class: Battle-Master - E
+    costs: [60, 120, 190, 300, 370, 660]
+  - class: Duelist
+    costs: [40, 80, 120, 180, 240, 350, 450, 600]
+  - class: Paladin
+    costs: [100, 200, 300, 450, 600, 800, 900, 1000]
+  - class: Scholar
+    costs: [15, 30, 70, 85, 160, 270]
+  - class: Spiritual Healer
+    costs: [30, 120, 210, 310, 385, 550]
+  - class: Spiritual Warrior
+    costs: [20, 40, 60, 80, 120, 190, 250, 300]
+  - class: Spiritual Celebrant
+    costs: [35, 130, 200, 300, 425, 620]
+  - class: Spiritual Diviner
+    costs: [35, 130, 200, 370, 400, 550]
+  - class: Spiritual Dominator
+    costs: [35, 110, 190, 275, 410, 625]
+  - class: Spiritual Maelstrom
+    costs: [35, 130, 205, 290, 425, 580]
+  - class: Spiritual Warden
+    costs: [35, 110, 185, 260, 395, 600]
+  - class: Warrior
+    costs: [20, 40, 60, 80, 120, 190, 250, 300]
+  - class: Warrior Priest
+    costs: [20, 40, 60, 80, 120, 190, 250, 300]

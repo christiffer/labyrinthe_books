@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: Distinctive Odour
+  available: ALL
+  cost: 30
+  description: |-
+    Distinctive Odour, when sensed by use of another character or monster's discern smell ability, comes up as character name, as opposed to species.
+- index: Resistance!Words of Pain
+  available: ALL
+  cost: 100
+  description: ½ Damage from Words of Pain spell
+- index: Immunity!Repel Evil
+  available: ALL Evil
+  cost: 100
+  description: Immunity to Repel Evil ability
+- index: Immunity!Repel Good
+  available: ALL Good
+  cost: 100
+  description: Immunity to Repel Good ability

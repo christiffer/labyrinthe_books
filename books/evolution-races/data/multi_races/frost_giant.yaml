@@ -1,0 +1,29 @@
+title: Frost Giant (Northmen)
+description: |-
+  Far to the north of the Empire, beyond the desolate plains of ice, lies the old homestead of the Northmen and Frost Giants. Tall men and women, often six foot or more in height, their physical prowess sent tales into the south making them out to be even taller than they are in reality. Their cities and civilisations crumbled at the end of the Second Age of Primus however knowledge of their nature has led a number of 'large' individuals in the south to trace this heritage in their blood line. This multi-race can be purchased by any race which is at least in part human, typically Humans and Half Elves. Whilst most native Frost Giants are of a darker moral path, those raised away from their Queen in the north can in fact be of any alignment path.
+
+  A mana user who selects this option loses half their mana after all calculations have taken place, due to the naturally magic resistant nature of the Frost Giant Folk.
+levels:
+  - level: 1
+    description: |-
+      The Northmen as descendants of the Frost Giants are all large individuals often appearing over 6' or 20st in size. They must incorporate white or 'frost' motifs into their makeup.
+
+      Base life now calculated as if one level higher for all purposes, i.e. increased by one level of life.
+  - level: 2
+    description: |-
+      Can see through all forms of supernatural darkness at all times. Resistance level to level-based magical spells is doubled.
+  - level: 3
+    description: |-
+      May only wear armour forged by a character with the appropriate skill, and this costs twice the normal amount.
+
+      A Frost Giant's locational hits are calculated as ½ the amount of their permanent TBLP allowance. However should a location suffer damage as to cause it to be severed, then the Frost Giant dies.
+  - level: 4
+    description: Suffers only half damage from purely magical damaging blows or effects.
+  - level: 5
+    description: |-
+      Gains Immunity to Cold as per the post eighth tables ability, if the tables ability is owned then now gains complete Immunity to Cold.
+
+      Also gains +1 stacking strength, to max +3.
+  - level: 6
+    description: |-
+      From level 1 & 4 abilities, now takes only half-effect magic in all ways, as per a Dwarf.

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Telekinetic
+description: |-
+  An area of psychic power often under-explored is that of telekinetics. It is possible for those adept in the ways of the mind to move even heavy objects simply through force of will, and there are other more subtle uses to the trained neuronicist. This class represents study in that area. Telekinetic attacks (as level 6 below) harm a target by solidifying the air close to the target and that solid force striking the target; this is similar to an elemental which, summoned by magic, is nonetheless able to inflict physical damage. Available to any neuronic class and Psi-Drowe.
+levels:
+  - level: 1
+    description: Telekinesis at will.
+  - level: 2
+    description: 'Telekinetic Flash: x1/2 levels. (45, 6).'
+  - level: 3
+    description: 'Detonate: x1/2 levels. (20, 12).'
+  - level: 4
+    description: 'Greater Telekinesis: x1/2 levels. (25, 4).'
+  - level: 5
+    description: |-
+      Telekinetic Crush: tblp cost for Telekinesis is now 6 tblp, from 9. Telekinetic Crush x1/3 levels (55, 2).
+  - level: 6
+    description: |-
+      May now use any of Neuronic Penetration, Neuronic Blast, or Neuronic Flare as a telekinetic power; this means that they affect the physical world only rather than the neuronic, so inflict physical damage. Innate PAC (only) may be applied to this damage - e.g. a Telekinetic Penetration inflicts 6 tblp, 6 loc to the head - innate PAC 4 means 2 loc head, 2 tblp is taken, while PAC 1 means that 5 loc head and 5 tblp is taken. Telekinetic XXXXX must be declared for the effect to function. Base casting damage for these telekinetics is doubled before applying Neural Foci and other abilities to the final casting life cost.

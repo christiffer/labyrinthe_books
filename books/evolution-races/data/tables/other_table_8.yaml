@@ -1,0 +1,24 @@
+title: Other Table 8
+prerequisite: 1000pts
+entries:
+  - available: Elder Fey
+    cost: 50
+    description: Immunity to Gene-Coded venoms and Virulent Poisons, due to their unique nature
+  - available: Elder Fey
+    cost: 60
+    description: |-
+      Make and Eat Lembas - as per Faerie ability. Non-stacking with original racial ability to make lembas, if possessed
+  - available: Angel of War, Angel of Mercy, or Servant of the Spirits.
+    cost: 60
+    description: Immunity to Ageing.
+  - available: Halfling
+    cost: 75
+    description: Max damage Quin with H class weapon
+  - available: Any with Pure Humanity
+    cost: 100
+    description: |-
+      Pure Soul – Levels of Resistance from Pure Humanity now apply to all effects, including spiritual.
+  - available: Any with Scion of Primus
+    cost: 100
+    description: |-
+      Primal Binding – Each level of Scion of Primus now grants + 1 level of resistance to all effects, rather than dependant on the owners base race.

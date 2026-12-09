@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Priest (Any)
+options:
+  - class: Master of the Dead
+    costs: [30, 150, 240, 330, 400, 500]
+  - class: Spiritual Artisan
+    costs: [40, 130, 270, 370, 400, 500]
+  - class: Spiritual Calligrapher
+    costs: [30, 100, 175, 245, 325, 450]
+  - class: Spiritual Exorcist
+    costs: [30, 90, 175, 305, 400, 500]
+  - class: Spiritual Mancer
+    costs: [150, 300, 450, 600, 700, 800]
+  - class: Spiritual Summoner
+    costs: [30, 90, 150, 280, 370, 450]
+  - class: Spiritual Thaumaturge
+    costs: [30, 110, 195, 320, 450, 550]
+  - class: Vessel of the Spirits
+    costs: [30, 150, 300, 400, 500, 600]

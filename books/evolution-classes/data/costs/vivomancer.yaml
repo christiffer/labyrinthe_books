@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Vivomancer
+options:
+  - class: Devout Priest
+    costs: [45, 90, 135, 180, 225, 370]
+  - class: Scholar
+    costs: [20, 30, 50, 75, 150, 275]
+  - class: Spiritual Celebrant
+    costs: [35, 130, 200, 300, 425, 620]
+  - class: Spiritual Healer
+    costs: [30, 120, 220, 320, 410, 570]

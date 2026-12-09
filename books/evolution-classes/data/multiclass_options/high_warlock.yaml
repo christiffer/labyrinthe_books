@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: High Warlock
 description: |-
-  Any Warlock who survives until sufficient points may elect to follow this class, showing their dedication to the Warlock's way of life. The class of High Warlock simply enhances a Warlock's natural talents, better enabling them to fulfil their role, wielding mighty magics in combat and using them to supplement their martial skills.
+  Any Warlock who survives until sufficient points may elect to follow this class, showing their dedication to the Warlock’s way of life. The class of High Warlock simply enhances a Warlock’s natural talents, better enabling them to fulfil their role, wielding mighty magics in combat and using them to supplement their martial skills. The life-scale below is used by human warlocks – other races use the life-scale appropriate to warriors of their own race.
 levels:
   - level: 1
     life: 30/10
@@ -23,18 +23,17 @@ levels:
   - level: 6
     life: 60/20
     description: |-
-      At will for 3 mana and appropriate casting damage may enhance own primary weapon (not pair of weapons) to inflict magical damage of own colour (choose either if 2nd - Coloured) for 5 minutes when wielded by the Warlock only.
-notes:
-  - |-
-    The life-scale below is used by human warlocks - other races use the life-scale appropriate to warriors of their own race.
+      At will for 3 mana and appropriate casting damage may enhance own primary weapon (not pair of weapons) to inflict magical damage of own colour (choose either if 2nd-Coloured) for 5 minutes when wielded by the Warlock only.
 post_6th:
-  - name: Completeness
+  - description: 'May buy either:'
+  - name: ‘Completeness’
     cost: 80
     table: 9
     description: |-
-      The Warlock may now cast handbook grey spells as a normal wizard, without the need to learn them as specialists. These glyphs can still only be cast for combat-related reasons.
-  - name: Magic's Champion
+      The Warlock may now cast handbook grey spells as a normal wizard, without the need to learn them as specialists. These glyphs can still only be cast for combat-related reasons. ***OR***
+  - name: ‘Magic’s Champion’
     cost: 125
     table: 9
     description: |-
-      Allows Warlock to inflict a maximum damage of Quin when using a magical bastard sword in two hands (temporarily magically enhanced weapons are sufficient - e.g. by level 6 ability above). May never acquire both abilities.
+      Allows Warlock to inflict a maximum damage of Quin when using a magical bastard sword in two hands (temporarily magically enhanced weapons are sufficient - e.g. by level 6 ability above).
+  - description: May never acquire both abilities.

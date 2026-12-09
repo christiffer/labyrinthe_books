@@ -1,11 +1,14 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: War-Mage
 description: |-
-  The War-Mage class represents the path some wizards take to develop their skills as a combatant, typically using their powerful magic for direct personal enhancement in offence and defence, making them formidable warriors. This class is available to any (non-High) Wizard. The life-scale below is gained only by wizards with the standard human life-scale; characters with lower life-points (such as elves) gain life by level as would a Pathfinder of their race.
+  The War-Mage class represents the path some wizards take to develop their skills as a combatant, typically using their powerful magic for direct personal enhancement in offence and defence, making them formidable warriors.
+
+  This class is available to any (non-High) Wizard. The life-scale below is gained only by wizards with the standard human life-scale; characters with lower life-points (such as elves) gain life by level as would a Pathfinder of their race.
 levels:
   - level: 1
     life: 28/9
-    description: '''O'' skill as Warrior. Base Max. AC = 8.'
+    description: |-
+      'O' skill as Warrior. Base Max. AC = 8.
   - level: 2
     life: 32/11
     description: May now carry up to one bastard-sword's worth of non-magical metal.
@@ -15,10 +18,12 @@ levels:
       'E' skill as Warrior. Now takes no damage from casting offensive spells which would otherwise cost only 1 tblp to cast.
   - level: 4
     life: 40/14
-    description: '''H'' skill as Warrior. +1 DAC.'
+    description: |-
+      'H' skill as Warrior. +1 DAC.
   - level: 5
     life: 44/16
-    description: '''B'' skill as Warrior. +1 level of casting for offensive spells only.'
+    description: |-
+      'B' skill as Warrior. +1 level of casting for offensive spells only.
   - level: 6
     life: 48/17
     description: |-
@@ -28,4 +33,4 @@ post_6th:
       May now buy as Warrior sub-class, and as Warrior at +25% cost. May not buy extra levels of life based on the life in this class, as this class is in the Warrior bracket.
   - name: Metal Tolerance
     cost: 75
-    description: May carry an additional bastard sword's worth of metal per purchase.
+    description: may carry an additional bastard sword’s worth of metal per purchase.

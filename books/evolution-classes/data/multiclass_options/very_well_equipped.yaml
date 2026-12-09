@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Very Well Equipped
 description: |-
-  Scouts of all sorts are often the best people to get potion supplies from - if they can't manufacture the necessary type themselves, they often know someone who can. Needless to say those with such contacts are always very wellequipped themselves. There are three branches of this multi-class, one branch each for healing, general potions and poisons. These classes are only available to scout sub-classes and Witches, and the poison branch may not be purchased by Goodly characters.
+  Scouts of all sorts are often the best people to get potion supplies from - if they can't manufacture the necessary type themselves, they often know someone who can. Needless to say those with such contacts are always very well-equipped themselves. There are three branches of this multi-class, one branch each for healing, general potions and poisons. These classes are only available to scout sub-classes and Witches, and the poison branch may not be purchased by Goodly characters.
 versions:
   - title: Healing
     levels:
       - level: 1
         description: |-
-          Starts each adventure with three doses of adventure temp 6pt cure potions per level of multi class (no cards issued). Potions from this class may be distilled if the Distilling skill is owned.
+          Starts each adventure with three doses of adventure temp 6pt cure potions per level of multi-class (no cards issued). Potions from this class may be distilled if the Distilling skill is owned.
       - level: 2
         description: |-
           Starts adventure with two doses of 2pt locational cure potions (cure no tblp) per level of multiclass, as above. (15, ∞) for each batch of two.
@@ -27,18 +27,18 @@ versions:
     levels:
       - level: 1
         description: |-
-          Starts each adventure with two doses of Blade or Ingestive Venom '4' per level of multi-class, which are adventure temp (no cards issued) (15,∞). Potions from this class may be distilled if the Distilling skill is owned.
+          Starts each adventure with two doses of Blade *or* Ingestive Venom '4' per level of multi-class, which are adventure temp (no cards issued) (15,∞). Potions from this class may be distilled if the Distilling skill is owned.
       - level: 2
         description: |-
-          Starts each adventure with one dose of Nerve Venom or Wooden Horse per level of multi-class, as above (15, ∞)
+          Starts each adventure with one dose of Nerve Venom *or* Wooden Horse per level of multi-class, as above (15, ∞)
       - level: 3
         description: |-
-          Starts each adventure with two doses of Blade or Ingestive Venom '6' per level (20, ∞).
+          Starts each adventure with two doses of Blade *or* Ingestive Venom '6' per level (20, ∞).
       - level: 4
-        description: Starts each adventure with one dose of Coating Poison '6' per level (15, 6)
+        description: Starts each adventure with one dose of Coating Poison ‘6’ per level (15, 6)
       - level: 5
         description: |-
-          Starts each adventure with one dose of Blade or Ingestive Venom '8' per level (25, 6).
+          Starts each adventure with one dose of Blade *or* Ingestive Venom '8' per level (25, 6).
       - level: 6
         description: |-
           Starts each adventure with one dose of Ingestive Death Poison, which slays the drinker 30 seconds after ingestion, as above (40, 3).
@@ -61,6 +61,9 @@ versions:
           Starts each adventure with one dose of Assisted Climb potion which is a salve functioning as per a single use of the tables ability Assisted Climb per level of multiclass, as above. (20, ∞).
       - level: 6
         description: Starts each adventure with one dose of Protection from Psionics potion (25, 3).
+notes:
+  - |-
+    Further details on potion types and their effects please check the Scout Handbook, **At the Sharp End**.
 post_6th:
   - description: |-
       May for 10pts per Difficulty Level of a potion type gain a Well Equipped Batch of that type. This cost is halved if the purchaser possesses the recipe already themselves.

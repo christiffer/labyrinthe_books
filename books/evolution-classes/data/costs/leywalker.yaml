@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Leywalker
+options:
+  - class: Acrobat
+    costs: [40, 65, 85, 205, 230, 460]
+  - class: Assassin
+    costs: [20, 40, 60, 80, 120, 140, 250, 400]
+  - class: Bounty Hunter
+    costs: [30, 80, 130, 190, 270, 330]
+  - class: Druid
+    costs: [100, 150, 250, 325, 425, 550, 700, 850]
+  - class: Forest Guardian
+    costs: [50, 75, 125, 175, 200, 300, 450, 600]
+  - class: Pathfinder
+    costs: [20, 40, 60, 80, 120, 140, 200, 300]
+  - class: Scholar
+    costs: [15, 30, 70, 85, 160, 290]
+  - class: Spy
+    costs: [40, 80, 120, 160, 200, 240, 300, 400]
+  - class: Thug
+    costs: [20, 40, 60, 80, 120, 140, 225, 350]

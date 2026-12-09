@@ -4,18 +4,23 @@ description: |-
   Only recently have those with powers of the mind learnt to bind their powers to crystals for others to use them, but with those secrets being unlocked some have chosen to master them.
 levels:
   - level: 1
-    description: Gains + 1% chance per level for crafting Neuronic items.
+    description: |-
+      Gains + 1% chance per level for crafting Neuronic items.
   - level: 2
-    description: ½ level loss from crafting Neuronic items.
+    description: |-
+      ½ level loss from crafting Neuronic items.
   - level: 3
-    description: The cost of each roll is reduced by 10%.
+    description: |-
+      The cost of each roll is reduced by 10%.
   - level: 4
     description: |-
-      Place of Power - The artisan has their own place of power. Reducing the number of successful rolls needed by 1 (to a minimum of 1). Does not stack with the CC benefit Place of Power.
+      Place of Power – The artisan has their own place of power. Reducing the number of successful rolls needed by 1 (to a minimum of 1). Does not stack with the CC benefit Place of Power.
   - level: 5
-    description: The cost of each roll is now reduced by 20% total.
+    description: |-
+      The cost of each roll is now reduced by 20% total.
   - level: 6
-    description: Reciprocates Binding no longer has a 5% penalty if making the item for self.
+    description: |-
+      Reciprocates Binding no longer has a 5% penalty if making the item for self.
 post_6th:
   - name: True Craftsman
     cost: 100

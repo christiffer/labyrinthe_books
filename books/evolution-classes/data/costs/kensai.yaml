@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Kensai
+options:
+  - class: Assassin
+    costs: [20, 70, 120, 180, 240, 300, 400, 550]
+  - class: Battlemaster – B Class
+    costs: [60, 100, 150, 265, 315, 525]
+  - class: Battlemaster – E Class
+    costs: [60, 100, 150, 240, 290, 560]
+  - class: Master at Arms
+    costs: [40, 65, 280, 325, 345, 640]
+  - class: Powerhouse
+    costs: [40, 85, 135, 185, 245, 310]
+  - class: Warrior
+    costs: [50, 100, 150, 200, 250, 300, 400, 575]

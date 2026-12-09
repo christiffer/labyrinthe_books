@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Unholy Champion
+options:
+  - class: Archer
+    costs: [10, 20, 30, 40, 50, 100, 150, 200]
+  - class: Assassin
+    costs: [20, 115, 160, 205, 250, 325, 425, 550]
+  - class: Battlemaster - B Class
+    costs: [80, 140, 210, 360, 435, 700]
+  - class: Battlemaster – E Class
+    costs: [80, 140, 210, 330, 405, 710]
+  - class: Battlemaster – O Class
+    costs: [80, 140, 200, 370, 440, 740]
+  - class: Battle Priest
+    costs: [100, 130, 195, 260, 315, 380, 500, 700]
+  - class: Berserker
+    costs: [100, 110, 120, 130, 175, 250]
+  - class: Crusading Priest
+    costs: [100, 110, 165, 220, 255, 340, 450, 650]
+  - class: Monk
+    costs: [50, 100, 150, 200, 250, 425, 625, 850]
+  - class: Pathfinder
+    costs: [20, 115, 160, 205, 250, 325, 450, 600]
+  - class: Powerhouse
+    costs: [45, 95, 150, 205, 270, 340]
+  - class: Pure Priest
+    costs: [60, 100, 140, 195, 245, 350, 500, 700]
+  - class: Spiritual Warrior
+    costs: [100, 110, 150, 160, 170, 250, 350, 500]
+  - class: Thug
+    costs: [20, 110, 150, 190, 230, 300, 400, 500]
+  - class: Undead Master
+    costs: [90, 200, 290, 360, 470, 550]
+  - class: Warlock
+    costs: [110, 150, 200, 300, 400, 500, 650, 850]
+    notes: Path
+  - class: Warrior
+    costs: [20, 30, 40, 50, 75, 250, 375, 600]
+  - class: Warrior Priest
+    costs: [100, 150, 225, 300, 375, 450, 600, 800]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]
+    notes: Path

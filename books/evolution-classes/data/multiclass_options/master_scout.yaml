@@ -1,7 +1,9 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Master Scout
 description: |-
-  This class represents real devotion and study to the skills of the pathfinder, and long practice. To achieve this level of skill takes up enough time that it is not possible for a pathfinder who has taken this multi-class to leave the scout bracket, except to other classes that are at least in part in the scout bracket, e.g. could multi-class Rogue, but not Wizard. Only pathfinders can take this multi-class - other scout subclasses can instead multi-class pathfinder! Levels of skill in the standard skills gained below are calculated according to the multi-class level reached.
+  This class represents real devotion and study to the skills of the pathfinder, and long practice. To achieve this level of skill takes up enough time that it is not possible for a pathfinder who has taken this multi-class to leave the scout bracket, except to other classes that are at least in part in the scout bracket, e.g. could multi-class Rogue, but not Wizard. Only pathfinders can take this multi-class – other scout subclasses can instead multi-class pathfinder!
+
+  Levels of skill in the standard skills gained below are calculated according to the multi-class level reached.
 levels:
   - level: 1
     description: Gains one standard pathfinder skill

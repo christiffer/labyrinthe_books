@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Valdstayn
+options:
+  - class: Archer
+    costs: [50, 100, 150, 200, 250, 300, 350, 400]
+  - class: Assassin
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Powerhouse
+    costs: [40, 85, 135, 185, 245, 310]
+  - class: Cavalier
+    costs: [50, 100, 150, 225, 300, 400, 600, 800]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 280, 400, 500, 650]
+  - class: Vochstelen
+    costs: [50, 100, 150, 200, 300, 400, 525, 650]
+  - class: Warlock
+    costs: [100, 200, 300, 400, 500, 600, 750, 950]
+  - class: Warrior
+    costs: [20, 50, 80, 100, 130, 150, 250, 400]
+  - class: Wizard
+    costs: [100, 175, 225, 420, 540, 800, 1050, 1300]

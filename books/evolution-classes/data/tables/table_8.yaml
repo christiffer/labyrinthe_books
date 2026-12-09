@@ -67,8 +67,7 @@
   available: ALL bar Wizard
   cost: "+125"
   description: |-
-    Enhanced Distancing Combat. Unarmed attacks reduced from -6 pts  damage to -9pts damage. O-class weapon attack reduced by -3 pts damage.\
-    Must have Distancing Combat and use a B-class weapon
+    Enhanced Distancing Combat. Unarmed attacks reduced from -6 pts damage to -9pts damage. O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
 - index: Discern Outlaw!Enhanced
   available: Bounty-Hunter
   cost: 50
@@ -77,4 +76,4 @@
   available: Devout Believer
   cost: 80
   description: |-
-    May now read spiritual scrolls of own alignment (Good/Evil/Neutral) of  up to 4th level.
+    May now read spiritual scrolls of own alignment (Good/Evil/Neutral) of up to 4th level.

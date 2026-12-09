@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Pure Priest
+options:
+  - class: Assassin
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Chi Warrior
+    costs: [120, 180, 200, 280, 405, 610]
+  - class: Devout Priest
+    costs: [40, 85, 125, 170, 210, 335]
+  - class: Life's Avenger
+    costs: [50, 120, 130, 240, 300, 490]
+  - class: Paladin
+    costs: [100, 200, 300, 450, 600, 800, 925, 1150]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Scholar
+    costs: [10, 30, 45, 70, 125, 230]
+  - class: Sorcerer
+    costs: [100, 200, 300, 400, 500, 600, 750, 950]
+    notes: Path
+  - class: Spiritual Healer
+    costs: [30, 120, 210, 310, 385, 550]
+  - class: Spiritual Celebrant
+    costs: [35, 130, 200, 300, 425, 620]
+  - class: Spiritual Diviner
+    costs: [35, 130, 200, 370, 400, 550]
+  - class: Spiritual Dominator
+    costs: [35, 110, 190, 275, 410, 625]
+  - class: Spiritual Maelstrom
+    costs: [35, 130, 205, 290, 425, 580]
+  - class: Spiritual Warden
+    costs: [35, 110, 185, 260, 395, 600]
+  - class: Spiritual Warrior
+    costs: [75, 100, 125, 150, 200, 300, 400, 500]
+  - class: Thug
+    costs: [25, 125, 175, 225, 275, 350, 450, 600]
+  - class: Undead Master
+    costs: [90, 200, 290, 360, 470, 550]
+  - class: Unholy Champion
+    costs: [100, 200, 300, 450, 600, 800, 950, 1150]
+  - class: Warrior
+    costs: [75, 100, 150, 225, 325, 500, 625, 825]
+  - class: Wayfinder
+    costs: [25, 125, 175, 225, 275, 300, 400, 550]
+  - class: Witch
+    costs: [40, 70, 110, 150, 200, 275, 350, 425]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]
+    notes: Path

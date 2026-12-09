@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Psi-Drowe
+options:
+  - class: Adept
+    costs: [40, 100, 200, 260, 320, 490]
+  - class: Assassin
+    costs: [75, 150, 225, 300, 375, 500, 625, 800]
+  - class: Mystic
+    costs: [20, 40, 100, 200, 280, 500, 650, 800]
+  - class: Psycher
+    costs: [20, 100, 145, 330, 425, 830]
+  - class: Seer
+    costs: [20, 60, 150, 230, 310, 480, 630, 800]
+  - class: Telekinetic
+    costs: [85, 135, 155, 270, 360, 640]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]

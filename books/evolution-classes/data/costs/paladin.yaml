@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Paladin
+options:
+  - class: Battle Priest
+    costs: [100, 130, 195, 260, 315, 380, 425, 600]
+  - class: Battlemaster – B Class
+    costs: [80, 140, 210, 360, 435, 700]
+  - class: Battlemaster – E Class
+    costs: [80, 140, 210, 330, 405, 710]
+  - class: Battlemaster – O Class
+    costs: [80, 140, 200, 370, 440, 740]
+  - class: Cavalier
+    costs: [20, 40, 60, 80, 150, 275, 500, 600]
+  - class: Crusading Priest
+    costs: [100, 110, 165, 220, 255, 340, 400, 550]
+  - class: Demon-Slayer
+    costs: [85, 115, 165, 280, 355, 585]
+  - class: Life's Avenger
+    costs: [50, 120, 130, 240, 300, 490]
+  - class: Monk
+    costs: [25, 50, 100, 200, 300, 400, 550, 750]
+  - class: Pathfinder
+    costs: [25, 125, 175, 225, 300, 400, 500, 650]
+  - class: Powerhouse
+    costs: [40, 85, 135, 185, 245, 310]
+  - class: Psi-Master
+    costs: [25, 50, 100, 200, 300, 400, 550, 700]
+  - class: Pure Priest
+    costs: [60, 95, 130, 180, 225, 300, 450, 650]
+  - class: Spiritual Warrior
+    costs: [50, 60, 100, 110, 120, 200, 275, 500]
+  - class: Warlock
+    costs: [110, 150, 200, 300, 400, 500, 625, 800]
+  - class: Warrior
+    costs: [10, 20, 30, 40, 100, 190, 250, 450]
+  - class: Warrior Priest
+    costs: [100, 150, 225, 300, 375, 450, 600, 800]
+  - class: Wizard
+    costs: [120, 175, 225, 420, 540, 800, 1050, 1300]

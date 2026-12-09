@@ -9,7 +9,6 @@ levels:
       May only ever use weapons made from wood, bone or stone and Unarmed Combat. Druid max ac increases to 8. Forest Guardian max ac increases to 9.
   - level: 2
     life: 36/12
-    description: ""
   - level: 3
     life: 42/14
     description: |-
@@ -19,15 +18,12 @@ levels:
     description: Gains Draw Earthpower 1/day as per the Alfar ability [80,2]
   - level: 5
     life: 54/18
-    description: ""
   - level: 6
     life: 60/20
     description: Warrior Specialist of choice
 notes:
   - |-
-    The above life scale is for Humans - other races use their own Warrior life scales.
+    *\*The above life scale is for Humans – other races use their own Warrior life scales.*
 post_6th:
-  - name: Warrior of Nature
-    cost: 150
-    description: |-
-      This allows the Druid to buy Warrior-Subclass published abilities from the tables three below their own, as long as they are not in any class bracket bar Druid.
+  - description: |-
+      Guardian of Nature, may buy **Warrior of Nature** for **150pts**. This allows the Druid to buy Warrior-Subclass published abilities from the tables three below their own, as long as they are not in any class bracket bar Druid.

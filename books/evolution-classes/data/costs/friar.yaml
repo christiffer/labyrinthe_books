@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Friar
+options:
+  - class: Devout Priest
+    costs: [45, 90, 135, 180, 225, 360]
+  - class: Life's Avenger
+    costs: [50, 120, 130, 240, 300, 490]
+  - class: Spiritual Celebrant
+    costs: [40, 140, 220, 320, 460, 660]
+  - class: Spiritual Diviner
+    costs: [40, 140, 220, 290, 430, 590]
+  - class: Spiritual Dominator
+    costs: [40, 120, 200, 290, 430, 660]
+  - class: Spiritual Healer
+    costs: [30, 120, 240, 340, 415, 540]
+  - class: Spiritual Maelstrom
+    costs: [40, 140, 220, 310, 450, 610]
+  - class: Spiritual Warden
+    costs: [40, 120, 200, 280, 420, 640]
+  - class: Undead Master
+    costs: [90, 200, 290, 360, 470, 550]
+  - class: Warrior
+    costs: [50, 65, 80, 170, 260, 450, 550, 800]

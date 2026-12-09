@@ -1,30 +1,30 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Power-House
 description: |-
-  True warriors, who dedicate their lives to battle and only battle, naturally build up huge reserves of strength and stamina. Such physical power and resilience cannot truly be taught, but builds up over many fights, until it is clear that the warrior is substantially tougher than his compatriots.
+  True warriors, who dedicate their lives to battle and only battle, naturally build up huge reserves of strength and stamina. Such physical power and resilience cannot truly be taught, but builds up over many fights, until it is clear that the warrior is substantially tougher than his compatriots. This class is only available to warrior sub-classes who have not left the warrior bracket, and once bought they may not leave the warrior bracket in the future.
 levels:
   - level: 1
-    life: 5/2
-    description: +5/2 life (6/3 for Ogres, Trolls and Ggrutuck).
+    description: |-
+      No life granted by this multiclass is cumulative with Extra Levels of Life from the tables or otherwise, however acquired.\
+      In the case of Ogres, Trolls and Ggrutuck only, they gain 6/3 per level rather than 5/2.\
+      +5/2 life (6/3 for Ogres, Trolls and Ggrutuck).
   - level: 2
-    life: 10/4
-    description: +10/4 life in total (12/6 total for Ogres, Trolls and Ggrutuck).
+    description: |-
+      +10/4 life in total\
+      (12/6 total for Ogres, Trolls and Ggrutuck).
   - level: 3
-    life: 15/6
-    description: +15/6 life in total (18/9 total for Ogres, Trolls and Ggrutuck).
+    description: |-
+      +15/6 life in total\
+      (18/9 total for Ogres, Trolls and Ggrutuck).
   - level: 4
-    life: 20/8
-    description: +20/8 life in total (24/12 total for Ogres, Trolls and Ggrutuck).
+    description: |-
+      +20/8 life in total\
+      (24/12 total for Ogres, Trolls and Ggrutuck).
   - level: 5
-    life: 25/10
-    description: +25/10 life in total (30/15 total for Ogres, Trolls and Ggrutuck).
+    description: |-
+      +25/10 life in total\
+      (30/15 total for Ogres, Trolls and Ggrutuck).
   - level: 6
-    life: 30/12
-    description: +30/12 life in total (36/18 total for Ogres, Trolls and Ggrutuck).
-notes:
-  - |-
-    This class is only available to warrior sub-classes who have not left the warrior bracket, and once bought they may not leave the warrior bracket in the future.
-  - |-
-    No life granted by this multiclass is cumulative with Extra Levels of Life from the tables or otherwise, however acquired.
-  - |-
-    In the case of Ogres, Trolls and Ggrutuck only, they gain 6/3 per level rather than 5/2.
+    description: |-
+      +30/12 life in total\
+      (36/18 total for Ogres, Trolls and Ggrutuck).

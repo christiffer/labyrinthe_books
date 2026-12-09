@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Wayfinder
+options:
+  - class: Acrobat
+    costs: [40, 65, 85, 205, 235, 465]
+  - class: Assassin
+    costs: [20, 40, 60, 80, 120, 140, 250, 400]
+  - class: Life's Avenger
+    costs: [50, 120, 130, 240, 300, 490]
+  - class: Paladin
+    costs: [120, 240, 320, 450, 580, 800, 1000, 1250]
+  - class: Pathfinder
+    costs: [20, 40, 60, 80, 100, 120, 250, 400]
+  - class: Priestly Believer
+    costs: [50, 100, 150, 200, 250, 300]
+  - class: Scholar
+    costs: [10, 30, 45, 70, 125, 250]
+  - class: Spiritual Warrior
+    costs: [50, 100, 150, 200, 250, 300, 400, 550]
+  - class: Thug
+    costs: [20, 40, 60, 80, 130, 190, 260, 350]
+  - class: Undead Master
+    costs: [90, 200, 290, 360, 470, 550]

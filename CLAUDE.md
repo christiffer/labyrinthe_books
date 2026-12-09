@@ -13,10 +13,13 @@ The toolchain (pinned typst, pre-commit, Liberation fonts) is managed by Devbox 
 devbox run build              # all books -> build/<book>.pdf
 devbox run build classes      # one book (classes | races)
 devbox run watch classes      # rebuild on change
-devbox run check              # pre-commit on all files + build everything
+devbox run check              # pre-commit on all files + build everything, STRICT=1 (warnings fail)
+devbox run compare [ref]      # page-by-page diff of rendered PDFs vs ref (default origin/main)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-`scripts/build.sh` does the actual work. It treats any top-level `typst/*.typ` file that calls `#document(` as a book.
+`scripts/build.sh` does the actual work. It treats any top-level `typst/*.typ` file that calls `#document(` as a book. `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes").
+
+CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs (shown in the job summary). `release.yml` publishes a GitHub release with every book attached when a `v*` tag is pushed.
 
 ## Architecture
 

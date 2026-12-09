@@ -107,6 +107,12 @@
   heading(level: 2)[#data.title]
   prose(data.description)
 
+  // Restrictions, as a list after the description. (`path_cost` isn't
+  // rendered: the description states it.)
+  if "restrictions" in data {
+    list(..data.restrictions.map(prose))
+  }
+
   // Class Abilities
 
   if "versions" in data {
@@ -121,17 +127,25 @@
     level-table(data.levels)
   }
 
-  // Notes and Post 6th Abilities
+  // Abilities the level table refers to, each as "Name: description".
+  for ability in data.at("abilities", default: ()) {
+    [*#ability.name:* #prose(ability.description)]
+    parbreak()
+  }
+
+  // Notes and Post 6th Abilities, each note its own paragraph.
   if "notes" in data {
     text(style: "italic")[*Notes:*]
-    linebreak()
+    parbreak()
     for note in data.notes {
       prose(note)
+      parbreak()
     }
   }
 
   if "post_6th" in data {
-    text(style: "italic")[*Post 6th*]
+    text(style: "italic")[*Post 6th:*]
+    parbreak()
     for ability in data.post_6th {
       let name = if "name" in ability {
         align(left)[*#ability.name*:]
@@ -139,18 +153,6 @@
 
       let desc = if "description" in ability {
         align(left, prose(ability.description))
-      } else { [] }
-
-      let max = if "max" in ability {
-        pad([*Max:* #ability.max], right: 50%)
-      } else { [] }
-
-      let cost = if "cost" in ability {
-        pad([*Cost:* #ability.cost\pts], right: 50%)
-      } else { [] }
-
-      let table-ref = if "table" in ability {
-        pad([*Table:* #ability.table], right: 50%)
       } else { [] }
 
       if name != [] {
@@ -165,58 +167,65 @@
         )
       }
 
-      if cost != [] and table-ref != [] and max != [] {
+      // Whichever of cost, table and max the ability has, on one line.
+      let details = (
+        ("cost", "Cost", v => [#v\pts]),
+        ("table", "Table", v => [#v]),
+        ("max", "Max", v => [#v]),
+      )
+        .filter(((key, ..)) => key in ability)
+        .map(((key, label, fmt)) => [*#label:* #fmt(ability.at(key))])
+      if details.len() > 0 {
         grid(
-          columns: (30%, 30%, 30%),
-          cost, table-ref, max,
+          columns: (30%,) * details.len(),
+          ..details,
         )
       }
     }
   }
 }
 
-// TODO: Make the notes column optional
-// TODO: Make 7th and 8th level costs optional
+// A multi-class (or multi-race) cost table:
+// `{title, options: [{class, costs, notes?}]}`. `costs` are the cost of levels
+// 1, 2, …; the table has as many level columns as the longest row (at least
+// 6), and a Notes column only if some row has notes. It may break across pages
+// between rows; the header repeats.
 #let cost-table(data) = {
-  block(breakable: false)[
-    #table(
-      columns: (18%, 8%, 8%, 8%, 8%, 8%, 8%, 8%, 8%, 18%),
-      fill: (_, y) => if y == 0 { gray },
-      table.header(
-        repeat: true,
-        align(center + horizon)[*#data.title*],
-        align(center + horizon)[*Lvl 1*],
-        align(center + horizon)[*Lvl 2*],
-        align(center + horizon)[*Lvl 3*],
-        align(center + horizon)[*Lvl 4*],
-        align(center + horizon)[*Lvl 5*],
-        align(center + horizon)[*Lvl 6*],
-        align(center + horizon)[*Lvl 7*],
-        align(center + horizon)[*Lvl 8*],
-        align(center + horizon)[*Notes*],
-      ),
-      ..data
-        .options
-        .map(option => {
-          // costs: the cost of levels 1, 2, … in order. Levels 1-6 are
-          // required (at() fails the build without them); 7 and 8 are optional.
-          let costs = range(8).map(i => if i < 6 { option.costs.at(i) } else {
-            option.costs.at(i, default: "-")
-          })
-          let notes = option.at("notes", default: none)
-          let notes = if notes == none { "-" } else { prose(notes) }
-          let cells = (option.class, ..costs, notes)
-          cells.map(cell => align(center + horizon)[#cell])
+  let n = calc.max(6, ..data.options.map(option => option.costs.len()))
+  let has-notes = data.options.any(option => "notes" in option)
+  let level-width = if has-notes { 57% / n } else { 82% / n }
+  table(
+    columns: (18%,) + (level-width,) * n + if has-notes { (1fr,) } else { () },
+    fill: (_, y) => if y == 0 { gray },
+    align: center + horizon,
+    table.header(
+      repeat: true,
+      [*#data.title*],
+      ..range(1, n + 1).map(i => [*Lvl #i*]),
+      ..if has-notes { ([*Notes*],) },
+    ),
+    ..data
+      .options
+      .map(option => {
+        // Levels 1-6 are required (at() fails the build without them).
+        let costs = range(n).map(i => if i < 6 { option.costs.at(i) } else {
+          option.costs.at(i, default: "-")
         })
-        .flatten(),
-    )
-  ]
+        let notes = option.at("notes", default: none)
+        let notes = if notes == none { "-" } else { prose(notes) }
+        (option.class, ..costs.map(c => [#c]), ..if has-notes { (notes,) })
+      })
+      .flatten(),
+  )
 }
 
 // A race or multi-race: title, alignment and life, description, level table,
 // notes and post-6th text. Every field but the title is optional.
 #let race-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
+  index(data.title)
+  // The entry's own `###` sub-headings sit one level below it.
+  let prose = prose.with(h1-level: heading-level - 1)
   // A life given per column (e.g. per season) is a row of the level table instead.
   let life = data.at("life", default: none)
   let life-row = if type(life) == dictionary { life }
@@ -274,7 +283,7 @@
 // rank, a row per class (or kind), with notes (footnotes) under it.
 #let status-costs(data) = {
   let n = calc.max(..data.costs.map(row => row.costs.len()))
-  block(breakable: false, table(
+  table(
     columns: (auto,) + (1fr,) * n,
     align: center + horizon,
     fill: (_, y) => if y == 0 { gray },
@@ -290,7 +299,7 @@
         ..range(n).map(i => [#row.costs.at(i, default: "-")]),
       ))
       .flatten(),
-  ))
+  )
   prose(data.at("notes", default: none))
 }
 
@@ -298,6 +307,8 @@
 // the order the source prints it: description, rank tables, notes, costs.
 #let status-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
+  index(data.title)
+  let prose = prose.with(h1-level: heading-level - 1)
   prose(data.at("description", default: none))
   if "ranks" in data { rank-table(data.ranks) }
   for t in data.at("rank_tables", default: ()) {

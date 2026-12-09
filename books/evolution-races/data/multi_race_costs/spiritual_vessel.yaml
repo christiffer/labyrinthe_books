@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Spiritual Vessel
+options:
+  - class: Weapon Using Priest
+    costs: [75, 600, 800, 1000, 1200, 1400]
+  - class: Non-Weapon using Priest
+    costs: [75, 500, 650, 800, 950, 1100]

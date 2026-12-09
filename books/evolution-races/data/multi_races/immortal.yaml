@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Immortal
 description: |-
   Some individuals are just powerful and filled with mystical energies. The Mortal World is beneath them and they are touched by the mystical.
@@ -21,6 +22,6 @@ levels:
       Form of the Immortal 1/day – Grants complete Immunity to Physical Effects. Lasts 5 minutes.
   - level: 6
     description: |-
-      Immortal Armour 1/day – Upgrades an Empowered Defence so that it grants a "Rockskin" style reduction vs. all damage with a physical component. (25,1)
+      Immortal Armour 1/day – Upgrades an Empowered Defence so that it grants a “Rockskin” style reduction vs. all damage with a physical component. (25,1)
 post_6th: |-
-  Post-6th: True Immortal – Gains complete Immunity to Physical at all times. 100 points.
+  **Post-6th: True Immortal** – Gains complete Immunity to Physical at all times. **100 points**.

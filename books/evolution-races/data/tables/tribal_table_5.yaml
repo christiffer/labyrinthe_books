@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 5
 prerequisite: 450pts
 entries:
@@ -8,20 +9,18 @@ entries:
   - available: Orc, Ogre, Troll, Goblin
     cost: 60
     description: |-
-      Insensitive Brain - permanent Mind Bar, as the Monk specialist. Character at 1 D.A.C. and -1 Max. AC.
+      Insensitive Brain - permanent Mind Bar, as the Monk specialist. Character at -1 D.A.C. and -1 Max. AC.
   - available: Orc, Goblin
     cost: 40
     description: |-
       Talk to Orc/Goblin - may talk to the appropriate species for 30 seconds. At the end of this time they may tell whether or not it is another species in a disguise - this is a physical informational ability
-  - index: "2"
-    available: Troll
+  - available: Troll
     cost: "+100"
-    description: Triple Regeneration rate, from double
-  - index: "3"
-    available: 1st Race Troll
+    description: "[2] Triple Regeneration rate, from double"
+  - available: 1st Race Troll
     cost: "+100"
     description: |-
-      Regeneration is now increased to each location, this does not increase the amount of TBLP regained, only locations, from Triple Regeneration rate.
+      [3] Regeneration is now increased to each location, this does not increase the amount of TBLP regained, only locations, from Triple Regeneration rate.
   - available: Troll Shaman
     cost: "+50"
     description: May now cast miracles of any level, from may cast up to 6th level

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Child of the Pines
+options:
+  - class: Any Neutral
+    costs: [75, 220, 240, 290, 380, 650]
+  - class: Any Druid Class
+    costs: [75, 170, 190, 240, 280, 580]
+  - class: Ranger
+    costs: [75, 190, 220, 270, 315, 610]

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Elements Bound
+options:
+  - class: 1st Class Wizard/High Wizard
+    costs: [50, 300, 350, 500, 550, 800]
+  - class: All within the Wizard bracket
+    costs: [50, 300, 360, 520, 580, 850]

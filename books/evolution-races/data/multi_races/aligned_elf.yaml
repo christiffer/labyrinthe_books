@@ -1,8 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Aligned Elf
 description: |-
-  While the Elves were all formed differently they all, to a greater or lesser degree, contain most elements within them. Sometimes these powers flow to the surface and the elf's very nature is changed. The result is they end up becoming attuned to a second magical power. Effectively this race allows an Elf (or Drave) to multi-race to another type of Elf (or Drave). It may not be their opposite, and they must be of the appropriate alignment to be the new elven type.
+  While the Elves were all formed differently they all, to a greater or lesser degree, contain most elements within them. Sometimes these powers flow to the surface and the elf’s very nature is changed. The result is they end up becoming attuned to a second magical power. Effectively this race allows an Elf (or Drave) to multi-race to another type of Elf (or Drave). It may not be their opposite, and they must be of the appropriate alignment to be the new elven type.
 
-  Post-6th, may buy apply x2 and x3 Elf innates if bought to both elf-types for the same cost (i.e. if has bought x2 elven innates, both original and new innates are doubled).
+  Post-6th, may buy apply x2 and x3 Elf innates if bought to **both** elf-types for the same cost (i.e. if has bought x2 elven innates, both original and new innates are doubled).
 levels:
   - level: 1
     description: |-

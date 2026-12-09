@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: High Elf
+options:
+  - class: Drowe Archer
+    costs: [60, 100, 120, 160, 420, 670]
+  - class: Drowe Scout Subclass
+    costs: [60, 100, 120, 160, 420, 530]
+  - class: Drowe Warrior
+    costs: [60, 100, 120, 160, 420, 800]
+  - class: Drowe Wizard
+    costs: [75, 170, 190, 240, 420, 500]
+  - class: Elven Archer
+    costs: [60, 100, 120, 160, 420, 620]
+    notes: Not Drowe
+  - class: Elven Scout Subclass
+    costs: [60, 100, 120, 160, 420, 480]
+    notes: Not Drowe
+  - class: Elven Warrior
+    costs: [60, 100, 120, 160, 420, 730]
+    notes: Not Drowe / Winter
+  - class: Elven Wizard
+    costs: [75, 170, 190, 240, 420, 480]
+    notes: Not Drowe
+  - class: Half Elf Priest Subclass
+    costs: [60, 100, 120, 160, 420, 600]
+  - class: Half Elf Scout Subclass
+    costs: [60, 100, 120, 160, 420, 550]
+  - class: Half Elf Warrior Subclass
+    costs: [60, 100, 120, 160, 420, 570]
+  - class: Half Elf Wizard Subclass
+    costs: [60, 100, 120, 160, 420, 560]
+  - class: Winter Elf Warrior
+    costs: [60, 100, 120, 160, 420, 640]

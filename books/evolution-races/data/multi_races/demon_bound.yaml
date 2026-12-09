@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Demon Bound
 description: |-
   With the mystical nature of Primus many are touched with Demonic Power. Some are born that way, or as a result of Demonic pacts. Whatever the case the powers they exhibit are all infernal and evil. To take this race a character must have a spirit and be evil.
@@ -17,26 +18,29 @@ levels:
   - level: 6
     description: Gains a Major Power from the below list.
 notes: |-
-  Minor –
-  • Gains complete Immunity to Flesh and Blood Effects.
-  • Infernal Armour 1/2 Levels – Grants ¼ off weapon blows for 5 Minutes.
-  • Honeyed Words 1/2 levels – Allows the users to Mantically (Evil Spirits/Black Mana) Beguile others by gaze at will for 5 minutes. This beguile effects those with 4 level resistances or less.
-  • Demonic Deception 1/2 Levels – Allows the user to answer one informational effect used about them as they wish. The answer must be plausible and the user must be aware the effect has been used about them.
+  **Minor** –
 
-  Medium –
-  • Body of War 1/3 levels – Grants the Demon 6 points off weapon blows that have a physical component. Lasts 5 minutes.
-  • Infernal Shield 1/3 levels – Grants the user 1/3rd off weapon blows for 5 minutes.
-  • Mantic Beguile effecting 8 levels and below 1/2 levels.
-  • Hidden Form – Allow the Demon to alter their form to pass through the world. This acts as per the Altunhurst shape shifting ability but allows them to transform themselves into any standard race.
+  - Gains complete Immunity to Flesh and Blood Effects.
+  - Infernal Armour 1/2 Levels – Grants ¼ off weapon blows for 5 Minutes.
+  - Honeyed Words 1/2 levels – Allows the users to Mantically (Evil Spirits/Black Mana) Beguile others by gaze at will for 5 minutes. This beguile effects those with 4 level resistances or less.
+  - Demonic Deception 1/2 Levels – Allows the user to answer one informational effect used about them as they wish. The answer must be plausible and the user must be aware the effect has been used about them.
 
-  Major –
-  • Feeding the Soul now becomes usable 1/30 minutes.
-  • Infernal Body 1/day – Grants the user 1/2 effect weapon blows for 5 minutes.
-  • Cloak of the Unholy 1/3 levels – Grants the user Demonic Deception (as per the basic talent) at will for 5 minutes.
-  • Dark Compact – May write an agreement between the writer and one individual. The agreement must be understood by both parties. If signed, it acts as per a Demonic (Black/Red/Evil spirit in colour) Oath (as per the Ivory spell) with 6 additional mana in it. This may be used at will, but each use costs the writer a level (as per a level drain, but immunity to level drain does not apply).
+  **Medium** –
 
-  Post-6th: May buy one additional Minor Power for 100pts, one additional Medium Power for 150pts and one additional Major Power for 200pt.
+  - Body of War 1/3 levels – Grants the Demon 6 points off weapon blows that have a physical component. Lasts 5 minutes.
+  - Infernal Shield 1/3 levels – Grants the user 1/3rd off weapon blows for 5 minutes.
+  - Mantic Beguile effecting 8 levels and below 1/2 levels.
+  - Hidden Form – Allow the Demon to alter their form to pass through the world. This acts as per the Altunhurst shape shifting ability but allows them to transform themselves into any standard race.
 
-  Demonic Infusion – Allows the user to either inflict Demonic (Black/Red/Evil spirit) damage with one weapon for 5 minutes, or allows them to cast a single evil handbook miracle mantically (Black/Red/Evil spirit). These cost 60 points each, and 3 may be purchased.
+  **Major** –
 
-  The Demon Bound may also buy Utilise Evil Spirit Item for 100 points.
+  - Feeding the Soul now becomes usable 1/30 minutes.
+  - Infernal Body 1/day – Grants the user 1/2 effect weapon blows for 5 minutes.
+  - Cloak of the Unholy 1/3 levels – Grants the user Demonic Deception (as per the basic talent) at will for 5 minutes.
+  - Dark Compact – May write an agreement between the writer and one individual. The agreement must be understood by both parties. If signed, it acts as per a Demonic (Black/Red/Evil spirit in colour) Oath (as per the Ivory spell) with 6 additional mana in it. This may be used at will, but each use costs the writer a level (as per a level drain, but immunity to level drain does not apply).
+post_6th: |-
+  **Post-6th:** May buy one additional Minor Power for 100pts, one additional Medium Power for 150pts and one additional Major Power for 200pt.
+
+  **Demonic Infusion** – Allows the user to either inflict Demonic (Black/Red/Evil spirit) damage with one weapon for 5 minutes, or allows them to cast a single evil handbook miracle mantically (Black/Red/Evil spirit). These cost **60 points** each, and **3 may be purchased**.
+
+  The Demon Bound may also buy **Utilise Evil Spirit Item for 100 points**.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/status-costs.schema.json
+costs:
+  - class: Fortune
+    costs: [40, 90, 130, 180, 220, 310, 360, 510, 600, 650, 700, 750]
+  - class: Oni
+    costs: [40, 90, 130, 180, 240, 330, 370, 520, 570, 620, 700, 950]
+  - class: Honoured
+    costs: [20, 40, 65, 100, 130, 160, 200, 230, 300, 450, 500, 600]
+  - class: Dishonoured
+    costs: [10, 50, 70, 110, 150, 175, 225, 300, 330, 450, 500, 600]

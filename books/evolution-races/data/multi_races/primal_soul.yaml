@@ -1,10 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Primal Soul
 description: |-
   A surprisingly common phenomenon throughout Labyrinthia and Primus is the creature which shares aspects of its own race and those of another, typically animal in nature. Sometimes whole settlements or tribes of these beings develop, but just as often they are individuals who grew up normally in their own society before realising there was something unusual about them. Sometimes mistaken for were-creatures, in fact these people are simply touched by the soul or essence of a natural race. This race is available to any race native to Primus (not Blauz, Ggrutuck, Duidoin, Elysians, Silverfolk – at this time none of these are fully accepted as part of Primus).
 levels:
   - level: 1
     description: |-
-      Must select a creature which matches one of the below race types to represent the character's primal soul. For any choice other than Primal Bound, makeup/costume reminiscent of an appropriate creature of this type must now be worn. Primal creatures should be excellent examples of their race.
+      Must select a creature which matches one of the below race types to represent the character’s primal soul. For any choice other than Primal Bound, makeup/costume reminiscent of an appropriate creature of this type must now be worn. Primal creatures should be excellent examples of their race.
 
       +1 Dexterity AC.
   - level: 2
@@ -15,73 +16,85 @@ levels:
     description: Medium Power as listed below for type.
   - level: 5
     description: |-
-      Discern Own Kind – at will by sight may recognise creatures of the race (not race type) chosen. So a Primal Soul Wolf could identify all wolves, and so on. This is a physical discern, and gives a Yes/No answer, and additional information about the target's race at ref's discretion – e.g. dire wolf, winter wolf, only part wolf, etc.
+      Discern Own Kind – at will by sight may recognise creatures of the race (not race type) chosen. So a Primal Soul Wolf could identify all wolves, and so on. This is a physical discern, and gives a Yes/No answer, and additional information about the target’s race at ref’s discretion – e.g. dire wolf, winter wolf, only part wolf, etc.
   - level: 6
     description: Major Power as listed below for type.
 notes: |-
-  Race choice (where there is more than one ability listed in a category, the character must select one of the abilities, recorded on card at time of purchase of the correct level):
+  Race choice (where there is more than one ability listed in a category, the character must select **one** of the abilities, recorded on card at time of purchase of the correct level):
 
-  Primal Bound: [Initial Race]
-  In this case the character is in some way a 'superior' creature of their race, quicker of thought and act than a normal person.
+  ### Primal Bound: [Initial Race]
 
-  Minor –
-  • +1 Dexterity AC cumulative with the racial DAC above
-  • Lucky Idea x1/day
+  In this case the character is in some way a ‘superior’ creature of their race, quicker of thought and act than a normal person.
 
-  Medium –
-  • Lucky Idea x1/3 levels
-  • Lightning Reactions
-  • Physical Light-Step (as glyph but no verbal) x1/3 levels
-  • Regeneration: Character heals at 1tblp and 1pt to the worst location per 5minutes whilst on Primus
+  **Minor** –
 
-  Major –
-  • Max damage Quin with B class weapon wielded in two hands, if previously had max damage Quad.
-  • Domination effects of all sorts last at most 30 seconds on character, or half previous duration if less.
-  • Gains Immunity to Poison and Disease
+  - +1 Dexterity AC cumulative with the racial DAC above
+  - Lucky Idea x1/day
 
-  Predator
+  **Medium** –
+
+  - Lucky Idea x1/3 levels
+  - Lightning Reactions
+  - Physical Light-Step (as glyph but no verbal) x1/3 levels
+  - Regeneration: Character heals at 1tblp and 1pt to the worst location per 5minutes whilst on Primus
+
+  **Major** –
+
+  - Max damage Quin with B class weapon wielded in two hands, if previously had max damage Quad.
+  - Domination effects of all sorts last at most 30 seconds on character, or half previous duration if less.
+  - Gains Immunity to Poison and Disease
+
+  ### Predator
+
   This option covers most predatory animals in style, such as wolf, bear, or even shark. Innates chosen should be appropriate to the specific creature chosen – for example a hawk soul might well fly, while a wolf soul would not.
 
-  Minor –
-  • Acute Hearing
-  • Sniff and Locational Sniff
-  • Tracking as Ranger
-  • Flight – x1/3 levels for 5 minutes, may fly as per Walk on Air if on Primus, borne aloft by their primal nature rather than actual wings. (40, 3)
-  • Gains Unarmed Combat with claws
-  • Jump x1/2 levels (20, 3)
+  **Minor** –
 
-  Medium –
-  • Perception and Supernatural Perception
-  • Snarl x1/3 levels – acts as a physical Cause Fear to one target, and additionally causes fear in all normal animals within ear-shot. (50, 3)
-  • +1 max damage first blow of combat, no preparation required, stacking with other first-blow abilities such as tables 30 second concentration ability
-  • Regeneration: Character heals at 1tblp and 1pt to the worst location per 5minutes whilst on Primus
+  - Acute Hearing
+  - Sniff and Locational Sniff
+  - Tracking as Ranger
+  - Flight – x1/3 levels for 5 minutes, may fly as per Walk on Air if on Primus, borne aloft by their primal nature rather than actual wings. (40, 3)
+  - Gains Unarmed Combat with claws
+  - Jump x1/2 levels (20, 3)
 
-  Major –
-  • Lightning Strike x1/3 levels – may call Time Freeze to strike one blow on a target within reach, to which they are immune if they have Lightning Reactions. (80, 1)
-  • Sense Motion as pathfinder, must have all prerequisite abilities to use.
-  • Now inflicts 'through PAC' damage with unarmed combat at all times
+  **Medium** –
 
-  Prey
+  - Perception and Supernatural Perception
+  - Snarl x1/3 levels – acts as a physical Cause Fear to one target, and additionally causes fear in **all** normal animals within ear-shot. (50, 3)
+  - +1 max damage first blow of combat, no preparation required, stacking with other first-blow abilities such as tables 30 second concentration ability
+  - Regeneration: Character heals at 1tblp and 1pt to the worst location per 5minutes whilst on Primus
+
+  **Major** –
+
+  - Lightning Strike x1/3 levels – may call Time Freeze to strike one blow on a target within reach, to which they are immune if they have Lightning Reactions. (80, 1)
+  - Sense Motion as pathfinder, must have all prerequisite abilities to use.
+  - Now inflicts ‘through PAC’ damage with unarmed combat at all times
+
+  ### Prey
+
   This option covers most animals hunted as prey in style, such as deer, rats and bats. Innates chosen should be appropriate to creature selected, as above.
 
-  Minor –
-  • Acute Hearing
-  • Sniff and Locational Sniff
-  • +1 Dexterity AC in addition to the race DAC above
-  • Flight – x1/3 levels for 5 minutes may fly as per Walk on Air if on Primus, borne aloft by their primal nature rather than actual wings. (40, 3)
-  • Jump x1/2 levels (20, 3)
+  **Minor** –
 
-  Medium –
-  • 6th Sense.
-  • +2 Dexterity AC in addition to the race DAC above, but non-cumulative with Minor Power.
-  • Perception and Supernatural Perception
-  • Physical Chameleon(s) x1/2 levels (40, 3)
-  • Lightning Reactions
-  • Regeneration: Character heals at 1tblp and 1pt to the worst location per 5minutes whilst on Primus
+  - Acute Hearing
+  - Sniff and Locational Sniff
+  - +1 Dexterity AC in addition to the race DAC above
+  - Flight – x1/3 levels for 5 minutes may fly as per Walk on Air if on Primus, borne aloft by their primal nature rather than actual wings. (40, 3)
+  - Jump x1/2 levels (20, 3)
 
-  Major –
-  • No max AC and x2 Dexterity AC when doing nothing but flee (non-cumulative with Goblin racial ability)
-  • +4 Dexterity AC in addition to the race DAC above, but non-cumulative with Minor or Medium Power.
-  • Physical Light-Step (as glyph but no verbal required) x1/level, which may not be used to approach an enemy.
+  **Medium** –
 
-  Post-6th: May buy one additional Minor Power for 50pts, one additional Medium Power for 100pts and one additional Major Power for 150pt. That must be chosen from the same grouping as previous choices.
+  - 6th Sense.
+  - +2 Dexterity AC in addition to the race DAC above, but non-cumulative with Minor Power.
+  - Perception and Supernatural Perception
+  - Physical Chameleon(s) x1/2 levels (40, 3)
+  - Lightning Reactions
+  - Regeneration: Character heals at 1tblp and 1pt to the worst location per 5minutes whilst on Primus
+
+  **Major** –
+
+  - No max AC and x2 Dexterity AC when doing nothing but flee (non-cumulative with Goblin racial ability)
+  - +4 Dexterity AC in addition to the race DAC above, but non-cumulative with Minor or Medium Power.
+  - Physical Light-Step (as glyph but no verbal required) x1/level, which may not be used to approach an enemy.
+post_6th: |-
+  **Post-6th:** May buy one additional Minor Power for 50pts, one additional Medium Power for 100pts and one additional Major Power for 150pt. That must be chosen from the same grouping as previous choices.

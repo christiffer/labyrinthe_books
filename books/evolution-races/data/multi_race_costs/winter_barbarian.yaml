@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Winter Barbarian
+options:
+  - class: Winter Elf Archer
+    costs: [50, 70, 100, 170, 190, 350]
+  - class: Winter Elf Pathfinder
+    costs: [50, 70, 100, 170, 220, 370]
+  - class: Winter Elf Rogue
+    costs: [50, 70, 100, 170, 220, 370]
+  - class: Winter Elf Warrior
+    costs: [50, 70, 100, 170, 220, 390]
+  - class: Winter Elf Wizard
+    costs: [75, 100, 130, 200, 225, 355]

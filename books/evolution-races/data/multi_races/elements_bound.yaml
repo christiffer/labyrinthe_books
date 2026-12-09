@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Elements Bound
 description: |-
   Some Wizards use the arts of embodying an elemental, but some bind elemental power closer to their form. Often used in Ishma, the practice has begun to spread to the Empire and beyond.
@@ -12,12 +13,12 @@ levels:
 
       Now has faint mystical lines of power of their chosen colour.
   - level: 2
-    description: Gains a Minor Talent below.
-  - level: 3
     description: |-
-      Gains Elemental Resistance (as Power Master) vs. own colour.
+      Gains a Minor Talent below.
 
-      Elemental Sight (as per Wizards Grimoire advanced spell) 1/3 levels.
+      Gains Elemental Resistance (as Power Master) vs. own colour.
+  - level: 3
+    description: Elemental Sight (as per Wizards Grimoire advanced spell) 1/3 levels.
   - level: 4
     description: Now gains a Medium Talent
   - level: 5
@@ -25,27 +26,30 @@ levels:
   - level: 6
     description: Gains a Major Talent from below.
 notes: |-
-  Minor –
-  • Gains Full Immunity to Flesh and Blood Effects (Including potions, poisons, and pain).
-  • Gains a standard innate (chosen when selected) of own colour up to 5th level 1/2 Levels (50, ∞)
-  • If casting Embody Elemental for own colour then no longer needs to summon an elemental to embody it.
-  • May cast own colour cantrip at will for 1 TBLP.
-  • Empower Weapon (as advanced spell) of own colour 1/2 levels (40, ∞).
+  **Minor** –
 
-  Medium –
-  • Gains a standard innate (chosen when selected) of own colour 1/3 levels. (100, ∞)
-  • Elemental Shift of own colour 1/2 levels. (60, 6)
-  • Gains Elemental Resistance (as Power Master) to opposite Element.
-  • Neutrality to Elementals of own colour.
+  - Gains Full Immunity to Flesh and Blood Effects (Including potions, poisons, and pain).
+  - Gains a standard innate (chosen when selected) of own colour up to 5th level 1/2 Levels (50, ∞)
+  - If casting Embody Elemental for own colour then no longer needs to summon an elemental to embody it.
+  - May cast own colour cantrip at will for 1 TBLP.
+  - Empower Weapon (as advanced spell) of own colour 1/2 levels (40, ∞).
 
-  Major –
-  • Embody Elemental (As spell, for own colour only) 1/3 levels (100, ∞).
-  • 1st time it is needed each day gains Magical live to minus 6 TBLP stacking with other live to minus.
-  • Gains complete Immunity to baneful effects of own element.
-  • Invoke the Magic Within 1/day gains the ability to cast a published spell of chosen colour. The spell still costs mana as normal.
+  **Medium** –
 
+  - Gains a standard innate (chosen when selected) of own colour 1/3 levels. (100, ∞)
+  - Elemental Shift of own colour 1/2 levels. (60, 6)
+  - Gains Elemental Resistance (as Power Master) to opposite Element.
+  - Neutrality to Elementals of own colour.
+
+  **Major** –
+
+  - Embody Elemental (As spell, for own colour only) 1/3 levels (100, ∞).
+  - 1st time it is needed each day gains Magical live to minus 6 TBLP stacking with other live to minus.
+  - Gains complete Immunity to baneful effects of own element.
+  - Invoke the Magic Within 1/day gains the ability to cast a published spell of chosen colour. The spell still costs mana as normal.
+post_6th: |-
   Post 6th: May now learn Embody Elemental, Bind Elemental and Arm Elemental as spells of own racial colour, even if not a wizard of that colour.
 
   May buy an extra Minor, Medium and Major Talent for 50, 100 and 150 points respectively.
 
-  Warding against the Elements 60 points – May cast Bind Elemental (of racial colour) on self, gaining full benefits from it as if an elemental. This may be used while embodied despite normal restrictions.
+  **Warding against the Elements 60 points** – May cast Bind Elemental (of racial colour) on self, gaining full benefits from it as if an elemental. This may be used while embodied despite normal restrictions.

@@ -1,52 +1,52 @@
-title: Seasonal Elf
-life: |-
-  Winter: As Winter Elf; Spring: As Normal Elf; Summer: As Normal Elf; Autumn: As Normal Elf
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Seasonal Elves
 alignment: Any
-makeup: |-
-  Seasonal Elves' nature changes with the seasons, so does their appearance. They keep characteristic elven pointed ears at all times. Basic make-up requirements vary as below. It is common to see tinges of the past season or approaching season in the make-up of the elf (e.g., in late summer might begin to turn brown at extremities, ears, etc. to distinguish from faeries).
-
-  Winter (1st Dec - last day Feb): White and light blue
-  Spring (1st Mar - 31st May): Green and gold
-  Summer (1st Jun - 31st Aug): Red and green
-  Autumn (1st Sep - 30th Nov): Brown and red
-levels:
-  - level: 2
-    description: |-
-      Winter: Body of Ice 1/level
-      Spring: Body of Spring 1/level
-      Summer: Body of Summer 1/level
-      Autumn: Body of Autumn 1/level
-  - level: 3
-    description: |-
-      Winter: Immunity to all forms of cold
-      Spring: Salmon Leap 1/2 levels (as per Jump(s) blue spell, but due to sheer vitality bound into the Elf's body rather than overt magical force)
-      Summer: Scorching Heat 1/2 levels (affects one target within 20' who is in direct natural sunlight, inflicting 18/3 magical heat damage, to which MAC and resistance to fire both apply. Verbal: 'May the scorching sun's heat blister your skin...')
-      Autumn: Warp (r) 1/2 levels
-  - level: 4
-    description: |-
-      Winter: Javelin of Ice 1/4 levels (range 20', does 8 hits to a monster or 24/4 points of damage to a character. Verbal: 'Into my hand I call forth Ice.......Javelin of Ice!')
-      Spring: Light (s) 1/2 levels
-      Summer: Light (s) 1/2 levels
-      Autumn: None
-  - level: 6
-    description: |-
-      Winter: As Drowe
-      Spring: None
-      Summer: Summer Warmth 1/4 levels (allows the Elf to regenerate 3 tblp and 1 to the most injured location for every 5 minutes spent sitting inactive in direct natural sunlight)
-      Autumn: Wither (t) 1/day (brown mana power that magically withers the touched limb - not critical location - of a target, affecting up to the user's level only. At 8th level it withers the limb of an 8th level target. The withering effect means the limb is completely useless, though it can still suffer damage. Lasts 5 minutes. Verbal: 'By autumn's power let your limb shrivel away... Wither', caster has 5 seconds to touch the location after incantation)
-notes: |-
+life:
+  winter: As Winter Elf
+  autumn: As Normal Elf
+  spring: As Normal Elf
+  summer: As Drowe
+description: |-
   Trapped for millennia in a void-like prison, the physical forms of these elves perished leaving only their essence. As time passed, these merged together in an endless swirl of energy. In January IM 997, the door to this prison was opened by a group of Labyrinthian adventurers and the essence was released. It has now begun to coalesce into elven form.
 
   Seasonal Elves are constantly tied to the elemental magic of the seasons, and as the year changes so too do the elves.
 
+  The seasons run as follows: Spring 1st March to 31st May, Summer 1st June – 31st August, Autumn 1st September to 30th November, and Winter is 1st December to the last day of February.
+levels:
+  - level: 2
+    winter: Body of Ice x l /level
+    autumn: Body of Autumn x 1 /level
+    spring: Body of Spring x I /level
+    summer: Body of Summer x l /level
+  - level: 3
+    winter: Immunity to all forms of cold
+    autumn: Warp(r) xl/2 levels
+    spring: Salmon Leap xl/2 levels
+    summer: Scorching Heat x1/2 levels
+  - level: 4
+    summer: Light(s) xl/2levels
+  - level: 6
+    winter: Javelin of Ice xl/4 levels
+    autumn: Wither(t) xl/day
+    spring: Sun’s Healing
+    summer: Summer Warmth x1/4 levels
+notes: |-
   Seasonal Elf Affirms differ somewhat from normal Elven Affirms; as they are constantly influenced by magic their Affirms are less physical in nature, granting +2 Magical Armour Class, but no Physical Armour Class. As such they do stack with a normal Elven Affirm if such are acquired elsewhere.
 
-  Sun's Healing (Summer, level 6): Allows the Elf to regenerate 3 tblp and 1 to the most injured location for every 5 minutes spent sitting inactive in direct natural sunlight.
+  Javelin of Ice is as per the Winter Elf innate above.
 
-  Seasonal Elves are immune to spiritual effects as they have no spirit. They do not benefit from priestly curing.
+  Wither (t) is a brown mana power which will magically wither the touched limb (not critical location) of a target, affecting up to the user’s level only - so that at 8th level it will wither the limb of an 8th level target. The withering effect means that the limb is completely useless, although it can still suffer damage. It lasts 5 minutes, and the verbal is “By autumn’s power let your limb shrivel away... Wither”, and the caster has 5 seconds to touch the location after the incantation.
 
-  All elves share common traits: they don't need to breathe, certain Earthpower Evocations (notably healing) do not affect them. At 6th level they can manufacture Lembas (1/level, 150 grulls permanent or 100 grulls temporary lasting 6 days). Lembas cure 3 TBLP and 1 point to most injured location.
+  Salmon Leaps function as per the Jump(s) blue spell in the handbook, but are due to the sheer vitality bound into the Elf’s body rather than overt magical force.
 
-  All elvish equipment must be specially constructed and enchanted, costing double normal purchase price.
+  Sun’s Healing allows the Elf to regenerate 3 tblp and 1 to the most injured location for every 5 minutes spent sitting inactive in direct natural sunlight.
 
-  Elves are held together by a spell of mana level equal to half their current maximum TBLP. A Dispel 'n' spell reduces TBLP by 2×n (MAC does not apply). When an elf has a location severed, the smaller section turns into its original element. When an elf dies, it turns into a 'lump' of its original element.
+  Scorching Heat affects one target within 20’ who is in direct natural sunlight, inflicting 18/3 magical heat damage, to which magical armour class and resistance to fire both apply. The verbal is “May the scorching sun’s heat blister your skin...”.
+
+  Summer’s Warmth grants the beneficiary half-effect cold for the following 5 minutes, and additionally grants them immunity to all non-spiritual Freeze effects. The verbal is “Summer’s warmth is shared with thee…”.
+
+  Seasonal Elves may be of any alignment. They may not be black wizards, nor may they be wizards of the new drake colours. There are no half seasonal elves at this time.
+
+  ### Seasonal Elf Post-8th Level Development
+
+  Seasonal Elves may acquire abilities in exactly the same way as other elves. However they may not buy additional spell innates of their own colour, as other elves can do, since they have no single colour associated with them.

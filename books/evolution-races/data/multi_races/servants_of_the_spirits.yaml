@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Servants of the Spirits (Previously Balance)
 description: |-
   The Gods of Neutrality have as much need for loyal minions as any other, and the majority of these are, naturally enough, their priests.
@@ -14,16 +15,16 @@ levels:
 
       Requires silvery /grey swirls and/or runic markings over exposed skin.
   - level: 2
-    description: Touch reads surface thoughts, as spiritual Psi-Scan, at will for 1 TBLP.
+    description: |-
+      Touch reads surface thoughts, as spiritual Psi-Scan, at will for 1 TBLP.
+
+      Detect Spirits Nature at will, using full verbals as normal.
   - level: 3
-    description: Detect Spirits Nature at will, using full verbals as normal.
-  - level: 4
     description: Detect Lie at will, for 3 TBLP (full handbook verbals).
-  - level: 5
+  - level: 4
     description: |-
       Insight of the Spirits 1/day – With 30 seconds concentration can gain the ability to cast any one published neutral miracle for the remainder of the dungeon. The miracle must be one that could normally be learnt (sphere wise etc.) (75, 2).
+  - level: 5
+    description: Commune with the Gods x1/day (140, 2)
   - level: 6
-    description: |-
-      Commune with the Gods x1/day (140, 2)
-
-      Gains permanent fully active Spirit Sight, revealing the spirits' size and alignment.
+    description: Gains permanent fully active Spirit Sight, revealing the spirits’ size and alignment.

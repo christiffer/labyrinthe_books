@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Snaga Hai
 description: |-
   These are those Orcs who have hearkened back to their dark roots, following in the footsteps of their ancestors who lived deep in dark tunnels, emerging only at night to steal livestock, slaying from behind without ever being seen.
@@ -14,12 +15,12 @@ levels:
   - level: 3
     description: |-
       Unassisted Climb - all Assisted Climbs used now need only two points of contact, last as long as the character keeps climbing, and may be at full speed (no running or fighting however).
+
+      +1 stacking Backstab skill, stacking only with published Backstab.
   - level: 4
-    description: +1 stacking Backstab skill, stacking only with published Backstab.
+    description: Now gains +3 DAC (total) in darkness.
   - level: 5
     description: |-
-      Now gains +3 DAC (total) in darkness.
-
       Bladelick x1/day - after licking the blade of a physical edged weapon, the next blow struck with that weapon within the next 5 minutes will inflict a physical Disease, otherwise as the Cause Disease miracle (50, 3).
   - level: 6
     description: |-
@@ -27,4 +28,4 @@ levels:
 
       Must possess Perception and Supernatural Perception to use this ability.
 post_6th: |-
-  Post 6th: Snaga Hai can purchase Backstabs as a 1st Class Assassin. If already a 1st Class Assassin they can buy them 1 table earlier.
+  **Post 6th:** Snaga Hai can purchase Backstabs as a 1st Class Assassin. If already a 1st Class Assassin they can buy them 1 table earlier.

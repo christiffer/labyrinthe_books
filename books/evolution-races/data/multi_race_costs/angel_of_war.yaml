@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Angel of War
+options:
+  - class: Devout Believer (Goodly)
+    costs: [75, 150, 190, 330, 430, 700]
+  - class: Paladin
+    costs: [75, 140, 170, 290, 360, 590]
+  - class: Priest (Goodly)
+    costs: [75, 140, 170, 290, 360, 590]

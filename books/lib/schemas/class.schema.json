@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Class",
+  "description": "A class (e.g. a multi-class option), rendered by class-entry() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "description"
+  ],
+  "oneOf": [
+    {
+      "required": [
+        "levels"
+      ]
+    },
+    {
+      "required": [
+        "versions"
+      ]
+    }
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "path_cost": {
+      "description": "Points to spend on Pathing before the class can be started. Not rendered yet (#13).",
+      "type": "integer"
+    },
+    "description": {
+      "description": "Markdown.",
+      "type": "string"
+    },
+    "restrictions": {
+      "description": "Not rendered yet (#13).",
+      "type": "array",
+      "items": {
+        "description": "Markdown.",
+        "type": "string"
+      }
+    },
+    "abilities": {
+      "description": "Not rendered yet (#13).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "description": "Markdown.",
+            "type": "string"
+          }
+        }
+      }
+    },
+    "levels": {
+      "$ref": "level-table.schema.json"
+    },
+    "versions": {
+      "description": "Variants of the class, each with its own level table. Use instead of levels.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "levels"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "description": "Markdown.",
+            "type": "string"
+          },
+          "levels": {
+            "$ref": "level-table.schema.json"
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "description": "Markdown.",
+        "type": "string"
+      }
+    },
+    "post_6th": {
+      "description": "Abilities that can be bought after 6th level.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "cost": {
+            "description": "Points. A string for costs with notation, e.g. \"50*\".",
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "table": {
+            "description": "The table number the ability counts as.",
+            "type": "integer"
+          },
+          "max": {
+            "description": "How many times it can be bought.",
+            "type": "integer"
+          },
+          "description": {
+            "description": "Markdown.",
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

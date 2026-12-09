@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ability table",
+  "description": "A numbered table of abilities to buy, rendered by ability-table() in books/lib/components.typ.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "index",
+      "available",
+      "cost",
+      "description"
+    ],
+    "properties": {
+      "index": {
+        "description": "The index term. \"!\" separates levels, e.g. \"Immunity!Wither\".",
+        "type": "string"
+      },
+      "available": {
+        "description": "Who can buy it, e.g. \"ALL\" or \"ALL bar Wizard\".",
+        "type": "string"
+      },
+      "cost": {
+        "description": "Points. A string for costs with notation, e.g. \"40*\", \"+50\" or \"30/10\".",
+        "type": [
+          "integer",
+          "string"
+        ]
+      },
+      "description": {
+        "description": "Markdown.",
+        "type": "string"
+      }
+    }
+  }
+}

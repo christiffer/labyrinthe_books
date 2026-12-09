@@ -74,11 +74,17 @@
 // HTML export drops layout it can't express (with a warning) and its content
 // with it. On the site, alignment and columns are left to the stylesheet, page
 // breaks go, and a grid becomes a CSS grid with columns in the same proportions
-// (a 20% column is 20fr, so the gaps fit).
+// (a 20% column is 20fr, so the gaps fit). A list numbered "a)" keeps its
+// letters, which plain HTML export would turn into 1, 2, 3.
 #let site-rules(body) = {
   show align: it => it.body
   show columns: it => it.body
   show pagebreak: none
+  show enum.where(numbering: "a)"): it => html.elem(
+    "ol",
+    attrs: (type: "a", class: "paren"),
+    it.children.map(item => html.elem("li", item.body)).join(),
+  )
   show grid: it => {
     let track(c) = if type(c) == fraction { repr(c) } else if (
       type(c) == relative and c.length == 0pt

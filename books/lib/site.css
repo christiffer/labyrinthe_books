@@ -174,3 +174,8 @@ main .edition { color: var(--muted); margin-top: -0.5rem; }
   font-family: system-ui, sans-serif;
 }
 .pager .next { margin-left: auto; text-align: right; }
+
+/* Lists numbered "a)" in the books (browsers without ::marker content show "a."). */
+ol.paren > li::marker {
+  content: counter(list-item, lower-alpha) ") ";
+}

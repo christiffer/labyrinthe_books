@@ -7,10 +7,11 @@ Since Ogres do not have a consistent shape (excessive blubber) they cannot wear 
 Ogres are big fat dense slobs, only interested in two things: finding food and eating. They only attack things that are edible or in self-defence.
 
 Ogres are subject to the following restrictions:
-- They must appear to be over 15 stone in weight
-- They may only be Warriors although they are tribal and can have a Shaman, Witch Doctor, and Druid as per the tribal rules.
-- They can only wear skins for armour, for which they gain the skill to make such armour at 3rd level, which last for one adventure before falling apart beyond conventional means of repair.
-- They are less intelligent than Humans, and even Orcs. They find complex ideas difficult to understand.
+#set enum(numbering: "a)")
++ They must appear to be over 15 stone in weight
++ They may only be Warriors although they are tribal and can have a Shaman, Witch Doctor, and Druid as per the tribal rules.
++ They can only wear skins for armour, for which they gain the skill to make such armour at 3rd level, which last for one adventure before falling apart beyond conventional means of repair.
++ They are less intelligent than Humans, and even Orcs. They find complex ideas difficult to understand.
 
 However Ogres do get + 2 life points on the abdomen and a grade of strength at 4th level, and Ogre Warriors gain a second grade of strength at 8th level.
 

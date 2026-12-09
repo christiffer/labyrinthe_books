@@ -14,7 +14,7 @@ When working with Typst files (`.typ`), please adhere to the following best prac
         And then use it in the main file:
         ```typst
         #import "styles.typ": *
-        #set text(color: primary-color)
+        #set text(fill: primary-color)
         ```
 
 2.  **Use Functions for Reusable Components**:

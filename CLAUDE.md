@@ -4,58 +4,64 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This repository contains Typst source files for Labyrinthe live role-playing game rulebooks. Each book is a self-contained Typst document in the `typst/` directory.
+This repository contains Typst source files for the Labyrinthe live role-playing game rulebooks. Each book is a folder under `books/`, and they all share `books/lib/`.
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
 ```sh
-devbox run build              # all books -> build/<book>.pdf
-devbox run build classes      # one book (classes | races)
-devbox run watch classes      # rebuild on change
-devbox run check              # pre-commit on all files + build everything, STRICT=1 (warnings fail)
-devbox run compare [ref]      # page-by-page diff of rendered PDFs vs ref (default origin/main)
+devbox run build                       # all books -> build/<book>.pdf
+devbox run build evolution-classes     # one book (the folder name under books/)
+devbox run watch evolution-classes     # rebuild on change
+devbox run check                       # pre-commit on all files + build everything, STRICT=1 (warnings fail)
+devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-`scripts/build.sh` does the actual work. It treats any top-level `typst/*.typ` file that calls `#document(` as a book. `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes").
+`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`.
 
-CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs (shown in the job summary). `release.yml` publishes a GitHub release with every book attached when a `v*` tag is pushed.
+`scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up.
+
+CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs (shown in the job summary). `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`) when a `v*` tag is pushed.
 
 ## Architecture
 
-### Book Entry Points
-Each book has a root `.typ` file in `typst/`:
-- `typst/classes.typ` - Evolution (Classes) rulebook
-- `typst/races.typ` - Evolution (Races) rulebook
+```
+books/
+  lib/                     shared by every book
+    book.typ               book() template + book-index()
+    components.typ         rendering components for data files
+    index.typ              pins the in-dexter version; re-exports index, make-index
+    assets/labyrinthe.jpeg
+  <book>/
+    main.typ               metadata (#show: book.with(...)) + ordered chapter includes
+    chapters/*.typ         prose chapters; they load data from ../data/
+    data/<kind>/*.json     data rendered by components
+    assets/                cover art etc.
+```
 
-These import the shared `doc.typ` template and include chapter files from their respective subdirectories.
+### Paths
+- Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
+- Inside a book, use relative paths: `json("../data/costs/any.json")`, `image("assets/cover.jpeg")`.
+- Pass the cover to `book()` as content (`image(...)`), not as a path string, so its path resolves relative to the book.
 
-### Shared Components
-- `typst/doc.typ` - Document template (page layout, headers, footers, heading styles)
-- `typst/functions.typ` - Reusable functions for rendering content:
-  - `json_to_table()` - Renders ability tables from JSON
-  - `json_to_class()` - Renders complete class definitions from JSON
-  - `class_table()` - Renders class level progression tables
-  - `table_of_costs()` - Renders cost comparison tables
-- `typst/version.typ` - Version/date handling via `sys.inputs`
-
-### Data-Driven Content
-Class and ability data is stored in JSON files and rendered programmatically:
-- `typst/classes/classes/*.json` - Individual class definitions
-- `typst/classes/tables/*.json` - Ability tables
-- `typst/classes/costs/*.json` - Class cost tables
-
-JSON structure for classes includes `title`, `description`, `levels` (keyed by level number), optional `versions` for class variants, optional `notes`, and optional `post_6th` abilities.
+### Shared lib
+- `book(title:, cover:, version:, date:)`: a show-rule template. It sets up the page, text, cover page, heading styles and table of contents. `version` and `date` default to `sys.inputs`.
+- `book-index()`: the Index chapter. Each book places it where it wants.
+- `components.typ`:
+  - `ability-table(data, n)`: an ability table (`[{index, available, desc, cost}]`). It adds index entries.
+  - `class-entry(data)`: a full class: title, description, levels or `versions`, `notes`, `post_6th`.
+  - `level-table(levels)`: a level-progression table (`{"1": {description, life?}}`).
+  - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes}]}`).
 
 ### Dependencies
-Uses the `in-dexter` package (`@preview/in-dexter:0.7.2`) for index generation.
+`@preview/in-dexter:0.7.2` for the index. Import it only through `books/lib/index.typ`.
 
 ## Typst Conventions
 
-- Keep content and styling separate; styles are defined in `doc.typ`
-- Use JSON data files for repetitive content like class abilities
-- Encapsulate reusable layouts in functions (see `functions.typ`)
-- Use labels and references (`<label>`, `@label`) for cross-references
+- Keep content and styling separate. Styles live in `books/lib/book.typ`.
+- Use data files for repetitive content like class abilities.
+- Encapsulate reusable layouts in `books/lib/components.typ` (kebab-case names).
+- Use labels and references (`<label>`, `@label`) for cross-references.
 
 ## Directory Structure Note
 

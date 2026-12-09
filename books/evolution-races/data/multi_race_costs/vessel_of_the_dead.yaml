@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Vessel of the Dead
+options:
+  - class: All
+    costs: [40, 100, 200, 300, 400, 550]

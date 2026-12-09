@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Goblins
+description: |-
+  Again as per the Imperial equivalents. These however are always evil, and must purchase the Oni Status. Goblin Witch Doctors become Wizards, and Shaman Pure Priests.

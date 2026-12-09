@@ -1,0 +1,1 @@
+Below are listed the various post 8th tables that relate to an individual’s race be it standard or, in a few cases, their multi-race. The tables have been re-arranged according to the following groupings; Tribal, Spiritless, Ishmaic, Baronial, Amlesian and ‘Other’.

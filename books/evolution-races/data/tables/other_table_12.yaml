@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 12
 prerequisite: 7500pts
 entries:

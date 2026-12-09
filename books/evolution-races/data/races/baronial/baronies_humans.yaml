@@ -1,141 +1,137 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Baronies Humans
-life: As Human equivalent for their class.
-alignment: |-
-  Any (alignment restrictions may apply based on class and Circle/Hedge/Ritter Order membership)
-ancestors:
-  duchess_eva:
-    name: Duchess Eva Wyvett Veil, Mistress of the Lance
-    effect: |-
-      The user is filled with potent power, albeit temporarily, this grants them +1 strength above normal maximums, and +1 max damage vs. one chosen target. This lasts for a maximum of 1 minute.
-  duke_rhagrimm:
-    name: Duke Rhagrimm von Voradal, Master of the Bulaslavian Host
-    effect: |-
-      +2 resistance levels against magical effects, and 1 point of MAC for every 2 levels possessed (1st to 8th only, not multi-classes). These benefits last 5 minutes.
-  issalania:
-    name: Issalania Sorrowsmith, Bringer of Troubles
-    effect: |-
-      Trigger turbulent and opposing emotions in one target within 20'. This is considered a magical and spiritual effect. At the user's choice the target is filled either with love or terror of them, either being Beguiled or struck with Fear at unlimited levels of effect. However, this influence lasts only five minutes, after which time the target is filled with hatred for the user, and gains a 25% rage against them if the target chooses to attack them.
-  ulio:
-    name: Ulio the Corrascadant, Baron of Port Kinghaven
-    effect: |-
-      The descendant shimmers and disappears, albeit briefly. For 10 seconds the user becomes entirely invisible to any form of sight. However this invisibility is broken should they strike a blow, cast a spell, or use other innate abilities. The sensations involved in being clouded from men's gaze by Ulio are unpleasant, and the user suffers a -2 dexterity AC penalty for 5 minutes afterwards (cannot reduce dexterity below 0).
-classes:
-  - Warrior
-  - Ranger
-  - Archer
-  - Valdstayn
-  - Anti-Paladin
-  - Cavalier
-  - Wizard (Circle or Hedge)
-  - Warlock (Circle or Hedge)
-  - Vochstelen (Circle or Hedge)
-  - Pure Priest (Circle, Hedge, or Talthar worshipper)
-  - Witch (Circle or Hedge)
-  - Spirit Warrior (Circle or Hedge)
-  - Warrior Priest (Circle, Hedge, or Talthar worshipper)
-  - Pathfinder
-  - Assassin
-  - Rogue
-  - Spy (Circle or Hedge)
-  - Leywalker
-  - Thug
-  - Druid (must always be Hedge)
-  - High Druid (must always be Hedge)
-  - Forest Guardian
-  - Mystic (Circle or Hedge)
-  - Seer (Circle or Hedge)
-  - Psi-Master (Circle or Hedge)
-guilds:
-  political: They may only join Baronial political guilds.
-  professional: |-
-    Baronial Humans may freely join professional guilds unless they are members of the Circle or Hedge.
-  social: |-
-    They may join any social guild but gain guild tiers a table later unless they are only for Baronial characters.
-makeup: |-
-  All characters from the Baronies MUST have a clear and appropriate accent (generally Germanic/Carpathian in nature).
-power_user_systems:
-  circle:
-    benefits:
-      - |-
-        If a Circle member casts a magical spell, the casting damage for that spell is reduced by 1pt if the spell consumes at least one power point and is normally one point of TBLP damage. This does not help in the casting of cantrips or innate spells which cause casting damage as no power points are consumed.
-      - |-
-        If a Circle member uses a Neuronic power, they are assumed to have two more Neural Foci (as per Oraculum Insight) than normal, and take no life points at all when casting neuronics that would otherwise cost only 1 life point.
-      - |-
-        If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if no damage casting was owned twice then this could be reduced to 0).
-    censure: |-
-      Should a member of the Circle perform a mystic event which is in breach of the ethos of the Circle, then the above benefits are reversed until the end of the adventure. For example level based miracles have one less level of effect unless double casting damage is taken. Such acts would include acting against the Circle, drawing power from a God.
-    inquisidore: |-
-      A Circle member should attempt to capture any Baronies Human who is a Hedge Wizard. Only Barony Humans can qualify as this as Labyrinthian Humans, even those who are travelling through the Southern Baronies, are normally granted honorary Circle membership by default. Once captured they should be taken to a Commissionaire of the Circle.
-    symbol: |-
-      Members of the Circle in full regalia, when displaying their post in the order of things publicly, often wear the symbol of the Circle (rather unsurprisingly a Circle) upon their garb. Often the colouration, size and pattern of the circle says a lot about the wearer.
-    description: |-
-      Because of their history the use of power in the southern Baronies is carefully monitored and controlled by a group called The Circle. Fearful of the bad old days when power used frivolously or maliciously smashed its way around the Baronies, the Circle recognises that such regulating of use is very important. The Circle offers an excellent range of tuition and political support within the Baronies.
-    restrictions:
-      - Circle priests may not, initially, have goodly miracles upon their list.
-      - |-
-        Circle members are expected to give absolute loyalty to the Circle - they are not permitted to be members of any other professional organisation, be it a guild, church or similar.
-      - Circle Unholy Champions are not outlawed as they normally would be.
-  hedge:
-    benefits:
-      - Hedge gain power as a normal character.
-      - A Hedge Wizard gains the scout standard skill of Disguise.
-    class_prefix: |-
-      A Baronies Human who is not a member of the circle and uses mystical powers has the word 'Hedge' prefixed to their class name. e.g. Hedge Mystic, Hedge Rogue etc.
-    description: |-
-      Hedge Wizards are those Barony Humans who practise their magicks outside the protection of the Circle, and are actively hunted by Circle members when found. Hedge Wizards are normally followers of Earthpower, as the Circle does not regard such close tampering with the structure of Primus as a good thing, but can include many other professions as well. These renegades are normally self-taught and often quite well meaning in their actions, simply independent of the Circle.
-    restrictions:
-      - Druids (and Leywalkers) must always be Hedge.
-      - |-
-        Hedge Wizards are well advised to keep either their nationality or profession quiet depending on where they are adventuring, as members of the Circle are duty bound to bring them in to their masters.
-      - |-
-        Such captured Hedge Wizards are never seen again, though there are strange and unfounded rumours that some Hedge Wizards are not simply burnt at the stake or hanged.
-  talthar_worshippers:
-    note: Available only to Priest classes.
-    description: Priests may choose to be Talthar worshippers instead of Circle or Hedge.
-ritter_orders:
-  ritter_drachyul:
-    eligible_classes:
-      - Warrior
-      - Anti-Paladin
-      - Cavalier
-      - Psi-Master
-    description: Elite knightly order available to specific classes
-    restrictions: |-
-      Hedge characters may not be part of the Ritter Orders. Must buy appropriate status when character is started. Choice can only be made when the character is started.
-  ritter_ghrayve:
-    eligible_classes:
-      - Warrior
-      - Ranger
-      - Valdstayn
-      - Cavalier
-      - Assassin
-      - Rogue
-      - Thug
-    description: Elite knightly order available to specific classes
-    restrictions: |-
-      Hedge characters may not be part of the Ritter Orders. Must buy appropriate status when character is started. Choice can only be made when the character is started.
-weaknesses:
-  - |-
-    Baronies Humans have close ties with their ancestors; this prevents them ever becoming immune to neuronics.
-  - |-
-    Unless they begin as a class with neuronics they must pay 50% extra for their neuronic abilities.
 description: |-
-  From south of the Brandins, and cut off for many years by Amora's rituals, the people of the Southern Baronies have developed a distinct and rigid culture, heavily influenced by the Dachtan and Voradal Magiocracies. Those from these lands differ slightly to those of the Empire, most notably power users.
+  Human characters have a different set of options to conventional Labyrinthian heroes. This is a cultural thing some of which can be overcome later in their career, but does limit the initial choice in characters they can play, and some of those characters have additional benefits and restrictions.
 
-  Baronies Humans have close ties with their ancestors; this prevents them ever becoming immune to neuronics. Additionally, unless they begin as a class with neuronics they must pay 50% extra for their neuronic abilities. However, these close links allow them to call upon their ancestors. All Baronies humans can use the power 'Invoke Ancestor' once per day from 6th level.
+  On the character card of such a character the race 'Baronies Human' should be written at 1st level. It is not generally possible to retroactively declare a character to be from the Baronies. Baronies Humans have close ties with their ancestors; this prevents them ever becoming immune to neuronics. Additionally unless they begin as a class with neuronics they must pay 50% extra for their neuronic abilities. However these close links allow them to call upon their ancestors. **All Baronies humans can use the power ‘Invoke Ancestor’ once per day from 6th level.** The exact effects of this depend on which ancestor they claim.
 
-  There are four significant figures in baronial history, and most human inhabitants of the Baronies are descended from at least one of them. At 1st level, a Baronial Human may choose one of the four ancestors listed below as the ancestor with whom they have formed a bond, and this cannot be later changed. It is possible to choose to be unrelated to any of the four, but this also cannot later be changed, but they may (via points apps) develop a replacement ancestor.
+  There are four significant figures in baronial history, and most human inhabitants of the Baronies are descended from at least one of them, although often indirectly. Any blood-kin link is sufficient to form the invocation, so anyone with training, sufficient force of will and a Baronies bloodline is capable. At 1st level, a Baronial Human may choose one of the four ancestors listed below as the ancestor with whom they have formed a bond, and this cannot be later changed. It is possible to choose to be unrelated to any of the four, but this also cannot later be changed, but they may (via points apps) develop a replacement ancestor.
 
-  To invoke any ancestor's powers requires 10 seconds prayer or invocation to the ancestor in question, spoken aloud.
-levels:
-  - level: 6
-    description: |-
-      Invoke Ancestor 1/day - Choose one of four ancestors at 1st level (cannot be changed later)
-notes: |-
-  On the character card of such a character the race 'Baronies Human' should be written at 1st level. It is not generally possible to retroactively declare a character to be from the Baronies.
+  To invoke any of the below ancestors' powers require 10 seconds prayer or invocation to the ancestor in question, spoken aloud. Any one of the following historical figures may be selected as an ancestor:
 
-  Power users must choose to be Hedge, Circle or, in the case of Priests, Talthar worshippers when they are started. Circle priests may not, initially, have goodly miracles upon their list. Druids (and Leywalkers) must always be Hedge.
+  ***Duke Rhagrimm von Voradal, Master of the Bulaslavian Host***\
+  Invoking Duke Rhagrimm grants the descendant +2 resistance levels against magical effects, and 1 point of MAC for every 2 levels possessed (1st to 8th only, not multi-classes). These benefits last 5 minutes.
 
-  Circle members often find it simple to gain appointments as advisors to lords of manors both north in the Empire or south in the Baronies, but sometimes feel the need not to identify their nature to a Labyrinthian lord, too many years of bad feelings have left them concerned over what kinds of treatment they may receive, what bias or bigotry might be unleashed upon them.
+  ***Issalania Sorrowsmith, Bringer of Troubles***\
+  Invoking Issalania allows the descendant to trigger turbulent and opposing emotions in one target within 20'. This is considered a magical and spiritual effect. At the user's choice the target is filled either with love or terror of them, either being Beguiled or struck with Fear at unlimited levels of effect. However, this influence lasts only five minutes, after which time the target is filled with hatred for the user, and gains a 25% rage against them if the target chooses to attack them.
 
-  Labyrinthian Humans, even those who are travelling through the Southern Baronies, are normally granted honorary Circle membership by default.
+  ***Ulio the Corrascadant, Baron of Port Kinghaven***\
+  Invoking Ulio makes the descendant shimmer and disappear, albeit briefly. For 10 seconds the user becomes entirely invisible to any form of sight. However this invisibility is broken should they strike a blow, cast a spell, or use other innate abilities. The sensations involved in being clouded from men's gaze by Ulio are unpleasant, and the user suffers a -2 dexterity AC penalty for 5 minutes afterwards (cannot reduce dexterity below 0).
+
+  ***Duchess Eva Wyvett Veil, Mistress of the Lance***\
+  Invoking Duchess Eva fills the user with potent power, albeit temporarily, this grants them + 1 strength above normal maximums, and + 1 max damage vs. one chosen target. This lasts for a maximum of 1 minute.
+
+  ### Baronies Humans and Guilds
+
+  Baronial Humans are restricted on guilds. They may freely join professional guilds unless they are members of the Circle or Hedge. They may join any social guild but gain guild tiers a table later unless they are only for Baronial characters. They may only join Baronial political guilds.
+
+  ### Human Baronial Power Users
+
+  Power users must chose to be Hedge, Circle or, in the case of Priests, Talthar worshippers when they are started. Circle priests may not, initially, have goodly miracles upon their list. Druids (and Leywalkers) must always be Hedge
+
+  ### Class and Status Options
+
+  Below are a list of character classes open to Baronial Humans, and which status options they may take. The below categories apply only to Baronies Humans - not to other Baronies races, including the “Daemonkind” listed elsewhere in this book.
+
+  Characters with a “yes” in the relevant box may choose to be a member of the Ritter Ghrayve or Drachyul (as detailed below) when started and must buy the appropriate status (listed later). The choice can only be made when the character is started. Hedge characters may not be part of the Ritter Orders.
+class_options:
+  - class: Warrior
+    power_user: "No"
+    ritter_drachyul: "Yes"
+    ritter_ghrayve: "Yes"
+  - class: Ranger
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "Yes"
+  - class: Archer
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Valdstayn
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "Yes"
+  - class: Anti-Paladin
+    power_user: "Yes"
+    ritter_drachyul: "Yes"
+    ritter_ghrayve: "No"
+  - class: Cavalier
+    power_user: "No"
+    ritter_drachyul: "Yes"
+    ritter_ghrayve: "Yes"
+  - class: Wizard
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Warlock
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Vochstelen
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Pure Priest
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Witch
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Spirit Warrior
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Warrior Priest
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Pathfinder
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "Yes"
+  - class: Assassin
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "Yes"
+  - class: Rogue
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Spy
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "Yes"
+  - class: Leywalker
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Thug
+    power_user: "No"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Druid
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: High Druid
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Forest Guardian
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Mystic
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Seer
+    power_user: "Yes"
+    ritter_drachyul: "No"
+    ritter_ghrayve: "No"
+  - class: Psi-Master
+    power_user: "Yes"
+    ritter_drachyul: "Yes"
+    ritter_ghrayve: "No"

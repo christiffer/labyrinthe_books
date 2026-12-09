@@ -1,8 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/level-table.schema.json
-- level: 1
-  description: Recognise Earthpower within 1" range, at will
-- level: 3
-  description: |-
-    No longer leave tracks or make sounds when moving in their natural environment (immunity to tracking and acute hearing)
-- level: 6
-  description: +1 DAC

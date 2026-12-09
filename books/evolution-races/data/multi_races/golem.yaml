@@ -1,64 +1,69 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Golem
 description: |-
   There are many ways of using supernatural power and artifice to enhance and even replace the body of a willing creature. The changes to the form tend to strengthen it in similar ways, although the power used can vary. In all cases the character is assumed to have undergone a voluntary process, probably with outside assistance, to transform themselves.
 
   Characters who choose this race become similar to the more common golems encountered while adventuring but retain their own intelligence, and therefore are not quite identical.
 
-  This race is available to any character with magical power, either from their class or from their race. Unlike normal multi-classes and races, magical power acquired from multi-classing is sufficient to meet the prerequisites – so a warrior multi-classed to warlock would be eligible for this class.
+  This race is available to any character with magical power, either from their class or from their race. Unlike normal multi-classes and races, magical power acquired from multi-classing *is* sufficient to meet the prerequisites – so a warrior multi-classed to warlock would be eligible for this class.
 levels:
   - level: 1
     description: |-
-      Must select one of the below 'construct types'. Immunity to all Flesh and Blood Effects, including potions, poisons, and pain. Must wear makeup of the appropriate style/colour.
-  - level: 2
-    description: |-
-      Life-points by level are calculated as on the below chart, dependent on original class's life scale.
+      Must select one of the below ‘construct types’. Immunity to all Flesh and Blood Effects, including potions, poisons, and pain. Must wear makeup of the appropriate style/colour.
+
+      Life-points by level are calculated as on the below chart, dependent on original class’s life scale.
 
       May not have more than DAC 6, ever. May not use Sniff or Locational Sniff skills.
-  - level: 3
+  - level: 2
     description: |-
       +1 PAC innate due to dense form. May not travel at greater than ¾ speed, should be role-played in a lumbering heavy way. Combat and weapon blows are not affected, but clearly this would prevent use of forearm parry.
+
+      Minor Power as below – though to gain it must possess the listed prerequisite.
+  - level: 3
+    description: Medium Power as below.
   - level: 4
-    description: Minor Power as below – though to gain it must possess the listed prerequisite.
+    description: +2 PAC total.
   - level: 5
     description: |-
-      Medium Power as below.
-
-      +2 PAC total.
-
       Now completely Immune to Aging.
+
+      Major Power as below.
   - level: 6
     description: |-
-      Major Power as below.
-
       +3 PAC total. Now requires 5 grades of strength to move physically if dead, unconscious or helpless. May not use physical Jump abilities.
 notes: |-
-  Life-Scales
+  ### Life-Scales
 
-  ORIGINAL LIFE (@8TH LEVEL) → NEW LIFESCALE BY LEVEL OF GOLEM
-  • 32 tblp or less at 8th → As Battle-Priest (41/14 @ 6th)
-  • 39 tblp or less at 8th → As Thug (48/17 @ 6th)
-  • 47 tblp or less at 8th → As Spirit Warrior (53/18 @ 6th)
-  • 56 tblp or less at 8th → As Warrior (60/20 @ 6th)
-  • Higher than 56 tblp at 8th → As Ogre (68/23 @ 6th)
+  | ORIGINAL LIFE (@8TH LEVEL) | NEW LIFESCALE BY LEVEL OF GOLEM |
+  | --- | --- |
+  | 32 tblp or less at 8th | As Battle-Priest (41/14 @ 6th) |
+  | 39 tblp or less at 8th | As Thug (48/17 @ 6th) |
+  | 47 tblp or less at 8th | As Spirit Warrior (53/18 @ 6th) |
+  | 56 tblp or less at 8th | As Warrior (60/20 @ 6th) |
+  | Higher than 56 tblp at 8th | As Ogre (68/23 @ 6th) |
 
-  Construct type options
+  ### Construct type options
 
-  Iron – prerequisite 'MAC 1':
-  • Minor: May bond a metal weapon to them so that it becomes 'part of them' for the purposes of spells and effects. This means that the weapon cannot be removed from their grip by any means whatsoever, and is immune to effects which would destroy it, even Grand Shattering Blow or similar. To use this ability requires the weapon to be held and concentrated on for 30 seconds. To remove the weapon from the character's grip similarly requires 30 seconds of concentration.
-  • Medium: +1 stacking Strength, max +3.
-  • Major: 66% Berserk Rage x1/3 levels only usable when in the presence of magic cast by someone other than themselves. In this state the caster of the magic is the first choice of target, and any others who act in a hostile or threatening fashion must be attacked.
+  **Iron – prerequisite ‘MAC 1’:**
 
-  Stone – prerequisite 'Stability' – may not be a blue mana user:
-  • Minor: Statue x1/day. May instantly enter a 'statue' form in which is invulnerable to all effects and damage, but may not take any action whatsoever in this form bar observe surroundings. May be ended prematurely, otherwise lasts 15 minutes.
-  • Medium: Now takes 1/4 less effect from sharp weapons of all sorts (not purely supernatural weapons).
-  • Major: May inflict Knockback by weapon blow at will, costing 6 tblp for each such blow struck if +2 or greater strength is possessed, 9 tblp per blow struck otherwise however.
+  - **Minor:** May bond a metal weapon to them so that it becomes ‘part of them’ for the purposes of spells and effects. This means that the weapon cannot be removed from their grip by any means whatsoever, and is immune to effects which would destroy it, even Grand Shattering Blow or similar. To use this ability requires the weapon to be held and concentrated on for 30 seconds. To remove the weapon from the character’s grip similarly requires 30 seconds of concentration.
+  - **Medium:** +1 stacking Strength, max +3.
+  - **Major:** 66% Berserk Rage x1/3 levels only usable when in the presence of magic cast by someone other than themselves. In this state the caster of the magic is the first choice of target, and any others who act in a hostile or threatening fashion must be attacked.
 
-  Ice – prerequisite 'Immunity to Cold' – may not be a red mana user:
-  • Minor: Refract Light x1/2 levels – one light-based attack (such as a Laser Bolt, or a single blow from a Sabre of Light and Truth) has no effect.
-  • Medium: Complete Immunity to Cold, as Winter Elf.
-  • Major: May inflict damage as per Snowball, 12/12 magical cold damage, by touch at will for 6 TBLP per touch. This damage is not cumulative with unarmed combat damage however.
+  **Stone – prerequisite ‘Stability’ – may not be a blue mana user:**
 
-  Bronze – prerequisite 'Stockiness':
-  • Minor: +0/3 locational life per 2 levels (i.e. +0/9 total at 6th)
-  • Medium: Now takes 1/4 less effect from all solely physical damage.
-  • Major: Immunity to Bruising and may round fractions down rather than up when calculating damage suffered.
+  - **Minor:** Statue x1/day. May instantly enter a ‘statue’ form in which is invulnerable to all effects and damage, but may not take any action whatsoever in this form bar observe surroundings. May be ended prematurely, otherwise lasts 15 minutes.
+  - **Medium:** Now takes 1/4 less effect from sharp weapons of all sorts (not purely supernatural weapons).
+  - **Major:** May inflict Knockback by weapon blow at will, costing 6 tblp for each such blow struck if +2 or greater strength is possessed, 9 tblp per blow struck otherwise however.
+
+  **Ice – prerequisite ‘Immunity to Cold’ – may not be a red mana user:**
+
+  - **Minor:** Refract Light x1/2 levels – one light-based attack (such as a Laser Bolt, or a single blow from a Sabre of Light and Truth) has no effect.
+  - **Medium:** Complete Immunity to Cold, as Winter Elf.
+  - **Major:** May inflict damage as per **Snowball**, 12/12 magical cold damage, by touch at will for 6 TBLP per touch. This damage is not cumulative with unarmed combat damage however.
+
+  **Bronze – prerequisite ‘Stockiness’:**
+
+  - **Minor:** +0/3 locational life per 2 levels (i.e. +0/9 total at 6th)
+  - **Medium:** Now takes 1/4 less effect from all solely physical damage.
+  - **Major:** Immunity to Bruising and may round fractions down rather than up when calculating damage suffered.

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Vessel of the Dragons
+options:
+  - class: Elf/Spiritless 1st Class Wizard/High Wizard
+    costs: [75, 250, 350, 500, 650, 800]
+  - class: Other Spiritless
+    costs: [75, 250, 400, 600, 800, 1000]
+  - class: ½ elf 1st Class Wizard/High Wizard
+    costs: [75, 250, 400, 600, 800, 1000]
+  - class: ½ elf in the Wizard Bracket
+    costs: [75, 250, 450, 650, 900, 1100]
+  - class: 1st Class Wizard/High Wizard
+    costs: [75, 250, 450, 650, 900, 1100]
+  - class: Within the Wizard Bracket
+    costs: [75, 250, 500, 700, 1000, 1250]

@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Baronial Table 10
 prerequisite: 3000pts
 entries:

@@ -1,5 +1,3 @@
-#import "/books/lib/components.typ": level-table
-
 === Alfar
 
 While similar to the Elves of Primus in appearance, Alfar are, in truth, the true children of Primus, created by the world spirit at the beginning of the Second Age to protect and guard the land. However, since that, much of what the Alfar once knew has been forgotten, little more than memories in the blood and soul of these much diminished guardians and keepers of the wild, untamed Primus. In a sense the Alfari failed in the task that they were set and so never grew to become the power that they might have been and were discarded by the Spirit of Primus as an experiment that never quite succeeded.
@@ -42,18 +40,17 @@ Alfar wizards may second colour to any colour allowed by their alignment. Alfar 
 
 Alfar have only half a spirit, in the same manner as Half-Elves.
 
-Alfar can be Archers, Druids, High Druids, Forest Guardians, Leywalkers, Pathfinders, Pure Priests, Rangers, Warriors or Wizards
+Alfar can be Archers, Druids, High Druids, Forest Guardians, Leywalkers, Pathfinders, Pure Priests, Rangers, Warriors or Wizards.
 
+Alfar gain the ability to Recognise Earthpower within 1” range, at will, from 1st level, and from 3rd level no longer leave tracks or make sounds when moving in their natural environment (immunity to tracking and acute hearing) - outdoors in the wilderness for Light Alfar, underground in natural tunnels for Dark Alfar, on mountains and hills for Mountain Alfar, and on or near the sea or other large bodies of water [within a mile or so] for Sea Alfar.
 
-outdoors in the wilderness for Light Alfar, underground in natural tunnels for Dark Alfar, on mountains and hills for Mountain Alfar, and on or near the sea or other large bodies of water [within a mile or so] for Sea Alfar.
-==== Alfar Abilities by Level
-#level-table(yaml("../../data/races/alfar.yaml"))
+All Alfar gain +1 DAC at 6th level.
 
 Additionally once per day, when in their own environment [as described above], they may perform a \"Draw on Earthpower\" - spending one minute in inactive concentration drawing upon the natural force around them for assistance - this allows the Alfar to mimic any one Earthpower Evocation which is on the standard list (As detailed in The Druids Way) of their own level or below, using the appropriate gestures but without verbals.
 
 Alfar must pay double cost for their equipment from the Desk, as a result of having it Alfar-made. This only applies to armour and weapons.
 
-==== Alfar Post-8th Level Development:
+==== Post-8th Level Development
 
 They may acquire innate standard Earthpower Evocations in much the same way as a Druid, paying 12pts per earthpower point of the evocation. When purchasing spiritual abilities they suffer the same cost penalties and restrictions as a half elf.
 

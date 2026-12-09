@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Race",
+  "description": "A race or multi-race, rendered by race-entry() in books/lib/components.typ. Prose is a verbatim transcription of the source rulebook.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "description"
+      ]
+    },
+    {
+      "required": [
+        "levels"
+      ]
+    }
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "alignment": {
+      "description": "The alignments the race allows, where the source gives them.",
+      "type": "string"
+    },
+    "life": {
+      "description": "Life points, where the source states them for the race as a whole. An object of column values (e.g. per season) prints as a Life row of the level table.",
+      "type": [
+        "string",
+        "object"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "description": {
+      "description": "Markdown. Use ### for a sub-heading the source has.",
+      "type": "string"
+    },
+    "levels": {
+      "$ref": "level-table.schema.json"
+    },
+    "notes": {
+      "description": "Markdown: the text printed after the level table.",
+      "type": "string"
+    },
+    "post_6th": {
+      "description": "Markdown: a multi-race's post-6th text.",
+      "type": "string"
+    },
+    "class_options": {
+      "description": "A table of which classes may take which options, printed after the notes. Every row has the same keys: `class` and one column per option, keyed by its snake_case header.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "class"
+        ],
+        "additionalProperties": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -14,4 +14,25 @@
 #include "chapters/standard_races.typ"
 
 #pagebreak()
+#include "chapters/children_of_magic.typ"
+
+#pagebreak()
+#include "chapters/ishmaic.typ"
+
+#pagebreak()
+#include "chapters/baronial.typ"
+
+#pagebreak()
+#include "chapters/amles.typ"
+
+#pagebreak()
+#include "chapters/social_status.typ"
+
+#pagebreak()
+#include "chapters/post_8th.typ"
+
+#pagebreak()
+#include "chapters/multi_races.typ"
+
+#pagebreak()
 #include "chapters/acknowledgement.typ"

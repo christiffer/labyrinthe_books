@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Honoured One
+description: |-
+  This Status is available to those of high social standing within the Empire of Amles. A player may only have one character with this Status at any time. It may either be purchased from first level, acquired through a CC contract, or if an individual becomes the Head of a Clan they may purchase it. Individuals that start with this Status are considered to be of equivalent rank to a Samurai. It is intentional that the benefits are tailored to martial characters as those without martial skills often find it more difficult to gain social standing in a system dominated by the Warrior.
+
+  It should be noted that unless the character has the Samurai Tradition then this Status is required to hold social rank. If a Clan Head does not have this status (or the Samurai Tradition) they will be viewed as weak and socially inferior.
+ranks:
+  - rank: 1
+    effects: |-
+      The character gains well equipped with a suit of armour as per the phys rep worn. If a character ever gains 3 Notoriety (CC effect) within Amles in the same year they are immediately considered dishonoured. They may either chose to commit Seppuku or they must immediately begin buying the Status "Dishonoured One" with points spent on this status.\
+      Should an Honoured one ever be in a situation when they would be required to commit Seppuku they may choose not to, lose the benefits of this Status and immediately have to purchase the Dishonoured One Status.
+  - rank: 2
+    effects: |-
+      Gifts of the Estates - Is well equipped with one 6pt healing potion per rank of Status obtained
+  - rank: 3
+    effects: |-
+      Is now well equipped with a single Apprentice Crafted weapon, as per the makes system.
+  - rank: 4
+    effects: |-
+      Amlesian peasants instantly recognise the Honoured One’s standing and will treat him with the respect his Status warrants.
+  - rank: 5
+    effects: |-
+      Rite of Law - Can now Judge those of the Peasant Caste for crimes within the lands of Amles.
+  - rank: 6
+    effects: |-
+      The armour gained at rank one is now considered Apprentice Crafted.
+  - rank: 7
+    effects: |-
+      My Honour is my Word - When within Amles the Honoured One's word will be taken as truthful unless there is evidence to the contrary. If they are ever found to have lied when using this ability then they automatically gain Notoriety (CC effect) within Amles (which should be noted on the debrief sheet).
+  - rank: 8
+    effects: |-
+      May now use the Rite of Law to judge members of up to the Artisan Caste
+  - rank: 9
+    effects: |-
+      Armour and weapons from this Status are now considered Journeyman Crafted.
+  - rank: 10
+    effects: |-
+      Armour and weapons from this Status are now considered Master Status.
+  - rank: 11
+    effects: |-
+      The Honoured one may now judge anyone below the Samurai Caste.
+  - rank: 12
+    effects: |-
+      Should the Honoured One commit Seppuku then they gain an additional 10% of their points when they rebirth. They must however buy as many ranks in this status as possible to gain this benefit (up to and including this rank, even if they could not normally do so due to table).

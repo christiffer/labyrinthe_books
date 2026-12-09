@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/cost-table.schema.json
+title: Shadow Daimon
+options:
+  - class: Any Evil
+    costs: [75, 150, 210, 350, 435, 710]
+  - class: Black Mana User
+    costs: [75, 115, 165, 300, 380, 650]

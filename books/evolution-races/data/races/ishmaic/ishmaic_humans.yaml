@@ -1,117 +1,54 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Ishmaic Humans
-clans:
-  benhai:
-    name: Benhai
-    available_classes:
-      - Ranger
-      - Pathfinder
-      - Rogue
-      - Wizard
-      - Archer
-      - Wayfinder
-    benefits:
-      read_languages: |-
-        At 3rd level a Benhai character gains Read Languages as per the pathfinder skill.
-      scout_skills: |-
-        If the character is a scout class they gain the standard scout skill Trap Wary at 1st level and may choose Tomb Robber as a tendency for 0 points rather than normal cost, if the character enters the scout bracket as a second class, they may acquire Tomb Robber tendency on table 9 for 80 points.
-      trap_disarm: All members of the Clan may disarm traps as a Pathfinder.
-  buladajn:
-    name: Buladajn
-    available_classes:
-      - Pathfinder
-      - Assassin
-      - Spy
-      - Rogue
-      - Thug
-    benefits:
-      disguise: |-
-        All Buladajn gain Disguise at 1st level. If the character is a Spy then their first level disguise becomes Change Appearance (See 'At the Sharp End') at 8th level.
-      emotion_sensitive: |-
-        All Buladajn gain the ability Emotion Sensitive (All table 1 post eighth) usable 1/2 levels.
-      heart_stop: |-
-        A member of this Clan gains Conditioned Heart Stop at level 5 with regards to information regarding the Clan.
-      stealth: |-
-        Pathfinder post 8th abilities that enable the character to pass more easily unseen are available 4 tables lower.
-  galahbhad:
-    name: Galahbhad
-    available_classes:
-      - Warrior
-      - Wizard
-      - Pathfinder
-      - Thug
-      - Hannot/Kallah Beggar
-      - Archer
-      - Pure Priest
-      - Warrior Priest
-      - Spirit Warrior
-    benefits:
-      laminar_armour: |-
-        Any member of the Galahbhad Clan that is normally allowed to wear armour greater than leather owns a full suit of Laminar Armour. This armour may be 'phys-repped' by master crafted leather and has an additional +1 PAC to that of normal master crafted armour.
-      political_guild: |-
-        Additionally, Galahbhad characters are able to reach the Empire and have regular contact with that nation. To this end they are able to join a single political guild so long as that guild is in no way hostile to the Ishmaic Confederacy or demands loyalty to the Empire (e.g. They could not be a member of DORAC!). Clearly Beggars cannot benefit from this ability.
-  harazaen:
-    name: Harazaen
-    available_classes:
-      - Witch
-      - Pure Priest
-      - Spirit Warrior
-      - Wayfinder
-      - Leywalker
-      - Druid
-      - High Druid
-      - Ranger
-      - Pathfinder
-    benefits:
-      discern_insanity: All gain Spiritual Discern Insanity at will from 6th level, with a 1" range.
-      spiritual_adaptation: |-
-        Harazaen are well adapted to the Land of the Seven Winds and the transfer of supernatural power through them is easily achieved. To represent this Spirit Using classes do not have to pay the increased cost for spiritual immunities that others of their nation do.
-    notes: 'Note: Pure Priest appears twice in the source text'
-  rain:
-    name: Rain
-    available_classes:
-      - High Wizard
-      - Wizard
-      - Warlock
-      - Rogue
-      - Power Master
-    benefits:
-      seven_winds_adept: |-
-        The Rain are adepts of the Seven Winds - to this end they will always count as being two levels higher than they actually are for the calculation of damage taken from using magic.
-  salahmen:
-    name: Salahmen
-    available_classes:
-      - Warrior
-      - Pathfinder
-      - Thug
-      - Wizard
-      - Warlock
-      - Archer
-    benefits:
-      darkness_immunity: |-
-        Salahmen are adept at fighting the strongly magical Athfanal. As such they are immune to Supernatural Darkness/Blindness and spells which replicate such effects.
-      rune_resistance: |-
-        Post 8th immunities that act against effects that are normally stackable magical runes (such as Sleep/Catalepsy) are half normal price.
-general_restrictions:
-  armour: |-
-    Metal is scarce in the Land of the Seven Winds and this has led to a cultural pride in the Ishmaic ability to use what they have in the best way they can. No Ishmaic character may normally wear metal armour, even studded leathers, and will have a low opinion of those characters from elsewhere who feel the need to do so.
-  guilds: |-
-    Ishmaic characters are restricted on the guilds they may join, but this is very much dependant on their initial race.
-  spirit_world: |-
-    The people of Ishma are not commonly exposed to the Spirit World during their upbringing. As a result they must pay +50% cost for any of the following abilities (This includes if purchasing them as a Spiritless character): Resistances to TOD and Suspend Life, Causing Miracles, Spirit Bolt, 1/2 effect Halt and Stasis, Immunity to Informational Miracles, Protection from Spirits, Strongholds, Bar Spirit, Level Drain, Voice of Power, Rune of Power, Resistance to Degeneration, Incarna Mortis, Destruction Miracle, Immunity to Bless / Curse, Diminish Spirit, Freeze, Paralysis, Petrification, Beguile Befriend and Spiritual Mastery, Foul Touch and Disease, Resistance to Soul Lance, 1/2 Damage Wards of Power, Resistance to Avenging Spirit. Also, Ishmaic characters cannot multiclass to standard Spiritual classes unless, again, it is noted otherwise under their Clan or Class. Although there are very few neuronic classes available as a starting option to an Ishmaic, they may acquire such as normal to their class, or multi-class as normal to classes as would allow them access to such power.
-racial_benefits:
-  clan_support: |-
-    All Ishmaic characters are well supported by their Clan. To this end they are supplied with normal weapons and armour as appropriate to their class.
-  glaive: |-
-    Ishmaic Human characters (bar Rainfinders) may carry a Glaive (a short sword like weapon) and if they are allowed sharp weapon use by their class restrictions then this may be used as a weapon. Even Wizards may carry such a weapon though this counts as their whole metal allowance.
-  guild_access: |-
-    Ishmaic humans may freely join professional and social guilds but they may not belong to political guilds unless they are specifically for Ishmaics.
-  hardy_nature: |-
-    From 1st level each character has both the Survival skill (as per a Ranger) and calculates their life as if they were one level higher, even when they have attained the 8th level of progression.
-  rainfinder_relations: Ishmaic humans will normally be at least cordial to any Rainfinder.
 description: |-
-  Ishma, the Land of the Seven Winds to the west of the Empire is a brutal land of sand and harsh desert. The people of the desert have been forced to adapt to survive in such a dangerous place, conquering nature rather than living in harmony with it. The Ishmaic peoples are used to the dangers that they face both in the blazing sun and beneath the dunes, and it has prepared them for the life of an adventurer more than most.
-notes:
-  clan_selection: |-
-    Every Human Ishmaic character has grown up within one of the Clans that form the Confederacy. This Clan must be chosen at 1st level and is written on the card alongside race (i.e. Ishmaic Human (Benhai)).
-  multiclassing: |-
-    Each Clan grants certain benefits to a character and restricts the range of starting classes available to such a character. It is allowable to multiclass outside of those typically found in the Clan as normal - costs based upon the original class. Note however the restriction earlier about spirit-using classes in this instance.
+  All Human Ishmaic characters are hardy by nature and gain the following benefits:
+
+  From 1st level each character has both the Survival skill (as per a Ranger) and calculates their life as if they were one level higher, even when they have attained the 8th level of progression.
+
+  Ishmaic Human characters (bar Rainfinders) may carry a Glaive (a short sword like weapon) and if they are allowed sharp weapon use by their class restrictions then this may be used as a weapon. Even Wizards may carry such a weapon though this counts as their whole metal allowance.
+
+  All Ishmaic characters are well supported by their Clan. To this end they are supplied with normal weapons and armour as appropriate to their class. Ishmaic humans will normally be at least cordial to any Rainfinder.
+
+  Ishmaic humans may freely join professional and social guilds but they may not belong to political guilds unless they are specifically for Ishmaics.
+
+  ### Clans
+
+  Every Human Ishmaic character has grown up within one of the Clans that form the Confederacy. This Clan must be chosen at 1st level and is written on the card alongside race (i.e. Ishmaic Human (Benhai)). Each Clan grants certain benefits to a character and restricts the range of starting classes available to such a character. It is allowable to multi-class outside of those typically found in the Clan as normal - costs based upon the original class. Note however the restriction earlier about spirit-using classes in this instance.
+
+  #### Galahbhad
+
+  Permissible starting classes: Warrior, Wizard, Pathfinder, Thug, Hannot/Kallah Beggar, Archer, Pure Priest, Warrior Priest, Spirit Warrior.\
+  Benefits: Any member of the Galahbhad Clan that is normally allowed to wear armour greater than leather owns a full suit of Laminar Armour. This armour may be 'phys-repped' by master crafted leather and has an additional +1 PAC to that of normal master crafted armour.\
+  Additionally, Galahbhad characters are able to reach the Empire and have regular contact with that nation. To this end they are able to join a single political guild so long as that guild is in no way hostile to the Ishmaic Confederacy or demands loyalty to the Empire (e.g. They could not be a member of DORAC!). Clearly Beggars cannot benefit from this ability.
+
+  #### Buladajn
+
+  Permissible starting classes: Pathfinder, Assassin, Spy, Rogue, Thug.\
+  Benefits: All Buladajn gain Disguise at 1st level. If the character is a Spy then their first level disguise becomes Change Appearance (See 'At the Sharp End') at 8th level. Pathfinder post 8th abilities that enable the character to pass more easily unseen are available 4 tables lower.\
+  A member of this Clan gains Conditioned Heart Stop at level 5 with regards to information regarding the Clan. All Buladajn gain the ability Emotion Sensitive (All table 1 post eighth) usable 1/2 levels.
+
+  #### Benhai
+
+  Permissible starting classes: Ranger, Pathfinder, Rogue, Wizard, Archer, Wayfinder.\
+  Benefits: All members of the Clan may disarm traps as a Pathfinder, at 3rd level a Benhai character gains Read Languages as per the pathfinder skill. If the character is a scout class they gain the standard scout skill Trap Wary at 1st level and may choose Tomb Robber as a tendency for 0 points rather than normal cost, if the character enters the scout bracket as a second class, they may acquire Tomb Robber tendency on table 9 for 80 points.
+
+  #### Salahmen
+
+  Permissible starting classes: Warrior, Pathfinder, Thug, Wizard, Warlock, Archer.\
+  Benefits: Salahmen are adept at fighting the strongly magical Athfanal. As such they are immune to Supernatural Darkness/Blindness and spells which replicate such effects.\
+  Post 8th immunities that act against effects that are normally stackable magical runes (such as Sleep/Catalepsy) are half normal price.
+
+  #### Harazaen
+
+  Permissible starting classes: Witch, Pure Priest, Spirit Warrior, Pure Priest, Wayfinder, Leywalker, Druid, High Druid, Ranger, Pathfinder.\
+  Benefits: Harazaen are well adapted to the Land of the Seven Winds and the transfer of supernatural power through them is easily achieved. To represent this Spirit Using classes do not have to pay the increased cost for spiritual immunities that others of their nation do. All gain Spiritual Discern Insanity at will from 6th level, with a 1" range.
+
+  #### Rain
+
+  Permissible starting classes: High Wizard, Wizard, Warlock, Rogue, Power Master.\
+  Benefits: The Rain are adepts of the Seven Winds - to this end they will always count as being two levels higher than they actually are for the calculation of damage taken from using magic.
+
+  #### Rainfinders
+
+  Additionally certain classes may choose to be a Rainfinder, a wandering judge within the confederacy. Rainfinders may only be Wizards, High Wizards, Druids or High Druids and may only use offensive magic versus supernatural creatures or in purest self-defence. Not strictly speaking a new class, a Rainfinder must be started as such at 1st level and although they were brought up in a Clan (and thus gain their benefits) they do not 'officially' belong to one anymore. Such a Clan must be one which allows them to be the class selected.\
+  Rainfinders gain 'Detect Lie' x 1/4 levels based upon the power base they use as their first class. Rainfinders never use a physical weapon. They may Path if appropriate to their class. Rainfinders may only belong to professional guilds, and those tied to the confederacy.

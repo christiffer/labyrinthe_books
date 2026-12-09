@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Trolls
+description: |-
+  These function in a similar manner to the Imperial equivalents, but must be either Good or Evil, and purchase the Oni or Fortune status as relevant. Witch Doctors become Wizards, and Shaman Pure Priests.

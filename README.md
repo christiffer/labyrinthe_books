@@ -41,7 +41,7 @@ git tag v1.2.0
 git push origin v1.2.0
 ```
 
-A tag containing `-` (e.g. `v1.2.0-rc1`) is published as a pre-release. Every pull request also builds the books: the PDFs are a downloadable artifact of the "Check" run, and the job summary lists any pages that render differently from the base branch.
+A tag containing `-` (e.g. `v1.2.0-rc1`) is published as a pre-release. Every pull request also builds the books: the PDFs are a downloadable artifact of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch.
 
 ## Contributing
 

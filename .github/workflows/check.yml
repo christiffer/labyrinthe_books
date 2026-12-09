@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write # the PDF comparison comment
 
 concurrency:
   group: check-${{ github.ref }}
@@ -30,6 +31,34 @@ jobs:
       - name: Compare PDFs with the base branch
         if: github.event_name == 'pull_request'
         run: devbox run compare "origin/${{ github.base_ref }}"
+
+      - name: Post the comparison on the PR
+        # Keeps one comment per PR, updated on every push. Skipped for PRs from
+        # forks, whose token can't write comments.
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          marker='<!-- pdf-compare -->'
+          body="$RUNNER_TEMP/pdf-compare-comment.md"
+          {
+            echo "$marker"
+            cat build/compare/summary.md
+            echo
+            echo "<sub>Commit ${HEAD_SHA::7}. PDFs and changed-page images are in the [Check run]($RUN_URL) artifacts (\`rulebooks\`, \`pdf-compare\`).</sub>"
+          } >"$body"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+            --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | tail -n1)
+          if [[ -n "$id" ]]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$body" >/dev/null
+          else
+            gh pr comment "$PR" --body-file "$body"
+          fi
 
       - name: Upload PDFs
         if: always()

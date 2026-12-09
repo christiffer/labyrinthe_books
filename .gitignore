@@ -1,3 +1,4 @@
 *.pdf
 .devbox/
 build/
+.claude/settings.local.json

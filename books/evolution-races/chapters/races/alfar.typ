@@ -1,4 +1,4 @@
-=== Alfar
+== Alfar
 
 While similar to the Elves of Primus in appearance, Alfar are, in truth, the true children of Primus, created by the world spirit at the beginning of the Second Age to protect and guard the land. However, since that, much of what the Alfar once knew has been forgotten, little more than memories in the blood and soul of these much diminished guardians and keepers of the wild, untamed Primus. In a sense the Alfari failed in the task that they were set and so never grew to become the power that they might have been and were discarded by the Spirit of Primus as an experiment that never quite succeeded.
 
@@ -50,7 +50,7 @@ Additionally once per day, when in their own environment [as described above], t
 
 Alfar must pay double cost for their equipment from the Desk, as a result of having it Alfar-made. This only applies to armour and weapons.
 
-==== Post-8th Level Development
+=== Post-8th Level Development
 
 They may acquire innate standard Earthpower Evocations in much the same way as a Druid, paying 12pts per earthpower point of the evocation. When purchasing spiritual abilities they suffer the same cost penalties and restrictions as a half elf.
 

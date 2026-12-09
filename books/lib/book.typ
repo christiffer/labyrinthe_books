@@ -60,24 +60,39 @@
     #text(12pt)[© The Labyrinthe Club Ltd.]
   ]))
 
-  // Heading styles.
-  show heading: it => [
-    #set align(center)
-    #set text(13pt, weight: "bold")
-    #block(smallcaps(it.body))
+  // Heading styles: each level distinct, getting smaller and less formal.
+  //   1 chapter: large bold small caps, centred
+  //   2 entry (a race, a class, a status): bold small caps, centred
+  //   3 section within an entry: bold italic, centred
+  //   4 sub-section: bold italic, left
+  //   5+ minor heading: italic, left
+  let heading-style(
+    size,
+    weight: "bold",
+    style: "normal",
+    caps: false,
+    centred: true,
+  ) = it => block(
+    width: 100%,
+    above: 1.4em,
+    below: 0.8em,
+    sticky: true,
+  )[
+    #set align(if centred { center } else { left })
+    #set text(size, weight: weight, style: style)
+    #if caps { smallcaps(it.body) } else { it.body }
   ]
-
-  show heading.where(level: 1): it => block(width: 100%)[
-    #set align(center)
-    #set text(17pt, weight: "bold")
-    #block(smallcaps(it.body))
-  ]
-
-  show heading.where(level: 6): it => block(width: 100%)[
-    #set align(left)
-    #set text(12pt, weight: "medium", style: "italic")
-    #block(smallcaps(it.body))
-  ]
+  show heading.where(level: 1): heading-style(17pt, caps: true)
+  show heading.where(level: 2): heading-style(14pt, caps: true)
+  show heading.where(level: 3): heading-style(12.5pt, style: "italic")
+  show heading.where(level: 4): heading-style(
+    11.5pt,
+    style: "italic",
+    centred: false,
+  )
+  show heading: it => if it.level >= 5 {
+    heading-style(11pt, weight: "regular", style: "italic", centred: false)(it)
+  } else { it }
 
   pagebreak()
 

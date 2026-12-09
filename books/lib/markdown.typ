@@ -6,9 +6,13 @@
 // Data files are plain text plus Markdown: no raw Typst, no smart quotes (the
 // text keeps the quotes it was written with), no headings that retitle the PDF.
 // `none` renders as nothing.
-#let prose(text) = if text == none { none } else {
+// `h1-level` is the heading level a Markdown `#` becomes (cmarker's option): an
+// entry rendered at heading level n passes n - 1, so its `###` sub-headings
+// sit one level below it.
+#let prose(text, h1-level: 1) = if text == none { none } else {
   cmarker.render(
     text,
+    h1-level: h1-level,
     smart-punctuation: false,
     raw-typst: false,
     set-document-title: false,

@@ -1,7 +1,7 @@
 #import "/books/lib/components.typ": level-table
 #import "/books/lib/markdown.typ": prose
 
-=== Silver Folk
+== Silver Folk
 
 A dying race from across the worlds, these beings once travelled the planes seeking glory and conquering all before them. However, times have changed.
 
@@ -15,7 +15,10 @@ All Silver Folk are extremely evil, and are immune to all forms of alignment cha
 
 Silver Folk are an outlawed race with all that that entails.
 
-==== Post 8th Level Development:
+=== Silver Folk Racial Neuronics
+#level-table(yaml("../../data/races/silver_folk.yaml"))
+
+=== Post 8th Level Development
 
 The threshold for Silver Folk buying neuronic abilities from Table 6 is only 200 points. Neuronic Penetrations may not be bought from this table, instead extra uses of these and Neuro-Synaptic Jumps may be acquired on Table 1 at the costs detailed in the table below, to a maximum number of extra uses as listed on the table.
 
@@ -24,8 +27,5 @@ Silver Folk may multi-class as normal to Wizard, Warrior or Spirit Warrior, and 
 Due to the loss of their ties to their home plane the cost of any post-8th ability (except those which are available to \"all\", neuronic abilities and those which are available only to Silver Folk) is increased by 25%. This does not affect the cost of multi-classing/racing, and abilities that are on table 1 are also not affected.
 
 Silver Folk of any class may skip some abilities on the active and passive neuronics trees and buy others at reduced cost due to already having limited innates of the ability. The following tables replace the standard active and passive neuronics trees for Silver Folk.
-
-==== Silver Folk Abilities by Level
-#level-table(yaml("../../data/races/silver_folk.yaml"))
 
 #prose(read("../../text/silver_folk_neuronics.md"))

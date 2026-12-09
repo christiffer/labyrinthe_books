@@ -17,6 +17,3 @@ In previous rule books the standard, starting, races have been spread over sever
 #include "races/alfar.typ"
 #pagebreak()
 #include "races/ratfolk.typ"
-#pagebreak()
-#include "races/tribals.typ"
-#pagebreak()

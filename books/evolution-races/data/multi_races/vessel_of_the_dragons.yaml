@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/race.schema.json
 title: Vessel of the Dragons
 description: |-
-  As Wizards begin to master the elements of the world some seek to devoid themselves of their physical forms and instead become a thing of pure magic.
+  As Wizards begin to master the elements of the world some seek to divest themselves of their physical forms and instead become a thing of pure magic.
 levels:
   - level: 1
     description: |-

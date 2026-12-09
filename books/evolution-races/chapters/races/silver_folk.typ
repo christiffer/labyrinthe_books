@@ -24,7 +24,7 @@ The threshold for Silver Folk buying neuronic abilities from Table 6 is only 200
 
 Silver Folk may multi-class as normal to Wizard, Warrior or Spirit Warrior, and additionally may become Unholy Champions for the standard cost, gaining life points as Silver Folk Spirit Warrior.
 
-Due to the loss of their ties to their home plane the cost of any post-8th ability (except those which are available to \"all\", neuronic abilities and those which are available only to Silver Folk) is increased by 25%. This does not affect the cost of multi-classing/racing, and abilities that are on table 1 are also not affected.
+Due to the loss of their ties to their home plane the cost of any post-8th ability (except those which are available to "all", neuronic abilities and those which are available only to Silver Folk) is increased by 25%. This does not affect the cost of multi-classing/racing, and abilities that are on table 1 are also not affected.
 
 Silver Folk of any class may skip some abilities on the active and passive neuronics trees and buy others at reduced cost due to already having limited innates of the ability. The following tables replace the standard active and passive neuronics trees for Silver Folk.
 

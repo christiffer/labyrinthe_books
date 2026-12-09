@@ -6,7 +6,7 @@ Must be bought up in order:
 | --- | :-: | :-: | :-: |
 | Auric Colour | 50 | 2 | At will |
 | Neuronic Penetration | 50+10/use | 2 | 10 |
-| Neuro Balance | 100 | 2 | At will |
+| Neurobalance | 100 | 2 | At will |
 | Artefact Study | 80 | 2 | At will |
 | Neuro-Mastery | 150 | 2 | At will |
 

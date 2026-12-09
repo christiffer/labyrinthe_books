@@ -17,11 +17,11 @@ entries:
   - available: Wizard Subclass or Priest Subclass
     cost: 30
     description: |-
-      Caste Mystical – The ability to manipulate Magic or Spirits sets you above the masses. While not as respected as powerful warriors, you accorded respect by many.
+      Caste Mystical – The ability to manipulate Magic or Spirits sets you above the masses. While not as respected as powerful warriors, you are accorded respect by many.
   - available: Warrior Subclass
     cost: 40
     description: |-
-      Caste Protector – Charged with serving in the Armies of the Clans and the Empire. You are bound by the Code of Jade and have a duty to protect the people of the Empire.
+      Caste Protector – Charged with serving in the Armies of the Clans and the Empire. You are bound by the Jade Code and have a duty to protect the people of the Empire.
   - available: ALL
     cost: 0
     description: |-

@@ -14,22 +14,22 @@ description: |-
   The seasons run as follows: Spring 1st March to 31st May, Summer 1st June – 31st August, Autumn 1st September to 30th November, and Winter is 1st December to the last day of February.
 levels:
   - level: 2
-    winter: Body of Ice x l /level
-    autumn: Body of Autumn x 1 /level
-    spring: Body of Spring x I /level
-    summer: Body of Summer x l /level
+    winter: Body of Ice x1/level
+    autumn: Body of Autumn x1/level
+    spring: Body of Spring x1/level
+    summer: Body of Summer x1/level
   - level: 3
     winter: Immunity to all forms of cold
-    autumn: Warp(r) xl/2 levels
-    spring: Salmon Leap xl/2 levels
+    autumn: Warp(r) x1/2 levels
+    spring: Salmon Leap x1/2 levels
     summer: Scorching Heat x1/2 levels
   - level: 4
-    summer: Light(s) xl/2levels
+    summer: Light(s) x1/2 levels
   - level: 6
-    winter: Javelin of Ice xl/4 levels
-    autumn: Wither(t) xl/day
+    winter: Javelin of Ice x1/4 levels
+    autumn: Wither(t) x1/day
     spring: Sun’s Healing
-    summer: Summer Warmth x1/4 levels
+    summer: Summer’s Warmth x1/4 levels
 notes: |-
   Seasonal Elf Affirms differ somewhat from normal Elven Affirms; as they are constantly influenced by magic their Affirms are less physical in nature, granting +2 Magical Armour Class, but no Physical Armour Class. As such they do stack with a normal Elven Affirm if such are acquired elsewhere.
 

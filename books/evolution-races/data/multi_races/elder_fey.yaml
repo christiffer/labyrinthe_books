@@ -5,7 +5,7 @@ description: |-
 
   This race is available to any character, following the strictures outlined below.
 
-  Elves/Fairies may choose to purchase this race and not gain any benefits from level two. In this case it is purchased at the same cost as a Half-Elf.
+  Elves/Faeries may choose to purchase this race and not gain any benefits from level two. In this case it is purchased at the same cost as a Half-Elf.
 levels:
   - level: 1
     description: |-
@@ -14,7 +14,7 @@ levels:
       +1 DAC.
   - level: 2
     description: |-
-      Character now has half a spirit as per Half-Elf in all ways, Eves are no longer harmed by Dispels and leave a body on death (but retain their ‘non flesh-and-blood’ nature).
+      Character now has half a spirit as per Half-Elf in all ways, Elves are no longer harmed by Dispels and leave a body on death (but retain their ‘non flesh-and-blood’ nature).
   - level: 3
     description: Gains one Minor Talent as below - to be written on card at time of purchase.
   - level: 4
@@ -94,7 +94,7 @@ notes: |-
   - Any 5th level handbook miracle of own alignment innate x1/3 levels (75, 6).
   - Any 6th level handbook miracle of own alignment innate x1/day (90, 6).
   - Fear creatures of opposite alignment (select Good/Evil if Neutral) of 6th level resistance and below at will.
-  - 25% off purely 'mantic damage only, at all times.
+  - 25% off purely mantic damage only, at all times.
 
   ***Earthpower***
 

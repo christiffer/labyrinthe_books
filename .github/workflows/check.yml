@@ -32,6 +32,10 @@ jobs:
         if: github.event_name == 'pull_request'
         run: devbox run compare "origin/${{ github.base_ref }}"
 
+      - name: Highlight the rules changes against the base branch
+        if: github.event_name == 'pull_request'
+        run: STRICT=1 devbox run changes "origin/${{ github.base_ref }}"
+
       - name: Post the comparison on the PR
         # Keeps one comment per PR, updated on every push. Skipped for PRs from
         # forks, whose token can't write comments.
@@ -50,7 +54,7 @@ jobs:
             echo "$marker"
             cat build/compare/summary.md
             echo
-            echo "<sub>Commit ${HEAD_SHA::7}. PDFs, changed-page images and the web site are in the [Check run]($RUN_URL) artifacts (\`rulebooks\`, \`pdf-compare\`, \`site\`).</sub>"
+            echo "<sub>Commit ${HEAD_SHA::7}. PDFs, changed-page images, the books with their changes highlighted and the web site are in the [Check run]($RUN_URL) artifacts (\`rulebooks\`, \`pdf-compare\`, \`changes\`, \`site\`).</sub>"
           } >"$body"
           id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
             --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | tail -n1)
@@ -83,4 +87,12 @@ jobs:
         with:
           name: pdf-compare
           path: build/compare/
+          if-no-files-found: ignore
+
+      - name: Upload the books with their changes highlighted
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: changes
+          path: build/changes/*.pdf
           if-no-files-found: ignore

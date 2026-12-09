@@ -9,6 +9,7 @@
 // `book` sets up the page, the text, the cover page, the heading styles and the
 // table of contents, as a show rule over the book's body.
 #import "index.typ": make-index
+#import "changes.typ": change-bars, changes-summary, show-changes
 
 #let book(
   title: none,
@@ -17,6 +18,8 @@
   cover: none,
   version: sys.inputs.at("version", default: "0.0.1"),
   date: sys.inputs.at("date", default: "Jan 0000"),
+  // The version a changes PDF compares with (scripts/changes.sh), or none.
+  changes: sys.inputs.at("changes", default: none),
   body,
 ) = {
   set document(title: title)
@@ -34,6 +37,12 @@
       }
     },
   )
+  // A changes PDF: marked text in red, a bar in the margin beside each change.
+  set page(foreground: change-bars()) if changes != none
+  show: it => if changes != none { show-changes(it) } else { it }
+  show outline: it => if changes != none {
+    show-changes(it, track: false)
+  } else { it }
 
   set par(
     justify: false,
@@ -61,6 +70,10 @@
     #linebreak()
     #text(12pt)[© The Labyrinthe Club Ltd.]
   ]))
+  if changes != none {
+    pagebreak()
+    changes-summary(changes)
+  }
 
   // Heading styles: each level distinct, getting smaller and less formal.
   //   1 chapter: large bold small caps, centred
@@ -109,8 +122,12 @@
 }
 
 // The book's index chapter, built from every `index[...]` entry in the book.
+// In a changes PDF its entries show changes without margin bars of their own.
 #let book-index() = [
   = Index
+  #show: it => if sys.inputs.at("changes", default: none) != none {
+    show-changes(it, track: false)
+  } else { it }
   #columns(1)[#make-index(
     title: none,
     use-bang-grouping: true,

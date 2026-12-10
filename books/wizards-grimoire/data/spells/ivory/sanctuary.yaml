@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Sanctuary
+stats:
+  Level: 15
+  Colour: Ivory
+  Range: 30' radius
+  Duration: 12 hours
+  Verbal: "“The Ivory Drake offers shelter to all her allies who seek rest and shelter within the boundaries of her sanctuary”"
+description: |-
+  **Description:** Within the range of the spell all Marked Allies of the wizard receive the following bonuses:
+
+  1: +2 Dexterity armour class. This acts as the Chosen Of The Dragon ability in the ***Post 8th Tables (Later in the book)***. This means that the +2 DAC does not stack with blesses, curses or similar watchings.
+
+  2: 25% reduction of non-purely spiritual damage after armour calculations. which does not stack with any other percentile reductions of damage.
+
+  3: 9th level of resistance to magical attacks – this does not stack with any other resistance level increases.
+
+  **Note:** The spell cannot be moved in any way, and no bonuses are gained unless the casting wizard is within the radius.

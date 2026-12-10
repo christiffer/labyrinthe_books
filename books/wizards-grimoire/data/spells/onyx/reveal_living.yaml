@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reveal Living"
+stats:
+  Level: 0
+  Colour: "Onyx"
+  Range: "20ft"
+  Duration: "Instant"
+  Verbal: "“I call upon the powers of the body and the flesh to reveal to me if life may be found... Reveal Living”"
+description: |-
+  **Description:** Reveals if a target is “living” for the purposes of Jade/Onyx magic.

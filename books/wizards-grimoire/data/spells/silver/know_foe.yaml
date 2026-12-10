@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Know Foe"
+stats:
+  Level: 12
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "24 hours"
+  Verbal: "“The Silver Dragon demands knowledge of thee, foe”"
+description: |-
+  **Description:** The caster sets up a link between themselves and a target creature. The wizard receives a bonus of 4 points of Dexterity Armour Class with respect to damage from the target, and gains a non-cumulative weapon mastery in any physical weapon, or weapon created by mana, used by the wizard. The target is unable to use any attack mode against the wizard bar a weapon, and may not use any special attack modes bar from the innate nature of the weapon. For instance, a target Warlock could continue to use their magic sword, but they could not cast a Lightning Bolt, nor could they use the Shock spell that their sword could otherwise use once per day.
+
+  Note, the benefits are the game effects of the casting wizard deducing all magical information about the target – no other information is to be given to the wizard.

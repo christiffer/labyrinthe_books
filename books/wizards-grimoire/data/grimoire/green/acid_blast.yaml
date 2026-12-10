@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Acid Blast
+stats:
+  Level: 3
+  Colour: Green
+  Range: 20'
+  Duration: Instant
+  Verbal: "“By the power of water I strike thee... Acid Blast!”"
+description: |-
+  **Description:** This spell delivers 12 points TBLP and 2 points per location of magical acid damage against which only magical armour class defends. This spell delivers 4 hits to monsters.

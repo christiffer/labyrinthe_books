@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Improved Detect Magic
+stats:
+  Level: 2
+  Colour: Grey
+  Range: 20' Radius
+  Duration: Instant
+  Verbal: "“I call upon the elements of fire, air, earth and water, reveal unto me where you may be found and relate thy potency!”"
+description: |-
+  **Description:** As the Standard Detect Magic cantrip but it also reveals the mana point level and colour of the magic it detects.

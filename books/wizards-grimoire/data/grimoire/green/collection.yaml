@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Collection
+stats:
+  Level: 4
+  Colour: Green
+  Range: Unlimited
+  Duration: N/A
+  Verbal: "“Undines at my command bring forth that which is hidden I call that ..... to me.”"
+description: |-
+  **Description:** This spell calls to the caster’s hand one object that is currently under the effects of a Vanish glyph that he has previously cast. Does not work on Vanish Animate types, only normal Vanish.

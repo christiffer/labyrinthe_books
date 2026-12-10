@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Artefact Shield
+stats:
+  Level: 4
+  Colour: Grey
+  Range: Touch
+  Duration: 24 hours
+  Verbal: "“May the power of my magic confound those that would seek to destroy my treasures.”"
+description: |-
+  **Description:** Acts similarly to a passive Dispel Magic when cast on a magical (only) item, but only negating the first magical disenchanting effect (e.g. Negation) to target that item.

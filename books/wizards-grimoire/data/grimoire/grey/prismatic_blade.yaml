@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Prismatic Blade
+stats:
+  Level: 5
+  Colour: Grey
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“I call forth the magic of “A” into this blade. Let the twilight dragon bind its power.”"
+description: |-
+  **Description:** Turns a single mundane weapon into a +0 magic weapon of the chosen colour for the duration.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Yossarian's Might of the Drake
+stats:
+  Level: 6
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Mighty Drake of Ivory, let this your weapon cut deep into the enemy.”"
+description: |-
+  **Description:** Once cast, enhances an Enhance Weapon spell wielded by the caster to inflict +4 base damage from +3, and grants it a maximum damage (unenhanceable in any way) of Quin. In this case the weapon must be the only weapon used by the caster, otherwise no benefits are gained.

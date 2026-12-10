@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Fury
+stats:
+  Level: 10
+  Colour: Ivory
+  Range: Self
+  Duration: 15 Minutes
+  Verbal: "“May the Ivory Drake grant me the power to take her conflict to her foes.”"
+description: |-
+  **Description:** As the Sanctuary spell however only the casting wizard is affected and there is no limit to the distance that he may move and still receive the benefits of the spell. This may be enhanced with spells that empower a sanctuary.

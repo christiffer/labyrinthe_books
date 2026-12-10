@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Prismatic Ward
+stats:
+  Level: 8
+  Colour: Grey
+  Range: 6' radius circle or 15' line
+  Duration: 5 Minutes
+  Verbal: "“May the elements defend me from the powers of the [elemental name].”"
+description: |-
+  **Description:** This spell acts similarly to the Protection From Spirits miracle, and must be drawn in chalk or with a stick when casting in the same manner as that miracle. When cast, a single basic colour of magic is chosen (not Grey or the "New Colours"), and no creature made of magic of that colour may cross the ward unless their resistance level to grey magic is greater than the caster's skill level, or unless they are immune to Protection From Spirits. Additionally, all spells and creatures of the specified colour that cross the ward are subject to a Dispel at the caster's skill level, often cancelling such spells before they reach their target.
+
+  **Note:** For 40pts on table 8 a 1st Class 1st Colour Grey wizard may enhance this spell so that it can also be cast against the New Colours.

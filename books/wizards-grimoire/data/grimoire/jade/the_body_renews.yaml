@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Body Renews
+stats:
+  Level: 6
+  Colour: Jade
+  Range: Touch
+  Duration: 3 hours
+  Verbal: "“May verdant power allow your body to heal.”"
+description: |-
+  **Description:** Causes the target to begin to slowly heal, allowing them to regenerate 1TBLP and 1 to the most injured location every 5 minutes. This does not stack with other regeneration, and cannot heal damage suffered from purely spiritual attacks, or Onyx mana.

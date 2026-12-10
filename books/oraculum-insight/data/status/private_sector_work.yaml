@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Private Sector Work
+description: |-
+  A humble upbringing and a natural talent lend to the individual working for Traders, Merchants, and other private individuals. Their main source of income before being a mercenary was simple work involving trades, bargains, and the brokering of deals.
+stages:
+  - stage: One
+    cost: 100pts
+    table: 1
+    effects: |-
+      Gains Auric Colour at will, if already owned then the neuronicist can gauge a general feel for individuals and turn the Auric Colour physical by doubling the life cost.\
+      Gains Detect Lie at will. If already owned the base life cost (before foci are applied) is reduced by 3.
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      May now enhance Psi-Scans and Detect Lie in a similar manner to Auric Colour turning them physical, doubling the life cost before foci are applied.
+  - stage: Three
+    cost: "+120"
+    table: 7
+    effects: |-
+      The neuronicist may now enhance probe so that it is a physical informational effect, but costs double base tblp.\
+      Is well equipped with the basic potion allowance for the character (including neuronic and spiritless bonus) at the start of each dungeon.\
+      May buy extra 6 points for 5 points each.

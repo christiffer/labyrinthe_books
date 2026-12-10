@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Retrained Psi-Scout
+description: |-
+  A crazed and dangerous individual captured by the Imperial Seers, or a free willed individual forced into a trained ideal. Whatever it was the individual was previously a Psi-Scout that has been trained as something else…\
+  It is the PLAYER’S responsibility to provide information on what Psi-Scout Neuronics are.
+stages:
+  - stage: One
+    cost: 100pts
+    table: 1
+    effects: |-
+      Available to any neuronic class other than Psi-Scout.\
+      May not possess Emotionless.\
+      Can use a neuronic that is available to a Psi-Scout once per hour, cannot apply Foci to this neuronic.\
+      May never be immune to Insanity, Fear, or Emotion attacks.
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      The Psi-Scout neuronic can now be used once per 30 minutes.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      The Psi-Scout neuronic can now be used once per 15 minutes.

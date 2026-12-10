@@ -350,8 +350,9 @@
   prose(data.at("notes", default: none))
 }
 
-// A status (`{title, description?, ranks | rank_tables, notes?, costs?}`), in
-// the order the source prints it: description, rank tables, notes, costs.
+// A status (`{title, description?, ranks | rank_tables | stages, notes?,
+// costs?}`), in the order the source prints it: description, rank tables or
+// stages, notes, costs. A stage's heading line gives its cost and table.
 #let status-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
   index(data.title)
@@ -361,6 +362,12 @@
   for t in data.at("rank_tables", default: ()) {
     prose(t.at("description", default: none))
     rank-table(t.ranks, title: t.title)
+  }
+  for s in data.at("stages", default: ()) {
+    block(below: 0.65em, emph(strong[
+      Stage #s.stage – Cost: #s.cost, Table: #s.table
+    ]))
+    prose(s.effects)
   }
   prose(data.at("notes", default: none))
   if "costs" in data { status-costs((costs: data.costs)) }

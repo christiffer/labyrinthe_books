@@ -182,3 +182,10 @@
   - "/books/oraculum-insight/data/post_8th/table_9/greater_forced_offence_psycher.yaml"
   - "/books/oraculum-insight/data/post_8th/table_9/rushed_thoughts_seer.yaml"
   - "/books/oraculum-insight/data/post_8th/table_9/rushed_thoughts_mind_weaver.yaml"
+"status":
+  - "/books/oraculum-insight/data/status/imperial_seer.yaml"
+  - "/books/oraculum-insight/data/status/retrained_psi_scout.yaml"
+  - "/books/oraculum-insight/data/status/wild_talent.yaml"
+  - "/books/oraculum-insight/data/status/private_sector_work.yaml"
+  - "/books/oraculum-insight/data/status/silent_killer.yaml"
+  - "/books/oraculum-insight/data/status/open_mind.yaml"

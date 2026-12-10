@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Competence"
+stats:
+  Range: "Self"
+  TBLP: "15"
+  Duration: "5 minutes"
+  Immunities: ""
+description: |-
+  This skill grants the user +3 Neural Foci and No Damage Casting Neuronics which are, or are reduced to, tblp for the duration. This increase in foci is not cumulative with itself – or any similar power, but does work with normal Neural Foci, and Psionic Focus. The additional foci do not apply to the damage suffered from using this innate.

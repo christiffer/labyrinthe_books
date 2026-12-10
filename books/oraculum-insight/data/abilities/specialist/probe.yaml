@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Probe"
+stats:
+  Range: "Line-of-Sight"
+  TBLP: "18"
+  Duration: "Instant / 30 seconds"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user may ask one question of the target’s mind. The creature is not aware that they are being probed, and the question will be answered truthfully. Only simple answers can be gained from this ability – single facts, for example e.g. “Under the cloth”, “Black”, “I did it”. Before an answer is obtained the user must concentrate in sight of the target for a full 30 seconds.

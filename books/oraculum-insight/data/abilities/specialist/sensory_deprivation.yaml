@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sensory Deprivation"
+stats:
+  Range: "20’"
+  TBLP: "12"
+  Duration: "5 Minutes"
+  Immunities: "Varies"
+description: |-
+  May be used as any of Neuronic Blindness, Deafness or Dumbness, at user’s choice.

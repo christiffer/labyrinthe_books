@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neural Purge"
+stats:
+  Range: "Touch"
+  TBLP: "18"
+  Duration: "30 seconds"
+  Immunities: ""
+description: |-
+  After 30 seconds touch contact one target has all detrimental ongoing neuronic / psionic/ mental and emotional effects removed from them, this includes Fear and Insanity.

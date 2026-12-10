@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Netherworld’s Embrace"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Duration: "15 minutes"
+  Range: "Self"
+  Faith: "Servants of Evil"
+  Gesture: "Arms raised in supplication"
+  Verbal: "\"Spirits of the Netherworld mark me against their servants\""
+description: |-
+  No undead will attack the caster unless they are directly controlled to, and will do so as the last option. If the caster attacks/acts directly against (e.g. controls a Ghoul Generator to leave, or similar) undead then this miracle ends instantly. It is not a releasable miracle.

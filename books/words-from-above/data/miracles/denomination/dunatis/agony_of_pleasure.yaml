@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Agony of Pleasure"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Duration: "15 minutes"
+  Range: "Self"
+  Faith: "Cult of Dunatis"
+  Gesture: "Beat fists against head"
+  Verbal: "\"Master! Witness this poor fool as he suffers in your name! Let me feel the ecstasy that is beyond agony!\""
+description: |-
+  For the duration, the caster is not injured by any form of Pain effect, instead being cured half the life that the Pain would have caused. Must still roleplay other effects (for example writhing to Words of Pain).

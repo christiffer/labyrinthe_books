@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Comfort"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Duration: "15 minutes"
+  Range: "Touch"
+  Faith: "Bright Lady"
+  Gesture: "Touch target lightly over the heart"
+  Verbal: "\"The Bright Lady cares for you, and her angels shield you from misery and suffering.\""
+description: |-
+  A willing target is granted Immunity to Fear, Immunity to Emotional Attacks, Insanity and Pain for the duration. However, if an evil priest receives this miracle the constant touch of the Bright Lady's love and caring is disturbing, and if the priest accepts the miracle willingly they cast miracles as if one level lower for the duration (and so may not cast 8th level miracles).

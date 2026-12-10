@@ -104,6 +104,48 @@
   - "/books/words-from-above/data/miracles/advanced/neutral/level_8/spiritual_cataclysm.yaml"
   - "/books/words-from-above/data/miracles/advanced/neutral/level_8/communication_with_the_gods.yaml"
   - "/books/words-from-above/data/miracles/advanced/neutral/level_8/knowledge_of_the_gods.yaml"
+"miracles/denomination/any":
+  - "/books/words-from-above/data/miracles/denomination/any/wrath_of_the_lord.yaml"
+"miracles/denomination/border":
+  - "/books/words-from-above/data/miracles/denomination/border/borders_blessing.yaml"
+"miracles/denomination/bright_lady":
+  - "/books/words-from-above/data/miracles/denomination/bright_lady/comfort.yaml"
+"miracles/denomination/condesecration":
+  - "/books/words-from-above/data/miracles/denomination/condesecration/lakh.yaml"
+"miracles/denomination/cult_of_the_eternal_vampire":
+  - "/books/words-from-above/data/miracles/denomination/cult_of_the_eternal_vampire/song_of_blood.yaml"
+"miracles/denomination/dark_deliverers":
+  - "/books/words-from-above/data/miracles/denomination/dark_deliverers/ward_of_the_dead.yaml"
+"miracles/denomination/dead_heroes":
+  - "/books/words-from-above/data/miracles/denomination/dead_heroes/death_rites.yaml"
+"miracles/denomination/dunatis":
+  - "/books/words-from-above/data/miracles/denomination/dunatis/agony_of_pleasure.yaml"
+"miracles/denomination/empress_goddess":
+  - "/books/words-from-above/data/miracles/denomination/empress_goddess/the_empress_sacrifice.yaml"
+"miracles/denomination/glass":
+  - "/books/words-from-above/data/miracles/denomination/glass/power_of_the_throne.yaml"
+"miracles/denomination/lady_of_the_stars":
+  - "/books/words-from-above/data/miracles/denomination/lady_of_the_stars/soul_sharing.yaml"
+"miracles/denomination/mortai":
+  - "/books/words-from-above/data/miracles/denomination/mortai/righteous_aura.yaml"
+"miracles/denomination/sacred_heart":
+  - "/books/words-from-above/data/miracles/denomination/sacred_heart/broken_heart.yaml"
+"miracles/denomination/servants_of_evil":
+  - "/books/words-from-above/data/miracles/denomination/servants_of_evil/netherworlds_embrace.yaml"
+"miracles/denomination/shaehan":
+  - "/books/words-from-above/data/miracles/denomination/shaehan/shaehans_mercy.yaml"
+"miracles/denomination/st_michael":
+  - "/books/words-from-above/data/miracles/denomination/st_michael/sight_of_the_blind.yaml"
+"miracles/denomination/talthar":
+  - "/books/words-from-above/data/miracles/denomination/talthar/blessing_of_the_aspects_of_hope.yaml"
+"miracles/denomination/the_forge":
+  - "/books/words-from-above/data/miracles/denomination/the_forge/the_touch_of_the_forge.yaml"
+"miracles/denomination/the_tryst":
+  - "/books/words-from-above/data/miracles/denomination/the_tryst/claws_of_the_imbaiu.yaml"
+"miracles/denomination/tsu_ling":
+  - "/books/words-from-above/data/miracles/denomination/tsu_ling/the_tranquil_seas.yaml"
+"miracles/denomination/unity":
+  - "/books/words-from-above/data/miracles/denomination/unity/unified_strength.yaml"
 "miracles/standard/good/level_1":
   - "/books/words-from-above/data/miracles/standard/good/level_1/dismiss_zombie.yaml"
   - "/books/words-from-above/data/miracles/standard/good/level_1/cure_wound.yaml"

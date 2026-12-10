@@ -100,7 +100,7 @@ Allows the user to follow the tracks of creatures in outdoors, non-city environm
 
 ## Weapon Mastery
 
-As the Warrior specialist skill. Full details are listed under the Thug class entry.
+As the Warrior specialist skill. Full details are listed under the [Thug](#thug) class entry.
 
 ## Tell Wounds
 

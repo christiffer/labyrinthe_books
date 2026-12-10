@@ -9,4 +9,4 @@ stats:
   Gesture: "As Total Heal"
   Verbal: "“Spirits of light permit me to heal this person’s wounds so that they may be as new!”"
 description: |-
-  This miracle enables the caster to completely heal any tblp damage that the target has taken, if 30 seconds of calm preparation are spent with the recipient before casting (cf. Total Heal). This miracle does not cure locational damage and on a creature with only half a spirit this miracle will not cure more than 72pts of damage. If the miracle is not prepared for (see Total Heal), it cures only 72 tblp or 36 tblp for a creature with half a spirit. This miracle does not affect the undead.
+  This miracle enables the caster to completely heal any tblp damage that the target has taken, if 30 seconds of calm preparation are spent with the recipient before casting (cf. [Total Heal](#total-heal)). This miracle does not cure locational damage and on a creature with only half a spirit this miracle will not cure more than 72pts of damage. If the miracle is not prepared for (see [Total Heal](#total-heal)), it cures only 72 tblp or 36 tblp for a creature with half a spirit. This miracle does not affect the undead.

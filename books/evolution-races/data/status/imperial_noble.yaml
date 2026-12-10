@@ -101,7 +101,7 @@ rank_tables:
           The Character is now a Noble of the Empire. If they carry themselves with appropriate decorum, and uphold all aspects of the Great Freedom, will be considered by peons and lesser personages of the Empire with considerable respect.
       - rank: 6
         effects: |-
-          Gains an innate of Daring Deed (as per the warrior ability) 1/day
+          Gains an innate of [Daring Deed](#en-garde:daring-deed) (as per the warrior ability) 1/day
       - rank: 7
         effects: |-
           Gains an innate Intimidation (as bully boy) but it only functions vs. enemies of the Empire, this includes Outlaws.

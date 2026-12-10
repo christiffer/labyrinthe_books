@@ -5,7 +5,7 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Must wear dark/black makeup at all times covering at least ½ of exposed skin. May Extinguish lights within 10' at will, with full verbal as per the cantrip. Now has a permanent mantic Ally Darkness (see Wizard's Grimoire) except it does not grant the ability to see through darkness.
+      Must wear dark/black makeup at all times covering at least ½ of exposed skin. May Extinguish lights within 10' at will, with full verbal as per the cantrip. Now has a permanent mantic [Ally Darkness](#wizards-grimoire:ally-darkness) (see Wizard's Grimoire) except it does not grant the ability to see through darkness.
 
       Counts as Daemonkind in all ways.
   - level: 2
@@ -17,7 +17,7 @@ levels:
     description: Mantic Darkness(s) x1/2 levels (40, 6).
   - level: 4
     description: |-
-      Mantic Shadowblade (see Wizard's Grimoire) x1/3 levels - blade inflicts magical and evil spiritual damage when used by the Daimon or any person able to use Evil spirit weapons, otherwise inflicting magic mantic damage only (75, 4).
+      [Mantic Shadowblade](#wizards-grimoire:shadowblade) (see Wizard's Grimoire) x1/3 levels - blade inflicts magical and evil spiritual damage when used by the Daimon or any person able to use Evil spirit weapons, otherwise inflicting magic mantic damage only (75, 4).
   - level: 5
     description: |-
       Cloak of Darkness x1/3 levels. As Invisibility, with the additional restriction that it cannot be used under the conditions listed for Shadowmeld above - immediately goes down if within 5' of any light-source (80, 2).

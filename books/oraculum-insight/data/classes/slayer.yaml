@@ -5,7 +5,7 @@ description: |-
 
   Silver Folk are very destructive and malign by nature, so it comes as no surprise to discover that some of their race seek to combine their race’s natural talent for mental harm with a martial path.
 
-  Silver Folk Slayers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see neuronic class restrictions above).
+  Silver Folk Slayers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see [neuronic class restrictions](#neuronic-class-restrictions) above).
 tables:
   - title: Life Points
     columns: [Level, Total Body, Per Location, Dexterity AC]

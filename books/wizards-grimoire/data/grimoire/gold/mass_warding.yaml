@@ -7,4 +7,4 @@ stats:
   Duration: "5 Minutes"
   Verbal: "“May the Gold Drake ward and protect me from all my foes!”"
 description: |-
-  **Description:** Acts as per the Warding spell but affects any one that is not a Marked Ally to the caster. While active, the caster is unable to move, or cast, but can speak.
+  **Description:** Acts as per the [Warding](#warding) spell but affects any one that is not a Marked Ally to the caster. While active, the caster is unable to move, or cast, but can speak.

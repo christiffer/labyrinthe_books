@@ -16,7 +16,7 @@ levels:
   - level: 4
     description: Hand of Purity as per tables ability x1/day (70, 2).
   - level: 5
-    description: May Walk through Walls for five minutes x1/3 levels, as per miracle (80, 2).
+    description: May [Walk through Walls](#words-from-above:walk-through-walls) for five minutes x1/3 levels, as per miracle (80, 2).
   - level: 6
     description: |-
       May summon a purely Spiritual weapon of their choice which only they may wield x1/day. This weapon is +0/+2 vs. Evil and cannot harm the Good aligned, lasts 15 minutes (60, 2).

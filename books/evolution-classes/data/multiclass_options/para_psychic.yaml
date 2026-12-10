@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Para-Psychic
 description: |-
-  This is the second of the two main paths followed by those studying neuronics in later life (see Clairvoyant). This class is dedicated to more combatant neuronics - as such no character may purchase it until they have bought all abilities available to them on the active neuronics table, including ten Neuronic Penetrations (unless already possessed from their class). Otherwise this class is available to any non-tribal character and Farfolk, unless that character is restricted from acquiring neuronics. All life costs are as published abilities. This class is in the neuronic bracket.
+  This is the second of the two main paths followed by those studying neuronics in later life (see [Clairvoyant](#clairvoyant)). This class is dedicated to more combatant neuronics - as such no character may purchase it until they have bought all abilities available to them on the active neuronics table, including ten Neuronic Penetrations (unless already possessed from their class). Otherwise this class is available to any non-tribal character and Farfolk, unless that character is restricted from acquiring neuronics. All life costs are as published abilities. This class is in the neuronic bracket.
 levels:
   - level: 1
     description: |-

@@ -16,7 +16,7 @@ This ability is not able to reveal what the target’s remaining ‘uninjured’
 
 ## Read Spirit Runes
 
-Priests are naturally able to read spiritual runes. This also allows them to utilise spiritual scrolls (detailed below) of the relevant alignment (So a goodly priest can read Good and Neutral scrolls). This also allows priests to benefit from Scriptures of the Faith (again detailed later). It should be noted a priest who is unable to read spiritual runes and is using Scriptures of the Faith will often be judged harshly on points.
+Priests are naturally able to read spiritual runes. This also allows them to utilise [spiritual scrolls](#write-spiritual-scrolls) (detailed below) of the relevant alignment (So a goodly priest can read Good and Neutral scrolls). This also allows priests to benefit from [Scriptures of the Faith](#scriptures-of-the-faith) (again detailed later). It should be noted a priest who is unable to read spiritual runes and is using Scriptures of the Faith will often be judged harshly on points.
 
 ## Discern Type of Disease
 

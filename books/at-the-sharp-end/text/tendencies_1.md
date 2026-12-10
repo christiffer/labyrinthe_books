@@ -14,7 +14,7 @@ The Bully Boy has had a violent upbringing and their natural inclination is towa
 
 The skills of the Chirurgeon lie in the healing and physical recovery of themselves and those they travel with. Often scouts will find themselves the most able to tend to the wounds of their stricken allies –and this tendency improves those skills. This tendency may be taken by characters of any alignment, provided the scout possesses a minimum of 8 skill levels in Make Healing Potion.
 
-- Gains Tell Wounds, Tell Poison and Tell Disease – all as per the Druid skills. If any of these are already possessed then that discern is reduced in study time to 2secs.
+- Gains [Tell Wounds](#druids-way:tell-wounds), [Tell Poison](#druids-way:tell-poison) and [Tell Disease](#druids-way:tell-disease) – all as per the Druid skills. If any of these are already possessed then that discern is reduced in study time to 2secs.
 - Gains the skill of Monk Locational Healing.
 - Should bandages be applied to a location to represent any monk locational curing applied then it also heals an equal amount of tblp.
 - Counts as knowing the recipes for Medicated and Treated Bandages.
@@ -35,7 +35,7 @@ This tendency may only be taken by Evil characters.
 - 1/day Additional Greater Stealth innate
 - 1/day Vicious Strike – as per Stunning Blow but may be on a damaging blow and is non-level based.
 - Any Stunning Blow innates owned now enhanced to become as per Vicious Strike above.
-- 1/day Murderers Eye: Acts as per Judge Strength, Judge Profession, Tell Wounds and Assassins Eye – this takes 30secs visual observation of the target who must be within 9’ [3paces].
+- 1/day Murderers Eye: Acts as per [Judge Strength](#judge-strength), Judge Profession, Tell Wounds and [Assassins Eye](#assassin-s-eye) – this takes 30secs visual observation of the target who must be within 9’ [3paces].
 - Gains Assassin’s Eye ability [without the need for the prerequisites] – if this is already owned then it is enhanced such that it only takes 15secs, and has a full 18’ range [6paces] from 9’ [3paces].
 - Gains the ability to buy Surprise Blow and Greater Surprise Blows as if a 1st Class Assassin – should the character already be able to acquire these abilities then they may learn them at one table earlier.
 

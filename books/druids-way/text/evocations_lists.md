@@ -1,7 +1,7 @@
 *The Loner* – They follow their own path. Be it one of solitude and their own learning, or the fact they simply shun the more conventional teachings.\
 This allows them to design their own Evocation List. It may contain 60 EP of evocations, 20 of them may be advanced. All Advanced Evocations must come from the same Field, but this does not have to be one the Druid later gains, though if it contains Advanced Evocations that are above 6 EP then they cannot be cast till the relevant Field is obtained.
 
-*Conclave* – A new Druid may join an existing Conclave (see later for more details) and follow their teachings. They will then use the Evocation List of that Conclave.\
+*Conclave* – A new Druid may join an existing [Conclave](#appendix-one-conclaves) (see later for more details) and follow their teachings. They will then use the Evocation List of that Conclave.\
 It should be noted that even if a Druid leaves a Conclave later (via points app or by forming their own) their base list remains the same.
 
 ## Conclaves

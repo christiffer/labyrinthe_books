@@ -1,3 +1,5 @@
+#import "/books/lib/refs.typ": xref
+
 == Ancient Folk
 
 An ancient race which believes that it once ruled Labyrinthia, most Ancient Folk are now bitter wanderers who hate the upstart Empire and treat most other races with contempt. In all likelihood the Ancient Folk, as the citizens of Labyrinthia call them, are the result of Convergences where they were forced to drag their lands from other worlds which were on the brink of destruction to Primus.
@@ -20,7 +22,7 @@ However, in recent times, some Ancient Folk have forged pacts with the Empire to
 
 Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Priests, Pure Priests or Sorcerers. They generally function in the same way as their Human equivalents except where described below – Ancient Folk have certain racial powers, and have lower life points than Humans. Ancient Folk priests may choose to join a Church or be a Hermit Priest as they wish. Ancient Folk must be C/N or Evil in alignment.
 
-They however gain access to Ward Pacts, detailed below, that were forged in the years gone by.
+They however gain access to #xref("ward-pacts")[Ward Pacts], detailed below, that were forged in the years gone by.
 
 === Ancient Folk Houses
 

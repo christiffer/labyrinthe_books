@@ -19,7 +19,7 @@ levels:
   - level: 6
     description: All Priests spirits may now be cast mantically.
 notes:
-  - See the section above on Pathing for more details
+  - See the section above on [Pathing](#pathing-and-multi-classing-between-priest-and-wizard) for more details
 post_6th:
   - name: Devotee of Power
     description: |-

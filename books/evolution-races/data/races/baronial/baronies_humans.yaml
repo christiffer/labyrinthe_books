@@ -33,7 +33,7 @@ description: |-
 
   Below is a list of character classes open to Baronial Humans, and which status options they may take. The below categories apply only to Baronies Humans - not to other Baronies races, including the “Daemonkind” listed elsewhere in this book.
 
-  Characters with a “yes” in the relevant box may choose to be a member of the Ritter Ghrayve or Drachyul (as detailed below) when started and must buy the appropriate status (listed later). The choice can only be made when the character is started. Hedge characters may not be part of the Ritter Orders.
+  Characters with a “yes” in the relevant box may choose to be a member of the [Ritter Ghrayve](#ritter-ghrayve) or [Drachyul](#ritter-drachyul) (as detailed below) when started and must buy the appropriate status (listed later). The choice can only be made when the character is started. Hedge characters may not be part of the Ritter Orders.
 class_options:
   - class: Warrior
     power_user: "No"

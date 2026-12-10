@@ -41,7 +41,7 @@ tables:
 
       In a change from previous rules Grey Knights do suffer casting damage from their miracles as a priest does.
 
-      Grey Knights are able to design their own ‘stairway of power’ – as per Unholy Champion – but their stairway is made up of 40 spirits of Neutral miracles. Two examples are shown below.
+      Grey Knights are able to design their own ‘stairway of power’ – as per [Unholy Champion](#unholy-champion-anti-paladin) – but their stairway is made up of 40 spirits of Neutral miracles. Two examples are shown below.
   - title: Communication List
     columns: [Level, Neutral Miracle, Uses, Spirit Cost, Running Total]
     rows:
@@ -52,7 +52,7 @@ tables:
       - [5, Communication I, 1/4 levels, 4\*2= 8, 30]
       - [6, "", "", "", ""]
       - [7, "", "", "", ""]
-      - [8, Greater Communication, 1/day, 10\*1=10, 40]
+      - [8, "[Greater Communication](#words-from-above:greater-communication)", 1/day, 10\*1=10, 40]
   - title: Warding List
     columns: [Level, Neutral Miracle, Uses, Spirit Cost, Running Total]
     rows:
@@ -64,7 +64,7 @@ tables:
       - [5, Rune of Power, 1/4 levels, 4\*2= 8, 28]
       - [6, Minor Ward, 1/day, 5\*1= 5, 33]
       - [7, Spiritual Invisibility, 1/day, 5\*1= 5, 38]
-      - [8, Control Zombie, 1/day, 2\*1= 2, 40]
+      - [8, "[Control Zombie](#words-from-above:control-zombie)", 1/day, 2\*1= 2, 40]
   - title: Grey Knight Specialist Skills
     columns: ["", ""]
     rows:

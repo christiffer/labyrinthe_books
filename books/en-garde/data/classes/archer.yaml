@@ -21,7 +21,7 @@ tables:
     after: |-
       Maximum Armour Class is 8. Archers may wear light and medium armour, they may not acquire the ability to wear heavy armour and they may not use a shield.
 
-      The above life scale is for Humans, ½ Elves, Barbarians, Dwarves and Elves may also be Archers and their life scales are detailed in the appendix.
+      The above life scale is for Humans, ½ Elves, Barbarians, Dwarves and Elves may also be Archers and their life scales are detailed in [the appendix](#appendix-one-life-scales).
   - title: Archer Specialist Skills
     columns: ["", ""]
     rows:

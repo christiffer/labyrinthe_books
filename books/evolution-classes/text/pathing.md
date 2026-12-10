@@ -37,7 +37,7 @@ As before certain neutral miracles are also translated into a good/evil version 
 
 When creating a scroll or item of power for these pathed neutral miracles it needs to state on the description card that the effect is pathed good/evil version. *E.g. Protection versus Evil Spirits (goodly path)*.
 
-To be clear: It is possible for a second-class priest/wizard to path. However the costs for doing so are as per their first class. This will mean they cannot path to the ‘Mancer options detailed later in this book.
+To be clear: It is possible for a second-class priest/wizard to path. However the costs for doing so are as per their first class. This will mean they cannot path to the ‘[Mancer](#mancer) options detailed later in this book.
 
 ## Tribal Creatures Taking a Path/Multi-Class
 
@@ -146,7 +146,7 @@ While it is possible for an Elf to use mantics (or other creature immune to spir
 
 ### Examples of how mantic spells work.
 
-The following examples assume that the spell is cast mantically using the Mancer multi-class option (see *later* for details) and not via an item or guild-granted type ability. Mantic effects used by those that are not mancers / priests suffer from the need to still require 'utilise spirit item' in order to inflict effects against a solely spiritual creature, though they could still affect a mantic only creature.
+The following examples assume that the spell is cast mantically using the [Mancer](#mancer) multi-class option (see *later* for details) and not via an item or guild-granted type ability. Mantic effects used by those that are not mancers / priests suffer from the need to still require 'utilise spirit item' in order to inflict effects against a solely spiritual creature, though they could still affect a mantic only creature.
 
 **Grey:** *Plate [s]* ~ Now grants 5 MAC/ 5 SAC / 5 PAC, would apply versus a solely spiritual attack. *e.g. Spirit Bolt by using the relevant AC.* Would apply against a mantic Plasma Bolt - stopping all its effect.
 

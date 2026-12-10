@@ -35,4 +35,4 @@ Details on the Samila can be found within the Evolution: Races supplement. Samil
 
 #### Leywalker
 
-Details of the Leywalker character class can be found within the At the Sharp End supplement, which features classes within the Pathfinder Bracket. Leywalkers are a cross between Druids and Pathfinders, gaining several abilities from each class type.
+Details of the [Leywalker](#at-the-sharp-end:leywalker) character class can be found within the At the Sharp End supplement, which features classes within the Pathfinder Bracket. Leywalkers are a cross between Druids and Pathfinders, gaining several abilities from each class type.

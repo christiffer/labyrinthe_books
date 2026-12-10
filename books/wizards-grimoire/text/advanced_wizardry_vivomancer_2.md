@@ -1,4 +1,4 @@
-Vivomancers have a maximum armour class of 6, are unable to ever wear any armour or use a shield. Additionally they cannot use any weapons (even summoned ones). You'll find further details on Elysians in ***Evolution: Races***.
+Vivomancers have a maximum armour class of 6, are unable to ever wear any armour or use a shield. Additionally they cannot use any weapons (even summoned ones). You'll find further details on Elysians in [***Evolution: Races***](#evolution-races:elysians).
 
 ### Post 8th Development
 

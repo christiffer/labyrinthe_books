@@ -11,7 +11,7 @@ description: |-
 
   If a Circle member casts a magical spell, the casting damage for that spell is reduced by 1pt if the spell consumes at least one power point and is normally one point of TBLP damage. This does not help in the casting of cantrips or innate spells which cause casting damage as no power points are consumed.
 
-  If a Circle member uses a Neuronic power, they are assumed to have two more Neural Foci (as per Oraculum Insight) than normal, and take no life points at all when casting neuronics that would otherwise cost only 1 life point.
+  If a Circle member uses a Neuronic power, they are assumed to have two more [Neural Foci](#oraculum-insight:neural-foci) (as per Oraculum Insight) than normal, and take no life points at all when casting neuronics that would otherwise cost only 1 life point.
 
   If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if No Damage Casting is owned twice, this could be reduced to 0).
 

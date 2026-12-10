@@ -11,7 +11,7 @@ levels:
     life: 30/10
     description: |-
       Max AC 9\
-      Berserk Rage: As per the Warrior Specialist skill ‘Cold Rage’, but gains a 50% reduction from damage suffered. However in this frenzy the Berserker is unable to differentiate friend from foe, and will attack any who look hostile or aggressive. It is not possible to use any non-weapon blow active skill whilst Berserking. i.e. An ability you need to will into effect - thus they could continue to use DAC, but not use Warrior’s Eye. Obviously this does not apply to abilities mentioning the use of this skill.\
+      Berserk Rage: As per the Warrior Specialist skill ‘[Cold Rage](#en-garde:cold-rage-skill)’, but gains a 50% reduction from damage suffered. However in this frenzy the Berserker is unable to differentiate friend from foe, and will attack any who look hostile or aggressive. It is not possible to use any non-weapon blow active skill whilst Berserking. i.e. An ability you need to will into effect - thus they could continue to use DAC, but not use Warrior’s Eye. Obviously this does not apply to abilities mentioning the use of this skill.\
       This is a permanent ability; as noted above the Berserker has no choice about the use of this ability and must engage whenever they are faced with combat or hostile situation.
   - level: 2
     life: 36/12
@@ -29,7 +29,7 @@ levels:
       Berserker Specialist: Stamina / Unarmed Combat / Enhanced Berserker Spirit
 notes:
   - |-
-    *The above life scale is for Human Berserkers – other races follow the life scale of Warriors of their race. Stamina and Unarmed Combat are as per the Warrior Specialist Skills.*
+    *The above life scale is for Human Berserkers – other races follow the life scale of Warriors of their race. Stamina and Unarmed Combat are as per the [Warrior Specialist Skills](#en-garde:warrior-specialist-skills-chapter).*
   - |-
     Strength is as per the tables ability – this grade applies at all times, still max 2.
   - |-

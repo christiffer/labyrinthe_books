@@ -85,7 +85,7 @@ versions:
       - level: 6
         description: |-
           May now utilise Enhanced Distancing skill when using weapons as described at 1st level - Enhanced Distancing must still be purchased as normal.\
-          Grand Weapon Break x1/day May enhance one innate Weapon Break such that it works as per a Grand Breaking Blow [Grand Tanashiwara] but only against weapons, shields or armour. (75,1)
+          Grand Weapon Break x1/day May enhance one innate Weapon Break such that it works as per a [Grand Breaking Blow \[Grand Tanashiwara\]](#en-garde:grand-shattering-blow-grand-tanashiwara) but only against weapons, shields or armour. (75,1)
 post_6th:
   - description: |-
       There are various post Battlemaster abilities listed in *En-Garde*, however below are some additional ones specific to the class abilities. They are available to any variant of Battle-Master.

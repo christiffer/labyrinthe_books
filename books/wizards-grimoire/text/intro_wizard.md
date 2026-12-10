@@ -2,7 +2,7 @@ Spears and staffs can be held in two hands but will only deliver single damage.
 
 Human life scale is above. For other races, and for information on which races can be wizards, please refer to [*Appendix I: Life Scales and Possible Combinations*](#appendix-i-life-scales-and-possible-combinations).
 
-Wizards have the ability to wear light and medium armour, however as per the section on Metal Allowance below, generally they will wear no more than stiff leather armour. Wizards do not have the skill to use a shield, but may acquire it, and the ability to wear heavy armour, later.
+Wizards have the ability to wear light and medium armour, however as per the section on [Metal Allowance](#metal-allowance) below, generally they will wear no more than stiff leather armour. Wizards do not have the skill to use a shield, but may acquire it, and the ability to wear heavy armour, later.
 
 ### Metal Allowance
 
@@ -18,7 +18,7 @@ This skill allows the wizard to read glyphs, cast spells off scrolls and recogni
 
 ### Make Scrolls
 
-This skill allows the wizard to make scrolls of a magical nature. Please refer to the section later in this book for Magical Manufacturing.
+This skill allows the wizard to make scrolls of a magical nature. Please refer to the section later in this book for [Magical Manufacturing](#magical-manufacturing).
 
 ### 7th Level and 8th Specialist Skill
 

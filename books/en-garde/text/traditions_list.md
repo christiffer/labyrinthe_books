@@ -45,7 +45,7 @@ Some fighters are trained at monastic centres, often with specific religious or 
 
 Monastic fighters are always principled, well disciplined and find little joy in material wealth. As such this “training” may only be taken by characters of a lawful alignment.
 
-- May buy the ‘[Lay Believer](#evolution-classes:lay-believer)’ ability for ½ cost, and may buy True Believer as per Paladin.
+- May buy the ‘[Lay Believer](#evolution-classes:lay-believer)’ ability for ½ cost, and may buy [True Believer](#true-believer) as per Paladin.
 - Gains Discipline 1/day – Which acts as per a war cry ability but against a listed domination effect, emotion effect or fear effect rather than a stopping effect.
 - Chosen Weapon: Gains +1 cumulative weapon mastery in a weapon type of choice, noted on character card when bought.
 - Due to the well-trained regime those trained from Monastic Orders automatically gain one additional specialist slot from their base class. Should their class not receive Specialist Skill abilities, e.g. Kensai, they may instead choose a specialist from the standard Warrior options.
@@ -86,7 +86,7 @@ For more information on this please see the section in Evolution: Races or The W
 - Samurai are Immune to all forms of Fear.
 - They gain the following innate abilities:
 - 8/day Damage Focus: Samurai can add +6pts of damage [+1 hit] to a single blow. The power can be used only once per blow and is used up even if the blow misses. If this would take the damage above the characters max damage then instead it cuts through PAC and ignores physical armour class.
-- 4/day Yell of Fear: This will ‘fear’ all creatures of less than half the Samurai’s level that are within 20’. This only lasts 1 minute. It affects creatures with no spirit but other than this works as per the “Cause Fear” miracle. It does not work on other Samurai, or ‘mindless’ creatures such as Undead or Elementals.
+- 4/day Yell of Fear: This will ‘fear’ all creatures of less than half the Samurai’s level that are within 20’. This only lasts 1 minute. It affects creatures with no spirit but other than this works as per the “[Cause Fear](#words-from-above:cause-fear)” miracle. It does not work on other Samurai, or ‘mindless’ creatures such as Undead or Elementals.
 - 2/day Cold Rage: This ability allows the Samurai to enter a rage, such that for the next 5 minutes, the Samurai takes 25% less from any damage suffered, bar that suffered from purely magic weapons and magical spells. In a Cold Rage the Samurai is able to distinguish friend from foe and as such is not required to attack them. In a cold rage you may use ‘offensive powers’ such as Stunning Yell, but not other powers like monk locational healing or using your magical ring to Blink away.
 - 2/ day Stunning Yell: This works in a similar manner to the Halt miracle, but works on all sentient creatures of a lower level than the Samurai within 20’. It does not work on mindless creatures.
 
@@ -105,7 +105,7 @@ This type of fighter is a dedicated mercenary, perhaps a lone wolf, member of a 
 While many warriors are used to forming shield walls and fighting in a line, the Skirmisher shuns shields, and works best operating separate from a shield wall.
 
 - Skirmishers lose U skill, and can never regain the ability to use a shield. They are also limited to wearing light armour (up to A/C 2 before Master Crafted bonus).
-- Skirmishers gain Forearm Parry (as per the Monk skill), and gain 2 points of class based DAC (does not stack with Duellist, Kensai or similar).
+- Skirmishers gain [Forearm Parry](#forearm-parry) (as per the Monk skill), and gain 2 points of class based DAC (does not stack with Duellist, Kensai or similar).
 - Skirmishers gain an innate “Advantage in combat” 1/day which acts as either a Salmon Leap, a Force Majeure (as tables), or a Strike to Stun effecting 8 levels.
 - Skirmishers are adept at sensing hidden dangers and are often aware of them before they occur, a gut feeling or a split second reaction. This grants them Danger Sense. When 20ft or more away from the party they will often suddenly become aware of a hidden danger or unseen problem (Ref’s discretion but it will only reveal unforeseen dangers). It can also function when near the party for truly unseen dangers (such as ritual strikes, or opponents about to teleport in to attack).
 
@@ -118,7 +118,7 @@ The Soldier has been trained in a military organisation; this may be one of the 
 - They may buy any tables ability to do with armour as though a 1st class Warrior, if they can already buy the ability as a Warrior, then they may buy any published ability to do with armour 2 tables earlier than normal.
 - For example, Armour Mastery is normally on table 8 [1000pts] but for a 1st class Warrior with the Soldier tradition it is on table 6 [600pts].
 - 1/day Stand and Die: It is the duty of a Soldier to stand and die, but those charged with vitae are a different breed. This ability must be announced at the beginning of a combat and grants the Soldier Live-to-Minus 5 minutes. In this Live-to-Minus he may remain conscious and melee fight – but not use any other innate ability. He may continue to move and talk [not casting etc] but only at ½ speed [though still fight at normal speed]. The 5 minute duration starts when the Live-to-Minus is entered. Should it not be entered then the ability is wasted for that day. When the effect ends the additional live to minus disappears and if the Soldier has used the additional live to minus from this ability he dies – unavoidably. May not use this ability in conjunction with ‘Tempo of Battle’ or similar. It should be noted limbs can still stop working.
-- Soldiers also know how to look after the cuts and scrapes that come from their daily toil. As such, they learn the ‘bandaging’ skill [See At the Sharp End], and count as knowing the recipe for when applying Treated and Medicated bandages.
+- Soldiers also know how to look after the cuts and scrapes that come from their daily toil. As such, they learn the ‘[bandaging](#at-the-sharp-end:bandaging)’ skill [See At the Sharp End], and count as knowing the recipe for when applying Treated and Medicated bandages.
 
 ## Traditions: Racial Restrictions
 

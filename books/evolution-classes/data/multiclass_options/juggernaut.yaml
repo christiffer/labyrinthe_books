@@ -12,7 +12,7 @@ levels:
       Focussed Determination 1/2 levels – Once determination has been applied to an effect, gains immunity to that effect for 10 seconds and no longer suffers determination damage from it. Must be declared within 2 seconds of the initial attack.
   - level: 3
     description: |-
-      Unstoppable 1/3 Levels – May apply determination as per the spell *Mobility* for 5 minutes. Any effect that would require a mobility (rather than normal determination) costs 12 TBLP per use.
+      Unstoppable 1/3 Levels – May apply determination as per the spell [*Mobility*](#wizards-grimoire:mobility) for 5 minutes. Any effect that would require a mobility (rather than normal determination) costs 12 TBLP per use.
   - level: 4
     description: Can now apply determination vs. Domination effects costing 18TBLP per use.
   - level: 5

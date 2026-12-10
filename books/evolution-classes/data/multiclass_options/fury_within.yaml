@@ -10,10 +10,10 @@ levels:
     description: |-
       While Raging gains +6/2 temp life. Does not stack with supernatural temp life, but does with other physical temp life (e.g. Life from Adrenal Surge). This life is only gained for the first Rage of each 5 minute period.
   - level: 3
-    description: Cold Rage (as per the Warrior specialist skill) Once per 30 minutes.
+    description: '[Cold Rage](#en-garde:cold-rage-skill) (as per the Warrior specialist skill) Once per 30 minutes.'
   - level: 4
     description: |-
-      When using a 50% or greater rage gains +1 Max Damage as per Adrenal Surge, so not stacking with it.
+      When using a 50% or greater rage gains +1 Max Damage as per [Adrenal Surge](#en-garde:adrenal-surge), so not stacking with it.
   - level: 5
     description: Now gains +12/4 temp life (from +6/2).
   - level: 6

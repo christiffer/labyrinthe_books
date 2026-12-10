@@ -4,4 +4,4 @@ stats:
   Cost: "+100pts"
   Available To: "Warrior, Monk, Duellist"
 description: |-
-  From Counter Mastery above, reduction is now 9pts (from -6 pts). Does not work with an ability that was previously a Lesser Counter Mastery.
+  From [Counter Mastery](#counter-mastery) above, reduction is now 9pts (from -6 pts). Does not work with an ability that was previously a Lesser Counter Mastery.

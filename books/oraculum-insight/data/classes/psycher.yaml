@@ -5,7 +5,7 @@ description: |-
 
   All Silver Folk are naturally adept in the use of mental powers, through long centuries of heredity and forced enhancement by their rulers. Few, however, devote themselves solely to the focus of the mind, since most Silver Folk sate their desire for slaughter and pain from an early age with weapons training. Those elite few who have the self-discipline to restrict themselves to the ways of mental power are rewarded with a subtler and more potent form of death-bringing.
 
-  Psychers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see neuronic class restrictions above).
+  Psychers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see [neuronic class restrictions](#neuronic-class-restrictions) above).
 tables:
   - title: Life Points
     columns: [Level, Total Body, Per Location]

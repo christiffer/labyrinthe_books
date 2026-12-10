@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Acute Hearing"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Allows the user to hear the movements of any creature within 60’. Effectively this means that when the character uses the ability by declaring ‘Acute Hearing’ all creatures within hearing should indicate their broad race category (e.g. elven) and location. At ref’s discretion some creatures may not make sounds, and things walking within walls are generally silent as the walls muffle their noises.

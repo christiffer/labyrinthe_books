@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cornerstones of Nature"
+stats:
+  Cost: "80pts"
+  T: 5
+  Available To: "Any First Class"
+description: |-
+  The Druid may purchase a single innate of each standard evocation they can cast at half cost. This does not stack with other reductions in cost.

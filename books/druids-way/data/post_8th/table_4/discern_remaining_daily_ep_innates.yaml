@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Remaining Daily EP Innates"
+stats:
+  Cost: "30pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  User can tell how many uses of any EP innates they may possess remain unused.
+
+  This is an Earth power informational effect.

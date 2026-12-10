@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Improved Tell Wounds"
+stats:
+  Cost: "20pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Tell Wounds ability now only takes 2 seconds to perform.

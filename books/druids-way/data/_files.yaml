@@ -2,3 +2,41 @@
 # Data files per folder, in book order. To change a folder's order, give it an _order.yaml.
 "evocations/standard":
   - "/books/druids-way/data/evocations/standard/control_animal.yaml"
+"post_8th/table_2":
+  - "/books/druids-way/data/post_8th/table_2/skilled_in_camouflage.yaml"
+  - "/books/druids-way/data/post_8th/table_2/guardianship.yaml"
+  - "/books/druids-way/data/post_8th/table_2/companion.yaml"
+  - "/books/druids-way/data/post_8th/table_2/third_extra_level_of_earthpower.yaml"
+  - "/books/druids-way/data/post_8th/table_2/no_damage_casting_1_4.yaml"
+  - "/books/druids-way/data/post_8th/table_2/plus_1_max_ac.yaml"
+  - "/books/druids-way/data/post_8th/table_2/staff_versatility.yaml"
+"post_8th/table_3":
+  - "/books/druids-way/data/post_8th/table_3/animal_ally.yaml"
+  - "/books/druids-way/data/post_8th/table_3/plant_ally.yaml"
+  - "/books/druids-way/data/post_8th/table_3/sacrifice_to_nature.yaml"
+"post_8th/table_4":
+  - "/books/druids-way/data/post_8th/table_4/discern_remaining_daily_ep_innates.yaml"
+  - "/books/druids-way/data/post_8th/table_4/familiar.yaml"
+  - "/books/druids-way/data/post_8th/table_4/cudgel_mastery.yaml"
+  - "/books/druids-way/data/post_8th/table_4/lifes_link.yaml"
+  - "/books/druids-way/data/post_8th/table_4/repel_non_primal_being.yaml"
+  - "/books/druids-way/data/post_8th/table_4/sense_the_flow.yaml"
+"post_8th/table_5":
+  - "/books/druids-way/data/post_8th/table_5/guardianship_ranger.yaml"
+  - "/books/druids-way/data/post_8th/table_5/discern_meditation_status.yaml"
+  - "/books/druids-way/data/post_8th/table_5/cornerstones_of_nature.yaml"
+"post_8th/table_7":
+  - "/books/druids-way/data/post_8th/table_7/improved_tell_wounds.yaml"
+  - "/books/druids-way/data/post_8th/table_7/sense_the_flow.yaml"
+  - "/books/druids-way/data/post_8th/table_7/chosen_of_mother_nature.yaml"
+  - "/books/druids-way/data/post_8th/table_7/chosen_of_the_horned_man.yaml"
+  - "/books/druids-way/data/post_8th/table_7/linked_to_the_pack.yaml"
+  - "/books/druids-way/data/post_8th/table_7/familiar_symbolism.yaml"
+  - "/books/druids-way/data/post_8th/table_7/hand_of_banishment.yaml"
+  - "/books/druids-way/data/post_8th/table_7/x2_meditation_rate.yaml"
+  - "/books/druids-way/data/post_8th/table_7/no_damage_casting_5_7.yaml"
+  - "/books/druids-way/data/post_8th/table_7/druids_circle.yaml"
+  - "/books/druids-way/data/post_8th/table_7/understanding_the_land.yaml"
+  - "/books/druids-way/data/post_8th/table_7/draw_upon_nature.yaml"
+  - "/books/druids-way/data/post_8th/table_7/the_journey_home.yaml"
+  - "/books/druids-way/data/post_8th/table_7/aware_med.yaml"

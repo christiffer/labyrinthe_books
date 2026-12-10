@@ -8,8 +8,10 @@
 # PDFs are paired up:
 #   RENAMED="classes=evolution-classes races=evolution-races" scripts/compare.sh
 #
-# Both sides are built with the same fixed cover edition and date, so a page
-# only counts as changed when its rendered pixels differ. Output goes to
+# Both sides are built with the same fixed cover edition, date and creation
+# timestamp, so a page only counts as changed when its rendered pixels differ.
+# A book whose PDF is byte-identical on both sides isn't rendered at all, and
+# the rest are rendered in parallel. Output goes to
 # build/compare/:
 #   summary.md                   a Markdown table per book (also appended to
 #                                $GITHUB_STEP_SUMMARY when running in CI)
@@ -33,7 +35,9 @@ cleanup() {
 }
 trap cleanup EXIT
 
-export VERSION=compare DATE=compare
+# SOURCE_DATE_EPOCH fixes the PDF's creation date, which makes the build
+# reproducible: an unchanged book gives a byte-identical PDF.
+export VERSION=compare DATE=compare SOURCE_DATE_EPOCH=0
 
 base_sha="$(git -C "$root" rev-parse --short "$base_ref")"
 git -C "$root" worktree add --detach --quiet "$work/base-src" "$base_ref"
@@ -63,6 +67,10 @@ page_hashes() { # <pdf> <png-dir>
   done
   (cd "$2" && sha256sum -- *.png | awk '{ sub(/\.png$/, "", $2); print $2+0, $1 }')
 }
+export -f page_hashes
+export dpi
+
+pdf_pages() { pdfinfo "$1" | awk '/^Pages:/ { print $2 }'; }
 
 # "1 2 3 7 9 10" -> "1–3, 7, 9–10"
 ranges() {
@@ -90,6 +98,20 @@ summary="$out/summary.md"
 
 total_changed=0
 mapfile -t books < <(ls "$work/base" "$work/head" | grep '\.pdf$' | sed 's/\.pdf$//' | sort -u)
+
+# Render the books that differ, every book and side at once.
+jobs=()
+for book in "${books[@]}"; do
+  b="$work/base/$book.pdf" h="$work/head/$book.pdf"
+  if [[ -f "$b" && -f "$h" ]] && ! cmp -s "$b" "$h"; then
+    jobs+=("$b" "$work/png/$book/base" "$work/$book.base" "$h" "$work/png/$book/head" "$work/$book.head")
+  fi
+done
+if [[ ${#jobs[@]} -gt 0 ]]; then
+  printf '%s\0' "${jobs[@]}" |
+    xargs -0 -n 3 -P "$(getconf _NPROCESSORS_ONLN)" bash -c 'page_hashes "$1" "$2" >"$3"' _
+fi
+
 for book in "${books[@]}"; do
   b="$work/base/$book.pdf" h="$work/head/$book.pdf"
   if [[ ! -f "$b" ]]; then
@@ -98,9 +120,11 @@ for book in "${books[@]}"; do
     continue
   fi
   if [[ ! -f "$h" ]]; then echo "| $book | removed | – |" >>"$summary"; continue; fi
+  if cmp -s "$b" "$h"; then
+    echo "| $book | $(pdf_pages "$b") | none |" >>"$summary"
+    continue
+  fi
 
-  page_hashes "$b" "$work/png/$book/base" >"$work/$book.base"
-  page_hashes "$h" "$work/png/$book/head" >"$work/$book.head"
   nb=$(wc -l <"$work/$book.base") nh=$(wc -l <"$work/$book.head")
 
   # A page is changed if it exists on only one side or its hashes differ.

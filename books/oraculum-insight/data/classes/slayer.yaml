@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Slayer
+description: |-
+  This class is restricted to Silver Folk characters.
+
+  Silver Folk are very destructive and malign by nature, so it comes as no surprise to discover that some of their race seek to combine their race’s natural talent for mental harm with a martial path.
+
+  Silver Folk Slayers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see neuronic class restrictions above).
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 25, 8, 0]
+      - [2, 28, 9, 0]
+      - [3, 30, 10, 1]
+      - [4, 33, 11, 1]
+      - [5, 35, 12, 2]
+      - [6, 38, 13, 2]
+      - [7, 40, 14, 3]
+      - [8, 43, 15, 3]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O & U skill, Auric Colour x1/level]
+      - [2, H skill, Neuronic Penetration x1/level]
+      - [3, E skill, Reactions x1/2 levels]
+      - [4, B skill, \-]
+      - [5, \-, Mastery x1/2 levels]
+      - [6, MP skill, Disorientation x1/2 levels]
+      - [7, Warrior Specialist, \-]
+      - [8, Warrior Specialist, Neuro-Mastery x1/4 levels]
+levels_note: A Slayer’s maximum armour class is 8. A Slayer may only ever wear Light Armour. All their neuronics are in addition to those possessed by all Silver Folk. They may use any shield.
+post_8th: |-
+  Slayers may buy abilities available to 2nd class Warrior subclasses. They are considered to be in both the Neuronic and the Warrior bracket. They may buy neuronic abilities as listed in this rule-book.
+
+  Slayers may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Slayers.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Colour, 25, 1, At will]
+      - [Neuro Balance, 80, 1, At will]
+      - [Artefact Study, 100, 1, At will]
+      - [Neuro-Mastery, 75, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 60, 1, At will]
+      - [Mind Bar, 100, 1, At will]
+      - [Detect Lie, 80, 1, At will]
+      - [Detect Inanimate, 80, 1, At will]
+      - [Detect Mind, 60, 1, At will]
+  - title: Slayer Advanced Neuronics
+    note: These need not be bought in order, but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Disorientation, 25, 1, ∞]
+      - [Mastery, 25, 1, ∞]
+      - [Adrenaline Rush, 30, 1, ∞]
+      - [Inertia Shield, 30, 1, ∞]
+      - [Reactions, 35, 1, ∞]
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Neuro-Synaptic Jump, 60, 1, ∞]
+      - [Chameleon, 30, 1, 4]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Neuronic Leap, 25, 4, 2]
+      - [Neuronic Push, 25, 7, 6]
+      - [Detonate, 30, 7, 2]
+      - [Neuronic Flare, 55, 7, 4]
+      - [Psi-Scan, 130, 8, At will]
+      - [Neuronic Blast, 50, 8, 4]
+      - [Neuronic Stun, 30, 8, 4]
+      - [Fumble, 40, 8, 2]
+      - [Telekinesis, 100, 8, At will]
+      - [Improved Message, 80, 8, At will]
+      - [Speed of Thought, 60, 8, At will]
+      - [Vertigo, 55, 8, 1]
+      - [Invisibility, 200, 8, At will]
+      - [Probe, 150, 8, At will]
+      - [Neuronic Wall, 180, 8, At will]
+      - [Shadowed Mind, 40, 8, 3]
+      - [Neuronic Whip, 60, 9, 2]
+      - [Displacement, 70, 9, 4]
+      - [Mind Over Body, 65, 9, 2]
+      - [Intellect Fortress, 45, 9, 2]
+      - [Psychic Cage, 75, 9, 1]
+      - [Neuro-Planar Jump, 100, 9, 4]
+      - [Neuro-Planar Vortex, 150, 9, 4]
+      - [Translocation, 90, 9, 3]
+      - [Mental Expansion, 90, 9, 2]
+      - [Psionic Invasion, 45, 9, 2]
+      - [Domination, 80, 10, 2]
+      - [Telekinetic Buffer, 120, 10, 2]
+      - [Neuronic Cluster, 50, 10, 1]

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neuro Sight
+stats:
+  Cost: "100pts"
+  T: 10
+  Available To: "All"
+description: |-
+  The user can see whether any target within sight has a mind (i.e. is vulnerable to neuronics). Only targets which the user can see with their normal physical sight can be identified, and no other information is gained.

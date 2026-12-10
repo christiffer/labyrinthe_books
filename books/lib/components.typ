@@ -103,6 +103,38 @@
   )
 }
 
+// A titled table: `{title?, note?, columns, rows}`, with the columns as printed
+// and each row a list of cells (numbers or Markdown). A column whose cells
+// include text longer than 12 characters is left-aligned and shares the spare
+// width; the others are centred and as narrow as they can be (or all share
+// the width if no column is left-aligned). The header repeats across pages.
+#let titled-table(data) = {
+  if "title" in data {
+    heading(level: 3)[#data.title]
+  }
+  // The heading keeps with the next block; the note keeps with the table.
+  if "note" in data {
+    block(sticky: true, prose(data.note))
+  }
+  let n = data.columns.len()
+  let is-left = range(n).map(i => data.rows.any(row => (
+    i < row.len() and type(row.at(i)) == str and row.at(i).len() > 12
+  )))
+  let any-left = is-left.any(x => x)
+  table(
+    columns: is-left.map(l => if l or not any-left { 1fr } else { auto }),
+    align: (x, y) => (if is-left.at(x) { left } else { center }) + horizon,
+    table.header(repeat: true, ..data.columns.map(c => strong(c))),
+    ..data
+      .rows
+      .map(row => range(n).map(i => {
+        let cell = row.at(i, default: "")
+        if type(cell) == str { prose(cell) } else [#cell]
+      }))
+      .flatten(),
+  )
+}
+
 #let class-entry(data) = {
   heading(level: 2)[#data.title]
   prose(data.description)
@@ -123,8 +155,15 @@
       } else { [] }
       level-table(version.levels)
     }
+  } else if "tables" in data {
+    for t in data.tables {
+      titled-table(t)
+    }
   } else {
     level-table(data.levels)
+  }
+  if "levels_note" in data {
+    prose(data.levels_note)
   }
 
   // Abilities the level table refers to, each as "Name: description".
@@ -182,6 +221,14 @@
         )
       }
     }
+  }
+
+  if "post_8th" in data {
+    heading(level: 3)[Post-8th Level Development]
+    prose(data.post_8th)
+  }
+  for t in data.at("post_8th_tables", default: ()) {
+    titled-table(t)
   }
 }
 
@@ -303,8 +350,9 @@
   prose(data.at("notes", default: none))
 }
 
-// A status (`{title, description?, ranks | rank_tables, notes?, costs?}`), in
-// the order the source prints it: description, rank tables, notes, costs.
+// A status (`{title, description?, ranks | rank_tables | stages, notes?,
+// costs?}`), in the order the source prints it: description, rank tables or
+// stages, notes, costs. A stage's heading line gives its cost and table.
 #let status-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
   index(data.title)
@@ -314,6 +362,12 @@
   for t in data.at("rank_tables", default: ()) {
     prose(t.at("description", default: none))
     rank-table(t.ranks, title: t.title)
+  }
+  for s in data.at("stages", default: ()) {
+    block(below: 0.65em, emph(strong[
+      Stage #s.stage – Cost: #s.cost, Table: #s.table
+    ]))
+    prose(s.effects)
   }
   prose(data.at("notes", default: none))
   if "costs" in data { status-costs((costs: data.costs)) }
@@ -340,4 +394,30 @@
   context if target() == "html" { html.frame(block(width: 12cm, t)) } else {
     t
   }
+}
+
+// A power (`{title, stats, description}`): a neuronic ability, spell, miracle
+// or evocation, as printed: its title, its stats (Range, TBLP, Duration,
+// Immunities, … in the source's order) two to a row, then its description.
+#let power-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  index(data.title)
+  let stats = data.stats.pairs().map(((label, value)) => [*#label:* #value])
+  if calc.odd(stats.len()) {
+    stats.push(table.cell(colspan: 2, stats.pop()))
+  }
+  // The stats are a header so they never sit at a page's foot without the
+  // description; a description under about 3000 characters isn't split.
+  table(
+    columns: (1fr, 1fr),
+    table.header(
+      repeat: false,
+      ..stats,
+    ),
+    table.cell(
+      colspan: 2,
+      breakable: data.description.len() > 3000,
+      prose(data.description, h1-level: heading-level - 1),
+    ),
+  )
 }

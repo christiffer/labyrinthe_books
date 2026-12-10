@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Network of Pain"
+stats:
+  Range: "Touch"
+  TBLP: "12 + 6/15 seconds"
+  Duration: "Max 5 Minutes"
+  Immunities: "Pain"
+description: |-
+  The target suffers an immediate and extreme spasm of all the muscles in their body, suffering great pain throughout. In a similar manner to the Words of Pain spell, the target is completely unable to act, and suffers 6/1 damage (2 Hits) every 15 seconds. To maintain the ability the user must stay touching the target – if the touch is broken the ability is negated. During this time the user may not use other neuronic powers.

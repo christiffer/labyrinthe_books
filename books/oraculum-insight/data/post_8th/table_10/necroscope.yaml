@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Necroscope
+stats:
+  Cost: "125pts"
+  T: 10
+  Available To: "1st Class Seer/Mind Weaver/Awakener"
+description: |-
+  For every 30 seconds spent in contact with a dead body, the user can gain one truthful answer to a question as if answered by the being whose body it is. At most 5 minutes can be spent asking questions of any one body.

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psychic Assault"
+stats:
+  Range: "9’"
+  TBLP: "18 + 6 / 15 seconds"
+  Duration: "See below"
+  Immunities: "Stopping FX"
+description: |-
+  One target with a mind is held motionless for as long as the user concentrates and remains totally still themselves. Every 15 seconds the Assault is maintained the target takes damage as per a Neuronic Penetration, 6 loc damage to the head and 6 tblp, to which only Neuronic AC applies. Every 15 seconds the user takes 6 tblp casting damage, reduced by Neural Foci as normal. It is broken as soon as the user performs any action, even the use of other neuronics, or receives damage. It is also broken should the target receive any damage other than that caused by the assault.
+
+  It is considered a Listed Stopping Effect, and should the target be immune to the stopping aspect they are also immune to the damage and the ability fails.

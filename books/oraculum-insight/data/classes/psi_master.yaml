@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Psi-Master
+description: |-
+  The Psi-Master is a neuronic warrior. He uses mental power to supplement his physical ability and as such is a formidable opponent. A Psi-Master may be of any lawful alignment.
+
+  Psi Masters are always Human.
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 26, 9, 0]
+      - [2, 29, 10, 0]
+      - [3, 32, 11, 1]
+      - [4, 35, 12, 1]
+      - [5, 38, 13, 2]
+      - [6, 41, 14, 2]
+      - [7, 44, 15, 3]
+      - [8, 47, 16, 4]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O & U skill, Detect Possible Neuronic Activity]
+      - [2, H skill, Auric Colour x1/level]
+      - [3, E skill, "Reactions x1/2 levels\\\nImmunity to Bless/Curse (All forms)"]
+      - [4, B skill, Neuro Balance at will]
+      - [5, \-, Telekinesis x1/2 levels]
+      - [6, MP skill, Mastery x1/level]
+      - [7, Warrior Specialist, "Neuronic Penetration x1/level\\\nHalf Damage Incoming Neuronics"]
+      - [8, Warrior Specialist, Neuro-Mastery x1/4 levels]
+levels_note: Maximum Armour Class is 8. May only wear Light Armour and may use any shield [U skill].
+post_8th: |-
+  - Psi-Masters buy as 2nd Class Warrior Subclass
+  - Psi-Masters buy as Neuronic Subclass.
+  - They are considered to be in both the Neuronic and the Warrior bracket
+
+  Psi-Masters may skip some abilities on the active and passive neuronics trees and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Psi-Masters.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Colour, 25, 1, At will]
+      - [Artefact Study, 100, 1, At will]
+      - [Neuro-Mastery, 75, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 60, 1, At will]
+      - [Mind Bar, 100, 1, At will]
+      - [Detect Lie, 80, 1, At will]
+      - [Detect Inanimate, 80, 1, At will]
+      - [Detect Mind, 60, 1, At will]
+  - title: Psi-Master Advanced Neuronics
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Neuronic Push, 25, 1, 6]
+      - [Mastery, 25, 1, ∞]
+      - [Adrenalin Rush, 30, 1, ∞]
+      - [Inertia Shield, 30, 1, ∞]
+      - [Reactions, 35, 1, ∞]
+      - [Chameleon, 30, 1, 4]
+      - [Neuronic Leap, 20, 2, 4]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Speed of Thought, 50, 3, At will]
+      - [Neuronic Flash, 40, 4, 6]
+      - [Detonate, 25, 4, 4]
+      - [Disorientation, 30, 7, 4]
+      - [Telekinetic Finesse, 50, 7, 2]
+      - [Psi-Scan, 160, 8, At will]
+      - [Neuronic Stun, 30, 8, 4]
+      - [Fumble, 40, 8, 2]
+      - [Telekinesis, 80, 8, At will]
+      - [Greater Telekinesis, 35, 8, 1]
+      - [Improved Message, 100, 8, At will]
+      - [Displacement, 60, 8, ∞]
+      - [Invisibility, 200, 8, At will]
+      - [Probe, 150, 8, At will]
+      - [Neuronic Wall, 180, 8, At will]
+      - [Shadowed Mind, 40, 8, 3]
+      - [Precognitive Flash, 50, 9, 1]
+      - [Neuro-Synaptic Jump, 60, 9, ∞]
+      - [Telekinetic Flash, 50, 9, 1]
+      - [Mind Over Body, 65, 9, 2]
+      - [Intellect Fortress, 45, 9, 2]
+      - [Translocation, 90, 9, 3]
+      - [Mental Expansion, 80, 9, 3]
+      - [Inertia Barrier, 60, 9, 2]
+      - [Cloud the Mind, 80, 9, 2]
+      - [Mind Shield, 80, 10, 1]
+      - [Intestinal Fortitude, 100, 10, 1]
+      - [Blade of the Mind’s Eye, 100, 10, 1]
+      - [Neuro-Planar Jump, 110, 10, 3]
+      - [Neuro-Planar Vortex, 180, 10, 2]
+      - [Telekinetic Crush, 75, 10, 1]
+      - [Telekinetic Buffer, 110, 10, 2]
+      - [Neuronic Cluster, 50, 10, 2]

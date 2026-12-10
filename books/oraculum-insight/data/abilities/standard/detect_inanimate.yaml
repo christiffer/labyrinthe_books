@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Detect Inanimate
+stats:
+  Range: "20’ radius"
+  TBLP: 9
+  Duration: "10 Seconds/ Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user must concentrate on a single type of object for 10 seconds, after which he senses the location of all such objects within range. Only physical properties of objects can be detected (so ‘swords’ but not ‘magic swords’ could be found). Potion types can be distinguished between with this ability.

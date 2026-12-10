@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Neuro-Mastery Air
+stats:
+  Cost: "40pts"
+  T: 9
+  Available To: "All"
+description: |-
+  May now use Neuro-Mastery: Walk through Air to also gain complete immunity to natural air and electrical attacks, such as Call Lightning.

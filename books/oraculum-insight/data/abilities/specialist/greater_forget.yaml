@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Forget"
+stats:
+  Range: "20’"
+  TBLP: 36
+  Duration: "1 minute"
+  Immunities: "Forget"
+description: |-
+  Target becomes unable to recall the words required to enact spells/miracles/etc. As such they are unable to use any form of casting that requires verbals.

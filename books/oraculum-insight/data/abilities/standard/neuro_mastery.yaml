@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neuro-Mastery
+stats:
+  Range: "Self"
+  TBLP: 9
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  This ability has parallels with the magical spells of ‘Walk On…’ and ‘Walk through…’ elements. It can be used in the following ways:
+
+  **Walk on Darkness:** As long as the light is at most weak candlelight, the user may ‘fly’ as per the walk on darkness spell.\
+  **Walk through Darkness:** Half effect from darkness-based attacks.
+
+  **Walk on Air:** The user may ‘fly’ as per the walk on air spell.\
+  **Walk through Air:** Half effect from air attacks, including electrical.
+
+  **Walk on Water:** The caster may walk on water as if it were solid ground.\
+  **Walk through Water:** The caster may breathe underwater.\
+  Note: Either version of Neuro-Mastery Water grants the user ½ effect potions, poisons, and acid for the duration.
+
+  **Walk on Light:** The user may ‘fly’ as per a walk on light spell, as long as the light is at least strong candlelight.\
+  **Walk through Light:** Half effect from light-based attacks.
+
+  **Walk on Earth:** The user may walk on walls, floors, ceilings, mud, quicksand, as if it were solid, level ground.\
+  **Walk through Earth:** The user may walk through any stone or earth wall of not more than 10’ in thickness. This is as the Passwall glyph (Brown 4 mana). Walls thicker than this cannot be entered.
+
+  **Walk through Fire:** Half effect fire-based attacks.
+
+  The Walk Through abilities above will stack with resistances to such attacks acquired post-8th, though they will not stack with other temporary defences (e.g. Walk through Fire Spell, or the Resist Fire evocation).
+
+  Only one Neuro-Mastery may be active at a time.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Clear Meditation
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "All"
+description: |-
+  Standard Meditation now regains innates at a base of 6 tblp per 15 minutes from 3 tblp.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Vortex Control
+stats:
+  Cost: "80pts"
+  T: 11
+  Available To: "All"
+description: |-
+  Neuro-Planar Vortex will now transport the user (and any passengers) to any point on the chosen plane, although to do so an additional 6 tblp casting damage is sustained per traveller.

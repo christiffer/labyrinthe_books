@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Status",
-  "description": "A social status bought in ranks (Imperial Noble, Yeoman, a Ritter order, a Pasha, an Amles status), rendered by status-entry() in books/lib/components.typ.",
+  "description": "A social status bought in ranks (Imperial Noble, Yeoman, a Ritter order, a Pasha, an Amles status) or in stages (a Neuronic Status), rendered by status-entry() in books/lib/components.typ.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -16,6 +16,11 @@
     {
       "required": [
         "rank_tables"
+      ]
+    },
+    {
+      "required": [
+        "stages"
       ]
     }
   ],
@@ -107,6 +112,45 @@
           },
           "ranks": {
             "$ref": "#/$defs/ranks"
+          }
+        }
+      }
+    },
+    "stages": {
+      "description": "Stages bought in turn, each with its cost and table (e.g. a Neuronic Status). Use instead of ranks.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stage",
+          "cost",
+          "table",
+          "effects"
+        ],
+        "properties": {
+          "stage": {
+            "description": "The stage's name as printed: One, Two, Three.",
+            "type": "string"
+          },
+          "cost": {
+            "description": "As printed, e.g. \"100pts\" or \"+100\".",
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "table": {
+            "description": "The table the stage is bought from.",
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "effects": {
+            "description": "Markdown: the stage's effects, one per line (end each line with \\).",
+            "type": "string"
           }
         }
       }

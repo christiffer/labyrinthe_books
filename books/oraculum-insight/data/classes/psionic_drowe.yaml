@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Psionic-Drowe
+description: |-
+  The Psionic Drowe is a racial throwback to the days when Drowe were all naturally neuronic. Their neuronic powers have been developed at the cost of all other abilities. One of the characteristics of these creatures is their obviously underdeveloped physical condition, even for a Drowe.
+
+  Psionic Drowe have handbook Drowe innates and abilities. Psionic Drowe have the standard restrictions on potion consumption, additionally, they may eat as many lembas as they may drink cure potions. However they have no restriction on the number of lembas that may be eaten in a 15 minute period.
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 22, 7]
+      - [2, 23, 7]
+      - [3, 24, 7]
+      - [4, 25, 8]
+      - [5, 26, 8]
+      - [6, 27, 8]
+      - [7, 28, 9]
+      - [8, 29, 9]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O Skill in Dagger Only, Auric Colour at will]
+      - [2, '', Neuronic Penetration x2/level]
+      - [3, '', Neuro Balance at will]
+      - [4, '', Mind Bar at will]
+      - [5, '', Neuronic Flash x1/level]
+      - [6, '', Artefact Study at will]
+      - [7, '', Neuro Mastery at will]
+      - [8, '', Neuro-Synaptic Jump x1/2 levels]
+levels_note: The maximum AC of a Psionic Drowe is 6. They may not wear armour above Light Armour and cannot use a shield.
+post_8th: |-
+  - Psionic Drowe as a class buy from the tables contained in this book.
+  - They may not acquire strength.
+  - It costs double the normal cost for a Psionic Drowe to double his racial innates, as they are not pure Drowe.
+
+  **Active Neuronics Tree**
+
+  Psionic Drowe gain all the active neuronic tree abilities by 8th level.
+post_8th_tables:
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 40, 1, At will]
+      - [Detect Possible Neuronic Activity, 40, 1, At will]
+      - [Detect Lie, 50, 1, At will]
+      - [Detect Inanimate, 65, 1, At will]
+      - [Detect Mind, 50, 1, At will]
+  - title: Psionic Drowe Advanced Neuronics
+    note: These need not be bought in order but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Neuronic Push, 20, 1, 8]
+      - [Neuronic Flash, 35, 1, ∞]
+      - [Neuro-Synaptic Jump, 60, 1, ∞]
+      - [Chameleon, 35, 1, 3]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Speed of Thought, 50, 3, At will]
+      - [Neuronic Blast, 45, 3, 4]
+      - [Neuronic Whip, 50, 3, 3]
+      - [Disorientation, 25, 4, 6]
+      - [Neuronic Leap, 30, 4, 2]
+      - [Neuronic Flare, 50, 7, 4]
+      - [Neuronic Stun, 25, 7, 4]
+      - [Psychic Spy, 35, 7, 2]
+      - [Vertigo, 40, 7, 4]
+      - [Neuronic Blindness, 50, 8, 3]
+      - [Psi-Scan, 120, 8, At will]
+      - [Forget, 35, 8, ∞]
+      - [Fumble, 35, 8, 2]
+      - [Neuronic Pulse, 65, 8, 1]
+      - [Telekinesis, 100, 8, At will]
+      - [Improved Message, 80, 8, At will]
+      - [Psychic Crush, 40, 8, 2]
+      - [Intellect Fortress, 40, 8, 4]
+      - [Invisibility, 150, 8, At will]
+      - [Mindspin, 60, 8, 2]
+      - [Memory Death, 85, 8, 3]
+      - [Probe, 150, 8, At will]
+      - [Neuronic Wall, 180, 8, At will]
+      - [Shadowed Mind, 30, 8, 4]
+      - [Neuronic Dart, 10, 9, 4]
+      - [Neuronic Deafness, 65, 9, 2]
+      - [Neuronic Dumbness, 65, 9, 2]
+      - [Telepathy, 75, 9, At will]
+      - [Precognitive Flash, 50, 9, 1]
+      - [Displacement, 75, 9, 2]
+      - [Domination, 85, 9, 2]
+      - [Network of Pain, 100, 9, 2]
+      - [Psychic Cage, 75, 9, 1]
+      - [Neuro-Planar Jump, 100, 9, 3]
+      - [Translocation, 90, 9, 3]
+      - [Mental Expansion, 80, 9, 2]
+      - [Seventh Sense, 100, 10, At will]
+      - [Improved Telepathy, 100, 10, At will]
+      - [Sensory Deprivation, 80, 10, 1]
+      - [Mind Over Body, 70, 10, 2]
+      - [Neuro-Planar Vortex, 160, 10, 3]
+      - [Neuronic Overload, 120, 10, 1]
+      - [Neuronic Terror, 90, 10, 2]
+      - [Neuronic Cluster, 50, 10, 2]
+      - [Purity of Mind, 100, 10+1st-class, 2]

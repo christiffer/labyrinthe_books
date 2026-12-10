@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Telekinetic Finesse"
+stats:
+  Range: "20’ initially"
+  TBLP: "15"
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  This allows the user to control a telekinesis more firmly and exactly than usual, and thus wield a weapon telekinetically. While the user continues to concentrate and suffers no damage, they may operate a normal, non-supernatural weapon in a similar fashion to a Dancing Sword. The damage inflicted by the weapon is by weapon type as appropriate, with the addition of one grade of strength (12 point Double for O Class, 15 point triple for Bastard Length Weapons, and 18 point triple for full B class weapons). The weapon is still vulnerable to Shatter and similar effects, and if it leaves the caster’s line-of-sight or the caster is injured or uses another neuronic power the ability is cancelled.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reactions"
+stats:
+  Range: "Self"
+  TBLP: "9"
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  The user gains 3 extra points of dexterity armour class for the duration. This ability cannot stack with itself.

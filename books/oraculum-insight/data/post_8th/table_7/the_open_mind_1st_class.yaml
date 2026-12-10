@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Open Mind
+stats:
+  Cost: "40pts"
+  T: 7
+  Available To: "1st Class Seer"
+description: |-
+  From Message at will. The Seer can allow anyone within 10ft to hear the answers to their Precognitions/Major Precognitions and similar scrying. Using this increases the base cost of the enhanced neuronic by 6 tblp.

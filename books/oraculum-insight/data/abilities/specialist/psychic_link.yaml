@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psychic Link"
+stats:
+  Range: "Touch / See below"
+  TBLP: "9"
+  Duration: "5 Minutes"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  To use this ability the neuronicist must first Psi-Scan the target. Once a link has been established, the user may Psi-Scan the target at will for 6 tblp less Neural Foci as normal, Message them at will for 6 tblp less Neural Foci as normal, and most importantly see out of their eyes at will. To maintain the link the user must be calm and take no other actions than speech and moving at a slow walk. Should the user suffer any damage apart from the casting damage above the link is broken. Should the target leave the same plane as the user the link is broken. Should the target suffer any neuronic damage or offensive effect, the user also suffers the same effect and the link is broken.

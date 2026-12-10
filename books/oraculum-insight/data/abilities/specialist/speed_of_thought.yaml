@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Speed of Thought"
+stats:
+  Range: "Self"
+  TBLP: "12"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  This ability allows the user to induce Lightning Reactions in themselves. Each time it is used, the user may be considered to have dodged one attack which occurred in Time Freeze or Time Stop, or make similar uses at ref’s discretion. It must be used for each such attack.

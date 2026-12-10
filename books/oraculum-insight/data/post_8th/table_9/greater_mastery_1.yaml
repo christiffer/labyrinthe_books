@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Mastery 1
+stats:
+  Cost: "60pts"
+  T: 9
+  Available To: "1st Class Psi-Master/Slayer"
+description: |-
+  When using a temporary 5 minute Mastery innate gains Maximum Damage Quin but solely when fighting with a B class weapon held in two hands. This ability will not function beyond 5 minutes per innate used.

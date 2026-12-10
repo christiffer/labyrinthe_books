@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Awaken
+stats:
+  Cost: "60pts"
+  T: 7
+  Available To: "Seer"
+description: |-
+  Allows the Seer to use Artefact Study in the same manner as an Awakener (including increased life cost).

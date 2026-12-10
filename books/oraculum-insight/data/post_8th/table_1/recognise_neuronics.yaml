@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Recognise Neuronics
+stats:
+  Cost: "30pts"
+  T: 1
+  Available To: "All and Racial"
+description: |-
+  The user may identify whether any object or creature within 1” of their touch has neuronic powers.

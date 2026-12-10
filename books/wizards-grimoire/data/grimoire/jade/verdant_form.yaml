@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Verdant Form
+stats:
+  Level: 10
+  Colour: Jade
+  Range: Touch
+  Duration: 5 minutes
+  Verbal: "“May verdant power flow through your body and grant you great strength.”"
+description: |-
+  **Description:** Acts as per Empower Form, except it grants the recipient 36/12 temp life.

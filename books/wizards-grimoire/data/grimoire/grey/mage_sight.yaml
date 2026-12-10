@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Mage Sight
+stats:
+  Level: 8
+  Colour: Grey
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Mighty dragons guide my sight.”"
+description: |-
+  **Description:** Grants the caster the ability Mage Sight, as per the tables ability, allowing them to see the colour and mana levels of all magic around them. This sight is not impeded by physical objects (unless they are also magical). For example, if looking at a red wizard with a Plate (S) spell active on them, even if the wizard was the other side of a solid wall, the caster could see a red mana source of 10+ mana level, surrounded by a 3 mana grey mana source.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Expose the Weakness
+stats:
+  Level: 10
+  Colour: Onyx
+  Range: 10ft
+  Duration: 5 Minutes
+  Verbal: "“With Onyx power I change your form, let your weakness to X be exposed for all to see.”"
+description: |-
+  **Description:** Causes the target to suffer 50% extra damage from one chosen colour of magic, otherwise functioning as per Weaken the Body (which it does not stack with). Immunity to Involuntary Shape Shifting applies.

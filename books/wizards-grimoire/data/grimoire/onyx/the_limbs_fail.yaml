@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Limbs Fail
+stats:
+  Level: 18
+  Colour: Onyx
+  Range: 10ft
+  Duration: 5 minutes
+  Verbal: "“The Onyx dragon holds your body in its grasp, and demands bones crumble and flesh wither. ”"
+description: |-
+  **Description:** Causes the target to suffer a Wither to all of their limbs.

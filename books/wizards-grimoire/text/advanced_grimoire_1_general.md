@@ -1,0 +1,1 @@
+General spells are spells that are not grey and may be bought as any colour as listed in the description. E.g. Embody Elemental could be bought by a Red Wizard as a red spell or by a Green Wizard as a green spell.

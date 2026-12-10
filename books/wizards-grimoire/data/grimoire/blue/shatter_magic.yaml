@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shatter Magic"
+stats:
+  Level: 8
+  Colour: "Blue"
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By all the powers of air and thunder, let power be sundered – I shatter this \""
+description: |-
+  **Description:** As per Shatter but will affect objects with a magical component. Will not function on other supernatural objects such as spiritual weapons. Can be mended as normal by use of a Mend spell as the magic remains in the object. However if an 'item' or similar, its powers cannot be commanded while it is not whole. Cannot be used on Wall spells or similar!

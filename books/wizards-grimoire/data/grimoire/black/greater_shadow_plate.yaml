@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Shadow Plate"
+stats:
+  Level: 12
+  Colour: "Black"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Verbal: "“Shades of dark I conjure thee imbue this persons skin with the strength of the darkest steel\""
+description: |-
+  **Description:** This spell hangs on the caster’s hands for 5 seconds after being cast. It grants the target non-stacking PAC 10 (in a similar manner to Plate Self), but reduces their MAC by 10 (to a minimum of 0) at the same time.
+
+  Immunity to Shadow Plate applies.

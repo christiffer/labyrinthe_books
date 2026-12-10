@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Air Dart"
+stats:
+  Level: 1
+  Colour: "Blue"
+  Range: "10'"
+  Duration: "Instant"
+  Verbal: "“The powers of lightning strike thee... Air Dart\""
+description: |-
+  **Description:** Inflicts 6/1 magical lightning damage in the same manner as the Storm Blast spell. Causes 2 hits to monsters.
+
+  **Note:** This spell has a decreased range.

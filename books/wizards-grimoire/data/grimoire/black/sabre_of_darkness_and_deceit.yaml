@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sabre of Darkness and Deceit"
+stats:
+  Level: 7
+  Colour: "Black"
+  Range: ""
+  Duration: "5 Minutes"
+  Verbal: "“Into my hands I call the foulest darkness, blade, hilt and guard I evoke thee to smite the light!\""
+description: |-
+  **Description:** This spell creates a sabre of pure darkness that does 12 points of pure magical damage [only DAC and MAC apply]. When used against any goodly aligned or light-based creature it additionally inflicts a 6/1 Blast to which MAC does not apply (2 Hits). The extra damage will not exceed the user's maximum damage. For example, if it would inflict Double +2 hits (including the blast), even with weapon masteries, etc, the user may only call Quad without additional abilities to increase their max damage. The wielder can also see through magical darkness. The sabre is usable only by the spell caster and whilst he wields it he can also see through magical darkness. This spell is usable only by characters of evil alignment.

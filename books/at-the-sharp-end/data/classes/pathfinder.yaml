@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Pathfinder
+description: |-
+  The pathfinder is often called the scout, for that is the role they most often fulfil in any adventuring group. They may be the first to investigate the route ahead, locate any potential dangers or traps, and report back to the rest of the group. They are independent, perhaps spending much of his time out of sight of their companions, disarming dangerous snares before the group reach them, retrieving valuable treasure for safe-keeping, and so on.
+
+  Pathfinders are generally found (or rather NOT found) creeping ahead of the party until another character class is needed. Then they go behind the party, to find anything not previously discovered.
+
+  Generally speaking, furtiveness and cunning are the pathfinder's tools. Pathfinders are the most ‘general’ and adaptable of all the ‘scout bracket’ classes, capable of turning their hand to nearly everything.
+
+  Pathfinders may be of many races – including Human, Half-Elven, Elven, Drave, Faerie, Dwarven, Halfling, Goblin, Orcen and Farfolk. Some of these races have slightly altered skills or life-points, listed below or at the end of this book.
+tables:
+  - title: Human Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 26, 9, 0]
+      - [2, 29, 10, 0]
+      - [3, 32, 11, 1]
+      - [4, 35, 12, 1]
+      - [5, 38, 13, 1]
+      - [6, 41, 14, 1]
+      - [7, 44, 15, 2]
+      - [8, 47, 16, 2]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O skill, "-"]
+      - [2, H skill, Two standard skills]
+      - [3, E skill, One standard skill]
+      - [4, MP skill, One standard skill]
+      - [5, B skill, One standard skill]
+      - [6, "-", One standard skill]
+      - [7, "-", One specialist skill]
+      - [8, "-", One specialist skill]
+levels_note: |-
+  Maximum Armour Class is 7 for Pathfinders. Pathfinders may utilise light and medium armour, and may not acquire the ability to wear heavy armour (except via the Facility with Armour (Table 4)). They do not have the ability to use a shield, but can gain it later.
+post_8th: |-
+  Pathfinders buy as 1st Class Pathfinder.

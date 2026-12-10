@@ -11,6 +11,9 @@ This repository contains the source files for a series of rulebooks for the Laby
     *   `books/lib/`: the template and components every book shares.
     *   `books/site.typ`: the web site, built from the same chapters and data.
 *   `scripts/`: build and comparison scripts, run through Devbox (see below).
+*   `.github/workflows/`: CI and releases.
+
+Each of these folders has a short `README.md` saying what is in it.
 
 To add a book, create `books/<name>/` with a `book.yaml`, a `main.typ` and its `chapters/` (copy an existing book's `book.yaml` and `main.typ`, and change the name in `main.typ`). The build, the web site and CI pick it up automatically.
 

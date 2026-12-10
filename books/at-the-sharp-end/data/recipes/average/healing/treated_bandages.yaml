@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Treated Bandages
+stats:
+  Difficulty Level: 6
+  Cost per dose: 180G
+  Ingredients: Merry Woundwort, Hang-Tree Sap
+description: |-
+  Treated bandages are represented by a small roll of material, at least 24” long. When
+  applied carefully to an injured location, taking at least 30 seconds to do so, the bandage
+  heals 4pts of locational (only) damage. If applied by someone who has knowledge of the
+  recipe, they also heal 4 tblp damage. A bandage must be left in place for at least 5
+  minutes after application to give the salve a chance to work, otherwise if removed earlier
+  the damage returns.

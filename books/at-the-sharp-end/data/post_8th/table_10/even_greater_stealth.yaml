@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Even Greater Stealth
+stats:
+  Cost: 80pts
+  T: 10
+  Available To: (1st-class only) Thug, Assassin, Pathfinder, Beggar
+description: |-
+  Must have at least 2 innate Greater Stealths: Greater Stealth is now an “at will” ability, but still only applies to Stealth innates. Note that this does not function with “at will” stealth abilities (including 1/15 minutes or similar).

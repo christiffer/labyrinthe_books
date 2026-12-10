@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Hidden Assailant
+stats:
+  Cost: 100pts
+  T: 12
+  Available To: (1st Class only) Pathfinder, Assassin
+description: |-
+  From Immunity to Perception abilities. Is now immune to Wanderer’s Hunch and Sense Motion but only whilst under the effects of a Stealth, Chameleon or similar and stationary. This ability goes down for 5 minutes if attacks anyone.

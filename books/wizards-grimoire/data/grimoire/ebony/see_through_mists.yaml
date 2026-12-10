@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "See through Mists"
+stats:
+  Level: 3
+  Colour: "Ebony"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“May the Ebony Drake grant me the power to see through another's Mists.\""
+description: |-
+  **Description:** This enables the wizard to see through a mist spell cast by another ebony wizard only, and any form of natural mist.

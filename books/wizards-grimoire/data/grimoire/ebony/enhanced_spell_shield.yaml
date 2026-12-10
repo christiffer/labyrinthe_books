@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Spell Shield"
+stats:
+  Level: 4
+  Colour: "Ebony"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Let magic go awry and the elements be baffled.\""
+description: |-
+  **Description:** Only benefits a caster with a Spell Shield glyph currently active. All ranged magical effects aimed at the caster miss by scant inches, as ebony power misleads the magic as to the location of the target, granting the caster complete immunity to them. However while this is active the caster may not use ranged magical abilities. The only exception to this is that any Dispel Magic aimed at the caster will 'strike' only this Enhanced Spell Shield, and if the Dispel is of sufficient potency then this glyph will be negated. Use of this spell costs a casting level for 1 hour. This spell does not protect against area effects.

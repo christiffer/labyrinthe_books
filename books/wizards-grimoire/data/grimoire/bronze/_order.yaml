@@ -1,0 +1,20 @@
+# Order of the Bronze Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- involuntary_gesture
+- power_word_trip
+- empower_voice
+- power_word_fear
+- vertigo
+- persuasive_suggestion
+- power_word_die
+- power_word_awaken
+- wracking_pain
+- limb_stun
+- word_of_command
+- enslavement
+- incite_mania
+- empower_corpse
+- control_automaton
+- power_word_frenzy
+- greater_shudder
+- powerword_suicide

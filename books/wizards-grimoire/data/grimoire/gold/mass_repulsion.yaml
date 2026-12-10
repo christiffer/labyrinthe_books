@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mass Repulsion"
+stats:
+  Level: 6
+  Colour: "Gold"
+  Range: "10'"
+  Duration: "5 Minutes"
+  Verbal: "“The Gold Drake repels thee all!\""
+description: |-
+  **Description:** All creatures within 10' of the caster are hurled back 40' or until their travel is blocked by a solid object, in a similar manner to Repulsion. This spell does not affect marked allies.

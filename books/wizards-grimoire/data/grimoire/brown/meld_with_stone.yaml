@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Meld with Stone"
+stats:
+  Level: 7
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Gnomes of earth take me in your embrace and hide me from sight.\""
+description: |-
+  **Description:** This spell draws the wizard into the earth upon which he is standing and, for the duration of the spell, the wizard is deemed not to exist except for any purpose bar observation. The wizard may perceive during this time but cannot prematurely end the spell, nor take any other actions. A Dispel Magic of the appropriate level from an external source will end the spell and eject the wizard from the earth, however, as the ground where the wizard vanished radiates magic. Whilst under the effects of this spell, no time passes for the caster; as such, any effects they were under when they enter the ground pause until they are released from it. This applies to both beneficial and disadvantageous effects.

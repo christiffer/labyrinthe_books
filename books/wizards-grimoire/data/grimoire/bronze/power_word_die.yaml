@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Word \"Die\""
+stats:
+  Level: 6
+  Colour: "Bronze"
+  Range: "20'"
+  Duration: "5 minutes or until struck"
+  Verbal: "“By the might of the Bronze Drake... Die!\""
+description: |-
+  **Description:** This spell affects a living target that is affected by magical effects. This spell causes the target to fall over unconscious as if dead until the end of the spell's duration or until struck. It is considered a listed stopping effect, and additionally a Domination effect. It will only work on creatures below the wizards skill level.

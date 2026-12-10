@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rockskin"
+stats:
+  Level: 10
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty gnomes of earth protect my body, I now seek the might of thy granite, armour my body such that thy servant may enter this fray and wield thy power for the glory of Earth, my skin is as diamond, my muscle as Rock... Rockskin!\""
+description: |-
+  **Description:** The caster suffers very limited levels of damage from any weapon which has a physical component, e.g.: a normal weapon, a magical and physical weapon, a spiritual and physical weapon. The actual damage suffered is equal to 1pt per damage grade, as listed below. This spell provides no protection to ranged spell attacks, or from purely magical attacks, or from purely spiritual attacks, or neuronics, nor from attacks enhanced by earth power evocations. If you are uncertain whether the spell will protect you then assume that it will not. The protections offered by this spell do not stack with any other defences including distancing combat, Plate (S), normal armour class, rages, numeric damage reductions or anything which reduces the damage you take. The best protection is assumed to be taken between the rock skin and whatever other defences are owned by the wizard.
+
+  | Grade | Single | Double | Triple | Quad | Quin |
+  |---|---|---|---|---|---|
+  | Original Damage | 1pt to 6pts | 7pts to 12pts | 13pts to 18pts | 19pts to 24pts | 25pts to 30pts |
+  | Net Damage | 1pt | 2pts | 3pts | 4pts | 5pts |

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Shield [Self] and [Other]"
+stats:
+  Level: "-"
+  Colour: "Gold"
+  Range: "Self / Touch"
+  Duration: "5 Minutes"
+  Verbal: "“May the Gold Drake shield and ward my/your body with all his might.\""
+description: |-
+  **Description:** As the Shield glyph, but grants instead +6 PAC and MAC to the recipient, who must be a Marked Ally. This spell does not stack with Shield Self or other spells. Both versions of the spell, the 6mp Self and 8mp Other versions, may be learnt together for a cost 75 points.

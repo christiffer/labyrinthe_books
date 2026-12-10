@@ -1,0 +1,3 @@
+Much as their name sounds a pretentious group that are dedicated to defending nature and ensuring that man and beast live in harmony, and city and forest can co-exist. They seek to slow the cultivation of farm land, and stop the explosion of population saying the world is not ready for it. They rally against the expansion of guilds because of their need for sacred ancient wood from the deepest parts of the forest. They rise up against needless hunting or over fishing saying that if man does not care for the world then one day the world will turn on them.
+
+Some of the group have taken even more extreme measures, attacking those seeking to expand farms, or disrupting the building of Guild Halls when they can.

@@ -2,4 +2,10 @@
 #import "/books/lib/data.typ": each-file
 #let files = yaml("../../data/_files.yaml")
 
-// Placeholder: written by its conversion chunk (#48).
+== Table 9 (1500pts)
+
+#each-file(files, "post_8th/table_9", power-entry.with(heading-level: 3))
+
+== Table 10 (3000pts)
+
+#each-file(files, "post_8th/table_10", power-entry.with(heading-level: 3))

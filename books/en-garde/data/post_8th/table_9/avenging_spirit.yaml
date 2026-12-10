@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Avenging Spirit"
+stats:
+  Cost: "90pts"
+  Available To: "Unholy Champion"
+description: |-
+  As Priest ability – see Words from Above sourcebook.

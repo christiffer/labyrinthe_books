@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Touched by Nature"
+stats:
+  Cost: "+60pts"
+  Available To: "Ranger"
+description: |-
+  From Natural Learning. Grants the Ranger Utilise Earth Power Item at full proficiency.

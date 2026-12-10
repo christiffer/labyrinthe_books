@@ -181,6 +181,10 @@
           "description": "Markdown, printed between the title and the table.",
           "type": "string"
         },
+        "after": {
+          "description": "Markdown, printed after the table (e.g. the text between a class's tables). A `###` heading in it is a level 3 heading.",
+          "type": "string"
+        },
         "columns": {
           "description": "The column headers, as printed.",
           "type": "array",

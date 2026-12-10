@@ -103,7 +103,7 @@
   )
 }
 
-// A titled table: `{title?, note?, columns, rows}`, with the columns as printed
+// A titled table: `{title?, note?, columns, rows, after?}`, with the columns as printed
 // and each row a list of cells (numbers or Markdown). A column whose cells
 // include text longer than 12 characters is left-aligned and shares the spare
 // width; the others are centred and as narrow as they can be (or all share
@@ -136,6 +136,10 @@
       }))
       .flatten(),
   )
+  // Text printed after the table, before whatever follows it.
+  if "after" in data {
+    prose(data.after)
+  }
 }
 
 #let class-entry(data) = {

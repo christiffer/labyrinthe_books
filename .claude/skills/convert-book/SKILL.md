@@ -11,9 +11,10 @@ The argument is the issue number. Without one, list the open issues (`gh issue l
 
 ## Keep it cheap
 
-- Never open the PDF or render pages to read them. `scripts/source.sh <book> <first>-<last>` prints the pages as compact text. Read at most about 8 pages per call, and only the chunk's pages.
+- Never open the PDF. `scripts/source.sh <book> <first>-<last>` prints the pages as compact text. Read at most about 8 pages per call, and only the chunk's pages.
+- Table cells that span lines lose their rows in that text: a level number on a line of its own sits between the two lines of its cell. When it's unclear which row a line belongs to, look at the page: `scripts/source.sh --image <book> <page>` renders it (about as many tokens as its text).
 - Read one existing example of each kind of file you write (a data file, its schema, a chapter), not the whole folder.
-- Write a section's data files in one Bash call (several `cat > file <<'EOF'` blocks), not one tool call per file.
+- Write a section's data files in one Bash call (several `cat > file <<'EOF'` blocks), not one tool call per file. Write table rows as one-line lists (`- [1, 26, 9, 0]`) or as `|`-separated lines turned into YAML by a shell loop.
 - Don't read back what you wrote. The build, the schema check and `scripts/proof.sh` tell you what's wrong.
 - Put state in the issue and in git, not in the conversation. When the chunk is committed, stop and suggest `/clear`.
 
@@ -42,12 +43,17 @@ The tools are on the PATH inside devbox. If a plain `scripts/…` call can't fin
 3. Map the content to what exists. Look at `books/lib/components.typ` (the `#let` lines) and `books/lib/schemas/` first:
    - Prose goes in `text/<chapter>.md`, with a `chapters/<chapter>.typ` that reads it with `prose()`, and the chapter goes in `book.yaml`. A chapter can mix prose and data.
    - Repeated entries (classes, abilities, statuses, tables) go in `data/<kind>/`, one YAML file per entry with the schema line first (see CLAUDE.md, "Data files"). Render a folder with `each-file`.
+   - Tables keep the source's layout: its titles, columns and rows (`titled-table`, a class's `tables` and `post_8th_tables`). Don't merge or reshape them: `proof.sh` can only check numbers that stay in the source's order.
    - Content of a kind that no component handles yet (spell-like powers with Range/Duration, skill tables, trees): add a schema and a component in `books/lib/` with a **generic** name, because other books will need it too (the neuronics, spells, miracles and evocations all have the same shape). Extend an existing schema with optional fields rather than copying it. Render the evolution books before and after (`devbox run compare`) to check you didn't change them.
 4. Transcribe faithfully: keep the source's wording, numbers and order. Fix only unambiguous typos (spelling, doubled words). Collect real rules questions (suspect costs, contradictions, garbled text, `TO DO`) in one comment on the issue, as a checklist, each item quoting the exact text and page and proposing a reading.
 5. `scripts/generate.sh` (for new data files), then `scripts/proof.sh <book> <pages>`. It builds the book and prints only the words that differ from the source. Fix the transcription errors. The rest is expected: your typo fixes, table headers repeated on each source page, and the source's running headings. Aim for about 97% or more matched. Below that, something is usually missing.
 6. `git add` the new and changed files. Commit "<Title>: <chunk> (#<n>)": the hooks format the files and check the schemas. If a hook changes files, add them and commit again. Push.
 7. Tick the item: `gh issue view <n> --json body -q .body > <scratchpad>/body.md`, change `- [ ] <item>` to `- [x] <item>` (e.g. with `sed -i`), then `gh issue edit <n> --body-file <scratchpad>/body.md`.
 8. Say what you did and what the next chunk is, and suggest `/clear`.
+
+## Delegating a chunk
+
+Once a chunk's formats exist (a schema, a component and one finished example in the book), its transcription can go to a cheaper model: an Agent with `model: sonnet`. Do the first entry of every new kind yourself, and keep design, placement and rules questions. The brief gives the book, the PDF pages, the target files, the example file to copy, and the rules from "Each chunk" steps 2–5. It asks the agent to run `scripts/proof.sh` and report its summary line and anything left over, without committing. Then check the proof output yourself, look at the rendered tables (`pdftoppm -f <page> -l <page> -r 50 -png build/<book>.pdf …`), commit and tick the item.
 
 ## Finish a book
 

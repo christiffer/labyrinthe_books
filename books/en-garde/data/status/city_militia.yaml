@@ -7,13 +7,13 @@ stages:
     table: 1
     cost: 40
     effects: |-
-      Is Well Equipped with a suit of normal master crafted armour, and an Apprentice Crafted Shield.
+      Is Well Equipped with a suit of normal master crafted armour, and an Apprentice Status Shield.
   - stage: Two – Militiaman
     table: 5
     cost: "+ 40"
     effects: |-
-      The Militiaman’s armour is now considered Apprentice Crafted.\
-      Is also equipped with a single Apprentice Crafted Weapon.
+      The Militiaman’s armour is now considered Apprentice Status.\
+      Is also equipped with a single Apprentice Status Weapon.
   - stage: Three – Militia Sergeant
     table: 7
     cost: "+ 70"

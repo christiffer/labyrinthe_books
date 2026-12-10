@@ -22,7 +22,7 @@ By means of rigorous exercise and training the warrior may become extremely fit.
 
 ## Cold Rage
 
-This ability allows the Warrior to enter a Rage – such that for the next 5 minutes, the Warrior takes 25% less from any damage suffered – bar that suffered from purely magic weapons and magical spells. In a Cold Rage the Warrior is able to distinguish friend from foe and as such is not required to attack them. In a Cold Rage you may use ‘offensive powers’ such as Knock Back, but not other powers like Monk Locational Healing or using your magical ring to Blink away. This ability is usable 1/day.
+This ability allows the Warrior to enter a Rage – such that for the next 5 minutes, the Warrior takes 25% less from any damage suffered – bar that suffered from purely magic weapons and magical spells. In a Cold Rage the Warrior is able to distinguish friend from foe and as such is not required to attack them. In a Cold Rage you may use ‘offensive powers’ such as Knock Back, but not other powers like Monk Locational Curing or using your magical ring to Blink away. This ability is usable 1/day.
 
 ## War Cry
 
@@ -94,7 +94,7 @@ This skill allows the character to make full use of a neutral spirit item, as pe
 
 ## Read Spiritual Runes and Utilise Neutral Scrolls
 
-This skill allows the Paladin to read spiritual runes with the proficiency of a priest. They may, via this skill, fully utilise neutral spiritual scrolls but not scrolls of any other alignment.
+This skill allows the Grey Knight to read spiritual runes with the proficiency of a priest. They may, via this skill, fully utilise neutral spiritual scrolls but not scrolls of any other alignment.
 
 ## Chosen of the Faithful
 

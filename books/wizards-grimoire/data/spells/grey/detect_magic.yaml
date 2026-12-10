@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Detect Magic
+stats:
+  Level: 0
+  Colour: Grey
+  Range: "20' radius"
+  Duration: Instant
+  Verbal: "“I call upon the elements of fire, air, earth and water, reveal to me where you may be found... Detect Magic!”"
+description: |-
+  **Description:** This spell indicates the location and shape of all things magical to the wizard.

@@ -1,0 +1,10 @@
+# Order of the tables in the Introduction, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it). Names are file
+# names without the extension.
+- magic_colours
+- wizard
+- spell_casting_damage
+- warlock
+- warlock_specialists
+- stackable_glyphs
+- opposites

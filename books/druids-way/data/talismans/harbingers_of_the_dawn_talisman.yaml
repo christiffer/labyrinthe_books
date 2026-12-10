@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Harbingers of the Dawn Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Members of the Harbingers of the Dawn Conclave"
+description: |-
+  Gains the evocation ‘The Dawn’s Breath’, this costs 8 EP and negates a single ongoing evocation. If an evocation is not named then the target can choose which one. It has a range of twenty feet and has the verbal ‘Feel the touch of the year’s end upon thee!’ The evocation cannot be learnt by non-members of the Harbingers of the Dawn conclave and members are immune to its effects.

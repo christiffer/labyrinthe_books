@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Lion Talisman"
+stats:
+  Cost: "100 pts"
+  Available to: "Any"
+description: |-
+  Everyone under a Joining evocation (not self) benefits from +3/1 radiated life (does not stack with another Lion Talisman).

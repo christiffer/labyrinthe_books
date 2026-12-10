@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Desert Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The Resist Fire evocation must be on the character’s list to buy this talisman. The Druid gains a permanent Resist Fire upon themselves and when the evocation is cast by or upon the character it gains a duration of 15 minutes. Ishmaic characters may buy this talisman for 30 points.

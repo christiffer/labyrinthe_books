@@ -80,6 +80,9 @@
   - "/books/wizards-grimoire/data/grimoire/gold/chernobyls_lesser_force_trap.yaml"
   - "/books/wizards-grimoire/data/grimoire/gold/mass_warding.yaml"
   - "/books/wizards-grimoire/data/grimoire/gold/haven.yaml"
+"life_scales":
+  - "/books/wizards-grimoire/data/life_scales/human.yaml"
+  - "/books/wizards-grimoire/data/life_scales/other_races.yaml"
 "manufacturing":
   - "/books/wizards-grimoire/data/manufacturing/scroll_costs.yaml"
 "new_colours":

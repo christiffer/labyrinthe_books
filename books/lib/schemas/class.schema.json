@@ -181,6 +181,10 @@
           "description": "Markdown, printed between the title and the table.",
           "type": "string"
         },
+        "rotate_headers": {
+          "description": "Print every column header but the first rotated (reading upwards), for wide grids such as class × skill availability. The first column takes the remaining width.",
+          "type": "boolean"
+        },
         "columns": {
           "description": "The column headers, as printed.",
           "type": "array",

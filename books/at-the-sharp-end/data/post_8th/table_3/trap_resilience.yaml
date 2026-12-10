@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trap Resilience"
+stats:
+  Cost: "+60pts"
+  T: 3
+  Available To: "1st Class only Pathfinder Only, any Tomb-Robber Tendency"
+description: |-
+  Now takes only 2/3 damage from triggered traps, cumulative with any other similar skills (such as Trap-Wary). Must have Make and Arm Snap Trap skill first.

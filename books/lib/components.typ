@@ -159,6 +159,9 @@
 // width; the others are centred and as narrow as they can be (or all share
 // the width if no column is left-aligned). The header repeats across pages; a
 // table printed without one has empty column titles, and gets no header.
+// With `rotate_headers: true` (wide grids such as class × skill availability)
+// every header but the first reads upwards, the first column takes the spare
+// width and the others are as narrow as they can be. HTML keeps them upright.
 #let titled-table(data) = {
   if "title" in data {
     heading(level: 3)[#data.title]
@@ -171,12 +174,27 @@
   let is-left = range(n).map(i => data.rows.any(row => (
     i < row.len() and type(row.at(i)) == str and row.at(i).len() > 12
   )))
+  let rotated = data.at("rotate_headers", default: false)
+  if rotated { is-left = range(n).map(i => i == 0) }
   let any-left = is-left.any(x => x)
+  let header(i, c) = if rotated and i > 0 {
+    context if target() == "html" { strong(c) } else {
+      rotate(-90deg, reflow: true, strong(c))
+    }
+  } else { strong(c) }
   table(
     columns: is-left.map(l => if l or not any-left { 1fr } else { auto }),
-    align: (x, y) => (if is-left.at(x) { left } else { center }) + horizon,
+    align: (x, y) => (
+      (if is-left.at(x) { left } else { center })
+        + (if rotated and y == 0 { bottom } else { horizon })
+    ),
     ..if data.columns.any(c => c != "") {
-      (table.header(repeat: true, ..data.columns.map(c => strong(c))),)
+      (
+        table.header(
+          repeat: true,
+          ..data.columns.enumerate().map(((i, c)) => header(i, c)),
+        ),
+      )
     },
     ..data
       .rows
@@ -436,12 +454,22 @@
 
 // A letter-substitution cipher: A–Z, each beside its glyph in `font`, in two
 // halves side by side (A–M, N–Z), as printed for the Calabrim 'Scratching
-// Tongue'. `font` must be one the build ships (books/lib/fonts/).
-#let cipher-table(font) = {
+// Tongue'. `font` must be one the build ships (books/lib/fonts/). With
+// `lowercase: true` the glyphs are typed as lowercase letters (Mana Glyphs).
+// Letters in `plain` have no glyph in the script and are printed as themselves
+// (Ogham's J, K, V, W, X). `keys` maps a letter to what is typed for it
+// instead, for a letter the script spells with others (Mana Glyphs' Q is K W).
+#let cipher-table(font, lowercase: false, plain: "", keys: (:)) = {
   let letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
+  let glyph(l) = if plain.contains(l) { text(size: 20pt)[#l] } else {
+    let typed = keys.at(l, default: l)
+    text(font: font, size: 20pt, fallback: false)[#if lowercase {
+      lower(typed)
+    } else { typed }]
+  }
   let cell(l) = (
     text(size: 20pt, weight: "bold")[#l],
-    text(font: font, size: 20pt, fallback: false)[#l],
+    glyph(l),
   )
   cipher-frame(block(breakable: false, table(
     columns: (1fr,) * 4,

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Purgative"
+stats:
+  Difficulty Level: "5"
+  Cost per dose: "200G"
+  Ingredients: "Jambul Seed"
+description: |-
+  For 5 minutes after drinking, drinker feels disorientated and queasy (-2 DAC, -1 weapon mastery, both to min of 0).
+  Any non-supernatural disease in the drinker’s system is immediately halted in its progression, and after 5 minutes is completely negated. It also “resets” supernatural diseases, so that after drinking disease progression begins again from zero minutes.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wild Danger"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Loner"
+description: |-
+  Gains Danger Sense whilst out in the wilds or rural areas, and only whilst not within 20’ of any other person.

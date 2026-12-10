@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Force Majeure"
+stats:
+  Cost: "20pts*"
+  T: 7
+  Max: 3
+  Available To: "Assassin, Kallah Beggar"
+description: |-
+  Uses innate Dexterity AC offensively rather than defensively. Loses a chosen amount of Dexterity AC (not that granted by potions, items, spells, etc), but one target’s AC is reduced by that many points versus blows from the user. This lasts 5 minutes and cannot be ended prematurely, or ends when the target is slain.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Numbing Elixir"
+stats:
+  Difficulty Level: "5"
+  Cost per dose: "120G"
+  Ingredients: "Black Feathergrass"
+description: |-
+  Numbs sensations in drinker for 15 minutes. During this time they suffer -1 DAC (min 0), but take only half-effect from Pain and pain-based attacks.

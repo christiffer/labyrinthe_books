@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Adept"
+stats:
+  Cost: "150pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  May use spirit items of own alignment (Good / Neutral / Evil).

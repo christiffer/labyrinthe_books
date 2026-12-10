@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Well-Equipped with Healing"
+stats:
+  Cost: "15pts*"
+  T: 8
+  Available To: "Thug, Pathfinder, anyone with Herbalist Tendency"
+description: |-
+  Begins adventure with 3 doses of adventure-temporary 6pt tblp cure potions.

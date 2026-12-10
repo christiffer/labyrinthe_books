@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Immunity to Perception
+stats:
+  Cost: '+50pts'
+  T: 11
+  Available To: (1st-class only) Pathfinder, Assassin, Spy
+description: |-
+  From Ghost and Immunity to Physical Informational Effects: Is now immune to Perception abilities except Wanderer’s Hunch and Sense Motion.

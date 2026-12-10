@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Renew the Body"
+stats:
+  Level: 6
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "Instant/5 minutes with expertise"
+  Verbal: "“May verdant power touch your form, let the weakness that afflicts you fade and pass.”"
+description: |-
+  **Description:** Removes all ongoing strength and dexterity drains from the recipient. This does not remove spiritual effects.
+
+  **Expertise:** If cast on a target that is not suffering from a strength or dexterity drain then the spell can instead grant them immunity to non-spiritual versions of these effects for 5 minutes.

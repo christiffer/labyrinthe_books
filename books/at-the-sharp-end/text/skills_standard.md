@@ -10,7 +10,7 @@ May Stop Bleeding by application of phys-rep bandages. Doing so heals the locati
 
 ## Climber
 
-The Pathfinder has been scaling trees, walls and buildings since a young age. They gain one innate Assisted Climb per three skills levels or fraction thereof. If skill level is at least 6th may use it to climb across ceilings as well. Assisted Climb allows the user to move along non-overhanging surfaces at zombie speed, provided they have at least 3-limb contact with the surface.
+The Pathfinder has been scaling trees, walls and buildings since a young age. They gain one innate Assisted Climb per three skill levels or fraction thereof. If skill level is at least 6th may use it to climb across ceilings as well. Assisted Climb allows the user to move along non-overhanging surfaces at zombie speed, provided they have at least 3-limb contact with the surface.
 
 ## Combat-Wary
 

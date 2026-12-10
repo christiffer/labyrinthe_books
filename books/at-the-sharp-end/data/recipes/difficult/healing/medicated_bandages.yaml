@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Medicated Bandages"
+stats:
+  Difficulty Level: 8
+  Cost per dose: "450G"
+  Ingredients: "Merry Woundwort, Hang-Tree Sap, Sprite’s Tears"
+description: |-
+  Treated Bandages are a prerequisite for this recipe. These heavily treated bandages must be applied by someone with the recipe to gain full benefit. When applied by anyone else, they cure 1pt to the location (only), and a further 1 pt for every 5 minutes they are left undisturbed, to max of 12 pts. When applied by someone with knowledge of the recipe, they cure 2 pts to the location and tblp, and a further 2 pts every 5 minutes, to a maximum of 18 pts.

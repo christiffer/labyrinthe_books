@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+# The source prints "Druidic Harm | 3" in place of the right-hand Name | Level
+# header; here it heads the right-hand column's entries.
+columns: [Name, Level, Name, Level]
+rows:
+  - ["Lesser Druidic Harm", 1, "Druidic Harm", 3]
+  - ["Lesser Water of Spite", 1, "Camouflage", 3]
+  - ["Control Animal", 1, "Cause Disease", 4]
+  - ["Predict Weather", 1, "Cudgel", 4]
+  - ["Ensnare", 2, "Aerie’s Foul Feast", 5]
+  - ["Warping", 2, "Greater Druidic Harm", 6]
+  - ["Barkskin", 2, "Gust of Wind", 6]
+  - ["Trip", 2, "Forest Shift", 7]
+  - ["", "", "Natural Death", 10]

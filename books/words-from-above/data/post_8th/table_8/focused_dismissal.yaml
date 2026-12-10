@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Focused Dismissal"
 stats:
-  Available To: "Major Sphere Dismissal (My not acquire Hopes Shield)"
+  Available To: "Major Sphere Dismissal (May not acquire Hopes Shield)"
   Cost: "40pts"
 description: |-
   When casting a dismissal miracle the casting is not broken if the caster takes damage and Undead dismissed on their 'home plane' are instead destroyed, completely permanently slaying them.

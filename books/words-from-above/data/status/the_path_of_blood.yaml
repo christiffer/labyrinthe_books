@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: The Path of Blood
 description: |-
-  This status differs from those above and represents a fundamental character choice and as such must be made before the character reaches 8th level. Unlike the options above which can be purchased when desired each rank of this status must be purchased on reaching the appropriate table before buying any other ability. The only exception is another status with the same restriction (e.g. Noble) and then all required ranks from the relevant staus must be purchased before anything else.
+  This status differs from those above and represents a fundamental character choice and as such must be made before the character reaches 8th level. Unlike the options above which can be purchased when desired each rank of this status must be purchased on reaching the appropriate table before buying any other ability. The only exception is another status with the same restriction (e.g. Noble) and then all required ranks from the relevant status must be purchased before anything else.
 
   Evil spirits are driven wild and uncontrollable by the spilling of blood but it is possible for certain bargains to be made which allow an Evil priest to keep some small control in these situations, at the cost of most other, less wild spirits.
 
@@ -20,7 +20,7 @@ ranks:
       Acquires the Taint of Blood miracle.\
       May not now cast 7th level neutral miracles.
   - rank: 5
-    effects: My cast one touch-range miracle against a flesh-and-blood target wherever they may be, by touching a bladed weapon with the target’s fresh blood upon it (drawn within the last 5 minutes). If miracle varies by location, it targets the chest. Usable once per day per two ranks.
+    effects: May cast one touch-range miracle against a flesh-and-blood target wherever they may be, by touching a bladed weapon with the target’s fresh blood upon it (drawn within the last 5 minutes). If miracle varies by location, it targets the chest. Usable once per day per two ranks.
   - rank: 6
     effects: Acquires the Pact of Blood miracle.
   - rank: 7

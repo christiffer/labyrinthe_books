@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Wild Evil"
+stats:
+  Level: "Variable*"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20' radius"
+  Duration: "Instant"
+  Gesture: "See below"
+  Verbal: "\"Darkness feed on my essence and let all feel your touch!\" to be shouted, followed by a declaration of the damage inflicted (see below)"
+description: |-
+  As the verbal is incanted the caster must slash a body part with a dedicated ritual knife (which cannot be used in normal combat - it is permissible to carry this blade), inflicting 6 points of damage to the location and TBLP. The caster must be flesh-and-blood. The blood is then sucked from the wound by wild and hungry evil spirits that cluster around the priest. These spirits form a dark and evil maelstrom centred on the priest which inflicts 6/1 spiritual damage to all within the radius for each 2 spirits the priest releases, to a maximum of 12 spirits and 36/6 damage to all. SAC applies against this damage as normal, except for the casting priest, who cannot in any way shield against the attentions of the spirits, and must take the full damage. Should this miracle be cast a second time within an hour, the casting priest loses all remaining spirits to the uncontrolled evil spirits drawn to the blood-shed, including his own - thus dying. Damage from this second casting is still limited to 36/6 however.
+
+  This miracle affects the undead, but may not be cast by them (as they have no blood).
+
+  \*This miracle costs 50pts to buy

@@ -43,10 +43,7 @@
   (10, "3,000pts"),
   (11, "5,250pts"),
   (12, "7,500pts"),
-) {
-  // TEMPORARY while the tables are converted: skip a table with no folder yet.
-  if "post_8th/table_" + str(n) in files [
-    #table-heading(n, points)
-    #each-file(files, "post_8th/table_" + str(n), ability)
-  ]
-}
+) [
+  #table-heading(n, points)
+  #each-file(files, "post_8th/table_" + str(n), ability)
+]

@@ -1,5 +1,5 @@
 #import "/books/lib/markdown.typ": prose
-#import "miracle_list.typ": miracles
+#import "miracle_list.typ": each-file, files, miracles, power-entry
 
 // The source numbers a miracle's lists 1), 2) …, and the lists inside them a), b) ….
 #set enum(numbering: "1)a)")
@@ -11,10 +11,14 @@
 #let advanced = "Advanced Miracles"
 #miracles("advanced", "good", "Goodly", label: advanced)
 #miracles("advanced", "neutral", "Neutral", label: advanced)
-#miracles("advanced", "evil", "Evil", label: advanced)
+#miracles(
+  "advanced",
+  "evil",
+  "Evil",
+  label: advanced,
+  intro: prose(read("../text/advanced_miracles_evil.md")),
+)
 
-#import "/books/lib/markdown.typ": prose
-#import "miracle_list.typ": each-file, files, power-entry
 
 == Good or Evil Miracles
 #prose(read("../text/advanced_miracles_good_or_evil.md"))

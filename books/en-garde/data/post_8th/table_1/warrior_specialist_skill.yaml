@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warrior Specialist Skill"
+stats:
+  Cost: "40pts* (once/skill)"
+  Available To: "Warrior Subclass"
+description: |-
+  Any standard Warrior Specialist skill – even if not previously available to that class.

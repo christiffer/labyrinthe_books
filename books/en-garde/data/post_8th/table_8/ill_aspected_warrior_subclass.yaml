@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ill Aspected"
+stats:
+  Cost: "30pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Character gains +12/4 life and +1 level of resistance, but is unaffected by beneficial magic or spirit. This ability is not available to Chi-Perfect or similar type characters, i.e. those already immune to beneficial magic AND spirits.

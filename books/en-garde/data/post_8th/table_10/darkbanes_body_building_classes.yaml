@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Darkbane’s Body Building Classes"
+stats:
+  Cost: "100pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Extra Levels of life now grant 5/2 life. Note this does not grant the ability to buy them, this must be obtained elsewhere.

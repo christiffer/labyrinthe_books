@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hand of Purity"
+stats:
+  Cost: "75pts"
+  Available To: "Paladin"
+description: |-
+  As the Goodly Priest Ability (see Words from Above)

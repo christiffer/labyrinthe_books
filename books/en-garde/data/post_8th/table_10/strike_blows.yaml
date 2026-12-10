@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strike Blows"
+stats:
+  Cost: "40pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Where each damage grade inflicted by a weapon called by the character becomes a separate blow. e.g. double is 2 blows, triple is three blows etc.

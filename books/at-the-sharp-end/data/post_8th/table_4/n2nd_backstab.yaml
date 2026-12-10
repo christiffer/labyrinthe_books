@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "2nd Backstab"
+stats:
+  Cost: "+50pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  From 1st Backstab above, now adds +2 base damage grades to blows stuck from behind, with the same conditions as Backstab.

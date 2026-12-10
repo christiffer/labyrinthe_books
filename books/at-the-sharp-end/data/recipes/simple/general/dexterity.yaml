@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Dexterity"
+stats:
+  Difficulty Level: "3"
+  Cost per dose: "60G"
+  Ingredients: "Baby Pixie’s eyelashes"
+description: |-
+  Grants drinker +2 DAC for the next 15 minutes.

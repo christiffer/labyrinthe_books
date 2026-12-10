@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Conjure Cloud
+stats:
+  Level: 5
+  Range: Caster
+  Gesture: Point to the sky
+  Duration: 5 minutes
+  Pre Requisites: Predict Weather
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “From the skies above I call forth a cloud to dwell below with me for a time!”
+description: |-
+  **Notes:** This evocation causes a small cloud to form and hover just over the head of the caster. This cloud may be used by any Druid within 20’ as a source of lightning for the evocation Call Lightning (or similar).\
+  If cast under an already cloudy sky any use of **Call Lightning** (not **Spark** or other abilities) cast within 20’ of the cloud will also act as a Knockdown and leave the target stunned for 5 seconds (as per non-level based Halt). Immunity to physical electricity grants immunity to these FX’s, or immunities to Halt and Knockdown may be applied separately.

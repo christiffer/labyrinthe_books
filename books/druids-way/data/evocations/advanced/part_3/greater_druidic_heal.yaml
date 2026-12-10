@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Greater Druidic Heal
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: Instant
+  Pre Requisites: Druidic Heal
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Water heal and fire seal these mortal wounds that you may breathe easy once more”
+description: |-
+  **Notes:** This evocation cures a Flesh and Blood creature 36 tblp and 36pts locational damage, this healing may be split between as many locations as desired by caster. Should the target have the post 8th tables ability Affinity with Nature then this spell instead cures 54/54 as long as the prerequisite time is spent in preparation.

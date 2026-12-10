@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Oaken Spear
+stats:
+  Level: 6
+  Range: 20’
+  Gesture: Point at target
+  Duration: Instant
+  Pre Requisites: Entangle
+  Fields: Summer, Forest, Horned Man
+  Verbal: “May the trees of the forest rise up against thee”
+description: |-
+  **Notes:** May only be cast on a target that is standing within 5’ of a tree. A large branch shoots off the tree, inflicting a 24 point quad to a location chosen by the caster (8 HTK vs. monsters). This inflicts damage in the same way as a thrown weapon, so any abilities that would apply to a mundane thrown weapon applies, as does any reductions that specifically apply vs. H class weapons (Arrow Cutting, for example). Immunity to Call Loc. Shot grants complete immunity to this evocation.

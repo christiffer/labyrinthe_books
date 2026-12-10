@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Second Extra level of Spirits"
 stats:
-  Available To: ""
+  Available To: "ALL"
   Cost: "+45pts"
 description: |-
   From First Extra Level of Spirits: Exactly as the first extra level which must be purchased first i.e. a minimum of 8 spirits total.

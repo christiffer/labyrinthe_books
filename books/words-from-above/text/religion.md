@@ -40,7 +40,7 @@ Outlawed guilds have now been removed.
 
 A black guild is formed in the same way as a normal guild except that it has to be evil in alignment. The actions and practises of the guild place themselves at odds with right thinking society (The Empire). As such the guild as a whole is Ostracised and members are not protected by Imperial law. If an individual manages to have this status removed by some means other than a points ability then they will, by the time they next play, be deemed to have engaged in their religious practices that resulted in this state and be Ostracised again.
 
-Members of a black guild draw power from each other in a unique way. Whilst adventuring in a group of three or more, all members gain +1 spirit per level, +1 level of effect for casting level-based miracles, and no damage casting evil miracles. These spirits may nevertheless not be normally used by Spirit Warriors or Wayfinders. Spirit warriors and Wayfinders may instead choose to gain life points as if one level higher (gaining one additional level of life post-8th). However, black guild members may only play if there at least two priests of their guild on an adventure, and when only two are present no benefits are gained.
+Members of a black guild draw power from each other in a unique way. Whilst adventuring in a group of three or more, all members gain +1 spirit per level, +1 level of effect for casting level-based miracles, and no damage casting evil miracles. Spiritual Warriors and Wayfinders do not normally have spirits, so they may instead choose to gain life points as if one level higher (gaining one additional level of life post-8th). However, black guild members may only play if there at least two priests of their guild on an adventure, and when only two are present no benefits are gained.
 
 Each black guild has a set hierarchy: no member except the high priest may battleboard at above 450 points past, except as detailed below.
 
@@ -48,7 +48,7 @@ Once the High Priest is 450 points past, he may start the Inner Circle of the gu
 
 ## Hermit Priests
 
-Hermit priest is no longer a specific class. Instead any priestly class may choose to be a hermit. A loner that stands aside from one of the mainstream religions. They may have their own patron, or simply call to the spirits in general. In any event they may freely design their own miracle list when they start as a church can (This includes neutral priests being able to select good or evil miracles to cast). However they do not gain a free 8th level miracle, and can only use Scriptures of the Faith made by themselves. Those that chose to be hermits may not belong to a Church,
+Hermit priest is no longer a specific class. Instead any priestly class may choose to be a hermit. A loner that stands aside from one of the mainstream religions. They may have their own patron, or simply call to the spirits in general. In any event they may freely design their own miracle list when they start as a church can (This includes neutral priests being able to select good or evil miracles to cast). However they do not gain a free 8th level miracle, and can only use Scriptures of the Faith made by themselves. Those that chose to be hermits may not belong to a Church.
 
 ## Grey Wardens
 
@@ -58,7 +58,7 @@ Grey Wardens often dress in grey or similarly neutral colours, or alternatively 
 
 When adventuring with a predominantly evil party the Grey Warden must act in a generally goodly manner towards his fellow adventurers, and conversely if the party is predominantly goodly he must behave evilly.
 
-During an adventure, a Grey Warden must alternate his casting of goodly and evil miracles, although he may cast neutral miracles at any time. Casting two miracles of good or evil alignment in succession means that the grey warden forever loses the ability to cast miracles of the neglected alignment. The exception to this is Spirit Warriors and Wayfinders, who must ensure that at the start of each day they have the same amount of power or Good and Evil spiritual innates. They may then cast freely, but must still clearly and obviously be maintaining the balance.
+During an adventure, a Grey Warden must alternate his casting of goodly and evil miracles, although he may cast neutral miracles at any time. Casting two miracles of good or evil alignment in succession means that the grey warden forever loses the ability to cast miracles of the neglected alignment. The exception to this is Spiritual Warriors and Wayfinders, who must ensure that at the start of each day they have the same amount of power of Good and Evil spiritual innates. They may then cast freely, but must still clearly and obviously be maintaining the balance.
 
 Even the smallest infraction of their codes should result in the Warden losing the capacity to cast good or evil powers for the remainder of the day. This is akin to a Paladin’s extreme devotion, and should be enforced harshly.
 

@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
-title: "1/2 Level Loss (Curse of Unliving) )"
+title: "1/2 Level Loss (Curse of Unliving)"
 stats:
   Available To: "Evil Witch"
   Cost: "40pts"

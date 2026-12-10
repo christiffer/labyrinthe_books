@@ -4,8 +4,8 @@ stats:
   Level: "8th (12sp)"
   Alignment: "Good"
   Sphere: "Major Dismissal / Healing"
-  Range: ""
-  Duration: ""
+  Range: "Touch"
+  Duration: "Instant"
   Gesture: "Kneel & touch target, while sprinkling Holy Water across them"
   Verbal: "“Spirits of undeath thou art banished from this place, by my power and the powers of light I bid thy touch and taint begone. By the power vested in me I drive thee from this body, let not thy corrupt touch mock this soul. Return now to the dark pits of the Netherworld from whence you came and release your unholy hold from the form before me!”"
 description: |-

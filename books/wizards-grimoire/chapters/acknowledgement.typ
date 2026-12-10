@@ -1,1 +1,5 @@
-// To do: a conversion chunk of #54.
+#import "/books/lib/markdown.typ": prose
+
+= Acknowledgements
+
+#prose(read("../text/acknowledgement.md"))

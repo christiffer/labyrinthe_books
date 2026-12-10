@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Spirits (Other)"
+stats:
+  Available To: "1st Class Pure Priest"
+  Cost: "50pts"
+description: |-
+  Grants discern associated spirits [other] with a 1” range, it Costs 3 TBLP per use.

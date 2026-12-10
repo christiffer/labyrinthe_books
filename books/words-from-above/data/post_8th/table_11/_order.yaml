@@ -1,0 +1,7 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- immunity_to_non_standard_undead_touch_effects
+- invoke_deity
+- enhanced_chosen_of_the_faithful
+- expertise_major_sphere
+- power_forms

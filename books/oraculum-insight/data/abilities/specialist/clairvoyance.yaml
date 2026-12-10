@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Clairvoyance"
+stats:
+  Range: "40’"
+  TBLP: 3
+  Duration: "Instant / 2 seconds"
+  Immunities: ""
+description: |-
+  Allows the caster to take a 2 second glance at any point within 40’, whether through solid walls, behind closed doors, etc. It does not provide a light source.

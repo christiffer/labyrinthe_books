@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Inertia Barrier"
+stats:
+  Range: "Self"
+  TBLP: 24
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  The user is surrounded by a shimmering bubble, barely visible to the normal eye. This barrier turns all physical objects away, and is completely impenetrable to anything with a physical component, including creatures. However, while active the user may do nothing bar speak or move at a slow walking speed. It does not allow the user to push past people or push people or monsters out of the way.

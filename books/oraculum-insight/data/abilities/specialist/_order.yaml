@@ -1,0 +1,37 @@
+# Order of the specialist neuronic abilities, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it). Names are file
+# names without the extension.
+- adrenaline_rush
+- auric_sight
+- blade_of_the_minds_eye
+- clairvoyance
+- cloud_the_mind
+- chameleon
+- deep_probe
+- detonate
+- disorientation
+- displacement
+- domination
+- forget
+- fumble
+- glimpse_of_danger
+- greater_clairvoyance
+- greater_forget
+- greater_telekinesis
+- improved_message
+- improved_telepathy
+- inertia_barrier
+- inertia_shield
+- intellect_fortress
+- intestinal_fortitude
+- invisibility
+- locational_detect_possible_neuronic_activity
+- major_precognition
+- mastery
+- memory_death
+- mental_destruction
+- mental_expansion
+- mind_over_body
+- mind_shield
+- mindspin
+- network_of_pain

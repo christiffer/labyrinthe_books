@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mental Expansion"
+stats:
+  Range: "Self"
+  TBLP: 12
+  Duration: "Special"
+  Immunities: ""
+description: |-
+  This neuronic ability allows the user to cause a temporary, published neuronic durational ability with a duration of at least 5 minutes to last for longer. This ability is called and used when the ability to be ‘expanded’ is running out.
+
+  The duration may be continued for blocks of 5 minutes costing the base tblp cost of the expanded ability with each 5 minutes of renewal. Neural Foci and other damage reducing skills may be applied to this tblp cost. No duration may be expanded beyond 3 times its original duration. In addition constant mental concentration is required to maintain this expanded effect and it is broken should the Neuronicist use any other mental / psionic / neuronic talents.

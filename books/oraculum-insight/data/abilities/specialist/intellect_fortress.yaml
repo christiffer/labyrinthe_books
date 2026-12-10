@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Intellect Fortress"
+stats:
+  Range: "Self"
+  TBLP: 15
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  The user retreats within themselves, erecting strong mental barriers against assault. For the duration, they gain an additional 6 Neuronic AC, but may not use non-self neuronic abilities. They also gain +1 resistance level for resisting neuronic level-based effects. More insidious neuronic powers which do not directly inflict damage, such as Psychic Crush, are not prevented by the use of this ability.

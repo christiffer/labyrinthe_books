@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Improved Telepathy"
+stats:
+  Range: "Unlimited"
+  TBLP: 12
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  One target known to the user or in sight of them receives a telepathic message as per Improved Message above. This message will span any distance, even plane-to-plane. After the message the recipient is Psi-Scanned, effectively allowing them to reply.

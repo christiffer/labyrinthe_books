@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Auric Sight"
+stats:
+  Range: "Self / 20’"
+  TBLP: 6
+  Duration: "5 Minutes"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user can see the auric colour and size of all minds within 20’, for the duration. Auric size is judged in a similar way to Spirit of Seeing – targets of 1st/2nd level are small, 3rd/4th medium, 5th/6th large and 7th+ level targets are deemed huge. This ability can be used in the dark, but not through solid objects.

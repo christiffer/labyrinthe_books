@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
 title: Suspend Life
 stats:
-  Level: "7 (8sp)"
+  Level: "7th (8sp)"
   Alignment: "Evil"
   Sphere: "Universal"
   Range: "Touch"

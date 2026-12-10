@@ -2,7 +2,7 @@
 title: "Halt Undead"
 stats:
   Level: "2sp"
-  Alignment: "Goodly"
+  Alignment: "Good"
   Sphere: "Minor Dismissal"
   Range: "20’"
   Duration: "10 sec / til struck"

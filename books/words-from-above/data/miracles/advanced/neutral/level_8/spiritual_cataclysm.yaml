@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
 title: "Spiritual Cataclysm"
 stats:
-  Level: "8th (16 spirits)"
+  Level: "8th (16sp)"
   Alignment: "Neutral"
   Sphere: "Major Forces"
   Range: "Touch"

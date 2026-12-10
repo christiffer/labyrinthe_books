@@ -1,1 +1,3 @@
-// Placeholder: written by its conversion chunk (#42).
+#import "/books/lib/markdown.typ": prose
+
+#prose(read("../../text/tendencies_2.md"))

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Cleansing Fire
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 15 minutes
+  Pre Requisites: Cure Disease
+  Fields: Summer, Deserts, Mother Nature
+  Verbal: “May cleansing fires burn within [me/thee] and burn away plague”
+description: |-
+  **Notes:** Target becomes immune to Disease for the duration. If cast upon someone who is already afflicted by a disease, this will allow the target to function as if not diseased for the duration, but once the evocation ends the disease will continue from its previous point. May only be cast upon self, or upon a recipient of the 0 EP evocation “*Joining*”.

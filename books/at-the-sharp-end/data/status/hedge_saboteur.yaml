@@ -13,13 +13,13 @@ stages:
       Discern Circle Member. Requires 30 seconds talking to an individual about Baronial matters. This is a physical informational effect.\
       Is considered Hedge and is thus Ostracised within the Baronies.
   - stage: "Two: Seditionist"
-    cost: "+80"
+    cost: "+80pts"
     table: 5
     effects: |-
       Gains +3/1 life\
       Gains immunity to any informational effect that would reveal they are a Hedge/directly opposed to the Circle.
   - stage: "Three: Saboteur"
-    cost: "+50"
+    cost: "+50pts"
     table: 7
     effects: |-
       Gains +6/2 (total) life.\

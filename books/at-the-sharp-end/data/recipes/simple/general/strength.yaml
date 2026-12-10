@@ -2,7 +2,7 @@
 title: "Strength"
 stats:
   Difficulty Level: "4"
-  Cost per dose: "60G"
+  Cost per dose: "60₲"
   Ingredients: "Distilled Ogre’s Blood"
 description: |-
   Grants +1 stacking Strength (max +2) for 5 minutes, during which time drinker has ‘Brute’ level intelligence, may not cast or use neuronics or weapon masteries. At end of duration inflicts 12 tblp kick-out.

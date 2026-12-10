@@ -11,13 +11,13 @@ stages:
     effects: |-
       Gains a physical Major Prayer about cultures/societies/archaeology and general matters an explorer may be aware of – 3/day.
   - stage: "Two: Pioneer"
-    cost: "+70"
+    cost: "+70pts"
     table: 5
     effects: |-
       Gains Linguist skill as per Scholar (after 5 minutes exposure to an unknown language can speak/understand the language at pigeon speed using small/simple words). If already owned then no longer needs to speak at pigeon speed as becomes fluent in the language quickly.\
       +3/1 life.
   - stage: "Three: Voyager"
-    cost: "+60"
+    cost: "+60pts"
     table: 7
     effects: |-
       Major Prayer from Stage 1 can now be used 1/15 minutes while exposed to the society/situation. This does not work on wards/similar, but on cultural matters/iconology or the like it is fine.\

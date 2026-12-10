@@ -13,14 +13,14 @@ stages:
       Gains a Physical Psi-Scan 1/day.\
       Is fitted with a Conditioned Heart-Stop that triggers if they reveal Circle sensitive information or compromise its edicts.
   - stage: "Two: Spy"
-    cost: "+60"
+    cost: "+60pts"
     table: 5
     effects: |-
       Gains a second Physical Psi-Scan innate.\
       Is now immune to informational effects that reveal the Infiltrator’s loyalty to the Circle, except from Circle members.\
       Gains a physical Befriend 1/day that requires 5 minutes talking to the target. There is no “retribution” associated with this.
   - stage: "Three: Infiltrator"
-    cost: "+60"
+    cost: "+60pts"
     table: 7
     effects: |-
       Gains a third Physical Psi-Scan innate.\

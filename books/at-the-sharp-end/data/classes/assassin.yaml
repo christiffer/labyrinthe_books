@@ -28,7 +28,7 @@ tables:
       - [7, "", "", One specialist skill]
       - [8, "", 1st mastery dagger, One specialist skill]
 levels_note: |-
-  Maximum Armour Class is 7. Assassins may wear armour any sort of armour and may use a shield.
+  Maximum Armour Class is 7. Assassins may wear any sort of armour and may use a shield.
 
   **Conditioned Heart-Stop**\
   At 3rd level Assassins are implanted with a conditioning by their trainer, which will stop their heart and kill them should they reveal details about the trainer, or of any contract the Assassin has undertaken, to any other than the ‘appropriate’ people – his superiors, assistants, or employers.

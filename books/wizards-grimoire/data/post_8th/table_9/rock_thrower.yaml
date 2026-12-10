@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rock Thrower"
+stats:
+  Available To: "1st Class 1st Colour Brown Wizard, 1st Class 1st Colour Brown Warlock"
+  Cost: "50pts"
+description: |-
+  May now inflict damage with thrown rock, in addition to Missile spell damage, so that caster may stack his damage grade with a thrown rock with the Missile hits. 'H' skill in magical (only) rocks granted. E.g. User has +1 strength, has bought +1 mastery H rocks – so rock inflicts physical/magical Triple, in addition to 8 HTK from casting Supermissile.

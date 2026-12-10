@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Empowered Weapon"
+stats:
+  Available To: "Any"
+  Cost: "50pts"
+description: |-
+  From Empower Weapon – any weapon used is now +0 magical.

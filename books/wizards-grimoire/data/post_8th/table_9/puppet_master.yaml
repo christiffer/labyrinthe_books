@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Puppet Master"
+stats:
+  Available To: "1st Class 1st Colour Bronze Wizard, 1st Class 1st Colour Bronze Warlock"
+  Cost: "120pts"
+description: |-
+  Published Thrall spells are now cast with an additional free rune. This is cumulative with Expertise ability, whereby 1st rule affects targets with 5th level resistances.

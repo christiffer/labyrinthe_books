@@ -1,0 +1,36 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- apprentice_bonding
+- snap_cast
+- rune_weaver
+- pure_meditation
+- 9th_level_mana_and_casting
+- elemental_champion
+- permanent_flow
+- senseless_vision
+- immunity_to_negation_of_an_embodied_sylph
+- puppet_master
+- power_of_fire
+- power_of_storms
+- ivory_champion
+- rock_thrower
+- liar
+- sanctity
+- discern_magical_illusion
+- mastery_of_waters
+- strength_of_magic
+- elementalist
+- over_the_rainbow
+- direction_and_purpose
+- sword_of_power_master
+- discern_immunity_to_informational_spells
+- sabre_of_light_and_truth_master
+- invisibility_specialist
+- call_location_shot_with_magic_and_super_missiles
+- call_location_shot_with_snowballs
+- colour_empowered_weapon
+- greater_empowered_weapon
+- even_more_spirits
+- enhanced_metal_resistance
+- elemental_warlord
+- elemental_master

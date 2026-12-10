@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tri-Colour"
+stats:
+  Available To: "1st Class Wizard, 1st Class Warlock"
+  Cost: "200pts"
+description: |-
+  Gains a third colour. This may not be the opposite to any owned already, and must be appropriate to the wizards alignment. May not hold dual colour.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Book Mage"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "80pts"
+description: |-
+  Requires an excellent spell book phys rep. If spends 1 minute in total concentration reading about the spell he is preparing to cast, the cost of that spell is reduced by 1 mana to a minimum of 1 mana. The cost reduction is only cumulative with the standard 'Expertise' abilities.

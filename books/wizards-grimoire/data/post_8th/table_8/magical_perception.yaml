@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magical Perception"
+stats:
+  Available To: "Power Master, Rogue"
+  Cost: "75pts"
+description: |-
+  As the Ranger ability of Perception but applies against magical effects only.

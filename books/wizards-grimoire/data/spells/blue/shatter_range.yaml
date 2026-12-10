@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shatter (Range)"
+stats:
+  Level: 2
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the powers of air I shatter that...”"
+description: |-
+  **Description:** As Shatter (Touch), bar range.

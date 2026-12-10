@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Stone Skin"
+stats:
+  Level: 7
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the gnomes of earth to imbue my skin with the strength of stone”"
+description: |-
+  **Description:** This spell is as per Stoneskin [Self] but confers +6 PAC and +6 Max AC [maximum 12] to the caster. They additionally become Immune to Bruising versus PAC.

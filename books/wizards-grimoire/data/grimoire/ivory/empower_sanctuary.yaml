@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Empower Sanctuary
+stats:
+  Level: 12
+  Colour: Ivory
+  Range: Special
+  Duration: Duration remaining on Sanctuary
+  Verbal: "“The Ivory Drake watches over this place - may my allies grow in strength, honour and courage in this Sanctuary!”"
+description: |-
+  **Description:** This spell empowers a previously cast Sanctuary spell such that the benefits to the caster’s Mark Allies are increased to the following extent:
+
+  - 25% Damage Reduction versus non-purely spiritual damage increases to 33.3%
+  - 9th Level resistance to magic becomes ‘+1 level of resistance to magic’.
+  - Chosen of the Dragon +2 DAC becomes ‘all allies gain +2 DAC’

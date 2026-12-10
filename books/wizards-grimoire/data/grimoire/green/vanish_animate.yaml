@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Vanish Animate
+stats:
+  Level: 13
+  Colour: Green
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“By all my powers and my mastery of the undines I command thee to Vanish!”"
+description: |-
+  **Description:** One animate target within range vanishes completely, in a way similar to the Standard spell Vanish. For the duration they are deemed not to exist for any purpose – durational effects upon them will resume from where they left off when they reappear, and the target will hardly be aware of their absence. Immunity to Involuntary Mystical Transportation effects grants immunity to this spell, and 1/2 effect magic or similar halves the duration. It should be noted that while Vanished objects effectively 'do not exist', thus items cannot be ‘called to hand’ from Vanish, etc.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Power Mancy"
+stats:
+  Available To: "Elysian Vivomancer"
+  Cost: "+90pts"
+description: |-
+  From Lesser Power Mancy: May now cast any available published spell or miracle ’mantically, from casting up to 6th level ’mantically.

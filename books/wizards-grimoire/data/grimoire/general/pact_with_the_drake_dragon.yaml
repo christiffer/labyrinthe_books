@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pact with the … Drake / Dragon"
+stats:
+  Level: 4
+  Colour: "Any"
+  Range: "Self"
+  Duration: "See below"
+  Verbal: "“May the Dragon/Drake of ...(element) bear witness to my actions, I embrace the magic, I call to it, to further me in my goals, actions and dreams this day”."
+description: |-
+  **Description:** This stackable glyph will grant the caster a boon from his Dragon or Drake. This takes the form in game terms equivalent to the innate powers granted to the Elves / Draves of the respective Dragon / Drake. Obviously only Elves and Draves with an established Mana Dragon or Drake may be pacted. Thus this may not be used to gain Drowe, Winter, Wood, Faerie nor Seasonal Elf innates.
+
+  The first rune grants 4 levels of elven innates, each additional rune will grant +1 level of innates.
+
+  Thus 5 runes will grant 8th level magical innates. Whilst active the caster may not recover the mana spent on this spell, without it ending the Pact early. This spell may only be learnt and cast once per colour held and if purchased with points comes with a set of 5 runes. Should the Mage hold more than one, each colour must be learnt separately.
+
+  This spell can only grant one set of innates each day. It is not possible to cast it, use the innates, remove it, and re-cast it for a new set of innates.
+
+  The duration of the spell is based on the number of runes cast:\
+  1 Rune – One Hour\
+  2 Runes – Three Hours\
+  3 Runes – Six Hours\
+  4 Runes – 12 Hours\
+  5 Runes – 24 Hours\
+  It is not possible to cast this spell with greater than 5 runes.\
+  This spell stacks with normal Elven innates but is not multiplied by x2/3 innates or similar abilities.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8)

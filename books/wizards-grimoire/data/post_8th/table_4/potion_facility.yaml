@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Potion Facility"
+stats:
+  Available To: "Power Master"
+  Cost: "80pts"
+description: |-
+  May now drink up to eight 6pt healing potions per day as per Monk class.

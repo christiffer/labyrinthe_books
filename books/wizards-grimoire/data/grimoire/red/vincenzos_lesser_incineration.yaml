@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Vincenzo's Lesser Incineration"
+stats:
+  Level: 10
+  Colour: "Red"
+  Range: "10'"
+  Duration: "Instant"
+  Verbal: "“Salamanders of fire I command thee to consume my foe’s eyes with absolute heat!”"
+description: |-
+  **Description:** One target within the short range has their eyes burnt out, as per the Incineration spell listed above, with Immunity to Fire (1/2 effect magical fire) granting complete immunity to this spell. This spell causes no damage.

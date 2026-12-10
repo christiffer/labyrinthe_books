@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Knight"
+stats:
+  Available To: "Warlock, Power Master"
+  Cost: "+80pts"
+description: |-
+  From Elemental Squire: +4mana [from +2] for own colour offensive glyphs, +6/2 life [from +3/1], +1 MAC against spells of own colour only. May not acquire additional specialist glyphs slots past those owned at 1st level.

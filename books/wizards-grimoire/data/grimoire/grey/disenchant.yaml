@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Disenchant
+stats:
+  Level: 10
+  Colour: Grey
+  Range: 20’
+  Duration: 60 seconds
+  Verbal: "“May magic be banished from this …… for a while.”"
+description: |-
+  **Description:** For the duration of this spell one piece of non-animate magic is considered ‘Negated’. It loses all magical properties; this would include lines, magical wardings and the similar, if they would be normally removed by a Dispel glyph.

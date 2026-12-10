@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Facility with Armour"
+stats:
+  Available To: "1st Class Wizard, 1st Class Warlock"
+  Cost: "75pts"
+description: |-
+  May wear any magical master crafted plate armour.

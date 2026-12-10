@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fire Trick"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "20'"
+  Duration: "Up to 5 Minutes"
+  Verbal: "“Mighty Dragon of Fire grant fury to these flames that the [Nth] to cross thy threshold shall truly know thy hospitality.”"
+description: |-
+  **Description:** This spell must be cast on an active Wall of Fire, and causes the wall to implode with great force into the Nth person to actively cross through the wall, as specified when casting (e.g. the first, second, third or even tenth person could be specified). Any actually within the Wall of Fire as this spell is cast are not counted. The implosion destroys the Wall of Fire but inflicts 36/6 magical fire damage to the unfortunate target, plus a magical Halt, which takes effect at the caster's skill level.

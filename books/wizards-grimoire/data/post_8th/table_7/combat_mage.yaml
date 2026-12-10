@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Combat Mage"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "80pts"
+description: |-
+  The wizard may now only cast spells directly relating to combat (e.g. Shatter, Lightning Bolt, Rockskin, etc.). However, all glyphs cast now cost 1 mana less, not stacking with any other reduction, bar Expertise, to a minimum 1 mana. Additionally, the Wizard may now buy post 8th ALL abilities that typically exclude Wizard, e.g. Strength, War Cries and similar.

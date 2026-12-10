@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trick of the Eye"
+stats:
+  Level: 8
+  Colour: "Ebony"
+  Range: "20ft"
+  Duration: "5 minutes"
+  Verbal: "“May Ebon mists rise and confound your sight”"
+description: |-
+  **Description:** Causes the target’s vision to become obscured and confused. This prevents them using any ranged effects beyond a distance of 10ft. Enhanced Perception grants immunity, as does Immunity to Blindness.

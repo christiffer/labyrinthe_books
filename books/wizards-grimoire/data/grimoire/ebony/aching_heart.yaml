@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Aching Heart"
+stats:
+  Level: 1
+  Colour: "Ebony"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“May your Heart be broken by these words”"
+description: |-
+  **Description:** This spell allows the next 'Pain' spell [2 mana] to be cast by the Wizard to be altered slightly such that it targets the victim's chest as well as TBLP. As such it will inflict 12 TBLP and 12pts to the chest. Resistances to Ebony Mana and Resistances to Pain, etc, apply as normal.

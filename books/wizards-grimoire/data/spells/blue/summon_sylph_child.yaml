@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Sylph 'Child'"
+stats:
+  Level: 6
+  Colour: "Blue"
+  Range: "N / A"
+  Duration: "5 Minutes"
+  Verbal: "“By the power at my command I summon the element of air, come forth child of air I conjure thee, let a sylph of air appear”"
+description: |-
+  **Description:** Summons a Sylph with 10 hits which inflicts 6pt Single by Unarmed Combat.

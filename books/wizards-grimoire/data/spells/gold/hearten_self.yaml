@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hearten (Self)"
+stats:
+  Level: 6
+  Colour: Gold
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Golden Drake, strengthen my heart with your power”"
+description: |-
+  **Description:** This spell temporarily grants immunity to all forms of non-spiritual domination, non-spiritual fear and non-spiritual paralysis. If the caster is still mobile he may cast this spell after another spell has affected him, e.g. if he is not paralysed.

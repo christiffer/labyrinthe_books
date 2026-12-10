@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Dessication
+stats:
+  Level: 9
+  Colour: Green
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“May the Green Dragon deny thee thy fluids, let thy body dry and fail... Dessication!”"
+description: |-
+  **Description:** This spell delivers 24 points of TBLP damage and 4 points per location to a flesh and blood target and ignores magical armour class. The only exception to the flesh and blood rule are creatures who are made up of water and are not flesh and blood, who instead receive double the damage from the attack. Monsters suffer 8 hits from this spell, or 16 if they are an aquatic elf, an undine, et cetera...

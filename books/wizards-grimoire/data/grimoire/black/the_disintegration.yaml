@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Disintegration"
+stats:
+  Level: 10
+  Colour: "Black"
+  Range: "Special"
+  Duration: "Instant"
+  Verbal: "“By the powers of the shades of dark let there now be a disintegration!”"
+description: |-
+  **Description:** All objects which can be disintegrated on the below list which are within line of sight and within 20' are disintegrated as the Disintegrate (R) spell. Note that for the purpose of this spell, living or animate undead creatures do not obstruct line of sight, neither do objects which are disintegrated by this spell.
+
+  1: Weapons\
+  2: Armour\
+  3: Shields\
+  4: Potion Bottles\
+  5: Treasure\
+  6: Non supernatural paperwork.
+
+  This spell does not affect the casting wizard's possessions. It will not affect non-'system relevant' clothing and similar objects – (a rule that applies to all effects in the Labyrinthe system!).

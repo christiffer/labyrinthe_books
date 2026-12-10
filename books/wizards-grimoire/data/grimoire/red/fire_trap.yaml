@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fire Trap"
+stats:
+  Level: 5
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "Until Disturbed / End of Adventure"
+  Verbal: "“Here I leave fire to greet those who are not welcome.”"
+description: |-
+  **Description:** The next person to pass through the portal upon which this has been placed receives a Fire Blast. Alternatively the Fire Trap may be placed upon an opening or closing object and is activated the next time someone opens or closes the object, even if it is the caster. Only one Fire Trap or Greater Fire Trap (see below) may be set on any one portal or object at any one time. The spell will automatically fade at the end of the adventure in which it was cast. Once the Fire Trap has been set the object may not be moved by any means without the trap going off. If cast by a Red Wizard with Fire Blast Expertise it costs only 4 mana to cast.

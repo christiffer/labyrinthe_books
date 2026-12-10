@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Super Plate (Self)"
+stats:
+  Level: 10
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“May the gnomes of the earth imbue my skin with the strength of Adamantium!”"
+description: |-
+  **Description:** This spell grants the caster magic and physical armour class to his maximum armour class or 10, whichever is higher.

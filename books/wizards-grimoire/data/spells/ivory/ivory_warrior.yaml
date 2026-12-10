@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ivory Warrior
+stats:
+  Level: 8
+  Colour: Ivory
+  Range: Self
+  Duration: 30 minutes
+  Verbal: "“May the Ivory Drake grant me the might of her champion, let the power enter my form and strengthen my purpose to that of X men”"
+description: |-
+  **Description:** Each glyph that the wizard activates on himself at the time of casting strengthens them, turning them into a mighty war machine. For each additional glyph used, the verbal changes to granting the power of 3, 4 or more men. Once the spell has been cast it cannot be added to until the previous spell expires. As with all stackable spells each glyph must be dispelled, and until all glyphs have been dispelled the spell remains at full potency.
+
+  | Glyphs Cast | Max A/C increase | Life increase | Additional DAC |
+  | --- | --- | --- | --- |
+  | 1 | +1 | +6/2 | +1 |
+  | 2 | +2 (Total) | +12/4 | +2 (Total) |
+  | 3 | +3 (Total) | +18/6 | +3 (Total) |
+
+  Each additional glyph adds +6/+2 life points, +1 maximum armour class (up to a maximum armour class of 12) and 1 point of Dexterity armour class.
+
+  **Note:** none of the additional life points may be spiritually cured. The life from this spell is non-stacking with other temporary life-increases except those granted by other Ivory spells.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8). Not more than 6 runes may be benefited from at any one time.
+
+  **Expertise:** May now cast this spell for 7 mana for the 1st rune, and 6 mana for each additional rune.

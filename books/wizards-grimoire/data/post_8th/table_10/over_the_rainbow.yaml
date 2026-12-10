@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Over the Rainbow"
+stats:
+  Available To:
+    - "1st Colour Grey Wizard"
+    - "1st Class Wizard with Grey as a Colour"
+  Cost:
+    - "125pts"
+    - "125pts"
+description: |-
+  Now gains one specialist slot in each 'New Colour' colour of magic: Ebony, Ivory, Bronze, Gold, Silver, Jade, and Onyx.
+
+  This slot may be filled by any Advanced Grimoire spell of the appropriate colour. Although each spell may be learnt with points, costing 10pts+5pts / mana point, it may also be filled via any other method, e.g. Teaching Scrolls.
+
+  May not acquire Elementalist, above. Not available with Chromatic Wizard. Those spells learnt may not be of an opposite colour should another colour be held. The wizard must also be the correct alignment to cast Jade and Onyx.

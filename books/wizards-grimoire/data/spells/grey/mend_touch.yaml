@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mend (Touch)"
+stats:
+  Level: 1
+  Colour: Grey
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By the powers of the elements I mend this...”"
+description: |-
+  **Description:** This spell mends one normal item that does not exceed 27 cubic feet in volume that has been shattered or similarly broken, but not disintegrated.

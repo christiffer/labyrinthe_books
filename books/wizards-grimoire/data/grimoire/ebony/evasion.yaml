@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Evasion"
+stats:
+  Level: 4
+  Colour: "Ebony"
+  Range: "Self"
+  Duration: "Max 30 seconds"
+  Verbal: "“I travel this way unseen by magic!”"
+description: |-
+  **Description:** This spell allows the caster to 'evade' a static magical effect, typically a 'line' or warding - In a similar way to the Ghost Scout skill. The caster is able to cross the line without triggering its effects. This is a one-shot use and further transgressions will trigger the warding / effect.

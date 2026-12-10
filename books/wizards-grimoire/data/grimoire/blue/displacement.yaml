@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Displacement"
+stats:
+  Level: 11
+  Colour: "Blue"
+  Range: "20ft"
+  Duration: "Instant"
+  Verbal: "“May the lords of air grasp that “object” and carry it from there to here”"
+description: |-
+  **Description:** Causes one object that does not contain a spirit to be shifted from its present location to the caster’s hands.

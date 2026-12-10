@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "9th Level Mana & Casting"
+stats:
+  Available To:
+    - "1st Class Warlock"
+    - "1st Class Wizard"
+    - "1st Class Sorcerer"
+  Cost:
+    - "125pts"
+    - "150pts"
+    - "150pts"
+description: |-
+  May now calculate their mana and [skill] casting level at one level higher.

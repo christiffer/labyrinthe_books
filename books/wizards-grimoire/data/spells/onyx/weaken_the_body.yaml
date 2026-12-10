@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Weaken the Body"
+stats:
+  Level: 10
+  Colour: "Onyx"
+  Range: "20ft"
+  Duration: "5 Minutes"
+  Verbal: "“The might of the onyx dragon grips your flesh and weakens your body”"
+description: |-
+  **Description:** Causes the target to suffer 25% more damage from any magical attack. This applies vs pure weapon blows, but not those with a physical component. Immunity to Involuntary Shape-shifting applies.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Repulsion"
+stats:
+  Level: 2
+  Colour: "Gold"
+  Range: "20'"
+  Duration: "Almost Instant"
+  Verbal: "“The Gold Drake repels thee!”"
+description: |-
+  **Description:** As per the 10mp spell Warding but flings back one target a total of 40' (14 paces) regardless of the number of hits/levels of resistance that it possesses. Target is stopped by contact with solid objects, at which point the target is released.

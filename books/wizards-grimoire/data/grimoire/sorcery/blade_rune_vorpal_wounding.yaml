@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade Rune - Vorpal Wounding"
+stats:
+  Level: 10
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By my arts and sorcery I inscribe this rune of Vorpal Wounding upon this blade - let any struck feel their body rip and tear.”"
+description: |-
+  **Description:** This spell may be cast on any bladed weapon, with the caster inscribing a magical rune on the weapon (if even with his finger) as the spell is cast. When wielded by the caster, a weapon bearing a Vorpal Wounding rune inflicts wounds which cannot be fully healed. This means 1 point of damage per damage grade may not be healed until the target has a good night’s sleep. This spell cancels any other Blade Rune spell active on the target weapon when cast.

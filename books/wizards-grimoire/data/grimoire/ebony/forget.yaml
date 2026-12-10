@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Forget"
+stats:
+  Level: 5
+  Colour: "Ebony"
+  Range: "20'"
+  Duration: "30 seconds – memory loss is permanent"
+  Verbal: "“Let mist cloud thy thoughts... Forget!”"
+description: |-
+  **Description:** The target instantly forgets the events of the last 30 seconds, as per the neuronic power of the same name. Immunity to Forget applies and Resistance to Ebony Mana reduces the amount of memory lost.

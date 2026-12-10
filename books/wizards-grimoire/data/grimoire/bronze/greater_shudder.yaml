@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Shudder"
+stats:
+  Level: 12
+  Colour: "Bronze"
+  Range: "20’'"
+  Duration: "5 Minutes"
+  Verbal: "“The might of the Drake, will cause your body to shake, tremble and fail under my power...Greater Shudder.”"
+description: |-
+  **Description:** The target of the spell suffers a drop in Dexterity armour class of 12 points, caused by uncontrollable shakes. This can negate Physical armour class, but will not drop the total armour class below 0. If this is cast on a monster then it decreases the monsters hits by 24, though typically monsters will be set with AC - and it is from that that the AC will be deducted. The minimum number of hits that a monster can be left with is 1, as clearly this spell cannot kill, but merely increase the amount of damage that the victim receives during combat. Immunity to Dexterity Drain or Immunity to Domination Effects applies.

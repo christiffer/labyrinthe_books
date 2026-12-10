@@ -1,0 +1,23 @@
+# Order of the White Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- crystallise_touch
+- crystallise_range
+- slip
+- light_step
+- super_snowball
+- the_brilliant_glare
+- javelin_of_ice
+- chill_wind
+- allied_light
+- sheet_of_ice
+- bedazzle
+- plasma_blade
+- plasma_streak
+- rogers_boots_of_ice
+- invisibility
+- sabre_of_light_and_truth_other
+- dazzling_lights
+- frost_blade
+- glacier_field
+- touch_of_light
+- heart_of_ice

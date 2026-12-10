@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Dragon’s Breath – Stage Two"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "+250pts"
+description: |-
+  From Stage One: May now use the free spell to cast standard spells of own colour up to 6th level. For stackable runes, only one rune is gained for free. May not leave the Wizard bracket.

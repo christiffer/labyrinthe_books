@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Negation of an Embodied Sylph"
+stats:
+  Available To: "1st Class 1st Colour Blue Wizard, 1st Class 1st Colour Blue Warlock"
+  Cost: "50pts"
+description: |-
+  Elementals embodied by the wizard are not cancelled by contact with other elementals, nor do they negate them.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cloak of Shadows"
+stats:
+  Level: 9
+  Colour: "Black"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Let shadow cloak and hide my form from all.”"
+description: |-
+  **Description:** May only be cast in an area of heavy shadow or darkness. While the caster remains in these conditions he becomes invisible to normal, physical sight. Should the caster touch a light source, enter an area which is lit by more than weak candlelight, run, attack or cast a spell (or other supernatural power), the spell is broken and he becomes visible.

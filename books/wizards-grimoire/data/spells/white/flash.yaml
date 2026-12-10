@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Flash"
+stats:
+  Level: 0
+  Colour: "White"
+  Range: "20'"
+  Duration: "5 Seconds"
+  Verbal: "“Embodiment of light come to me... Flash!”"
+description: |-
+  **Description:** By casting this spell the wizard creates a bright flash of light (equivalent to a Light spell) which counteracts magical Darkness for its 5-second duration.

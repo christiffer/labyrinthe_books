@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warlock Specialist I"
+stats:
+  Available To: "Warlock"
+  Cost: "50pts"
+description: |-
+  Gains +2 (total) non-grey non-opposite combat spells into capacity.

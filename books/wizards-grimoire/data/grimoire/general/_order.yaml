@@ -1,0 +1,15 @@
+# Order of the General Magic spells in the Advanced Grimoire, as printed.
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- empower_weapon
+- pact_with_the_drake_dragon
+- elemental_sight
+- bind_elemental
+- elemental_warding
+- arm_elemental
+- elemental_shift
+- embody_elemental
+- aura_of_defence
+- mana_form
+- elemental_port
+- summon_elemental_champion
+- palewises_reforge_the_fallen_child

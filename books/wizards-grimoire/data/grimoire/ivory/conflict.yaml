@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Conflict
+stats:
+  Level: 8
+  Colour: Ivory
+  Range: Self
+  Duration: 12 hours
+  Verbal: "“Mighty Ivory Drake witness now as I call to you to aid me in this conflict. May…name… know your power and my honour.”"
+description: |-
+  **Description:** This glyph grants the caster the effects of a Sanctuary spell but only against the nominated target. There are no restrictions on how far the caster may travel and benefit from this glyph.
+
+  **Note:** This glyph may be specifically enhanced by published spells that would normally affect a Sanctuary spell, but with the changes only affecting in regards to the target of the spell.
+
+  It is necessary within the verbal to name the target. This must be their given name, though it need not specifically be their ‘true’ name. If this glyph is cast within line of sight of the target then in place of the name the caster may use ‘you’.

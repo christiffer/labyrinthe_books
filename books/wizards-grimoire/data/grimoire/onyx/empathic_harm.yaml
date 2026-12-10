@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Empathic Harm
+stats:
+  Level: 5
+  Colour: Onyx
+  Range: Touch
+  Duration: 10 seconds
+  Verbal: "“With the Strength of the Onyx Dragon I claim the life that sustains your body.”"
+description: |-
+  **Description:** When cast on a helpless (or willing) target the caster can drain their life to heal themselves. For every 3 life drained from the target they may heal themselves 1 point of damage. It takes 1 second to drain 3 life (1 Hit), although TBLP and Loc may be drained at the same time. Resistances to Empathic Harm double the time taken to drain the life.

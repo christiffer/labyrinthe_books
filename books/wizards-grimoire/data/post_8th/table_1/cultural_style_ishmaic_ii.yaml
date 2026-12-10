@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cultural Style Ishmaic II"
+stats:
+  Available To: "Ishmaic Mana User"
+  Cost: "+20pts"
+description: |-
+  From Cultural Style I: Now also applies to summoned magical weapons, such as Sword of Power.

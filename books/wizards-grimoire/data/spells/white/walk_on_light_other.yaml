@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on Light (Other)"
+stats:
+  Level: 4
+  Colour: "White"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Sprites of light grant this person the power to walk on light”"
+description: |-
+  **Description:** As Walk on Light (Self).

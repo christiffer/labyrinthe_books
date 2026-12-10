@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Additional Level of Mana and Casting"
+stats:
+  Available To: "Any 1st Class Mana User"
+  Cost: "200pts"
+description: |-
+  This ability grants an additional level for mana and casting that is not cumulative with any other base level increase, e.g. 9th level mana and casting. This ability is useable by classes such as Power Masters, Rogues etc.

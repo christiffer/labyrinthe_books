@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Evoke Greater Portal Guardian"
+stats:
+  Level: 18
+  Colour: "Sorcery"
+  Range: "N/A"
+  Duration: "Until Slain"
+  Verbal: "“Mighty Portal Guardian I evoke thee, come hither now, heed my commands and guard this way lest I be angered and cast thee down!”"
+description: |-
+  **Description:** As per Evoke Portal Guardian, above, bar the creature has 50htk and possesses +2 grades of strength.

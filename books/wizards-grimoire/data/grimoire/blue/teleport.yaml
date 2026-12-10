@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Teleport"
+stats:
+  Level: 10
+  Colour: "Blue"
+  Range: "Special"
+  Duration: "Instant / 2 seconds"
+  Verbal: "“May the greater powers of air, teleport me to...”"
+description: |-
+  **Description:** As 6 mana point Standard spell Blink in all manners except the range is anywhere on the wizard's current plane of existence, even if it is out of line of sight with the following restrictions:
+
+  The wizard must have seen, on this adventure, the destination before, have the destination within line of sight, live there (i.e. a location not involved with the adventure which may be known as the wizard's home) or have memorised the location. It costs 5pts post 8th to memorise a location other than home, per location memorised. The referee of the location must have signed the ability onto your character card. If you have a location signed onto your card and are on an adventure not being run by the same referee who signed the location onto your card, then the is within their rights to disallow that location as a point to which you may teleport. In case of dispute, the player is assumed to have teleported home. This spell is affected by the Advanced Grey spell of Phase Trap, which is described under Grey Magic in The Advanced Grimoire, starting on page 73.
+
+  If this glyph is used twice within an hour, the stresses on the body are such that the caster takes casting damage as if the glyph were two levels higher. This applies to multiple uses, so that a third time in an hour the casting damage would be calculated as four levels higher, and so on. This in no way increases the actual mana cost of the spell. This rule applies to Mass Teleport, Plane Shift, and Mass Plane Shift below, plus Elemental 'Port above, and to combined castings of any of these spells.

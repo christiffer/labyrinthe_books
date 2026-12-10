@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Words of Death"
+stats:
+  Level: 16
+  Colour: Bronze
+  Range: "20'"
+  Duration: "2 Minutes"
+  Verbal: "“Hear now my Words of Death”"
+description: |-
+  **Description:** As long as the wizard does not move from where they stand and they keep talking to the target then the target will suffer the effects of a magical disorder, which progresses at the following rate:
+
+  Up to 1 minute: they become too weak to move or cast, and collapse\
+  After 1 minute: they are unconscious\
+  After 2 minutes: they die
+
+  This spell is broken if the wizard takes damage, casts another spell or moves from where he is standing, and then the mana is wasted. The spell is not broken should the target be struck, however. As this produces effects like a disease, any creatures that are immune to disease are not affected by this spell.
+
+  **Expertise:** May now cast this spell for 14 mana.

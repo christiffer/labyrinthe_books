@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Crystallise (Range)"
+stats:
+  Level: 2
+  Colour: "White"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty cold freeze and crystallise that...”"
+description: |-
+  **Description:** Should the item be struck or used to strike a physical blow at any point during the duration of the spell it shatters as per the 2 mana Standard Blue glyph Shatter. Non-supernatural items only.

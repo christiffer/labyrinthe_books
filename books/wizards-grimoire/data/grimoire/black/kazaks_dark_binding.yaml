@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Kazak's Dark Binding"
+stats:
+  Level: 4
+  Colour: "Black"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By all my power and the powers of darkness I bind this shade into this...”"
+description: |-
+  **Description:** Binds a normal Shade 6 (which must have been under the caster's control) into a non-supernatural weapon. Weapon now inflicts +0 black mana damage and may be used to additionally cause Disintegrate (Touch) by blow. The shade bound into the weapon counts as a Shade 6 for dispelling/negating.

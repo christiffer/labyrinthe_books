@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Traitor's Shield
+stats:
+  Level: 6
+  Colour: Ivory
+  Range: Self
+  Duration: Adventure
+  Verbal: "“May the Ivory Drake shield me from the acts of a traitor”"
+description: |-
+  **Description:** This spell only works if the wizard is attacked by a creature/character who previously on the adventure was marked as being an ally by the Mark Ally spell. Should that ally subsequently attack the caster, the caster benefits as follows:
+
+  1: Armour class rises to the maximum armour class of the wizard against attacks from the traitor – this means Magical, Physical and Dexterity armour class.
+
+  2: The wizard gains 18 TBLP and 3 life per location with respect to damage from the Traitor, and the Traitor only. These extra life points cannot be cured by spiritual means.

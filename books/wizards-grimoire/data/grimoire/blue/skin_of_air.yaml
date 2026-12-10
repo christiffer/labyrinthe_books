@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Skin of Air"
+stats:
+  Level: "3 (Self) / 4 (Other)"
+  Colour: "Blue"
+  Range: "Self/Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Sylphs of air bide here a time.”"
+description: |-
+  **Description:** The recipient of the spell is surrounded with a thin shell of pure air. This air is constantly replenished for the spell's duration, thus allowing the recipient to breathe, regardless of exterior interference - for example they may breathe underwater or where there is no air. Non-supernatural gasses and liquids are completely displaced by this spell, so that underwater the recipient will not even get wet. They are also shielded from the detrimental effects of gas clouds or similar, or other exterior effects which are based on breathing. However the spell is not capable of resisting forceful attacks, so could not prevent a jet of acid fired at the caster, or similar. As a side-effect it becomes impossible to use the Sniff (Discern Smell) skill while under the effects of this spell, nor Locational Sniff. This spell may be acquired for 40 points, which covers both the 3mp (Self) and 4mp (Other) variants. If for any reason the recipient of the spell would be harmed by it, the spell fails to no effect.

@@ -1,0 +1,17 @@
+# Order of the Ivory spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- replenish
+- see_through_mists_other
+- claw_of_the_drake
+- yossarians_might_of_the_drake
+- lesser_enhance_weapon
+- honour
+- conflict
+- ivory_strength
+- fury
+- armour_of_alator
+- ivory_armour
+- empower_sanctuary
+- oath
+- death_in_battle
+- hostile_sanctuary

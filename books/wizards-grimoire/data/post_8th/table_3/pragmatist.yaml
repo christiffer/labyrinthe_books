@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pragmatist"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "40pts"
+description: |-
+  May buy spells from the Advanced Grimoire, starting on page 53, at 5pts per mana point for spells of 10 mana or less, or 50pts +3pts per mana point above 10 for higher spells. May never use teaching scrolls.

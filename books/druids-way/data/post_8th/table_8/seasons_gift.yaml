@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Season's Gift"
+stats:
+  Cost: "60pts"
+  T: 8
+  Available To: "Any First Class"
+description: |-
+  From Chosen Field "Season". When casting evocations of the chosen field and in the relevant season gains 1 EP off the first evocation cast per 15 minutes, stacking with Chosen Field and Advocacy reductions to a minimum of 1. However when in the opposite season all evocations of the chosen field cost an additional EP to cast. e.g. A Druid with Chosen Field Summer could buy Season's Gift and gain 1 EP off Summer Field Evocations in Summer, but Summer Field evocations would cost an additional EP to cast in Winter.

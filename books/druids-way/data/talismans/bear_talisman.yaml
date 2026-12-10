@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Bear Talisman"
+stats:
+  Cost: "50 pts"
+  Available to: "Forest Guardian, Druid"
+description: |-
+  May not enter any bracket other than warrior but may now purchase 25% Cold Rages and 50% Berserk Rages from the tables as a first class warrior. May also purchase Strength and Staminas as a warrior sub-class but two tables later.

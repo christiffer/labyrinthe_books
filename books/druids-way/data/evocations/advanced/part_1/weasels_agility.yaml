@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Weasel’s Agility
+stats:
+  Level: 2
+  Range: Touch
+  Gesture: Pass hand over each body location
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Horned Man
+  Verbal: “May the world grant [me/thee] the agility of a weasel”
+description: |-
+  **Notes:** Target gains +2 DAC, which doubles to 4 while they are in full retreat (running away from the threat and not taking any offensive actions). To cast on other targets they must be benefiting from a Joining evocation from the caster.

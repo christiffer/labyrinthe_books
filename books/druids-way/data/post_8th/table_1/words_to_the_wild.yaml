@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Words to the Wild"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  The Druid may change their verbals slightly to incorporate their patrons/belief structure. The effects of the evocation being cast must still be clear and obvious, and the verbal may not be shortened.

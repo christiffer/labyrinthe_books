@@ -1,0 +1,16 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- improved_tell_wounds
+- sense_the_flow
+- chosen_of_mother_nature
+- chosen_of_the_horned_man
+- linked_to_the_pack
+- familiar_symbolism
+- hand_of_banishment
+- x2_meditation_rate
+- no_damage_casting_5_7
+- druids_circle
+- understanding_the_land
+- draw_upon_nature
+- the_journey_home
+- aware_med

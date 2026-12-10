@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Resist Fire"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Desert"
+description: |-
+  1/day may empower a single casting of Resist Fire to grant complete Immunity to Fire for 5 minutes. May buy a second innate on table 8.

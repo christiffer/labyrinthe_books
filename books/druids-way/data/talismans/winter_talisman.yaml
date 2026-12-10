@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Winter Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Any"
+description: |-
+  The evocation Winter’s Touch is now non-level based when cast by this druid and Slumber of the Trees costs a base of 2 EP to cast.

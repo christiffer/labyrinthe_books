@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Companion"
+stats:
+  Cost: "50pts"
+  T: 2
+  Available To: "High Druid"
+description: |-
+  The High Druid chooses one Forest Guardian or Ranger, which must be recorded on his card, to whom he is the Companion. The first evocation of every 15 min period cast by the High Druid upon their Companion costs 1 EP less. This reduction is cumulative with Chosen Field reductions.

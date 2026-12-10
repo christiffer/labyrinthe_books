@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Defensive Technique"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "High Druid, Samila"
+description: |-
+  May use a staff for the purposes of parrying only ~ may not inflict damage with this.
+
+  May now buy Distancing Combat related abilities for use in conjunction with this ability.

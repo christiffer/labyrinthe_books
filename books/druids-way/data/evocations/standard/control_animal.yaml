@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Control Animal
+stats:
+  Level: 1
+  Range: 20’
+  Gesture: Point at target
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Forest, Father of the World
+  Verbal: “[Animal type] of the [terrain type] heed my call”
+description: |-
+  **Notes:** Stacking evocation, costing 1EP per level of resistance of the target animal. EP reductions apply to total EP cost. Can only be cast on a natural animal and then only effecting at most up to the caster’s level. The caster need not know the level of the target when casting, and if they choose to cast ‘open-ended’ they simply pay the EP cost according to the animal’s level.
+
+  Note that most normal animals will have a much lower resistance level than adventurers and other intelligent beings!

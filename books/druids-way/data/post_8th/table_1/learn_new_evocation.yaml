@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Learn New Evocation"
+stats:
+  Cost: "10pts+5/EP"
+  T: 1
+  Available To: "Any"
+description: |-
+  Druids may learn new evocations in the same way that priests learn new miracles. See the entries on previous pages for details about learning evocations.

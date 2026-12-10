@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Plant Ally (Previously Trees Ally)"
+stats:
+  Cost: "40pts"
+  T: 3
+  Available To: "Any"
+description: |-
+  This ability grants the Druid neutrality to all trees and plants, including animated versions. Must be able to cast neutrality to plants.

@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Blessed of the Horned Man
+description: |-
+  Those that serve the Horned Man are the hunters, trackers, and trappers of nature. Some use their powers to hunt the natural world and feed upon its bounties. Others use these gifts to fight on the side of nature keeping those that would bring harm to the forests, rivers, or other places of power, at bay.
+stages:
+  - stage: One
+    cost: "+80"
+    table: 1
+    effects: |-
+      Huntsman’s Strength – Gains +3/1 life\
+      Hunter’s Senses – Gains Perception skill, allowing individuals hidden by supernatural means to be seen normally. If already owned then this is upgraded to Supernatural Perception meaning those hidden by physical (system) means can be seen.
+  - stage: Two
+    cost: "+90"
+    table: 5
+    effects: |-
+      Huntsman’s Strength now grants +6/2 (total)\
+      Gains Enhanced tracking, allowing individual tracks and numbers to be distinguished and followed.\
+      Gains Skinning skill, allowing animal hides/fur to be turned into armour. However can now only wear furs/hides as armour.
+  - stage: Three
+    cost: "+110"
+    table: 7
+    effects: |-
+      Huntsman’s strength now grants +9/3 (total)\
+      Hunter’s Senses additionally now grants Acute Hearing\
+      May now buy innates of advanced Horned Man Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.

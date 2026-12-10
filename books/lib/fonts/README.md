@@ -24,7 +24,8 @@ PostScript name and plain family name added.
   source spells them KW and KS.
 - `Ogham.ttf`: Beth-Luis-Fearn, "© 1995 by Curtis Clark, free for personal
   use". It has no J, K, V, W or X; the source prints those as Latin letters
-  (`plain: "JKVWX"`).
+  (`plain: "JKVWX"`). *The Druids Way*'s Appendix Three uses it too, leaving
+  those letters blank as its source does (`blank: "JKVWX"`).
 - `Ancient.ttf`: "Labyrinthe Ancient", made from Ch`Launo from
   www.flatearth.com (the name table records no licence).
 - `Arcaad.ttf`: "Labyrinthe Arcaad", made from En'Dankai from

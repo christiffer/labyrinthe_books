@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Familiar Symbolism"
+stats:
+  Cost: "Minor 20pts Major 50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From “Familiar” above. The Druid may learn certain skills of his animal type, only one minor and one major animal skill may be chosen for the possessed type of familiar, which must be appropriate to the animal type. Minor skills and Major skill do not stack either with themselves or with each other.
+
+  **Minor:**
+
+  - Jump 1/day
+  - Assisted Climb 1/day
+  - Sniff Skill
+  - +1 DAC
+  - +1 innate PAC
+
+  **Major:**
+
+  - +6/2 life
+  - +2 innate PAC
+  - +2 DAC
+  - Loc Sniff
+  - Acute Hearing

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Familiar"
+stats:
+  Cost: "60pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  The Druid selects one animal type that is recorded. The Druid gains neutrality to that animal type and can talk to animals of that type at will.

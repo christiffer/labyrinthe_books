@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Thorn Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  When the owner casts either the Wall of Thorns or Wall of Brambles evocations they may elect to create it in a five foot radius circle around a target within range. A Wall of Bramble or Wall of Thorns cast with this talisman now requires +2 strength to break through, inflicts 36/6 to those pushing through and has twice as many HTK as previously.

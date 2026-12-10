@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Tundra Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The Resist Cold evocation must be on the character’s list to buy this talisman. The druid gains a permanent Resist Cold upon themselves and when cast by the owner the evocation gains a duration of 15 minutes.
+
+  May not buy Desert or Cavern talismans.

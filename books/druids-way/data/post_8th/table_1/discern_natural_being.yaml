@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Natural Being"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  20’ range, Y/N answer. Physical Info FX.
+
+  Tells user if target is a natural being.
+
+  This does include Elves, Baronies Demonkind, Elysians, Gythanki, Humans who have travelled from another plane and similar. It does not include Undead (even those who have multi-raced undead), Angelkind, Demonkind, Elementals and similar.

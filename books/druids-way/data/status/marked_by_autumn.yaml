@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Marked by Autumn
+description: |-
+  The season often associated with ends and death. The leaves turn brown and flowers die. The season is one of purging, cutting away the old and allowing the weak to fade and die.
+stages:
+  - stage: One
+    cost: 60
+    table: 1
+    effects: |-
+      Autumn’s Resolve – Gains Live to Minus 6\
+      Autumn’s Passing 1/day - With 10 seconds contact the Druid can cause a single plant to wither and die. This affects natural plants, Walls of Thorns, Walls of Brambles, and other plants at ref’s discretion.
+  - stage: Two
+    cost: "+50"
+    table: 5
+    effects: |-
+      1/day may enhance a Warping (touch) or Warping cast at touch range so that it affects supernatural wooden objects.\
+      Autumn’s Passing no longer requires 10 seconds contact, additionally it may be used on animate plants (such as Trees) acting as a 30 second slow vs. them.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Autumn’s Resolve now grants Live to Minus 12 (total)\
+      May now buy innates of advanced Autumn Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      Gains a second innate Autumn’s Passing, and may buy extras at 20 points each, max: 3

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Common, Ogham, Common, Ogham]
+rows:
+  - ["a", "a", "n", "n"]
+  - ["b", "b", "o", "o"]
+  - ["c", "c", "p", "p"]
+  - ["d", "d", "q", "q"]
+  - ["e", "e", "r", "r"]
+  - ["f", "f", "s", "s"]
+  - ["g", "g", "t", "t"]
+  - ["h", "h", "u", "u"]
+  - ["i", "i", "v", "v"]
+  - ["j", "j", "w", "w"]
+  - ["k", "k", "x", "x"]
+  - ["l", "l", "y", "y"]
+  - ["m", "m", "z", "z"]

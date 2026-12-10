@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Name, Level, Name, Level]
+rows:
+  - ["Barkskin", 2, "Animate Small Tree", 5]
+  - ["Ensnare", 2, "Oaken Nature", 6]
+  - ["Camouflage", 3, "Oaken Spear", 6]
+  - ["Invisibility to Animals", 3, "Petrification", 6]
+  - ["Owl’s Vision", 4, "Forest Shift", 7]
+  - ["Ears of the Wolf", 4, "Animate Large Tree", 8]
+  - ["Cat’s Grace", 4, "", ""]

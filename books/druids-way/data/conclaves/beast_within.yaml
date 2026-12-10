@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Name, Level, Name, Level]
+rows:
+  - ["Control Animal", 1, "Spider’s Silk", 4]
+  - ["Predict Weather", 1, "Ears of the Wolf", 4]
+  - ["Eyes of the Eagle", 2, "Neutrality to Animals", 4]
+  - ["Warping", 2, "Resist Cold", 4]
+  - ["Trip", 2, "Calm Animals", 4]
+  - ["Ensnare", 2, "Wolf Howl", 4]
+  - ["Druidic Heal", 3, "Owl’s Vision", 4]
+  - ["Speak to Animals", 3, "Puma’s Speed", 5]
+  - ["Cat’s Grace", 3, "Cure Disease", 5]
+  - ["Invisibility to Animals", 3, "", ""]

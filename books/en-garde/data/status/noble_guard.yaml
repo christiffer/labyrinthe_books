@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Noble Guard
+description: |-
+  A Member of the Nobility’s Personal Guard, loyal to a chosen house rather than the Empire. The duty is to serve and protect their Lords and Ladies.
+
+  The character should choose a Noble House to align to when they start. For Houses controlled by player characters they should seek the Head of the Houses permission to be part of their guard.
+stages:
+  - stage: One – Guardsman
+    table: 1
+    cost: 60
+    effects: |-
+      Blood Infused Armour 1/day – While wearing Master Crafted Armour gains + 1 MAC/SAC for 5 minutes.\
+      Gains + 1 Level of Resistance vs. Domination effects not from a member of their own House (does not stack with Retainer).\
+      May buy Retainer to the House they are a guard of at half cost.
+  - stage: Two – Warden
+    table: 5
+    cost: "+ 70"
+    effects: |-
+      Gains Danger Sense (as per Guard Tradition).\
+      Gains Primal Strike 1/day
+  - stage: Three – Sentinel
+    table: 7
+    cost: "+ 70"
+    effects: |-
+      Gains a Second innate of Blood Infused Armour.\
+      Can stack 2 Blood Infused Armour innates to gain + 2 MAC and + 2 SAC for 5 minutes.
+notes: |-
+  May buy extra Blood Infused Armour innates at 25 points each, max 2, and extra Primal Strikes at 40 points, max 2.

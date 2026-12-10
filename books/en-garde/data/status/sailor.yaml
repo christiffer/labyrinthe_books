@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Sailor
+description: |-
+  The character learnt their trade on the ships that sail the Oceans of Primus. Be it the trade routes from Bildteve to Ishma or the Baronies, or between Scarlene and Keys. They spent their time fighting Pirates, Sea beasts and other dangers.
+stages:
+  - stage: One – Deckhand
+    table: 1
+    cost: 100
+    effects: |-
+      Gains Stability (as per table 3).\
+      Gain Tell Direction if able to see the Sky.\
+      Gains Large Lung Capacity (as table 1), if already owned then gains Immunity to Drown/similar effects.
+  - stage: Two – Seaman
+    table: 5
+    cost: "+ 60"
+    effects: |-
+      Repel Boarders 1/day – As per Knockback\
+      Gains a physical Walk through Water 1/day.
+  - stage: Three – Mariner
+    table: 7
+    cost: "+ 40"
+    effects: |-
+      Boarding Action 1/day – Acts as per a Salmon Leap but allows the Character to deliver a non-damaging blow to one person at the end of it causing them to suffer a Knock Down.
+notes: |-
+  May buy extra Walk through Waters at 40 points each, max 2, Repel Boarders at 30 points each max 3, and Boarding Action at 50 points max 1.

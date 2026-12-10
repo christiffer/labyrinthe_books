@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Heart of Ice
+stats:
+  Level: 16
+  Colour: White
+  Range: "10'"
+  Duration: N/A
+  Verbal: "“Winter's here, the air is chill. You fall upon a snow-topped hill. You try to rise, to crawl once more, then slump again, you've lost this war. The gods it seems have rolled their dice. Your blood is cold, your heart is ice! Heart of Ice!”"
+description: |-
+  **Description:** One flesh-and-blood creature has their heart turned briefly to ice, causing terrible system shock. Effects as per a Location-to-Zero the chest. In other words, chest location is reduced to zero life-points (unless it was already below that, in which case the spell has no effect). Immunity to Flesh and Blood Effects applies and Resistance to Sever or Immunity to Cold mean that location is reduced only to half its current life points. No form of armour class may be applied.

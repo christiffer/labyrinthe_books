@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Sorcerer's Glyph List
+columns: [Spell, Level, Spell, Level]
+rows:
+  - ["**Detect Magic**", 0, "**Talk to Elemental**", 6]
+  - ["**Dispel 1 – 5**", "1 – 5", "**Silence**", 6]
+  - ["**Dispel 6 – 10**", "6 – 10", "**Sword of Power**", 6]
+  - ["**See Through Magical Darkness (Self)**", 3, "**Summon Elemental 6**", 6]
+  - ["**Animate Scarecrow**", 4, "**Dancing Venom Sword/Axe**", 8]
+  - ["**Unseen Servant**", 4, "**Summon Elemental 8**", 8]
+  - ["**Summon Undine 4**", 4, "**Summon Elemental 10**", 10]

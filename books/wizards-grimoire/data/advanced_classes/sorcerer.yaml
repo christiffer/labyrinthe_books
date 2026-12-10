@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Level, Life, Mana, Magic Skills, Weapon Skills (Max AC 8)]
+rows:
+  - [1, "25/8", 0, Recognise mana, O Skill Sword/Axe/Spear]
+  - [2, "27/9", 1, Read glyphs, E Skill]
+  - [3, "29/10", 4, "", B Skill in Bastard Sword/Axe/Spear]
+  - [4, "31/11", 9, "", ""]
+  - [5, "33/12", 16, "", ""]
+  - [6, "35/13", 25, "", ""]
+  - [7, "37/14", 36, "", "Specialist Skill\\*"]
+  - [8, "39/15", 49, "", "Specialist Skill\\*"]

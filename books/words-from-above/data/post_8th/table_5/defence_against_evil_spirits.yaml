@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Defence Against Evil Spirits"
+stats:
+  Available To: "Goodly Priest"
+  Cost: "60pts* (Max 2)"
+description: |-
+  Grants +1 SAC versus Evil Spirits.

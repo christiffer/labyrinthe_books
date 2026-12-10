@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Repel Undead"
+stats:
+  Available To: "ALL"
+  Cost: "30pts* Max: 3"
+description: |-
+  1/Day may repel all undead in the priest’s front arc away up to 20’ or until a solid wall etc is met.

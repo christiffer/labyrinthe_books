@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Finding Faith"
+stats:
+  Available To: "Hermit Priests"
+  Cost: "40pts"
+description: |-
+  Aligns to a spiritual professional guild, loses hermit miracle list, gains guild miracle list, is now a priest not a hermit priest. Alignment may change by one step in the process, to match the alignment of the guild.

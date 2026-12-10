@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reaching Force"
+stats:
+  Available To: "Minor Force Sphere"
+  Cost: "20pts"
+description: |-
+  Range for Halt and Stasis is now 20’.

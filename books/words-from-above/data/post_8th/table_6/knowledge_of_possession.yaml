@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Knowledge of Possession"
+stats:
+  Available To: "Minor Benediction Sphere"
+  Cost: "20pts"
+description: |-
+  Discern Spiritual Mastery will also now reveal Beguiles and other spiritual domination effects, e.g. Voice of Power.

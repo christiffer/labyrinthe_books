@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Link"
+stats:
+  Available To: "ALL"
+  Cost: "80pts"
+description: |-
+  The priest is aware of the death of any member of their priestly guild, the current location of the dead body and the approximate circumstances of the death. This is a spiritual informational effect. During an adventure, the ref should inform the character if a guild-member dies as soon as it happens. Off-adventure, the player must actively use this ability by investigating whether a particular character is dead and asking the character’s player; alternatively, with the guild-master’s permission it can become an open guild benefit and be listed in the Companion.

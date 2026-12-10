@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+1 Max AC"
+stats:
+  Available To: "ALL"
+  Cost: "60pts"
+description: |-
+  Max AC is increased by 1 to +1 [total]. Maximum 12.

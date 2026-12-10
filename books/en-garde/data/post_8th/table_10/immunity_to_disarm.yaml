@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Disarm"
+stats:
+  Cost: "40pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Must have at least +3 Weapon Mastery in weapon used.

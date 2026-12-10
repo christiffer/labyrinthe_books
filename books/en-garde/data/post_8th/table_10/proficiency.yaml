@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Proficiency"
+stats:
+  Cost: "+50pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  Increases Lesser Counter Mastery or Lesser Contra Mastery to –6pts from –3pts.

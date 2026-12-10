@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Damage Focus"
+stats:
+  Cost: "35pts* (Max 3)"
+  Available To: "Monk"
+description: |-
+  1/day As per the Samurai ability.

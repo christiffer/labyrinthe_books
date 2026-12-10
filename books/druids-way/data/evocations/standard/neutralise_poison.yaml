@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neutralise Poison
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch with both palms
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Rivers, Mother Nature
+  Verbal: “Fire and water purify this poisoned [object/person].”
+description: |-
+  **Notes:** Removes all poisons from one creature or object. If used on a body of liquid, it will remove up to 60 hits of poison, (e.g. 5 ingestive “6” poisons) or 1000 cubic feet, whichever is less. It works upon the poison not the person and thus will banish poison from any target if it is capable – e.g. elves can be cured with this evocation.

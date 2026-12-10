@@ -276,6 +276,37 @@
   - "/books/words-from-above/data/miracles/standard/good/level_6/total_heal.yaml"
 "miracles/standard/good/level_8":
   - "/books/words-from-above/data/miracles/standard/good/level_8/restore_life.yaml"
+"miracles/standard/neutral/level_1":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_1/halt.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_1/power_meld.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_1/detect_spirits_nature.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_1/spirit_of_seeing.yaml"
+"miracles/standard/neutral/level_2":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_2/spirit_of_seeing_and_hearing.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_2/stasis.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_2/control_zombie.yaml"
+"miracles/standard/neutral/level_3":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_3/talk_to_spirit.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_3/control_skeleton.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_3/protection_from_spirits.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_3/spirit_shield.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_3/detect_lie.yaml"
+"miracles/standard/neutral/level_4":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_4/communication.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_4/spirit_bolt.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_4/control_ghoul.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_4/rune_of_power.yaml"
+"miracles/standard/neutral/level_5":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_5/control_mummy.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_5/minor_ward_of_power.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_5/remove_voice_of_power.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_5/voice_of_power.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_5/spiritual_invisibility.yaml"
+"miracles/standard/neutral/level_6":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_6/control_wraith.yaml"
+"miracles/standard/neutral/level_8":
+  - "/books/words-from-above/data/miracles/standard/neutral/level_8/greater_communication.yaml"
+  - "/books/words-from-above/data/miracles/standard/neutral/level_8/major_ward_of_power.yaml"
 "post_8th":
   - "/books/words-from-above/data/post_8th/priestly_innate_miracles.yaml"
 "post_8th/miracle_trees":

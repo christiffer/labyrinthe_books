@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Duality of the Mind
+stats:
+  Cost: "60pts* Max 3"
+  T: 10
+  Available To: "1st Class Neuronicist"
+description: |-
+  The Neuronicist may open their mind allowing them to focus on a neuronic and continue to cast. This allows them to maintain a neuronic (e.g. Neuronic Wall, Neuronic Invis etc.) that would normally require concentration and continue to use neuronics. However foci may not be applied to the extra neuronics used. This could be used to allow multiple Neuro-Masteries or similar. This lasts until the initial neuronic is released, or 5 minutes whichever is less.

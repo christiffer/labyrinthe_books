@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Forced Offence
+stats:
+  Cost: "+80pts"
+  T: 9
+  Available To: "Psycher"
+description: |-
+  From Forced Offence – when using this ability instead of using one of the other 3 skills may now choose to raise the potency of a Neuronic Penetration to a Neuronic Blast.

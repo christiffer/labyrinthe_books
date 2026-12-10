@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Neuro-Mastery Darkness
+stats:
+  Cost: "80pts"
+  T: 9
+  Available To: "All"
+description: |-
+  May now use Neuro-Mastery: Walk through Darkness, to gain see through supernatural darkness. If used in this way no normal benefits are gained for the Neuro-Mastery.

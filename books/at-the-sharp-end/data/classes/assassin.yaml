@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Assassin
+description: |-
+  Assassins are trained in the art of killing by surprise or stealth. Their skill lies in approaching a target unseen and undetected, striking and then escaping. Their repertoire of subtle techniques includes not only the dagger in the back, but poisoning, disguise and stealth.
+
+  Assassins may be Human, Half-Elven, Goblin, Orc, Blauz and any Evil Elf / Drave. They may be any Evil alignment.
+tables:
+  - title: Human Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 26, 9, 0]
+      - [2, 29, 10, 0]
+      - [3, 32, 11, 1]
+      - [4, 35, 12, 1]
+      - [5, 38, 13, 1]
+      - [6, 41, 14, 1]
+      - [7, 44, 15, 2]
+      - [8, 47, 16, 2]
+  - title: Skills and Abilities
+    columns: [Level, "", Weapon Skill, Ability]
+    rows:
+      - [1, "", O + U skill, "-"]
+      - [2, "", MP skill, Discern and Make Poisons]
+      - [3, Conditioned Heart-Stop, E skill, One standard skill]
+      - [4, "", H skill, One standard skill]
+      - [5, "", B skill, 1st Backstab]
+      - [6, "", "", Disguise skill]
+      - [7, "", "", One specialist skill]
+      - [8, "", 1st mastery dagger, One specialist skill]
+levels_note: |-
+  Maximum Armour Class is 7. Assassins may wear armour any sort of armour and may use a shield.
+
+  **Conditioned Heart-Stop**\
+  At 3rd level Assassins are implanted with a conditioning by their trainer, which will stop their heart and kill them should they reveal details about the trainer, or of any contract the Assassin has undertaken, to any other than the ‘appropriate’ people – his superiors, assistants, or employers.
+post_8th: |-
+  Assassins buy as per 1st Class Assassins.

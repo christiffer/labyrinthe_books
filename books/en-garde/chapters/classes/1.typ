@@ -6,4 +6,6 @@
 = Classes
 
 #class("warrior")
-// Placeholder: Ranger, Archer and Monk are written by their conversion chunk (#48).
+#class("ranger")
+#class("archer")
+#class("monk")

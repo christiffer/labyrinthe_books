@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fire Bolt"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the powers of fire and scorching brimstone... Fire bolt!”"
+description: |-
+  **Description:** This spell inflicts 24 points of damage on one character's total body life points (TBLC) and 4 points of damage to each of his locations (LOC). This damage ignores any non-magical armour. Alternatively, it delivers 8 hits to a monster. MAC applies against this magical fire damage, with each point of MAC reducing the damage by 6/1.
+
+  **Expertise:** Fire Bolt is considered a 5 mana glyph.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ill Aspected"
+stats:
+  Cost: "50pts"
+  Available To: "Tribal Warrior"
+description: |-
+  Character gains +12/4 life and +1 level of resistance, but is unaffected by beneficial magic or spirit unless it is cast by the character’s tribes Shaman or Witch Doctor. The Shaman or Witch Doctor must be the ones named for that tribe on their character card. It does not function in tandem with abilities that allow power users to ‘stand in’ as the tribes Shaman/Witch Doctor. This ability is not available to Chi-Perfect or similar type characters, i.e. those already immune to beneficial magic AND spirits.

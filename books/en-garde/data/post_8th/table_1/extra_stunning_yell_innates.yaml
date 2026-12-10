@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Extra Stunning Yell innates"
+stats:
+  Cost: "65pts*(Max 2)"
+  Available To: "Samurai"
+description: ""

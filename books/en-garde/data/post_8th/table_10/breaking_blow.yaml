@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Breaking Blow"
+stats:
+  Cost: "40pts*"
+  Available To: "Warrior, Duellist"
+description: |-
+  Replaces the old ability of Weapon Break. This ability now works as per Table 7 ability Shattering Blow above.

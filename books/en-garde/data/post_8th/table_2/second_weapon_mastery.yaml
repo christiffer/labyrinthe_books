@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "2nd Weapon Mastery"
+stats:
+  Cost: "+55pts*(once/weapon)"
+  Available To: "Warrior Subclass"
+description: |-
+  Grants +2 WM in a weapon in which they have 1st Weapon Mastery in already.

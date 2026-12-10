@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Contra Mastery Swords"
+stats:
+  Cost: "90pts"
+  Available To: "Duellist, Kensai."
+description: |-
+  As the Warrior ability however applies versus all sword types as long as the Duellist / Kensai / Blade Master is fighting with at least one sword.

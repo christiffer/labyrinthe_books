@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "3rd Weapon Mastery"
+stats:
+  Cost: "60pts"
+  Available To: "Kensai"
+description: |-
+  Enhanced Weapon Mastery +3 (total) from +2 in chosen weapon.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Unique Fighting Style"
+stats:
+  Cost: "100pts"
+  Available To: "(1st Class Only) Warrior, Samurai, Kensai"
+description: |-
+  No Counter Masteries apply against the character.

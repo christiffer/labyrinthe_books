@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Totem Stamina"
+stats:
+  Cost: "65pts"
+  Available To: "Tribal Warrior"
+description: |-
+  This ability grants the tribal warrior +6/2 life, it does not stack with any increases in base life granted from a Class.\
+  This life cannot be enhanced by Noble Staminas etc.

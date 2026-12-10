@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Power Master
+description: |-
+  This class is cross between Wizard and Monk. These mystic monks are completely dedicated to their chosen element and the belief in self. They draw their magic from a focus known as ‘The Power’. Originating from an alternate plane the followers of the Power quickly assimilated into everyday Labyrinthian life, with many of the followers soon settling down in the Jade Empire far to the East, finding a kinship in the martial styles the Easterners possessed.
+
+  The Power Master gains power by meditating on the power of an element. Thus, the Power Master is aligned to one of the prime elements of Air, Earth, Fire and Water. These are called the Orders of Cloud, Mountain, Flame, and Sea respectively.
+
+  All true Power Masters are Human, though the Crol are known to have very similar practitioners amongst their people. For further details on Crol Power Masters please see ‘Evolution; Races’.
+
+  All Power Masters must be lawful, though they may choose to be Good, Evil or Neutral freely. Their alignment governs which order they belong to. Good Masters are of the “White”, neutral “Grey” and evil masters of the “Black”. They cannot voluntarily change alignment or all their powers will be lost.
+
+  Power Masters have no need for material wealth, and they will never keep any money beyond what they need to survive day to day. They may never use any form of “item”, and may not drink any potions at all, they consider any “artificial” aid to their own ability as an affront. Knowingly using a potion of any type will prevent the Power Master from using any of his elemental powers for 24 hours. Any beneficial potion will simply not work.
+
+  A Power Master may only use one O class weapon type, chosen when started (recorded on their card). Additionally no armour of any kind may ever be worn, and no shield may ever be utilised.
+
+  For information on their magical skills and Spells in general please consult ’The Wizard’s Grimoire’ or the Basic Handbook.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC, Weapon Skills, Abilities, Mana]
+    rows:
+      - [1, 26, 9, 0, O & E (Chosen Weapon), Recognise Mana, 3]
+      - [2, 29, 10, 1, "", "", 6]
+      - [3, 32, 11, 1, "", Immunity to Bless/Curse, 9]
+      - [4, 35, 12, 2, "", "", 12]
+      - [5, 38, 13, 2, Weapon Mastery (Chosen Weapon), "", 15]
+      - [6, 41, 14, 3, "", "Immunity to Beguile, Befriend and Spiritual Mastery. Self Heal 1/day", 18]
+      - [7, 44, 15, 3, Specialist Skill, Resistance to Own Element, 21]
+      - [8, 47, 16, 4, Specialist Skill, "", 24]
+    after: |-
+      A Power Master’s maximum armour class is 8. They may not use any armour or shields.
+
+      ### Self Heal
+
+      This ability may only be used whilst in contact with the appropriate element, which means underground for earth, in a strong breeze for air, up to the waist in water for water, and within or near a bonfire-size blaze for fire. This effect magically heals all normal damage to tblp and locations, and negates diseases and potions or poisons on the master. The phrase “Let the power of [element] come onto me” must be repeatedly chanted for two minutes to achieve the effect. During this time the master cannot fight, cast spells, move etc or the process is interrupted and the innate is wasted. Diseases, potions and poisons do not progress further during this time.
+
+      ### Resistance to Own Element
+
+      This skill gained at 7th level, means that the Power-Master cannot be harmed by natural occurrences of his element, including lightning for air Power-Masters and rock-falls for earth. Additionally they take only half-effect from supernatural attacks of that element.
+
+      Power Masters gain mana and spell casting capabilities based on their chosen element. These spells are cast in much the same way as wizards, with full verbals required, gestures etc. However, Power-Masters may never cast a glyph of higher than their own casting level, they do not pay life points for casting a spell, and need not buy glyphs for grulls – the Master instinctively knows how to cast all standard spells of up to his casting level. They gain 3 mana of their own colour only per level, and may never learn to cast spells of any other colour, even grey. They may not read glyphs.
+  - title: Power Master Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [+6/2 Stamina, Weapon Mastery]
+      - [+2 Weapon Mastery, Enhanced Reflexes]
+      - [Unarmed Combat, Empower Chosen Weapon]
+    after: |-
+      The second Weapon Mastery may only be taken in the Chosen Weapon recorded on their character card.
+post_8th: |-
+  Power Masters may buy abilities as per Power Master.\
+  Power Masters may buy abilities as per 2nd Class Monk.\
+  Power Masters may buy abilities as per 1st Class Warrior Subclass.\
+  Power Masters may buy abilities as per 2nd Class Wizard but pay an additional 50% on Wizard abilities.\
+  Power Masters may buy abilities as per 2nd Class Warlock without having to pay the additional 50% they do on Wizard abilities.\
+  Power Masters may not learn a 2nd Colour.\
+  Power Masters may not learn Specialist Glyphs.
+
+  **NOTE**: Power Masters are considered to be in both the Warrior and Wizard brackets

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Parry Versatility"
+stats:
+  Cost: "40pts"
+  Available To: "Monk, 1st Class Warrior Subclass with the Skirmisher or Bildteve Pit Fighter Traditions"
+description: |-
+  Forearm / Foreleg / Upper Arm Parry / Upper Leg Parry, if possessed, may now be used in conjunction with a B-class weapon in which the user possesses two or more masteries. Still may not use a shield in conjunction with parries.

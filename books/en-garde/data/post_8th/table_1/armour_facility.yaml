@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Armour Facility"
+stats:
+  Cost: "40pts"
+  Available To: "Goblin Warrior"
+description: |-
+  May wear up to studded leather armour (from stiff leather).

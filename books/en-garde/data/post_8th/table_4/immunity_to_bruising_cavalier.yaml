@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Bruising Using Master Crafted Metal Armour"
+stats:
+  Cost: "60pts"
+  Available To: "Cavalier"
+description: |-
+  For this to work the Cavalier must be wearing master crafted metal armour on the location struck and that armour must apply to the blow. If so then the Cavalier may apply all AC owned on the location and if it equals or exceeds the damage inflicted then they may ignore the bruising damage.

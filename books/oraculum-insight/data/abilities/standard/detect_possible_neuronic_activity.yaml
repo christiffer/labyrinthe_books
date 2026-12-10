@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Detect Possible Neuronic Activity
+stats:
+  Range: "60’ radius"
+  TBLP: 1
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user can sense whether there is any source of neuronic power within 60’. They are not aware of the location, or how many such sources there are; only a Yes or No answer is received

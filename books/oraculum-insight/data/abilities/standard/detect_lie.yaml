@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Detect Lie
+stats:
+  Range: "Hearing"
+  TBLP: 9
+  Duration: "5 Minutes"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  For the duration, the user is aware whether any statements he hears the target make are lies.

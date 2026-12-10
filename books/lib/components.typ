@@ -388,3 +388,29 @@
     t
   }
 }
+
+// A power (`{title, stats, description}`): a neuronic ability, spell, miracle
+// or evocation, as printed: its title, its stats (Range, TBLP, Duration,
+// Immunities, … in the source's order) two to a row, then its description.
+#let power-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  index(data.title)
+  let stats = data.stats.pairs().map(((label, value)) => [*#label:* #value])
+  if calc.odd(stats.len()) {
+    stats.push(table.cell(colspan: 2, stats.pop()))
+  }
+  // The stats are a header so they never sit at a page's foot without the
+  // description; a description under about 3000 characters isn't split.
+  table(
+    columns: (1fr, 1fr),
+    table.header(
+      repeat: false,
+      ..stats,
+    ),
+    table.cell(
+      colspan: 2,
+      breakable: data.description.len() > 3000,
+      prose(data.description, h1-level: heading-level - 1),
+    ),
+  )
+}

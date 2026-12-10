@@ -87,6 +87,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `titled-table(data)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
+  - `power-entry(data)`: a neuronic ability, spell, miracle or evocation (`{title, stats, description}`): its stats (Range, TBLP, Duration, …) two to a row above the description.
 
 ### Web site (#20)
 `books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books. It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks and turn `grid` into a CSS grid; anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.

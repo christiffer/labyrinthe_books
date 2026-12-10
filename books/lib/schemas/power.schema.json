@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Power",
+  "description": "A power with stats and a description: a neuronic ability, spell, miracle or evocation, rendered by power-entry() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "stats",
+    "description"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "stats": {
+      "description": "The stats as printed, label to value, in the source's order (e.g. Range, TBLP, Duration, Immunities). A stat printed with no value is an empty string.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": [
+          "string",
+          "integer"
+        ]
+      }
+    },
+    "description": {
+      "description": "Markdown.",
+      "type": "string"
+    }
+  }
+}

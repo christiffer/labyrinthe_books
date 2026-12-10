@@ -12,7 +12,7 @@ The Bully Boy has had a violent upbringing and their natural inclination is towa
 
 ## Chirurgeon
 
-The skills of the Chirurgeon lie in the healing and physical recovery of themselves and those they travel with. Often scouts will find themselves the most able to tend to the wounds of their stricken allies –and this tendency improves those skills. This tendency may be taken by characters of any alignment, provided the scout possesses a minimum of 8 skills in Make Healing Potion.
+The skills of the Chirurgeon lie in the healing and physical recovery of themselves and those they travel with. Often scouts will find themselves the most able to tend to the wounds of their stricken allies –and this tendency improves those skills. This tendency may be taken by characters of any alignment, provided the scout possesses a minimum of 8 skill levels in Make Healing Potion.
 
 - Gains Tell Wounds, Tell Poison and Tell Disease – all as per the Druid skills. If any of these are already possessed then that discern is reduced in study time to 2secs.
 - Gains the skill of Monk Locational Healing.
@@ -122,11 +122,11 @@ Any professional armed force uses advance scouts to watch for the enemy’s own 
 
 - Military Scouts may not enter any class bracket other than Warrior or Wizard.
 - Military Scouts may choose to be aligned to an existing Imperial Legion or Official Imperial Warband from 1st level. In this case, they gain the following benefits:
-  - They may choose to carry with them a stamped and official document which proves their membership, and if displayed means that other Imperial legionaries or officials will likely treat the bearer with due respect. These documents are enchanted such that if they cannot be tampered with. If they leave the scout’s possession for more than one hour, then they are consumed by flames.
+  - They may choose to carry with them a stamped and official document which proves their membership, and if displayed means that other Imperial legionaries or officials will likely treat the bearer with due respect. These documents are enchanted such that they cannot be tampered with. If they leave the scout’s possession for more than one hour, then they are consumed by flames.
   - It may be possible for a Military Scout not initially aligned to a Legion to join one at a late stage – this would have to occur in an LRP environment.
 - All Military Scouts gain:
   - All armour supplied for the scout (need not provide cards)
-  - 100G cost of any Hollow Tooth covered, and if desired may fill a Hollow Tooth with venom keyed only to the scout, which will instantly kill them (no 30 second kick-in) unless Immune to Poison. This venom is supplied for free.
+  - 100₲ cost of any Hollow Tooth covered, and if desired may fill a Hollow Tooth with venom keyed only to the scout, which will instantly kill them (no 30 second kick-in) unless Immune to Poison. This venom is supplied for free.
   - Max damage Quin with MP weapons, increasing to Six on Table 8 and Seven on Table 10. +1 stacking mastery in MP weapons
   - Survival skill, should this skill already be possessed then may choose to start with a selection of Well Equipped Potions, for this purpose gains 3 skill levels in Well Equipped standard skill.
   - They may buy masteries in MP weapons as per warrior (not archer).

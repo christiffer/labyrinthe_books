@@ -6,3 +6,6 @@
 = Classes
 
 #class("pathfinder")
+#class("thug")
+#class("assassin")
+#class("rogue")

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Locational Detect Possible Neuronic Activity"
+stats:
+  Range: "60’ radius"
+  TBLP: 3
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user is aware of all sources of neuronic power within the area; they know exactly where they are, in a manner similar to Detect Magic.

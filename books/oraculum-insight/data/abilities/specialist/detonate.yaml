@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Detonate"
+stats:
+  Range: "20’"
+  TBLP: "9 / 3"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  Causes one normal object of less than 27 cubic feet to explode apart, in a way similar to a Shatter spell. If used at range it costs 9 TBLP, if by touch only 3 TBLP.

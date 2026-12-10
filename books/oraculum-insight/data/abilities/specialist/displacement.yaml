@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Displacement"
+stats:
+  Range: "20’"
+  TBLP: 12
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  One target object weighing no more than 14lbs is transported instantly from any point within range to any other point within range. The user must be able to see the object or know its exact location. Objects cannot be made to appear within solid objects. Any object can be so affected, except animate or living ones, or those that weigh too much. The referee’s decision as to the weight of ‘phys-repped’ objects such as latex props and so forth is final, but it should be noted that normal weapons will generally be well within the weight-limit.

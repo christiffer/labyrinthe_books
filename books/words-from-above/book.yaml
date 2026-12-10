@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: Words From Above
+cover: assets/cover.jpeg
+source: Words From Above/Words From Above 16.3.pdf
+chapters:
+  - intro
+  - index

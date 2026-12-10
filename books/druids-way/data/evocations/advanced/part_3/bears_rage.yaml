@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Bear’s Rage
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Forest, Horned Man
+  Verbal: “May the world fill me/thee with the rage of a bear!”
+description: |-
+  **Notes:** The beneficiary gains +12/4 temp life, 25% cold rage.\
+  This extra life is not cumulative with any other ability or casting that grants temporary life increases. May only be cast upon self, or upon a recipient of the 0 EP evocation “*Joining*”.

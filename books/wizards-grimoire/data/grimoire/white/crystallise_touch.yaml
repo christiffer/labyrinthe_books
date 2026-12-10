@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Crystallise (Touch)"
+stats:
+  Level: 1
+  Colour: "White"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty cold freeze and crystallise this...\""
+description: |-
+  **Description:** Should the item be struck or used to strike a physical blow at any point during the duration of the spell it shatters as per the 2 mana Standard Blue glyph Shatter. This will only function on Non-supernatural items only and to a maximum of 27 cubic feet.

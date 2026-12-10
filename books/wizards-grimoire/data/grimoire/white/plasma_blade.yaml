@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Plasma Blade"
+stats:
+  Level: 8
+  Colour: "White"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the powers of the mightiest light to enhance this blade with the brightest light!\""
+description: |-
+  **Description:** This enhances a normal bladed weapon by +2 damage grades if wielded by the wizard, or +1 if wielded by another person. The weapon now inflicts magical, light-based damage.

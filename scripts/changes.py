@@ -252,10 +252,14 @@ def typst_code_lines(src):
     return flags
 
 
+# Layout settings, not rules text: never marked (a marked number is a string).
+LAYOUT_KEYS = {"widths"}
+
+
 def mark_all(value, op):
     """Mark every string and number in a value as inserted or deleted."""
     if isinstance(value, dict):
-        return {k: mark_all(v, op) for k, v in value.items()}
+        return {k: v if k in LAYOUT_KEYS else mark_all(v, op) for k, v in value.items() if not (op == "-" and k in LAYOUT_KEYS)}
     if isinstance(value, list):
         return [mark_all(v, op) for v in value]
     if isinstance(value, bool) or value is None:
@@ -287,8 +291,11 @@ def diff_value(old, new):
     if old == new and type(old) is type(new):
         return new
     if isinstance(old, dict) and isinstance(new, dict):
-        out = {k: diff_value(old[k], v) if k in old else mark_all(v, "+") for k, v in new.items()}
-        out.update({k: mark_all(v, "-") for k, v in old.items() if k not in new})
+        out = {
+            k: v if k in LAYOUT_KEYS else diff_value(old[k], v) if k in old else mark_all(v, "+")
+            for k, v in new.items()
+        }
+        out.update({k: mark_all(v, "-") for k, v in old.items() if k not in new and k not in LAYOUT_KEYS})
         return out
     if isinstance(old, list) and isinstance(new, list):
         return diff_list(old, new)

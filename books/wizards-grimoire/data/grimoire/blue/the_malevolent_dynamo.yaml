@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Malevolent Dynamo"
+stats:
+  Level: "-"
+  Colour: "Blue"
+  Range: "20’"
+  Duration: "Instant"
+  Verbal: "“By all the greatest powers of air and rolling thunder, sylphs grant me thy potency, let all around me be struck down with thy might, let their bodies turn to husks and crumble... The Malevolent Dynamo is begun!\""
+description: |-
+  **Description:** Once the verbal has been completed the wizard is held immobile, and may wait up to 30 seconds until he discharges. For every six mana points that he has remaining he will deliver a lightning bolt at a target within range, the lightning bolts being evenly shared amongst all the available targets. It is not possible to use more mana than the wizard currently has with this spell. Casting damage is calculated as 1 point per lightning bolt (which is not reduced for any reason) plus casting damage for casting a spell of a mana level equal to the number of bolts unleashed plus 5. This spell costs 60pts post 8th to buy.

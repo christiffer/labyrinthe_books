@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade of Decrepitude"
+stats:
+  Level: 10
+  Colour: "Black"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Into my hands I call forth a blade of ancient power, those struck by it - to age and cower. It seeks to make your body old, it wants your essence to fail and fall cold, to it your youth and vigour as food - I summon forth the Blade of Decrepitude\""
+description: |-
+  **Description:** This spell summons a bastard sword of negative energy, which unnaturally ages all those it strikes. Every blow struck by the Blade of Decrepitude reduces the target's current and maximum life (TBLP and Locations) by one level for an hour. Immunity to Ageing grants immunity to this effect and Resistance to Black Mana reduces the duration of the ageing effect. The sword inflicts no other damage, and may only be used by the caster. Will generally inflict 2 hits to monsters, although referees are free to amend as they feel appropriate.

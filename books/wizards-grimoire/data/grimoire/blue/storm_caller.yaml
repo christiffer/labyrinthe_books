@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Storm Caller"
+stats:
+  Level: 11
+  Colour: "Blue"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“By the greater powers of the Storms, Air and Thunder I call to the fury of the Winds to strike down those before me...\""
+description: |-
+  **Description:** This spell allows the caster to cast the Storm Blast spell at will for 0 mana for the duration. However, the caster takes 1tblp damage, which is unreduceable and unavoidable per casting. Full verbal for the Storm Blast spell must be used each time, and it may not be cast at a rate greater than 1/10 seconds.
+
+  **Disadvantage:** The casting of this spell causes the caster to lose one casting level for the next hour.

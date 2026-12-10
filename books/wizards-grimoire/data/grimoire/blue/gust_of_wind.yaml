@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Gust of Wind"
+stats:
+  Level: 6
+  Colour: "Blue"
+  Range: "10' cone"
+  Duration: "5 Minutes"
+  Verbal: "“By the powers of the sylphs of air... Gust of Wind!\""
+description: |-
+  **Description:** All those within a 60‘ cone and within 10' of the caster are thrown 20' back by the force of the wind created by this spell. Immunity to Repels grants immunity to the effect.

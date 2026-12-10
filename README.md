@@ -1,6 +1,8 @@
 # Labyrinthe Rulebooks
 
-This repository contains the source files for a series of rulebooks for the Labyrinthe live role-playing game. The rulebooks are written in [Typst](https://typst.app/), a modern typesetting system.
+The source of the rulebooks for [Labyrinthe](https://www.labyrinthe.co.uk/), a live role-playing game. The books are written in [Typst](https://typst.app/), a modern typesetting system, and built as PDFs and as a web site.
+
+To read the books, download the PDFs from the [latest release](../../releases/latest). Each release also has a "changes" PDF per book, with what changed since the previous release highlighted.
 
 ## Repository Structure
 
@@ -68,4 +70,9 @@ You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`)
 
 ## Contributing
 
-Contributions are welcome! If you would like to contribute to the rulebooks, please open an issue or submit a pull request.
+- **Found a typo, a wrong value or an unclear rule?** Open an issue saying which book, page and entry. Rules changes need the Labyrinthe Club's agreement, so an issue is the place to raise them.
+- **Improving the build, the layout or the web site?** Pull requests are welcome. Run `devbox run check` before you push: CI runs the same check, and a comment on the pull request shows any pages that render differently.
+
+## Copyright and licences
+
+The rules, text and artwork are © The Labyrinthe Club Ltd., all rights reserved. The code that builds them (scripts, Typst template and components, schemas, web site) is licensed under the [GNU GPL v3 or later](LICENSE). [COPYRIGHT.md](COPYRIGHT.md) says which files are which.

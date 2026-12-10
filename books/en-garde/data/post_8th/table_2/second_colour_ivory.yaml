@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Second Colour Ivory"
+stats:
+  Cost: "100pts"
+  Available To: "Power Warrior"
+description: |-
+  Grants Mobility x 1/day, Enhance Weapon x 1/day and 1 rune of Ivory Warrior per day (extra runes @ 40pts*). Now suffers from Ivory Code restrictions.

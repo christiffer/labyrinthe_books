@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Optimism"
+stats:
+  Cost: "80pts"
+  Available To: "Berserker"
+description: |-
+  Does not have to flee from magic

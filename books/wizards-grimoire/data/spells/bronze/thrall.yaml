@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Thrall"
+stats:
+  Level: 6
+  Colour: Bronze
+  Range: "20ft"
+  Duration: "5 minutes"
+  Verbal: "“By the might of the Bronze Drake I am now your master and ye shall follow my commands Thrall 4 levels”"
+description: |-
+  **Description:** This is a stackable spell, similar to Sleep, but the target comes under the control of the casting wizard, becoming an unwilling automaton. The thrall will do nothing unless ordered to do so by the wizard, which includes defending themselves. The target retains life/hit points and resistances as usual, but loses all weapon masteries, Dexterity Armour Class and any skill that requires knowledge, which includes spell casting, or using mystical innates. Only neuronics and other powers that may be triggered without any exterior motion or verbals can be used at the will of the victim. The victim can be ordered to commit suicide, but it must beat itself to death using its own strength. A Thrall victim automatically develops the Unarmed Combat ability and may use any Strength abilities that it may have. Also, they are not penalised for actions committed whilst under the influence of the spell – i.e. a Priest drawing blood has no side effects.
+
+  Should the casting Wizard of the Thrall die; the spell is broken – as it is should the caster lose consciousness.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8).
+
+  **Expertise:** May cast Thrall for 5 mana per rune, with the 1st rune affecting 5 levels of resistance or less.

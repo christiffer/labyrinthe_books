@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Words of Pain"
+stats:
+  Level: 14
+  Colour: Bronze
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Hear now my Words Of Pain”"
+description: |-
+  **Description:** The target stands or falls writhing in agony, unable to make any other action unless struck by another blow or spell. During this period the target takes 6 TBLP damage and 1 point to each location (2 hits to a monster) per 15 seconds, as long as the casting wizard stands talking to the target, up to a maximum of 5 minutes. The damage ignores any form of armour class. Should the wizard elect to move around or stop talking, if the wizard takes damage, or if the target takes any other damage then the spell is cancelled. This spell does not affect creatures which do not feel pain, such as elementals, undead and the like. This is not a listed stopping effect, and only complete immunity to pain effects can prevent the writhing detailed above.
+
+  **Expertise:** May now cast this spell for 12 mana.

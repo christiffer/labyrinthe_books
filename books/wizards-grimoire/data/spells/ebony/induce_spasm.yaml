@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Induce Spasm"
+stats:
+  Level: 6
+  Colour: Ebony
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By Ebony power, let thy body wrack and spasm”"
+description: |-
+  **Description:** This is a stackable spell, much like Confusion, but the target will fall to the ground and writhe uncontrollably for the duration of the spell. It is not a Domination effect, but a listed stopping effect.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8).
+
+  **Expertise:** May now cast this spell for 5 mana per rune, with the 1st rune affecting 5 levels of resistance or less.

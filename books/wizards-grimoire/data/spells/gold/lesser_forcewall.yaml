@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Lesser Forcewall"
+stats:
+  Level: 4
+  Colour: Gold
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“May the gold drake erect a shining wall of force.”"
+description: |-
+  **Description:** Creates a shimmering wall of gold force that is impenetrable to either magical or physical objects or beings. This wall can be dissipated by use of the casting wizard's command word, as described under Forcewall below. The wall can be up to 20' high and 20' across, and must be a straight line.

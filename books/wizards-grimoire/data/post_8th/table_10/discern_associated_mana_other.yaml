@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Mana (Other)"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "50pts"
+description: |-
+  This magical discern has a 1" range, and reveals the amount of mana the target has left remaining. It costs 3TBLP per use.

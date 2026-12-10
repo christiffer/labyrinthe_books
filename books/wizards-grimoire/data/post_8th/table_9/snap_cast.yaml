@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Snap Cast"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "60pts*"
+  Max: 3
+description: |-
+  May cast a single published spell by simply saying the spell name. Costs mana as normal, but also costs a casting level for 1 hour.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shadow Play"
+stats:
+  Available To: "Black Wizard, Black Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst the caster has an active Darkness spell upon himself, gains the abilities of Traitor Shield and Sixth Sense [no DAC requirement].

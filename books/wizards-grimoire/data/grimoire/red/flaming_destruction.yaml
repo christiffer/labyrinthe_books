@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Flaming Destruction"
+stats:
+  Level: 20
+  Colour: "Red"
+  Range: "10ft"
+  Duration: "Instant"
+  Verbal: "“By all the powers of fire be thou scorched, be charred, be burnt, and be incinerated as the fires consume you… Flaming Destruction!”"
+description: |-
+  **Description:** Acts in a similar manner to Disruption, however, it causes the target to suffer 120/20 (40 HTK) and a magical halt at the caster’s skill level.

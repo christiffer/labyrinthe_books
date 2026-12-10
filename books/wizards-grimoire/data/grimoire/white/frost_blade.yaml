@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Frost Blade"
+stats:
+  Level: 10
+  Colour: "White"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Let the might of ice coat this blade and chill my foe... Frost Blade.\""
+description: |-
+  **Description:** Coats one normal, non-supernatural edged weapon with frost, so that in the hands of the caster only each blow inflicts damage equivalent to the Snowball spell, rather than its normal damage.

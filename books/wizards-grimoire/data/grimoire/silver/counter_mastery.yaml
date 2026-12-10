@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Counter Mastery"
+stats:
+  Level: 6
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Silver Dragon I implore thee grant me defensive knowledge of this weapon.\""
+description: |-
+  **Description:** This grants the caster defensive knowledge such that they gain the benefit of the Tables Warrior ability of Counter Mastery. As per standard Counter Mastery this spell is rendered useless by abilities such as Unique Fighting Style, et cetera.

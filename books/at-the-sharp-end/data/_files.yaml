@@ -4,5 +4,19 @@
   - "/books/at-the-sharp-end/data/classes/pathfinder.yaml"
 "post_8th/table_1":
   - "/books/at-the-sharp-end/data/post_8th/table_1/additional_standard_skill.yaml"
+"recipes/simple/general":
+  - "/books/at-the-sharp-end/data/recipes/simple/general/strength.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/general/endurance.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/general/dexterity.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/general/strengthening_salve.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/general/numbing_elixir.yaml"
 "recipes/simple/healing":
   - "/books/at-the-sharp-end/data/recipes/simple/healing/12pt_tblp_herbal_cure.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/healing/purgative.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/healing/lembas.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/healing/burn_salve.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/healing/venom_8_antidote.yaml"
+"recipes/simple/poison":
+  - "/books/at-the-sharp-end/data/recipes/simple/poison/ingestive_illness.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/poison/gene_coded_venom.yaml"
+  - "/books/at-the-sharp-end/data/recipes/simple/poison/slow_acting_venom.yaml"

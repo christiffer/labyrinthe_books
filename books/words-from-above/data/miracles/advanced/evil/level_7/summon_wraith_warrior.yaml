@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Summon Wraith-Warrior"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "3'"
+  Duration: "30 minutes"
+  Gesture: "As Summon Wraith"
+  Verbal: "\"By all the powers of darkness, spirit of evil I summon thee forth! By the shades of the netherworld and blood you have shed, wraith warrior I name thee! I call thee from the land of the spirits! By my powers I summon thee here! Behold! By the power of my spirits thou art summoned here! Come forth!\""
+description: |-
+  In all ways as Summon Wraith (not Wight), except that the summoned undead arrives equipped with dark and ethereal armour and sword. It now discerns as a Level 6 Wraith Warrior, has 16 spiritual Hits, and may inflict purely spiritual damage by weapon type + one weapon mastery with its sword, which no other may wield. It may also channel its powers of level-draining and fear through sword-blows.

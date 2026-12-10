@@ -13,7 +13,7 @@ description: |-
 
   If a Circle member uses a Neuronic power, they are assumed to have two more Neural Foci (as per Oraculum Insight) than normal, and take no life points at all when casting neuronics that would otherwise cost only 1 life point.
 
-  If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if no damage casting was owned twice then this could be reduced to 0).
+  If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if No Damage Casting is owned twice, this could be reduced to 0).
 
   ***Censure.***\
   Should a member of the Circle perform a mystic event which is in breach of the ethos of the Circle, then the above benefits are reversed until the end of the adventure. For example level based miracles have one less level of effect unless double casting damage is taken. Such acts would include acting against the Circle, drawing power from a God.

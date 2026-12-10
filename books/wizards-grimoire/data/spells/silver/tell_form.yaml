@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Form"
+stats:
+  Level: 2
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“Tell me your form”"
+description: |-
+  **Description:** This tells the wizard the species of the target (e.g. Human, Troll, 1/2-Orc, Undead, Wood Elf or Statue). Note that this spell will not differentiate between different types of the same species.

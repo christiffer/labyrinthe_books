@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Body Crumbles"
+stats:
+  Level: 8
+  Colour: "Onyx"
+  Range: "20ft"
+  Duration: "15 minutes"
+  Verbal: "“Your flesh is ruined and bones brittle. Feel the might of the onyx drake as your body crumbles.”"
+description: |-
+  **Description:** Causes all published active onyx spells on the target to become 15 minutes in duration.

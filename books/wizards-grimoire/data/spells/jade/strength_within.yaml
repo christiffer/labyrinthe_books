@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strength Within"
+stats:
+  Level: 3
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "1 minute"
+  Verbal: "“May the life within grow strong and verdant power endure”"
+description: |-
+  **Description:** Grants the recipient 12 points of casting stamina for the duration. Does not stack with itself.

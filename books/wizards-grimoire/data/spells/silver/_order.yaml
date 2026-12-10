@@ -1,0 +1,11 @@
+# Order of the Silver spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- tell_strength
+- tell_power
+- tell_colour
+- tell_wounds
+- tell_form
+- tell_tracks
+- inquiry
+- true_sight
+- know_foe

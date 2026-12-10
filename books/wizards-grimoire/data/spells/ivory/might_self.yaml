@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Might (Self)
+stats:
+  Level: 4
+  Colour: Ivory
+  Range: Self
+  Duration: 1 hour
+  Verbal: "“May the Drake give me strength”"
+description: |-
+  **Description:** The caster gains +6/2 temporary life for the duration of the spell, which cannot be cured by spiritual means. This spell will not stack with itself or any other temporary life-gains, except those from other Ivory spells.

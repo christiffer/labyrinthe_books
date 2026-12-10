@@ -9,7 +9,7 @@ stages:
     cost: 30pts
     table: 1
     effects: |-
-      Gains a physical Major Prayer about cultures/societies/archaeology and general matters an explorer maybe aware of – 3/day.
+      Gains a physical Major Prayer about cultures/societies/archaeology and general matters an explorer may be aware of – 3/day.
   - stage: "Two: Pioneer"
     cost: "+70"
     table: 5

@@ -5,7 +5,7 @@ stats:
   Alignment: "Evil"
   Sphere: "Major Necromancy"
   Range: "3'"
-  Duration: "Permanent*"
+  Duration: "Permanent"
   Gesture: "See below"
   Verbal: "\"Spirit of darkness I call thee forth from the grey lands of the unliving. By the powers of evil bound to me, I call thee to service in my name. Barrow wight I bid thee arise one more time to act in the name of the unliving!\""
 description: |-

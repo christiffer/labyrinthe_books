@@ -5,6 +5,6 @@ rows:
   - ["1sp", "Neutral", "Milly’s Detect Spirits"]
   - ["2sp", "Neutral", "Minor Prayer"]
   - ["4sp", "Neutral", "Major Prayer"]
-  - ["4sp", "Neutral", "Reveal Undead name"]
-  - ["5sp", "Good / Evil", "Reveal Undead name"]
+  - ["4sp", "Neutral", "Reveal Undead Name"]
+  - ["5sp", "Good / Evil", "Reveal Undead Name"]
   - ["6sp", "Neutral", "Questioning Spirits"]

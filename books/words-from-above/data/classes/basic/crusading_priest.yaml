@@ -15,7 +15,7 @@ tables:
       - [4, B]
       - [7, Warrior Specialist skill]
       - [8, Warrior Specialist skill]
-  - note: 'At 7th and 8th level the Battle Priest may choose a specialist skill from the following list:'
+  - note: 'At 7th and 8th level the Crusading Priest may choose a specialist skill from the following list:'
     columns: [Crusading Priest Specialists]
     rows:
       - [+6/2 Stamina]

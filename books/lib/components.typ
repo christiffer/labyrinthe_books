@@ -378,6 +378,11 @@
   if "costs" in data { status-costs((costs: data.costs)) }
 }
 
+// HTML can't use a book's fonts, so the web site shows a cipher as an SVG image.
+#let cipher-frame(t) = context if target() == "html" {
+  html.frame(block(width: 12cm, t))
+} else { t }
+
 // A letter-substitution cipher: A–Z, each beside its glyph in `font`, in two
 // halves side by side (A–M, N–Z), as printed for the Calabrim 'Scratching
 // Tongue'. `font` must be one the build ships (books/lib/fonts/).
@@ -387,19 +392,31 @@
     text(size: 20pt, weight: "bold")[#l],
     text(font: font, size: 20pt, fallback: false)[#l],
   )
-  let t = block(breakable: false, table(
+  cipher-frame(block(breakable: false, table(
     columns: (1fr,) * 4,
     align: center + horizon,
     inset: 8pt,
     ..range(13)
       .map(i => (..cell(letters.at(i)), ..cell(letters.at(i + 13))))
       .flatten(),
-  ))
-  // HTML can't use the font, so the web site shows the table as an SVG image.
-  context if target() == "html" { html.frame(block(width: 12cm, t)) } else {
-    t
-  }
+  )))
 }
+
+// More of a cipher in `font` (see cipher-table): a row of what the symbols
+// stand for (numbers, letter pairs), and under it the symbols. `pairs` is a
+// list of (label, the characters typed in `font`), e.g. (("TH", "["),).
+#let cipher-row(font, pairs) = cipher-frame(block(breakable: false, table(
+  columns: (1fr,) * pairs.len(),
+  align: center + horizon,
+  inset: 8pt,
+  ..pairs.map(((label, _)) => text(size: 14pt, weight: "bold", label)),
+  ..pairs.map(((_, glyphs)) => text(
+    font: font,
+    size: 20pt,
+    fallback: false,
+    glyphs,
+  )),
+)))
 
 // A power (`{title, stats, description}`): a neuronic ability, spell, miracle
 // or evocation, as printed: its title, its stats (Range, TBLP, Duration,

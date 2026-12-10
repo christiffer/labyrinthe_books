@@ -1,10 +1,10 @@
 ## Ancientfolk
 
-Details on Ancient Folk can be found in Evolution: Races, Ancient Folk may be Spirit Warriors, Warrior Priests, or Pure Priests. They have all the abilities of the class chosen as listed above, as well as their own racial abilities, but their life points are lower. They may choose to be members of a church or act as Hermits. Choice is made at 1st level.
+Details on Ancient Folk can be found in Evolution: Races, Ancient Folk may be Spiritual Warriors, Warrior Priests, or Pure Priests. They have all the abilities of the class chosen as listed above, as well as their own racial abilities, but their life points are lower. They may choose to be members of a church or act as Hermits. Choice is made at 1st level.
 
 ## Silverfolk
 
-As described in Evolution: Races, Silverfolk may be Spirit Warriors, Warrior Priests, Hermit or Pure Priests. They have all the abilities of the class chosen as listed above, as well their own racial abilities, but their life points are lower. They may join churches or choose to act as per Hermits. Choice is made at 1st level.
+As described in Evolution: Races, Silverfolk may be Spiritual Warriors, Warrior Priests, Hermit or Pure Priests. They have all the abilities of the class chosen as listed above, as well their own racial abilities, but their life points are lower. They may join churches or choose to act as per Hermits. Choice is made at 1st level.
 
 ## Elysians
 

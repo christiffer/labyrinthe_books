@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
 title: Universal Communication
+note: "\\* Optional."
 columns: [Level, Alignment, Miracle]
 rows:
   - ["1sp", "Neutral", "Detect Spirits Nature"]

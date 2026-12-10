@@ -1,4 +1,4 @@
-All of the classes detailed above within this book, may learn “Warrior Subclass” abilities, plus as their own specific class, as mentioned in the post 8th development section within in class.
+All of the classes detailed above within this book, may learn “Warrior Subclass” abilities, plus as their own specific class, as mentioned in the post 8th development section within each class.
 
 Some abilities are listed for 1st Class Warrior Subclass. In a change the restriction on dual-bracket characters has been removed. These abilities may now be purchased by 1st Class Warrior Subclasses that are automatically paired into another bracket.
 

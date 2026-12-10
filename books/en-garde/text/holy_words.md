@@ -1,6 +1,6 @@
 These abilities are [Un] Holy Words. Immunity to Baneful Holy / Unholy Words applies.
 
-In order to learn these Holy Words it is necessary for the practitioner must have purchased post 8th (base stairways do NOT count) at least one innate of all miracles on the base tree of the relevant sphere.
+In order to learn these Holy Words the practitioner must have purchased post 8th (base stairways do NOT count) at least one innate of all miracles on the base tree of the relevant sphere.
 
 When buying these abilities a specific word is assigned to the ability – that becomes the [Un] Holy Word.
 
@@ -8,21 +8,21 @@ Thus a Paladin with the healing tree could learn their Holy Word as the followin
 
 Holy Word – Healing – “LIFE!”
 
-All of these words must be shouted to have any affect. They all cost 75pts each to learn, and can be learnt at most 1/3 tables post 8th; e.g. 2nd on T6, a 3rd on T9 and 4th on T12. This is the cap even if buying Words from different spheres.
+All of these words must be shouted to have any affect. They all cost 75pts each to learn, and can be learnt at most 1/3 tables post 8th; e.g. 1st on T3, 2nd on T6, a 3rd on T9 and 4th on T12. This is the cap even if buying Words from different spheres.
 
 In addition, no same Un / Holy Word may be used within 15 minutes of each other by the same shouter.
 
 ## Healing
 
-By shouting this Holy Word the Paladin is instantly cured 60 tblp & 60pts of locational damage by a goodly spiritual source, as per Cure Critical Wounds.
+By shouting this Holy Word the shouter is instantly cured 60 tblp & 60pts of locational damage by a goodly spiritual source, as per Cure Critical Wounds.
 
 ## Benediction
 
-By shouting this Holy Word the Paladin is able to negate/destroy/end one ongoing evil spiritual effect affecting a goodly spirit. Thus this could be used to remove a Spiritual Mastery, get rid of a Curse, negate a Suspend Life etc.
+By shouting this Holy Word the shouter is able to negate/destroy/end one ongoing evil spiritual effect affecting a goodly spirit. Thus this could be used to remove a Spiritual Mastery, get rid of a Curse, negate a Suspend Life etc.
 
 ## Dismissal
 
-By shouting this Holy Word the Paladin is able to destroy all Undead of up to 3rd level within shouting distance [or 60’, whichever less]. Immunity to Holy Words or Dismissal miracles grants immunity.
+By shouting this Holy Word the shouter is able to destroy all Undead of up to 3rd level within shouting distance [or 60’, whichever less]. Immunity to Holy Words or Dismissal miracles grants immunity.
 
 ## Force
 

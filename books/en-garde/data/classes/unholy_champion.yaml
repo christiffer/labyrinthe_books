@@ -11,8 +11,8 @@ tables:
   - title: Skills and Life Points
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
     rows:
-      - [1, 27, 9, O & U, "Recognise Evil Spirit @will\\\nImmunity to Disease\\\nUndead Returner\\\nCreate Evil Stairway"]
-      - [2, 31, 10, E, Repel Goodly Spirit 1/2 levels]
+      - [1, 27, 9, O & U, "Recognise Good Spirit @will\\\nImmunity to Disease\\\nUndead Returner\\\nCreate Evil Stairway"]
+      - [2, 31, 10, E, Repel Good 1/2 levels]
       - [3, 35, 12, H & MP, ""]
       - [4, 39, 13, B, ""]
       - [5, 43, 14, "", ""]
@@ -41,7 +41,7 @@ tables:
 
       #### Undead Returner
 
-      - Unholy Champions upon their death may choose to release an evil spirit to seek vengeance upon their slayer. This standardly takes the form of an undead. The more potent the Unholy Champion the more potent the Undead Returner. For the statistics of these undead please refer to the Handbook or Word from Above publications. Their hits are now calculated as though the Unholy Champion had raised them and are thus dependent upon his level [this does include published increases such as Undead Master]. It is possible to choose an undead lower than your current level (e.g. a 6th level Unholy Champion could return as a Ghoul). An Unholy Champion’s returner will seek to kill their slayer, anyone involved in their death, and may then act as it wishes until slain.
+      - Unholy Champions upon their death may choose to release an evil spirit to seek vengeance upon their slayer. This standardly takes the form of an undead. The more potent the Unholy Champion the more potent the Undead Returner. For the statistics of these undead please refer to the Handbook or Words from Above publications. Their hits are now calculated as though the Unholy Champion had raised them and are thus dependent upon his level [this does include published increases such as Undead Master]. It is possible to choose an undead lower than your current level (e.g. a 6th level Unholy Champion could return as a Ghoul). An Unholy Champion’s returner will seek to kill their slayer, anyone involved in their death, and may then act as it wishes until slain.
   - columns: [Level, Returner]
     rows:
       - [1, Zombie]
@@ -64,7 +64,7 @@ tables:
       4. It is not possible to have a list which contains a particular innate if you do not have at least one innate of each miracle which precedes it on that list (i.e. you can’t have an innate cause serious unless your stairway includes at least one innate Cause Wound).
       5. The innates should build up/follow a miracle tree [see Words from Above for further details].
       6. It is not possible to have a miracle of a higher level than the level it is gained at when constructing the Stairway.
-      7. It is possible to have miracles that are traditionally neutral, as long as their purpose is for evil – much like the use of neutral miracles by pathed characters. Thus it would be possible to have ‘protection from goodly spirits’ on the list if used to summon a Wraith.
+      7. It is possible to have miracles that are traditionally neutral, as long as their purpose is for evil – much like the use of neutral miracles by pathed characters. Thus it would be possible to have ‘Protection from Good Spirits’ on the list if used to summon a Wraith.
       8. It is only possible to have miracles on the list that are on the miracle list of the Church to which the Champion is aligned.
       9. Unaligned Champions do not have to follow rule 8 – they may instead have any standard evil miracle on their list.
       10. Aligned Champions may have advanced miracles on their list if they are on the Church’s miracle list, however advanced miracles count as twice their normal spirit level to have on the UC’s list. EG.: Soul’s Hunger would cost 1 spirit x 2 = 2 against the 40 spirit total. Again it is necessary for this religious miracle to make sense to the rest of your list.

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Mighty Strike I"
 stats:
-  Cost: "70"
+  Cost: "70pts"
   Available To: "Warrior, 1st Class Warrior Subclass"
 description: |-
   Grants +1 Maximum Damage on 1st strike of combat. Requires 30 secs of calm preparation, and is non-stacking with any non-standard that increases max damage on 1st blow that does not mention this ability.

@@ -25,7 +25,7 @@ tables:
 
       ### I Shall Defend the Master
 
-      Negates one listed magical stopping effect and grants immunity to that effect for the following five minutes x 1/day. There must be another member of the Circle on the adventure for this to work.
+      Negates one listed magical stopping effect and grants immunity to that effect for the following five minutes. There must be another member of the Circle on the adventure for this to work.
 
       ### I Shall Shield the Master
 
@@ -37,7 +37,7 @@ tables:
   - title: Valdstayn Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Athletic Training, Enhanced Reflexes]
       - [Unarmed Combat, War Cry]
 post_8th: |-

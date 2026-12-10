@@ -2,4 +2,5 @@
 
 #let class(name) = class-entry(yaml("../../data/classes/" + name + ".yaml"))
 
-// Placeholder: written by its conversion chunk (#48).
+#class("unholy_champion")
+#class("grey_knight")

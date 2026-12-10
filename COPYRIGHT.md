@@ -18,5 +18,6 @@ Everything else (the build scripts in `scripts/`, the Typst template, components
 
 ## Third-party files
 
+- `books/lib/fonts/Alegreya-*.ttf` and `GermaniaOne-Regular.ttf`: the Alegreya and Germania One fonts, under the SIL Open Font License 1.1 (`Alegreya-OFL.txt`, `GermaniaOne-OFL.txt` beside them).
 - `books/lib/fonts/Scratching_Tongue.ttf`: the Pict Swirl font, "Freeware fonts by Fuzzypeg". It remains under its author's terms. See [`books/lib/fonts/README.md`](books/lib/fonts/README.md).
 - `books/lib/fonts/Spirit_Runes.ttf`, `Mana_Glyphs.ttf`, `Ogham.ttf`, `Ancient.ttf`, `Arcaad.ttf`: the Labyrinthe cipher fonts (Spirit Runes, Mana Glyphs © Eldritch 2004, Beth-Luis-Fearn © 1995 Curtis Clark "free for personal use", and two fonts made from www.flatearth.com fonts). They remain under their authors' terms. See [`books/lib/fonts/README.md`](books/lib/fonts/README.md).

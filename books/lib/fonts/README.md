@@ -1,6 +1,22 @@
 # Fonts the books ship
 
-`scripts/build.sh` adds this folder to Typst's font path.
+`scripts/build.sh` adds this folder to Typst's font path, and the web site
+serves the theme's fonts from it (`web-fonts` in `../theme.typ`).
+
+The theme's fonts (#93), both under the SIL Open Font License 1.1 (the
+licence texts are beside them):
+
+- `Alegreya-Regular.ttf`, `-Italic`, `-Bold`, `-BoldItalic`: Alegreya 2.008
+  by Juan Pablo del Peral (Huerta Tipográfica), the text face of the Cities
+  and Wilds rulebook. `Alegreya-OFL.txt`. Its small capitals are the font's
+  own (`smallcaps`).
+- `GermaniaOne-Regular.ttf`: Germania One by John Vargas Beltrán, for chapter
+  and entry titles (`display()` in `../theme.typ`). Cities and Wilds uses CC
+  Prince of Darkness, a commercial Comicraft font we can't ship; Germania One
+  is the nearest free face. `GermaniaOne-OFL.txt`; "Germania" is a Reserved
+  Font Name, so a modified copy must be renamed.
+
+The cipher fonts:
 
 - `Scratching_Tongue.ttf`: Pict Swirl (family name "Theban" in Typst), the
   Calabrim 'Scratching Tongue' cipher in the Races book, rendered by

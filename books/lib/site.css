@@ -1,14 +1,17 @@
 /* The web site's stylesheet (books/site.typ). Plain and readable: the PDF is
-   the printable edition. */
+   the printable edition. Fonts and the red come from theme.css, which
+   books/site.typ generates from books/lib/theme.typ (the Cities and Wilds look):
+   --accent, --accent-dark, --head-fill, --body-font, --display-font. */
 
 :root {
-  --bg: #fdfcf9;
-  --fg: #1f1d1a;
-  --muted: #6b665e;
-  --line: #d9d4ca;
-  --panel: #f3f0e9;
-  --head: #e9e4d8;
-  --link: #7a2e14;
+  --bg: #fcfcfb;
+  --fg: #111;
+  --muted: #5c5c5c;
+  --line: #d6d6d3;
+  --panel: #efefed;
+  --head: var(--head-fill);
+  --link: var(--accent);
+  --title: var(--accent);
   --here: #fff;
   --sidebar: 18rem;
   color-scheme: light;
@@ -16,14 +19,15 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1b1a18;
-    --fg: #e6e1d8;
-    --muted: #a39d92;
-    --line: #3d3a35;
-    --panel: #23221f;
-    --head: #2e2c28;
-    --link: #e8a07f;
-    --here: #33302b;
+    --bg: #1a1a1a;
+    --fg: #e6e4e0;
+    --muted: #a3a09b;
+    --line: #3d3b38;
+    --panel: #232221;
+    --head: #33292a;
+    --link: var(--accent-dark);
+    --title: var(--accent-dark);
+    --here: #33302d;
     color-scheme: dark;
   }
 }
@@ -36,7 +40,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font: 1.0625rem/1.55 Georgia, "Liberation Serif", "Times New Roman", serif;
+  font: 1.125rem/1.55 var(--body-font);
 }
 
 a { color: var(--link); }
@@ -63,10 +67,12 @@ main {
 
 .sidebar .site-title {
   margin: 0 0 1rem;
-  font-weight: 700;
-  font-size: 1.05rem;
+  font-family: var(--display-font);
+  font-weight: 400;
+  font-size: 1.35rem;
   font-variant: small-caps;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
+  color: var(--title);
 }
 
 .sidebar a { color: inherit; text-decoration: none; }
@@ -124,11 +130,15 @@ main {
 }
 
 /* Content. */
+/* Headings as in the PDF: chapter and entry titles in the display face's
+   capitals and small capitals, sections in small capitals, all in the red. */
 main h2, main h3, main h4 { line-height: 1.25; }
-main h2 { font-size: 1.75rem; font-variant: small-caps; margin: 0 0 1rem; }
-main h3 { font-size: 1.35rem; font-variant: small-caps; margin: 2.5rem 0 0.75rem; padding-top: 1rem; border-top: 1px solid var(--line); }
-main h4 { font-size: 1.15rem; font-style: italic; margin: 1.75rem 0 0.5rem; }
-main h5, main h6 { font-size: 1rem; font-style: italic; margin: 1.25rem 0 0.4rem; }
+main h2, main h3 { font-family: var(--display-font); font-weight: 400; font-variant: small-caps; letter-spacing: 0.02em; color: var(--title); }
+main h2 { font-size: 2.1rem; margin: 0 0 1rem; }
+main h3 { font-size: 1.6rem; margin: 2.5rem 0 0.75rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+main h4 { font-size: 1.25rem; font-weight: 400; font-variant: small-caps; color: var(--title); margin: 1.75rem 0 0.5rem; }
+main h5 { font-size: 1.05rem; font-style: italic; color: var(--title); margin: 1.25rem 0 0.4rem; }
+main h6 { font-size: 1rem; font-style: italic; margin: 1.25rem 0 0.4rem; }
 
 table {
   display: block;

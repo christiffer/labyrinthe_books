@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pain"
+stats:
+  Level: 2
+  Colour: Ebony
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the Ebony Drake I smite thee with Pain”"
+description: |-
+  **Description:** The target of the spell is struck with a nerve-wracking pain which causes 12 TBLP damage (4 hits to a monster) – magical armour class does protect against this damage (at 1 for 1), and the damage is magical. Only creatures vulnerable to pain are affected, of course – undead and elementals, for example, are unharmed.

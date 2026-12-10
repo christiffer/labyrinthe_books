@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mark Ally"
+stats:
+  Level: 0
+  Colour: Gold
+  Range: "Touch"
+  Duration: "Adventure"
+  Verbal: "“Let our trust reside together”"
+description: |-
+  **Description:** This cantrip can only be cast upon a willing target and cannot be dispelled – the casting wizard must be told by the target if they refuse to accept the mark, thus making them an unwilling target. This spell has several purposes. Firstly, certain spells can only be cast on a target who has been marked as an ally by the wizard; these spells are the ‘beneficial other’ spells from Gold magic, and certain other Gold spells contained in this supplement. Secondly, should a marked ally attack the wizard, then they will suffer the reverse effect of any spell cast upon them by the golden wizard – this includes any spells cast prior or subsequent to the treachery. This spell may be cast on self if desired.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Back Flip"
+stats:
+  Cost: "30pts*(Max 2)"
+  Available To: "Monk"
+description: |-
+  As per Salmon Leap, but may only be used backwards.

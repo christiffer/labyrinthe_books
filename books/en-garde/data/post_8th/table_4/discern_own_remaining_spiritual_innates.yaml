@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Own Remaining Spiritual Innates"
+stats:
+  Cost: "20pts"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: ""

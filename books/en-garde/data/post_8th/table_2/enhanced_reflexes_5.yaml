@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Reflexes +5 (total)"
+stats:
+  Cost: "+55pts"
+  Available To: "Warrior Subclass"
+description: |-
+  From +4. Grants a total of +5 Dexterity Armour Class.

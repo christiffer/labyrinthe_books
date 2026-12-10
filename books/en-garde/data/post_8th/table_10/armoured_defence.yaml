@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Armoured Defence"
+stats:
+  Cost: "200pts"
+  Available To: "Post 6th Battlemaster or Armour Master"
+description: |-
+  Published Armour Masteries will now stack with published Distancing abilities to a max of 9 points off (Not Knight’s Armour at this stage).

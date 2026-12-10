@@ -12,3 +12,12 @@
 "skills":
   - "/books/at-the-sharp-end/data/skills/standard.yaml"
   - "/books/at-the-sharp-end/data/skills/specialist.yaml"
+"status":
+  - "/books/at-the-sharp-end/data/status/deci_assassin_guild.yaml"
+  - "/books/at-the-sharp-end/data/status/halls_of_nobility_shield_maidens.yaml"
+  - "/books/at-the-sharp-end/data/status/circle_infiltrator.yaml"
+  - "/books/at-the-sharp-end/data/status/hedge_saboteur.yaml"
+  - "/books/at-the-sharp-end/data/status/denizen_of_khaniabhad.yaml"
+  - "/books/at-the-sharp-end/data/status/master_of_the_deserts.yaml"
+  - "/books/at-the-sharp-end/data/status/explorer.yaml"
+  - "/books/at-the-sharp-end/data/status/master_of_the_seas.yaml"

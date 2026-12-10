@@ -5,6 +5,6 @@ stats:
   Colour: "Bronze"
   Range: "20'"
   Duration: "1 minute"
-  Verbal: "“By the Bronze Drake let thy________ be stunned!\""
+  Verbal: "“By the Bronze Drake let thy________ be stunned!”"
 description: |-
   **Description:** The nominated limb of the target is struck useless. If an arm, anything held in it is dropped. If a leg, the target cannot put weight on it [much as if it were broken, or you had a dead leg] for the duration of the spell. This is considered a Listed Stopping Effect.

@@ -5,6 +5,6 @@ stats:
   Colour: "White"
   Range: "Line Of Sight"
   Duration: "Instant"
-  Verbal: "“By the greater powers of light, I do smite thee... Plasma Streak.\""
+  Verbal: "“By the greater powers of light, I do smite thee... Plasma Streak.”"
 description: |-
   **Description:** As the Standard spell Plasma Bolt but with the above modifications (increased range).

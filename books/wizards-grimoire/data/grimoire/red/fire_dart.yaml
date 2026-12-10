@@ -5,7 +5,7 @@ stats:
   Colour: "Red"
   Range: "10'"
   Duration: "Instant"
-  Verbal: "“The powers of fire burn thee... Fire Dart,\""
+  Verbal: "“The powers of fire burn thee... Fire Dart,”"
 description: |-
   **Description:** Inflicts 6/1 magical fire damage in the same manner as the Fire Blast spell. Causes 2 hits to monsters.
 

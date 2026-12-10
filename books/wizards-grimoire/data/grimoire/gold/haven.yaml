@@ -5,7 +5,7 @@ stats:
   Colour: "Gold"
   Range: "30' Radius"
   Duration: "Special"
-  Verbal: "“Golden Drake your children require time to rest and recover, wounds need attention, and mana grows short!\""
+  Verbal: "“Golden Drake your children require time to rest and recover, wounds need attention, and mana grows short!”"
 description: |-
   **Description:** Within the radius of effect all creatures that are not mindless feel at ease. None may initiate any conflict or carry on if the fight enters the area of affect, or if the target is in the area of effect. I.e. you cannot attack into the area.
 

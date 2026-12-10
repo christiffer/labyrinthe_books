@@ -6,6 +6,8 @@
   - "/books/wizards-grimoire/data/advanced_classes/sorcerer_glyph_list.yaml"
   - "/books/wizards-grimoire/data/advanced_classes/vochstelen.yaml"
   - "/books/wizards-grimoire/data/advanced_classes/vochstelen_specialist_skills.yaml"
+"appendices":
+  - "/books/wizards-grimoire/data/appendices/warlock_races.yaml"
 "classes":
   - "/books/wizards-grimoire/data/classes/magic_colours.yaml"
   - "/books/wizards-grimoire/data/classes/wizard.yaml"

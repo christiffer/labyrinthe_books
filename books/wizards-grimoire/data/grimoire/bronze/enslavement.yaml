@@ -5,6 +5,6 @@ stats:
   Colour: "Bronze"
   Range: "20'"
   Duration: "1 minute"
-  Verbal: "“The Bronze Drake is now your Master! I place thee under Enslavement\""
+  Verbal: "“The Bronze Drake is now your Master! I place thee under Enslavement”"
 description: |-
   **Description:** This spell causes the nominated target to stop whatever they were doing, and become completely motionless. The target can do nothing else, and otherwise is not under the control of the caster. This spell only affects creatures below the Wizards Skill Level, [e.g. 9th level mana and casting]. Should the target suffer any form of damage then they are immediately freed from the spell. This is a Domination Effect and not a stopping effect.

@@ -5,6 +5,6 @@ stats:
   Colour: "Black"
   Range: "20'"
   Duration: "Instant / 30secs"
-  Verbal: "“My dragon spits upon thee... Droplets of Death\""
+  Verbal: "“My dragon spits upon thee... Droplets of Death”"
 description: |-
   **Description:** One target within range is spattered with a droplet of magical venom from directly above. If they are wearing a helmet or similar the venom does not penetrate. Otherwise, the target suffers the effects of a Contact Venom 6, taking 30 seconds to take full effect as normal. This poison is black mana as well as venom, and resistances to either apply.

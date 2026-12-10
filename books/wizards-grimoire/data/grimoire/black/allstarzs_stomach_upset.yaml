@@ -5,6 +5,6 @@ stats:
   Colour: "Black"
   Range: "10ft"
   Duration: "5 Minutes"
-  Verbal: "“Ichor of the dragon taint that ...\""
+  Verbal: "“Ichor of the dragon taint that ...”"
 description: |-
   **Description:** May only be cast on an item of food or drink, at least the size of a bun or 500ml of liquid. Infuses the item with a magical venom, unnoticeable to normal poison detection abilities. If the item is entirely consumed by one victim within the duration of the spell, they suffer the effects of an Ingestive Death poison, dying unless immune to poison. If even one crumb is not eaten, no ill-effects are suffered. This spell cannot be cast on healing potions of any sort.

@@ -5,6 +5,6 @@ stats:
   Colour: "Blue"
   Range: "Sight & Hearing"
   Duration: "10 seconds / 5 minutes [see below]"
-  Verbal: "“Sylphs show us thy power! Thunderclap X levels\""
+  Verbal: "“Sylphs show us thy power! Thunderclap X levels”"
 description: |-
   **Description:** This spell causes a sudden crack of thunder, centred on one target within hearing range who can be seen, stunning and deafening them. The target suffers the effects of a magical Halt spell of the 'skill level' of the caster, e.g. 9 levels if wizard has 9th Level Mana and Casting on tables, and is additionally deafened for 5 minutes. This of course makes them immune to further repetitions of the same spell. Immunity to Halt or stopping effects applies to the stunning.

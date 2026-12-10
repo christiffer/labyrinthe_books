@@ -5,7 +5,7 @@ stats:
   Colour: "Special"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“...(B)... of ...(A)..., surround my body and defend me against all that seek to strike me!\""
+  Verbal: "“...(B)... of ...(A)..., surround my body and defend me against all that seek to strike me!”"
 description: |-
   **Description:** This causes any weapon to be affected by a spell appropriate to the colour of the wizard just before it strikes the caster, no other objects may be affected using this spell. The spell may be one of the following colours with the following effects:
 

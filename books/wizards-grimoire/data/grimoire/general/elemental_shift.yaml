@@ -5,7 +5,7 @@ stats:
   Colour: "Ele bar Grey"
   Range: "As Blink"
   Duration: "Instant / 2 seconds"
-  Verbal: "“By the greater power of the (B)s of (A) let me be taken hence!\""
+  Verbal: "“By the greater power of the (B)s of (A) let me be taken hence!”"
 description: |-
   **Description:** This spell transports the wizard from a spot immersed in the appropriate element to another similar point that the caster can see or is within 20'. It may only be used for elements that the Wizard holds as a colour. There is a 2 second period of disorientation on arrival exactly as per the Standard 6mp Blue Glyph Blink.
 

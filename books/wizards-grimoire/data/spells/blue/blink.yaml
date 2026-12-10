@@ -5,6 +5,6 @@ stats:
   Colour: "Blue"
   Range: "Caster"
   Duration: "Instant"
-  Verbal: "“By the powers of the sylphs of air let me be taken there… Blink\""
+  Verbal: "“By the powers of the sylphs of air let me be taken there… Blink”"
 description: |-
   **Description:** This spell allows the spell caster to teleport up to 20' in distance or within sight! On arriving at the destination the caster appears in the same orientation and pose as when he phased. It takes the spell caster 2 seconds to re-materialise, during which time he is not vulnerable to external damage and any ongoing effects are delayed by 2 seconds.

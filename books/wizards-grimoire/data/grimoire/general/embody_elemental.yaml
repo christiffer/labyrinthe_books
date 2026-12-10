@@ -5,7 +5,7 @@ stats:
   Colour: "Ele bar grey"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“...(B)... of ...(A)... share my form and grant me thy power!\""
+  Verbal: "“...(B)... of ...(A)... share my form and grant me thy power!”"
 description: |-
   **Description:** The wizard may embody an elemental 6 of their own colour that they have just summoned. This grants the following powers and no others:
 

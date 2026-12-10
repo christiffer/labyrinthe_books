@@ -5,6 +5,6 @@ stats:
   Colour: "Ebony"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“May the Ebony Drake cause this blade to twist and pain my foe!\""
+  Verbal: "“May the Ebony Drake cause this blade to twist and pain my foe!”"
 description: |-
   **Description:** This spell causes the wizard's dagger blade (only) to cause an extra 6pts of damage when it strikes the target, against which no armour class applies, although resistances to the 2mp Ebony spell Pain do. This spell does not help the wizard in any way if the called damage is quad already or higher (the effects of subtle pain are lost with such mighty blows). I.e. the maximum damage that may be called remains unchanged. This spell may not be cast on a blade which is already enhanced by any other means, e.g. poison, Fireblade, +0 Magic, spiritual, et cetera.

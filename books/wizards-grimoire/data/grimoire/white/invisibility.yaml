@@ -5,7 +5,7 @@ stats:
   Colour: "White"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“May sprites bend thy light so that I may hide from sight!\""
+  Verbal: "“May sprites bend thy light so that I may hide from sight!”"
 description: |-
   **Description:** This spell means that the wizard cannot be perceived by normal physical sight. The spell ends if the wizard casts another spell, moves faster than a slow walk, makes an attack or uses any ability, or after 5 minutes, whichever is shorter.
 

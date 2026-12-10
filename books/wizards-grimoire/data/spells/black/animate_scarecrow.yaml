@@ -5,6 +5,6 @@ stats:
   Colour: "Black"
   Range: "20'"
   Duration: "5 Minutes"
-  Verbal: "“By the shades of the dark, scarecrow arise\""
+  Verbal: "“By the shades of the dark, scarecrow arise”"
 description: |-
   **Description:** By the use of this spell the caster creates an animate scarecrow from sticks and rags, etc. The scarecrow can take 6 hits and it delivers 6 points of damage with each hand. After taking 6 hits it is destroyed, but a Mend spell will restore it to full hits again (once only). A Shatter will also destroy it. Any fire damage inflicted on the scarecrow is permanent and cannot be mended. Scarecrows can only accept simple commands of 12 words or less. Scarecrows cannot perform complex actions. Scarecrows have no intelligence and have 4th Level Resistances.

@@ -5,7 +5,7 @@ stats:
   Colour: "Ele"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“ (B)s of (A) let my eyes see your world!\""
+  Verbal: "“ (B)s of (A) let my eyes see your world!”"
 description: |-
   **Description:** Grants the caster elemental sight of the appropriate type, as detailed below under Embody Elemental. It should be noted that while this allows the caster to distinguish between three categories: ‘own element’, ‘opposite element’, and ‘other elements’, these elements remain pervious to vision (or not) as they would normally be, so a Blue wizard using Sylph Sight, for example, would not be immediately blinded by the air all around him!
 

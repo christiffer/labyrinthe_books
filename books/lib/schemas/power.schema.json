@@ -14,13 +14,27 @@
       "type": "string"
     },
     "stats": {
-      "description": "The stats as printed, label to value, in the source's order (e.g. Range, TBLP, Duration, Immunities). A stat printed with no value is an empty string.",
+      "description": "The stats as printed, label to value, in the source's order (e.g. Range, TBLP, Duration, Immunities). A stat printed with no value is an empty string. A stat printed on several rows (e.g. one Available To and Cost per class) is a list, one item per row.",
       "type": "object",
       "minProperties": 1,
       "additionalProperties": {
-        "type": [
-          "string",
-          "integer"
+        "anyOf": [
+          {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": [
+                "string",
+                "integer"
+              ]
+            }
+          }
         ]
       }
     },

@@ -1,8 +1,12 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Elementalist"
 stats:
-  Available To: "1st Colour Grey Wizard / 1st Class Wizard with Grey as a Colour"
-  Cost: "125pts / 125pts"
+  Available To:
+    - "1st Colour Grey Wizard"
+    - "1st Class Wizard with Grey as a Colour"
+  Cost:
+    - "125pts"
+    - "125pts"
 description: |-
   Now gains one specialist slot in each 'elemental' colour of magic: Red, Green, Blue, Brown, White and Black.
 

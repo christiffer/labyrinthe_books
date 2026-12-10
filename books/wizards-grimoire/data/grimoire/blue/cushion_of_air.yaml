@@ -5,6 +5,6 @@ stats:
   Colour: "Blue"
   Range: "10' radius"
   Duration: "Instant / 2 seconds"
-  Verbal: "“Cushion of Air!\""
+  Verbal: "“Cushion of Air!”"
 description: |-
   **Description:** Creates a resistance in the air within the radius of the spell so that the wizard and any others in the area suffer no falling damage.

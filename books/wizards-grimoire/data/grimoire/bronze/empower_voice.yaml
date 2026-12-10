@@ -5,6 +5,6 @@ stats:
   Colour: "Bronze"
   Range: "Self"
   Duration: "5 minutes / until used"
-  Verbal: "“Mighty bronze drake let your power flow through me.\""
+  Verbal: "“Mighty bronze drake let your power flow through me.”"
 description: |-
   **Description:** For the next Power Word spell used by the caster within the spell's duration, their skill level is considered to be one higher.

@@ -5,6 +5,6 @@ stats:
   Colour: "Blue"
   Range: "Touch"
   Duration: "24 hours"
-  Verbal: "“Mighty powers of the air, in the name of the Voice of the Dragon I bid thee take this one away with thee on thy travels! Banishment\"."
+  Verbal: "“Mighty powers of the air, in the name of the Voice of the Dragon I bid thee take this one away with thee on thy travels! Banishment”."
 description: |-
   **Description:** The target touched with both hands within 5 seconds of reciting the spell is involuntarily Teleported away, and on reappearing in a random location is immediately re-Teleported before fully phasing in. This repeats for the full duration of the spell. Effectively any target not Immune to Involuntary Mystical Transportation spells is rendered completely unable to act or be affected by exterior sources for 24 hours. However 1/2 effect blue mana (or magic) generally halves the duration of the effect, and so on.

@@ -5,6 +5,6 @@ stats:
   Colour: "Bronze"
   Range: "20'"
   Duration: "5 Minutes"
-  Verbal: "“By the Drake I command thee \""
+  Verbal: "“By the Drake I command thee”"
 description: |-
   **Description:** This simple spell causes the target to momentarily perform one otherwise inconsequential action. Such as twitching, slightly moving their foot, shrugging their shoulders, blinking or similar. This action can have no other 'in-game' effect. The successful use of the spell will reveal whether the target is Immune to Bronze Mana Domination effects or not. This spell effect is not level based, and only works on animate living creatures. This is a Domination Effect.

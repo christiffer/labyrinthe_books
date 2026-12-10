@@ -5,6 +5,6 @@ stats:
   Colour: "Red"
   Range: "10'"
   Duration: "Instant"
-  Verbal: "“May the fires gather and strike thee down in a Shower of Flames\" ...X Fire Darts"
+  Verbal: "“May the fires gather and strike thee down in a Shower of Flames” ...X Fire Darts"
 description: |-
   **Description:** This spell causes the target to be struck simultaneously by a number of Fire Dart spells [see above]. The number released equals the Wizard’s skill level. MAC and other defences may be applied versus each Fire Dart separately, thus MAC 1 would make you immune to this spell. This spell does however count as one spell for passive dispels and abilities such as Deny Power.

@@ -5,7 +5,7 @@ stats:
   Colour: "Blue"
   Range: "10'"
   Duration: "Instant"
-  Verbal: "“The powers of lightning strike thee... Air Dart\""
+  Verbal: "“The powers of lightning strike thee... Air Dart”"
 description: |-
   **Description:** Inflicts 6/1 magical lightning damage in the same manner as the Storm Blast spell. Causes 2 hits to monsters.
 

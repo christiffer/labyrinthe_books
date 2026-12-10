@@ -5,7 +5,7 @@ stats:
   Colour: "Silver"
   Range: "20'"
   Duration: "Instant"
-  Verbal: "“The Silver Dragon desires knowledge of thy profession.\""
+  Verbal: "“The Silver Dragon desires knowledge of thy profession.”"
 description: |-
   **Description:** This tells the wizard the profession (character class) of the target of this spell unless:\
   It is a Priest class, Paladin or Unholy Champion. In each of these three cases, the response will be ‘Unknown’. Similarly, the profession of non-published races are also detailed as ‘Unknown’.

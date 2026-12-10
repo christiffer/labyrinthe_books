@@ -5,6 +5,6 @@ stats:
   Colour: "Gold"
   Range: "20'"
   Duration: "1 hour"
-  Verbal: "“The Gold Drake holds thee in the palm of his hand... Force-Trap.\""
+  Verbal: "“The Gold Drake holds thee in the palm of his hand... Force-Trap.”"
 description: |-
   **Description:** This surrounds the target in a 'skin' of gold force similar to a Forcewall spell, making it impossible for them to move or speak, unless they are able to walk through magical walls, or shift without speech. The skin allows air to penetrate, so that the creature inside may breathe, and also may free themselves if they can enter a Gaseous Form. Any blows directed at the target will first strike this skin and be blocked by it, although 20 magical Hits will destroy it, freeing the target. Alternatively, the spell is released with the same command word the caster's Forcewall spells are keyed to.

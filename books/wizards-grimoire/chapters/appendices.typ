@@ -14,3 +14,7 @@
 == Appendix II: Multi Classing Warlock
 
 #prose(read("../text/appendices_warlock.md"))
+
+#titled-table(yaml("../data/appendices/warlock_races.yaml"))
+
+#prose(read("../text/appendices_warlock_2.md"))

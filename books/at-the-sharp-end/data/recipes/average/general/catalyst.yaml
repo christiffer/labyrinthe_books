@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Catalyst
+stats:
+  Difficulty Level: "+1"
+  Cost per dose: "+60G"
+  Ingredients: Sherbet Ambrosia, Pixie Hair
+description: |-
+  This recipe is used to alter a general potion as it is made only. It cannot be combined
+  with an existing potion. It has the effect of reducing the potion’s duration when used, to
+  half normal or one minute whichever is less. At the end of this time, kick-out will occur
+  as normal, plus an additional 18 tblp. So a Strength potion so treated would last only 1
+  minute, then kick out for 30 tblp. If the potion was not durational, this alteration
+  cannot be made.

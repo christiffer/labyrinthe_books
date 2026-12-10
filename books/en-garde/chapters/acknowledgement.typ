@@ -1,1 +1,5 @@
-// Placeholder: written by its conversion chunk (#48).
+#import "/books/lib/markdown.typ": prose
+
+= Acknowledgements and Thanks
+
+#prose(read("../text/acknowledgement.md"))

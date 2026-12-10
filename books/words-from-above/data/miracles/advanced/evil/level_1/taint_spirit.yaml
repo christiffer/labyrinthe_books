@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Taint Spirit"
+stats:
+  Level: "1sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch Target with palms"
+  Verbal: "“Spirits of death taint this form such that its death is final.”"
+description: |-
+  When cast upon a dead body the body is treated as though it has been raised as an undead, without it actually rising up as an undead, preventing the dead body from being restored to life. Fortified Spirit grants immunity to this miracle.

@@ -20,6 +20,45 @@
 "miracles/advanced/balance":
   - "/books/words-from-above/data/miracles/advanced/balance/judgement.yaml"
   - "/books/words-from-above/data/miracles/advanced/balance/interdiction.yaml"
+"miracles/advanced/evil/level_1":
+  - "/books/words-from-above/data/miracles/advanced/evil/level_1/lesser_wings_of_darkness.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_1/souls_hunger.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_1/taint_spirit.yaml"
+"miracles/advanced/evil/level_2":
+  - "/books/words-from-above/data/miracles/advanced/evil/level_2/repel_good_spirits.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_2/wings_of_darkness.yaml"
+"miracles/advanced/evil/level_3":
+  - "/books/words-from-above/data/miracles/advanced/evil/level_3/repel_life.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_3/force_of_will.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_3/extend_control.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_3/bind_zombie_spirit.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_3/writhe.yaml"
+"miracles/advanced/evil/level_4":
+  - "/books/words-from-above/data/miracles/advanced/evil/level_4/invoke_evil.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_4/kneel_before_the_master.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_4/paralysing_touch.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_4/animate_greater_zombie.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_4/steal_life_essence.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_4/wraiths_touch.yaml"
+"miracles/advanced/evil/level_5":
+  - "/books/words-from-above/data/miracles/advanced/evil/level_5/reveal_undead_name.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_5/diminish_spirit.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_5/aversion.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_5/summon_haunt.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_5/freezing_touch.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_5/undead_alacrity.yaml"
+"miracles/advanced/evil/level_6":
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/taint_of_blood.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/serins_bound_spirit_of_undeath.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/affinity_with_evil.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/cause_critical_wounds.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/dark_sundering.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/command_undead.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/weakness.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/walk_through_walls.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/touched_by_evil.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/foul_touch.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_6/stronghold_of_hatred.yaml"
 "miracles/advanced/evil/level_7":
   - "/books/words-from-above/data/miracles/advanced/evil/level_7/pact_of_blood.yaml"
   - "/books/words-from-above/data/miracles/advanced/evil/level_7/bound_spirit_of_causing.yaml"

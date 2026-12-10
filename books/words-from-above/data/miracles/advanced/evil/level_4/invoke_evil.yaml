@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Invoke Evil"
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Permanent"
+  Gesture: "Point at target with both hands curled as claws"
+  Verbal: "“Petty fool, feel now the wrath of my lord. Sire take some of my life essence such that this imbecile may be taught a lesson!”"
+description: |-
+  This miracle costs the caster 10% of his Restore to Life chance, and as such this means that this miracle may only be cast by characters or NPCs with vitae! As referees should be aware, few NPCs have restore to life chance, and are likely to have less than PCs at any rate, so this miracle should be very rarely if ever used by NPCs. This miracle causes the target to suffer 36 tblp and 6 to each location. This damage is generated from the traces of evil within each person, and as such Spiritual Armour Class and Resistance to Causing Miracles have no effect upon this miracle. In addition the target suffers a no level limit Halt with a duration of 30 seconds.

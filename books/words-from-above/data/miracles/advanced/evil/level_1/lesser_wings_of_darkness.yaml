@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Lesser Wings of Darkness"
+stats:
+  Level: "1sp"
+  Alignment: "Evil"
+  Sphere: "Minor Causing"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Open hands in a giving gesture"
+  Verbal: "\"…sent on the Wings of Darkness…(miracle name)…\""
+description: |-
+  This miracle will allow the caster to turn a standard Causing tree miracle up to 7th level [8spirits] that they currently have ‘hanging’ into a ranged attack. It is not possible to use Soul’s Hunger with any of the Wings of Darkness miracles. This miracle may be learnt as a Universal Miracle for 3 spirits.

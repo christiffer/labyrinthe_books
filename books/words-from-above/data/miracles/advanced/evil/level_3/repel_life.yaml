@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Repel Life"
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Duration: "Instant"
+  Range: "20’"
+  Sphere: "Minor (Force / Necromancy / Warding)"
+  Gesture: "Throw arms outward"
+  Verbal: "“Living spirits I repel thee!”"
+description: |-
+  As per Repel Undead but affects the living instead. By definition, this miracle does not affect the undead.

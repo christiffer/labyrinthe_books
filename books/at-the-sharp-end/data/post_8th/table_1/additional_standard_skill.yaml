@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Additional Standard Skill
+stats:
+  Cost: 20pts*
+  T: 1
+  Available To: Any
+description: |-
+  May take an additional standard skill, which is normally available to them, with a base skill level of 1, if applicable.

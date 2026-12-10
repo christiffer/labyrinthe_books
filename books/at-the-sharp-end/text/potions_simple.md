@@ -1,0 +1,1 @@
+These potions can be used by any person, in the normal way. To learn the manufacture of them requires only the prerequisite of 3rd level making skill in the appropriate potion type, and costs one standard scout skill ‘slot’ (20 points post-8th level). In all other ways the process is as per the manufacture of handbook potions.

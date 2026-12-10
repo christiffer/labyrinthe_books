@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Facility with Armour"
+stats:
+  Cost: "+30pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  Allows the user to wear master-crafted plate armour, if was previously able to wear master-crafted chainmail armour.

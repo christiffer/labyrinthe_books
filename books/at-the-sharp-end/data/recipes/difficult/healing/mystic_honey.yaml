@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Mystic Honey"
+stats:
+  Difficulty Level: 10
+  Cost per dose: "450G"
+  Ingredients: "Fireweed, Bees Honey, Spiced Ambrosia"
+description: |-
+  Requires Purgative recipe. The consumption of a dose of this mystical honey has one of the following effects:\
+  1/ The target is completely cured of diseases\
+  2/ Restores one level lost on that adventure due to spell, miracle or ritual casting, e.g. such as that lost from casting Restore Life.\
+  3/ Restores any lost grades of strength.

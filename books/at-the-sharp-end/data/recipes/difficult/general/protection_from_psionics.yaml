@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Protection from Psionics"
+stats:
+  Difficulty Level: 7
+  Cost per dose: "360G"
+  Ingredients: "Cloudweaver’s Essence, Black Feathergrass, Jurubera Berries"
+description: |-
+  The recipe for Mind-Dull is a prerequisite for this recipe. When drunk the user gains complete immunity to neuronics for the next 15 minutes, after which time they suffer 6 damage to the head and 12 tblp kick-out. Only those who have learnt this recipe can benefit fully from drinking it, having been taught how best to clear their heads. Other characters drinking gain the effects of an Enhanced Mind-block as Monk, and immunity to any beneficial neuronic powers - during this time they may not use neuronics or neuronic items.

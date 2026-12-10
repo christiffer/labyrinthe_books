@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hero Alchemist"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From Mercenary Alchemist: On-adventure make allowance is now increased to be equal to the skill level in each different branch of potion. Thus a potion maker with 6 skill levels in Make Healing Potion and 3 skill levels in Make Poison – could make 6 batches of healing potions and 3 batches of poison.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Judge Strength
+stats:
+  Cost: '+125'
+  T: 9
+  Available To: 1st Class Any
+description: |-
+  From Judge Strength. Judge Strength will now reveal a target’s supernatural levels of resistance if the appropriate recognise skill is owned. It counts as an informational effect of that power base (e.g. If Recognise Mana is owned, it will reveal level of resistance to magic as a magical informational effect).

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Blade-True
+stats:
+  Difficulty Level: 6
+  Cost per dose: 210G
+  Ingredients: Galeb Duhr Blood, Diamond Dust
+description: |-
+  This salve must be applied to a metal object of less than 27 cubic feet, and is usually
+  used on edged metal weapons. A metal object so coated becomes much tougher and more
+  resilient, and for 30 minutes after application is considered indestructible, becoming
+  immune to Shatter, Disintegrate and the like. Additionally, if the object is a bladed
+  weapon, it will hold its edge more surely, so that for the 30 minute duration it is
+  considered a +1 weapon. A treated weapon can still be Vanished, etc.

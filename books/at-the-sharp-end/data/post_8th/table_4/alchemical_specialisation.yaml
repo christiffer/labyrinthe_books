@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Alchemical Specialisation"
+stats:
+  Cost: "100pts"
+  T: 4
+  Available To: "Pathfinder, Assassin, anyone with Herbalist Tendency"
+description: |-
+  +2 skill levels in one type of potion making (healing, general or poison). Skill level in other potion making types is halved (round up).

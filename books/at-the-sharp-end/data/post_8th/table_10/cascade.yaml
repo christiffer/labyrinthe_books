@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Cascade
+stats:
+  Cost: 100pts
+  T: 10
+  Available To: Any
+description: |-
+  From Greater Surprise Blows. May now apply Surprise Blow to the second blow of each hand. This functions with “Two Isn’t as Good as One” ability, meaning the first two blows with a B class weapon are “Greater Surprise” and the third and fourth blows “Surprise Blows”.

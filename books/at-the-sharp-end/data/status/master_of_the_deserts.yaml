@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Master of the Deserts
+description: |-
+  From a young age the scout was charged with finding paths through the deserts so the Hetyans could move safely from camp to camp. Now they out this talent to use on the mercenary trail.
+
+  Requirements – Any Ishmaic Scout.
+stages:
+  - stage: "One: Traveller"
+    cost: 60pts
+    table: 1
+    effects: |-
+      From Ishmaic Survival Skill. The Master of the Deserts can set aside his need for water or food, gaining immunity to any effect based on hunger or thirst.\
+      Gains Tell Direction.\
+      Gains a pre-dungeon Lucky Idea of generally useful information. It won’t always make sense and should be role-played appropriately.
+  - stage: "Two: Wanderer"
+    cost: "+50"
+    table: 5
+    effects: |-
+      Tell Direction is now a “Sense” – as such functions underground/when there are no features or points of reference. Additionally while on Primus is aware of roughly how far away they are from the Great Sink.\
+      +3/1 life
+  - stage: "Three: Nomad"
+    cost: "+60"
+    table: 7
+    effects: |-
+      The Master can never get lost, even in mazes or the mittlenacht. They can always find a way out/to their destination. It might not always be an easy route, but one that can be travelled none the less.\
+      +6/2 (total) life

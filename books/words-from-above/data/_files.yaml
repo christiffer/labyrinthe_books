@@ -299,3 +299,6 @@
   - "/books/words-from-above/data/status/the_path_of_blood.yaml"
 "wayfinders":
   - "/books/words-from-above/data/wayfinders/wayfinder_innates.yaml"
+"wayfinders/miracles":
+  - "/books/words-from-above/data/wayfinders/miracles/spirit_travel.yaml"
+  - "/books/words-from-above/data/wayfinders/miracles/spirit_walk.yaml"

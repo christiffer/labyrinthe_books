@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Bargain with Istarias
+description: |-
+  The priest strikes a pact with a Demon of Knowledge and Insight. The terms are sketchy, at best, and all knowledge is passed through written questions and answers.
+stages:
+  - stage: One
+    cost: 30 points
+    table: 1
+    effects: |-
+      Only available to Evil priests.\
+      Question to Istarias 1/day – Act as an Evil spirit major prayer but the question must be written out.\
+      May learn Communication and Greater Communication as Evil miracles but the questions must be written out.\
+      All “writing” for the status must be done with in character materials and pens, not a random Bic and the back of a battle board.
+  - stage: Two
+    cost: "+120 points"
+    table: 5
+    effects: |-
+      Question to Istarias is now Demonic (Evil Spirit/Black and Red Mana) in nature.\
+      Gains a perm Conceal Lie (as per the miracle).
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      Pact with Darkness – Takes a 5 minute ritual and involves a written bargain. Allows the priest to give one individual (which can be themselves) 12 isp of “Benefit” (as per the published ISP system). These benefits must be evil in nature and are at ref’s discretion. Both the user and recipient of the benefit lose a level of resistance for an hour.
+notes: |-
+  May buy extra Questions to Istarias at 40 points each.

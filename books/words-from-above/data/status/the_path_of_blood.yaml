@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: The Path of Blood
+description: |-
+  This status differs from those above and represents a fundamental character choice and as such must be made before the character reaches 8th level. Unlike the options above which can be purchased when desired each rank of this status must be purchased on reaching the appropriate table before buying any other ability. The only exception is another status with the same restriction (e.g. Noble) and then all required ranks from the relevant staus must be purchased before anything else.
+
+  Evil spirits are driven wild and uncontrollable by the spilling of blood but it is possible for certain bargains to be made which allow an Evil priest to keep some small control in these situations, at the cost of most other, less wild spirits.
+
+  For purposes of the below abilities, it should be assumed that it takes at least 2 seconds of appropriate phys rep activity for every 6 TBLP of blood to be shed ritually. Priests who follow the Path of Blood must be Chaotic Evil in alignment.
+ranks:
+  - rank: 1
+    effects: |-
+      May not wield blunt weapons, only sharp ones. If a pure or armoured priest, may carry a ritual dagger which may not be used for combat. May use spiritual powers while holding sharp weapons.\
+      May not now cast 8th level neutral miracles.
+  - rank: 2
+    effects: Acquires the Wild Evil miracle.
+  - rank: 3
+    effects: May ritually spill 6 tblp of blood (may be his own, or any other person, but not in combat and victim must be willing or helpless) to reduce the cost of an evil miracle cast immediately afterwards by 1 spirit (to a minimum of 1, and non-cumulative with any other reduction in standard cost).
+  - rank: 4
+    effects: |-
+      Acquires the Taint of Blood miracle.\
+      May not now cast 7th level neutral miracles.
+  - rank: 5
+    effects: My cast one touch-range miracle against a flesh-and-blood target wherever they may be, by touching a bladed weapon with the target’s fresh blood upon it (drawn within the last 5 minutes). If miracle varies by location, it targets the chest. Usable once per day per two ranks.
+  - rank: 6
+    effects: Acquires the Pact of Blood miracle.
+  - rank: 7
+    effects: |-
+      May spill 18 tblp of own blood, or all the blood from one humanoid flesh-and-blood body which died within the last 5 minutes, to draw a Protection from Good Spirits at the level of the owner of the blood (e.g. if uses the blood from a recently dead 4th level human, the Protection is at 4th level), or to draw an Unholy Warding. Usable once per two ranks.\
+      May not now benefit from good spirits.
+  - rank: 8
+    effects: May discern “blood” creature at a 20’ range spiritually, at will, i.e. identifies creatures with blood, spiritually
+  - rank: 9
+    effects: Sacrifice of a helpless living, flesh-and-blood humanoid creature taking 2 minutes of prayer and activity cures the priest 6 TBLP and 1 to each loc per level of the sacrifice (not multi-classes). May be performed once per day per four ranks.
+  - rank: 10
+    effects: |-
+      Rank 3 ability now enhanced so that additionally should the priest have slain a flesh-and-blood creature in a way which drew blood within the last 30 seconds they receive the 1 spirit cost reduction. Alternatively, if blood is ritually spilt to a total of 18 tblp rather than 6, the next evil miracle cast is reduced by 2 spirits (to a minimum of 1, non-cumulative with any other reduction in standard cost).\
+      May not now benefit from neutral spirits.
+  - rank: 11
+    effects: Once per day may ritually spill own blood while praying, regaining 1 expended spirit for every 6 TBLP of blood shed. No healing may be received during this time, and this cannot take spirits above normal max.
+  - rank: 12
+    effects: One miracle cast against a flesh-and-blood target whose blood is on the caster’s hands (e.g. taken from a bladed weapon which struck the target within the last 5 minutes) is at double effect. If a numerical effect such as a Causing miracle, the numbers are simply doubled. If a level-based effect, it affects targets of twice the normal level. Usable once per three ranks.
+costs:
+  - class: Pure Priest
+    costs: [20, 40, 120, 140, 200, 250, 265, 325, 375, 500, 575, 775]
+  - class: Spirit Warrior
+    costs: [20, 40, 50, 70, 130, 180, 200, 270, 350, 425, 440, 650]
+  - class: Other Priest
+    costs: [40, 60, 150, 170, 230, 280, 295, 360, 430, 550, 640, 750]

@@ -219,3 +219,5 @@
   - "/books/en-garde/data/status/mercenary.yaml"
   - "/books/en-garde/data/status/pledged_to_the_angels.yaml"
   - "/books/en-garde/data/status/the_demons_called.yaml"
+"traditions":
+  - "/books/en-garde/data/traditions/costs.yaml"

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Bramble’s Touch
+stats:
+  Level: 2
+  Range: Touch
+  Gesture: Touch tree
+  Duration: 5 minutes
+  Pre Requisites: Animate Small Tree
+  Fields: Autumn, Forest, Horned Man
+  Verbal: “Thorns and Briars grow and take hold”
+description: |-
+  **Notes:** The damage inflicted by one Animated Tree now strikes through PAC.

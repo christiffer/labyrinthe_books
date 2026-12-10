@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Joining
+stats:
+  Level: 0
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: Adventure
+  Pre Requisites: None
+  Fields: All
+  Verbal: “May your ties to the world be reaffirmed by this act of joining”
+description: |-
+  **Notes:** An EP Mark Ally. Costs 1 tblp to cast, only works on willing targets that are not immune to beneficial Earthpower (Elves are not immune). Counts as a 1 EP evocation to buy/add to evocation list.
+
+  There are various other evocations which EP users may only cast upon those who are under the effects of this evocation. Note though that you would need to be marked by a specific Druid in order for that Druid to be able to cast such evocations upon you, being “joined” by one Druid does not allow every Druid to cast these upon you.

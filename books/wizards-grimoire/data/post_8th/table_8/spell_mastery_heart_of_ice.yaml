@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Heart of Ice"
+stats:
+  Available To: "1st Class White Wizard or 1st Class White Warlock"
+  Cost: "60pts"
+description: |-
+  Heart of Ice, when cast, now inflicts cold-based magical damage and thus works on non-flesh and blood targets. Target needs to have a statted chest location, so does not include normal Elementals.

@@ -1,0 +1,27 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- greater_aware_meditation
+- dual_colour
+- book_mage_high_wizard
+- book_mage_wizard
+- combat_mage
+- magical_empower_weapon
+- discern_elemental
+- double_meditation_rate
+- facility_ii
+- facility_iii
+- sense_opposite
+- chosen_of_the_dragon
+- more_mana
+- more_spirits
+- specialists_iii
+- competence
+- mana_rage
+- cold_rage
+- mage_sight
+- path_of_un_holiness
+- specialists_ii
+- draw_upon_the_dragons_breath
+- ivory_shield
+- mana_sense
+- magical_fetch

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magical Fetch"
+stats:
+  Available To: "Witchdoctor"
+  Cost: "100pts*"
+description: |-
+  Counts as an additional Tribe Member for calculation of Witchdoctor’s Mana. May buy three plus one per 3 tables reached post 8th. Included in this cap are abilities that would cause the Witch Doctor to count as additional tribesmen, such as the post 8th ability ‘count as an additional tribesmen for calculating the Witch Doctors mana’.

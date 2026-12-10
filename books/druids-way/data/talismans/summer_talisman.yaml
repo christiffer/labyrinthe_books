@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Summer Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Adds Dawn’s Light to their evocation list and gains a once per day innate of it.
+
+  Gains Immunity to Light Based Effects that interfere with sight (e.g. Bedazzle, Dawn’s Light)

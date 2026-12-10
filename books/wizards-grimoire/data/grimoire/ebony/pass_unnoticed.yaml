@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pass Unnoticed"
+stats:
+  Level: 14
+  Colour: "Ebony"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“May ebony power turn attention from me - let me pass unseen, unheard and out of the ken of all.\""
+description: |-
+  **Description:** For the duration the caster will not be noticed by any creature unless they are completely mindless, e.g. animated statues, zombies, etc, as the attention of all is distracted away from him. Creatures immune to magic of course are also unaffected by this. Perception, Sense Motion and True Sight also grant immunity, but otherwise no creature is able to see, smell, hear or otherwise become aware of the caster. However, the spell is broken should the caster speak, run, attack, or touch another creature - although within the duration, if the spell is broken and the caster then spends 30 seconds completely motionless the spell takes effect once more.

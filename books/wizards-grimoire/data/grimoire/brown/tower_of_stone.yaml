@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tower of Stone"
+stats:
+  Level: 9
+  Colour: "Brown"
+  Range: "20’"
+  Duration: "5 minutes"
+  Verbal: "“Mighty Gnomes of Earth, Princes of Rock build for me a Tower of Stone”"
+description: |-
+  **Description:** This creates, in the same manner as a Wall of Stone, a circular Wall of Stone. It has a 10’ radius and surrounds the point indicated by the caster. The wall is immobile, 1ft thick, and up to 40ft high.

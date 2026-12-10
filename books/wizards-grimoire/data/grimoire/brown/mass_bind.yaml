@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mass Bind"
+stats:
+  Level: 10
+  Colour: "Brown"
+  Range: "10ft long, 60 degree cone"
+  Duration: "5 minutes"
+  Verbal: "“May theLlords of Earth bind thee all!”"
+description: |-
+  **Description:** Causes all creatures within the area to suffer the effects of a Bind spell.

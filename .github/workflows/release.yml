@@ -13,6 +13,10 @@ name: Release
 # scripts/changes.sh) and the web site (site-<version>.zip). Unzip it and serve the folder from any web server, e.g.
 # `python3 -m http.server -d site` (search doesn't work from plain files).
 #
+# The notes list the pull requests merged since the previous release under each
+# book they change and under Framework (scripts/release-notes.sh, from the labels
+# the Label workflow puts on pull requests).
+#
 # Pushing a tag by hand also works (git tag v26.12.3 && git push origin v26.12.3).
 # The tag must be vYY.MM.N. A suffix such as -rc1 makes it a pre-release.
 on:
@@ -54,8 +58,10 @@ jobs:
             exit 1
           fi
           yy="${BASH_REMATCH[1]}" mm="${BASH_REMATCH[2]}"
+          prev="$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$tag^" 2>/dev/null || true)"
           {
             echo "tag=$tag"
+            echo "previous=$prev"
             echo "version=${tag#v}"
             echo "date=$(LC_ALL=C date -u -d "20$yy-$mm-01" '+%b %Y')"
           } >>"$GITHUB_OUTPUT"
@@ -82,14 +88,13 @@ jobs:
         env:
           VERSION: ${{ steps.version.outputs.version }}
           DATE: ${{ steps.version.outputs.date }}
-          TAG: ${{ steps.version.outputs.tag }}
+          PREV: ${{ steps.version.outputs.previous }}
         run: |
-          prev="$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$TAG^" 2>/dev/null || true)"
-          if [[ -z "$prev" ]]; then
+          if [[ -z "$PREV" ]]; then
             echo "No earlier release to compare with: no changes PDFs."
             exit 0
           fi
-          STRICT=1 devbox run changes "$prev"
+          STRICT=1 devbox run changes "$PREV"
           for f in build/changes/*.pdf; do
             mv "$f" "build/$(basename "$f" .pdf)-$VERSION-changes.pdf"
           done
@@ -98,11 +103,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.version.outputs.tag }}
+          PREV: ${{ steps.version.outputs.previous }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" build/*.pdf build/site-*.zip --clobber
           else
-            flags=(--title "$TAG" --generate-notes --verify-tag)
+            notes="$RUNNER_TEMP/release-notes.md"
+            scripts/release-notes.sh "$TAG" "$PREV" >"$notes"
+            cat "$notes"
+            flags=(--title "$TAG" --notes-file "$notes" --verify-tag)
             [[ "$TAG" == *-* ]] && flags+=(--prerelease)
             gh release create "$TAG" build/*.pdf build/site-*.zip "${flags[@]}"
           fi

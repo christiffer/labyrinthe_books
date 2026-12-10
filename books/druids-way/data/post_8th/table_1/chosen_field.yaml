@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chosen Field"
+stats:
+  Cost: "40pts*"
+  Max: 3
+  T: 1
+  Available To: "Any"
+description: |-
+  The Druid dedicates his life to understanding how a specific sub-sect of learning works and masters it. This grants them 1 EP off all evocations that fall within that Field. It should be noted that as this can be purchased multiple times the Fields chosen can be from different Learnings. If an evocation falls into two Fields that Chosen is owned in then the EP reductions do not stack. A Druid can take all three Chosen Fields within the same Learning or all three must be from different Learnings (So taking three Fields from the Seasons Learning is fine, but it would not be possible take Summer, Spring and then a Field from a different Learning).

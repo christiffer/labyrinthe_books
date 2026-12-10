@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Call Lightning"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Skies"
+description: |-
+  1/day may empower a Call Lightning so that everyone within 5ft of the target (including the target) suffers a knock down and a non-level based physical halt. May buy a second innate on table 8.

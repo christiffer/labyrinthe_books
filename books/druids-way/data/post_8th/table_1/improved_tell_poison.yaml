@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Improved Tell Poison"
+stats:
+  Cost: "30pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Tell Poison now reveals the quantity, potency & exact effects of any poison.

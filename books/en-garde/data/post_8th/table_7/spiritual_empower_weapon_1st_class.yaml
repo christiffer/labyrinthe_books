@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Empower Weapon"
+stats:
+  Cost: "350pts"
+  Available To: "(1st-class only) Paladin, Unholy Champion, Grey Knight"
+description: |-
+  Makes any one O or B class weapon +0 spiritual and aligned to the user whilst the Unholy Champion / Grey Knight/ Paladin uses it. The user may change this ability from weapon to weapon as he uses different types – i.e. it is not fixed to a specific weapon.

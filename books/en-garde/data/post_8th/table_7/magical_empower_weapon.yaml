@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magical Empower Weapon"
+stats:
+  Cost: "300pts"
+  Available To: "1st Class Power Warrior"
+description: |-
+  Makes any one O or B class weapon +0 magical whilst the character uses it, and aligned to his colour of magic. The user may change this ability from weapon to weapon as he uses different types – i.e. it is not fixed to a specific weapon.

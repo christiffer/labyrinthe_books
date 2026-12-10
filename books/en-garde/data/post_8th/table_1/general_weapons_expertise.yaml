@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "General Weapons Expertise"
+stats:
+  Cost: "125pts"
+  Available To: "(1st Class Only) Warrior, Monk"
+description: |-
+  Gains 1st Weapon Mastery in all O or B class weapons.

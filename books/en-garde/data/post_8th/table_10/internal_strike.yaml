@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Internal Strike"
+stats:
+  Cost: "60pts*(Max 2)"
+  Available To: "1st Class Shadowed Path Monk"
+description: |-
+  1/day After 10 seconds concentration the Monk may strike a blow to the chest or abdomen of a target which inflicts no normal damage, but instead causes 36 points of tblp damage regardless of all armour (12 Hits to monsters). If the target is completely immune to flesh-and-blood effects they will not be injured (elves are affected).

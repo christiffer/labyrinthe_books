@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Foreleg Parry"
+stats:
+  Cost: "150pts"
+  Available To: "1st Class Budoka"
+description: |-
+  As the Monk ability

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Force Majeure"
+stats:
+  Cost: "50pts"
+  Available To: "Warrior, Monk"
+description: ""

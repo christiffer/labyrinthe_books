@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Repel Undead 1/day"
+stats:
+  Cost: "35pts*"
+  Available To: "Paladin"
+description: |-
+  Additional uses of the Paladinic standard ability

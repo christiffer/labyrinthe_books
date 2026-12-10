@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "1st Grade of Strength"
+stats:
+  Cost: "70pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Each grade of Strength allows the character to inflict one additional grade of damage [still limited by maximum damage]. It also allows the possessor to be able to ‘carry’ a single normal person / load by placing both of their hands on the target. If two grades of strength are possessed it is possible to carry a person in a single handgrip, or two people with one in each hand. Strength being used to carry things cannot at the same time be used to increase the damage grade called.

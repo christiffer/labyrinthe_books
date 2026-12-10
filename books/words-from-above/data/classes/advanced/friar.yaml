@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Friar
+description: |-
+  A Friar is a priest with 3 spiritual power points per level. They may be wandering hermit priests or normal priest guild members.
+
+  There are a couple of different ways that the Friar class could be played. Some are considered naturally lazy and unmotivated except by the thought of food and drink, whilst alternatively they could be Pilgrims set upon the road, itinerant wanderers. But for whatever reason their spiritual powers are not totally developed, as such the Friar gains spiritual discerns two levels later than other priests, and must be 4th level to read scrolls. He does not gain the skills to make scrolls or runic artefacts.
+restrictions:
+  - May wear light armour and may never wear heavier.
+  - Gains weapon skills as noted below
+  - Base 3 spirits per level
+tables:
+  - columns: [Level, Combat skills (Maximum AC = 6)]
+    rows:
+      - [1, O – Staff or Cudgel only]
+      - - 3
+        - |-
+          E – Skill for casting only\
+          B – Skill in Staff
+      - [6, Unarmed Combat Skill]
+      - [8, 1st Weapon Mastery Staff]
+post_8th: |-
+  Friars progress as priest, except that they cannot buy innate miracles of more than 4th level, nor can they acquire new miracles of higher level than the points threshold they have reached – so that until 1000 pts past and table 8 they may not learn new 8th level miracles. Additionally, they may only learn one such miracle per 500 points.

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Quick-Draw Bastard Length Weapon (from single length)"
+stats:
+  Cost: "+35pts"
+  Available To: "Warrior, Monk"
+description: ""

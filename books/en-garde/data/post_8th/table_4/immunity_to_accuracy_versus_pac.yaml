@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Accuracy Versus PAC"
+stats:
+  Cost: "60pts"
+  Available To: "Warrior Subclass"
+description: ""

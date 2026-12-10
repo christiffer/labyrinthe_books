@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Max Damage ‘Six’
+stats:
+  Cost: +180pts
+  Available To: B Class Battlemaster
+description: |-
+  Whilst using a B-class weapon in two hands, and from Max Quin in B.

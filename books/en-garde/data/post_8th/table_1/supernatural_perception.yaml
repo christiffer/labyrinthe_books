@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Supernatural Perception"
+stats:
+  Cost: "+50pts*"
+  Available To: "Ranger"
+description: |-
+  Enables Ranger to see creatures hiding by used of physical effects which mimic magical ones (e.g. non magical chameleon).

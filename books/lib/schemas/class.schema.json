@@ -18,6 +18,11 @@
       "required": [
         "versions"
       ]
+    },
+    {
+      "required": [
+        "tables"
+      ]
     }
   ],
   "properties": {
@@ -89,6 +94,18 @@
         }
       }
     },
+    "tables": {
+      "description": "The class's tables as printed (e.g. Life Points and Skills and Abilities), each with its own columns. Use instead of levels where the source's columns don't fit a level table.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/table"
+      }
+    },
+    "levels_note": {
+      "description": "Markdown, printed under the level table or tables (e.g. the class's maximum armour class).",
+      "type": "string"
+    },
     "notes": {
       "type": "array",
       "items": {
@@ -124,6 +141,62 @@
           "description": {
             "description": "Markdown.",
             "type": "string"
+          }
+        }
+      }
+    },
+    "post_8th": {
+      "description": "Markdown: how the class develops after 8th level, printed under a Post-8th Level Development heading.",
+      "type": "string"
+    },
+    "post_8th_tables": {
+      "description": "Tables printed after post_8th (e.g. a neuronic class's Active and Passive Neuronics Trees).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/table"
+      }
+    }
+  },
+  "$defs": {
+    "table": {
+      "description": "A titled table, rendered by titled-table() in books/lib/components.typ.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "columns",
+        "rows"
+      ],
+      "properties": {
+        "title": {
+          "description": "Printed as a heading above the table.",
+          "type": "string"
+        },
+        "note": {
+          "description": "Markdown, printed between the title and the table.",
+          "type": "string"
+        },
+        "columns": {
+          "description": "The column headers, as printed.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "rows": {
+          "description": "One list of cells per row, in column order. A cell is a number or Markdown (\"\" for an empty cell, \"\\\\-\" for a dash).",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": [
+                "integer",
+                "string"
+              ]
+            }
           }
         }
       }

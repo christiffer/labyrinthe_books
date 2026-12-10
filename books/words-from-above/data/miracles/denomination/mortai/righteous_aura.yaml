@@ -9,4 +9,4 @@ stats:
   Gesture: "Clenched fists raised in front of face"
   Verbal: "\"Let the strength of my spirit and my righteous anger strike down foulness wherever I may find it.\""
 description: |-
-  The priest's spirit is concentrated more fully in opposition of undead spirits. For the duration, the priest may not cast any miracle except directly against undead. However, any undead creature of level 5 or below which touches or is touched by the priest is destroyed instantly, costing the priest 3 tblp per level of the undead. Undead of levels greater than 6th take 12 tblp (4 hits) of goodly spiritual damage for each touch. This is a releasable miracle, and does affect the undead.
+  The priest's spirit is concentrated more fully in opposition of undead spirits. For the duration, the priest may not cast any miracle except directly against undead. However, any undead creature of level 5 or below which touches or is touched by the priest is destroyed instantly, costing the priest 3 tblp per level of the undead. Undead of levels greater than 5th take 12 tblp (4 hits) of goodly spiritual damage for each touch. This is a releasable miracle, and does affect the undead.

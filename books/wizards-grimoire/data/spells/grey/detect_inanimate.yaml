@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Detect Inanimate"
+stats:
+  Level: 2
+  Colour: Grey
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“I call upon the elements of fire, air, earth and water reveal to me where ... may be found”"
+description: |-
+  **Description:** As Detect Magic except that any ONE type of inanimate (non fluids) object (e.g. swords, shields, etc) is detected. It should be noted that treasure is to be found in many different configurations. Thus the wizard could detect gold bars, or grull notes, but not generic ‘treasure’. In a similar manner, traps cannot be located via Detect Inanimate, as they represent too broad a variety of potential threats.

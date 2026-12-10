@@ -1,0 +1,12 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- x2_meditation_rate
+- forced_offence
+- reactionary
+- visionary
+- aware_meditation
+- the_open_mind
+- the_open_mind_1st_class
+- the_deepest_mind
+- awaken_seer
+- awaken_mind_weaver

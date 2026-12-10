@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Deepest Mind
+stats:
+  Cost: "60pts"
+  T: 7
+  Available To: "Any 1st Class Neuronicist"
+description: |-
+  With 15 minutes of meditation (may not apply Aware/Greater Aware or similar, only eyes closed med) gains the benefits of one hour’s meditation for neuronics. Cannot regain neuronics for 3 hours after use. A second innate may be purchased on table 10.

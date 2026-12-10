@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Emotionless
+stats:
+  Cost: "0pts"
+  T: 1
+  Available To: "All"
+description: |-
+  Chosen at 1st level a class that has Emotion Restrictions may take on more restrictions to allow them to master their powers. Should the neuronic user show any form of strong emotion for any reason (laughing at a joke, extreme joy, anger etc.) then they suffer as if they had suffered a supernatural emotion effect. However the added dedication means their powers are easier to master, granting them 2 extra Neural Foci.

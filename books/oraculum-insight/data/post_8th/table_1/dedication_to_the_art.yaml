@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Dedication to the Art
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "1st Class Seer/Mystic/Psycher/Psi-Drowe"
+description: |-
+  Now loses the ability to use a physical weapon completely, additionally may not wear any sort of physical armour. Gains 2 additional Neural Foci and 6 tblp extra Casting Stamina. Both of which are cumulative with all other published increases. May not learn Rejection of the Art.

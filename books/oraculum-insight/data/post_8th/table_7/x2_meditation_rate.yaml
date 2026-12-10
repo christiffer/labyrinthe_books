@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: X2 Meditation Rate
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "All"
+description: |-
+  From Clear Meditation, now regains innates at 12 tblp per 15minutes.

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read # the artifact links in the PR comment
   pull-requests: write # the PDF comparison comment
 
 concurrency:
@@ -16,6 +17,8 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    outputs:
+      books: ${{ steps.changed.outputs.books }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -32,37 +35,14 @@ jobs:
         if: github.event_name == 'pull_request'
         run: devbox run compare "origin/${{ github.base_ref }}"
 
+      - name: List the books with rendered changes
+        id: changed
+        if: github.event_name == 'pull_request'
+        run: echo "books=$(jq -Rnc '[inputs | select(length > 0)]' build/compare/changed.txt)" >>"$GITHUB_OUTPUT"
+
       - name: Highlight the rules changes against the base branch
         if: github.event_name == 'pull_request'
         run: STRICT=1 devbox run changes "origin/${{ github.base_ref }}"
-
-      - name: Post the comparison on the PR
-        # Keeps one comment per PR, updated on every push. Skipped for PRs from
-        # forks, whose token can't write comments.
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.pull_request.number }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          marker='<!-- pdf-compare -->'
-          body="$RUNNER_TEMP/pdf-compare-comment.md"
-          {
-            echo "$marker"
-            cat build/compare/summary.md
-            echo
-            echo "<sub>Commit ${HEAD_SHA::7}. PDFs, changed-page images, the books with their changes highlighted and the web site are in the [Check run]($RUN_URL) artifacts (\`rulebooks\`, \`pdf-compare\`, \`changes\`, \`site\`).</sub>"
-          } >"$body"
-          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
-            --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | tail -n1)
-          if [[ -n "$id" ]]; then
-            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$body" >/dev/null
-          else
-            gh pr comment "$PR" --body-file "$body"
-          fi
 
       - name: Upload PDFs
         if: always()
@@ -96,3 +76,116 @@ jobs:
           name: changes
           path: build/changes/*.pdf
           if-no-files-found: ignore
+
+  pdfs:
+    # Each changed book's PDF and its changes PDF as artifacts of their own,
+    # uploaded unzipped, so the PR comment can link straight to them.
+    needs: check
+    if: >-
+      github.event_name == 'pull_request' &&
+      needs.check.outputs.books != '' && needs.check.outputs.books != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        book: ${{ fromJSON(needs.check.outputs.books) }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: rulebooks
+          path: rulebooks
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: changes
+          path: changes
+
+      - name: Name the PDFs
+        env:
+          BOOK: ${{ matrix.book }}
+        run: |
+          mv "rulebooks/$BOOK.pdf" "$BOOK.pdf"
+          # A new book has no changes PDF.
+          if [[ -f "changes/$BOOK.pdf" ]]; then mv "changes/$BOOK.pdf" "$BOOK-changes.pdf"; fi
+
+      # Unzipped, the artifact is named after the file. `name` is only there so
+      # `overwrite` replaces it on a re-run.
+      - name: Upload the PDF
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.book }}.pdf
+          path: ${{ matrix.book }}.pdf
+          archive: false
+          overwrite: true
+
+      - name: Upload the changes PDF
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.book }}-changes.pdf
+          path: ${{ matrix.book }}-changes.pdf
+          archive: false
+          overwrite: true
+          if-no-files-found: ignore
+
+  comment:
+    # Keeps one comment per PR, updated on every push. Skipped for PRs from
+    # forks, whose token can't write comments.
+    needs: [check, pdfs]
+    if: >-
+      always() && needs.check.result == 'success' &&
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: pdf-compare
+          path: compare
+
+      - name: Post the comparison on the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }} # no checkout for gh to read it from
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BOOKS: ${{ needs.check.outputs.books }}
+        run: |
+          artifacts=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --paginate \
+            --jq '.artifacts[] | "\(.name)\t\(.id)"')
+          artifact_id() { awk -F'\t' -v n="$1" '$1 == n { print $2 }' <<<"$artifacts" | tail -n1; }
+          # link <artifact> <text>: a Markdown link to the artifact, or the bare
+          # text if it wasn't uploaded.
+          link() {
+            local id
+            id=$(artifact_id "$1")
+            if [[ -n "$id" ]]; then echo "[$2]($RUN_URL/artifacts/$id)"; else echo "$2"; fi
+          }
+          marker='<!-- pdf-compare -->'
+          body="$RUNNER_TEMP/pdf-compare-comment.md"
+          {
+            echo "$marker"
+            cat compare/summary.md
+            mapfile -t books < <(jq -r '.[]' <<<"${BOOKS:-[]}")
+            if [[ ${#books[@]} -gt 0 ]]; then
+              echo
+              echo "**Review the changed books:**"
+              for book in "${books[@]}"; do
+                line="- \`$book\`: $(link "$book.pdf" PDF)"
+                if [[ -n "$(artifact_id "$book-changes.pdf")" ]]; then
+                  line+=" · $(link "$book-changes.pdf" "rules changes highlighted")"
+                fi
+                echo "$line"
+              done
+            fi
+            echo
+            echo "<sub>Commit ${HEAD_SHA::7}. Everything from the [Check run]($RUN_URL), zipped:" \
+              "$(link rulebooks "every PDF"), $(link pdf-compare "the changed-page images")," \
+              "$(link changes "every book with its rules changes highlighted") and $(link site "the web site").</sub>"
+          } >"$body"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+            --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | tail -n1)
+          if [[ -n "$id" ]]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$body" >/dev/null
+          else
+            gh pr comment "$PR" --body-file "$body"
+          fi

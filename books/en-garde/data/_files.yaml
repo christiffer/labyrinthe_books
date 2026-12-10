@@ -204,3 +204,12 @@
   - "/books/en-garde/data/post_8th/table_8/maximum_damage_quin_b_class.yaml"
   - "/books/en-garde/data/post_8th/table_8/grand_shattering_blow.yaml"
   - "/books/en-garde/data/post_8th/table_8/conrads_cheeky_flick.yaml"
+"status":
+  - "/books/en-garde/data/status/bildteve_pit_fighter.yaml"
+  - "/books/en-garde/data/status/caravan_guard.yaml"
+  - "/books/en-garde/data/status/sailor.yaml"
+  - "/books/en-garde/data/status/city_militia.yaml"
+  - "/books/en-garde/data/status/noble_guard.yaml"
+  - "/books/en-garde/data/status/mercenary.yaml"
+  - "/books/en-garde/data/status/pledged_to_the_angels.yaml"
+  - "/books/en-garde/data/status/the_demons_called.yaml"

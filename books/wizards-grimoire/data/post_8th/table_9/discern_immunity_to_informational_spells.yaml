@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Immunity to Informational Spells"
+stats:
+  Available To: "1st Class 1st Colour Silver Wizard, 1st Class 1st Colour Silver Warlock"
+  Cost: "60pts"
+description: |-
+  This is a magical informational effect and, as such, cannot be ignored by use of Immunity to Informational Spells. 20ft range yes / no to "Is that target affected by informational spells?"

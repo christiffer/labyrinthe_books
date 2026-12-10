@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Forked Lightning"
+stats:
+  Level: 8
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By all the powers of air and rolling thunder thou art struck and thou art struck!”"
+description: |-
+  **Description:** This causes two separate targets that are indicated, to be hit with a Lightning Bolt style effect. If only one target is within range then one of the bolts strikes the wizard. The same person may never be struck twice with the same single casting of this spell. If the only person within range when this spell is cast is the caster himself then one of the bolts is grounded and that bolt inflicts no damage, rather than the wizard being struck twice.

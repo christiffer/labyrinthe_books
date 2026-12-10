@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ivory Shield"
+stats:
+  Available To: "Any 1st Class Wizard subclass with Ivory as a colour"
+  Cost: "200pts"
+description: |-
+  For every point of Max A/C above 12 gained from the Ivory Warrior spell, the caster gains a 1 point damage reduction vs weapon blows, to a maximum of 6 points. This reduction is only gained for temporary runes of Ivory Warrior and not those enhanced beyond published means.

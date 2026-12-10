@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Facility III"
+stats:
+  Available To: "Any"
+  Cost: "+80pts"
+description: |-
+  From Facility II: No longer takes any damage casting any spell from 1st up to two levels below the casting level of the mage.

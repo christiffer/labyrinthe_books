@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Great Missile"
+stats:
+  Level: 7
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 seconds"
+  Verbal: "“Mighty lords of the earth, infuse this rock with all thy power... Great Missile”"
+description: |-
+  **Description:** As Supermissile, except that the damage inflicted is 18 points to the location, 3pts to each other location, and 36 tblp overall (12 general hits to monsters).

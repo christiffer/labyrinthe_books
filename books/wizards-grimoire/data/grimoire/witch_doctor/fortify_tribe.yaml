@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fortify Tribe"
+stats:
+  Level: "-"
+  Colour: "Witchdoctor"
+  Range: "Adventure"
+  Duration: "24 hours"
+  Verbal: "Please feel free to make up your own verbal for this spell - as to incorporate our own tribal figureheads. It should be no less than 12 words long - alternatively, a simple ceremony taking at least 1 minute is acceptable."
+description: |-
+  **Description:** Power cost to cast is 2 mana per tribe member to be affected. The casting level of the spell is 18 minus one per tribe member to be affected. This may not benefit the Shaman, or any tribe member in the Priest bracket. For each tribe member to be affected, all gain an additional live to minus 1tblp. This live to minus will stack with any other permanent live to minus, not other spells or miracles, for example. This counts as a 2 mana spell for the purposes of dispelling.
+
+  **Note:** This spell is considered an 8 mana spell for the purposes of purchasing the glyph.

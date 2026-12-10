@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Shift"
+stats:
+  Level: 8
+  Colour: "Ele bar Grey"
+  Range: "As Blink"
+  Duration: "Instant / 2 seconds"
+  Verbal: "“By the greater power of the (B)s of (A) let me be taken hence!”"
+description: |-
+  **Description:** This spell transports the wizard from a spot immersed in the appropriate element to another similar point that the caster can see or is within 20'. It may only be used for elements that the Wizard holds as a colour. There is a 2 second period of disorientation on arrival exactly as per the Standard 6mp Blue Glyph Blink.
+
+  For example, a Red wizard in contact with a fire the size of a large bonfire could use this spell to Fire-Shift. In general, there must be a source of the appropriate element at each end of a size approximately equal to half the caster's size, in the case of water, earth or fire. Air may be used whenever there is sufficient air to breathe. Shadow-shift may only be used in a circumstance where there is heavy shadow and no light source within 5', and Light-shift only when the area is brightly lit or the caster is holding a light-source of candle size or greater.

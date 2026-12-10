@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shadow Plate"
+stats:
+  Level: 6
+  Colour: "Black"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Shades of the dark I conjure thee, imbue this person's skin with the strength of steel!”"
+description: |-
+  **Description:** As per Plate (O) but actually only grants negative Magical Armour Class 5, to a minimum of zero MAC. This spell still grants the 5 points of non-cumulative physical armour class (PAC) normally accrued from use of the Plate (O) spell.

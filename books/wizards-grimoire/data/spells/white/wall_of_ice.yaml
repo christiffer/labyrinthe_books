@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wall of Ice"
+stats:
+  Level: 4
+  Colour: "White"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“With the mighty powers of cold I create a wall of ice”"
+description: |-
+  **Description:** This spell creates an opaque wall of ice 1 foot thick that stretches from wall to wall and floor to roof, to a maximum of 40' in any direction. The wall will take 400 hits (or 100 fire based hits) before collapsing.

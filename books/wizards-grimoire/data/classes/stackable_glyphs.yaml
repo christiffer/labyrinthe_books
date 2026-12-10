@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [No. Runes, Affects]
+rows:
+  - [1, 4 levels]
+  - [2, 5 levels]
+  - [3, 6 levels]
+  - [4, 7 levels]
+  - [5, 8 levels]
+  - [6, 9 levels]

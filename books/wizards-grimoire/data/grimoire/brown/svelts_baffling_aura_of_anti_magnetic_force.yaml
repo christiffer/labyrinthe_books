@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Svelt's Baffling Aura of Anti-Magnetic Force"
+stats:
+  Level: 14
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Gnomes of earth I conjure thee, let your force surround me and metals be turned away from vulnerable flesh. May the power of the lode-stone shield me from base iron.”"
+description: |-
+  **Description:** The caster is suddenly surrounded by an invisible aura that repels metal objects from him. As a result it is impossible for the caster to hold metal objects for the duration, and if they were wearing armour with metal in it, even studded leather, it is ripped apart and forced away from their body, becoming useless. However, this repelling effect also applies to metal weapons, so that non-spiritual metal weapons are unable to strike the caster, instead being turned away an inch from his body. Immunity to Opponent's Aura of Defence applies to those trying to strike the caster, but not to the caster himself.

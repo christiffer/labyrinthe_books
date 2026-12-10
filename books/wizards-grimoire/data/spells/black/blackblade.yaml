@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blackblade"
+stats:
+  Level: 6
+  Colour: "Black"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By the shades of the darkest depths I infuse this blade with darkness and harm to all”"
+description: |-
+  **Description:** This spell increases the damage of a non-magical or spiritual edged weapon whilst held by the casting wizard by +2 grades. This is still physical damage. If the black bladed weapon is used by anyone else it only does +1 grade of extra damage. The venom is a magically created poison and is not countered by blade venom antidotes. The weapon cannot be further enhanced, e.g. by the application of poison, casting of Fireblade, etc.
+
+  **Note:** Unlike normal poisons, it is not necessary for a black bladed weapon to cut the target for the magical poison to take effect. All the damage from such a weapon is LOC and TBLP, and is added directly to the base damage of the weapon. Immunity to poison does stop all the extra damage from this spell. Despite having magically generated poison, a black bladed weapon does not inflict magical damage.

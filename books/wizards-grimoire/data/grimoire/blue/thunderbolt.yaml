@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Thunderbolt"
+stats:
+  Level: 8
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“I strike thee down with the mightiest powers of thunder... Thunderbolt!”"
+description: |-
+  **Description:** As Lightning Bolt but the damage is 36 TBLP and 6 per location (12 Hits to monsters).

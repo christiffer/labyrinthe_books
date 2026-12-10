@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Frailty of Age"
+stats:
+  Level: 8
+  Colour: "Onyx"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“The onyx dragon twists your body, let your muscles weaken and strength fade”"
+description: |-
+  **Description:** Causes the target to lose a grade of strength for the duration of the spell, to a minimum of zero.

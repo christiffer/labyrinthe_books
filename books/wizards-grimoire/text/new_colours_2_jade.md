@@ -1,0 +1,1 @@
+In order to cast a Jade spell a person must be of goodly alignment. As such, only Goodly aligned characters may learn them as Specialists. Jade magic will only function against the living. So Undead, Golems, Elementals and the like are immune.

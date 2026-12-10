@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Linear Accelerator"
+stats:
+  Level: 5
+  Colour: "Brown"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty gnomes of earth take this person in your grasp and hurl him there!”"
+description: |-
+  **Description:** This spell enables the wizard to propel a person in metal armour as though a successful Jump (O) spell, regardless of whether the target had been willing, had been successfully cast on them. It doesn't matter if the armour is of magic supernatural origin, although spiritual armour is immune to this spell. Immunity to Involuntary Mystical Transportation does not apply to this effect, as the armour is being targeted not the character.

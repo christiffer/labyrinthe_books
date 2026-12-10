@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "5th Rank of Mana"
+stats:
+  Available To: "High Wizard"
+  Cost: "+50pts"
+description: |-
+  From 4th Rank of Mana: Gains an extra 39 mana (from 34 mana) total.

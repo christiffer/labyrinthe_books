@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Invisibility Specialist"
+stats:
+  Available To: "1st Class 1st Colour White Wizard"
+  Cost: "80pts"
+description: |-
+  Whilst benefiting from the 8 mana White Spell Invisibility, the Wizard can no longer be perceived by mana sight or elemental sight.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Apprentice"
+stats:
+  Available To: "Wizard"
+  Cost: "50pts"
+description: |-
+  Gains +3 mana for own colour glyphs and +1 casting level for own colour glyphs. May not hold a second colour.

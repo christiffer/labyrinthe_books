@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Rain Shower
+stats:
+  Level: 2
+  Colour: Green
+  Range: 100' radius
+  Duration: 5 seconds
+  Verbal: "“Undines at my command bring forth a shower of rain – bring water to this place.”"
+description: |-
+  **Description:** This spell causes rain to fall from seemingly nowhere. This short, soft shower of rain has no in-game effects except that any location within range counts as an acceptable location for the purposes of Undine Elemental shift and Water Shift. There are no restrictions on where this spell may be cast, as the water is summoned directly from the Elemental Plane of Water. The water so summoned remains useable and effective for 5 minutes.

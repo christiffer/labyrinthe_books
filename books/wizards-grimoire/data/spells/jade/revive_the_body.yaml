@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Revive the Body"
+stats:
+  Level: 6
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "1 Minute"
+  Verbal: "“Let the power of the verdant dragon flow into your body. Where it has given way to harm let it rise again, where it has faded due to weakness let it grow strong. Let jade power revive your body.”"
+description: |-
+  **Description:** Returns an individual to consciousness for the duration if they are unconscious due to damage. Also ensures all limbs work for the duration if they are not working due to damage.

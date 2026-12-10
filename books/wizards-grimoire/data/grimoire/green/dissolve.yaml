@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Dissolve
+stats:
+  Level: 10
+  Colour: Green
+  Range: 20'
+  Duration: 30 seconds
+  Verbal: "“Acid! Take a hold of that ...[object]...cause it to rust and fail...Dissolve”"
+description: |-
+  **Description:** This spell will "rust" a non-spiritual inanimate metal object of up to 27 cubic feet at the end of its duration, completely and irrevocably destroying it. If the spell is dispelled before that time, the object is unharmed. Even "item" and trusty old objects can be destroyed in this way, as long as they are mostly made of metal, and do not contain a spirit.

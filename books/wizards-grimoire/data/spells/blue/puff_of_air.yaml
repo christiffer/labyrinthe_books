@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Puff of Air"
+stats:
+  Level: 0
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“Embodiment of air come to me!”"
+description: |-
+  **Description:** By casting this spell the wizard can create a puff of fresh air sufficient to blow out a candle or knock over a small goblet, within 20 feet of the caster.

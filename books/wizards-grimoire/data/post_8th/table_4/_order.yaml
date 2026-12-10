@@ -1,0 +1,11 @@
+# Order of the Post 8th abilities in Table 4, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- specialisation
+- facility_with_armour
+- discern_associated_magical_innates
+- potion_facility
+- militant
+- unbinding_knowledge
+- summon_elemental_champion
+- repel_opposite
+- greater_rainbow

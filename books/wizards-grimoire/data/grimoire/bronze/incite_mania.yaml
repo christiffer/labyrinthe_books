@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Incite Mania"
+stats:
+  Level: 10
+  Colour: "Bronze"
+  Range: "10ft"
+  Duration: "5 Minutes"
+  Verbal: "“May the Bronze Drake cloud your mind and cause all before you to be your foe!”"
+description: |-
+  **Description:** Clouds the target’s mind and causes them to view everyone as a potential foe. This grants them a berserker’s attitude to combat, meaning that once combat has begun they will attack anyone that is hostile/aggressive. This affects targets below the caster’s skill level, and Immunity to Insanity applies.

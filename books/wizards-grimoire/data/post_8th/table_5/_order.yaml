@@ -1,0 +1,12 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- aware_meditation
+- discern_demonkind
+- lesser_power_mancy
+- arcane_knowledge
+- elemental_knowledge
+- self_heal
+- elemental_knight
+- elemental_adept
+- new_age_wizard
+- ritual_preparation

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Sleep"
+stats:
+  Available To: "1st Class/Colour Blue Wizard"
+  Cost: "140pts"
+description: |-
+  May choose to cast the Sleep spell without any mana reductions and with a reduced duration of 30 seconds. However, it then affects any single target with a resistance level that is lower than the caster’s skill level. Only usable when the spell is cast with mana. When cast in this manner the effect should be called as “Fleeting”.

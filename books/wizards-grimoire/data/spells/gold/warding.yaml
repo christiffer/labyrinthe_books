@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Warding
+stats:
+  Level: 10
+  Colour: Gold
+  Range: "20'"
+  Duration: 5 Minutes
+  Verbal: "“The Golden Drake wards your presence from me, foe”"
+description: |-
+  **Description:** This spell prevents one opponent with less than 10 levels of resistance from attacking the wizard, or from approaching within 10', forcing them to back away if need be. The spell is broken if the wizard casts another spell, moves faster than a walk, attacks, or if the target is cornered and cannot get out of the 10' radius.

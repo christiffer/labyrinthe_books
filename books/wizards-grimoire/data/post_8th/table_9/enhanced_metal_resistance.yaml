@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Metal Resistance"
+stats:
+  Available To: "Warlock"
+  Cost: "40pts"
+description: |-
+  From Warlock Specialist Skill Metal Resistance: May wear a non-magical suit of armour up to master crafted chain mail and use non magical weapon up to bastard sword in size.

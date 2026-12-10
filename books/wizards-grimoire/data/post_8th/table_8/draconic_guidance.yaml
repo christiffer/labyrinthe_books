@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Draconic Guidance"
+stats:
+  Available To: "Any"
+  Cost: "150pts"
+description: |-
+  As per the priestly ability Divine Guidance, allowing the Wizard to use his magical powers at full potency, regardless of his location.

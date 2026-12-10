@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mighty Rockskin"
+stats:
+  Available To: "Brown Wizard, Brown Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst has an active Rockskin spell ongoing, gains an additional Resistance to Sever and Loc to Zero.

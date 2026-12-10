@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Call Location Shot with Snowballs"
+stats:
+  Available To: "Any"
+  Cost: "100pts"
+description: ""

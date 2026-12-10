@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhance Weapon
+stats:
+  Level: 10
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Ivory Drake, twist and transform this wizard’s weapon such that my opponents will fear its blow”"
+description: |-
+  **Description:** This spell will magically augment a traditional wizard’s weapon, i.e. staff, spear or dagger. The weapon can only be used by the wizard who cast the spell, and they cannot be physically disarmed, although a Vanish will remove the weapon for 5 minutes. The weapon is modified as follows:
+
+  1: The weapon does 3 more magical damage grades, (i.e. +3 magical damage) stopping at the wizard's maximum damage. Normally, the maximum is quad.
+
+  2: The damage done ignores Physical armour – only Magical and Dexterity armour can be used in defence against it.
+
+  3: The weapon will shatter any normal weapon, shield or armour used in defence against it. It does not shatter anything else.
+
+  If cast by a Warlock (only), this spell will enhance any weapon instead of the above weapon types, if so desired.

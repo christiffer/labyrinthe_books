@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Allied Light"
+stats:
+  Level: 7
+  Colour: "White"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Sprites of Light I conjure thee - stay with that one for a while to light his way...Allied Light.”"
+description: |-
+  **Description:** This spell centres a Light [Range] spell upon the target - who need not be willing. A Darkness spell will negate it and vice-versa. If the target is willing and the spell is cast at touch range then this spell costs a base of 5 mana.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Liar!"
+stats:
+  Available To: "1st Class 1st Colour Ebony Wizard, 1st Class 1st Colour Ebony Warlock"
+  Cost: "30pts*"
+description: |-
+  May lie to any one magical information power once per day.

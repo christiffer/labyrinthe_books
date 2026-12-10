@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Unseen Strength
+stats:
+  Level: 3
+  Colour: Green
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“Undines at my command, strengthen my servant with your power.”"
+description: |-
+  **Description:** May be cast on an Unseen Servant or Unseen Ally (see below). The spell grants the target +1 Strength, and additional resilience, such that it now requires 15 hits to destroy. This allows an Unseen Ally to inflict +1 damage grade, as normal. It should be noted that Unseen Servants have a roughly humanoid form.

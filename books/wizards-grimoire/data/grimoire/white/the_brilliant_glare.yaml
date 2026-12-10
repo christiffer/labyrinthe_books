@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Brilliant Glare"
+stats:
+  Level: 5
+  Colour: "White"
+  Range: "10ft"
+  Duration: "30 seconds"
+  Verbal: "“May the brilliant light blind your eyes.”"
+description: |-
+  **Description:** Causes the target to be struck with intense light and blinded for the duration. Immunity to Blindness applies, and the spell will not function in a magical darkness or a twilight.

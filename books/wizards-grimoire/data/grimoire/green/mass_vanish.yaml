@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Mass Vanish
+stats:
+  Level: 16
+  Colour: Green
+  Range: 10ft long, 60-degree cone
+  Duration: 1 minute
+  Verbal: "“By all my powers and the will of the Green Dragon I command all before me to Vanish!”"
+description: |-
+  **Description:** Causes all objects within the area to suffer the effects of the Vanish. Note the short duration of the spell. Also due to the nature of the spell it is not possible to use collection with it as the spell cannot distinguish between vanished objects.

@@ -1,0 +1,10 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- invoke_dragon
+- strike_the_elements
+- the_dragons_breath_stage_three
+- master_of_the_focus
+- draconic_champion
+- enhanced_draconic_champion
+- 10th_level_mana_and_casting
+- elemental_lord

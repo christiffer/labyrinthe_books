@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Thomasss' Lesser Earthern Warding"
+stats:
+  Level: 8
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "3 hours"
+  Verbal: "“Mighty Gnomes of Earth protect my body- Shelter thy servant from the ravages of the World”"
+description: |-
+  **Description:** Against the next 3 blows suffered within the duration the caster counts as though they had a Rockskin spell active. This spell is ended once all three blows have been suffered.

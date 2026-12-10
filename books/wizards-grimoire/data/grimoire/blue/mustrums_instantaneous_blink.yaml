@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mustrum's Instantaneous Blink"
+stats:
+  Level: 9
+  Colour: "Blue"
+  Range: "Self"
+  Duration: "Instant"
+  Verbal: "“Blink!”"
+description: |-
+  **Description:** As per the basic Blue spell of Blink but with the above differences. The use of this spell causes the caster the loss of a casting level for the following hour.

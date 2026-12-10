@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bright Blade"
+stats:
+  Available To: "White Wizard, White Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst has an active Sabre of Light & Truth spell and is holding it, gains an additional +2MAC versus ranged elemental attacks, e.g. Fire Blast. This MAC is cumulative with all other MAC (e.g. Shield spell or items) unless it states that it does not stack (e.g. Plate Self).

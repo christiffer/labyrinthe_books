@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Douse
+stats:
+  Level: 6
+  Colour: Green
+  Range: 20'
+  Duration: Instant
+  Verbal: "“Let the might of the waters snuff the flames... Douse!”"
+description: |-
+  **Description:** Will extinguish one normal fire up to the size of a large bonfire, or dispel one ongoing fire-based spell of up to 6 mana (e.g. Fireblade, Sword of Power, Salamander '6'). When used on more powerful fire-based creatures it inflicts 24 tblp (8 Hits) - for example, to fire elves or larger Salamanders, to which only Resistance to Dispels applies.

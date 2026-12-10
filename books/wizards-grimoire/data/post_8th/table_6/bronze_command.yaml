@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bronze Command"
+stats:
+  Available To: "1st Colour Bronze Wizard, 1st Colour Bronze Warlock"
+  Cost: "30pts"
+description: |-
+  1/day For the 5 minute duration of this innate the Wizard’s skill level is deemed infinite. This does not affect his casting level however.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mass Plane Shift"
+stats:
+  Level: 15
+  Colour: "Blue"
+  Range: "Special"
+  Duration: "Instant / 2 seconds"
+  Verbal: "“By the power of the lords of the sylphs, may they grasp these people and take them 'twixt worlds to ...”"
+description: |-
+  **Description:** As per Plane Shift but the wizard may take extra willing people with him at the additional cost of 1 mana point and 1 life point each. See Teleport above for additional restrictions on casting this glyph.

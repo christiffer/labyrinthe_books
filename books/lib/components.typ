@@ -107,7 +107,8 @@
 // and each row a list of cells (numbers or Markdown). A column whose cells
 // include text longer than 12 characters is left-aligned and shares the spare
 // width; the others are centred and as narrow as they can be (or all share
-// the width if no column is left-aligned). The header repeats across pages.
+// the width if no column is left-aligned). The header repeats across pages; a
+// table printed without one has empty column titles, and gets no header.
 #let titled-table(data) = {
   if "title" in data {
     heading(level: 3)[#data.title]
@@ -124,7 +125,9 @@
   table(
     columns: is-left.map(l => if l or not any-left { 1fr } else { auto }),
     align: (x, y) => (if is-left.at(x) { left } else { center }) + horizon,
-    table.header(repeat: true, ..data.columns.map(c => strong(c))),
+    ..if data.columns.any(c => c != "") {
+      (table.header(repeat: true, ..data.columns.map(c => strong(c))),)
+    },
     ..data
       .rows
       .map(row => range(n).map(i => {
@@ -402,7 +405,16 @@
 #let power-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
   index(data.title)
-  let stats = data.stats.pairs().map(((label, value)) => [*#label:* #value])
+  // A stat printed on several rows is a list: one line per row.
+  let stats = data
+    .stats
+    .pairs()
+    .map(((label, value)) => {
+      let value = if type(value) == array {
+        value.map(v => [#v]).join(linebreak())
+      } else [#value]
+      [*#label:* #value]
+    })
   if calc.odd(stats.len()) {
     stats.push(table.cell(colspan: 2, stats.pop()))
   }

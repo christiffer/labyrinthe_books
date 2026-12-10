@@ -1,0 +1,12 @@
+# Order of the Jade spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- reveal_living
+- strength_within
+- strengthen_the_body
+- revive_the_body
+- empower_form
+- eternal_life
+- renew_the_body
+- fortitude
+- harden_the_body
+- purge_the_dracon_corpus

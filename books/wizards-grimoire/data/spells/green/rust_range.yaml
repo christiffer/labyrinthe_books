@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rust (Range)"
+stats:
+  Level: 2
+  Colour: Green
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the powers of water I rust that...”"
+description: |-
+  **Description:** See Rust (Touch).

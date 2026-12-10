@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Fire Trap"
+stats:
+  Level: 10
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "Until Disturbed / End of Adventure"
+  Verbal: "“Here I leave great fire to greet those who are not welcome.”"
+description: |-
+  **Description:** This functions in all fashion exactly as the Fire Trap spell above, except when triggered it releases a Disruption. If cast by a Red Wizard with Disruption Expertise it costs only 9 mana to cast.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Forcewall
+stats:
+  Level: 12
+  Colour: Gold
+  Range: "20'"
+  Duration: 12 hours
+  Verbal: "“Golden Drake, I beseech thee, erect a wall of force to protect my companions”"
+description: |-
+  **Description:** This creates a wall of force, which is purely magical, and will prevent any creature, which is not purely spiritual or completely immune to magic, from passing the wall. It can be up to 30' long and 30' high, but must be in a straight line. The wizard can elect to cancel it at any time, otherwise it can be released by use of a command word. The same command word must always be used by the wizard and must be written on his character card. The command word can be acquired by casting a Talk to Inanimate spell onto the Forcewall. Any who know the password may also lower the Forcewall.

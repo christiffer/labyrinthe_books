@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Master of the Focus"
+stats:
+  Available To: "1st Class Warlock, 1st Class Wizard or High Wizard"
+  Cost: "300pts"
+description: |-
+  From 6 innates of Focussed Casting may now use the ability at will. It can only be used with ranged spells.

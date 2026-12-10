@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ignite (Range)"
+stats:
+  Level: 1
+  Colour: "Red"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the powers of fire ignite that...”"
+description: |-
+  **Description:** As Ignite (Touch) bar range.

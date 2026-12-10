@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Incineration"
+stats:
+  Level: 15
+  Colour: "Red"
+  Range: "10'"
+  Duration: "Instant"
+  Verbal: "“Salamanders of fire I command thee to consume my foe with absolute heat, let flesh burn and bone melt.”"
+description: |-
+  **Description:** This spell has several effects as the target is consumed in intense heat:
+
+  1. All normal metal on the target melts,
+  2. All potions boil dry,
+  3. Target suffers 36/6 magical fire damage (12 Hits),
+  4. All objects within 1' are ignited,
+  5. The target is blinded until a regeneration is cast upon their eyes (only one regeneration is required, which though it would not normally heal such damage does in this case).
+
+  **Note:** Aspect five actually destroys the eyes and Immunity to Blindness does not apply. Half or quarter effect fire applies to the damage taken from aspect three and negates aspect five. It does not affect aspects one, two or four.

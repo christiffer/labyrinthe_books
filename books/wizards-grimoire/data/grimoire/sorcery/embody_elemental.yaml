@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Embody Elemental"
+stats:
+  Level: 9
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“...(B)... of ...(A)... share my form and grant me thy power!”"
+description: |-
+  **Description:** The wizard may embody an elemental 6 that they already have under control. This spell is otherwise as per the Embody Elemental spell listed in the General Magic section, bar the reduced mana cost.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ivory Champion"
+stats:
+  Available To: "Any 1st Class Wizard subclass with Ivory as a colour"
+  Cost: "+50pts"
+description: |-
+  From Ivory Stalwart: May now cast and benefit from up to 20 runes of Ivory Warrior. If 13+ runes are cast the duration is increased to 2 hours.

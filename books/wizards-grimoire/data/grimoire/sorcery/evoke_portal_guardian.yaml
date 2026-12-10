@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Evoke Portal Guardian"
+stats:
+  Level: 12
+  Colour: "Sorcery"
+  Range: "N/A"
+  Duration: "Until Slain"
+  Verbal: "“Mighty Portal Guardian I evoke thee, come hither now and guard this way lest I be angered and cast thee down!”"
+description: |-
+  **Description:** This summons a humanoid Demonkind to guard an indicated doorway. The SECFAP cannot attack anyone until it is attacked, or if an individual tries to pass the portal. If activated it will attack no further than 4 paces from its portal, and is only vulnerable to attacks originating from within 4 paces of its portal. If not activated it will stand in the portal, blocking access. The nature of the portal guardian means that it is not possible to bypass it unobserved by the use of Invisibility or similar. It is totally aware of the presence of all animate things within its defence area, similar to Wanderer's Hunch. It is not possible to Blink or otherwise magically shift through the doorway the guardian protects, but it is possible to do so through the wall at least 4 paces away from the portal. Where paces are used they are measured as the paces of the portal guardian. The portal guardian requires 30 hits to slay it and delivers damage by weapon type +1 strength. When summoned it arrives armed with a +0 magical Bastard sword only usable by the portal guardian which is destroyed when the guardian dies.

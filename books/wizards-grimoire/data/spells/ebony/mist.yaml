@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mist"
+stats:
+  Level: 10
+  Colour: Ebony
+  Range: "Self / 10' Radius"
+  Duration: "5 Minutes"
+  Verbal: "“With Ebony power let mist rise and hide me from my foes”"
+description: |-
+  **Description:** The spell causes a thick mist to develop around the wizard, which moves as they do, maintaining a 10' radius around them. Whilst the casting wizard can see perfectly within the mist, no others can. Unintelligent creatures will not venture into the mist and those within the mist will try and leave it as swiftly as possible.

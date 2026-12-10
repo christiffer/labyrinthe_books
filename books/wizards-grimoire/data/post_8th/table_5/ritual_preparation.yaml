@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ritual Preparation"
+stats:
+  Available To: "Wizard"
+  Cost: "50pts"
+description: |-
+  Gives the character 100% chance to make normal magical scroll.

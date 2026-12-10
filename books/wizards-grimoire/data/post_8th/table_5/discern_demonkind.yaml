@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Demonkind"
+stats:
+  Available To: "Any"
+  Cost: "25pts"
+description: |-
+  This magical discern reveals whether a creature within 20' is of Demonkind or not. Useable at will Yes/No answer.

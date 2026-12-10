@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magical Empower Weapon"
+stats:
+  Available To: "1st Class Warlock / 1st Class Sorcerer / 1st Class Wizard / 1st Class Rogue / Wizard, Warlock, Rogue, Sorcerer"
+  Cost: "250pts / 250pts / 275pts / 300pts / 400pts"
+description: |-
+  Makes any one O or B class weapon +0 magical whilst the character uses it.

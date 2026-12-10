@@ -12,6 +12,29 @@
 "life_scales":
   - "/books/words-from-above/data/life_scales/human.yaml"
   - "/books/words-from-above/data/life_scales/other_races.yaml"
+"post_8th":
+  - "/books/words-from-above/data/post_8th/priestly_innate_miracles.yaml"
+"post_8th/miracle_trees":
+  - "/books/words-from-above/data/post_8th/miracle_trees/part_1.yaml"
+  - "/books/words-from-above/data/post_8th/miracle_trees/part_2.yaml"
+"post_8th/table_1":
+  - "/books/words-from-above/data/post_8th/table_1/learning_new_miracles.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/priestly_spiritual_acceptance.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/utilise_shield.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/half_level_loss_miracle.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/third_level_loss_miracle.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/undead_visage.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/ranged_discerns.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/ranged_discern_nature_of_wounds.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/first_extra_level_of_spirits.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/second_extra_level_of_spirits.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/discern_associated_spirits.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/discern_poison.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/remember_unknown_undead_type.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/minority_spheres.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/witch_spirits.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/words_of_the_gods.yaml"
+  - "/books/words-from-above/data/post_8th/table_1/gauge_spirit.yaml"
 "spheres/balance":
   - "/books/words-from-above/data/spheres/balance/balance.yaml"
 "spheres/benediction":

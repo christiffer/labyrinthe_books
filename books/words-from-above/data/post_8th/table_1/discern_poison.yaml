@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Poison"
+stats:
+  Available To: "ALL"
+  Cost: "30pts"
+description: |-
+  Reveals to the priest if there is poison within a target with a spirit.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Minority Spheres"
+stats:
+  Available To: "Any"
+  Cost: "50pts"
+description: |-
+  Rather than taking a major Sphere in a single tree may instead gain all minor Spheres and a maximum of 1 published major Sphere miracle from each standard Sphere. Miracle must still be appropriate to casters alignment.

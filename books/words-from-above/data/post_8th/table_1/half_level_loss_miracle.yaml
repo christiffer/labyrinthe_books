@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "1/2 Level Loss “Miracle”"
+stats:
+  Available To: "ALL"
+  Cost: "30pts"
+description: |-
+  Character only loses ½ level when casting Animate Life, Restore Life, Touch of Death, or similar miracles. This must be purchased once for each miracle (e.g. an evil priest could buy it for Touch of Death and Animate Life).

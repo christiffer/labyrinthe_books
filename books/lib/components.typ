@@ -1,6 +1,7 @@
 #import "index.typ": index
 #import "markdown.typ": prose
 #import "refs.typ": anchor
+#import "theme.typ": header-fill
 
 // The cells of one power (`{title, stats, description}`, as power-entry()
 // takes) as an ability-table row: its Available To and Cost stats in their
@@ -55,6 +56,7 @@
   let col_widths = (17%, 70%, 13%)
   table(
     columns: col_widths,
+    fill: header-fill,
     table.header(
       repeat: true,
       align(center + horizon)[*Available To*],
@@ -148,6 +150,7 @@
 
   table(
     columns: col_widths,
+    fill: header-fill,
     table.header(
       repeat: true,
       ..header_content,
@@ -189,6 +192,7 @@
     columns: if "widths" in data { data.widths.map(w => w * 1fr) } else {
       is-left.map(l => if l or not any-left { 1fr } else { auto })
     },
+    fill: if data.columns.any(c => c != "") { header-fill },
     align: (x, y) => (
       (if is-left.at(x) { left } else { center })
         + (if rotated and y == 0 { bottom } else { horizon })
@@ -325,7 +329,7 @@
   let level-width = if has-notes { 57% / n } else { 82% / n }
   table(
     columns: (18%,) + (level-width,) * n + if has-notes { (1fr,) } else { () },
-    fill: (_, y) => if y == 0 { gray },
+    fill: header-fill,
     align: center + horizon,
     table.header(
       repeat: true,
@@ -377,6 +381,7 @@
     table(
       columns: keys.len(),
       align: (x, _) => if x == 0 { left } else { center },
+      fill: header-fill,
       table.header(repeat: true, ..keys.map(k => strong(title-case(k)))),
       ..data
         .class_options
@@ -397,6 +402,7 @@
 // A status's rank table: "Rank n" beside its effects.
 #let rank-table(ranks, title: "Effects") = table(
   columns: (12%, 88%),
+  fill: header-fill,
   table.header(
     repeat: true,
     align(center + horizon)[*Rank*], align(center + horizon)[*#title*],
@@ -416,7 +422,7 @@
   table(
     columns: (auto,) + (1fr,) * n,
     align: center + horizon,
-    fill: (_, y) => if y == 0 { gray },
+    fill: header-fill,
     table.header(
       repeat: true,
       [],

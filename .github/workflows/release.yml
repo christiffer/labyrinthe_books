@@ -13,6 +13,9 @@ name: Release
 # scripts/changes.sh) and the web site (site-<version>.zip). Unzip it and serve the folder from any web server, e.g.
 # `python3 -m http.server -d site` (search doesn't work from plain files).
 #
+# The same site goes live on GitHub Pages (the `pages` job), so the web site
+# always shows the latest release. Pre-releases don't replace it.
+#
 # The notes list the pull requests merged since the previous release under each
 # book they change and under Framework (scripts/release-notes.sh, from the labels
 # the Label workflow puts on pull requests).
@@ -34,6 +37,8 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
+    outputs:
+      prerelease: ${{ steps.version.outputs.prerelease }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -61,6 +66,7 @@ jobs:
           prev="$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$tag^" 2>/dev/null || true)"
           {
             echo "tag=$tag"
+            echo "prerelease=$([[ "$tag" == *-* ]] && echo true || echo false)"
             echo "previous=$prev"
             echo "version=${tag#v}"
             echo "date=$(LC_ALL=C date -u -d "20$yy-$mm-01" '+%b %Y')"
@@ -83,6 +89,12 @@ jobs:
           STRICT=1 devbox run site
           (cd build && zip -qr "site-$VERSION.zip" site)
           ls -l build/
+
+      - name: Upload the web site for GitHub Pages
+        if: steps.version.outputs.prerelease == 'false'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/site/
 
       - name: Build the changes PDFs (changes since the previous release)
         env:
@@ -115,3 +127,24 @@ jobs:
             [[ "$TAG" == *-* ]] && flags+=(--prerelease)
             gh release create "$TAG" build/*.pdf build/site-*.zip "${flags[@]}"
           fi
+
+  pages:
+    # Publishes the release's web site on GitHub Pages
+    # (https://christiffer.github.io/labyrinthe_books/). Pages must be set to
+    # deploy from GitHub Actions, and the github-pages environment must allow
+    # `v*` tags as well as main, for releases from a pushed tag.
+    needs: release
+    if: needs.release.outputs.prerelease == 'false'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

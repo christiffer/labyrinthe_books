@@ -6,6 +6,7 @@
 //   <book>/index.html           a book's cover, edition and chapters
 //   <book>/<chapter>.html       one chapter
 //   style.css, <book>/cover.*   assets
+//   theme.css, fonts/*          the theme's fonts and colours (theme.typ)
 //
 // Inputs (--input): `books` (comma-separated folder names under books/, as
 // Typst can't list directories), `version` and `date` (the edition), and
@@ -13,6 +14,7 @@
 // <book>/<book>-<version>.pdf). The book's "index" chapter is left out: the
 // site has full-text search (Pagefind) instead.
 #import "/books/lib/book.typ": load-book
+#import "/books/lib/theme.typ": theme-css, web-fonts
 
 #let site-title = "Labyrinthe Rulebooks"
 
@@ -178,6 +180,7 @@
         content: "width=device-width, initial-scale=1",
       )
       #el("title", if title == none { site-title } else [#title · #site-title])
+      #void("link", rel: "stylesheet", href: root + "theme.css")
       #void("link", rel: "stylesheet", href: root + "style.css")
       #void("link", rel: "stylesheet", href: root + "pagefind/pagefind-ui.css")
       #el("script", src: root + "pagefind/pagefind-ui.js")[]
@@ -259,3 +262,7 @@
 }
 
 #asset("style.css", read("/books/lib/site.css"))
+#asset("theme.css", theme-css)
+#for (_, file, ..) in web-fonts {
+  asset("fonts/" + file, read("/books/lib/fonts/" + file, encoding: none))
+}

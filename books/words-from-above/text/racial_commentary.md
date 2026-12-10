@@ -7,4 +7,4 @@
 - Goblins may only be Shaman and Wayfinders as starting classes.
 - Barbarians may be Shamans, Spiritual Warriors and Wayfinders as starting classes, gaining life as normal humans of the class.
 - Trolls and Ogres may only be Shamans as starting spiritual classes.
-- Ratfolk may only be Warrior Priests, they may be members of the Church of Slavik or Hermit Warrior Priests – in which case they only have up to 40spirits of miracles on it, and if goodly no more than 10 spirits worth goodly miracles.
+- Ratfolk may only be Warrior Priests, they may be members of the Church of Slavik or Hermit Warrior Priests – in which case they only have up to 40 spirits of miracles on it, and if goodly no more than 10 spirits worth goodly miracles.

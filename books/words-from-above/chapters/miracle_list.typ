@@ -9,13 +9,16 @@
 // "<n>th Level <name> <label>" heading (label "Miracles" or "Advanced
 // Miracles", as printed) and every miracle in that folder, in the order of its
 // _order.yaml. A level with no folder is skipped.
-// An alignment with no level folders yet renders nothing.
-#let miracles(kind, alignment, name, label: "Miracles") = {
+// `intro` is the prose printed under the alignment's heading, if any.
+#let miracles(kind, alignment, name, label: "Miracles", intro: none) = {
   let folder(level) = (
     "miracles/" + kind + "/" + alignment + "/level_" + str(level)
   )
   let levels = range(1, 11).filter(level => folder(level) in files)
-  if levels.len() > 0 { heading(level: 2)[#name Miracles] }
+  if levels.len() > 0 {
+    heading(level: 2)[#name Miracles]
+    intro
+  }
   for level in levels {
     let suffix = ("st", "nd", "rd").at(level - 1, default: "th")
     heading(level: 3)[#level#suffix Level #name #label]

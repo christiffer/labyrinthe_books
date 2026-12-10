@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Mobility
+stats:
+  Level: 8
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“May the Ivory Drake grant me great purpose in my actions”"
+description: |-
+  **Description:** The wizard cannot, for the duration of the spell, suffer from the effects of the following spells: Bind, Entangle, Magnetise, Freeze (white glyph only), Trip, Slip, Catalepsy, Sleep, Slow, spells which repel the wizard, magical petrification or similar magical stopping/slowing effects. Neither are they affected by physical effects that would mimic the above, such as Knockbacks or Knockdowns.

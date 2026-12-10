@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strengthen the Body"
+stats:
+  Level: 4
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Let verdant force strengthen your body”"
+description: |-
+  **Description:** Grants the recipient immunity to bruising using PAC, DAC, and/or MAC.

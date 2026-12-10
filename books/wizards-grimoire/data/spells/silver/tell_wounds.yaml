@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Wounds"
+stats:
+  Level: 2
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“The Silver Dragon desires knowledge of your wounds”"
+description: |-
+  **Description:** This acts in all manners as the priestly Discern Nature of Wounds ability. However, this spell will only work on either Elves or similar magical creatures, or on the wizard who cast it.

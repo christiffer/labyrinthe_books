@@ -23,21 +23,31 @@ fi
 
 cd "$root"
 status=0
-declare -A files_by_schema=()
-while IFS= read -r -d '' file; do
-  [[ "$(head -n 1 "$file")" =~ ^#\ yaml-language-server:\ \$schema=(.+)$ ]] || continue
+declare -A files_by_schema=() normalised=()
+# One awk reads every file's first line ("<file><TAB><line>"): a process or
+# two per file is most of the run time with thousands of files.
+while IFS=$'\t' read -r file line; do
+  [[ "$line" =~ ^#\ yaml-language-server:\ \$schema=(.+)$ ]] || continue
   # Normalise the path (without GNU-only realpath flags) so files that name
-  # the same schema are checked together.
-  schema="$(dirname "$file")/${BASH_REMATCH[1]}"
-  if [[ -f "$schema" ]]; then
-    schema="$(cd "$(dirname "$schema")" && pwd)/$(basename "$schema")"
-    schema="${schema#"$root"/}"
-    files_by_schema["$schema"]+="$file"$'\n'
+  # the same schema are checked together. Files in one folder name the same
+  # path, so each is normalised once.
+  schema="${file%/*}/${BASH_REMATCH[1]}"
+  if [[ -z "${normalised[$schema]+set}" ]]; then
+    if [[ -f "$schema" ]]; then
+      path="$(cd "${schema%/*}" && pwd)/${schema##*/}"
+      normalised["$schema"]="${path#"$root"/}"
+    else
+      normalised["$schema"]=""
+    fi
+  fi
+  if [[ -n "${normalised[$schema]}" ]]; then
+    files_by_schema["${normalised[$schema]}"]+="$file"$'\n'
   else
     echo "$file: no such schema: $schema" >&2
     status=1
   fi
-done < <(find books \( -path "*/data/*" -o -path "books/*/book.yaml" \) \( -name "*.yaml" -o -name "*.yml" \) ! -name "_*" -print0 | sort -z)
+done < <(find books \( -path "*/data/*" -o -path "books/*/book.yaml" \) \( -name "*.yaml" -o -name "*.yml" \) ! -name "_*" -print0 |
+  sort -z | xargs -0 awk 'FNR == 1 { print FILENAME "\t" $0; nextfile }')
 
 for schema in "${!files_by_schema[@]}"; do
   mapfile -t files < <(printf '%s' "${files_by_schema[$schema]}")

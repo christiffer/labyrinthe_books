@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Stoneskin (Self)"
+stats:
+  Level: 2
+  Colour: Brown
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the gnomes of earth to imbue my skin with the strength of stone”"
+description: |-
+  **Description:** Confers PAC 6 on the spell caster, non-stacking with all other AC.

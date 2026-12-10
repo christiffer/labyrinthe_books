@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Unlock (Touch)"
+stats:
+  Level: 0
+  Colour: Green
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By my power let this lock be opened”"
+description: |-
+  **Description:** This spell allows the caster to unlock one normal lock without the use of a key and will also unlock an object that has had Magic Lock cast upon it.

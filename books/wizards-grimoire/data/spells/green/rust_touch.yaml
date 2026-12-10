@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rust (Touch)"
+stats:
+  Level: 1
+  Colour: Green
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By the powers of water I rust this...”"
+description: |-
+  **Description:** By the use of this spell the caster rusts one normal ferrous object of a volume not more than 27 cubic feet. It is totally rusted away to nothing and thus cannot be restored by a Mend, Reform or Reshape spell.

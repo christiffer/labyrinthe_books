@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Programmed Illusion"
+stats:
+  Level: 4
+  Colour: Green
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Undine at my command create a phantasm of... to do my will and let it appear in (time 1 sec to 5 mins)”"
+description: |-
+  **Description:** As Passive Illusion (3 mana spell) except that the illusion can be programmed to appear from 1 second to 5 mins after the verbal is completed, and follow a set of instructions, rather than be directed by the caster at the time.

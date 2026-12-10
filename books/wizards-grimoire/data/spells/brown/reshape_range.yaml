@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reshape (Range)"
+stats:
+  Level: 3
+  Colour: Brown
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the powers of earth I reshape that... into a...”"
+description: |-
+  **Description:** See Reshape (touch).

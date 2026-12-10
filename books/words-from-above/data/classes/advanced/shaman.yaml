@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Shaman
+description: |-
+  Tribal creatures can have a Shaman, he is the tribe’s spiritual leader and mouthpiece of their Totem, and a tribe may only ever have one living Shaman. He is basically a priest but his maximum number of spirit points per level of his experience is equal to the number of his tribe members in his adventuring party, including himself but not including the tribe’s witch-doctor. For example if there were four barbarians adventuring with their second level shaman, he would have (4 + 1) x 2 = 10 spirit power points.
+
+  He can choose a miracle list following the same criteria as a guild, including the free 8th level miracle.
+
+  Should a member of his tribe die whilst adventuring with him, the Shaman immediately loses a number of spirits equal to those granted by the tribesman (so normally equal to the Shaman’s level), they no longer lose life from this death. These lost spirits come from the maximum number of spirits he may have, as opposed to the number of spirits remaining.
+
+  A tribal creature can only belong spiritually to ONE tribe, all of the same race, and each tribe can have only one Shaman.
+
+  Shamans (only) may modify their miracle verbals slightly to incorporate their figurehead if they wish.
+
+  Shamans have life points and weapon skills corresponding to the Pure Priest category. They may not be any other kind of priest.
+
+  If a Shaman attains 6th level and he has Bless on his miracle list ALL his Blesses cast on his tribe members are permanent. Conversely if a Shaman has spiritual mastery on his miracle list there is NO limit to the number of his tribe members he can spiritually master, and Beneficial Curses cast on tribe-members last a full day.

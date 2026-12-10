@@ -48,7 +48,7 @@ devbox run generate         # after adding, removing or renaming a data file: up
 
 ### Web site
 
-The same sources also build a web site: every book as HTML pages, one per chapter, with a sidebar listing the books, full-text search ([Pagefind](https://pagefind.app)) and a link to each book's PDF. The PDF stays the printable edition. The site only has to be readable, so it doesn't copy the PDF's layout.
+The same sources also build a web site: every book as HTML pages, one per chapter, with a sidebar listing the books, full-text search ([Pagefind](https://pagefind.app)) and a link to each book's PDF. It is published at <https://christiffer.github.io/labyrinthe_books/>, updated with every release. The PDF stays the printable edition. The site only has to be readable, so it doesn't copy the PDF's layout.
 
 It uses Typst's experimental HTML export, so the build allows the "export is experimental" warning. Any other warning, such as "was ignored during HTML export", means a page lost content, and `devbox run check` fails on it. Search only works when the site is served (`--serve`), not when you open the files directly. In `--watch` mode, search and the PDF links don't work.
 
@@ -64,7 +64,7 @@ To release whatever is on `main`, run the **Release** workflow (GitHub → Actio
 gh workflow run release.yml
 ```
 
-It picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs (`<book>-<version>.pdf`) and the web site (`site-<version>.zip`) attached. To read the site, unzip it and serve the folder, e.g. `python3 -m http.server -d site`. `scripts/next-version.sh` prints the version the next release would get.
+It picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs (`<book>-<version>.pdf`) and the web site (`site-<version>.zip`) attached. The same site goes live on [GitHub Pages](https://christiffer.github.io/labyrinthe_books/), replacing the previous release's (a pre-release doesn't). To read an older release's site, unzip it and serve the folder, e.g. `python3 -m http.server -d site`. `scripts/next-version.sh` prints the version the next release would get.
 
 The release notes list the pull requests merged since the previous release under each book they change, with a link to that book's changes PDF, and under Framework for everything else. They come from the labels the **Label** workflow puts on every pull request (`book: <book>` for each book it touches, `framework` for anything else): fix a wrong label on the pull request before releasing. `scripts/release-notes.sh <tag>` prints the notes for a release.
 

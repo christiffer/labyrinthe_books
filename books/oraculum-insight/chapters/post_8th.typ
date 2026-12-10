@@ -1,5 +1,5 @@
-#import "/books/lib/components.typ": power-entry
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": ability-table
+#import "/books/lib/data.typ": data-files, load-data
 
 = Post-8th Abilities
 
@@ -21,11 +21,8 @@ A cost marked with an asterisk (e.g. 25pts\*) means the ability can be purchased
   (11, "5250pts"),
 ) [
   == Table #table (#points)
-  #each-file(
-    files,
-    "post_8th/table_" + str(table),
-    power-entry.with(
-      heading-level: 3,
-    ),
+  #ability-table(
+    data-files(files, "post_8th/table_" + str(table)).map(load-data),
+    table,
   )
 ]

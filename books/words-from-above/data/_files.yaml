@@ -3,3 +3,27 @@
 "life_scales":
   - "/books/words-from-above/data/life_scales/human.yaml"
   - "/books/words-from-above/data/life_scales/other_races.yaml"
+"spheres/balance":
+  - "/books/words-from-above/data/spheres/balance/balance.yaml"
+"spheres/benediction":
+  - "/books/words-from-above/data/spheres/benediction/universal.yaml"
+  - "/books/words-from-above/data/spheres/benediction/minor.yaml"
+  - "/books/words-from-above/data/spheres/benediction/major.yaml"
+"spheres/causing":
+  - "/books/words-from-above/data/spheres/causing/universal.yaml"
+  - "/books/words-from-above/data/spheres/causing/minor.yaml"
+  - "/books/words-from-above/data/spheres/causing/major.yaml"
+"spheres/communication":
+  - "/books/words-from-above/data/spheres/communication/universal.yaml"
+  - "/books/words-from-above/data/spheres/communication/minor.yaml"
+  - "/books/words-from-above/data/spheres/communication/major.yaml"
+"spheres/control_undead":
+  - "/books/words-from-above/data/spheres/control_undead/universal.yaml"
+"spheres/dismissal":
+  - "/books/words-from-above/data/spheres/dismissal/universal.yaml"
+  - "/books/words-from-above/data/spheres/dismissal/minor.yaml"
+  - "/books/words-from-above/data/spheres/dismissal/major.yaml"
+"spheres/dominion":
+  - "/books/words-from-above/data/spheres/dominion/universal.yaml"
+  - "/books/words-from-above/data/spheres/dominion/minor.yaml"
+  - "/books/words-from-above/data/spheres/dominion/major.yaml"

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Dominion
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Neutral", "Halt Undead"]
+  - ["4sp", "Evil", "Kneel Before the Master"]
+  - ["5sp", "Evil", "Diminish Spirit"]
+  - ["5sp", "Evil", "Aversion"]

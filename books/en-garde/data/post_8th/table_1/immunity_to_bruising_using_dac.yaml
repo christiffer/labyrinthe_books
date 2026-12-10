@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Bruising Using DAC"
+stats:
+  Cost: "20pts"
+  Available To: "Monk"
+description: |-
+  This ability allows the Monk to move so perfectly with a blow as he is struck that if he is able to apply his DAC to the blow, and it equals or exceed the amount of damage the blow would normally inflict then he is deemed not to take any ‘bruising damage’ from the blow. Thus a Monk in DAC 6 would not take any damage at all from a normal 6pt Single from a ghoul – though the paralysis would still affect him.

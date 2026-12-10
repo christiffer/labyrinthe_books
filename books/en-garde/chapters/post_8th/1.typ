@@ -8,7 +8,7 @@
 
 = Post 8th Abilities
 
-// Placeholder: the introduction is written by its conversion chunk (#48).
+#prose(read("../../text/post_8th.md"))
 
 == Table 1 (0pts)
 

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Extra Cold Rage innate"
+stats:
+  Cost: "50pts"
+  Available To: "Samurai"
+description: ""

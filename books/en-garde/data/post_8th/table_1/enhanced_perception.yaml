@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Perception"
+stats:
+  Cost: "80pts"
+  Available To: "Ranger"
+description: |-
+  Grants immunity to an attack or an enemy’s defence which is based on sight, except for blindness (e.g. Bedazzle).

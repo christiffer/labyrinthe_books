@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Shield"
+stats:
+  Cost: "20pts*"
+  Available To: "Ggrutuck Warrior"
+description: |-
+  Grants the ability to use any Shield

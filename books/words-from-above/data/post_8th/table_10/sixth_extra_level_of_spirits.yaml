@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sixth Extra Level of Spirits"
+stats:
+  Available To: "ALL"
+  Cost: "+70pts"
+description: |-
+  From Fifth Extra Level of Spirits: Only acquirable by non-weapon using priests with either the tables ability Devotion, in which case it grants spirits only for use with the Sphere devoted to, or those that have reached Level 6 Devout Priest, when the spirits are freely useable.

@@ -1,0 +1,23 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- tripled_meditation_rate
+- dedicated_power
+- enhanced_avenging_spirit
+- allied_angel
+- abishai_minion
+- bound_spirit
+- focused_spirit
+- destiny_maker
+- champion_against
+- discern_associated_spirits_other
+- curse_of_the_unlife
+- fifth_extra_level_of_spirits
+- sixth_extra_level_of_spirits
+- immunity_to_non_handbook_curses
+- strike_blows_vs_undead
+- strike_blows_vs_angelkind_demonkind
+- communication_visionary
+- weapon_formed
+- power_mastered_stage_three
+- power_grows
+- power_of_faith

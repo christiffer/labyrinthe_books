@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Communication Visionary"
+stats:
+  Available To: "1st Class Major Sphere Communication"
+  Cost: "80pts"
+description: |-
+  At the referee’s discretion, when using informational miracles may gain the answer in the form of visions, if desired and appropriate.

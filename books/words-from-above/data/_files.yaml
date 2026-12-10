@@ -146,6 +146,33 @@
   - "/books/words-from-above/data/miracles/denomination/tsu_ling/the_tranquil_seas.yaml"
 "miracles/denomination/unity":
   - "/books/words-from-above/data/miracles/denomination/unity/unified_strength.yaml"
+"miracles/standard/evil/level_1":
+  - "/books/words-from-above/data/miracles/standard/evil/level_1/cause_minor_wound.yaml"
+"miracles/standard/evil/level_2":
+  - "/books/words-from-above/data/miracles/standard/evil/level_2/cause_wound.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_2/animate_zombie.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_2/temporary_curse.yaml"
+"miracles/standard/evil/level_3":
+  - "/books/words-from-above/data/miracles/standard/evil/level_3/curse.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_3/animate_skeleton.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_3/cause_serious_wounds.yaml"
+"miracles/standard/evil/level_4":
+  - "/books/words-from-above/data/miracles/standard/evil/level_4/beguile_spirit.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_4/cause_fear.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_4/cause_disease.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_4/create_ghoul.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_4/conceal_lie.yaml"
+"miracles/standard/evil/level_5":
+  - "/books/words-from-above/data/miracles/standard/evil/level_5/create_mummy.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_5/cause_grievous_wounds.yaml"
+"miracles/standard/evil/level_6":
+  - "/books/words-from-above/data/miracles/standard/evil/level_6/spiritual_mastery.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_6/summon_wraith.yaml"
+"miracles/standard/evil/level_7":
+  - "/books/words-from-above/data/miracles/standard/evil/level_7/suspend_life.yaml"
+"miracles/standard/evil/level_8":
+  - "/books/words-from-above/data/miracles/standard/evil/level_8/summon_vampire.yaml"
+  - "/books/words-from-above/data/miracles/standard/evil/level_8/touch_of_death.yaml"
 "miracles/standard/good/level_1":
   - "/books/words-from-above/data/miracles/standard/good/level_1/dismiss_zombie.yaml"
   - "/books/words-from-above/data/miracles/standard/good/level_1/cure_wound.yaml"

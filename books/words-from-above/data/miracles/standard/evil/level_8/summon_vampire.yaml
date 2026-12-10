@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Summon Vampire
+stats:
+  Level: "8th (10 spirits)"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "-"
+  Duration: "Permanent until destroyed"
+  Gesture: "Hands raised in supplication"
+  Verbal: "\"Lord of the undead, I name thee  ! I summon thee from the deepest pits of darkness! I summon thee from the citadel of evil! By my powers I summon thee here! By the kindred creatures thou art summoned! By the bat, the rat and the wolf! Wherever thou art, hear my call! Come forth into this arena and take my offering! By my powers and this incantation thou art called to this spot! Come forth!\""
+description: |-
+  This miracle enables a priest to summon a vampire from the spirit plane. The ritual to summon a vampire is as follows:
+
+  1) A vampire name must be used (see notes under Summon Wraith for comments on these)
+  2) Inscribe the name on a living human/humanoid "sacrifice" (this should be phys-repped but not necessarily made visible)
+  3) Place the sacrifice in a circle of Protection from Spirits (good), draw in chalk and then seal the circle from the outside.
+  4) Cast the incantation, the vampire spirit will appear 5 minutes after the end of the incantation. It will then enter the body of the sacrifice so slaying the sacrifice. The vampire so summoned is not in any way controlled by the priest and so must be persuaded to do any task the priest wishes done.
+
+  A vampire is not to be trifled with; requests to bring in the milk etc. are unlikely to be greeted with delight. Remember it could still be there when your own protection runs out!
+
+  N.B. A vampire cannot be summoned in daylight.

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Touch of Death
+stats:
+  Level: "8th (10 spirits)"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Hands raised in appeal"
+  Verbal: "\"Spirits of darkness, come hither at mine call, for here is death and a haven for you all. Spirits of evil and powers of night, I demand of thee by my power and my might, a death I require, a killing as of old, a slaying most swift, a body stiff and cold, by my powers and the powers of evil, I command that you shall die!”"
+description: |-
+  The effects of this miracle are as in the Suspend Life miracle except that if used successfully the victim is instantly killed. A character (or monster) killed by this miracle cannot benefit from a Restore Life miracle, or be restored to life in any way. This DOES NOT apply should the victim have had resistances acquired post-8th to the Touch, so that they only suffer damage rather than dying outright – if this damage slays them then the death is not permanent. The priest must be standing in a Protection from Spirits (good) miracle whilst casting the miracle. After shouting the incantation the priest has 30 seconds to touch his victim with both hands, if he fails to do so, the miracle fails.
+
+  If the victim has no resistance to the miracle, the priest has a 70% chance of this miracle working and an additional 10% chance for every time the victim has previously been killed. If the miracle works then the casting priest loses a level. If for any reason the miracle fails, then the priest still loses the standard 10 spirit and 10 life points, but not a level. Obviously if someone has died three times already and has no Resistance to the miracle then they automatically die.
+
+  In addition if the victim lives through the miracle as a result of a successful dice roll he suffers the effects of the Suspend Life miracle instead, to which no further resistance may be applied.
+
+  This miracle does not affect the undead.

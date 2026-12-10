@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Shadow of the Dawn
+columns: ["", ""]
+rows:
+  - ["Aerie’s Foul Feast (5)", "Cause Disease (4)"]
+  - ["Corroding Touch (1)", "Corrosion (2)"]
+  - ["Creeping Swarm (8)", "Druidic Harm (3)"]
+  - ["Greater Druidic Harm (6)", "Lesser Druidic Harm (1)"]
+  - ["Natural Death (10)", "Sloth’s Speed (6)"]
+  - ["Slow Death (8)", "Slumber of the Trees (3)"]
+  - ["Warping (2)", "Warping Touch (1)"]
+  - ["Winter’s Touch (7)", "Wither (8)"]

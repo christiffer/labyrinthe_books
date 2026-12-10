@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Father of the World
+columns: ["", ""]
+rows:
+  - ["Animate Large Tree (8)", "Animate Medium Tree (6)"]
+  - ["Animate Small Tree (5)", "Calm Animals (4)"]
+  - ["Control Animal (1)", "Control Plant (1)"]
+  - ["Dawn’s Light (6)", "Endurance of the Mountains (7)"]
+  - ["Fire’s Touch (4)", "Font of Knowledge (4)"]
+  - ["Life’s Memories (2)", "Meld With Earth (7)"]
+  - ["Neutrality to Animals (4)", "Neutrality to Plants (4)"]
+  - ["Owl’s Vision (4)", "Plant Seed (3)"]
+  - ["Quake (4)", "Quickening (4)"]
+  - ["Resist Cold (4)", "Speak to Animals (3)"]
+  - ["Speak with Plants (3)", "Spider’s Silk (4)"]
+  - ["Stoneskin (Other) (3)", "Stoneskin (Self) (2)"]
+  - ["Stout Branches (5)", "Stumbling Tread (7)"]
+  - ["Ties that Bind (1)", "Travelling the World Tree (12)"]
+  - ["Trip (2)", "Walk Through Earth (10)"]
+  - ["Wall of Brambles (6)", "Wall of Thorns (4)"]
+  - ["Well of Knowledge (10)"]

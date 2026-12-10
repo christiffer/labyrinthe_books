@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+# Placeholder abilities: the source prints no level table for Jade Elves (#35).
+title: Jade Elf
+alignment: Any Goodly
+levels:
+  - level: 2
+    description: Affirm 1/level
+  - level: 4
+    description: Strengthen the Body 1/2 levels
+  - level: 6
+    description: Empower Form 1/4 levels
+notes: |-
+  *These abilities are provisional and may change.*

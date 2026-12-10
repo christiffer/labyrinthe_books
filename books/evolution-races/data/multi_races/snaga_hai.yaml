@@ -3,11 +3,11 @@ title: Snaga Hai
 description: |-
   These are those Orcs who have hearkened back to their dark roots, following in the footsteps of their ancestors who lived deep in dark tunnels, emerging only at night to steal livestock, slaying from behind without ever being seen.
 
-  This race is available only to Half-Orc scouts and assassins.
+  This race is available only to Orc scouts and assassins.
 levels:
   - level: 1
     description: |-
-      Now always counts as if benefiting from the black Ally Darkness spell - Darkness(r) spells targeted on the Half-Orc move with them. May now see through all forms of supernatural darkness.
+      Now always counts as if benefiting from the black Ally Darkness spell - Darkness(r) spells targeted on the Orc move with them. May now see through all forms of supernatural darkness.
 
       Must now incorporate black shadows/woad into make-up worn.
   - level: 2

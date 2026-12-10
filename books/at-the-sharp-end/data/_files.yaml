@@ -107,3 +107,5 @@
   - "/books/at-the-sharp-end/data/status/master_of_the_deserts.yaml"
   - "/books/at-the-sharp-end/data/status/explorer.yaml"
   - "/books/at-the-sharp-end/data/status/master_of_the_seas.yaml"
+"tendencies":
+  - "/books/at-the-sharp-end/data/tendencies/costs.yaml"

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ebony Assassin"
+stats:
+  Level: 4
+  Colour: "Ebony"
+  Range: "Caster’s Weapon"
+  Duration: "5 Minutes or used"
+  Verbal: "“May the drake grant my arm power and let this weapon strike deep!\""
+description: |-
+  **Description:** The next blow within five minutes that the caster strikes with the specified weapon, may inflict up to Quin damage (this is the damage limit not the actual increase in damage given by the spell) and gains +6pts of physical damage.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Earthern Encasement"
+stats:
+  Level: 8
+  Colour: "Brown"
+  Range: "Touch"
+  Duration: "Permanent"
+  Verbal: "“Earth I bid thee rise, encase and entrap this one... Encasement\""
+description: |-
+  **Description:** The target, who must be standing on earthen or stone ground, sinks into the earth up to their knees, affecting them in a manner similar to Bind, except that no footwear is required. As this spell simply changes the shape of the ground in a manner similar to Reshape it cannot be dispelled, but 40 Hits with a blunt weapon, or 5 minutes activity with a sharp weapon to the ground around the target's feet will free them, as will a Reshape spell. In the same way as Bind, this is not a listed stopping effect, because the effect does not as such stop the character but only shapes the floor around them (in a similar way, Bind does not affect the character, only their footwear or other object targeted).

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Attraction"
+stats:
+  Level: 2
+  Colour: "Gold"
+  Range: "40'"
+  Duration: "Almost instant"
+  Verbal: "“The Gold Drake attracts thee!\""
+description: |-
+  **Description:** As per the 10mp spell Warding but attracts back one target a total of 40' (14 paces), regardless of the number of hits/levels of resistance that it possesses. Target is stopped by contact with solid objects, at which point the target is released. This spell only functions on Marked Allies.

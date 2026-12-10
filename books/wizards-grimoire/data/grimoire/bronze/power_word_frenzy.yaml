@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Word \"Frenzy\""
+stats:
+  Level: 12
+  Colour: "Bronze"
+  Range: "10'"
+  Duration: "5 minutes or 1 combat [whichever is shorter]"
+  Verbal: "“By the might of the Bronze Drake... Frenzy!\""
+description: |-
+  **Description:** This spell only affects living creatures that are affected by magical effects. The Power Word Frenzy grants the target a non-cumulative 25% reduction to all damage after armour class. This reduction does not stack with similar percentile reductions, but does take priority, even if the target would normally have a higher or alternative damage reduction, such as a Berserker's rage ability. Whilst in this frenzy they may only strike melee blows and may not leave a fight nor stop fighting, though he may choose one immediate target over another. A frenzied monster increases his hits by one third. This is a Domination effect, and only works on targets below the wizard skill level.

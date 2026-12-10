@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Forgettance"
+stats:
+  Level: 22
+  Colour: "Ebony"
+  Range: "Touch"
+  Duration: "Hangs for 10 seconds"
+  Verbal: "“With Ebon power I cast your life in the mists of the forgotten. Let your very being fade from existence and be as nothing.”"
+description: |-
+  **Description:** The target of the spell is forgotten by the world and instantly dies. Any target with vitae partially resists this spell and only falls unconscious for 5 minutes. ½ effect ebony mana also means the person is only rendered unconscious for 5 minutes. If both are possessed then the target is only unconscious for two and a half minutes. Immunity to Forget grants complete immunity to the spell.

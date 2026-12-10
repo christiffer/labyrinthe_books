@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk through Walls"
+stats:
+  Level: 10
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Lords of Earth allow me thy servant, passage through your world for a while\""
+description: |-
+  **Description:** This spell allows the caster to 'walk through walls' made of earth or stone for the duration. There is 2 seconds of disorientation when emerging as normal (cf. Walk through Walls). When in any wall, can only cast touch and self spells unless has active mana / mage / elemental sight.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bliss and Euphoria"
+stats:
+  Level: 10
+  Colour: "Gold"
+  Range: "20’"
+  Duration: "60 minutes"
+  Verbal: "“The Gold Drake offers you a choice, accept his touch and be filled with wonderment, Bliss and Euphoria.”"
+description: |-
+  **Description:** This spell is an emotion attack that places the target into a state of extreme contentment. It makes the target immune to all other non-spiritual: Emotion attacks, and Insanities. Whilst active the target may not attack except in purest self defence.
+
+  **Note:** If cast on marked allies this spell costs 2 mana less in base cost. If the target is unwilling, then it only works on targets of a lower level than the Wizard’s skill level.

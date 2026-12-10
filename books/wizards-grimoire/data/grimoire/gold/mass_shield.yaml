@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mass Shield"
+stats:
+  Level: 10
+  Colour: "Gold"
+  Range: "20' Radius"
+  Duration: "5 minutes"
+  Verbal: "“May the Gold Drake shield and protect all my allies!”"
+description: |-
+  **Description:** Cause all marked allies within 20ft to benefit from a Shield (Other) spell. Each individual Shield spell may be dispelled as a 3 mana spell.

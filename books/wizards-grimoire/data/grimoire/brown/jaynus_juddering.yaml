@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Jaynus' Juddering"
+stats:
+  Level: 10
+  Colour: "Brown"
+  Range: "10' radius"
+  Duration: "5 Minutes"
+  Verbal: "“Let the earth shake and the gnomes show their anger! Let none stand before their might!\""
+description: |-
+  **Description:** For the next 5 minutes the earth in a 10' radius around the caster begins to tremor and shake, in a manner similar to repeated Earth Tremors, so that it is impossible to stand upright. Those within the radius may for example roll across the ground, and swing weapons from a prone position, but may not even briefly stand. The Walk on Earth spell, Neuromastery Earth or Stability grant immunity to the effect, but otherwise the caster is equally affected.

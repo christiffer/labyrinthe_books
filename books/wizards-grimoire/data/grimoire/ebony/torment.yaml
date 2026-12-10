@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Torment"
+stats:
+  Level: 8
+  Colour: "Ebony"
+  Range: "20’"
+  Duration: "Instant"
+  Verbal: "“May the ebony Drake strike thee down with great Torment!\""
+description: |-
+  **Description:** As the 2 mana point Ebony Spell Pain, but it inflicts 36pts of TBLP damage. As with the Pain spell, this spell does not harm those creatures unable to feel pain, such as elementals, true undead, statues and plants.

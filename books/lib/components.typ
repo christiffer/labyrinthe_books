@@ -209,7 +209,7 @@
       .map(option => {
         // Levels 1-6 are required (at() fails the build without them).
         let costs = range(n).map(i => if i < 6 { option.costs.at(i) } else {
-          option.costs.at(i, default: "-")
+          option.costs.at(i, default: "N/A")
         })
         let notes = option.at("notes", default: none)
         let notes = if notes == none { "-" } else { prose(notes) }

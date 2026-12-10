@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+# Placeholder abilities: the source prints no level table for Onyx Elves (#35).
+title: Onyx Elf
+alignment: Any Evil
+levels:
+  - level: 2
+    description: Affirm 1/level
+  - level: 4
+    description: Wither 1/4 levels
+  - level: 6
+    description: Heart Attack 1/day
+notes: |-
+  *These abilities are provisional and may change.*

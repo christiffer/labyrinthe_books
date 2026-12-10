@@ -7,7 +7,7 @@ All Ratfolk must choose a Breed, and they may choose a Clan from those listed be
 
 === Breeds
 
-The rats can be broken down into the following, some of which may be selected as player characters. Because of their wiry nature, all Ratfolk have the same life points as a Half-Orc of the equivalent class. Ratfolk are immune to the negative effects of disease, and will never die as a result of one; the Ratfolk can be diseased, they simply do not suffer disbenefits from being so. Ratfolk also gain a non-stacking grade of backstab at 6th level, or if that skill is already possessed, or subsequently gained, then they gain one use of the ability Force Majeure as per the post eighth development system.
+The rats can be broken down into the following, some of which may be selected as player characters. Because of their wiry nature, all Ratfolk have the same life points as an Orc of the equivalent class. Ratfolk are immune to the negative effects of disease, and will never die as a result of one; the Ratfolk can be diseased, they simply do not suffer disbenefits from being so. Ratfolk also gain a non-stacking grade of backstab at 6th level, or if that skill is already possessed, or subsequently gained, then they gain one use of the ability Force Majeure as per the post eighth development system.
 
 All Ratfolk armour must be made specifically for the Ratfolk, which costs double to manufacture, and they may never wear heavy armour.
 

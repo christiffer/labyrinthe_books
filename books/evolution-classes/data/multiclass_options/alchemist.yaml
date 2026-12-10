@@ -20,7 +20,7 @@ levels:
       May choose one glyph of grey or own colour of up to 6th level and make one potion of this glyph for each two levels of skill as above, per day, at a cost of 300 Grulls per dose.
   - level: 6
     description: |-
-      May choose one glyph of grey or own colour of up to 8th level and make one potion of this glyph for each three levels of skill as above, per day, at a cost of 400 Grulls per day.
+      May choose one glyph of grey or own colour of up to 8th level and make one potion of this glyph for each three levels of skill as above, per day, at a cost of 400 Grulls per dose.
 notes:
   - |-
     Glyphs chosen as above must be recorded on the character card at the time of choice, and may not be changed. Potions may only be made of ‘self’ range glyphs, summonations, or touch-range glyphs, in which case they are considered salves in the manner of blade venom and must be applied to the target directly. The potions created by this class as above are all considered to be adventure-temporary only, and no cards are ever issued, unless ‘Permanence’ below is bought.

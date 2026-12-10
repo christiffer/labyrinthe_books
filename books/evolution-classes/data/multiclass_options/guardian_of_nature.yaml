@@ -23,7 +23,7 @@ levels:
     description: Warrior Specialist of choice
 notes:
   - |-
-    *\*The above life scale is for Humans – other races use their own Warrior life scales.*
+    *The above life scale is for Humans – other races use their own Warrior life scales.*
 post_6th:
   - description: |-
       Guardian of Nature, may buy **Warrior of Nature** for **150pts**. This allows the Druid to buy Warrior-Subclass published abilities from the tables three below their own, as long as they are not in any class bracket bar Druid.

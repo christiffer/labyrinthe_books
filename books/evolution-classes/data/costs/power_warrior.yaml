@@ -16,6 +16,6 @@ options:
     notes: of own colour only
   - class: Warrior
     costs: [50, 70, 90, 110, 180, 380, 500, 700]
-  - class: Wizard*
+  - class: Wizard
     costs: [100, 180, 260, 340, 420, 675, 900, 1150]
     notes: of own colour only

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Torture Mastery"
+stats:
+  Cost: "75pts"
+  T: 7
+  Available To: "Assassin, Spy, Kallah Beggar"
+description: |-
+  If a creature is entirely helpless, but able to speak, may force them to answer three questions truthfully, unless they are completely immune to pain. A goodly character may not use this skill. This skill may be used a maximum of 1/hour per target.

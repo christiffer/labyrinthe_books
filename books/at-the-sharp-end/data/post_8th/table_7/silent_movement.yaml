@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Silent Movement"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Grants the user immunity to Acute Hearing.

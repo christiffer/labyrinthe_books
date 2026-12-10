@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Nature of Trap"
+stats:
+  Cost: "60pts"
+  T: 4
+  Available To: "Pathfinder, Assassin"
+description: |-
+  With 30 seconds close inspection will reveal if a trap’s effect is physical, magical, spiritual or other, and what the likely effects of triggering it are.

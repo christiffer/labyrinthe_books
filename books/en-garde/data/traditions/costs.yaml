@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+rotate_headers: true
 columns: ["", Adventurer, Commoner, Guard, Legionnaire, Monastic, Privileged, Sell Sword, Skirmisher, Soldier]
 rows:
   - ["Archer", "60", "50", "60", "80", "50", "65", "50", "x", "50"]

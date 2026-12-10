@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Studied Lembas
+stats:
+  Difficulty Level: 6
+  Cost per dose: 120G
+  Ingredients: Appropriate piece of Lembas
+description: |-
+  If the character has a piece of a particular type of Lembas (i.e. item card for one), they
+  may manufacture as many of the same sort at the above cost as their skill level allows. If
+  the maker is an Elf, Drave or Faerie they gain +1 skill level when making this recipe
+  only. Elven creatures making their own racial type of Lembas via this skill may do so in
+  addition to their own racial make. Additionally, the cost per dose is reduced to only
+  60grulls/dose.

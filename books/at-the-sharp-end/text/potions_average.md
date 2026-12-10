@@ -1,0 +1,1 @@
+These potions are generally more difficult and complex to learn the recipes of. You must have at least 6th level making skill to learn these recipes, and some have additional prerequisites. They may be taken as a scout 7th or 8th specialist skill, or bought for 40 points post-8th level. Batches of these potions may be no larger than two doses.

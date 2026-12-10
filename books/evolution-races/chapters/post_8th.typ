@@ -5,10 +5,12 @@
 #let tables = data-files(yaml("../data/_files.yaml"), "tables")
 
 // The tables in data/tables/ whose file name starts with `group`, in numeric order.
-#let group-tables(group) = tables
-.filter(path => path.split("/").last().starts-with(group + "_table_"))
-.map(path => race-table(load-data(path), heading-level: 3))
-.join()
+#let group-tables(group) = {
+  tables
+    .filter(path => path.split("/").last().starts-with(group + "_table_"))
+    .map(path => race-table(load-data(path), heading-level: 3))
+    .join()
+}
 
 = Post-8th Abilities
 

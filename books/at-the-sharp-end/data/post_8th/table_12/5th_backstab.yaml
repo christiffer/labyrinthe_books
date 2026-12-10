@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: 5th Backstab
+stats:
+  Cost: '+200pts'
+  T: 12
+  Available To: (1st Class Only) Assassin
+description: |-
+  From 4th Backstab: Now adds +5 grades of damage to attacks from behind in the same way as basic Backstab.

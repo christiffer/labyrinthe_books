@@ -1,7 +1,11 @@
-#import "/books/lib/components.typ": power-entry
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": ability-table
+#import "/books/lib/data.typ": data-files, load-data
 #import "/books/lib/markdown.typ": prose
 #let files = yaml("../../data/_files.yaml")
+#let abilities(n) = ability-table(
+  data-files(files, "post_8th/table_" + str(n)).map(load-data),
+  n,
+)
 
 // Each table's abilities are in data/post_8th/table_<n>/, in the order of its
 // _order.yaml.
@@ -12,4 +16,4 @@
 
 == Table 1 (0pts)
 
-#each-file(files, "post_8th/table_1", power-entry.with(heading-level: 3))
+#abilities(1)

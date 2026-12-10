@@ -1,11 +1,15 @@
-#import "/books/lib/components.typ": power-entry
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": ability-table
+#import "/books/lib/data.typ": data-files, load-data
 #let files = yaml("../../data/_files.yaml")
+#let abilities(n) = ability-table(
+  data-files(files, "post_8th/table_" + str(n)).map(load-data),
+  n,
+)
 
 == Table 11 (5250pts)
 
-#each-file(files, "post_8th/table_11", power-entry.with(heading-level: 3))
+#abilities(11)
 
 == Table 12 (7500pts)
 
-#each-file(files, "post_8th/table_12", power-entry.with(heading-level: 3))
+#abilities(12)

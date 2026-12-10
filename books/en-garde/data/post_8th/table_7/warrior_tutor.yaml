@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warrior Tutor"
+stats:
+  Cost: "20pts*"
+  Available To: "Warrior"
+description: |-
+  Per purchase of this ability the warrior may instruct 1 person per adventure in a “Warrior Specialist Skill” which the Tutor possesses. This takes 5 minutes basic instruction, and requires a total of 5 minutes further ‘coaching’ per 3 hours (section) to remain active. Though this 5 minutes could be broken up in to a host of smaller sessions. Should the Specialist Skill be one with innates – on using the innate[s] the lesson cannot be re-taught – So, if taken in “War Cry” and the trainee uses the war cry, the Warrior does not need to continue coaching this skill, to do so would be to no in-character benefit.
+
+  Only characters that ‘could‘ learn the skill, (i.e. standardly could possess the skill) may be successfully taught.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Sight"
+stats:
+  Cost: "50pts*(Max 3)"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  Paladins can only see Evil spirits, and Unholy Champions can only see Good and Grey Knights can only see Neutral Spirits. Full concentration is required and cannot be used in conjunction with any other innate abilities. Usable 1/day for 5 minutes.

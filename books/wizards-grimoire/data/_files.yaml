@@ -450,6 +450,13 @@
   - "/books/wizards-grimoire/data/post_8th/table_8/prismatic_specialist.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_8/immunity_to_bruising_using_mac_sac_and_dac.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_8/greater_power_mancy.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/align_bo_sticks.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/magical_perception.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/casting_level_v.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/casting_level_vi.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/ivory_stalwart.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/immunity_to_all_magical_informational_effects.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_8/draconic_guidance.yaml"
 "post_8th/table_9":
   - "/books/wizards-grimoire/data/post_8th/table_9/apprentice_bonding.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_9/snap_cast.yaml"

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to all Magical Informational Effects"
+stats:
+  Available To: "Wizard"
+  Cost: "+60pts"
+description: |-
+  From Immunity to Informational Spells: Recognise Mana still gives Yes/No answer, not level. Does not grant immunity to mana sight but would stop any information being learnt about him by the sight.

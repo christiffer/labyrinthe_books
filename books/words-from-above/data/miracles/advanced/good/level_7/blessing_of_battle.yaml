@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Blessing of Battle"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch targets chest from the front (heart area)"
+  Verbal: "“May the spirits of light fill your soul with their power. Go forth to purge the darkness from this world”"
+description: |-
+  This infuses the recipient, who must be goodly, with the power of the spirits of light. This grants them the benefits of a Holy Fury (as per Paladin ability), being + 12/4 life, 25% rage vs. evil, + 1 max damage vs. evil, and + 1 strength (above current max). This is a releasable miracle and life from this miracle DOES stack with enhanced spirit.

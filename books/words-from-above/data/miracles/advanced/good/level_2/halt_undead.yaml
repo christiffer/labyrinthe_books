@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Halt Undead"
+stats:
+  Level: "2sp"
+  Alignment: "Goodly"
+  Sphere: "Minor Dismissal"
+  Range: "20’"
+  Duration: "10 sec / til struck"
+  Gesture: "Point at Undead"
+  Verbal: "“Undead spirit, I command thee halt!”"
+description: |-
+  This miracle will halt any undead as per the 1st level standard miracle Halt. The initial phrase “spirit of... I dismiss thee hence” counts as a blow for the purpose of this miracle.
+
+  This miracle is available as a 2sp neutrally aligned miracle in the Sphere of Minor Warding or Minor Dominion.

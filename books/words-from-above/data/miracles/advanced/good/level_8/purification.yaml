@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Purification"
+stats:
+  Level: "8th (12sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal / Healing"
+  Gesture: "Kneel & touch target, while sprinkling Holy Water across them"
+  Verbal: "“Spirits of undeath thou art banished from this place, by my power and the powers of light I bid thy touch and taint begone. By the power vested in me I drive thee from this body, let not thy corrupt touch mock this soul. Return now to the dark pits of the Netherworld from whence you came and release your unholy hold from the form before me!”"
+description: |-
+  This miracle has the power to dismiss and remove the taint that an undead has left in a body allowing it to then benefit from a Restore Life miracle or similar. Casting this miracle causes the Priest to lose a full level. As noted above, Holy Water is required, to lightly sprinkle over target's body.
+
+  In order to acquire this miracle as a Major Dismissal must first possess Dismiss Level 9 undead.

@@ -4,6 +4,6 @@ A “Druid” has a 70% chance of success per Talisman made. A talisman costs 25
 
 A Druid can attempt to bind up to 8EP of Talismans per week.
 
-A Talisman must be phys-repped by an appropriate object, a carved stick, a daisy chain etc. It should be as representative as a scroll is for spells or miracles. To activate a Talisman requires 10 seconds concentration holding the Talisman and the user suffers life as if casting the Evocations. Obviously Utilise Earthpower Item is required to do this.
+A Talisman must be phys-repped by an appropriate object, a carved stick, a daisy chain etc. It should be as representative as a scroll is for spells or miracles. To activate a Talisman requires 10 seconds concentration holding the Talisman and the user suffers life damage as if casting the Evocation. Obviously Utilise Earthpower Item is required to do this.
 
 Further details of the ‘making options’ available are to be found in ‘The Manufacturer’s Guide’.

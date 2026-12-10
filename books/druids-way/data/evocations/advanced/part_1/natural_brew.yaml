@@ -5,7 +5,7 @@ stats:
   Range: Touch
   Gesture: Touch potion
   Duration: 10 seconds
-  Pre Requisites: Water of Life
+  Pre Requisites: Lesser Water of Life
   Fields: Rivers, Mother Nature
   Verbal: “Let Nature infuse this liquid with its power”
 description: |-

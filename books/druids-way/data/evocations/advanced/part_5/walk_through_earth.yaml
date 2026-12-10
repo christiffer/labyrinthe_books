@@ -2,7 +2,7 @@
 title: Walk Through Earth
 stats:
   Level: 8/10
-  Range: Caster
+  Range: Self
   Gesture: None
   Duration: 5 minutes
   Pre Requisites: Meld With Earth

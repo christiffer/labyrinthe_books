@@ -8,7 +8,7 @@ By means of training and practice the warrior may become more skilled with any o
 
 ### Unarmed Combat
 
-This skill allows the Forest Guardian to do damage per blow with his hands (and not any other part of his body), as if they were O class weapons. It should be remembered that a blow from any weapon must be a minimum of 12" long to be effective. Martial art skills must NOT be used. It is only necessary to gently touch the opponent anything stronger is unsafe and must be avoided. NOTE: Anyone abusing this skill will lose it.
+This skill allows the Forest Guardian to do damage per blow with his hands (and not any other part of his body), as if they were O class weapons. It should be remembered that a blow from any weapon must be a minimum of 12" long to be effective. Martial art skills must NOT be used. It is only necessary to gently touch the opponent; anything stronger is unsafe and must be avoided. NOTE: Anyone abusing this skill will lose it.
 
 ### Enhanced Reflexes
 

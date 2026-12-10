@@ -6,7 +6,7 @@ stats:
   Gesture: Step into the tree
   Duration: Instant/Walk Time
   Pre Requisites: None
-  Fields: Summer, Forest, Horned Man
+  Fields: Summer, Forests, Horned Man
   Verbal: “Powers of the Forest take me away!”
 description: |-
   **Notes:** Shifts the caster from one tree or area of forest/bushes to another such area that the caster can see, or their ‘home tree’ (an “off adventure” location appropriate to the character). The transportation time is as long as it takes to get there, to an absolute maximum of 15 minutes. At 8th level a Druid may spend 15 points to memorise a known tree not in line of sight so that he may shift there. If that tree is somehow destroyed those points are wasted. If a Druid shifts to a tree which is “off adventure”, but previously memorised, it will take him 15 minutes to get there.

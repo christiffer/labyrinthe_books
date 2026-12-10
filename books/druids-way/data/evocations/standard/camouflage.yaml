@@ -6,7 +6,7 @@ stats:
   Gesture: Touch recipient
   Duration: 5 minutes
   Pre Requisites: None
-  Fields: Autumn, Forest, Horned Man
+  Fields: Autumn, Forests, Horned Man
   Verbal: “Branches and leaves hide me/him/her from my/his/her foes”
 description: |-
   **Notes:** As long as the recipient is standing against natural vegetation they become indiscernible to the naked eye. If they move or cast another evocation then they become visible. If they are observed casting the spell then they can be attacked since the observer still knows that they are there.

@@ -19,10 +19,10 @@ tables:
   - title: Skills and Abilities
     columns: [Level, Weapon Skill, Ability]
     rows:
-      - [1, O + U skill, "-"]
+      - [1, O + U skill, '\-']
       - [2, MP skill, One standard skill]
-      - [3, E skill, "-"]
-      - [4, H skill, "-"]
+      - [3, E skill, '\-']
+      - [4, H skill, '\-']
       - [5, B skill, Unarmed combat]
       - [6, "", One Warrior skill\*]
       - [7, "", One standard skill]

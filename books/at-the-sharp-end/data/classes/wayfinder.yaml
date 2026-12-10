@@ -26,10 +26,10 @@ tables:
       - [1, O skill, "Rec Spirit, Discern Nature of Wounds, Discern nature of Undead"]
       - [2, H skill, "Read Runes, one standard skill"]
       - [3, E skill, "Discern Curse/Bless, Use Spirit Items"]
-      - [4, "-", Discern Disease]
-      - [5, "-", One standard skill]
-      - [6, "-", Discern Spiritual Mastery]
-      - [7, "-", One standard skill]
+      - [4, '\-', Discern Disease]
+      - [5, '\-', One standard skill]
+      - [6, '\-', Discern Spiritual Mastery]
+      - [7, '\-', One standard skill]
       - [8, "1st weapon mastery O-class weapon", One specialist skill]
 levels_note: |-
   The maximum AC of a Wayfinder is 7. They may wear light and medium armour and may never acquire the ability to wear heavy armour. They do not possess the skill to use shields.

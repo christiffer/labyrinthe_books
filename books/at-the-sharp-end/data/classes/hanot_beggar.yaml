@@ -17,14 +17,14 @@ tables:
   - title: Skills and Abilities
     columns: [Level, Weapon Skill, Ability]
     rows:
-      - [1, O + U skill, "-"]
-      - [2, "-", One standard skill]
+      - [1, O + U skill, '\-']
+      - [2, '\-', One standard skill]
       - [3, H skill, One standard skill]
-      - [4, "-", "-"]
+      - [4, '\-', '\-']
       - [5, E skill, One standard skill]
-      - [6, "-", One warrior skill\*]
+      - [6, '\-', One warrior skill\*]
       - [7, 1st Weapon mastery one O-class Weapon, ""]
-      - [8, "-", One specialist skill]
+      - [8, '\-', One specialist skill]
 levels_note: |-
   The maximum AC of a Hanot beggar is 8. They may not wear armour and can never acquire the ability to do so, but they may use a shield.
 

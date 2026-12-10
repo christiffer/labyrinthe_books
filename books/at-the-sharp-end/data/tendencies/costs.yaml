@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+rotate_headers: true
 columns: [Tendencies, Pathfinder, Thug, Assassin, Rogue, Wayfinder, Leywalker, Spy, Hanot beggar, Kallah beggar, Artificer, Awakener]
 rows:
   - ["Dabbler", "80", "100", "90", "X", "X", "X", "80", "X", "X", "80", "X"]

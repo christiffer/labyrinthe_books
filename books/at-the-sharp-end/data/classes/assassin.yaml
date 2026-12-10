@@ -19,7 +19,7 @@ tables:
   - title: Skills and Abilities
     columns: [Level, "", Weapon Skill, Ability]
     rows:
-      - [1, "", O + U skill, "-"]
+      - [1, "", O + U skill, '\-']
       - [2, "", MP skill, Discern and Make Poisons]
       - [3, Conditioned Heart-Stop, E skill, One standard skill]
       - [4, "", H skill, One standard skill]

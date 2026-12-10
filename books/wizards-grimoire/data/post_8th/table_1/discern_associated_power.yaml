@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Power"
+stats:
+  Available To: "Vivomancer"
+  Cost: "40pts"
+description: |-
+  Grants discern associated mana and spirits on self.

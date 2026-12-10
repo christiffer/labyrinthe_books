@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Repel Opposite"
+stats:
+  Available To: "Wizard & Warlock"
+  Cost: "35pts*"
+description: |-
+  This ability is only purchasable by those who have opposite colours. E.g. by a Red Wizard against Green mana creatures. 1/Day may repel all creatures of their opposite element in front of the user and within 10ft, this throws them back 20ft.

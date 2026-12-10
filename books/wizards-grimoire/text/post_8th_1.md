@@ -1,0 +1,4 @@
+- 1st Class High Wizards buy abilities as per 1st Class High Wizards and 1st Class Wizards.
+- 2nd Class High Wizards buy abilities as per High Wizard and Wizard.
+- In a change to previous rules Warlocks can only buy abilities listed specifically as Warlock, ALL and ANY.
+- ‘ANY’ refers to any class able to buy in the Wizard bracket (including Rogues, Power Masters, etc.)

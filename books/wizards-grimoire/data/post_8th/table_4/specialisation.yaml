@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Specialisation"
+stats:
+  Available To: "1st Class Wizard, 1st Class Warlock"
+  Cost: "60pts"
+description: |-
+  Half (½) cost buying innates of 1 spell. Buying innates of any and all other spells costs twice the normal cost.

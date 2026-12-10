@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Ritter Drachyul
 description: |-
-  Fortified by the ancient powers of the Drachyul from Wallastovia, those that fall in battle serving the Barons, and Grafs of the Waldrgrafine are often returned as Vampiric Undead to serve on.
+  Fortified by the ancient powers of the Drachyul from Wallastovia, those that fall in battle serving the Barons, and Grafs of the Waldgrafine are often returned as Vampiric Undead to serve on.
 
   Ritter Drachyul may not be Goodly or Lawful Neutral in alignment.
 
@@ -13,7 +13,7 @@ costs:
     costs: [40, 70, 115, 155, 175, 315, 400, 590, 720, 915, 1060, 1240]
   - class: Cavalier
     costs: [50, 80, 130, 170, 190, 330, 425, 610, 740, 930, 1080, 1260]
-  - class: Psi Master
+  - class: Psi-Master
     costs: [60, 90, 135, 175, 195, 335, 430, 610, 730, 920, 1080, 1260]
 ranks:
   - rank: 1

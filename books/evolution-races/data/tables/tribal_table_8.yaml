@@ -16,4 +16,4 @@ entries:
   - available: Shaman, Witch Doctor
     cost: 60
     description: |-
-      Neutrality to other tribal creatures of own race, or which are partly of own tribal race (e.g. ½ Orc is neutral to 1/2 Orc and Orc, but not Human)
+      Neutrality to other tribal creatures of own race, or which are partly of own tribal race (e.g. Orc is neutral to Orc, but not Human)

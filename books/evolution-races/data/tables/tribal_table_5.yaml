@@ -5,7 +5,7 @@ entries:
   - available: Orc
     cost: 15*
     description: |-
-      Vandalism- as Warp (t) 1/day but it takes the Half Orc 30 seconds of extreme weaponless violence to warp the object.
+      Vandalism- as Warp (t) 1/day but it takes the Orc 30 seconds of extreme weaponless violence to warp the object.
   - available: Orc, Ogre, Troll, Goblin
     cost: 60
     description: |-

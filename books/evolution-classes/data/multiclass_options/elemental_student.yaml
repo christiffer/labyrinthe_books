@@ -17,7 +17,7 @@ levels:
     description: +2 (4 total) specialist glyph slots
   - level: 5
     description: |-
-      May fill one specialist glyph slot with any published glyph of choice of up to 6th level only, of the same elemental colour as chosen in the level 3 ability only.
+      May fill one specialist glyph slot with any published glyph of choice of up to 6th level only, of the same elemental colour as the glyph chosen in the level 3 ability only.
   - level: 6
     description: |-
       +2 (6 total) specialist glyph slots. No longer takes life casting Detect Magic if spends 10 seconds in preparation first.

@@ -68,7 +68,7 @@
   cost: "+70"
   description: Max. AC. increased to +2 (total) from +1
 - index: Strength!1st
-  available: ALL bar ½-Orc Scout, Wizard, Halfling,
+  available: ALL bar Orc Scout, Wizard, Halfling,
   cost: 100
   description: +1 (total) Strength
 - index: Magical Scholar

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shield Blessing"
+stats:
+  Level: 6
+  Colour: "Gold"
+  Range: ""
+  Duration: "1 hour"
+  Verbal: "“The Gold Drake fills this shield with power, to guard and ward you.\""
+description: |-
+  **Description:** One normal, non-supernatural shield in the hands of a Marked Ally or self becomes +0 magical and capable of blocking purely magical weapon blows for the duration. In addition it grants +2 MAC versus ranged magical attacks when held in the direction of the attack. Despite the spell's title it is not a Bless.

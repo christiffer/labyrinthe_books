@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hammer of Might"
+stats:
+  Level: 12
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty gnomes of the earth, let thy smashing force humble the foe... Hammer of Might!\""
+description: |-
+  **Description:** Creates a stone hammer or mace filled with earth magic, such that it does not inflict normal damage by blow but instead causes damage equivalent to a standard unenhanced (including by Expertise) Magic Missile spell, every blow. Additionally, if a two-handed weapon is summoned (caster's choice), the caster may cause a 10' Knockback effect instead of damage, at will. Only the casting wizard may use this weapon.

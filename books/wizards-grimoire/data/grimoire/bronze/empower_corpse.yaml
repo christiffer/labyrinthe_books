@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Empower Corpse"
+stats:
+  Level: 10
+  Colour: "Bronze"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By the Might of the Bronze Drake I command thee Corpse! Act as my servant and follow my words. Arise!\""
+description: |-
+  **Description:** This spell causes a touched corpse of a creature that in animance was affected by magic to arise. The creature becomes animate to the extent that it will follow the commands of the caster exactly. It retains no powers from its animance, since it is the Bronze magic which causes it to move. The Corpse has the caster’s base Wizardly skill level in locational hits, and x3 of that in general hits. It automatically gains a single grade of strength, and may use any physical weapon given to it. The Corpse clearly has no mind or spirit. It sees with normal physical sight. This spell has no effect on the life and death status of the corpse for purposes of resurrection, etc.
+
+  **Note:** Temporary increases in skill levels may not be used to affect the monster’s hits.

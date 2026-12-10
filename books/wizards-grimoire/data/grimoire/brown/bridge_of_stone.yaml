@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bridge of Stone"
+stats:
+  Level: 4
+  Colour: "Brown"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Gnomes of the earth I conjure thee, build for me a bridge of stone!\""
+description: |-
+  **Description:** Creates a slab of stone similar to a Wall of Stone in many ways, except that it stretches almost horizontally across from one point of earth to another. The maximum dimensions of the bridge are 10' wide, 1' thick, and up to 40' long. It must have solid ground at either end to anchor to.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Endurance"
+stats:
+  Level: 4
+  Colour: "Gold"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“May the Drake grant stamina to my allies... Endurance\""
+description: |-
+  **Description:** This grants the target an extra 18 TBLP, as per the Ivory warrior spell. Against a Traitor it reduces their TBLP maximum by twice this amount, i.e. 36 TBLP. Effects such as permanent damage are taken from this temporary life first, so possibly vanishing at the end of the duration. This spell does not stack with itself or any other effect which grants temporary extra life, e.g. Enhance Spirit, Adrenal Surge, et cetera.
+
+  **Note:** This spell has a range of 20' if cast on a traitor.

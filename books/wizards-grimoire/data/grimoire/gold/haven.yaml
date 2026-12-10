@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Haven"
+stats:
+  Level: 18
+  Colour: "Gold"
+  Range: "30' Radius"
+  Duration: "Special"
+  Verbal: "“Golden Drake your children require time to rest and recover, wounds need attention, and mana grows short!\""
+description: |-
+  **Description:** Within the radius of effect all creatures that are not mindless feel at ease. None may initiate any conflict or carry on if the fight enters the area of affect, or if the target is in the area of effect. I.e. you cannot attack into the area.
+
+  Any creature which is not completely immune to magic that tries to enter the area of affect, but who is not affected by the pacification above, will find themselves unable to do so (e.g. mindless creatures like animated statues or similar). If any conflict occurs within the haven, the spell is cancelled immediately, e.g. if a purely spiritual creature attacks a creature who is affected by the spell and is within the area of effect. The spell lasts as long as the casting wizard remains at the centre of effect and meditates, during which time that wizard gains +x1 Meditation Rate, e.g. if he had standard meditation gains double meditation rate, if he had double it becomes triple meditation rate, et cetera.

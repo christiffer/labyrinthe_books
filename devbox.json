@@ -31,7 +31,10 @@
       "compare": "scripts/compare.sh $@",
       "generate": "scripts/generate.sh $@",
       "site": "scripts/site.sh $@",
-      "changes": "scripts/changes.sh $@"
+      "changes": "scripts/changes.sh $@",
+      "new-book": "scripts/new-book.sh \"$@\"",
+      "source": "scripts/source.sh $@",
+      "proof": "scripts/proof.sh $@"
     }
   }
 }

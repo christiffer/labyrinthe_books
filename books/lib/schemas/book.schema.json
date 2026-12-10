@@ -27,6 +27,11 @@
         "type": "string",
         "pattern": "^[a-z0-9_]+$"
       }
+    },
+    "source": {
+      "description": "The rulebook PDF this book is transcribed from, relative to $LABY_SOURCES (default ~/Nextcloud/Rulebooks/Labyrinthe). Read by scripts/source.sh and scripts/proof.sh; the PDF itself isn't in the repository.",
+      "type": "string",
+      "pattern": "\\.pdf$"
     }
   }
 }

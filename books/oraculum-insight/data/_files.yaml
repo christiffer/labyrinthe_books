@@ -111,6 +111,9 @@
   - "/books/oraculum-insight/data/classes/awakener.yaml"
   - "/books/oraculum-insight/data/classes/psycher.yaml"
   - "/books/oraculum-insight/data/classes/slayer.yaml"
+"life_scales":
+  - "/books/oraculum-insight/data/life_scales/human.yaml"
+  - "/books/oraculum-insight/data/life_scales/non_human.yaml"
 "post_8th/table_1":
   - "/books/oraculum-insight/data/post_8th/table_1/potion_allowance.yaml"
   - "/books/oraculum-insight/data/post_8th/table_1/neural_foci.yaml"

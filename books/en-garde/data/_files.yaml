@@ -4,3 +4,12 @@
   - "/books/en-garde/data/classes/warrior.yaml"
 "post_8th/table_1":
   - "/books/en-garde/data/post_8th/table_1/trained_warrior.yaml"
+"status":
+  - "/books/en-garde/data/status/bildteve_pit_fighter.yaml"
+  - "/books/en-garde/data/status/caravan_guard.yaml"
+  - "/books/en-garde/data/status/sailor.yaml"
+  - "/books/en-garde/data/status/city_militia.yaml"
+  - "/books/en-garde/data/status/noble_guard.yaml"
+  - "/books/en-garde/data/status/mercenary.yaml"
+  - "/books/en-garde/data/status/pledged_to_the_angels.yaml"
+  - "/books/en-garde/data/status/the_demons_called.yaml"

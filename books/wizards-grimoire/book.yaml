@@ -4,4 +4,14 @@ cover: assets/cover.jpeg
 source: Wizard Grimoire/Wizard Grimoire 16.3.pdf
 chapters:
   - intro
+  - elemental_spells
+  - advanced_wizardry
+  - new_colours
+  - post_8th
+  - advanced_grimoire
+  - wizardly_status
+  - manufacturing
+  - appendices
   - index
+  - acknowledgement
+  - mana_glyphs

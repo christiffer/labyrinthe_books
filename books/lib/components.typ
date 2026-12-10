@@ -1,8 +1,56 @@
 #import "index.typ": index
 #import "markdown.typ": prose
 
+// The cells of one power (`{title, stats, description}`, as power-entry()
+// takes) as an ability-table row: its Available To and Cost stats in their
+// columns, and its title in bold above the description, with any other stat
+// after it (e.g. Max), except T: the table number, which the heading gives.
+// A stat printed on several rows (a list, e.g. one Available To and Cost per
+// class) gives a row per item beside the one description.
+#let power-row(data) = {
+  let as-list(v) = if type(v) == array { v } else { (v,) }
+  let available = as-list(data.stats.at("Available To"))
+  let cost = as-list(data.stats.at("Cost"))
+  let n = calc.max(available.len(), cost.len())
+  let others = data
+    .stats
+    .pairs()
+    .filter(((label, _)) => label not in ("Available To", "Cost", "T"))
+  // A description longer than about half a page may break across pages.
+  let description = block(breakable: data.description.len() > 1500, {
+    index(data.title)
+    strong(data.title)
+    linebreak()
+    prose(data.description)
+    for (label, value) in others {
+      parbreak()
+      [*#label:* #as-list(value).map(v => [#v]).join([, ])]
+    }
+  })
+  // A single value beside several rows spans them all.
+  let cell(values, i) = if values.len() == n {
+    (align(center, [#values.at(i)]),)
+  } else if values.len() == 1 and i == 0 {
+    (table.cell(rowspan: n, align(center, [#values.first()])),)
+  } else if values.len() != 1 {
+    panic(data.title + ": its Available To and Cost lists differ in length")
+  } else { () }
+  range(n)
+    .map(i => (
+      ..cell(available, i),
+      ..if i == 0 { (table.cell(rowspan: n, description),) },
+      ..cell(cost, i),
+    ))
+    .flatten()
+}
+
+// A table of abilities to buy (a post-8th table): who may buy each, its
+// description and its cost. A row is either `{index?, available, cost,
+// description}` (ability-table.schema.json), its name at the start of the
+// description, or a power (`{title, stats, description}`, see power-row). `t`
+// is the table's name or number, for the index.
 #let ability-table(data, t) = {
-  let col_widths = (15%, 75%, 10%)
+  let col_widths = (17%, 70%, 13%)
   table(
     columns: col_widths,
     table.header(
@@ -12,15 +60,17 @@
       align(center + horizon)[*Cost*],
     ),
     ..data
-      .map(row => (
-        align(center)[#block(breakable: false, [
-          #if "index" in row [
-            #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
-          ]
-          #row.available])],
-        block(breakable: false, prose(row.description)),
-        align(center)[#block(breakable: false)[#row.cost]],
-      ))
+      .map(row => if "title" in row { power-row(row) } else {
+        (
+          align(center)[#block(breakable: false, [
+            #if "index" in row [
+              #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
+            ]
+            #row.available])],
+          block(breakable: false, prose(row.description)),
+          align(center)[#block(breakable: false)[#row.cost]],
+        )
+      })
       .flatten()
   )
 }
@@ -309,10 +359,11 @@
   }
 }
 
-// A race's post-8th ability table (`{title, prerequisite?, entries}`).
+// A race's post-8th ability table (`{title, prerequisite?, entries}`), headed
+// like every post-8th table: "Tribal Table 1 (0pts)".
 #let race-table(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title]
-  if "prerequisite" in data [*Prerequisite:* #data.prerequisite]
+  heading(level: heading-level)[#data.title#if "prerequisite" in data [
+      (#data.prerequisite)]]
   ability-table(data.entries, data.title)
 }
 

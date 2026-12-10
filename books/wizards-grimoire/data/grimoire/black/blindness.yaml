@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blindness"
+stats:
+  Level: "4s"
+  Colour: "Black"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the shades of the dark, I strike thee blind ... Blindness X levels\""
+description: |-
+  **Description:** As per the Drowe innate ability. This is a stackable glyph. If this spell is bought post 8th with points it is assumed to come in a set of 5 runes for the one rune cost and may be bought multiple times.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs above)

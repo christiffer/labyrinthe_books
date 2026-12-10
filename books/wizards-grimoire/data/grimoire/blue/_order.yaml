@@ -1,0 +1,29 @@
+# Order of the Blue Magic spells in the Advanced Grimoire, as printed.
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- air_dart
+- summons
+- lightning_shock
+- thunderous_decree
+- breeze
+- skin_of_air
+- thunder_clap
+- greater_telekinesis
+- cushion_of_air
+- gust_of_wind
+- forked_lightning
+- thunderbolt
+- shatter_magic
+- mustrums_instantaneous_blink
+- sus_mass_blink
+- plane_shift
+- hurricane
+- teleport
+- the_shattering
+- storm_caller
+- displacement
+- intelligent_dancing_sword
+- mass_plane_shift
+- mass_teleport
+- georges_grand_banishment
+- georges_vacuum
+- the_malevolent_dynamo

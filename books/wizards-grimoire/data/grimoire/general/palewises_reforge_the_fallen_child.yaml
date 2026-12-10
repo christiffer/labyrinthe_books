@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Palewise’s Reforge The Fallen Child"
+stats:
+  Level: 12
+  Colour: "Any"
+  Range: "3ft"
+  Duration: "Permanent"
+  Verbal: "A 5 minute ritual that ends with “I call now to my Dragon and ask him/her to breathe life once more into his fallen child. Let them rise again to serve the will of their creator!”"
+description: |-
+  **Description:** This acts as per a Restore Life miracle except:
+
+  1\) It does not require a protection from spirits.\
+  2\) It functions regardless of alignment.\
+  3\) It will only function vs an elf, drave, faerie, or similar being that is harmed by Dispels, that is the same racial colour as the spell (e.g. a Red wizard can restore a fire elf, or a red/white faerie).\
+  4\) It must be cast within 20ft of their death, or over their body if they have one.
+
+  Grey wizards may choose to learn this as a 14 mana spell, in which case it will function on any elf/similar regardless of their colours.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Sight"
+stats:
+  Level: 5
+  Colour: "Ele"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“ (B)s of (A) let my eyes see your world!\""
+description: |-
+  **Description:** Grants the caster elemental sight of the appropriate type, as detailed below under Embody Elemental. It should be noted that while this allows the caster to distinguish between three categories: ‘own element’, ‘opposite element’, and ‘other elements’, these elements remain pervious to vision (or not) as they would normally be, so a Blue wizard using Sylph Sight, for example, would not be immediately blinded by the air all around him!
+
+  **Special:** A Grey wizard may choose the elemental type on casting. However, it counts as an 8 mana spell to learn/cast.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

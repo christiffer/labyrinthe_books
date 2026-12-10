@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dark Bolt"
+stats:
+  Level: 6
+  Colour: "Black"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the power of the shades of the darkest depths I smite thee... Dark bolt!\""
+description: |-
+  **Description:** As the Standard 6mp Blue Glyph Lightning Bolt except as detailed above.

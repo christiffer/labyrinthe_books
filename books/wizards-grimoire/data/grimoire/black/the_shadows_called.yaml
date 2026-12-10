@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Shadows Called"
+stats:
+  Level: 7
+  Colour: "Black"
+  Range: "20ft"
+  Duration: "5 Minutes"
+  Verbal: "“By all the greatest powers of darkness I bid the shadows linger around thee!”"
+description: |-
+  **Description:** Causes the target to be covered in shadows. No matter where they travel they are within a Darkness spell, including the obscuring of vision. This only affects the target and not others around them.

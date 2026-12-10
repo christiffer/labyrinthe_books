@@ -14,7 +14,7 @@
 #let book(
   title: none,
   // Cover art, as content (e.g. `image("assets/cover.jpeg")`), so its path
-  // resolves relative to the book rather than this file. Shown at 90% width.
+  // resolves relative to the book rather than this file.
   cover: none,
   version: sys.inputs.at("version", default: "0.0.1"),
   date: sys.inputs.at("date", default: "Jan 0000"),
@@ -54,10 +54,11 @@
     size: 12pt,
   )
 
-  // Cover page.
+  // Cover page: the art fills the page above the logo and title, at most 90%
+  // of its width, in its own proportions.
   if cover != none {
-    set image(width: 90%)
-    align(center, cover)
+    set image(width: 100%, height: 100%, fit: "contain")
+    align(center, block(width: 90%, height: 1fr, cover))
   }
   align(center, image("assets/labyrinthe.jpeg", width: 15%))
   text(17pt, weight: "bold", align(center, smallcaps([Labyrinthe])))

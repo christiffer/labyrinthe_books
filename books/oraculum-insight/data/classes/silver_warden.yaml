@@ -18,7 +18,7 @@ tables:
     rows:
       - [1, O & U skill, Detect Possible Neuronic Activity]
       - [2, H skill, Locational DPNA x1/2 levels]
-      - [3, E skill, "Auric Colour at will.\\\nNeuronic Penetration x1/2 levels\\\nImmunity to Bless/Curse (All forms)"]
+      - [3, E skill, "Auric Colour at will\\\nNeuronic Penetration x1/2 levels\\\nImmunity to Bless/Curse (All forms)"]
       - [4, B skill, Psi-Scan x1/2 levels]
       - [5, \-, Mind Bar at will]
       - [6, MP skill, Detect Lie x1/2 levels]

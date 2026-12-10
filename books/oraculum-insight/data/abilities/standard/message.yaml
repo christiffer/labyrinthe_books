@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Message
+stats:
+  Range: "60’ or line-of-sight"
+  TBLP: 6
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  One target within line-of-sight, or within 60’ and known to the user, receives a telepathic message of up to one reasonable sentence in length (at most 20 words, all one sentence only).

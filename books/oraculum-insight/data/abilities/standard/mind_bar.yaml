@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Mind Bar
+stats:
+  Range: "Self"
+  TBLP: 6
+  Duration: "5 Minutes Maximum"
+  Immunities: ""
+description: |-
+  Renders the user actively immune to all neuronic effects and attacks. During this time the caster cannot use any neuronic ability, although they may choose to release the Mind Bar.

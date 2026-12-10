@@ -23,12 +23,12 @@ tables:
   - columns: [Level, Weapon Skill, Ability, Mana]
     rows:
       - [1, O skill, Recognise Mana, 1]
-      - [2, "-", Read Glyphs and Languages, 3]
+      - [2, '\-', Read Glyphs and Languages, 3]
       - [3, H skill, One standard skill, 6]
-      - [4, "-", "", 10]
+      - [4, '\-', "", 10]
       - [5, E skill, One standard skill, 15]
-      - [6, "-", "", 21]
-      - [7, "-", One standard skill, 28]
+      - [6, '\-', "", 21]
+      - [7, '\-', One standard skill, 28]
       - [8, 1st mastery in an O class weapon, One specialist skill, 36]
 levels_note: |-
   A Rogue’s maximum AC is 7.

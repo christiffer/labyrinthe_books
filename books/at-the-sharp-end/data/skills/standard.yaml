@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+rotate_headers: true
 columns: ["Standard Skills", "Pathfinder", "Thug", "Assassin", "Rogue", "Wayfinder", "Leywalker", "Spy", "Artificer", "Hanot beggar", "Kallah beggar", "Awakener"]
 rows:
   - ["Discern Healing Potion", "", "", "", "", "", "", "", "", "", "", ""]

@@ -19,12 +19,12 @@ tables:
   - title: Skills and Abilities
     columns: [Level, Weapon Skill, Ability]
     rows:
-      - [1, O + U skill, "-"]
-      - [2, "-", One standard skill]
+      - [1, O + U skill, '\-']
+      - [2, '\-', One standard skill]
       - [3, H skill, One standard skill]
-      - [4, "-", One standard skill]
+      - [4, '\-', One standard skill]
       - [5, E skill, One standard skill]
-      - [6, "-", 1st Backstab]
+      - [6, '\-', 1st Backstab]
       - [7, "", One specialist skill]
       - [8, 1st mastery dagger, One specialist skill]
 levels_note: |-

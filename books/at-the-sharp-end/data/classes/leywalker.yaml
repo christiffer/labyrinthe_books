@@ -19,7 +19,7 @@ tables:
   - columns: [Level, Weapon Skill, Ability, Earthpower]
     rows:
       - [1, O + U skill, "Recognise Earthpower\\\nTell Animal type", 2]
-      - [2, "-", Tell Wounds, 4]
+      - [2, '\-', Tell Wounds, 4]
       - [3, H skill, One Standard Skill, 6]
       - [4, "", "", 8]
       - [5, E skill, "One Standard Skill\\\nTell Disease", 10]

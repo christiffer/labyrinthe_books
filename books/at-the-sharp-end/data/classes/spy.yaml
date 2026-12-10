@@ -22,13 +22,13 @@ tables:
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O + U skill, Disguise]
-      - [2, "-", One standard skill]
+      - [2, '\-', One standard skill]
       - [3, E skill, "Psi-Scan x1/level, one standard skill"]
-      - [4, "-", One standard skill]
+      - [4, '\-', One standard skill]
       - [5, H skill, Clairvoyance x1/2 levels]
       - [6, MP skill, One standard skill]
       - [7, B skill, "Forget x1/4 levels, one specialist skill"]
-      - [8, "-", One specialist skill]
+      - [8, '\-', One specialist skill]
 levels_note: |-
   A Spy’s maximum armour class is 7. They may wear any sort of armour, to further their skill at disguise. They may also use shields as desired.
 

@@ -28,7 +28,7 @@ tables:
       - [5, B Skill (Not Dwarves), One standard skill]
       - [6, "", One standard skill]
       - [7, "", One specialist skill]
-      - [8, "-", One specialist skill]
+      - [8, '\-', One specialist skill]
 levels_note: |-
   An Artificers maximum armour class is 7.
 

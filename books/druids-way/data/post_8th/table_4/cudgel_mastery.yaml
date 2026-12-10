@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cudgel Mastery"
+stats:
+  Cost: "35pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  Gains the 1st weapon mastery when wielding any weapon that has the Cudgel Evocation cast upon it, even if this is a permanent effect.

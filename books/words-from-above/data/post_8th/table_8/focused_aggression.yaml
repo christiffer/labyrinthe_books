@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Focused Aggression"
+stats:
+  Available To: "Major Sphere Force (May not acquire Stunning Power)"
+  Cost: "80pts"
+description: |-
+  Damaging Force Sphere miracles may be shouted at top of voice, in which case they additionally cause a Repel to any affect target, throwing them back 10’.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Watched Over"
+stats:
+  Available To: "Major Sphere Benediction (May not acquire Blessed Being)"
+  Cost: "175pts"
+description: |-
+  Whenever the priest suffers any non-damaging effect to which he possesses a miracle which removes it, he may choose to instantly ‘have cast’ the miracle on himself, losing life and spirits as normal but requiring no verbal. This applies to Insanity, Fear, Paralysis, Level Drain, Disease, Spiritual Mastery, Beguile, Freeze, and similar effects if and only if the priest is capable of casting a suitable miracle to remove it. This would not include Spiritual Invisibility, or other miracles that might indirectly remove the effect – only direct ‘counters’ are covered. If there is any doubt as to whether this ability can be used against a particular effect, assume that it cannot be.

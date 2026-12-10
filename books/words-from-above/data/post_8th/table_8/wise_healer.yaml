@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wise Healer"
+stats:
+  Available To: "Major Sphere Healing (May not acquire Prayer to Aid)"
+  Cost: "60pts"
+description: |-
+  At will may discern what effect any Healing tree or Sphere miracle will have on the target’s wounds, if any. For example, half-elves receive half-effect, permanent damage cannot be cured, spirits of causing are slain by a Total Heal, and so on. Additionally, should any healing miracle cast be discharged on a target and have no effect the priest loses no spirits. This includes Restore Life. The discern is a spiritual informational effect, and can be used in the spirit above a body.

@@ -13,7 +13,7 @@ stages:
     table: 5
     effects: |-
       All of Primus counts as “Natural Environments” including cities and the like. However nowhere counts as a Natural Environment while off Primus.\
-      Gains +1 level of casting for Earth power while on Primus, however casts as if one level lower while off Primus (this does effect which evocations can be cast).
+      Gains +1 level of casting for Earth power while on Primus, however casts as if one level lower while off Primus (this does affect which evocations can be cast).
   - stage: Three
     cost: "+100"
     table: 7

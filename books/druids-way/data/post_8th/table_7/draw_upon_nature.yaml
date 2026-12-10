@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Draw Upon Nature"
 stats:
-  Cost: "80*pts"
+  Cost: "80pts*"
   Max: 2
   T: 7
   Available To: "Any First Class"

@@ -4,7 +4,7 @@ description: |-
   Those that serve the Horned Man are the hunters, trackers, and trappers of nature. Some use their powers to hunt the natural world and feed upon its bounties. Others use these gifts to fight on the side of nature keeping those that would bring harm to the forests, rivers, or other places of power, at bay.
 stages:
   - stage: One
-    cost: "+80"
+    cost: 80
     table: 1
     effects: |-
       Huntsman’s Strength – Gains +3/1 life\

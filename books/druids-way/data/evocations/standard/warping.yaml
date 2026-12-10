@@ -6,7 +6,7 @@ stats:
   Gesture: Point
   Duration: Permanent
   Pre Requisites: None
-  Fields: Autumn, Forest, Shadow of the Dawn
+  Fields: Autumn, Forests, Shadow of the Dawn
   Verbal: “I bid that [wooden object] be warped”
 description: |-
   **Notes:** This will warp a wooden object of less than 27 cubic feet in volume. The object becomes useless although it can be restored by a re-shaping effect.

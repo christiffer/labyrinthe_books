@@ -6,7 +6,7 @@ stats:
   Gesture: Point
   Duration: 5 minutes
   Pre Requisites: Animate Large Tree
-  Fields: Winter, Forest, Shadow of the Dawn
+  Fields: Winter, Forests, Shadow of the Dawn
   Verbal: “Winter’s chill touches your roots, it is time to rest now.”
 description: |-
   **Notes:** Target Animate Plant (e.g. an Animated Tree) reverts to an inactive, “slumbering” state immediately. This costs 3 EP, plus 1 for each additional power type present within the plant (magic/spirit/neuronic), if any. Immunity to Sleep applies. Hangs on hand 30 seconds. Bought as a 3 EP evocation.

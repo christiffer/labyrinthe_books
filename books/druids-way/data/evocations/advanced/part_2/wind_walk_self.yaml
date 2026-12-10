@@ -2,7 +2,7 @@
 title: Wind Walk (Self)
 stats:
   Level: 3
-  Range: Caster
+  Range: Self
   Gesture: Arms held outwards
   Duration: 5 minutes
   Pre Requisites: None

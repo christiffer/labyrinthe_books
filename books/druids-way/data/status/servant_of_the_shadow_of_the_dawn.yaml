@@ -19,7 +19,7 @@ stages:
     cost: "+120"
     table: 7
     effects: |-
-      Stay Death’s Hand now grants Live to Minus 18.\
+      Stay Death’s Hand now grants Live to Minus 18 (total).\
       The Dawn’s End - 1/day may end (Dispel) an ongoing durational EP effect, costs 1 tblp per EP in it, or 18 tblp if no level. This does not affect EP creatures.\
-      May now buy innates of advanced Shadow the Dawn Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May now buy innates of advanced Shadow of the Dawn Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
       May buy extra innates of Touch of the Dawn for 40 points each, max: 2, and extra innates of The Dawn’s End for 60 points each, Max: 2

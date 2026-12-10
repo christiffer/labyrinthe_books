@@ -1,0 +1,16 @@
+# Shared library
+
+The template, components and helpers every book uses. Import them with root-relative paths, e.g. `#import "/books/lib/components.typ": class-entry`.
+
+- `book.typ`: the book template (page, cover, headings, table of contents), `book-pdf()` and `load-book()`, which read a book's `book.yaml`, and `book-index()`.
+- `components.typ`: renders data files: classes, races, statuses and the ability, level, cost and race tables.
+- `data.typ`: `each-file()` and friends, for including every file in a data folder (via the book's generated `data/_files.yaml`).
+- `markdown.typ`: `prose()`, which renders the Markdown in `text/*.md` and in data files' prose fields. Pins the cmarker version.
+- `index.typ`: pins the in-dexter version. Import `index` and `make-index` from here.
+- `changes.typ`: renders the change marks in a "changes" PDF (`devbox run changes`). It does nothing in an ordinary build.
+- `site.css`: the web site's stylesheet.
+- `schemas/`: a JSON Schema for each kind of data file.
+- `fonts/`: fonts the books ship themselves.
+- `assets/`: shared images (the default cover).
+
+Styling belongs here, not in the books' chapters.

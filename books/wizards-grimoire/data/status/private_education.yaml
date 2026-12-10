@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Private Education
+description: |-
+  Whether a rich Merchant’s child, a Noble, or just someone that got lucky and knew an old mage, a privately educated mage learnt from a single master.
+stages:
+  - stage: "One: Apprentice"
+    cost: 55
+    table: 1
+    effects: |-
+      Gains an additional Teaching Scroll slot.\
+      May choose to fill 2 specialist slots (if available) without the need for teaching scrolls. Once selected, these cannot be changed.\
+      Understanding of Magic 1/day – Acts in a similar manner to a minor prayer, providing a one word answer about magical matters.
+  - stage: "Two: Student"
+    cost: "+70"
+    table: 5
+    effects: |-
+      Gains a second additional teaching scroll slot.\
+      1/week the wizard may use their “make slot” to instead return home for tuition in a spell. This allows them to buy a spell at a reduced cost of 5 points per mana point for spells up to 10 mana. For spells above 10 mana they cost 50 points plus 3 per mana above 10 (e.g. a 12 mana spell is 56 points). This, however, costs them 250 grulls per mana point of the spell being learnt and must be signed on at the desk.
+  - stage: "Three: Scholar"
+    cost: "+50"
+    table: 7
+    effects: |-
+      Gains a third extra teaching scroll slot.\
+      Gains a second use of Understanding of Magic, and they now provide 7 word answers as per a major prayer. May buy extra Understanding of Magic’s at 30 points each, max: 3

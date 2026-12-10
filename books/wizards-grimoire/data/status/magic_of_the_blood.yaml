@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Magic of the Blood
+description: |-
+  Only available to Nobles of the Blood, Ancient Folk, Elves, Draves, and Fairies.
+
+  The mages blood resonates with power. Be it the Sallow Blood of Nobles, the raw blood of the Ancient Folk touched by years of pacts, or the magic of the Elven Races that are made from magic. While learning magic was no easier for them, manipulating it was.
+stages:
+  - stage: "One: Empowered Blood"
+    cost: 60
+    table: 1
+    effects: |-
+      Gains + 1 Level of Casting.\
+      Blood Sacrifice 1/day – Takes a 2 minute ritual. Allows the Mage to use their Blood to regain power. Up to 4 mana may be regained in this way, but costs 3 TBLP (casting stamina may be applied) per mana point regained.
+  - stage: "Two: Infused Blood"
+    cost: "+50"
+    table: 5
+    effects: |-
+      The Magic of the Blood 1/day – May cast a single spell without using mana. Instead, it reduces the mage’s maximum life by 3 per mana point of the spell. This life cannot be healed by any means except via a good night’s sleep or Supreme Sacrifice. Additionally, temporary life cannot be used to absorb it, but casting stamina (and even live to minus) can. If this kills the mage, then a restore life will return them on 7/1, but they will be unable to cast spells for the remainder of the day (and cannot be healed above 7 life).\
+      Blood Sacrifice may now be used to regain up to 8 mana.
+  - stage: "Three: Ritual Blood"
+    cost: "+70"
+    table: 7
+    effects: |-
+      Blood’s Gift 1/day – With 30 seconds prep may cast a single published ‘self’ spell on another willing individual. Other requirements for the spell must be met (e.g. for Embody Elemental the individual must have an elemental under their control). This costs the Magus 3 TBLP per mana of the spell being cast.\
+      Blood Sacrifice may now be used to regain up to 12 mana\
+      May purchase extra Blood Sacrifices at 40 points, max: 2 and extra Blood Gifts at 50 each, max 2.

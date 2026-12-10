@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Slow Poison
+stats:
+  Level: 2
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Rivers, Mother Nature
+  Verbal: “May the power of water slow this poison”
+description: |-
+  **Notes:** Delays the effects of all poisons in a flesh and blood (non-elvenkind) target’s system until this evocation expires. During this time healing in excess of the affected target’s tblp will count against the poison damage- e.g. a character down 10 tblp who receives 18 points of curing, can reduce the poison damage they will take by 8 points when the evocation expires.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Gust of Wind
+stats:
+  Level: 6
+  Range: 20’
+  Gesture: Throw hands out
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Autumn, Skies, Keeper of the Winds
+  Verbal: “By the greater powers of air and sky- gust of wind”
+description: |-
+  **Notes:** All people in a 60 degree cone 20’ long emanating from the caster will be blown 10 paces (30ft) back, unless they have +1 or greater strength in which case they are only blown 5 paces (15ft) back

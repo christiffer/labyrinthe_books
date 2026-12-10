@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ivory Strength
+stats:
+  Level: 9
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“May the Ivory drake grant me stamina in the face of adversity!”"
+description: |-
+  **Description:** The caster gains +24/8 temporary life (in the manner of Ivory Warrior) and +6 PAC. The life gained does not stack with any other temporary life-increases, except those granted by other Ivory spells (not this one).

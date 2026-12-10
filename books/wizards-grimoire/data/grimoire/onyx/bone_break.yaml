@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Bone Break
+stats:
+  Level: 12
+  Colour: Onyx
+  Range: Touch
+  Duration: Hangs for 10 seconds
+  Verbal: "“With the power of the Onyx dragon I bid thy bones weaken and snap under my touch!”"
+description: |-
+  **Description:** Causes the bones in next limb (arm or leg, normally) touched to snap and break. This causes it to become unusable until it has a regeneration miracle (or similar effect) cast upon it. The spell also causes 24/24 damage to the limb. Immunity to Involuntary Shape Shifting applies, and a Resistance to Sever/Loc to Zero grants immunity to the bone break effect, although the damage is still suffered.

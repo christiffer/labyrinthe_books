@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Rapid Degeneration
+stats:
+  Level: 2
+  Colour: Onyx
+  Range: 20'
+  Duration: 1 Minute
+  Verbal: "“Let your body weaken and fade. Let wounds fester and bones become frail”"
+description: |-
+  **Description:** Causes the target to begin to rapidly degenerate. This causes them to suffer 3/1 per location per 15 seconds for the duration.
+
+  A target can only be suffering from one casting of this spell at a time. Resistance to Degeneration apply.

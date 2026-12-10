@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Shattered Form
+stats:
+  Level: 20
+  Colour: Onyx
+  Range: Touch
+  Duration: N/A
+  Verbal: "“With the power of the Onyx Dragon I bid thy body snap and break. Let thy form suffer at my touch as I break bone, sunder flesh, and destroy the essence that binds you to life!”"
+description: |-
+  **Description:** Once cast the spell hangs for 10 seconds. The target touched suddenly finds their chest begins to crumple and break. This acts as per a sever to the chest, which obviously kills the target if they do not have any resistances. If resistances to sever are owned then damage is suffered based on the target’s current life, not their maximum (EG if they had 30 life to the chest, were down 15, and had one resistance to sever then they would suffer 15 points of damage as their chest is reduced to zero).

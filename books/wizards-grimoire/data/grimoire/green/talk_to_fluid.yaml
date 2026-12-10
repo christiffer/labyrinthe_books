@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Talk to Fluid
+stats:
+  Level: 2
+  Colour: Green
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“Undines of water converse with me and tell me of your purpose!”"
+description: |-
+  **Description:** As Talk To Inanimate but only works on fluids. Fluids have absolutely no perception beyond themselves and will generally be hedgy about what they are, requiring intensive discussion and persuasion. Fluids have excellent memories. A wizard may not speak to the fluid contained within an animate object by use of this spell.

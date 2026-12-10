@@ -13,3 +13,11 @@
 === Healing
 
 #each-file(files, "recipes/simple/healing", power-entry.with(heading-level: 4))
+
+=== General
+
+#each-file(files, "recipes/simple/general", power-entry.with(heading-level: 4))
+
+=== Poison
+
+#each-file(files, "recipes/simple/poison", power-entry.with(heading-level: 4))

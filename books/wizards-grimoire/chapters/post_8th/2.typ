@@ -1,29 +1,25 @@
-#import "/books/lib/components.typ": power-entry
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": ability-table
+#import "/books/lib/data.typ": data-files, load-data
 #let files = yaml("../../data/_files.yaml")
+#let abilities(n) = ability-table(
+  data-files(files, "post_8th/table_" + str(n)).map(load-data),
+  n,
+)
 
-== Table 5
+== Table 5 (450pts)
 
-[450pts Post 8th Level]
+#abilities(5)
 
-#each-file(files, "post_8th/table_5", power-entry.with(heading-level: 3))
-
-== Table 6
-
-[600pts Post 8th Level]
+== Table 6 (600pts)
 
 All abilities on this table are 1/day innates. A second innate may be purchased on table 10 for 40pts but only by 1st Class 1st Colour Wizards and Warlocks.
 
-#each-file(files, "post_8th/table_6", power-entry.with(heading-level: 3))
+#abilities(6)
 
-== Table 7
+== Table 7 (650pts)
 
-[650pts Post 8th Level]
+#abilities(7)
 
-#each-file(files, "post_8th/table_7", power-entry.with(heading-level: 3))
+== Table 8 (1,000pts)
 
-== Table 8
-
-[1,000pts Post 8th Level]
-
-#each-file(files, "post_8th/table_8", power-entry.with(heading-level: 3))
+#abilities(8)

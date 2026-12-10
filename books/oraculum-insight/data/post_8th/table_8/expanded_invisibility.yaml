@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Expanded Invisibility
+stats:
+  Cost: "15pts*/Target (Max +5 Targets)"
+  T: 8
+  Available To: "Awakener"
+description: |-
+  Each purchase allows the neuronicist to use Neuronic Invisibility on one additional target when it is activated. However each additional target requires the same life cost to be applied – thus with 4 targets to be affected = 15 tblp [less foci] x 4.

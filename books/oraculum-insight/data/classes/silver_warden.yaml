@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Silver Warden
+description: 'Silver Wardens are Human followers of the warrior Kaleth. Though Kaleth herself reputedly died in her final act of destruction against the Silver Folk Queen, her followers united to continue to fight what traces of the Silver Folk remain. Silver Wardens hunt the Silver Folk without mercy. At this time the Sterility Toxin released during the war between their Mistress and the Silver Folk remains here on Primus. Any Silver Folk who come here are infected and, as such, will not be allowed to return to their families. This makes them dangerous. See Silver Folk race in Evolution: Races for further details. Silver Wardens try to maintain a calm outlook, staying observant, always hunting for traces of the foe, always seeking a chance to strike a blow against those who would steal this land. Silver Wardens must be Human and lawful. In fact, they follow all the neuronic class restrictions listed above. However they suffer no penalties for attacking Silver Folk, even when not in self-defence. Their neuronic talent has been directed towards techniques to better allow them to hunt the Silver Folk.'
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 27, 9]
+      - [2, 31, 11]
+      - [3, 35, 12]
+      - [4, 39, 13]
+      - [5, 43, 15]
+      - [6, 47, 16]
+      - [7, 51, 17]
+      - [8, 55, 18]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O & U skill, Detect Possible Neuronic Activity]
+      - [2, H skill, Locational DPNA x1/2 levels]
+      - [3, E skill, "Auric Colour at will\\\nNeuronic Penetration x1/2 levels\\\nImmunity to Bless/Curse (All forms)"]
+      - [4, B skill, Psi-Scan x1/2 levels]
+      - [5, \-, Mind Bar at will]
+      - [6, MP skill, Detect Lie x1/2 levels]
+      - [7, Warrior Specialist, "6th Sense\\\nHalf Damage Incoming Neuronics"]
+      - [8, Warrior Specialist, Psychic Cage x1/day]
+levels_note: |-
+  The maximum AC of a Silver Warden is 8. They may use any form of armour, and use any shield. Their most common choice of weapon is the sword, in honour of Kaleth, but they are capable of learning a wide range of weapon techniques to better deal with their foes.
+
+  When a Silver Warden uses Detect Possible Neuronic Activity he is additionally aware whether there is any Silver Folk neuronic activity within the area of effect.
+post_8th: Silver Wardens progress as per Warrior Subclass and as a Psi-Master for neuronic abilities. They are considered to be in both the Neuronic and the Warrior bracket.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuro Balance, 80, 1, At will]
+      - [Artefact Study, 100, 1, At will]
+      - [Neuro-Mastery, 150, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 60, 1, At will]
+      - [Detect Lie, 50, 1, At will]
+      - [Detect Inanimate, 100, 1, At will]
+      - [Detect Mind, 60, 1, At will]
+  - title: Silver Warden Advanced Neuronics
+    note: These need not be bought in order, but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Locational DPNA, 15, 1, ∞]
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Psi-Scan, 60, 1, ∞]
+      - [Mastery, 25, 1, ∞]
+      - [Adrenaline Rush, 30, 1, ∞]
+      - [Inertia Shield, 30, 1, ∞]
+      - [Reactions, 35, 1, ∞]
+      - [Psychic Cage, 50, 1, ∞]
+      - [Chameleon, 30, 1, 4]
+      - [Neuronic Leap, 20, 2, 4]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Speed of Thought, 40, 3, At will]
+      - [Neuronic Flash, 40, 7, 4]
+      - [Precognition, 40, 7, 4]
+      - [Psychic Spy, 40, 7, 2]
+      - [Intellect Fortress, 40, 7, 4]
+      - [Reflective Thought, 40, 7, 3]
+      - [Neuro-Synaptic Jump, 60, 8, ∞]
+      - [Clairvoyance, 25, 8, 6]
+      - [Forget, 40, 8, 4]
+      - [Neuronic Stun, 30, 8, 4]
+      - [Fumble, 40, 8, 2]
+      - [Telekinesis, 100, 8, At will]
+      - [Improved Message, 100, 8, At will]
+      - [Invisibility, 200, 8, At will]
+      - [Probe, 120, 8, At will]
+      - [Neuronic Wall, 150, 8, At will]
+      - [Shadowed Mind, 40, 8, 3]
+      - [Neural Purge, 60, 8, 2]
+      - [Precognitive Flash, 50, 9, 1]
+      - [Psychic Link, 55, 9, 2]
+      - [Displacement, 75, 9, 2]
+      - [Mind Over Body, 65, 9, 2]
+      - [Translocation, 90, 9, 3]
+      - [Mental Expansion, 90, 9, 2]
+      - [Seventh Sense, 100, 10, At will]
+      - [Neuro-Planar Jump, 110, 10, 3]
+      - [Neuro-Planar Vortex, 160, 10, 3]
+      - [Neuronic Cluster, 50, 10, 1]

@@ -1,0 +1,12 @@
+# Order of the classes in the book, as printed. Every file in this folder must
+# be listed here (scripts/generate.sh checks it). Names are file names without
+# the extension.
+- psi_master
+- seer
+- mystic
+- silver_warden
+- psionic_drowe
+- mind_weaver
+- awakener
+- psycher
+- slayer

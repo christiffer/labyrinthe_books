@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Rushed Thoughts
+stats:
+  Cost: "40pts"
+  T: 9
+  Available To: "Mind Weaver"
+description: |-
+  This ability allows the user of a Precognition or Major Precognition to ignore the preparation time and actions, sitting quietly etc, for the ability in order to receive the answers almost instantly. Using this causes the life cost to be increased by 6 tblp before foci and no other enhancements maybe used.

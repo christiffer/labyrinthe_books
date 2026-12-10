@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Awaken
+stats:
+  Cost: "80pts"
+  T: 7
+  Available To: "Mind Weaver"
+description: |-
+  Allows the Mind Weaver to use Artefact Study in the same manner as an Awakener (including increased life cost).

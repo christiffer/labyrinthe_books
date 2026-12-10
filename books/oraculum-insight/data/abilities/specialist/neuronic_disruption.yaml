@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Disruption"
+stats:
+  Range: "10’"
+  TBLP: "24"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  One target within range suffers a violent mental assault, inflicting 36 tblp damage and 36 loc damage to the head (12 Hits to monsters). This innate cannot be used more than once per minute, or it backfires.

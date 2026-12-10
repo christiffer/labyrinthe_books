@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Psychic Revenge
+stats:
+  Cost: "80pts"
+  T: 10
+  Available To: "All"
+description: |-
+  On the death of the neuronicist, his anguish and pain are released as a mental assault at his slayer; the slayer suffers the effects of all remaining offensive neuronics possessed by the neuronicist, simultaneously. If the neuronicist had any at-will offensive neuronics, only one use of these is suffered by the slayer. This is a dying effect. Should the neuronicist be restored to life during the course of the adventure, they do still have all their remaining innates to use.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuro-Planar Jump"
+stats:
+  Range: "See below"
+  TBLP: "18"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  The user is transported to any other point which they have previously visited on the same plane. This is accomplished by brief passage through the astral plane. The user may only travel to places they have visited that adventure, or places they have chosen to memorise by spending 5 points on their character card to do so. They may also choose to return ‘home’. To buy this ability the neuronicist must have at least two Neuro-Synaptic Jumps for each Neuro-Planar Jump bought. Other people cannot be taken by use of this ability.

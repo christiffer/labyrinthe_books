@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Glimpse of Danger"
+stats:
+  Range: "Self"
+  TBLP: 12
+  Duration: "3 hours"
+  Immunities: ""
+description: |-
+  Grants the user 12 points of combat wary against the next weapon blow to strike during the duration.

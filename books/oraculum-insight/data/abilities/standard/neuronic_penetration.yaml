@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neuronic Penetration
+stats:
+  Range: "20’"
+  TBLP: 3
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  The target of this mental attack suffers a sudden sharp pain to the head, causing 6 tblp of damage and 6 points to the head location (2 Hits to monsters). Resistances to neuronics reduce this damage, and Neuronic Armour Class may be applied, but no other form of AC.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Telekinetic Crush"
+stats:
+  Range: "20’"
+  TBLP: "18"
+  Duration: "Variable"
+  Immunities: "Stopping FX"
+description: |-
+  Holds one target motionless as per Psychic Crush. However the target need not have a mind to be affected, as long as they exist in the physical world. The target is prevented from being physically moved in any way while the ability is active. The user must remain entirely motionless to maintain it, and damage to either the user or the target will break it. May also be used on inanimate objects, which are man-sized or smaller, to prevent them from being moved.

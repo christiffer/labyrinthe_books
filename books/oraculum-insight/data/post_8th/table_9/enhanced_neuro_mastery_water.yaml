@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Neuro-Mastery Water
+stats:
+  Cost: "60pts"
+  T: 9
+  Available To: "All"
+description: |-
+  May now use Neuro-Mastery: Walk through Water to also grant ½ effect water-based and acid-based attacks, including immunity to poisons unless in solid form.

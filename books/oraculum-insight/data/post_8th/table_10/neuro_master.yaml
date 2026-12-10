@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neuro Master
+stats:
+  Cost: "175pts"
+  T: 10
+  Available To: "All"
+description: |-
+  The neuronicist may now use two Neuro-Masteries simultaneously. These can be of the same or of different elements and will stack. So that it can be used to give ¼ Effect Fire, or ½ effect fire and Walk on Air and so on. Casting damage in this case is taken for the second Neuro-Mastery without Neural Foci being applied i.e. 9 tblp, irreducible.

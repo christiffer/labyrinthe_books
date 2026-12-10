@@ -1,0 +1,18 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- enhanced_neuro_mastery_earth
+- enhanced_neuro_mastery_fire
+- enhanced_neuro_mastery_darkness
+- enhanced_neuro_mastery_air
+- enhanced_neuro_mastery_water
+- enhanced_neuro_mastery_light
+- expanded_invisibility_psi_drowe
+- expanded_invisibility_seer
+- practiced_meditation
+- greater_reactionary_psi_master
+- greater_reactionary_slayer
+- greater_mastery_1
+- greater_forced_offence_mystic
+- greater_forced_offence_psycher
+- rushed_thoughts_seer
+- rushed_thoughts_mind_weaver

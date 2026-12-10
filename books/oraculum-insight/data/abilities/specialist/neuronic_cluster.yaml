@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Cluster"
+stats:
+  Range: "Special"
+  TBLP: "24"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  This powerful neuronic allows the user to release a number of damaging offensive neuronics at once. The released neuronics must be the user’s own innates or powers e.g. not from an item. These may be from an ‘at will’ power, such as the free Neuronic Penetrations granted by Psycher.
+
+  Neural Foci may be applied to the Neuronic Cluster and to any innate released separately. The innates released must all be of the same type and the target may apply his defences against each one separately as normal.
+
+  For Example: “Neuronic Cluster 4 Neuronic Penetrations” to a user with 6 Neural Foci would cause the user [24 - 6] = 18 + [4\*[3-2]=4] = 18+4 = 22 TBLP

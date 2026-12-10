@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Neuro-Mastery Light
+stats:
+  Cost: "50pts"
+  T: 9
+  Available To: "All"
+description: |-
+  May now use Neuro-Mastery: Walk through Light to also grant immunity to visual effects based on bright light, such as Bedazzle.

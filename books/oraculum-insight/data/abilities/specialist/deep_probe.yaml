@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Deep Probe"
+stats:
+  Range: "20’"
+  TBLP: 24
+  Duration: "5 Minutes"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The use of this ability requires 30 seconds uninterrupted concentration while in sight of the target. Once activated, the user is able to predict the actions of the target with ease. They are granted the benefits of a Know Foe spell against the target – effectively they become immune to any attack from the target other than basic melee attacks. They are considered to have dodged with perfect facility any other attack, or otherwise have countered it.

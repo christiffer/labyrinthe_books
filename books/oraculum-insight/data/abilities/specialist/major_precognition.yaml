@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Major Precognition"
+stats:
+  Range: "Self/Unlimited"
+  TBLP: 18
+  Duration: "2 Minutes /3 Questions"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  Allows the caster to seek the answer to three questions. These answers can each be up to 7 words in length, and will generally seek to be helpful as it is the caster’s own mind and intuition that is gaining them. Questions about creatures which are specifically immune to neuronics (as opposed to those that are simply mindless) will not be answered, and things with no physical or neuronic aspect to them (such as purely spiritual creatures) will only have questions answered if a creature with a mind knows the answers. To prepare the user must sit peacefully and undisturbed for 2 minutes, after which time the questions are deemed to be instantly answered.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Reactionary
+stats:
+  Cost: "+80pts"
+  T: 9
+  Available To: "1st Class Slayer"
+description: |-
+  From Reactionary – the numerical damage reduction granted via Reactionary, at the time of use may be declared as Greater Reactions – and converted into an equal amount of MAC and SAC useable against ranged supernatural attacks only.

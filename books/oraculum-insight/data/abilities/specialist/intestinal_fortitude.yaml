@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Intestinal Fortitude"
+stats:
+  Range: "Self"
+  TBLP: "24+6 per 15 seconds"
+  Duration: "Max 1 minute"
+  Immunities: ""
+description: |-
+  The user’s locations will continue to function regardless of the amount of damage they have suffered, unless severed. This cannot be triggered if a person is already unconscious due to damage.

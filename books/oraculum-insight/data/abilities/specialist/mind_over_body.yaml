@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mind Over Body"
+stats:
+  Range: "Self"
+  TBLP: 18
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  By use of this discipline the neuronicist is able to completely halt his bodily processes, temporarily. His breathing is halted, his blood stops flowing and so on. For the duration his body and life are sustained only by the strength of his will. During this time, he becomes completely immune to flesh-and-blood effects except at ref’s discretion (e.g. a Bonebreak would still work as the user still has bones), and also feels no pain at all, becoming completely immune to pain effects. However, the stresses placed on the system by use of this ability are great, and the body must be allowed to restore its natural rhythm in between uses so it cannot be used more than once without at least an hour between uses.

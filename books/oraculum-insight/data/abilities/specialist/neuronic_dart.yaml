@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Dart"
+stats:
+  Range: "20’"
+  TBLP: "1"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  In a similar manner to Neuronic Penetration, this attack inflicts 3 tblp and 3 loc damage to the head to the target.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Forget"
+stats:
+  Range: "Line-of-sight"
+  TBLP: 9
+  Duration: "Instant"
+  Immunities: "Forget"
+description: |-
+  One target forgets everything that has occurred in the last 30 seconds. This memory loss is permanent.

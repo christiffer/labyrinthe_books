@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Absorbed Empathy Alignment
+stats:
+  Cost: "50pts"
+  T: 1
+  Available To: "All"
+description: |-
+  The alignment of the neuronic becomes the average of the party on a Good, Neutral, Evil scale.
+
+  This does not affect the Law-Chaos part of the alignment. If the balance is even then the neuronic remains their original alignment. This alignment alteration is temporary and does not apply after death.

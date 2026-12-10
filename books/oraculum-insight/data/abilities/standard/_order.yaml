@@ -1,0 +1,14 @@
+# Order of the standard neuronic abilities, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it). Names are file
+# names without the extension.
+- detect_possible_neuronic_activity
+- auric_colour
+- neuronic_penetration
+- detect_mind
+- message
+- mind_bar
+- neuro_balance
+- artefact_study
+- detect_inanimate
+- detect_lie
+- neuro_mastery

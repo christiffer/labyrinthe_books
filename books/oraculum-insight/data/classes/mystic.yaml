@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Mystic
+description: This form of neuronicist specialises in destructive and violent neuronic abilities. They use only a dagger in one hand, not thrown, relying on their minds to overcome their foes. Mystics are always Human and lawful.
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 25, 8]
+      - [2, 27, 9]
+      - [3, 29, 10]
+      - [4, 31, 11]
+      - [5, 33, 12]
+      - [6, 35, 13]
+      - [7, 37, 14]
+      - [8, 39, 15]
+  - columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O skill in Dagger only, Neuronic Penetration x2/level]
+      - [2, "", Auric Colour x1/level]
+      - [3, "", "Detect Possible Neuronic Activity\\\nImmunity to Bless/Curse (All forms)"]
+      - [4, "", Neuronic Flash x1/level]
+      - [5, "", Neuronic Whip x1/3 levels]
+      - [6, "", Neuronic Flare x1/2 levels]
+      - [7, "", "Neuronic Blast x1/2 levels\\\nHalf Damage Incoming Neuronics"]
+      - [8, "", Domination x1/4 levels]
+levels_note: A Mystic’s maximum AC is 7. They may only ever wear up to light armour and may not use a shield.
+post_8th: |-
+  Mystics are limited to abilities available to Neuronic Classes. They may not acquire strength, as per Wizard.\
+  \* = Mystics may not have more Neuronic Blasts than Neuronic Penetrations, more Bolts than Blasts, nor more Disruptions than Bolts.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: (Must be bought up in order)
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Colour, 25, 1, At will]
+      - [Neuro Balance, 100, 1, At will]
+      - [Artefact Study, 100, 1, At will]
+      - [Neuro-Mastery, 150, 1, At will]
+  - title: Passive Neuronics Tree
+    note: (Must be bought up in order)
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 60, 1, At will]
+      - [Mind Bar, 100, 1, At will]
+      - [Detect Lie, 60, 1, At will]
+      - [Detect Inanimate, 80, 1, At will]
+      - [Detect Mind, 50, 1, At will]
+  - title: Mystic Advanced Neuronics
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Neuronic Push, 20, 1, 8]
+      - [Neuronic Flash, 35, 1, ∞]
+      - [Neuronic Flare, 45, 1, 4]
+      - [Neuronic Blast, 35, 1, ∞*]
+      - [Neuronic Whip, 45, 1, ∞]
+      - [Domination, 70, 1, ∞]
+      - [Psychic Crush, 30, 1, ∞]
+      - [Neuronic Dart, 10, 1, 6]
+      - [Neuronic Bolt, 75, 1, ∞*]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Speed of Thought, 50, 3, At will]
+      - [Disorientation, 25, 4, 6]
+      - [Neuronic Stun, 20, 4, 6]
+      - [Neuronic Leap, 30, 7, 1]
+      - [Detonate, 25, 7, 3]
+      - [Neuronic Pulse, 60, 7, 3]
+      - [Mind Shield, 80, 8, 2]
+      - [Psi-Scan, 150, 8, At will]
+      - [Forget, 40, 8, ∞]
+      - [Fumble, 35, 8, 2]
+      - [Telekinesis, 100, 8, At will]
+      - [Improved Message, 100, 8, At will]
+      - [Vertigo, 50, 8, 2]
+      - [Intellect Fortress, 40, 8, 4]
+      - [Invisibility, 175, 8, At will]
+      - [Memory Death, 80, 8, 3]
+      - [Probe, 180, 8, At will]
+      - [Psychic Cage, 60, 8, 3]
+      - [Neuronic Wall, 150, 8, At will]
+      - [Shadowed Mind, 40, 8, 3]
+      - [Neural Purge, 50, 8, 3]
+      - [Neuronic Dart, 10, 9, 6]
+      - [Neuronic Blindness, 60, 9, 2]
+      - [Neuronic Deafness, 60, 9, 2]
+      - [Neuronic Dumbness, 60, 9, 2]
+      - [Neuro-Synaptic Jump, 80, 9, ∞]
+      - [Mindspin, 75, 9, 2]
+      - [Neuronic Lance, 50, 9, 4]
+      - [Reap the Psychic Whirlwind, 90, 9, 2]
+      - [Neuronic Disruption, 100, 8+1st-class, ∞*]
+      - [Neuronic Overload, 100, 9, 2]
+      - [Mental Expansion, 100, 9, 2]
+      - [Sensory Deprivation, 75, 10, 1]
+      - [Mind Over Body, 80, 10, 2]
+      - [Neuronic Terror, 80, 10, 2]
+      - [Psychic Assault, 80, 10, 2]
+      - [Neuronic Cluster, 40, 10, 4]
+      - [Neuro-Planar Jump, 125, 10, 3]
+      - [Neuro-Planar Vortex, 180, 10, 2]
+      - [Purity of Mind, 100, 10+1st-class, 2]
+      - [Neurone Death, 110, 10+1st-class, 1]
+      - [Neuronic Strike, 120, 10, 1]
+      - [Mental Destruction, 150, 11, 1]

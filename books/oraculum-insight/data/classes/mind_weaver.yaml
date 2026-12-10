@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Mind Weaver
+description: 'Mind Weavers must be Elysian and lawful in outlook. Elysians’ talent for mental powers has led some to specialise in this area. This class follows all the restrictions and benefits listed elsewhere in this supplement, including potion limitations, alignment, etc. They gain the following abilities by level:'
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 22, 7]
+      - [2, 23, 7]
+      - [3, 24, 7]
+      - [4, 25, 8]
+      - [5, 26, 8]
+      - [6, 27, 8]
+      - [7, 28, 9]
+      - [8, 29, 9]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, '', Psi-Scan at will]
+      - [2, '', Clairvoyance x1/level]
+      - [3, '', Detect Lie at will]
+      - [4, "", "Neuronic Flash x1/2 levels\\\nArtefact Study at will"]
+      - [5, '', Precognition x1/2 levels]
+      - [6, '', Neuro-Mastery x1/2 levels]
+      - [7, "", "Racial Telepathy upgraded to at will\\\nForget x1/4 levels\\\nHalf Damage Incoming Neuronics"]
+      - [8, "", "Neuro-Synaptic Jump x1/4 levels\\\nImproved Telepathy x1/4 levels"]
+levels_note: Mind Weavers have a maximum AC of 6 and may wear only Light Armour, with many eschewing even this, finding the trappings of warfare upsetting. They have no weapon skills at all.
+post_8th: |-
+  - Mind Weavers may only buy abilities available to all and those neuronic abilities listed later in this book.
+
+  Mind Weavers may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Mind Weavers.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Colour, 30, 1, At will]
+      - [Neuro Balance, 100, 1, At will]
+      - [Neuro-Mastery, 75, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Detect Possible Neuronic Activity, 40, 1, At will]
+      - [Mind Bar, 100, 1, At will]
+      - [Detect Inanimate, 50, 1, At will]
+      - [Detect Mind, 30, 1, At will]
+  - title: Mind Weaver Advanced Neuronics
+    note: These need not be bought in order, but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Clairvoyance, 20, 1, ∞]
+      - [Auric Sight, 30, 1, ∞]
+      - [Neuronic Flash, 35, 1, ∞]
+      - [Precognition, 30, 1, ∞]
+      - [Forget, 20, 1, ∞]
+      - [Improved Telepathy, 50, 1, At will]
+      - [Major Precognition, 80, 1, ∞]
+      - [Invisibility, 150, 1, At will]
+      - [Neuronic Competence, 25, 2, 3]
+      - [Precognitive Flash, 45, 4, 3]
+      - [Psychic Spy, 30, 4, 3]
+      - [Neuro-Synaptic Jump, 60, 4, ∞]
+      - [Probe, 100, 4, ∞]
+      - [Locational DPNA, 20, 7, ∞]
+      - [Reflective Thought, 30, 7, 4]
+      - [Psychic Guide, 150, 8, ∞]
+      - [Psychic Link, 45, 8, 2]
+      - [Telekinesis, 125, 8, At will]
+      - [Intellect Fortress, 40, 8, 4]
+      - [Neuronic Wall, 200, 8, At will]
+      - [Shadowed Mind, 40, 8, 3]
+      - [Neural Purge, 40, 8, 6]
+      - [Greater Clairvoyance, 60, 9, 2]
+      - [Precognitive Knowledge, 125, 8+1st-class, 2]
+      - [Mental Expansion, 80, 9, 2]
+      - [Psionic Invasion, 45, 9, 3]
+      - [Seventh Sense, 80, 10, At will]
+      - [Mind Over Body, 80, 10, 2]
+      - [Neuro-Planar Jump, 110, 10, 3]
+      - [Neuro-Planar Vortex, 160, 10, 2]
+      - [Deep Probe, 100, 10, 2]
+      - [Purity of Mind, 100, 10+1st-class, 2]

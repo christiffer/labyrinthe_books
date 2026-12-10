@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Domination"
+stats:
+  Range: "3’ initially"
+  TBLP: 15
+  Duration: "5 Minutes"
+  Immunities: "Spiritual Mastery"
+description: |-
+  The user dominates the target’s mind with their own, forcing them to obey. The target must obey all commands from the user except suicidal ones. However this attack is level-based, and only affects targets with a resistance level to neuronics of less than the user’s own level (i.e. will affect a 7th level target if used by an 8th level character).

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Stun"
+stats:
+  Range: "10’"
+  TBLP: "9"
+  Duration: "10 seconds"
+  Immunities: "Stopping FX / Halt"
+description: |-
+  One target is mentally stunned, suffering effects as per Halt. They are unable to move for 10 seconds or unless they are touched or suffer damage. This effect is non-level based. It is considered a listed stopping effect.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Rejection of the Art
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "1st Class Seer/Mystic/Psycher/Psi-Drowe"
+description: |-
+  Now gains weapon skills as per Wizard. May wear up to Studded Leather and may now buy grades of Strength, despite class restrictions. May not learn Dedication to the Art.

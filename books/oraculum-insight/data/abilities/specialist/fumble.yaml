@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fumble"
+stats:
+  Range: "20’"
+  TBLP: 9
+  Duration: "Instant"
+  Immunities: "Fumble FX"
+description: |-
+  Sends a spasm through the target’s system, causing them to drop any currently held objects. They may pick them up again.

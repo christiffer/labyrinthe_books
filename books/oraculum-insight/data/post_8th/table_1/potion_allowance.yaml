@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Potion Allowance
+stats:
+  Cost: "Special"
+  T: 1
+  Available To: "All"
+description: |-
+  For every 100 points acquired in total before 1000 points, they may spend 10 points to safely drink one additional 6 point curing potion per day.
+
+  Between 1000 and 2000 points, they may continue to acquire an additional potion drinkable for each 100 points, at a cost of 20 points per potion.
+
+  Between 2000 and 3000 points, the same rule applies at a cost of 30 points per potion, and so on.

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Precognition"
+stats:
+  Range: "Self / Unlimited"
+  TBLP: "9"
+  Duration: "30 seconds / 3 Questions"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  Allows the user to seek confirmation of three facts, gaining Yes / No answers to three separate questions. Questions asked about things which are specifically immune to neuronics (as opposed to merely being mindless) cannot be confirmed, and things with no physical or neuronic aspect to them (such as purely spiritual creatures) will only have questions answered if a creature with a mind knows the answers.
+
+  It takes 30 seconds of uninterrupted concentration to activate, during which time user must sit quietly and take no action. The questions are considered to be asked and answered instantly at the end of the concentration period.

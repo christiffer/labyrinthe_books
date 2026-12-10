@@ -7,7 +7,10 @@
   - "/books/en-garde/data/classes/monk.yaml"
   - "/books/en-garde/data/classes/paladin.yaml"
   - "/books/en-garde/data/classes/ranger.yaml"
+  - "/books/en-garde/data/classes/rovfuger.yaml"
+  - "/books/en-garde/data/classes/valdstayn.yaml"
   - "/books/en-garde/data/classes/warrior.yaml"
+  - "/books/en-garde/data/classes/wind_dancer.yaml"
 "life_caps":
   - "/books/en-garde/data/life_caps/maximum_tblp.yaml"
 "life_scales":

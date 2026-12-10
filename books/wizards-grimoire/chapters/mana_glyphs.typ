@@ -1,8 +1,23 @@
-#import "/books/lib/markdown.typ": prose
-
 = Mana Glyphs
 
-// To do: the source prints a letter-to-glyph table (A–Z) and the glyphs for
-// TH and the vowel dots as images. No font in books/lib/fonts/ draws them
-// (Pict Swirl, "Theban", is a different cipher), so they are missing here.
-#prose(read("../text/mana_glyphs.md"))
+// The glyphs are images taken from the source rulebook: its letter-to-glyph
+// table (A–M and N–Z), and the glyphs for TH and the vowel dots.
+#let glyph(name) = box(image(
+  "../assets/mana_glyphs/" + name + ".png",
+  height: 1.2em,
+))
+
+#align(center, grid(
+  columns: 2,
+  gutter: 2em,
+  image("../assets/mana_glyphs/a-m.jpeg", height: 10cm),
+  image("../assets/mana_glyphs/n-z.jpeg", height: 10cm),
+))
+
+TH is #glyph("th")
+
+Additionally certain vowels that follow a letter can be noted with dots:
+
+A is #glyph("a") \
+E is #glyph("e") \
+I is #glyph("i")

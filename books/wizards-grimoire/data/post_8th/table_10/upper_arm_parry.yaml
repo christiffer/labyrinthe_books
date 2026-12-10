@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Upper Arm Parry"
+stats:
+  Available To: "1st Class Power Master"
+  Cost: "150pts"
+description: |-
+  This skill reduces damage taken to upper arms by 50% after armour class is counted. Does not stack with any other damage reductions; otherwise as per Forearm Parry.

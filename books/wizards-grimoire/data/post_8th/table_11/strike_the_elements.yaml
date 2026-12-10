@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strike the Elements"
+stats:
+  Available To: "Power Master"
+  Cost: "150pts"
+description: |-
+  Unarmed Combat now delivers magic damage.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "10th Level Mana and Casting"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "+300pts"
+description: |-
+  From 9th Level Mana & Casting: Mana and [skill] casting level are now calculated at a base of 10th level.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Twisted Vista"
+stats:
+  Available To: "Green Wizard, Green Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst has an active Distortion spell, is now additionally immune to weapon masteries, as per the white spell Bedazzle.

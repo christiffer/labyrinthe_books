@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Colour Empowered Weapon"
+stats:
+  Available To: "Any with a Colour"
+  Cost: "+40pts"
+description: |-
+  From Empower Weapon – the weapon used is now coloured to the colour of the wizard. Should the wizard possess more than one colour then the ability may be bought separately for each colour, and when used they may elect to make the weapon any of those colours the ability has been bought for.

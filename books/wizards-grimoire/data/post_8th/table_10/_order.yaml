@@ -1,0 +1,27 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- additional_level_of_mana_and_casting
+- elementalist
+- over_the_rainbow
+- upper_arm_parry
+- foreleg_parry
+- max_damage_quin_versus_elementals
+- tri_colour
+- discern_associated_mana_other
+- specialists_iii
+- specialists_iv
+- spell_mastery_slow
+- spell_mastery_sleep
+- spell_mastery_freeze
+- spell_mastery_catalepsy
+- the_dragons_breath_stage_two
+- focussed_casting
+- triple_meditation_rate
+- strike_blows_versus_magic
+- shadow_play
+- bound_sylph
+- mighty_rockskin
+- twisted_vista
+- twilights_disenchantment
+- sword_of_furious_flames
+- bright_blade

@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
 rotate_headers: true
+note: "x = not available."
 columns: ["Specialist Skills", "Warrior", "Ranger", "Archer", "Monk", "Duellist", "Cavalier", "Paladin", "Unholy Champion", "Grey Knight", "Budoka/Fighter", "Power Master", "Power Warrior", "Valdstayn", "Rovfuger", "Wind Dancer"]
 rows:
   - ["Weapon Mastery", "", "", "x", "x", "", "", "", "", "", "", "", "", "", "", ""]

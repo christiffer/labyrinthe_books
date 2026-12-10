@@ -6,7 +6,7 @@ They often seem to have a secret motive or benefactor- and are well equipped wit
 
 - Well Equipped with 400 grulls worth of immediately available or simple potions. Use the costs for perm potions for this calculation.
 - Well Equipped with supernatural scrolls and may battle board up to 10 power of standard magical or spiritual scrolls. This can be a mixture of the two if desired.
-- 1/day Recuperation: The Adventurer recovers well from a mortal danger with amazing powers of recuperation. As such, the first time per day where required they gain a fully cumulative live to minus 6 and, whilst unconscious due to damage, regenerate at a rate of 1pt of locational damage and 1pt of tblp per 5 minutes. They cannot ‘bleed’ to death.
+- 1/day Recuperation: The Adventurer recovers well from a mortal danger with amazing powers of recuperation. As such, the first time per day where required they gain a fully cumulative live to minus 6 TBLP and, whilst unconscious due to damage, regenerate at a rate of 1pt of locational damage and 1pt of tblp per 5 minutes. They cannot ‘bleed’ to death.
 - 1/day Well Prepared: Before time-in is called gains a ‘lucky idea’ with regards to the adventure he is about to undergo.
 - This ability can only be used should the player be fully ready for his adventure – in full costume and make-up etc as required. The answer by the referee could be “remember the anti-venoms”,”wrap up warm” or even “expect undead”. Obviously it is necessary for this to be done with the referee for the adventure, and does legitimately allow the character to add further equipment to his battle board. {Think of this ability as James Bond getting his supplies from Q, not knowing what he is going to need – but always just happening to have the required object}.
 - Due to their careless manner, or their need to give money to their contacts they automatically lose ½ of any payment they might receive from an adventure, including any monies gained from treasure, bounties and such. Any lost money is automatically returned to the referee.
@@ -35,7 +35,7 @@ Despite this common perception of the Labyrinthian guard, their sense of duty an
 
 A member of the Empire’s Legions dedicated to the cause. Unlike a common soldier, their first loyalty is to the Empire, rather than the grull. Legionnaires should select a legion to join. Details of legions can be found on the Laby Wiki, in the Almanac, or by asking on the forums. Some legions may have joining restrictions or other requirements.
 
-- As long as a Legionnaire is not outlawed or ostracised they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five 6 points, regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
+- As long as a Legionnaire is not outlawed or ostracised they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five 6 point potions, regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
 - Legionnaires also gain + 1 level of resistance vs. Domination effects not from a superior within their legion.
 - Finally, they gain an innate “For the Legion”. This acts as either a Discipline Innate (as per the post 8th ability), a War Cry, or grants immunity to repels for 5 minute.
 
@@ -45,7 +45,7 @@ Some fighters are trained at monastic centres, often with specific religious or 
 
 Monastic fighters are always principled, well disciplined and find little joy in material wealth. As such this “training” may only be taken by characters of a lawful alignment.
 
-- May buy the ‘Ley Believer’ ability for ½ cost, and may buy True Believer as per Paladin.
+- May buy the ‘Lay Believer’ ability for ½ cost, and may buy True Believer as per Paladin.
 - Gains Discipline 1/day – Which acts as per a war cry ability but against a listed domination effect, emotion effect or fear effect rather than a stopping effect.
 - Chosen Weapon: Gains +1 cumulative weapon mastery in a weapon type of choice, noted on character card when bought.
 - Due to the well-trained regime those trained from Monastic Orders automatically gain one additional specialist slot from their base class. Should their class not receive Specialist Skill abilities, e.g. Kensai, they may instead choose a specialist from the standard Warrior options.
@@ -126,7 +126,7 @@ Here are listed the adjustments to the traditions available according to your ra
 
 - Rovfugar as per Budoka
 - Silver Folk Slayer as per Silver Warden
-- Vochstelen who have selected the Militant option gain Traditions as per a Warlock
+- Vochstelen who have selected the Martial option gain Traditions as per a Warlock
 - Beggars (Kallah and Hanot) eligible for a Tradition learn Commoner as per a Ranger.
 - Alfar cannot be Adventurers
 - Ancient Folk cannot be Commoners

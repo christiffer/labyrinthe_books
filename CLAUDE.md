@@ -98,17 +98,17 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - Encapsulate reusable layouts in `books/lib/components.typ` (kebab-case names).
 - Use labels and references (`<label>`, `@label`) for cross-references.
 
-## Directory Structure Note
-
-- `old_srcs/` - Legacy rulebook sources being converted from; do not edit
-
 ## Task Tracking
 
 Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.
 
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
 - Rules-content problems (typos, wording, suspect values, `TO DO`s) go in the content-pass issue (#14). Don't fix them in framework PRs.
-- Some data files were hallucinated by an old version of Copilot. Treat data files that no chapter references as suspect, and ask before including them.
+- Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
+
+## Licensing
+
+The rulebook content (each `books/<book>/` folder and `books/lib/assets/`) is © The Labyrinthe Club Ltd., all rights reserved. The code (scripts, `books/lib/`, schemas, site, CI) is GPL-3.0-or-later. See `COPYRIGHT.md`. Keep new files on the right side of that split: rules content in a book's folder, reusable code in `books/lib/`.
 
 ## Pre-commit Hooks
 

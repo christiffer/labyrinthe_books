@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Detect Magic"
+stats:
+  Available To: "Power Master"
+  Cost: "40pts"
+description: |-
+  Gains the ability to cast the Detect Magic cantrip, casting this still costs 1 TBLP per use.

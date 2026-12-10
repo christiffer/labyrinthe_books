@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Marked by Spring
+description: |-
+  Be it the spring rain, or the winds, or the spurts of growth that the flowers gain, understanding Spring is a complex process. How the rain can bring life, or quash it before it even takes hold. How the rivers can burst their banks as the rain falls causing floods across the plains.
+stages:
+  - stage: One
+    cost: 60
+    table: 1
+    effects: |-
+      Spring’s life - Now regenerates (heals) 1 tblp, and 1 to the most injured location per 5 minutes while unconscious (not stacking with other regen).\
+      Spring’s Blessing 1/day – May cast a Druidic Heal on a target so that rather than its normal effect the recipient instead begins to slowly heal, being cured 1/1 per 5 minutes for the next hour.
+  - stage: Two
+    cost: "+60"
+    table: 5
+    effects: |-
+      Surge of Life 1/day – Regeneration from Spring’s life now occurs per minute not 5 minutes. Lasts until the Druid regains consciousness. This is triggered OOC.\
+      Gains a second Innate Spring’s Blessing.
+  - stage: Three
+    cost: "+90"
+    table: 7
+    effects: |-
+      Spring’s Renewal 1/day – While resting, not engaged in casting/combat, and remaining in the same general area (cf. Greater Aware Meditation) may begin regenerating at 1/1 per 5 minutes until this state is broken. This may be used in conjunction with the Surge of Life innate to cause the regen to be per minute, lasting until the regen breaks.\
+      May use two innate Spring’s Blessings on the same target (including 2 Druidic Heals) which means the curing effect lasts for 3 hours.\
+      May now buy innates of advanced Spring Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innates of Springs Blessing at 20 points each, max 4.

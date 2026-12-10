@@ -2,3 +2,20 @@
 # Data files per folder, in book order. To change a folder's order, give it an _order.yaml.
 "evocations/standard":
   - "/books/druids-way/data/evocations/standard/control_animal.yaml"
+"status":
+  - "/books/druids-way/data/status/marked_by_summer.yaml"
+  - "/books/druids-way/data/status/marked_by_spring.yaml"
+  - "/books/druids-way/data/status/marked_by_autumn.yaml"
+  - "/books/druids-way/data/status/marked_by_winter.yaml"
+  - "/books/druids-way/data/status/child_of_the_mountains.yaml"
+  - "/books/druids-way/data/status/child_of_the_deserts.yaml"
+  - "/books/druids-way/data/status/child_of_the_forests.yaml"
+  - "/books/druids-way/data/status/child_of_the_skies.yaml"
+  - "/books/druids-way/data/status/child_of_the_rivers.yaml"
+  - "/books/druids-way/data/status/child_of_the_cities.yaml"
+  - "/books/druids-way/data/status/blessed_of_the_horned_man.yaml"
+  - "/books/druids-way/data/status/blessed_by_mother_nature.yaml"
+  - "/books/druids-way/data/status/disciple_of_the_keeper_of_the_winds.yaml"
+  - "/books/druids-way/data/status/servant_of_the_father_of_the_world.yaml"
+  - "/books/druids-way/data/status/servant_of_the_shadow_of_the_dawn.yaml"
+  - "/books/druids-way/data/status/servant_of_primus.yaml"

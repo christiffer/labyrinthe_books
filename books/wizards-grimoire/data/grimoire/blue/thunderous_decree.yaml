@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Thunderous Decree"
+stats:
+  Level: 3
+  Colour: "Blue"
+  Range: "Self"
+  Duration: "Instant"
+  Verbal: "“Sylphs carry forth my words with great magnitude...\""
+description: |-
+  **Description:** This spell causes a phrase of up to seven words spoken by the caster at the end of the verbal to be shouted with tremendous volume. To represent this, the caster may call a Time Freeze in order to shout the phrase. All with Sensitive Hearing within 20' (including the caster) are stunned for 10 seconds, or until struck. This spell may be cast at most once every 15 minutes by the same caster. The phrase shouted may not involve casting in any way (e.g. may not be verbals).

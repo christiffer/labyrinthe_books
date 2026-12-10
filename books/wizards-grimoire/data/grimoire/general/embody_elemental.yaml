@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Embody Elemental"
+stats:
+  Level: 10
+  Colour: "Ele bar grey"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“...(B)... of ...(A)... share my form and grant me thy power!\""
+description: |-
+  **Description:** The wizard may embody an elemental 6 of their own colour that they have just summoned. This grants the following powers and no others:
+
+  1\. The ability to shift at will as the appropriate elemental, to maximum range of 20' or line-of-sight.\
+  2\. The elemental sight possessed by the elemental; in other words, the ability to perceive elemental force of the elemental's colour, its opposite colour, and 'other' colours, as well as using the wizard's normal sight. This does distinguish between magical and non-magical sources of the element.
+
+  **Disadvantages:** There are several disadvantages of embodying elementals as detailed below:
+
+  1\. If the elemental is dispelled, destroyed or removed in any other fashion the caster dies.\
+  2\. If the Embody Elemental glyph is dispelled the Caster and Elemental die as the elemental materialises in the same space occupied by the caster.\
+  3\. If an elemental touches the wizard the wizard and the elemental vanish as they negate each other. The wizard's body will never be seen again.
+
+  **Note:** Embodying an elemental does not grant immunity to spiritual effects in any manner, nor any abilities bar those listed above.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

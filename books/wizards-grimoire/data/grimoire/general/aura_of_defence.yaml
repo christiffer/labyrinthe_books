@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Aura of Defence"
+stats:
+  Level: 10
+  Colour: "Special"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“...(B)... of ...(A)..., surround my body and defend me against all that seek to strike me!\""
+description: |-
+  **Description:** This causes any weapon to be affected by a spell appropriate to the colour of the wizard just before it strikes the caster, no other objects may be affected using this spell. The spell may be one of the following colours with the following effects:
+
+  | Red | Green | Brown | Blue | Black |
+  | --- | --- | --- | --- | --- |
+  | Melt\* | Rust | Warp | Shatter | Disintegrate |
+
+  \*In the case of a Red Wizard casting Aura of Defence the melt is instantaneous in effect, but does not inflict damage as does a Melt spell.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

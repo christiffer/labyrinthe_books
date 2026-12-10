@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Child of the Skies
+description: |-
+  The open free sky, the high peaks touched by the open sky. A rare place to find men, but some forget about the life on the ground and take to the sky, spending time flying as the birds and soaring amongst the clouds.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      Skyfall – Acts as an Earthpower based Snowflake (it allows the character to fall any distance without taking damage as long as it is declared before the character hits the ground), usable once per hour.\
+      Bolt from the Blue 1/day – While outdoors may cast Call Lightning without the need for clouds.
+  - stage: Two
+    cost: "+40"
+    table: 5
+    effects: |-
+      Conjure Cloud is now a base of 4EP to cast.\
+      Gains a second innate Bolt from the Blue.
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      Skyfall may now be used at will.\
+      May use two innates of Bolt from the Blue at the same time to allow 3 Call Lightnings to be cast without the need for cloud cover.\
+      May now buy innates of advanced Skies Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May purchase extra innates of Bolt from the Blue for 20 points each, max: 4

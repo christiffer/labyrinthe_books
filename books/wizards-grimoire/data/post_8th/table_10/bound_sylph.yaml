@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bound Sylph"
+stats:
+  Available To: "Blue Wizard, Blue Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst the caster has an active Embody Sylph spell, gains all the benefits of Bind Elemental on self.

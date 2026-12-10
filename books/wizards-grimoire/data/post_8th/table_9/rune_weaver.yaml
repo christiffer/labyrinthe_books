@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rune Weaver"
+stats:
+  Available To: "1st Class Wizard / 1st Class Sorcerer"
+  Cost: "80pts / 100pts"
+description: |-
+  Any published mana cost reduction that applies when casting a Stackable glyph may now apply to each rune of that glyph. However, the preparation time, if any, is also cumulative.

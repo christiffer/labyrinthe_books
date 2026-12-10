@@ -4,3 +4,5 @@
   - "/books/en-garde/data/classes/warrior.yaml"
 "post_8th/table_1":
   - "/books/en-garde/data/post_8th/table_1/trained_warrior.yaml"
+"traditions":
+  - "/books/en-garde/data/traditions/costs.yaml"

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: First Aid
+stats:
+  Cost: 60pts
+  T: 9
+  Available To: Pathfinder
+description: |-
+  This grants the Pathfinder Monk Locational Curing as per the Monk skill.

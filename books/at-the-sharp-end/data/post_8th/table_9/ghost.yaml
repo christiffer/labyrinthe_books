@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ghost
+stats:
+  Cost: '+125pts'
+  T: 9
+  Available To: All bar Thug
+description: |-
+  From the appropriate immunity to informational effect: May cross supernatural lines or wards without triggering their effect. To do this, the user must move at no more than half-speed across the line, and must be aware of its presence. If the scout has immunity to informational spiritual effects, may cross spiritual lines – magical informational effects, magical lines, and so on. Still may not cross impenetrable barriers – e.g. if a Protection from Spirits would affect the pathfinder, it still does. Just having Immunity to Informational Spells or Miracles is not sufficient – must have immunity to all spiritual, magical, earthpower or neuronic informational effects as appropriate.

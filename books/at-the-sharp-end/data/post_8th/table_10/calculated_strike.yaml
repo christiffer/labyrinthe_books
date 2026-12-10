@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Calculated Strike
+stats:
+  Cost: '75*pts'
+  T: 10
+  Max: 3
+  Available To: 1st Class Assassin and Kallah.
+description: |-
+  After successfully using Assassin’s Eye, Judge Strength and Judge Profession on a target they may spend a further 30 seconds studying them and the assassin’s max damage increases from Surprise/Greater Surprise Blows apply even if the target is immune to backstab (obviously the damage grades must be obtained elsewhere). This is a physical informational effect with a range of 20ft. Can only be in the Scout and Warrior brackets if this ability is owned.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Super Solitaire
+stats:
+  Cost: '+75pts'
+  T: 10
+  Available To: (1st-class only) Pathfinder, Thug, Assassin, Beggar, Spy
+description: |-
+  From Solitaire: Solitaire is now altered such that items carried of a specific type negate the ability against that power source.
+
+  For example a scout not carrying any spiritual objects but carrying a magical one would be able to use Solitaire against Spiritual Sight but not magical ones, etc.

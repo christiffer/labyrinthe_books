@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Aware Meditation"
+stats:
+  Available To: "1st Class Any"
+  Cost: "+80pts"
+description: |-
+  From Aware Meditation: May now choose to be active during meditation. However the meditation will end if the wizard casts another spell, moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities such as Read Glyphs in this state. In addition the Wizard may not leave the location in which the ability was triggered, without breaking the meditation. A location in this case would be a 30' radius from the meditation point. Mana gained may not exceed the system limit of 4 meditation increases (otherwise seen as x5 meditation rate).

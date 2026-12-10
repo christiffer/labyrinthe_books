@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Force Majeure"
+stats:
+  Cost: "20pts*(Max 3)"
+  Available To: "Warrior, Cavalier, Monk, Duellist"
+description: |-
+  May elect to use innate dexterity armour offensively (not Bless or potion - only ability). Instead of being used as DAC it reduces the AC. of the target towards zero. Can only be used against one opponent per day. The user chooses how much DAC is used; it does not have to be all of their DAC.

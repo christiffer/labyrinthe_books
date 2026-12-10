@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade Rune - Enervation"
+stats:
+  Level: "6s"
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "Up to 5 Minutes"
+  Verbal: "“By my arts and sorcery I inscribe this rune of Enervation upon this blade - let any struck feel their life essence suffer and diminish.”"
+description: |-
+  **Description:** This spell may be cast on any bladed weapon, with the caster inscribing a magical rune on the weapon (if even with his finger) as the spell is cast. The next blow struck with that weapon by the caster inflicts a magical (grey mana) Level Drain on the target. Multiple Enervation runes may be drawn on the weapon, triggering with each successive blow, although a dagger-sized weapon can hold only a single rune, a broadsword-sized weapon at most 2 runes, a bastard sword-sized weapon 3 runes and a great sword-sized weapon 5 runes.
+
+  This spell may be learnt for 50pts for 5 runes.
+
+  This spell cancels any other Blade Rune spell active on the target weapon when cast.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8).

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Arm Elemental"
+stats:
+  Level: 5
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Elemental that I have called, be thou armed against my foes!”"
+description: |-
+  **Description:** This spell transforms an elemental slightly such that its hands become either a one-handed sword or mace, increasing damage inflicted by 6 points, to a maximum of 24 points. This spell transforms both of the elemental's hands simultaneously and physical reps must be used.

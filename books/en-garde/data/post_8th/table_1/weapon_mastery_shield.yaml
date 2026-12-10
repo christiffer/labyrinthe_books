@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Weapon Mastery Shield"
+stats:
+  Cost: "40pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Grants +1 Max. AC to the front but Max. DAC. = 6.

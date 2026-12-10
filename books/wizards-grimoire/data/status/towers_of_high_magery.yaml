@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Towers of High Magery
 description: |-
-  The most common method of learning magic in the Empire, and even beyond. The individual is packed off to the Towers in Halgar, and their institutions across the Empire. Be it a wealthy family, scholarship, or scrapping through doing part time work making scrolls for the colleges, this is the classic education system for mages.
+  The most common method of learning magic in the Empire, and even beyond. The individual is packed off to the Towers in Halgar, and their institutions across the Empire. Be it a wealthy family, scholarship, or scraping through doing part time work making scrolls for the colleges, this is the classic education system for mages.
 stages:
   - stage: "One: Freshman"
     cost: 40

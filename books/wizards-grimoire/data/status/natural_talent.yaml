@@ -14,8 +14,8 @@ stages:
     cost: "+70"
     table: 5
     effects: |-
-      May now learn spells at 5 points per mana point for spells up to a cost of 10 mana. For spells above 10 mana they cost 50 points, plus an additional 3 mana for each mana point above 10 (e.g. a 12 mana spell is 56 points).\
-      I’ll have a go at it – 1/day \~ Gains the ability to cast a single standard, non-opposite spell they couldn’t normally cast for the next 30 seconds. \~\
+      May now learn spells at 5 points per mana point for spells up to a cost of 10 mana. For spells above 10 mana they cost 50 points, plus an additional 3 points for each mana point above 10 (e.g. a 12 mana spell is 56 points).\
+      I’ll have a go at it – 1/day – Gains the ability to cast a single standard, non-opposite spell they couldn’t normally cast for the next 30 seconds.\
       Gains a second additional Specialist slot.
   - stage: "Three: Virtuoso"
     cost: "+100"

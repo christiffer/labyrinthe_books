@@ -7,4 +7,4 @@ stats:
   Duration: "Instant"
   Verbal: "“By the lesser powers of Fire and Brimstone, let all around be scorched Fireshower!”"
 description: |-
-  **Description:** A shower of fire explodes outwards from the caster, inflicting 6/1 magical fire dart (2 Hits) to all within the radius. The caster also takes 6/1 magical fire damage, to which they may not apply MAC.
+  **Description:** A shower of fire explodes outwards from the caster, inflicting 6/1 magical fire damage (as a Fire Dart, 2 Hits) to all within the radius. The caster also takes 6/1 magical fire damage, to which they may not apply MAC.

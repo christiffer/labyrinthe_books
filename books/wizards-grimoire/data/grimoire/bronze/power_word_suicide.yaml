@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
-title: "Powerword “Suicide”"
+title: "Power Word “Suicide”"
 stats:
   Level: 20
   Colour: "Bronze"
   Range: "Touch"
-  Duration: "Hangs for 10 second, lasts 60 Seconds"
+  Duration: "Hangs for 10 seconds, lasts 60 Seconds"
   Verbal: "“By the will of the bronze drake I bid my words and touch carry you to take your own life!”"
 description: |-
   **Description:** The spell affects targets 2 levels below the caster’s skill level, or lower. It causes the target to attempt to perform any and all actions they can to kill themselves. While the spell is active they are unable to cast (as per Thrall spell). Immunity to Spiritual Mastery applies.

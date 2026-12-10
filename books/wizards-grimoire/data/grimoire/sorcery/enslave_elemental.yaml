@@ -5,8 +5,8 @@ stats:
   Colour: "Sorcery"
   Range: "20'"
   Duration: "Special"
-  Verbal: "“(A) of (B) listen now to the words of one with the strength to be your master.”"
+  Verbal: "“(B) of (A) listen now to the words of one with the strength to be your master.”"
 description: |-
   **Description:** This allows the Sorcerer to take control another's elemental. The cost to cast is equal to half the mana level of the Elemental being enslaved, plus one. This spell has a duration equal to the length of time remaining on the original Summon Elemental spell. This glyph costs 40 points to buy post 8th.
 
-  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”
+  **Note:** See *Elemental Spell Annotations* for an explanation of “… (B) of (A)…”

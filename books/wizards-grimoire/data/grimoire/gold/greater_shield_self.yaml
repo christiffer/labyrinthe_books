@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Shield (Self)"
+stats:
+  Level: 6
+  Colour: "Gold"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“May the Gold Drake shield and ward my body with all his might.”"
+description: |-
+  **Description:** As the Shield glyph, but grants instead +6 PAC and MAC to the caster. This spell does not stack with Shield Self or other spells. Greater Shield (Self) and Greater Shield (Other) may be learnt together for a cost 75 points.

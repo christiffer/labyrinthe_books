@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
-title: Twilight (R)
+title: Twilight (Range)
 stats:
   Level: 4
   Colour: Grey
@@ -9,4 +9,4 @@ stats:
 description: |-
   **Description:** As Twilight (Self) but the caster may choose to focus it on themselves so that it moves with them (cf. Light Range).
 
-  **Note:** May learn both Twilight [S] and Twilight [R] for the reduced cost of 40pts.
+  **Note:** May learn both Twilight (Self) and Twilight (Range) for the reduced cost of 40pts.

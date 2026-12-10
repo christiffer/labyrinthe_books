@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "The Black Death"
+stats:
+  Level: "8th (12sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch target"
+  Verbal: "“Spirit be thou stricken with the darkest of diseases, let your body fade and weaken and your life expire!”"
+description: |-
+  This acts as per the Cause Disease miracle, but begins at the 5 minute stage and progresses rapidly. Reaching the 10 minute stage after 1 minute, the 30 minute stage after 3, and death occurs at 5 minutes. People that have multi-raced Mummy may learn this as a minor causing miracle.

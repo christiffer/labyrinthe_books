@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Wither"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Touch or Major Causing"
+  Duration: "5 minutes"
+  Gesture: "Touch limb"
+  Verbal: "“Spirits of evil I bid thee touch this one’s limb with the weight of the world”"
+description: |-
+  Causes the touched limb (not critical location) to wither and become unusable. Immunity to wither applies, and this can be countered by a regeneration miracle. This miracle does not affect the undead, and is a releasable miracle.

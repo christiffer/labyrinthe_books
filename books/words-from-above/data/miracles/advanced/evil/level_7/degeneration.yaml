@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Degeneration"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "Touch"
+  Duration: "15 minutes (hangs for 30 seconds)"
+  Gesture: "Both hands touch target"
+  Verbal: "“Spirits of darkness torment this body, let wounds fester and pain grow."
+description: |-
+  The target ceases to be able to use any form of healing Regeneration for the duration (e.g. a Troll could not regen).
+
+  This is not a releasable miracle, and resistances to Degeneration reduce the duration.

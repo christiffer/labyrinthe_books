@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Animate Corpse"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "3’"
+  Duration: "Permanent"
+  Gesture: "Point at corpse with both hands, fingertips curled"
+  Verbal: "“Spirits of Evil at my command, come forth and take thy place within this corpse. Let this form arise and do my will... Corpse arise!”"
+description: |-
+  This miracle animates a corpse as an undead creature with 10 hits +1/level of the caster, to each location. Each location continues to operate until it has been individually slain, and if it suffers damage equal to twice its starting hits then the location is severed. This does mean locations do stop functioning separately. An Animate Corpse delivers 9pts of damage by unarmed combat or damage by weapon type used +1 Strength. E.g. 15pt triple with a bastard weapon wielded in two hands. An Animate Corpse has a dismiss level of 5 for controlling or dismissing.

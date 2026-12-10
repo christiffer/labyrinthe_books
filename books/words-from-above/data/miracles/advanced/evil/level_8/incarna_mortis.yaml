@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Incarna Mortis"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "20’"
+  Duration: "15 minutes"
+  Gesture: "Point at target"
+  Verbal: "“Spirits of the dead cluster around (him / her) with the touch of the grave.”"
+description: |-
+  The target is surrounded by undead spirits plucking at their spirit. This feels extremely uncomfortable, and has the additional side effect of making the target immune to all miracles to which undead are immune. They now discern as (but are not actually) a level 6 type unknown (Dismiss name “Incarna Mortis”) – if this spirit is dismissed the miracle is removed but, if not, at the end of the duration the target suffers a Paralysis, Fear, Disease, Freeze and Level Drain simultaneously, as undead touch effects. Should resistance (half-effect) be possessed to this miracle, the duration is halved and the touch effects are never triggered on the victim. This miracle does not affect the undead. Fortified Spirit grants immunity to this miracle, unless willing.

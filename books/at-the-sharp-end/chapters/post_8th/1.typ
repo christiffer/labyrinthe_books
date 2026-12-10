@@ -12,3 +12,25 @@ Below are listed various post-8th level abilities for Scout classes which may be
 == Table 1 (0pts)
 
 #each-file(files, "post_8th/table_1", power-entry.with(heading-level: 3))
+
+== Table 2 (200pts)
+
+#each-file(files, "post_8th/table_2", power-entry.with(heading-level: 3))
+
+== Table 3 (250pts)
+
+#each-file(files, "post_8th/table_3", power-entry.with(heading-level: 3))
+
+== Table 4 (275pts)
+
+#each-file(files, "post_8th/table_4", power-entry.with(heading-level: 3))
+
+== Table 5 (450pts)
+
+#each-file(files, "post_8th/table_5", power-entry.with(heading-level: 3))
+
+== Table 6 (600pts)
+
+The abilities on this table are all post acquiring a published Tendency – as previously mentioned in this publication.
+
+#each-file(files, "post_8th/table_6", power-entry.with(heading-level: 3))

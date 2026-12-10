@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Breath of Life
+stats:
+  Level: "8/10"
+  Range: Touch
+  Gesture: 5 minute ritual ending with the set verbals
+  Duration: Instant
+  Pre Requisites: Druidic Total Heal
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Powers of Nature breathe thy life giving essence into this creatures mortal form, let it arise and walk free in your world, Primus has taken its toll but this soul of..[target’s res name]… needs to return. By my power and rites thou art called back to this place. Your body takes its first breath…the Breath of Life”
+description: |-
+  **Notes:** This acts in a similar manner to the miracle restore life, costing 10% res chance if cast on the adventure the death happened on, and 20% if later. It requires a 5 minute ritual ending with the verbal above. If the recipient remains restful in the area of the resurrection for 5 minutes after being returned to life they are then completely healed. This miracle only works on flesh and blood creatures, but functions regardless of alignment.

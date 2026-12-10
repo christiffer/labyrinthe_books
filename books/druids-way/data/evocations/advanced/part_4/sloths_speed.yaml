@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Sloth’s Speed
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch target
+  Duration: 5 minutes
+  Pre Requisites: Spider’s Silk
+  Fields: Shadow of the Dawn
+  Verbal: “May the world grant thee the speed of a sloth”
+description: |-
+  **Notes:** This causes the recipient to be reduced to moving at half speed. The caster has 30 seconds within which to touch a target upon casting this evocation. Immunity to Slow applies.

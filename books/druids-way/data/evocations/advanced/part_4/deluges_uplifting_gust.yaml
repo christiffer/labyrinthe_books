@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Deluge’s Uplifting Gust
+stats:
+  Level: "8/8"
+  Range: 20’
+  Gesture: Indicate target and cast hand upwards
+  Duration: 5 minutes
+  Pre Requisites: Gust of Wind
+  Fields: Skies, Keeper of the Winds
+  Verbal: “To the azure realms of the clouds I cast you skyward”
+description: |-
+  **Notes:** Causes the target to be thrown high (To the High height) in the sky and held there. The target can act freely but cannot move from the spot unless they are able to walk on air or shift away. At the end of evocation (even if ended early by some means) they return safely to the ground (in a similar manner to snowflake). Immunity to repels applies.

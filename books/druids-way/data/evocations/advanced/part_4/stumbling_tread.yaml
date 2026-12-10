@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Stumbling Tread
+stats:
+  Level: 7
+  Range: 20’
+  Gesture: Point at target
+  Duration: 5 minutes
+  Pre Requisites: Trip
+  Fields: Autumn, Forest, Father of the World
+  Verbal: “May the ground tremble and quake beneath thee!”
+description: |-
+  **Notes:** Every time target tries to take a step or stand up they suffer as per the Trip evocation.

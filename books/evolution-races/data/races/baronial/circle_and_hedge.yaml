@@ -13,7 +13,7 @@ description: |-
 
   If a Circle member uses a Neuronic power, they are assumed to have two more Neural Foci (as per Oraculum Insight) than normal, and take no life points at all when casting neuronics that would otherwise cost only 1 life point.
 
-  If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if no damage casting was owned twice then this could be reduced to 0).
+  If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if No Damage Casting is owned twice, this could be reduced to 0).
 
   ***Censure.***\
   Should a member of the Circle perform a mystic event which is in breach of the ethos of the Circle, then the above benefits are reversed until the end of the adventure. For example level based miracles have one less level of effect unless double casting damage is taken. Such acts would include acting against the Circle, drawing power from a God.
@@ -33,7 +33,7 @@ description: |-
 
   Hedge gain power as a normal character (this is a change from previous rules).\
   A Hedge Wizard gains the scout standard skill of Disguise.\
-  A Hedge Wizard gains Immunity to Informational Effects of their own primary power-base (not their own), and a cumulative resistance level to their own primary power-base, except when cast by themselves. This natural survival trait meant that the Vochstelen never found them when young to take to the Circle.\
+  A Hedge Wizard gains Immunity to Informational Effects of their own primary power-base (except their own), and a cumulative resistance level to their own primary power-base, except when cast by themselves. This natural survival trait meant that the Vochstelen never found them when young to take to the Circle.\
   Due to the Hedge Wizard’s hazardous life style, a Hedge Wizard gains an extra level of life, cumulative with other levels of life. Before 8th level, this means that their life is calculated as if they were one level higher.\
   A Hedge Wizard cannot join any organisation which specifically requires them to be a Barony Human, as they would be apprehended as a matter of course, and they may not join professional guilds. However they may freely join political guilds unlike other Baronial characters.\
   Hedge Wizards, rather surprisingly, are not bitter people driven by the fear of capture into slaying those of the Circle, but quiet revolutionaries, seeking alliances, and trying to draw members of the Circle into their own secret cults. Matters in the south are seldom clear-cut, black and white, and few Hedge Wizards wish the attention of a hunt for the killer of a member of the Circle by the massed might of the local Waldgraf, or a determined band of Vochstelen.
@@ -42,6 +42,6 @@ description: |-
 
   ### Talthar
 
-  After years of fighting against the Spiter, the Circle has accepted worship of Talthar within the Baronies. While it may not be preached, and temples remain plain and unadorned the priests themselves are allowed to be.
+  After years of fighting against the Spiter, the Circle has accepted worship of Talthar within the Baronies. While it may not be preached, and temples remain plain and unadorned, the priests themselves are allowed to be.
 
   Baronial humans may choose to worship Talthar, and thus be neither Hedge nor Circle. They may only belong to the Church of Talthar as a professional guild.

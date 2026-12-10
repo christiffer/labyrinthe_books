@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Spiritual Summoner
 description: |-
-  It is not difficult for a priest to summon Undead, indeed many can conjure Ghouls or Wights, but the Summoner has found ways to reach beyond the simple acts of calling the dead and has mastered the art. **Must be able to cast all handbook necromancy miracle and be major sphere necromancy.**
+  It is not difficult for a priest to summon Undead, indeed many can conjure Ghouls or Wights, but the Summoner has found ways to reach beyond the simple acts of calling the dead and has mastered the art. **Must be able to cast all handbook Necromancy miracles and have Necromancy as their major sphere.**
 levels:
   - level: 1
     description: |-

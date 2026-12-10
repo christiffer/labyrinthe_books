@@ -35,7 +35,7 @@ Spring: Green and gold\
 Summer: Red and green\
 Autumn: Brown and red
 
-A Drave must always wear pointed ears and complete facial makeup appropriate to their colour. In addition a Bronze Drave must have black hair whilst a Golden Drave needs white hair. All exposed skin, including hands, must be made up in their colour.
+A Drave must always wear pointed ears and complete facial makeup appropriate to their colour. In addition a Bronze Drave must have black hair whilst a Gold Elf needs white hair. All exposed skin, including hands, must be made up in their colour.
 
 Drowe have black skin and have silver or white hair. Though often they dress in black, they may dress in any colour they choose, as long as it is tasteful and appropriate for their position.
 

@@ -51,7 +51,7 @@ class_options:
     power_user: "No"
     ritter_drachyul: "No"
     ritter_ghrayve: "Yes"
-  - class: Anti-Paladin
+  - class: Unholy Champion
     power_user: "Yes"
     ritter_drachyul: "Yes"
     ritter_ghrayve: "No"

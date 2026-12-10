@@ -1,5 +1,3 @@
-***[0pts Post 8th Level]***
-
 Wizard / Warlock Innate Spells\
 Any Wizard or Warlock may select from this table\
 **Cost**: 8 pts / mp / day\

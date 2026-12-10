@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Scent Neutraliser
+stats:
+  Difficulty Level: 6
+  Cost per dose: 120G
+  Ingredients: Stinkwort Flower, Hang-Tree Sap
+description: |-
+  This is a salve that must be liberally applied to all parts of the user’s body. For one
+  hour after application the user’s scent is completely damped, so that they have a neutral
+  smell. This grants them immunity to Sniff, Locational Sniff and similar abilities.

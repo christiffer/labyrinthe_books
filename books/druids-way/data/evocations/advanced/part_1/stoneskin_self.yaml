@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Stoneskin (Self)
+stats:
+  Level: 2
+  Range: Self
+  Gesture: Clench fists
+  Duration: 5 minutes
+  Pre Requisites: Barkskin
+  Fields: Mountains, Father of the World
+  Verbal: “May the strength of the mountains be mine”
+description: |-
+  **Notes:** The caster gain PAC 6 for the duration. This PAC non-stacking with any other armour class, as per Plate(s). However the armour class counts as innate PAC.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Corroding Touch
+stats:
+  Level: 1
+  Range: Touch
+  Gesture: Touch
+  Duration: Permanent
+  Pre Requisites: ""
+  Fields: Winter, Rivers, Shadow of the Dawn
+  Verbal: “Rain fall and corrode this [metal object]”
+description: |-
+  **Notes:** This will destroy one normal ferrous object of a volume less than 27 cubic feet. It is rusted away to nothing and cannot be restored by a Mend, Restore or Reshape spell.

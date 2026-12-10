@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Eyes of the Eagle
+stats:
+  Level: 2
+  Range: Special
+  Gesture: Pass hand in front of eyes
+  Duration: 2 seconds
+  Pre Requisites: None
+  Fields: Skies, Horned Man, Keeper of the Winds
+  Verbal: “May the world grant me the eyes of the eagle”
+description: |-
+  **Notes:** When cast this allows the Druid to take a 2 second glance at any point within the caster’s line of sight. i.e. it can be used for long distance vision, but not to look round corners/into boxes.

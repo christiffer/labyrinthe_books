@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Warping Touch
+stats:
+  Level: 1
+  Range: Touch
+  Gesture: Touch item
+  Duration: Permanent
+  Pre Requisites: None
+  Fields: Autumn, Forest, Shadow of the Dawn
+  Verbal: “I bid this [wooden object] be warped”
+description: |-
+  **Notes:** This will warp a wooden object of less than 27 cubic feet in volume. The object becomes useless although it can be restored by a re-shaping effect.

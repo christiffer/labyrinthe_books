@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Handfire
+stats:
+  Level: 1
+  Range: 10’
+  Gesture: Hold empty hand out flat
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Summer, Deserts
+  Verbal: “Fire come and light my way”
+description: |-
+  **Notes:** Creates a small pillar of mystic fire that cannot actually burn anything, but simply hovers near the caster, or can be ‘held’. This can be moved around (though slowly and never more than 6’ away from the caster), directed by the caster’s will, but such movement requires concentration, and the evocation fails if the caster runs/fights/casts.

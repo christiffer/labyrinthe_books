@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Vigilance"
+stats:
+  Cost: "+60pts"
+  T: 5
+  Available To: "Wayfinder"
+description: |-
+  From Spirit-Sense: May now perceive spiritual creatures walking in walls/floors or similar; is considered to be able to see a rough outline of them at all times.

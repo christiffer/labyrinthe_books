@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Deeper Study"
+stats:
+  Cost: "20pts*"
+  T: 2
+  Available To: "Tomb Robbers"
+description: |-
+  With a further 30 seconds use of Enhanced Evaluate gains another 7 words of useful information on the object usable 1/day.

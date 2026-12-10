@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Due Care and Attention"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Tinker"
+description: |-
+  With 5 minutes time-in work on any singular piece of equipment may protect that object from the next ‘breaking’ effect, such as Shatter targeted at it. This skill is usable at will.

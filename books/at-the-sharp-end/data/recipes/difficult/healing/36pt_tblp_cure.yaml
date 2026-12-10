@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "36pt tblp Cure"
+stats:
+  Difficulty Level: 9
+  Cost per dose: "450G"
+  Ingredients: "Merry Woundwort, Shining Tamarisk, Sprite’s Tears, Twilight Elf Lembas"
+description: |-
+  Maker must have 18 tblp Cure recipe first. This extremely potent healing potion cures 36 tblp when drunk.

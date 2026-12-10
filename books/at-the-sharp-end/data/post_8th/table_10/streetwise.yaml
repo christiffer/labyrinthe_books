@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Streetwise
+stats:
+  Cost: 40pts
+  T: 10
+  Available To: Pathfinder, Thug, Beggar
+description: |-
+  After 5 seconds observation of a target within 9’ [3paces], may discern whether they are Evil in alignment. This is a physical informational effect.

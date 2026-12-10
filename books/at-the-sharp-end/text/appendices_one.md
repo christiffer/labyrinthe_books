@@ -1,0 +1,1 @@
+Following is a list of tables detailing the life-points of non-human variants of the various scout classes, and also any differences in their standard abilities. All details remain the same unless specifically listed as being different. In particular, all races gain the Dexterity AC listed for the class.

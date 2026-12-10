@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+2 Weapon Mastery Dagger"
+stats:
+  Cost: "+65pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From +1 Weapon Mastery Dagger: Now has +2 masteries.

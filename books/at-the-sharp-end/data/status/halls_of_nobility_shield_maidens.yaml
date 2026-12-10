@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: The Halls of Nobility Shield Maidens
+description: |-
+  Trained from a young age the Shield Maidens of the Nobility are their bodyguards and protectors. They stand in the shadows ready for assassins to strike, prepared to lay down their lives to stop them.
+
+  Requirements – Must be from the Labyrinthian Empire. Membership must be decided at 1st level and this is purchased as the 1st ability post 8th, or can only be obtained via CC contract.
+stages:
+  - stage: "One: Guardian"
+    cost: 40pts
+    table: 1
+    effects: |-
+      May select a chosen individual to protect. The chosen individual gains a stacking 6 points of Live to Minus the first time they need it (doubled if they are a Noble of the Empire).\
+      Free and Clear 1/day – When using Trap Wary may take one individual within “grabbing distance” with them, granting them the benefits of Trap Wary as well.
+  - stage: "Two: Protector"
+    cost: "+50"
+    table: 5
+    effects: |-
+      Gains a second Free and Clear innate.\
+      The Live to Minus 6 (or 12) granted to the chosen individual now applies at all times, not just the first time it is needed.
+  - stage: "Three: Pretorian"
+    cost: "+60"
+    table: 7
+    effects: |-
+      Free and Clear may now be used at will for the chosen Protectee. Any innates are retained and can be used on other people.\
+      Gains Take Killing Blow 1/day for the Protectee – Must be used during Time In. The scout suffers the damage from the weapon blow as it was taken by the Protectee. May buy extra Take Killing Blow innates at 80 points, max 2.

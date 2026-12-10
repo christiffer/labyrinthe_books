@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Power",
-  "description": "A power with stats and a description: a neuronic ability, spell, miracle or evocation, rendered by power-entry() in books/lib/components.typ.",
+  "description": "A power with stats and a description: a neuronic ability, spell, miracle or evocation, rendered by power-entry() in books/lib/components.typ, or as a row of ability-table() when it is a post-8th ability (its Available To and Cost stats are its columns).",
   "type": "object",
   "additionalProperties": false,
   "required": [

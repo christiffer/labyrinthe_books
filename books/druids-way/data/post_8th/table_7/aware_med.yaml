@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Aware Med"
+stats:
+  Cost: "60pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  While meditating the Druid may keep their eyes open, and perform simple actions such as eating or reading, providing they remain broadly stationary. This does not allow speech or similar.

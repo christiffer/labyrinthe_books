@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Understanding the Land"
+stats:
+  Cost: "+40pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From Ley of the Land: Information gained will now be more specific, and able to cover a greater area. It will also now be able to reveal the general nature of EP in the area. For example: “Fine, but the area is close to the darker aspects of nature”, or “There is a taint on the area that is demonic in nature”.

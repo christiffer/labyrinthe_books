@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Cause Disease
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch target
+  Duration: 1 hour
+  Pre Requisites: Druidic Harm
+  Fields: Autumn, Deserts, Shadow of the Dawn
+  Verbal: “May pestilence rise up and infect my foe!”
+description: |-
+  **Notes:** As the 4 spirit evil miracle Cause Disease, but is considered a physical disease. It may be cured by any Cure Disease effect, including by use of a Purgative potion. After casting this evocation the user has 30 seconds with which to touch a Flesh and Blood target (it does not affect elves).

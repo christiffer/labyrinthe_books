@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Ward of the Dead"
+stats:
+  Level: "4sp"
+  Alignment: ""
+  Duration: "As Ward"
+  Range: "1 inch"
+  Faith: "Dark Deliverers"
+  Gesture: "Pass hands across ward"
+  Verbal: "\"Spirits of the dead I bind thee to this ward - seek not to bar your brethren entrance.\""
+description: |-
+  May be cast on any Minor Ward of Power or Major Ward of Power, or other similar non-standard miracles at ref's discretion. The affected Ward no longer bars undead from crossing in any fashion, nor damages them. It otherwise functions as normal. This is a releasable miracle.

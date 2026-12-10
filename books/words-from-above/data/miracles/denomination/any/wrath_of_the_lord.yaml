@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Wrath of the Lord"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "ANY"
+  Duration: "Instant / below"
+  Range: "20’"
+  Faith: "Any High Priest only"
+  Gesture: "Point at target with both hands"
+  Verbal: "“You anger [deity name]! Feel now his/her wrath!”"
+description: |-
+  This miracle may only ever be cast by the current High Priest of an existing church (with seven or more members, etc) – even if bought while High Priest, should a character lose that status it may no longer be used.
+
+  Shaman may learn this miracle and apply it to the death of their tribe-members or attacks on them.
+
+  It may only be cast on a target who has either harmed the High Priest or slain a member of the guild within the last 5 minutes. The target suffers 48 tblp, 8 to every location, and is knocked to the ground and is unable to act for 30 seconds or until struck, regardless of level (This stunning effect is as per a non-level based stasis). Spiritual AC applies at 6/1 per point to the damage but the only way to avoid being knocked to the ground is to have Resistance to Wrath of the Lord or half a spirit.

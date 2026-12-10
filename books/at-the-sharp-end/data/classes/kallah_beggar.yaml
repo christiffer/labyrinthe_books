@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Kallah Beggar
+description: |-
+  Kallah must be human, for the same reasons as Hanot Beggars. They have arisen from the same circumstances as the Hanot.
+
+  They may not join open guilds, although see below – they gain certain benefits from the City Spirit of the city they are bound to.
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 24, 8, 0]
+      - [2, 27, 9, 0]
+      - [3, 29, 10, 1]
+      - [4, 32, 11, 1]
+      - [5, 34, 12, 2]
+      - [6, 37, 13, 2]
+      - [7, 39, 14, 3]
+      - [8, 42, 15, 3]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O + U skill, "-"]
+      - [2, "-", One standard skill]
+      - [3, H skill, One standard skill]
+      - [4, "-", One standard skill]
+      - [5, E skill, One standard skill]
+      - [6, "-", 1st Backstab]
+      - [7, "", One specialist skill]
+      - [8, 1st mastery dagger, One specialist skill]
+levels_note: |-
+  Kallah Beggars have a maximum AC of 7. They may wear light armour beneath their rags, and cannot acquire the ability to wear heavier armour. They may use a shield.
+
+  Kallah beggars must also dress in rags, but keep their coverage light, unlike the Hanot Beggar caste. They only possess the skill to wield Daggers – whether in O class or H class – though they may learn further skills at an advanced level.
+
+  A Kallah Beggar can ‘Improved Message’ another Kallah Beggar of his own city at will, for 1 tblp by looking into the eyes of a Hanot Beggar. This is a neuronic power, and both Hanot and the Kallah must be vulnerable to neuronics at the time of use.
+
+  A Kallah Beggar gains certain other powers dependent on their city of origin, as a boon from the City Spirit of that city. This benefit will be listed in the Almanac and is prone to change as the City Spirit changes or evolves.
+post_8th: |-
+  - Kallah Beggars progress as per an (non 1st class) Assassin.
+  - They may also begin selecting as (non-1st-class) Warrior subclass on 4 tables lower once they reach Table 5 (450 points). They are considered to be in both the Warrior and Scout brackets.
+  - If they gain additional weapon skills through multi-classing this may then include non-dagger weapons.
+  - Kallah may choose to fill one tendency slot with a Tradition, for more details on Traditions please see ***En-Garde***.

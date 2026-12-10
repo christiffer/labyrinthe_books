@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "[Un] Holy Stamina"
+stats:
+  Cost: "40pts*"
+  Available To: "Paladin, Unholy Champion"
+description: |-
+  +6 points of Casting Stamina for casting Hand of Purity/Putrefaction.

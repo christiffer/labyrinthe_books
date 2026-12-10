@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Shower of Flame
+stats:
+  Level: 3
+  Range: 20’
+  Gesture: Point
+  Duration: Instant
+  Pre Requisites: Searing Flame
+  Fields: Summer, Deserts
+  Verbal: “Flames kindled by my call lash out now and strike this fool!”
+description: |-
+  **Notes:** This evocation inflicts 18/3 natural fire damage (6 HTK). Innate PAC applies at 6/1 per point although the damage is physical fire only.

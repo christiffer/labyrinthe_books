@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Backstab"
+stats:
+  Cost: "50pts"
+  T: 3
+  Available To: "Any"
+description: |-
+  Grants Immunity to the Backstab ability.

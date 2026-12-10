@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Killer’s Eye
+stats:
+  Cost: '+100'
+  T: 9
+  Available To: 1st Class Any, 2nd Class Assassin
+description: |-
+  From Assassin’s Eye. Assassin’s Eye will now reveal Supernatural hits if the relevant recognise skill is owned. It also becomes an informational effect of that power base (e.g. If Recognise Mana is owned it would, via a magical informational effect, reveal any magical hits of the target).

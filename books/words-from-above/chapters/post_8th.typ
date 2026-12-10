@@ -1,5 +1,5 @@
-#import "/books/lib/components.typ": power-entry, titled-table
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": ability-table, power-entry, titled-table
+#import "/books/lib/data.typ": data-files, each-file, load-data
 #import "/books/lib/markdown.typ": prose
 
 = Priestly Post 8th Abilities
@@ -7,17 +7,18 @@
 #prose(read("../text/post_8th.md"))
 
 #let files = yaml("../data/_files.yaml")
-#let ability = power-entry.with(heading-level: 3)
-
-// A table's heading and its points, as printed: "Table 1", "[0pts Post 8th Level]".
-#let table-heading(n, points) = [
-  == Table #n
-  #align(center)[\[#points Post 8th Level\]]
-]
+#let abilities(n) = ability-table(
+  data-files(files, "post_8th/table_" + str(n)).map(load-data),
+  n,
+)
 
 // Table 1 opens with the innate miracles and the miracle trees.
-#table-heading(1, "0pts")
-#ability(yaml("../data/post_8th/priestly_innate_miracles.yaml"))
+== Table 1 (0pts)
+
+#power-entry(
+  yaml("../data/post_8th/priestly_innate_miracles.yaml"),
+  heading-level: 3,
+)
 // The trees are five columns wide: smaller text so "COMMUNICATION" fits, and
 // each table kept on one page, as printed.
 #[
@@ -27,7 +28,7 @@
   #each-file(files, "post_8th/miracle_trees", titled-table)
 ]
 #prose(read("../text/miracle_trees.md"))
-#each-file(files, "post_8th/table_1", ability)
+#abilities(1)
 
 // The other tables: their number and points, and their folder in
 // data/post_8th/ (one file per ability, in the order of its _order.yaml).
@@ -44,6 +45,6 @@
   (11, "5,250pts"),
   (12, "7,500pts"),
 ) [
-  #table-heading(n, points)
-  #each-file(files, "post_8th/table_" + str(n), ability)
+  == Table #n (#points)
+  #abilities(n)
 ]

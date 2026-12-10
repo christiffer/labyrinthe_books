@@ -185,6 +185,10 @@
           "description": "Markdown, printed after the table (e.g. the text between a class's tables). A `###` heading in it is a level 3 heading.",
           "type": "string"
         },
+        "rotate_headers": {
+          "description": "Print every column header but the first rotated (reading upwards), for wide grids such as class × skill availability. The first column takes the remaining width.",
+          "type": "boolean"
+        },
         "columns": {
           "description": "The column headers, as printed.",
           "type": "array",

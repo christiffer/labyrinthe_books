@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "1st Backstab"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  The Backstab skill grants +1 damage grade to blows struck from behind by the user. It may also be applied to H or MP attacks from behind. It may also be applied to blows struck versus completely helpless targets.

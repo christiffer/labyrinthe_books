@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Target Prediction"
+stats:
+  Cost: "40pts"
+  Available To: "Archer"
+description: |-
+  Now negates foe’s DAC when using MP skill.

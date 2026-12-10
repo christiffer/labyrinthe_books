@@ -1,0 +1,10 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- master_of_celerity_monk
+- master_of_celerity_warrior
+- combatant
+- optimism
+- true_believer
+- undeads_ally
+- trusty_old_shield
+- immunity_to_puissant_darmes

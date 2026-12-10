@@ -1,0 +1,10 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- quick_draw_bow
+- puissant_darmes
+- back_flip
+- enhanced_discern_spiritual_aura
+- foundation_in_faith
+- disciplined
+- taking_the_hit
+- hardened_body

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Wind Dancer
+description: |-
+  The Wind Dancers are the skilled swordsmen of the Ishmaic Confederacy. They spend their lives training their bodies to move like the wind and fight in flowing forms that unite their blade with the supple movements of their bodies. The Wind Dancers are well regarded by their Hetyan and are used in disputes between such groups when all out conflict would be foolish and the involvement of the Rainfinders is not considered desirable by either of the Hetyan groups involved.
+
+  Wind Dancers are proud warriors and carry the honour of their Hetyan and Clan with them at all times. They will never back down from a challenge in which they have the capability to inflict damage against an opponent and should they do so they will lose the Innate DAC from their class (for the rest of the day) that comes from their confidence and pride. Only in a direct challenge of arms, not involving supernatural powers will this apply however and Wind Dancers are able to fight in or leave a combat as normal otherwise.
+
+  Wind Dancers are always lawful (though may be good, neutral or evil as normal) and take the Laws and Traditions of Ishmaic society extremely seriously. Should they be found guilty of breaking any of the Laws and traditions the power within them is sundered and they will become warriors, but with the lower life gained from this class. They will always seek to uphold the Laws and Traditions in others, especially members of their own Clan and Hetyan.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
+    rows:
+      - [1, 30, 10, O, ""]
+      - [2, 33, 11, E & H, ""]
+      - [3, 36, 12, "", DAC1]
+      - [4, 39, 13, B, Salmon Leap 1/2 levels]
+      - [5, 42, 14, "", ""]
+      - [6, 45, 15, Specialist Skill, "Contra Mastery 1/4 levels\\\nDAC2"]
+      - [7, 48, 16, Specialist Skill, DAC3]
+      - [8, 51, 17, Specialist Skill, ""]
+    after: |-
+      A Wind Dancer’s maximum armour class is 9. They may only wear light armour and may not use a shield.
+
+      Wind Dancers may only be Ishmaic Humans.
+
+      Contra mastery innates last for 5 minutes, and grant the tables ability vs. one chosen weapon.
+  - title: Wind Dancer Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [+6/2 Stamina, Weapon Mastery]
+      - [Athletic Training, Enhanced Reflexes]
+      - [+2 Weapon Mastery, Unarmed Combat]
+post_8th: |-
+  **Wind Dancers** buy as 1st Class Warrior.\
+  **Wind Dancers** may also buy Jump related abilities as a monk.

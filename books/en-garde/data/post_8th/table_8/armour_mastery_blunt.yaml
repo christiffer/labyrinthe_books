@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Armour Mastery Blunt"
+stats:
+  Cost: "50pts*(Max 3)"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  Must wear master-crafted armour on locations this ability is to apply to.
+
+  \-1 pt of damage from blunt weapons before AC is applied for each time this ability is purchased.
+
+  This is a numerical damage reduction and as such does not stack with any other numerical reduction.

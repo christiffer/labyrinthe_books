@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Advanced Universal ~ Good
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Good", "Spiritual Candles"]
+  - ["4sp", "Good", "Enhance Spirit"]
+  - ["6sp", "Good", "Armour of the Spirit World"]
+  - ["7th (8sp)", "Good", "Voice Of Retribution"]
+  - ["8th (10sp)", "Good", "Spirit Strike"]
+  - ["8th (10sp)", "Good", "Rod of Righteousness"]
+  - ["8th (10sp)", "Good", "Word of Recall"]
+  - ["8th (10sp)", "Good", "Spirit Form"]
+  - ["8th (14sp)", "Good", "Greater Word of Recall"]

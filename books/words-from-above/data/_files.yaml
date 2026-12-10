@@ -27,6 +27,34 @@
   - "/books/words-from-above/data/spheres/dominion/universal.yaml"
   - "/books/words-from-above/data/spheres/dominion/minor.yaml"
   - "/books/words-from-above/data/spheres/dominion/major.yaml"
+"spheres/evil_witchcraft":
+  - "/books/words-from-above/data/spheres/evil_witchcraft/evil_witchcraft.yaml"
+"spheres/force":
+  - "/books/words-from-above/data/spheres/force/universal.yaml"
+  - "/books/words-from-above/data/spheres/force/minor.yaml"
+  - "/books/words-from-above/data/spheres/force/major.yaml"
+"spheres/goodly_witchcraft":
+  - "/books/words-from-above/data/spheres/goodly_witchcraft/goodly_witchcraft.yaml"
+"spheres/healing":
+  - "/books/words-from-above/data/spheres/healing/universal.yaml"
+  - "/books/words-from-above/data/spheres/healing/minor.yaml"
+  - "/books/words-from-above/data/spheres/healing/major.yaml"
+"spheres/necromancy":
+  - "/books/words-from-above/data/spheres/necromancy/universal.yaml"
+  - "/books/words-from-above/data/spheres/necromancy/minor.yaml"
+  - "/books/words-from-above/data/spheres/necromancy/major.yaml"
+"spheres/shamanic":
+  - "/books/words-from-above/data/spheres/shamanic/shamanic.yaml"
+"spheres/universal":
+  - "/books/words-from-above/data/spheres/universal/good.yaml"
+  - "/books/words-from-above/data/spheres/universal/neutral.yaml"
+  - "/books/words-from-above/data/spheres/universal/evil.yaml"
+"spheres/warding":
+  - "/books/words-from-above/data/spheres/warding/universal.yaml"
+  - "/books/words-from-above/data/spheres/warding/minor.yaml"
+  - "/books/words-from-above/data/spheres/warding/major.yaml"
+"spheres/wayfinder":
+  - "/books/words-from-above/data/spheres/wayfinder/wayfinder.yaml"
 "status":
   - "/books/words-from-above/data/status/blessing_of_the_angel_of_the_dawn.yaml"
   - "/books/words-from-above/data/status/servant_of_the_host.yaml"

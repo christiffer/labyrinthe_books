@@ -13,6 +13,15 @@
   ("control_undead", "Control (Undead)"),
   ("dismissal", "Dismissal"),
   ("dominion", "Dominion"),
+  ("force", "Force"),
+  ("healing", "Healing"),
+  ("necromancy", "Necromancy"),
+  ("shamanic", "Shamanic"),
+  ("universal", "Universal"),
+  ("warding", "Warding"),
+  ("wayfinder", "Wayfinder"),
+  ("evil_witchcraft", "Evil Witchcraft"),
+  ("goodly_witchcraft", "Goodly Witchcraft"),
 )
 
 #for (folder, name) in spheres {

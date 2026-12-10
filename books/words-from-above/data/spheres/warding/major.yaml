@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Warding
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["5sp", "Good", "Shield Against The Dark"]
+  - ["5sp", "Neutral", "Protection From All Spirits"]
+  - ["5sp", "Neutral", "Warding Rune of Transgression"]
+  - ["6sp", "Good", "Holy Warding"]
+  - ["6sp", "Evil", "Unholy Warding"]
+  - ["6sp", "Neutral", "Warding Rune of Defence"]
+  - ["6sp", "Neutral", "Ward Against the Traveller"]
+  - ["7th (8sp)", "Good", "The Light of Faith"]
+  - ["7th (8sp)", "Neutral", "Stronghold of Neutrality"]
+  - ["8th (10sp)", "Neutral", "Spiritual Aegis"]

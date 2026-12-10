@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Goodly Witchcraft
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Good", "Benediction"]
+  - ["4sp", "Good", "Blessed Watching"]
+  - ["5sp", "Good", "Greater Bless"]
+  - ["6sp", "Good", "Bless of Warding "]

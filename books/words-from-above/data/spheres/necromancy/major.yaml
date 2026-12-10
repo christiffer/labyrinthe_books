@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Necromancy
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["4sp", "Evil", "Wraiths Touch"]
+  - ["5sp", "Evil", "Undead Alacrity"]
+  - ["6sp", "Evil", "Command Undead"]
+  - ["6sp", "Evil", "Serins Bound Spirit of Death"]
+  - ["6sp", "Evil", "Touched By Evil"]
+  - ["6sp", "Evil", "Walk Through Walls"]
+  - ["7th (8sp)", "Evil", "Animate Corpse"]
+  - ["7th (8sp)", "Evil", "Summon Barrow-Wight"]
+  - ["7th (8sp)", "Evil", "Summon Wraith-Warrior"]
+  - ["7th (8sp)", "Evil", "Mass Paralysis"]
+  - ["7th (8sp)", "Evil", "Wither"]
+  - ["8th (10sp)", "Evil", "Torrent of the Netherworld"]
+  - ["8th (10sp)", "Evil", "Animate Life"]
+  - ["8th (10sp)", "Evil", "Create Skeletal Knight"]
+  - ["8th (10sp)", "Evil", "Embody Wight Spirit"]
+  - ["8th (10sp)", "Evil", "Incarna Mortis"]
+  - ["8th (14sp)", "Evil", "Devour the Spirit"]

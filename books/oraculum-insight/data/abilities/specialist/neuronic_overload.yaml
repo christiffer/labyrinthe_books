@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Overload"
+stats:
+  Range: "20’"
+  TBLP: "18"
+  Duration: "5 Minutes"
+  Immunities: "Catalepsy"
+description: |-
+  The target collapses unconscious for five minutes. This is considered a listed stopping effect in a similar manner to Catalepsy, and resistance to Catalepsy applies.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Flare"
+stats:
+  Range: "10’ cone by 60°"
+  TBLP: "9"
+  Duration: "Instant"
+  Immunities: "Repels"
+description: |-
+  All within the cone of effect, 10’ long in a 60° arc originating in front of the caster are thrown back a further 10’. Additionally all suffer damage as per the Neuronic Penetration ability.

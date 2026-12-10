@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Telepathy"
+stats:
+  Range: "Line-of-sight / 60’"
+  TBLP: "6"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  One target receives a neuronic message, exactly as per the Message ability above. After the message the target is Psi-Scanned, effectively allowing them to reply.

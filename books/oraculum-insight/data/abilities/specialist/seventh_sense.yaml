@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Seventh Sense"
+stats:
+  Range: "20’"
+  TBLP: "9"
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user is informed whether there are any minds within range that currently have hostile intent towards the user. This is a Yes/No answer only, and does not give locations of those meaning harm.

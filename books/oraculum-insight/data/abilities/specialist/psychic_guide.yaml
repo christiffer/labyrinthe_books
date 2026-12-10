@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psychic Guide"
+stats:
+  Range: "Self/Line-of-Sight"
+  TBLP: "6"
+  Duration: "5 Minutes"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  While active, the user is aware of faint traces left on objects and the air itself by the passage of beings with minds, fading with time. This allows the user to track individual minds by following the trail they leave, and also to judge how many minds have been in an area, and how recently. Traces usually fade completely after around 24 hours, though in a heavily used area they may be obscured by newer traces. The traces left behind are unique, so the user may track a specific mind; and if the user has previously seen a mind's aura, such as by the use of Auric Colour, they will recognise it again in the future. It is also possible to distinguish animals and similarly unintelligent minds from those of thinking beings. However, while this ability is active the constant traces left all around make it difficult to focus on the real world - the user may not use dexterity AC during this time.

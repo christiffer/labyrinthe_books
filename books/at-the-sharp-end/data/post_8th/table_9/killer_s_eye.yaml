@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: Killer’s Eye
 stats:
-  Cost: '+100'
+  Cost: '+100pts'
   T: 9
   Available To: 1st Class Any, 2nd Class Assassin
 description: |-

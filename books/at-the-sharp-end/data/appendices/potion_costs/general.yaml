@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
 title: "General"
+widths: [3, 2, 2, 2, 2, 2, 2]
 columns: ["Potion Name", "Category", "Difficulty Level", "Max batch size", "Temp Cost per batch", "Perm Cost per dose", "Perm Cost per batch"]
 rows:
   - ["Ingestive Blindness", "Immediate", "2", "3", "80", "40", "120"]

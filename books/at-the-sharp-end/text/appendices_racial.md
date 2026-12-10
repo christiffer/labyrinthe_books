@@ -14,7 +14,7 @@ Farfolk may select Recognise Neuronics and Detect Possible Neuronic Activity as 
 
 Goblin assassins do not get the Backstab skill as an assassin (they still acquire it racially at 6th level however). They may not learn to make potions other than poisons.
 
-Magical creatures [Elves/Draves/Faeries] gain +2 skill levels when reading magical scrolls of their own racial colour, but -2 [min o] when reading from the opposite racial colour. Wood elves are considered to be brown in colour. Faeries are considered to be of no colour.
+Magical creatures [Elves/Draves/Faeries] gain +2 skill levels when reading magical scrolls of their own racial colour, but -2 [min 0] when reading from the opposite racial colour. Wood elves are considered to be brown in colour. Faeries are considered to be of no colour.
 
 Magical creatures may take Recognise Mana skill as a standard skill rather than a specialist skill.
 

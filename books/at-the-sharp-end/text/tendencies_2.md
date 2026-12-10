@@ -46,7 +46,7 @@ Gains:
 - Gains Poison Facility – if this skill is already possessed then it is enhanced such that it applies no matter which location was struck.
 - May use a single dose of damaging blade venom to coat two daggers – however the dose is reduced in potency by two grades. e.g. a BV 6 split between two daggers would coat each in a BV 4.
 - Gains Distillation and Potion Preserving skills – but solely for the purposes of Make Poison skill – should these skills already be possessed then no longer has to pay the additional grull cost to have these skills applied.
-- Due to constant handling of poisons and the like, gains 50% off all baneful poison attacks. May buy Immunity to Poison at ½ published cost.
+- Due to constant handling of poisons and the like, suffers 50% less damage from baneful poison attacks. May buy Immunity to Poison at ½ published cost.
 - Herbal Infusion post-8th ability can now be purchased and at a 50% discount.
 - May take the multi class Very Well Equipped: Poison at a 33% discount.
 
@@ -83,7 +83,7 @@ Tinkers are wanderers and itinerants, moving from place to place – perhaps buy
 - They may begin an adventure with any one of these:
   - A trusty, indestructible weapon (cf. ‘Well-Made Daggers’)
   - A standard Cache
-  - 400 Grulls equivalent of Immediately Available or Simple potions – these can be mix and matched as desired. Calculate using the base cost to manufacture a permanent dose of the potion type in question, so that for example a 6pt tblp Cure is equivalent to 60G. These are adventure temporary, and no card is ever issued.
+  - 400 Grulls equivalent of Immediately Available or Simple potions – these can be mix and matched as desired. Calculate using the base cost to manufacture a permanent dose of the potion type in question, so that for example a 6pt tblp Cure is equivalent to 60₲. These are adventure temporary, and no card is ever issued.
 
 ## Tomb Robber
 
@@ -96,4 +96,4 @@ Tomb Robbers gain:
 - May identify the effects of a trap once the trap is exactly located, after 10 seconds of study. If the Tomb Robber does not have the appropriate ‘Recognise’ skill only gets a very rough approximation (e.g. if a trap causes a Disruption when triggered and the Tomb Robber does not have Rec Mana, they only know it causes magical fire).
 - Enhanced Evaluate skill – must have Evaluate. May identify the properties of supernatural artefacts and objects after 30 seconds examination. This is only approximate, but will make the user aware if there is any danger or disbenefit to it, as well as advantages, and is at ref’s discretion. e.g. a +0 magical bastard sword which casts Lightning Bolt x1/day but causes the wielder to berserk against brown mana users might be described as “A magically sharp weapon capable of hurling lightning, which attunes the user to serve air, against earth, whatever their previous desire”. The amount of information will be approximately a major prayers-worth of answer, with detriment being revealed first. This will be more specific if the relevant “Rec” is owned.
 - Danger Sense – May gauge the level of danger the user is currently in, completely at ref’s discretion. If the Tomb Robber is more than 20’ from any ally, the ref may choose to warn the character of high danger levels without the player actively using the ability. If actively used by the player, takes 5 seconds motionless concentration. For example, if the character is in a heavily trapped area, this might be considered to be high danger. All answers to this ability are completely at ref’s discretion.
-- Trap-Wary standard skill. If this is already possessed, the user takes no damage at all from a damaging area effect, from half-effect.
+- Trap-Wary standard skill. If this is already possessed, the user takes no damage at all from a damaging area effect, rather than half-effect.

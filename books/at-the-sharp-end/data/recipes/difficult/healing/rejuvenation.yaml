@@ -2,7 +2,7 @@
 title: "Rejuvenation"
 stats:
   Difficulty Level: 10
-  Cost per dose: "300G"
+  Cost per dose: "300₲"
   Ingredients: "Hang-Tree Sap, Merry Woundwort, Angel’s Feather"
 description: |-
   Resuscitation Balm is a prerequisite for this recipe. This balm, when administered to a target who is currently within ‘live to minus’ / Survive unconscious ability, will, after 30secs, cause them to come round to a state of weak consciousness equivalent to the effects of 5mins into a disease. After 5mins the effects of this balm wear off – and should the target not have received enough curing to regain full consciousness they again fall unconscious. Regardless of any healing received whilst the Balm is active the ‘weakening’ will not end until 5mins have passed.

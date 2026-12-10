@@ -10,7 +10,7 @@ tables:
   - title: Ggrutuck Life Points
     columns: [Level, Total Body, Per Location, Bonus PAC]
     rows:
-      - [1, 26, 0, 0]
+      - [1, 26, 10, 0]
       - [2, 29, 10, 0]
       - [3, 32, 11, 1]
       - [4, 35, 12, 1]

@@ -2,7 +2,7 @@
 title: "Blade Sleep"
 stats:
   Difficulty Level: 9
-  Cost per dose: "450G"
+  Cost per dose: "450₲"
   Ingredients: "Berberis Berries, Galeb Duhr’s Blood, Bronze Golem’s Ichor"
 description: |-
   This potion recipe requires 9th level skill in Make Poisons and 5th level skill in Make General Potion to learn. It is manufactured using the Make Poisons skill level. It functions in most ways as per normal Blade Venom, except that 30 seconds after the poison enters the system the target will fall into a deep sleep. This sleep lasts 10 minutes, and immunity to sleep, poison or general potions will grant immunity. A standard ingestive sleep antidote, if some way to administer one is found, or a general poison cure such as Anti-Venom True will remove this effect, but any violent movement or injury will awake the sleeper anyway. A sleeper awoken before the end of the poison’s duration will feel woozy and sick, losing 2 DAC (min 0) until the proper end of duration.

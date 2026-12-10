@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: Calculated Strike
 stats:
-  Cost: '75*pts'
+  Cost: '75pts*'
   T: 10
   Max: 3
   Available To: 1st Class Assassin and Kallah.

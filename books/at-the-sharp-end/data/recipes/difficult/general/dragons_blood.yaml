@@ -2,7 +2,7 @@
 title: "Dragon’s Blood"
 stats:
   Difficulty Level: 8
-  Cost per dose: 300
+  Cost per dose: "300₲"
   Ingredients: "Dragons Blood, Ground Volcano Rock"
 description: |-
   This potion when drunk grants the drinker +2MAC and +1 level of resistance against magical effects. The effects are not cumulative with itself or any other potion. At the end of the 15 minutes duration the drinker suffers 12/2 physical fire damage as the blood burns up on its conclusion.

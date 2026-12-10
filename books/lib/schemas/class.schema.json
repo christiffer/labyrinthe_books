@@ -185,6 +185,14 @@
           "description": "Print every column header but the first rotated (reading upwards), for wide grids such as class × skill availability. The first column takes the remaining width.",
           "type": "boolean"
         },
+        "widths": {
+          "description": "Relative column widths (one number per column), for tables whose headers would otherwise squeeze a text column, e.g. [3, 2, 1, 1]. Without it, text columns share the width left by the others.",
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
         "columns": {
           "description": "The column headers, as printed.",
           "type": "array",

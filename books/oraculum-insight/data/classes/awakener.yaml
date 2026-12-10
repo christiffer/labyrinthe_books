@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Awakener
+description: |-
+  Awakeners can be either Human or Farfolk. All Farfolk learn some weapons use from an early age. However, their strength of mind and natural talent in that area leads a few in each Reed to concentrate mainly on focussing their mental techniques to aid the Reed. These Awakeners are often called upon to act as guides for their Reed, and expected to *know* the right course of action, through their greater awareness and intuition.
+
+  The Awakener tunes themselves in almost subconsciously into the mental structure of the world around them. Some are known to talk to trees and rocks, some listen to the wind blowing through the air, others assume animalistic behaviour and seem to gather their strength by imagining the powers they require are gained by absorbing the purported best attributes of those creatures. Though many of the foci they apply in the use of their powers have no minds, and as such could not really be answering their calls, the Awakeners are called as such because, to a layman, they appear to awaken the world around them.
+
+  In some ways this is a deeply “spiritual” profession, not as a religion, but in its approach to life.
+
+  There is a common fear among Awakeners that they one day might stay in the mental frame of a tree, or the wind or as some hunting beast, and as such avoid acting in such a fashion except when using their powers.
+
+  Human Awakeners have developed over time and while they view the gifts they have in a less spiritual and more martial manner they are none the less in tune with the world. Human Awakeners gain life as per Farfolk.
+
+  Unlike most neuronic classes they do not suffer emotion restrictions, nor are they required to be lawful. Indeed the only restrictions they have are with regards to potions and armour use.
+
+  Awakeners gain the following powers by level:
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 23, 7]
+      - [2, 25, 8]
+      - [3, 27, 9]
+      - [4, 29, 10]
+      - [5, 31, 11]
+      - [6, 33, 12]
+      - [7, 35, 13]
+      - [8, 37, 14]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Scout Ability, Neuronic Ability]
+    rows:
+      - [1, O, '', Detect Possible Neuronic Activity at will]
+      - [2, '', Rec Neuronics, Neuronic Penetration x1/level]
+      - [3, E, Standard Skill, Psychic Guide at will]
+      - [4, H, '', Artefact Study at will*]
+      - [5, '', Standard Skill, Precognition x1/4 levels]
+      - [6, '', '', Detect Lie x1/2 levels]
+      - [7, '', Standard Skill, Detect Mind at will]
+      - [8, Specialist, '', Neuronic Invisibility x1/4 levels]
+levels_note: |-
+  An Awakeners maximum armour class is 7. They may only ever wear Light Armour and cannot use a shield without buying the ability post 8th.
+
+  The Pathfinder Standard Skills available are listed in “At the Sharp End”, however they may never acquire Read Glyphs, Read Languages, Rec Mana or Rec Spirit.
+
+  They may select their Weapon Specialist skill from the below list:
+
+  - Auric Colour at will
+  - +1 Dexterity AC
+  - +1 Mastery in an O-class or H-class weapon
+
+  When using Artefact Study an Awakener may choose to speak instead to the area around him for the duration. This costs double the casting damage before neural foci are applied, but awakens the consciousness of all objects within 10’ of him, and he may speak with any of them as long as he remains in the area, for the 5 minute duration. Should he leave the vicinity the ability lapses.
+
+  They are not limited as per standard neuronic classes, nor do they benefit as such; the only exception is in the matter of neuronic class potion restrictions, however due to their race’s facility with such and their use as the preferred form of curing, Farfolk Awakeners’ limit on maximum potion usage applies to any form of healing potion, not only 6pt cures.
+
+  At 8th level an Awakener may benefit from at most 16 healing potions per day, but these may be 2pt loc cures, 18pt TBLP cures, or any other sort. Human (and any other non-Farfolk Awakener) have potion limits of normal 6pt cures.
+post_8th: |-
+  Awakeners may acquire abilities available to Pathfinders, but they will not learn the ability to make anything. They can also acquire certain neuronic abilities. They are considered to be in both the Scout and the Neuronic class brackets.
+
+  As a scout subclass they may learn ‘Tendencies’ as listed in ‘At the Sharp End’.
+
+  Awakeners may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Awakeners.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Colour, 40, 1, At will]
+      - [Neuro Balance, 100, 1, At will]
+      - [Neuro-Mastery, 75, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 50, 1, At will]
+      - [Detect Lie, 50, 1, At will]
+      - [Detect Inanimate, 50, 1, At will]
+  - title: Awakener Advanced Neuronics
+    note: These need not be bought in order, but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Sight, 30, 1, ∞]
+      - [Precognition, 30, 1, ∞]
+      - [Telepathy, 20, 1, 6]
+      - [Psychic Spy, 25, 1, ∞]
+      - [Major Precognition, 85, 1, 4]
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Invisibility, 100, 1, At will]
+      - [Chameleon, 25, 1, 4]
+      - [Locational DPNA, 20, 2, ∞]
+      - [Psi-Scan, 80, 2, At will]
+      - [Neuronic Leap, 20, 2, 4]
+      - [Reactions, 35, 2, ∞]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Neuronic Whip, 50, 3, 3]
+      - [Speed of Thought, 50, 3, At will]
+      - [Clairvoyance, 25, 4, ∞]
+      - [Detonate, 25, 4, 4]
+      - [Fumble, 35, 4, 3]
+      - [Inertia Shield, 35, 5, 4]
+      - [Disorientation, 30, 7, 6]
+      - [Neuronic Flash, 40, 7, 4]
+      - [Forget, 30, 7, ∞]
+      - [Precognitive Flash, 45, 7, 2]
+      - [Psychic Link, 45, 7, 3]
+      - [Displacement, 60, 7, ∞]
+      - [Reflective Thought, 35, 7, 6]
+      - [Mastery, 30, 8, 4]
+      - [Neuronic Stun, 30, 8, 4]
+      - [Telekinesis, 80, 8, At will]
+      - [Greater Telekinesis, 40, 8, 1]
+      - [Improved Message, 80, 8, At will]
+      - [Improved Telepathy, 25, 8, 4]
+      - [Probe, 120, 8, At will]
+      - [Neuronic Wall, 180, 8, At will]
+      - [Shadowed Mind, 50, 8, 3]
+      - [Neural Purge, 50, 8, 4]
+      - [Neuro-Synaptic Jump, 65, 9, ∞]
+      - [Mind Over Body, 65, 9, 2]
+      - [Intellect Fortress, 45, 9, 2]
+      - [Psionic Invasion, 50, 9, 2]
+      - [Seventh Sense, 80, 10, At will]
+      - [Deep Probe, 125, 10, 2]
+      - [Neuro-Planar Jump, 125, 11, 3]
+      - [Neuro-Planar Vortex, 180, 11, 2]
+      - [Purity of Mind, 100, 10+1st-class, 2]

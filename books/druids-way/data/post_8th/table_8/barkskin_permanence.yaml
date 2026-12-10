@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Barkskin Permanence"
+stats:
+  Cost: "60pts"
+  T: 8
+  Available To: "Any"
+description: |-
+  Barkskin cast on any Druid Class is now permanent in effect. These Barkskins need to be countersigned at the checking in desk.

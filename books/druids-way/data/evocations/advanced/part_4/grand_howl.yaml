@@ -1,12 +1,12 @@
 # yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
 title: Grand Howl
 stats:
-  Level: "8/8"
+  Level: 7
   Range: Hearing
   Gesture: Howl
   Duration: 5 minutes
   Pre Requisites: Wolf’s Howl
-  Fields: Forest, Horned Man
+  Fields: Forests, Horned Man
   Verbal: “May the World give me its attention for a time- I call to the wolf pack!”
 description: |-
   **Notes:** As Wolf’s Howl, except causes fear in anyone who hears the howling of the caster. The caster may elect for this evocation to not affect any he has cast the “Joining” evocation upon. After the first Howl, the caster may Howl again at any point within this evocation’s duration, for only 2 EP. Any affected by the fear caused by this evocation will only remain afraid as long as this evocation is active.

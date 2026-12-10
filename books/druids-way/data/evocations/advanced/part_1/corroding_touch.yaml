@@ -5,7 +5,7 @@ stats:
   Range: Touch
   Gesture: Touch
   Duration: Permanent
-  Pre Requisites: ""
+  Pre Requisites: None
   Fields: Winter, Rivers, Shadow of the Dawn
   Verbal: “Rain fall and corrode this [metal object]”
 description: |-

@@ -6,7 +6,7 @@ stats:
   Gesture: Touch recipient
   Duration: 1 hour
   Pre Requisites: Druidic Heal
-  Fields: Spring, Forest, Mother Nature
+  Fields: Spring, Forests, Mother Nature
   Verbal: “May the world grant [me/thee] succour, quicken my blood and let the body heal as nature wishes”
 description: |-
   **Notes:** This evocation works as a Regeneration Elixir, except is not a potion. Thusly for 1 hour - all cuts on the beneficiary seal up immediately, stopping any bleeding straight away, and the user regenerates 1tblp and 1pt to the worst location every 5 minutes. If the user relaxes and does nothing but rest during this time the regeneration is increased to 6tblp and 1pt to each location per 5 minutes. This will not benefit a creature that already has regeneration. For 1 hour after this evocation has worn off, the target takes ½ effect from all flesh and blood healing, e.g. Druidic Heal, Healing potions. This is a Flesh and Blood effect, as per Druidic Heal.

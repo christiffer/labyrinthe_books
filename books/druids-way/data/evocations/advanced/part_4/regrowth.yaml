@@ -5,7 +5,7 @@ stats:
   Range: Touch
   Gesture: Attach severed limb
   Duration: 5 minutes
-  Pre Requisites: Greater Druidic or Slow Heal
+  Pre Requisites: Greater Druidic Heal or Slow Healing
   Fields: Spring, Rivers, Mother Nature
   Verbal: “Water purify this severed stump, earth form bone and flesh anew”
 description: |-

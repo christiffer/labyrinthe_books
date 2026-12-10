@@ -2,7 +2,7 @@
 title: Well of Knowledge
 stats:
   Level: 8/10
-  Range: Caster
+  Range: Self
   Gesture: Drink
   Duration: 2 minutes
   Pre Requisites: Font of Knowledge

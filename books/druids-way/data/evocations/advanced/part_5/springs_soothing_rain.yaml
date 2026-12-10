@@ -2,11 +2,11 @@
 title: Spring’s Soothing Rain
 stats:
   Level: 8/20
-  Range: Caster
+  Range: Self
   Gesture: None
   Duration: 24 hours
   Pre Requisites: Slow Healing
   Fields: Spring, Mother Nature
-  Verbal: “Let the cleansing touch of spring’s rain be upon be and allow me to nurture the ills of the world for a time”
+  Verbal: “Let the cleansing touch of spring’s rain be upon me and allow me to nurture the ills of the world for a time”
 description: |-
   **Notes:** Allows the caster to cast Druidic Heal once per 5 minutes for 6 tblp (no damage casting does not apply). The power for this evocation cannot be regained while it is active. The caster can only have one of these active at a time. This evocation cannot be cast with Draw on EP or similar abilities, and the Druidic Heal cannot be enhanced in any way.

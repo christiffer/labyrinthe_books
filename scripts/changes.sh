@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build each book with its changes since a base version highlighted: added text
-# in red, removed text struck through in red, a red bar in the margin beside
+# in blue, removed text struck through in blue, a blue bar in the margin beside
 # each change and a list of the changed pages after the cover. For readers who
 # want to see what changed without reading git logs (#24).
 #

@@ -8,10 +8,11 @@ The template, components and helpers every book uses. Import them with root-rela
 - `markdown.typ`: `prose()`, which renders the Markdown in `text/*.md` and in data files' prose fields. Pins the cmarker version.
 - `refs.typ`: references between sections and entries, in one book or across books: an anchor on every heading and table entry, and `xref()`, which Markdown links to `#<target>` use (#36).
 - `index.typ`: pins the in-dexter version. Import `index` and `make-index` from here.
+- `theme.typ`: the Labyrinthe look, from the Cities and Wilds rulebook: colours, fonts and `display()` for titles. The PDFs and the site (its generated `theme.css`) both use it.
 - `changes.typ`: renders the change marks in a "changes" PDF (`devbox run changes`). It does nothing in an ordinary build.
-- `site.css`: the web site's stylesheet.
+- `site.css`: the web site's stylesheet. Its fonts and red come from `theme.css`, which `books/site.typ` generates from `theme.typ`.
 - `schemas/`: a JSON Schema for each kind of data file.
-- `fonts/`: fonts the books ship themselves.
+- `fonts/`: fonts the books ship themselves: the theme's text and display fonts, and the cipher fonts.
 - `assets/`: shared images (the default cover).
 
 Styling belongs here, not in the books' chapters.

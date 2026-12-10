@@ -21,8 +21,8 @@
 // link once the target is there. A reference to a book that is in the
 // document but has no such target is an error, so a typo or a renamed heading
 // fails the build. Two targets with the same slug in one book can't be
-// referenced (Typst reports the label as ambiguous) until one gets a
-// different title.
+// referenced until one gets a slug of its own: an `id` in its data
+// (anchor-id). `devbox run targets <book>` lists a book's slugs.
 #import "changes.typ": deleted
 
 // The book being rendered, set at the start of each chapter by load-book().
@@ -64,6 +64,11 @@
 
 // An anchor for an entry that isn't a heading, in the current book.
 #let anchor(title) = context anchor-in(current-book.get(), title)
+
+// An entry's own target, from its data's `id` (a slug), for an entry whose
+// title another target in the book shares: two spells called Tell Strength
+// (`id: bronze-tell-strength`). Nothing if the entry has no `id`.
+#let anchor-id(data) = if "id" in data { anchor(data.id) }
 
 // A book's chapter: every heading in it gets an anchor, and the book is
 // marked as present, for xref(). load-book() wraps each chapter in this.

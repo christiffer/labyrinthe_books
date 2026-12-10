@@ -45,7 +45,7 @@ Some fighters are trained at monastic centres, often with specific religious or 
 
 Monastic fighters are always principled, well disciplined and find little joy in material wealth. As such this “training” may only be taken by characters of a lawful alignment.
 
-- May buy the ‘Lay Believer’ ability for ½ cost, and may buy True Believer as per Paladin.
+- May buy the ‘[Lay Believer](#evolution-classes:lay-believer)’ ability for ½ cost, and may buy True Believer as per Paladin.
 - Gains Discipline 1/day – Which acts as per a war cry ability but against a listed domination effect, emotion effect or fear effect rather than a stopping effect.
 - Chosen Weapon: Gains +1 cumulative weapon mastery in a weapon type of choice, noted on character card when bought.
 - Due to the well-trained regime those trained from Monastic Orders automatically gain one additional specialist slot from their base class. Should their class not receive Specialist Skill abilities, e.g. Kensai, they may instead choose a specialist from the standard Warrior options.

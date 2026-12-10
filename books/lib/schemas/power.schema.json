@@ -13,6 +13,11 @@
     "title": {
       "type": "string"
     },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+    },
     "stats": {
       "description": "The stats as printed, label to value, in the source's order (e.g. Range, TBLP, Duration, Immunities). A stat printed with no value is an empty string. A stat printed on several rows (e.g. one Available To and Cost per class) is a list, one item per row.",
       "type": "object",

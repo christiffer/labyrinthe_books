@@ -12,6 +12,7 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `new-book.sh`: starts a book from a source rulebook PDF: the folder, `book.yaml`, `main.typ` and the cover (`devbox run new-book`).
 - `source.sh`: prints a book's source PDF as compact text, page by page, or a map of its pages (`devbox run source`).
 - `proof.sh` and `proof.py`: build a book and print the words that differ from the source pages it was transcribed from (`devbox run proof`).
+- `targets.sh`: list the reference targets (slugs) of a book, for writing references (`devbox run targets`; see `books/lib/refs.typ`).
 - `next-version.sh`: prints the next release tag (used by the release workflow).
 - `pr-labels.sh`: prints the labels for a change, `book: <book>` per book it touches and `framework` for anything else (used by the Label workflow).
 - `release-notes.sh`: prints a release's notes, its pull requests grouped by book and framework (used by the release workflow).

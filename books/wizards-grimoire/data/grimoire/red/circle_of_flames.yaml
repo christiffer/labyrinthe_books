@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Circle of Flames"
+stats:
+  Level: 7
+  Colour: "Red"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the salamanders of fire to build for me a circle of flame to surround my foe/me\""
+description: |-
+  **Description:** This creates a circular wall of fire with a 10' radius which surrounds the point indicated by the caster. The wall is immobile and is as high as the ceiling or 40' on an overland adventure. Crossing the circle inflicts 18/3 points of magical fire damage (6 Hits) in the same manner as crossing a Wall of Fire.

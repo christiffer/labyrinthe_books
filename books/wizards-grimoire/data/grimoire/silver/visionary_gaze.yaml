@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Visionary Gaze"
+stats:
+  Level: 3
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "30 seconds"
+  Verbal: "“May the Silver Dragon grant me visions of Knowledge.”"
+description: |-
+  **Description:** Allows the caster to gain a vision as the answer to the next magical informational power used. The vision should be appropriate to the length of answer normally given.

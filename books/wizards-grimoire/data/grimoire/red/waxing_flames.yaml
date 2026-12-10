@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Waxing Flames"
+stats:
+  Level: 3
+  Colour: "Red"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“Let those flames burn bright and merrily... Waxing Flames!\""
+description: |-
+  **Description:** One candle, lantern or other source of fire within range suddenly expands greatly, burning one target of the caster's choice within 3' of it with 18/3 magical fire damage (6 Hits to monsters). The flames quickly subside to normal levels afterwards.

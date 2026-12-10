@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Form Aflame"
+stats:
+  Level: 10
+  Colour: "Red"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Salamanders of fire twist and transform my body to grant fortitude and heat.\""
+description: |-
+  **Description:** This spell grants the caster physical armour class and maximum armour class 12. Also, the wizard may strike with hands and inflict 9 points of magical damage in a similar manner to a Sword of Power (i.e. only dexterity and magical armour class applies, damage is purely magical and flaming) at will for the duration. Full blows are required for these unarmed attacks as normal for unarmed combat, and the damage may not be 'stacked' with normal Unarmed Combat skill. However, if this is possessed the caster's blows may be chosen to be either as above or physical / magical and flaming, inflicting damage at the normal unarmed grade called by the caster.

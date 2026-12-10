@@ -1,0 +1,31 @@
+# Order of the Red Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- fire_dart
+- burn_wood
+- waxing_flames
+- shield_of_power
+- great_shock
+- fireshower
+- fire_trap
+- benevolent_warmth
+- fire_trick
+- lesser_fireball
+- ferowwls_lesser_ashes
+- circle_of_flames
+- enhanced_wall_of_fire
+- thanaurs_sabre_of_fire
+- ferowwls_greater_ashes
+- fire_strike
+- vincenzos_lesser_incineration
+- form_aflame
+- greater_fire_trap
+- chains_of_fire
+- shower_of_flame
+- implosion
+- anar_kadans_firestorm
+- warmth_of_the_fire
+- internal_combustion
+- incineration
+- chains_of_fire_bolt
+- the_dragons_breath
+- flaming_destruction

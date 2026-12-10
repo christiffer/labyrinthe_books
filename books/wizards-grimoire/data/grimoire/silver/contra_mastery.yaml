@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Contra Mastery"
+stats:
+  Level: 8
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Silver Dragon I implore thee, grant me knowledge of that weapon to better defend myself.\""
+description: |-
+  **Description:** This grants the caster defensive knowledge such that they gain the benefit of the Tables Warrior ability of Contra Mastery. As per standard Contra Mastery this spell is rendered useless by abilities such as Unique Fighting Style, et cetera.

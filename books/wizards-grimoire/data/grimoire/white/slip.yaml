@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Slip"
+stats:
+  Level: 3
+  Colour: "White"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the might of Ice... Slip\""
+description: |-
+  **Description:** Target is affected as if by a Trip spell, but need not be moving nor have obstacles in their way.

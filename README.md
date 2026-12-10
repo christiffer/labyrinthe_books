@@ -68,7 +68,7 @@ It picks the next version for the current month, tags the commit, builds every b
 
 The release notes list the pull requests merged since the previous release under each book they change, with a link to that book's changes PDF, and under Framework for everything else. They come from the labels the **Label** workflow puts on every pull request (`book: <book>` for each book it touches, `framework` for anything else): fix a wrong label on the pull request before releasing. `scripts/release-notes.sh <tag>` prints the notes for a release.
 
-You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`). It must be `vYY.MM.N`. A suffix such as `-rc1` publishes it as a pre-release. Every pull request also builds the books: the PDFs and the web site are downloadable artifacts of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch.
+You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`). It must be `vYY.MM.N`. A suffix such as `-rc1` publishes it as a pre-release. Every pull request also builds the books: the PDFs and the web site are downloadable artifacts of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch, with links to the PDF of each changed book and to the same book with its rules changes highlighted.
 
 ## Contributing
 

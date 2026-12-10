@@ -13,6 +13,8 @@
 # build/compare/:
 #   summary.md                   a Markdown table per book (also appended to
 #                                $GITHUB_STEP_SUMMARY when running in CI)
+#   changed.txt                  the books with changed pages, and new books,
+#                                one per line (CI links their PDFs on the PR)
 #   <book>/NNNN-{base,head}.png  base and head images of the changed pages
 #                                (the first 40 per book)
 # This only reports. It always exits 0 unless a build fails.
@@ -77,6 +79,7 @@ ranges() {
 
 rm -rf "$out"
 mkdir -p "$out"
+: >"$out/changed.txt"
 summary="$out/summary.md"
 {
   echo "### PDF comparison against \`$base_ref\` ($base_sha)"
@@ -89,7 +92,11 @@ total_changed=0
 mapfile -t books < <(ls "$work/base" "$work/head" | grep '\.pdf$' | sed 's/\.pdf$//' | sort -u)
 for book in "${books[@]}"; do
   b="$work/base/$book.pdf" h="$work/head/$book.pdf"
-  if [[ ! -f "$b" ]]; then echo "| $book | new book | – |" >>"$summary"; continue; fi
+  if [[ ! -f "$b" ]]; then
+    echo "| $book | new book | – |" >>"$summary"
+    echo "$book" >>"$out/changed.txt"
+    continue
+  fi
   if [[ ! -f "$h" ]]; then echo "| $book | removed | – |" >>"$summary"; continue; fi
 
   page_hashes "$b" "$work/png/$book/base" >"$work/$book.base"
@@ -107,6 +114,7 @@ for book in "${books[@]}"; do
     list="none"
   else
     list="$count: $(ranges <<<"$changed")"
+    echo "$book" >>"$out/changed.txt"
     mkdir -p "$out/$book"
     for n in $(tr ' ' '\n' <<<"$changed" | head -n "$max_images"); do
       p="$(printf '%04d' "$n")"

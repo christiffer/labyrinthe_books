@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disintegrate (Range)"
+stats:
+  Level: 2
+  Colour: "Black"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the power of darkness I disintegrate that...\""
+description: |-
+  **Description:** As Disintegrate (Touch)

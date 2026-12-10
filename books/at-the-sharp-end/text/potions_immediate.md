@@ -8,7 +8,7 @@ On acquiring the basic Making skill for a particular category, certain recipes a
 
 These potions when drunk simply cure the requisite amount of tblp damage.
 
-For poison antidotes, see Poisons below.
+For poison antidotes, see [Poisons](#poison-potions) below.
 
 ### General
 
@@ -34,7 +34,7 @@ Drinker is paralysed for 15 minutes.
 
 Makers of general potions can also manufacture antidotes to the above at exactly the same cost and difficulty. These antidotes only negate the effects of potions, not supernaturally induced effects (e.g. not drowe Blindness).
 
-### Poisons
+<h3 id="poison-potions">Poisons</h3>
 
 **Ingestive Venom ‘2’ – Difficulty Level 2 – Cost 30₲ per dose**\
 **Ingestive Venom ‘4’ – Difficulty Level 4 – Cost 60₲ per dose**\

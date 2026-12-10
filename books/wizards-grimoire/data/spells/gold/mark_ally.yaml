@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Mark Ally"
+id: gold-mark-ally
 stats:
   Level: 0
   Colour: Gold

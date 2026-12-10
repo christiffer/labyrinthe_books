@@ -53,6 +53,11 @@
     "title": {
       "type": "string"
     },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+    },
     "description": {
       "description": "Markdown: the text printed before the rank table.",
       "type": "string"

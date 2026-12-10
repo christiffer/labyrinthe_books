@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Chosen of the Dragon"
+id: chosen-of-the-dragon-ability
 stats:
   Available To: "Any with a Colour of Magic"
   Cost: "60pts"

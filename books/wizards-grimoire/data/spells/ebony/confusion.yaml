@@ -9,6 +9,6 @@ stats:
 description: |-
   **Description:** This stackable spell causes a target affected to become unsure of what they are doing. They regard all around them as potential enemies, but will only initiate violence against those who attack them. They will otherwise take no other action other than to defend themselves. This is a domination effect, not a stopping effect.
 
-  **Note:** This is a stackable Glyph (see *Stackable Glyphs*).
+  **Note:** This is a stackable Glyph (see [*Stackable Glyphs*](#stackable-glyphs)).
 
   **Expertise:** May now cast this spell for 3 mana per rune, and starting at 5 levels of effect.

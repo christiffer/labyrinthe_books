@@ -9,4 +9,4 @@ stats:
 description: |-
   **Description:** Summons an elemental and binds it to a weapon or a shield, making it +0 magic of the same colour as the elemental bound (not however 'fire-based' if a salamander, for example - just red mana). The elemental so bound is considered to be a level '6' elemental and is negated / negates another elemental exactly as an elemental '6' would. If negated then the spell is ended.
 
-  **Note:** See *Elemental Spell Annotations* for an explanation of “… (B) of (A)…”
+  **Note:** See [*Elemental Spell Annotations*](#elemental-spell-annotations) for an explanation of “… (B) of (A)…”

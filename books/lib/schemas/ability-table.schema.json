@@ -18,6 +18,11 @@
         "description": "The index term. \"!\" separates levels, e.g. \"Immunity!Wither\".",
         "type": "string"
       },
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+      },
       "available": {
         "description": "Who can buy it, e.g. \"ALL\" or \"ALL bar Wizard\".",
         "type": "string"

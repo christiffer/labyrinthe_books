@@ -23,6 +23,7 @@ devbox run generate                    # regenerate books/*/data/_files.yaml aft
 devbox run new-book <book> "<Title>" "<Folder>/<File>.pdf"   # start a book from a source rulebook
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
 devbox run proof <book> first-last     # build, then print the words that differ from those source pages
+devbox run targets <book> [regex]      # the reference targets (slugs) of a book; shared ones marked (×n)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
 `scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` (edition, date, font path, book list).
@@ -91,6 +92,25 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
   - `power-entry(data)`: a neuronic ability, spell, miracle or evocation (`{title, stats, description}`): its stats (Range, TBLP, Duration, …) two to a row above the description.
 
+### References (#36)
+`books/lib/refs.typ`. Every heading, and every power or indexed ability in a table, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`).
+- In Markdown prose, a reference is a link to `#<slug>` (same book) or `#<book>:<slug>` (another book): `see [*Stackable Glyphs*](#stackable-glyphs)`, `[Evaluate](#at-the-sharp-end:evaluate)`. In a chapter, `#xref("<book>:<slug>")[text]`.
+- It prints its text as written. It is a link when the target is in the document: the same book in a PDF, any book on the site. In a PDF, a reference within the book is followed by the target's page: "see *Stackable Glyphs* (p. 23)". A reference to another book in a PDF, or to a book not in the repository yet, is plain text, and becomes a link when the book arrives.
+- A reference to a book in the document with no such target fails the build (a typo, a renamed heading): a book's PDF checks its own references, and the site (so `devbox run check`) checks them all. So does a slug that two targets in one book share.
+- `scripts/changes.py` keeps a link's `](#…)` outside its change marks.
+
+Writing references:
+- **When:** whenever text points the reader at another section, entry or table ("see Teleport above", "as per the Incineration spell", "(see *Stackable Glyphs*)", "Evaluate (see 'At the Sharp End')"), in a conversion or a content change. Link the words that name the target, and leave the rest of the wording as it is: "above"/"below" and a book's name stay. The source's page numbers ("on page 8", "(page 86)") go, because the PDF prints the right page itself.
+- **Finding the slug:** `devbox run targets <book> [regex]` lists a book's targets and marks the shared ones `(×n)`. Pick the target the source means, not just one with a matching name: "the Tell Strength spell listed above" in Bronze magic is the Bronze one.
+- **A shared title:** give the entry you mean an `id:` of its own (the line after `title:`, in any power, class, race or status file, or beside an ability row's `index`), e.g. `id: bronze-tell-strength`, and reference that. A heading takes one as a label: `== Cold Rage <cold-rage-skill>` in a chapter, and in Markdown the heading written as HTML, `<h2 id="cold-rage-skill">Cold Rage</h2>` (cmarker ignores `{#id}`). It renders the same.
+- **Another book:** use its folder name, `#en-garde:rovfuger`. For a book not in the repository yet, use the folder name it will get (its title in kebab-case) and your best guess at the slug. It prints as text until the book arrives, and then the build tells you if the guess was wrong.
+- **Leave as text:**
+  - a pointer to a whole book ("see Words from Above") with no section to point at;
+  - a pointer outside the rulebooks: add it to that publication's issue (the Handbook #100, the Almanac #101, the Manufacturers' Guide and makes system #102, the forums and wiki #103, Divine Guidance #104, World of Primus #105, the Companion #106), or open one for a publication that has none;
+  - one with no target to pick: the name is ambiguous or missing, or only "above", "this book" or "the tables ability" says where. Add it to #107; rewording it to name the target is a content change, not something to do in passing.
+- **Use YAML quotes** when a value would start with a link: `description: '[Cold Rage](#en-garde:cold-rage-skill) (as per …)'`. A plain YAML value can't start with `[`.
+- **Check:** build the book (`devbox run build <book>`) for references within it, and `devbox run site` for references to other books.
+
 ### Web site (#20)
 `books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books. It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks and turn `grid` into a CSS grid; anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.
 
@@ -117,7 +137,7 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.
 
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
-- Rules-content problems (typos, wording, suspect values, `TO DO`s) go in the content-pass issue (#14). Don't fix them in framework PRs.
+- Rules-content problems (typos, wording, suspect values, `TO DO`s) go in an issue: the content pass (#14) is closed, so add them to an open issue on the same subject or open one. Don't fix them in framework PRs.
 - Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
 
 ## Licensing

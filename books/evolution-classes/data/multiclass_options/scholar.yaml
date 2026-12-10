@@ -14,7 +14,7 @@ levels:
       Gains Identify Rune at will, after 5 seconds study reveals the nature and effect of any Rune of Power or similar Rune, including level of effect. Now counts as a power user for helping in rituals, etc.
   - level: 4
     description: |-
-      Gains Read Languages skill, as per Scout skill. This does not allow the use of Mana or Spirit scrolls, unless the character is in the Scout bracket already, in which case they gain the skill and advance in level as appropriate to this multi-class (e.g. 3rd level casting once 6th level is reached).
+      Gains [Read Languages](#at-the-sharp-end:read-languages) skill, as per Scout skill. This does not allow the use of Mana or Spirit scrolls, unless the character is in the Scout bracket already, in which case they gain the skill and advance in level as appropriate to this multi-class (e.g. 3rd level casting once 6th level is reached).
   - level: 5
     description: |-
       Knowledge of the Arcane – x1/2 levels may receive an answer from the referee to a question regarding the details of a ritual, supernatural marking or event, or similar appropriately supernatural occurrences. This is knowledge remembered as a result of past studies, and sensible assumptions made, in the manner of a Lucky Idea. The answer can be up to 7 useful words in length, and is entirely at the ref’s discretion (40, 3)

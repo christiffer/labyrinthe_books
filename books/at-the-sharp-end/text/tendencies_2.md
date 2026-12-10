@@ -60,7 +60,7 @@ Gains:
 Whatever their outlook, churches need those that kill with stealth. While the Evil faiths may be more open about it, often the martial churches of light will have “Blessed Assassins” that serve them. The Temple Assassin’s first loyalty is to the church and the religion, above all others. When purchased, the individual must choose a religion to align to, which must be of the appropriate alignment.
 
 - Gains Lay Believer in the chosen religion, and as such is bound by its ethos/restrictions.
-- Gains an innate True Believer (as Paladin ability in En-Garde).
+- Gains an innate [True Believer](#en-garde:true-believer) (as Paladin ability in En-Garde).
 - Temple Assassins start the adventure with 10 spirits worth of standard scrolls (dungeon temp), inscribed with miracles that are on the church’s base list.
 - May choose to claim guild benefits from the church as a professional guild (if able to claim guild benefits).
 - If a Temple Assassin is ever excommunicated, then they permanently lose all benefits from this Tendency.

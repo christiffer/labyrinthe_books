@@ -9,7 +9,7 @@ stats:
   Gesture: "Point at target"
   Verbal: "\"By the power of my spirits, I curse you!\" or \"May my evil spirits' spite, aid thy might\""
 description: |-
-  This miracle, if cast with the first verbal, reduces the target’s dexterity armour class by 2 for 24 hours (as per Temporary Curse above). If cast with the second verbal instead it increases the targets dexterity armour class by 2 for 1 hour as long as the target is evil and does not act in a goodly manner for the duration of the miracle.
+  This miracle, if cast with the first verbal, reduces the target’s dexterity armour class by 2 for 24 hours (as per [Temporary Curse](#temporary-curse) above). If cast with the second verbal instead it increases the targets dexterity armour class by 2 for 1 hour as long as the target is evil and does not act in a goodly manner for the duration of the miracle.
 
   This miracle may also be used to curse objects. A cursed object now contains a faint spirit, and is not capable of inflicting spiritual damage nor can it be used block purely spiritual attacks. It is however warded from effects that would destroy it such as Shatter.
 

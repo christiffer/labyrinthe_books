@@ -7,6 +7,6 @@ stats:
   Duration: "5 Minutes"
   Verbal: "“Fool, feel the might of true power Limb Thrall”"
 description: |-
-  **Description:** This is a level-based stackable spell, with resistances applying as listed under the Tell Strength spell listed above. All other effects of the spell are as the spell Thrall, below, but it applies to only one limb at a time. The casting wizard may have more than one Limb Thrall active at a time.
+  **Description:** This is a level-based stackable spell, with resistances applying as listed under the [Tell Strength](#bronze-tell-strength) spell listed above. All other effects of the spell are as the spell [Thrall](#thrall), below, but it applies to only one limb at a time. The casting wizard may have more than one Limb Thrall active at a time.
 
-  **Note:** This is a stackable Glyph (see *Stackable Glyphs*).
+  **Note:** This is a stackable Glyph (see [*Stackable Glyphs*](#stackable-glyphs)).

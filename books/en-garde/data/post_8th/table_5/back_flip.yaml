@@ -4,4 +4,4 @@ stats:
   Cost: "30pts*(Max 2)"
   Available To: "Monk"
 description: |-
-  As per Salmon Leap, but may only be used backwards.
+  As per [Salmon Leap](#salmon-leap), but may only be used backwards.

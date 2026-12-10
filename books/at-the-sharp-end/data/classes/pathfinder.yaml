@@ -32,6 +32,6 @@ tables:
       - [7, '\-', One specialist skill]
       - [8, '\-', One specialist skill]
 levels_note: |-
-  Maximum Armour Class is 7 for Pathfinders. Pathfinders may utilise light and medium armour, and may not acquire the ability to wear heavy armour (except via the Facility with Armour (Table 4)). They do not have the ability to use a shield, but can gain it later.
+  Maximum Armour Class is 7 for Pathfinders. Pathfinders may utilise light and medium armour, and may not acquire the ability to wear heavy armour (except via the [Facility with Armour](#facility-with-armour) (Table 4)). They do not have the ability to use a shield, but can gain it later.
 post_8th: |-
   Pathfinders buy as 1st Class Pathfinder.

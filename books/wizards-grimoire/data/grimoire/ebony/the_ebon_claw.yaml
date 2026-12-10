@@ -7,6 +7,6 @@ stats:
   Duration: "Instant"
   Verbal: "“Ebony Drake, creature of pain, wild powers unfettered and raw, strike down this fool, with thy Ebon Claw.”"
 description: |-
-  **Description:** This spell requires a 2-handed touch to the target within 5 secs of completing the verbal. It inflicts 48tblp damage as per Pain, and causes the target to be held in suffering, unable to act for a further 10seconds as per a stasis, against which immunities/resistances to Pain also apply.
+  **Description:** This spell requires a 2-handed touch to the target within 5 secs of completing the verbal. It inflicts 48tblp damage as per [Pain](#pain), and causes the target to be held in suffering, unable to act for a further 10seconds as per a stasis, against which immunities/resistances to Pain also apply.
 
   **Note:** Resistances to Pain and Ebony magic apply as normal.

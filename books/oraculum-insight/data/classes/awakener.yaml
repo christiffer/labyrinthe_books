@@ -40,7 +40,7 @@ tables:
 levels_note: |-
   An Awakeners maximum armour class is 7. They may only ever wear Light Armour and cannot use a shield without buying the ability post 8th.
 
-  The Pathfinder Standard Skills available are listed in “At the Sharp End”, however they may never acquire Read Glyphs, Read Languages, Rec Mana or Rec Spirit.
+  The [Pathfinder Standard Skills](#at-the-sharp-end:standard-scout-skills) available are listed in “At the Sharp End”, however they may never acquire Read Glyphs, Read Languages, Rec Mana or Rec Spirit.
 
   They may select their Weapon Specialist skill from the below list:
 
@@ -56,7 +56,7 @@ levels_note: |-
 post_8th: |-
   Awakeners may acquire abilities available to Pathfinders, but they will not learn the ability to make anything. They can also acquire certain neuronic abilities. They are considered to be in both the Scout and the Neuronic class brackets.
 
-  As a scout subclass they may learn ‘Tendencies’ as listed in ‘At the Sharp End’.
+  As a scout subclass they may learn ‘[Tendencies](#at-the-sharp-end:scout-tendencies)’ as listed in ‘At the Sharp End’.
 
   Awakeners may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Awakeners.
 post_8th_tables:

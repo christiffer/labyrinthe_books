@@ -34,7 +34,7 @@ ranks:
   - rank: 5
     effects: |-
       When on "Holy Ground" (referee's discretion) the Ritter suffers -2 maximum armour class from the discomfort.\
-      The area of effect of a Rite of the Bright God (see Words from Above) counts as holy ground for this purpose.\
+      The area of effect of a [Rite of the Bright God](#words-from-above:rite-of-the-bright-god) (see Words from Above) counts as holy ground for this purpose.\
       Is now a level 2 Undead name "Minor Drachyul"
   - rank: 6
     effects: |-

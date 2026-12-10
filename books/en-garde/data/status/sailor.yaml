@@ -20,6 +20,6 @@ stages:
     table: 7
     cost: "+ 40"
     effects: |-
-      Boarding Action 1/day – Acts as per a Salmon Leap but allows the Character to deliver a non-damaging blow to one person at the end of it causing them to suffer a Knock Down.
+      Boarding Action 1/day – Acts as per a [Salmon Leap](#salmon-leap) but allows the Character to deliver a non-damaging blow to one person at the end of it causing them to suffer a Knock Down.
 notes: |-
   May buy extra Walk through Waters at 40 points each, max 2, Repel Boarders at 30 points each max 3, and Boarding Action at 50 points max 1.

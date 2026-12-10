@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: Improved Detect Magic
+id: improved-detect-magic-glyph
 stats:
   Level: 2
   Colour: Grey

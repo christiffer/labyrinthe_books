@@ -124,7 +124,7 @@
   available: ALL
   cost: 100
   description: |-
-    Bound to the City – The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per Kallah beggar. However they may not belong to Social or Political guilds as their only loyalties are to the city
+    Bound to the City – The character is bound to the chosen city as one of their Kallah. They gain Kallah benefits as per [Kallah beggar](#at-the-sharp-end:kallah-beggar). However they may not belong to Social or Political guilds as their only loyalties are to the city
 - index: Brute
   available: All bar Ogre and Troll
   cost: 50

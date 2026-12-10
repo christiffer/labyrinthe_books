@@ -27,4 +27,4 @@ The Witch Doctor gains the racial talents of his race as normal and should this 
 ### Post 8th Development
 
 - Unless specified otherwise Witch Doctors advance as per 1st Class Wizards.
-- They do however have different multi-class options available, which are detailed in the multiclass book supplement: ***Evolution: Classes***
+- They do however have different multi-class options available, which are detailed in the multiclass book supplement: [***Evolution: Classes***](#evolution-classes:multi-class-options)

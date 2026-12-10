@@ -7,7 +7,7 @@ description: |-
 
   Hedge Valdstayn are possible, however do not gain the abilities of Defend the Master, Shield the Master or Stand by the Master. Such Hedge Valdstayn are deemed to serve some cult within one of the smaller baronies who do maintain the rites which create the magical shielding (armour class). A Hedge Valdstayn may spend 50 points post eight to name another Hedge character (not a Valdstayn) as their master, and thus gain the abilities lost for not being a member of the Circle. Obviously the disadvantages for the death of a Circle member above now apply to the death of the new Master.
 
-  For details on Hedge, the Circle, and Baronial Characters see Evolution: Races
+  For details on [Hedge, the Circle](#evolution-races:circle-and-hedge), and Baronial Characters see Evolution: Races
 tables:
   - title: Skills and Life Points
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]

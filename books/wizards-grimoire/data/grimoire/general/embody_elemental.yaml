@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Embody Elemental"
+id: general-embody-elemental
 stats:
   Level: 10
   Colour: "Ele bar grey"
@@ -20,4 +21,4 @@ description: |-
 
   **Note:** Embodying an elemental does not grant immunity to spiritual effects in any manner, nor any abilities bar those listed above.
 
-  **Note:** See *Elemental Spell Annotations* for an explanation of “… (B) of (A)…”
+  **Note:** See [*Elemental Spell Annotations*](#elemental-spell-annotations) for an explanation of “… (B) of (A)…”

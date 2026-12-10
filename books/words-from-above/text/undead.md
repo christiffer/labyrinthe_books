@@ -54,7 +54,7 @@ Once summoned a wraith will not return to its plane unless:
 - It has been controlled and ordered to return to its plane.
 - The miracle’s duration expires.
 
-A wraith can also walk through walls and cause fear by touch, at will. When leaving a wall it suffers a two second disorientation period during which it cannot move and is invulnerable to damage, but can be targeted by non-damaging effects. A wraith cannot attack whilst any part of it is in a wall. The fear induced by a wraith causes the victim to run away from that wraith if that wraith can be seen, and is generally as per the Cause Fear miracle.
+A wraith can also walk through walls and cause fear by touch, at will. When leaving a wall it suffers a two second disorientation period during which it cannot move and is invulnerable to damage, but can be targeted by non-damaging effects. A wraith cannot attack whilst any part of it is in a wall. The fear induced by a wraith causes the victim to run away from that wraith if that wraith can be seen, and is generally as per the [Cause Fear](#cause-fear) miracle.
 
 ## Wight
 

@@ -8,7 +8,7 @@ entries:
   - available: Orc or Goblin
     cost: 40
     description: |-
-      Cowardice - may not become immune to fear by any means - but fear in All its forms always affects the character as per the cause fear miracle
+      Cowardice - may not become immune to fear by any means - but fear in All its forms always affects the character as per the [cause fear](#words-from-above:cause-fear) miracle
   - available: Orc or Goblin
     cost: 100
     description: Immunity to Olfactory Attacks (smelly stuff!)

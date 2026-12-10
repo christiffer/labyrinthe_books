@@ -16,15 +16,15 @@ description: |-
   5\) The elemental is immune to offensive effects/attacks based upon its own element.\
   6\) The elemental gains additional powers based upon its native element. All these effects are non-dispellable, except first by dispelling the Bind Elemental:-
 
-  Sylph: May fly, as per the Walk on Air (Self) spell.\
+  Sylph: May fly, as per the [Walk on Air (Self)](#walk-on-air-self) spell.\
   Gnome: Gains 1/2 effect sharp weapon blows.\
   Shade: Benefits from an Ally Darkness effect and causes Disintegrate (T) by blow.\
-  Sprite: Radiates magical light, as per the Light (R) spell.\
+  Sprite: Radiates magical light, as per the [Light (R)](#light-range) spell.\
   Undine: The undine can change its shape and appearance upon the casting of this spell to anything that could reasonably be simulated using the Passive Illusion spell. This change is illusory but cannot be disbelieved, although True Sight and similar will reveal the undine for what it is. The statistics and powers of the undine do not change, and if the shape chosen is smaller than a halfling it may not inflict damage.\
-  Salamander: Ignites all it touches, as per the Ignite (T) spell and inflicts additional magical fire damage as per the Fireblade spell. This is cumulative with other increases from Arm Elemental and similar spells.
+  Salamander: Ignites all it touches, as per the [Ignite (T)](#ignite-touch) spell and inflicts additional magical fire damage as per the [Fireblade](#fireblade) spell. This is cumulative with other increases from Arm Elemental and similar spells.
 
   The spell may be bought by any Elemental Colour Wizard for their own colour of elemental.
 
   **Special:** Grey Wizards and Sorcerers may use the spell on any Elemental however it does count as a 6 mana spell.
 
-  **Note:** See *Elemental Spell Annotations* for an explanation of “… (B) of (A)…”
+  **Note:** See [*Elemental Spell Annotations*](#elemental-spell-annotations) for an explanation of “… (B) of (A)…”

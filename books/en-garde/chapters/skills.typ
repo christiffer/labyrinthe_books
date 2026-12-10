@@ -1,7 +1,7 @@
 #import "/books/lib/components.typ": titled-table
 #import "/books/lib/markdown.typ": prose
 
-= Warrior Specialist Skills
+= Warrior Specialist Skills <warrior-specialist-skills-chapter>
 
 #prose(read("../text/skills.md"))
 

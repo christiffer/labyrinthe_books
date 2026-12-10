@@ -7,4 +7,4 @@ stats:
   Duration: "Instant"
   Verbal: "“Mighty powers of cold freeze the ground around me! Sheet of Ice”"
 description: |-
-  **Description:** All creatures within 20', excluding the caster, are affected by a Slip spell, as above.
+  **Description:** All creatures within 20', excluding the caster, are affected by a [Slip](#slip) spell, as above.

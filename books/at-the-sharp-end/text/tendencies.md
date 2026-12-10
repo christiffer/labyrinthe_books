@@ -1,4 +1,4 @@
-These can be considered as similar in concept to Priestly Spheres, or even to some extent wizardly colours of mana. Scouts are not required to select one of these tendencies, but may choose to do so with the requisite advantages and disadvantages listed. The cost and availability to each class of these tendencies is listed below. They are only available to 1st-class Scout classes, in any case.
+These can be considered as similar in concept to Priestly Spheres, or even to some extent wizardly colours of mana. Scouts are not required to select one of these tendencies, but may choose to do so with the requisite advantages and disadvantages listed. The cost and availability to each class of these tendencies is [listed below](#tendency-costs-and-availability-by-class). They are only available to 1st-class Scout classes, in any case.
 
 Possessing the ability to buy as a 1st Class X does not allow a character to purchase a Tendency as if they were a 1st Class X. This follows the same rule as per multi-classing: In order to buy a Tendency a character must be of a class listed as able to buy the Tendency. This may affect non-standard rebirths.
 

@@ -63,7 +63,7 @@ versions:
         description: Starts each adventure with one dose of Protection from Psionics potion (25, 3).
 notes:
   - |-
-    Further details on potion types and their effects please check the Scout Handbook, **At the Sharp End**.
+    Further details on potion types and their effects please check the Scout Handbook, [**At the Sharp End**](#at-the-sharp-end:potion-making).
 post_6th:
   - description: |-
       May for 10pts per Difficulty Level of a potion type gain a Well Equipped Batch of that type. This cost is halved if the purchaser possesses the recipe already themselves.

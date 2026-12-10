@@ -10,6 +10,7 @@
 // table of contents, as a show rule over the book's body.
 #import "index.typ": make-index
 #import "changes.typ": change-bars, changes-summary, show-changes
+#import "refs.typ": book-chapter
 
 #let book(
   title: none,
@@ -138,7 +139,8 @@
 // A book's metadata and chapters, from books/<name>/book.yaml:
 // `(name, title, cover, chapters: ((name, body), ..))`. `cover` is the image's
 // root-relative path. A chapter's body is its chapters/<name>.typ, and the
-// chapter "index" is book-index().
+// chapter "index" is book-index(). Each chapter's headings are reference
+// targets (refs.typ).
 #let load-book(name) = {
   let dir = "/books/" + name + "/"
   let meta = yaml(dir + "book.yaml")
@@ -148,9 +150,9 @@
     cover: dir + meta.cover,
     chapters: meta.chapters.map(chapter => (
       name: chapter,
-      body: if chapter == "index" { book-index() } else {
+      body: book-chapter(name, if chapter == "index" { book-index() } else {
         include dir + "chapters/" + chapter + ".typ"
-      },
+      }),
     )),
   )
 }

@@ -9,7 +9,7 @@ description: |-
 levels:
   - level: 1
     description: |-
-      Wardpact creatures of own race, or non-human side of race (e.g. Ogres may pact Ogres and Half Ogres), at will (as per Ancient Folk ability, level-based at 8th level).
+      [Wardpact](#evolution-races:ward-pacts) creatures of own race, or non-human side of race (e.g. Ogres may pact Ogres and Half Ogres), at will (as per Ancient Folk ability, level-based at 8th level).
   - level: 2
     description: Cold Rage x1/2 levels (50, 3).
   - level: 3

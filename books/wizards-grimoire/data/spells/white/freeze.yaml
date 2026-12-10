@@ -9,6 +9,6 @@ stats:
 description: |-
   **Description:** This spell freezes one target creature, so that they are frozen in place and cannot move for the duration of the spell.
 
-  **Note:** This is a stackable Glyph (see *Stackable Glyphs*).
+  **Note:** This is a stackable Glyph (see [*Stackable Glyphs*](#stackable-glyphs)).
 
   **Expertise:** If expertly cast the 1st Rune of Freeze works on targets with 5 levels of resistance or below and each rune only costs 5 mana.

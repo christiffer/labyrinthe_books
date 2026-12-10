@@ -90,6 +90,13 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
   - `power-entry(data)`: a neuronic ability, spell, miracle or evocation (`{title, stats, description}`): its stats (Range, TBLP, Duration, …) two to a row above the description.
 
+### References (#36)
+`books/lib/refs.typ`. Every heading, and every power or indexed ability in a table, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`).
+- In Markdown prose, a reference is a link to `#<slug>` (same book) or `#<book>:<slug>` (another book): `see [*Stackable Glyphs*](#stackable-glyphs)`, `[Evaluate](#at-the-sharp-end:evaluate)`. In a chapter, `#xref("<book>:<slug>")[text]`.
+- It prints its text as written. It is a link when the target is in the document: the same book in a PDF, any book on the site. In a PDF, a reference within the book is followed by the target's page: "see *Stackable Glyphs* (p. 23)". A reference to another book in a PDF, or to a book not in the repository yet, is plain text, and becomes a link when the book arrives.
+- A reference to a book in the document with no such target fails the build (a typo, a renamed heading): a book's PDF checks its own references, and the site (so `devbox run check`) checks them all. A slug that two targets in one book share can't be referenced until one is renamed.
+- `scripts/changes.py` keeps a link's `](#…)` outside its change marks.
+
 ### Web site (#20)
 `books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books. It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks and turn `grid` into a CSS grid; anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.
 

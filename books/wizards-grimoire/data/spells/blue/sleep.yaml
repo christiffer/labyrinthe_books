@@ -9,6 +9,6 @@ stats:
 description: |-
   **Description:** This spell causes one target creature with no more than 4 levels of resistance, to fall magically asleep for 5 minutes. During this period it is not possible to awaken the victim by any mundane non-magical means, such as shaking or striking, et cetera.
 
-  **Note:** This is a stackable Glyph (see *Stackable Glyphs*).
+  **Note:** This is a stackable Glyph (see [*Stackable Glyphs*](#stackable-glyphs)).
 
   **Expertise:** If expertly cast the 1st Rune of Sleep works on targets with 5 levels of resistance or below and each rune only costs 5 mana.

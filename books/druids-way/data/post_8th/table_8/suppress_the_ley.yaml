@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Suppress the Ley"
+stats:
+  Cost: "75pts*"
+  Max: 2
+  T: 8
+  Available To: "Any First Class"
+description: |-
+  With 30 seconds ritual may cause a single EP warding/inanimate EP object to cease to function while the Druid concentrates on it and for 10 seconds afterwards. Costs 1 EP per 30 seconds (or part of) that it is suppressed.

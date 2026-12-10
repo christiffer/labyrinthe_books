@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "x3 Meditation Rate"
 stats:
-  Cost: "100pts"
+  Cost: "+100pts"
   T: 10
   Available To: "Any First Class"
 description: |-

@@ -5,7 +5,7 @@ stats:
   Range: Touch
   Gesture: Touch recipient
   Duration: Instant
-  Pre Requisites: Greater Druidic or Slow Heal
+  Pre Requisites: Greater Druidic Heal or Slow Healing
   Fields: Spring, Rivers, Mother Nature
   Verbal: “Child of the World how badly you fare, but you may rest easy in my care. Water heal this ravaged one, Earth regrow the shattered bone, Fire seal the wounds of strife, and Air flow in and renew life”
 description: |-

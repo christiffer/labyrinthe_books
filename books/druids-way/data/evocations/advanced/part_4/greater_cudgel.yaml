@@ -6,7 +6,7 @@ stats:
   Gesture: Touch weapon
   Duration: 5 minutes
   Pre Requisites: Cudgel
-  Fields: Summer, Forest, Horned Man
+  Fields: Summer, Forests, Horned Man
   Verbal: “May Earthpower infuse this Club, may it strike hard and deep”
 description: |-
   **Notes:** As per Cudgel, except the empowered weapon must be used in 2 hands, and can inflict any of Shatter, Knock Back or Knock Down on a blow but at most once per 10 seconds. If cast upon a weapon that already has a Cudgel evocation active upon it, this only costs 5 EP (not with any other reductions in casting cost).

@@ -6,7 +6,7 @@ stats:
   Gesture: Touch tree
   Duration: Adventure
   Pre Requisites: Forest Shift
-  Fields: Forest, Father of the World
+  Fields: Forests, Father of the World
   Verbal: “May the world’s strength bind us together that we may walk entwined”
 description: |-
   **Notes:** Target tree is considered a “memorised location” for the purposes of the Forest Shift evocation (or similar). Post adventure may choose to learn this location by spending points on it in the normal way, but if done this location should be purchased immediately after being awarded points for that adventure. Requires 30 seconds examining the Tree.

@@ -6,7 +6,7 @@ stats:
   Gesture: Point
   Duration: 5 minutes
   Pre Requisites: None
-  Fields: Forest, Father of the World
+  Fields: Forests, Father of the World
   Verbal: “[Plant type] of the [terrain type] heed my call”
 description: |-
-  **Notes:** This is a stacking evocation, costing 1EP per level of resistance of the target plant. EP reductions apply to total EP cost. It can only be cast on a “natural plants” (though it may be used on animate versions of them, such as Animated Trees) and then only effecting up to the caster’s level. This evocation is equivalent to 4EP for the purpose of learning this evocation. i.e. 30pts.
+  **Notes:** This is a stacking evocation, costing 1EP per level of resistance of the target plant. EP reductions apply to total EP cost. It can only be cast on a “natural plants” (though it may be used on animate versions of them, such as Animated Trees) and then only affecting up to the caster’s level. This evocation is equivalent to 4EP for the purpose of learning this evocation. i.e. 30pts.

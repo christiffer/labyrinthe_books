@@ -19,3 +19,5 @@ References to flesh-and-blood within this book generally exclude elvenkind and f
 For the purposes of abilities within this book, ‘elemental’ includes fire, air, earth and water but not light or dark.
 
 No Earthpower cost reduction within this book allows an Evocation to be reduced below one Earthpower.
+
+An ability whose cost is marked with an asterisk (\*) may be purchased any number of times, unless it states a maximum.

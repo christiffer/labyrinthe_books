@@ -2,11 +2,11 @@
 title: Ironskin
 stats:
   Level: "8/8"
-  Range: Caster
+  Range: Self
   Gesture: Touch own head with both hands
   Duration: 5 minutes
   Pre Requisites: Stoneskin (Self)
   Fields: Mountains, Horned Man
   Verbal: “May the strength of the greatest mountains be upon me now, may my body be armoured in the toughest rock, my muscles be hard as diamond and my skin as strong as iron. The natural power fills me and defends me.”
 description: |-
-  **Notes:** This evocation armours the recipient such that they take only 1pt of damage per damage grade. Thus 1 point from a single, 3 from a triple 5 from a quin. This defence only applies against blows with no supernatural component however. Whilst this evocation is active, the caster may only travel at ½ speed and may not run, but may still fight at full speed. It is not standardly possible to benefit from this evocation and any form of active parry ability –since this evocation clearly does not allow ‘free movement’.
+  **Notes:** This evocation armours the caster such that they take only 1pt of damage per damage grade. Thus 1 point from a single, 3 from a triple 5 from a quin. This defence only applies against blows with no supernatural component however. Whilst this evocation is active, the caster may only travel at ½ speed and may not run, but may still fight at full speed. It is not standardly possible to benefit from this evocation and any form of active parry ability –since this evocation clearly does not allow ‘free movement’.

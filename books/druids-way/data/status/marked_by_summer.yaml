@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Marked by Summer
 description: |-
-  It is common for Druids to understand how Summer effects the natural world, how it changes plants and animals, how the scorching heat can be a weapon or how the blessed sun can be used to grow crops. Those closest to it begin to understand why these things happen and how to draw from them.
+  It is common for Druids to understand how Summer affects the natural world, how it changes plants and animals, how the scorching heat can be a weapon or how the blessed sun can be used to grow crops. Those closest to it begin to understand why these things happen and how to draw from them.
 stages:
   - stage: One
     cost: 50

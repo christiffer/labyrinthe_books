@@ -2,7 +2,7 @@
 title: Conjure Cloud
 stats:
   Level: 5
-  Range: Caster
+  Range: Self
   Gesture: Point to the sky
   Duration: 5 minutes
   Pre Requisites: Predict Weather

@@ -6,7 +6,7 @@ stats:
   Gesture: Indicate area the wall will grow
   Duration: 5 minutes
   Pre Requisites: Wall of Thorns
-  Fields: Spring, Forest, Father of the World
+  Fields: Spring, Forests, Father of the World
   Verbal: “Powers of Earth grow for me a wall of brambles!”
 description: |-
   **Notes:** As Wall of Thorns, but if pushed through inflicts not only 24/4 but also a dose of BV 6 to any transgressor. This wall has 300 sharp or fire only HTK. These poisons cannot ever heal damage or grant any other system benefit, unless their target has an ability that specifically mentions this evocation ~ this means that even if a target would normally be healed by poison they are not healed by this evocation.

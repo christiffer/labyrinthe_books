@@ -2,11 +2,11 @@
 title: Meld With Earth
 stats:
   Level: 7
-  Range: Caster
+  Range: Self
   Gesture: None
   Duration: 5 minutes
   Pre Requisites: Stoneskin (Self)
-  Fields: Autumn, Mountain, Father of the World
+  Fields: Autumn, Mountains, Father of the World
   Verbal: “Powers of earth embrace me and grant me shelter”
 description: |-
   **Notes:** The caster is drawn into the earth he is standing on for the duration of the spell. Whilst active the Druid is deemed not to exist for any purpose bar observation, the Druid may perceive during this time but cannot prematurely end the evocation. Recognise Earthpower ability will reveal the presence of the Druid.

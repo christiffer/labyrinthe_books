@@ -6,7 +6,7 @@ stats:
   Gesture: Point
   Duration: 5 minutes
   Pre Requisites: Control Animal
-  Fields: Winter, Forest, Father of the World
+  Fields: Winter, Forests, Father of the World
   Verbal: “[Animal type] of the [terrain type] know not fear nor anger and be calmed by my presence”
 description: |-
   **Notes:** This evocation serves to calm a target such that a natural animal will consider the caster to be no threat. The target animal will normally allow the caster, and any travelling companions who are recipients of the 0 EP evocation “Joining”, to pass them by without harm. Can only be cast on a natural animal of up to the caster’s level. If the target animal is a part of a group of similar animals (a family of bears, a wolf pack, herd of cattle etc) then this evocation will affect all members of that group present when the evocation was cast. This evocation will go down should the caster or any of their companions actively behave in a threatening manner towards any target affected by this evocation.

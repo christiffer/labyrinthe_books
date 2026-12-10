@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Thug
+description: |-
+  Thugs are the bully boys, rousters and bouncers for the shadowy underworld of the streets of the Empire. They have some of the skills of a Pathfinder, but have a more rough-and-ready attitude which has led to the development of some combat skills. However, this extra time spent in pursuit of martial skill, and their general attitude towards life, means that they will not manufacture potions.
+
+  Allowable races are listed within the life scale section at the end of this book. Most commonly found on the streets of the Empire are Human and city Orcs (Orcs have the same life scale as listed below).
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 28, 9, 0]
+      - [2, 32, 11, 0]
+      - [3, 36, 12, 1]
+      - [4, 40, 14, 1]
+      - [5, 44, 16, 1]
+      - [6, 48, 17, 1]
+      - [7, 52, 19, 2]
+      - [8, 56, 21, 2]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O + U skill, "-"]
+      - [2, MP skill, One standard skill]
+      - [3, E skill, "-"]
+      - [4, H skill, "-"]
+      - [5, B skill, Unarmed combat]
+      - [6, "", One Warrior skill\*]
+      - [7, "", One standard skill]
+      - [8, 1st mastery O-class weapon, One specialist skill]
+levels_note: |-
+  Maximum Armour Class is 8. May wear light and medium as per Pathfinder and may use a shield [U skill].
+
+  \*This is a Warrior specialist skill, exactly as per those available to Warriors, from the following list:
+
+  **Weapon Mastery**\
+  By means of training and practice, the Thug may become more skilled with any one specific weapon, e.g. Broadsword, Handmace, Battleaxe, Bastard Sword, Spear, etc. This mastery means that one grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the character may be chosen, including ‘B’ class weapons.
+
+  **Smithing**\
+  This skill allows the Thug to manufacture weapons and armour.
+
+  Unlike other specialist skills, this skill costs 1000grulls to learn as the thug sets up a smithy. The cost of armour made by the character is only 10 grulls per location per point of A/C (e.g. AC 3 all over is 210 grulls). The cost of the skill mostly comprises the cost of materials wasted in getting used to the equipment and preparing the forge. Thus another individual could not benefit from the forge without similar expenditure. The amount of equipment the character with this skill may manufacture is 700 grulls per weekly visit to Labyrinthe. It is assumed that a Smith will adjust and make running repairs to their own armour, preventing wear and, as such, someone with this skill does not lose adventure ‘uses’ on their own armour. Standardly weapons in Labyrinthe are assumed to be free, but in cases where it may matter a Smith can manufacture a weapon at 1/3 of the ‘bought price’.
+
+  **Enhanced Reflexes**\
+  By means of rigorous training, the Thug may learn greater agility in combat, thus giving him a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of dexterity armour class available post eighth on table one and may only be taken once. Note: If you are a class which naturally gains innate DAC, this extra DAC will stack with the DAC that you already have. This skill is sometimes referred to as Dexterity Training.
+
+  **+6/2 Stamina**\
+  By means of rigorous exercise and training the Thug may become extremely fit. This fitness has the effect of giving him an extra 6 total body life points, and an extra 2 life points per location. It does not however increase his level for resisting magic or spirits. This skill may only be taken once by a character.
+post_8th: |-
+  Thugs may buy abilities as per Thug, and [non-1st class] Pathfinder; however they may not acquire potion recipes or the ability to make potions.

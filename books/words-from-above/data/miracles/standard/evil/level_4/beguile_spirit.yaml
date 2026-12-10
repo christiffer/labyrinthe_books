@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Beguile Spirit
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "5 minutes"
+  Gesture: "Pass hands in front of target’s face"
+  Verbal: "\"Spirit I am the embodiment of all you revere!\""
+description: |-
+  This miracle causes the spirit of the victim to believe that the priest is the victim's hero. The victim will generally carry out ANY task for the priest with the exception of suicide and acts strongly against their alignment. The victim is not spiritually mastered and therefore retains free will and all his powers. This should be role-played appropriately by those involved.
+
+  This miracle only works on those whose level is less than the caster’s. This miracle does not affect the undead.

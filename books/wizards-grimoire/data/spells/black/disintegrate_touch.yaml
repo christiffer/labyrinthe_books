@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disintegrate (Touch)"
+stats:
+  Level: 1
+  Colour: "Black"
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By the power of darkness I disintegrate this...\""
+description: |-
+  **Description:** This spell will disintegrate one normal (non-magical or non-spiritual) item with a volume of less than 27 cubic feet.

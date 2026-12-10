@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Extinguish (Range)"
+stats:
+  Level: 1
+  Colour: "Black"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“Embodiment of darkness go to there... Extinguish!\""
+description: |-
+  **Description:** See Extinguish (Touch)

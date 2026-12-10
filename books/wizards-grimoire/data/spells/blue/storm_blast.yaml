@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Storm Blast"
+stats:
+  Level: 3
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the powers of air and thunder, storm blast\""
+description: |-
+  **Description:** This spell inflicts 12 total body life points (TBLP) of damage and two to each location (loc) on one character or 4 hits to a monster. Magical Armour class may be applied to this at 6/1 per point.
+
+  **Expertise:** After first casting within a one-minute period Storm Blast may now be cast for one mana point less. So a Storm Blast costs 3 mana, but 5 Storm Blasts unleashed in succession would cost 3+2+2+2+2= 11 mana rather than 15 mana. Once Table 10 is reached, Storm Blast becomes a 2-mana glyph to cast in all ways.

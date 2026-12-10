@@ -7,8 +7,28 @@
   - "/books/druids-way/data/classes/forest_guardian_skills.yaml"
   - "/books/druids-way/data/classes/high_druid_life.yaml"
   - "/books/druids-way/data/classes/high_druid_skills.yaml"
+"evocation_fields":
+  - "/books/druids-way/data/evocation_fields/evocation_fields.yaml"
 "evocations/standard":
   - "/books/druids-way/data/evocations/standard/control_animal.yaml"
+"evocations_by_field/aspects":
+  - "/books/druids-way/data/evocations_by_field/aspects/shadow_of_the_dawn.yaml"
+  - "/books/druids-way/data/evocations_by_field/aspects/mother_nature.yaml"
+  - "/books/druids-way/data/evocations_by_field/aspects/father_of_the_world.yaml"
+  - "/books/druids-way/data/evocations_by_field/aspects/horned_man.yaml"
+  - "/books/druids-way/data/evocations_by_field/aspects/keeper_of_the_winds.yaml"
+"evocations_by_field/season":
+  - "/books/druids-way/data/evocations_by_field/season/winter.yaml"
+  - "/books/druids-way/data/evocations_by_field/season/spring.yaml"
+  - "/books/druids-way/data/evocations_by_field/season/summer.yaml"
+  - "/books/druids-way/data/evocations_by_field/season/autumn.yaml"
+"evocations_by_field/terrain":
+  - "/books/druids-way/data/evocations_by_field/terrain/deserts.yaml"
+  - "/books/druids-way/data/evocations_by_field/terrain/forests.yaml"
+  - "/books/druids-way/data/evocations_by_field/terrain/rivers.yaml"
+  - "/books/druids-way/data/evocations_by_field/terrain/skies.yaml"
+  - "/books/druids-way/data/evocations_by_field/terrain/mountains.yaml"
+  - "/books/druids-way/data/evocations_by_field/terrain/cities.yaml"
 "talismans":
   - "/books/druids-way/data/talismans/spring_talisman.yaml"
   - "/books/druids-way/data/talismans/autumn_talisman.yaml"

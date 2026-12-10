@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Summer
+columns: ["", ""]
+rows:
+  - ["Barkskin (2)", "Cleansing Fire (6)"]
+  - ["Cudgel (4)", "Dawn’s Light (6)"]
+  - ["Fire’s Touch (4)", "Forest Shift (7)"]
+  - ["Greater Cudgel (7)", "Handfire (1)"]
+  - ["Oak Nature (6)", "Oaken Spear (6)"]
+  - ["Predict Weather (1)", "Quake (4)"]
+  - ["Resist Cold (4)", "Searing Flame (3)"]
+  - ["Shower of Flame (3)", "Stout Branches (5)"]
+  - ["Swarm of Flies (10)", "Toughened Hide (6)"]

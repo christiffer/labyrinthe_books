@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Major Prayer"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Communications"
+  Range: "Self"
+  Duration: "30 seconds"
+  Gesture: "Touch temple"
+  Verbal: "“Spirits of knowledge I ask thee, answer me this …..”"
+description: |-
+  Acts as a single question from a Greater Communication miracle.

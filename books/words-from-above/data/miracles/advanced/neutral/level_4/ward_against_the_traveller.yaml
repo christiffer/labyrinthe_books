@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Ward Against the Traveller"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Major Warding"
+  Range: "As Prot"
+  Duration: "15 minutes"
+  Gesture: "As protection from spirits."
+  Verbal: "“Spirits of protection I invoke thee permit not those travelling the worlds to pass.”"
+description: |-
+  This acts as per a stronghold in all ways, including the need for the caster to remain inside it. However rather than stopping a specific alignment it instead bars against anyone with a spirit that is using supernatural means of transport (shifting, walking through walls/floors etc.) from crossing it.

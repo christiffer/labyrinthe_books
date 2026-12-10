@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spirit Shift"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Instant (2 secs phase in)"
+  Gesture: "Point at destination"
+  Verbal: "“By the power of my spirits let me be taken there!”"
+description: |-
+  This miracle instantly transports the priest and his possessions across the indicated distance of up to 20' in a similar manner to the 6mp standard Blue Wizard Spell Blink. This includes the 2 seconds disorientation upon arrival.

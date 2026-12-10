@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Mass Halt"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Minor forces"
+  Range: "10ft radius"
+  Duration: "10 seconds"
+  Gesture: "Throw hands out"
+  Verbal: "“Halt I command thee all be still!”"
+description: |-
+  Causes everyone (allies and foes) within the radius to suffer a Halt miracle affecting those lower than the caster’s level. This does not affect the undead.

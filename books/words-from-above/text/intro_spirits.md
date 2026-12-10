@@ -6,7 +6,7 @@ Sharp weapons are also troublesome to spirits; the intentional shedding of blood
 
 ## Magic and Spirits
 
-Magic and spirits do not mix well – indeed they fail to recognise each other. In a change it is now possible for priests to benefit from spells without them fading when spiritual powers are used, and for wizards to benefit from miracles. It should be noted that Priest Classes do not gain the ability to utilise magical items as standard, this now includes Spiritual Warriors. A priest may only gain such an ability by entering the wizard bracket by some means, normally pathing.
+Magic and spirits do not mix well – indeed they fail to recognise each other. Even so, priests may benefit from spells without them fading when spiritual powers are used, and wizards may benefit from miracles. It should be noted that Priest Classes do not gain the ability to utilise magical items as standard; this includes Spiritual Warriors. A priest may only gain such an ability by entering the wizard bracket by some means, normally pathing.
 
 ## Power Points [Spirits]
 

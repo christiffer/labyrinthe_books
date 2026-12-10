@@ -3,7 +3,7 @@ title: "Sword of Power"
 stats:
   Level: 6
   Colour: "Red"
-  Range: "20'"
+  Range: Caster
   Duration: "5 Minutes"
   Verbal: "“Into my hands I call forth fire, blade, hilt and guard. Sword of power I conjure thee to scorch my enemies”"
 description: |-

@@ -4,4 +4,4 @@ stats:
   Available To: "1st Class Wizard or 1st Class Warlock with Ivory as a colour"
   Cost: "100pts"
 description: |-
-  Gains a 1 mana reduction in casting 1st -4th Level Ivory spells; 2 mana reduction in casting 5th-7th; 3 mana reduction in casting 8th-11th; and 4 mana reduction in casting 12 mana or higher-cost spells. This only stacks with Expertise. This ability is lost if ever ceases to be bound by the Ivory code.
+  Gains a 1 mana reduction in casting 1st -4th Level Ivory spells; 2 mana reduction in casting 5th-7th; 3 mana reduction in casting 8th-11th; and 4 mana reduction in casting 12 mana or higher-cost spells. This stacks only with Expertise. This ability is lost if the user ever ceases to be bound by the Ivory code.

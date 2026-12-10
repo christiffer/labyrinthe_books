@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Greater Shield [Self] and [Other]"
 stats:
-  Level: "-"
+  Level: "6 (Self), 8 (Other)"
   Colour: "Gold"
   Range: "Self / Touch"
   Duration: "5 Minutes"

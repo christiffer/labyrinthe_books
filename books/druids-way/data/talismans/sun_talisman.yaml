@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Sun Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Any"
+description: |-
+  The evocation Handfire can now be cast with a fifteen minute duration, and the conjured fire can move up to twenty feet from the caster. It also no longer requires concentration to maintain. Any evocation that can only be cast in sunlight, bright light or near to a light source may now be cast as long as both caster and target are within three feet of a Handfire.

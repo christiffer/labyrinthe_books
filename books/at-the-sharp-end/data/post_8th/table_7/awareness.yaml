@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Awareness"
+stats:
+  Cost: "+60pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From Combat-Wary: Grants +2 DAC non-stacking with Blesses, Curses, Watchings or similar.

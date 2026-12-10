@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: '+ 6 (from +3) DAC for Force Majeure'
+stats:
+  Cost: '+50pts'
+  T: 10
+  Available To: Assassin
+description: |-
+  Grants +6 DAC solely for the purposes of Force Majeure.

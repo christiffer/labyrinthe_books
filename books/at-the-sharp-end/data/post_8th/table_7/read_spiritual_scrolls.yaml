@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Read Spiritual Scrolls"
+stats:
+  Cost: "150pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From the ability to read magical scrolls using Read Glyphs and Languages, may now read spiritual scrolls of miracles up to half the user’s skill level in read Glyphs and Languages (round up). These scrolls must be of the appropriate alignment as per a Priest, i.e. LG, NG, CG & LN characters may only read good or neutral spirit scrolls and CN, LE, NE & CE may only read neutral or evil spirit scrolls. NN characters may read neutral spirit scrolls and choose to align to use either good or evil scrolls however if they then multi-class to Priest they are still bound by this choice.

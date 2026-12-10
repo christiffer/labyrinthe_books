@@ -82,7 +82,8 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - `book-index()`: the Index chapter. A book places it with `index` in its `book.yaml` chapters.
 - `load-book(name)` reads `books/<name>/book.yaml` and includes its chapters; `book-pdf(name)` renders it with `book()`, a page break between chapters.
 - `components.typ`:
-  - `ability-table(data, n)`: an ability table (`[{index, available, cost, description}]`). It adds index entries.
+  - `ability-table(data, n)`: a post-8th ability table (Available To, Description, Cost), the one style every book's post-8th tables use. Rows are `{index?, available, cost, description}` or powers (`{title, stats, description}`, see `power-entry`): a power's title goes in bold above its description, and a stat with a list (one Available To and Cost per class) gets a row per item beside one description. It adds index entries.
+  - `race-table(data)`: a race's post-8th table (`{title, prerequisite?, entries}`), headed "Tribal Table 1 (0pts)".
   - `class-entry(data)`: a full class: title, description, levels, `versions` or `tables`, `notes`, `post_6th`, `post_8th` and `post_8th_tables`.
   - `titled-table(data)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).

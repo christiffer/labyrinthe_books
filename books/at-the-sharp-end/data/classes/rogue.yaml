@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Rogue
+description: |-
+  The Rogue is possibly either a mage too lazy to study who dropped out from school and took up thievery, or a Pathfinder with a natural talent for magic. In either case, they have a fair degree of magical skill and knowledge, and have also picked up various techniques of the Pathfinder. Their learning on the ways of magic makes them a useful addition to a group when dealing with magical problems.
+
+  Rogues have innate mana, but may not buy glyphs from the desk; rather they must gain all their glyphs as specialists - even grey ones - and are limited to five, exactly as a wizard. In addition a rogue starts off with Detect Magic as a cantrip. Rogues are no longer required to be able to read mana glyphs.
+
+  Magical spells are cast as a wizard of an equivalent level, including the reading of magical scrolls.
+
+  Rogues may be Faeries, Elves, Draves, Half-Elven or Human. Elven Rogues are not able to use spells of their opposite colour.
+tables:
+  - title: Human Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 24, 8, 0]
+      - [2, 27, 9, 0]
+      - [3, 29, 10, 1]
+      - [4, 32, 11, 1]
+      - [5, 35, 12, 1]
+      - [6, 37, 13, 1]
+      - [7, 40, 14, 2]
+      - [8, 42, 15, 2]
+  - columns: [Level, Weapon Skill, Ability, Mana]
+    rows:
+      - [1, O skill, Recognise Mana, 1]
+      - [2, '\-', Read Glyphs and Languages, 3]
+      - [3, H skill, One standard skill, 6]
+      - [4, '\-', "", 10]
+      - [5, E skill, One standard skill, 15]
+      - [6, '\-', "", 21]
+      - [7, '\-', One standard skill, 28]
+      - [8, 1st mastery in an O class weapon, One specialist skill, 36]
+levels_note: |-
+  A Rogue’s maximum AC is 7.
+
+  They do not possess the skill to use shields.
+
+  Rogues may not use spirit items of any sort.
+
+  Rogues are allowed to wear any light or medium armour however they do have metal restrictions as below. They may never acquire the ability to wear heavy armour.
+
+  A Rogue’s metal allowance is 2 ‘O’ class weapons worth of metal, or a suit of studded leather and a dagger.
+
+  They may not acquire the scout ability to use spirit items, nor read spiritual scrolls. They are in both the Wizard and Scout brackets.
+post_8th: |-
+  Rogues progress post 8th as Rogue, [non-1st class] Pathfinder, and magically as Any [see the Wizards Grimoire for the magical talents].

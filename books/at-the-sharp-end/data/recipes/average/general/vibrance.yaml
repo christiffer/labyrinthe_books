@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Vibrance
+stats:
+  Difficulty Level: 5
+  Cost per dose: 120G
+  Ingredients: Merry Woundwort, Cloudweaver’s Essence
+description: |-
+  To learn this recipe must also have the Discern and Make Healing Potion skills. This
+  potion has no real effect when drunk, but 5 minutes later the drinker is cured 12 tblp as
+  per a 12pt healing potion.

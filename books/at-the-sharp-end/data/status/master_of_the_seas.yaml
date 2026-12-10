@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Master of the Seas
+description: |-
+  A life on the high seas. Be it as a pirate, trader, member of the rather poor Imperial Navy, or something else. The scout lives for the sea breeze and salty water.
+
+  Requirements – Any Scout subclass.
+stages:
+  - stage: "One: Mariner"
+    cost: 40pts
+    table: 1
+    effects: |-
+      Gains a physical Neuro-Balance 1/day.\
+      Now suffers ½ effect Drown and similar effects.
+  - stage: "Two: Sea-Man"
+    cost: "+90"
+    table: 5
+    effects: |-
+      Gains a second Neuro-Balance innate.\
+      Gains a physical Walk through Water (self) 1/day\
+      Physical Rope Trick 1/day
+  - stage: "Three: Sailor"
+    cost: "+60"
+    table: 7
+    effects: |-
+      Now gains a permanent physical Neuro-Balance.\
+      Gains Immunity to Drown and similar effects.\
+      May buy extra innates of Walk Through Water (self) at 30 points each, max 3, and extra innates of Rope Trick at 20 points each, max 3.

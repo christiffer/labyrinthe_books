@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Master Ambush
+stats:
+  Cost: '+75pts'
+  T: 11
+  Available To: (1st Class) Assassin, Pathfinder, Kallah Beggars
+description: |-
+  From Greater Ambush. Ambush now grants + 2 grades on the first blow and + 1 grade on the second.

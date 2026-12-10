@@ -8,9 +8,9 @@ Capital letters are represented by turning the letter through ninety degrees but
 
 // The source's PDF prints its Ogham in a plain font (the Ogham font wasn't
 // embedded). Its tables leave J, K, V, W and X blank, the letters the
-// Beth-Luis-Fearn font (books/lib/fonts/) has no glyph for, so this is that
-// font (#47).
-#let font = "Beth-Luis-Fearn"
+// Beth-Luis-Fearn font (books/lib/fonts/Ogham.ttf) has no glyph for, so this
+// is that font (#47).
+#let font = "Ogham"
 #let ogham(t) = {
   let t = text(font: font, fallback: false, t)
   context if target() == "html" { html.frame(t) } else { t }

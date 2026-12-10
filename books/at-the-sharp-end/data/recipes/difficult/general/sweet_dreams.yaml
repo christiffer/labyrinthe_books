@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Sweet Dreams"
+stats:
+  Difficulty Level: 9
+  Cost per dose: "300G"
+  Ingredients: ""
+description: |-
+  The imbiber must spend 30 secs in a calm and rested location preparing to drink this potion (else it will have no effect). Once drunk it causes the drinker to fall into a very deep sleep, from which they cannot be woken by ANY means. Should they suffer any damage, be significantly moved or similar the beneficial effects of this potion fail – but the target remains helplessly asleep. After 15 mins the effect breaks and the drinker receives 30 mins worth of meditation. This potion will work with published abilities that increase the targets meditation rate – but not any that reduce time or influx regularity. No benefits are gained should the target not ‘sleep’ for the full required duration. It is not possible to benefit from this potion more than once in any 3 hour period.

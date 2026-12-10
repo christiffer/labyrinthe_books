@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Stealthy
+stats:
+  Cost: '+100pts'
+  T: 11
+  Available To: (1st-class only) Thug, Assassin, Pathfinder, Beggar
+description: |-
+  From Even Greater Stealth: Now applies to any form of own innate ‘chameleon’ used. Not from Items.

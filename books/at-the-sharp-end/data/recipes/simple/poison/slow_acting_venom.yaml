@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Slow-Acting Venom"
+stats:
+  Difficulty Level: "+1"
+  Cost per dose: "+50%"
+  Ingredients: "Galeb Duhr’s Blood"
+description: |-
+  May alter any poison for which the recipe is known, so that rather than kicking in as normal the poison only begins to take effect after 8 hours. During this time the victim will still discern as poisoned, and can be cured as normal. Unlike a normal poison, no ill-effects or sensations are experienced until the poison takes effect, giving the victim no warning unless the poison is identified in their system by an expert.

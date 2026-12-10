@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Rowan Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  If they have a Life’s Memories evocation cast upon a staff, that staff becomes completely indestructible by any means, and can be ‘called to hand’ from up to twenty feet away at will for 3 TBLP. The staff also counts as a tree for the purposes of the Forest Shift evocation.

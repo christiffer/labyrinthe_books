@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Dispel Magic 6 – 10"
 stats:
-  Level: "-"
+  Level: "6–10"
   Colour: Grey
   Range: "20’"
   Duration: "Instant / 5 Minutes"
   Verbal: "“By my might and the powers that be dispel... (X)!” (where X is the Dispel level)"
 description: |-
-  **Description:** For further details on dispels please consult the relevant section on page 8, and Dispel Magic 1 – 5 on page 11.
+  **Description:** For further details on dispels please consult the relevant section, *Dispels*, and Dispel Magic 1 – 5.

@@ -3,7 +3,7 @@ title: "Super Snowball"
 stats:
   Level: 5
   Colour: "White"
-  Range: ""
+  Range: Self
   Duration: "5 Seconds"
   Verbal: "“I call the might of ice and frost into my hand... Super Snowball”"
 description: |-

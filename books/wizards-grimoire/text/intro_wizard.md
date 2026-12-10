@@ -1,6 +1,6 @@
 Spears and staffs can be held in two hands but will only deliver single damage.
 
-Human life scale is above. For other races, and for information on which races can be wizards, please refer to the summary section at the end of this book.
+Human life scale is above. For other races, and for information on which races can be wizards, please refer to *Appendix I: Life Scales and Possible Combinations*.
 
 Wizards have the ability to wear light and medium armour, however as per the section on Metal Allowance below, generally they will wear no more than stiff leather armour. Wizards do not have the skill to use a shield, but may acquire it, and the ability to wear heavy armour, later.
 
@@ -30,7 +30,7 @@ A wizard may learn the following spells only:
 
 1. All spells of his own colour.
 2. All grey spells.
-3. A maximum of five spells total of other standard spells from other colours, called 'specialist glyphs'. These cannot be purchased for grulls, and may only be acquired from teaching scrolls or the teachings of powerful wizards. Multiple runes (see Stackable Glyphs on page 8) of the same spell only fill one specialist slot.
+3. A maximum of five spells total of other standard spells from other colours, called 'specialist glyphs'. These cannot be purchased for grulls, and may only be acquired from teaching scrolls or the teachings of powerful wizards. Multiple runes (see *Stackable Glyphs*) of the same spell only fill one specialist slot.
 4. Wizards may not learn spells of the colour opposite to their own.
 5. It is only possible for a wizard to purchase spells of his own colour, or grey, from the Desk, and only when preparing for an adventure.
 

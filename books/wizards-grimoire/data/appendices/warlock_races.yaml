@@ -3,7 +3,7 @@
 columns: ["", ""]
 rows:
   - ["Alfar", "Gain life as Alfar Archer and must follow racial restrictions on colours available."]
-  - ["Ancient Folk", "Gain life as Sorcerer."]
+  - ["Ancient Folk", "Gain life as Ancient Folk Sorcerer."]
   - ["Blauz", "Gain life as Human."]
   - ["Calabrim", "Gain life as Human."]
   - ["Half-Elves", "Gain life as Human."]

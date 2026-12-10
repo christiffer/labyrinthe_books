@@ -4,4 +4,4 @@ stats:
   Available To: "1st Colour Ivory Wizard, 1st Colour Ivory Warlock"
   Cost: "30pts"
 description: |-
-  1/day: If casts Enhance Weapon (see page 33) whilst under the effects of an Ivory Warrior spell the Enhance Weapon spell lasts the duration of the Ivory Warrior spell, to a maximum of 30 minutes. This only applies to totally normal duration of runes of Ivory Warrior.
+  1/day: If casts Enhance Weapon whilst under the effects of an Ivory Warrior spell the Enhance Weapon spell lasts the duration of the Ivory Warrior spell, to a maximum of 30 minutes. This does not apply if the duration of the Ivory Warrior runes has been extended.

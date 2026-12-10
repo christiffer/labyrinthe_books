@@ -4,7 +4,7 @@ stats:
   Level: 6
   Colour: "White"
   Range: "20'"
-  Duration: "5 Minutes"
+  Duration: Instant
   Verbal: "“By the powers of the brightest light I smite thee... Laser Bolt!”"
 description: |-
   **Description:** By casting this spell the wizard creates a beam of light of great intensity that inflicts 24 magical points total body damage and 4 per location to one player. It does 8 hits to a monster. Only MAC may be applied versus the damage from this spell, with each point of MAC reducing the damage by 6/1.

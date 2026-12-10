@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
-title: "Apprentice Bonding"
+title: "Apprentice Bonding (Apprentice)"
 stats:
   Available To: "1st Class Wizard"
   Cost: "15pts"

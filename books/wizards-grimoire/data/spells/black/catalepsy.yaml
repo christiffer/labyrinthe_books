@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Catalepsy"
 stats:
-  Level: 6
+  Level: "6s"
   Colour: "Black"
   Range: "20'"
   Duration: "5 Minutes"
@@ -9,6 +9,6 @@ stats:
 description: |-
   **Description:** This spell causes one target creature that has no more than 4 levels to fall into a cataleptic state, i.e. Fall unconscious as if in a coma.
 
-  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8)
+  **Note:** This is a stackable Glyph (see *Stackable Glyphs*)
 
   **Expertise:** If expertly cast, the 1st Rune of Catalepsy affects at 5 levels resistance, and each rune only costs 4 mana

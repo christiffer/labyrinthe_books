@@ -15,9 +15,6 @@
   - "/books/druids-way/data/conclaves/blood_sacrificed.yaml"
   - "/books/druids-way/data/conclaves/protectors.yaml"
   - "/books/druids-way/data/conclaves/imperial_nature.yaml"
-"druidic_script":
-  - "/books/druids-way/data/druidic_script/capital_letters.yaml"
-  - "/books/druids-way/data/druidic_script/lower_case.yaml"
 "evocation_fields":
   - "/books/druids-way/data/evocation_fields/evocation_fields.yaml"
 "evocation_lists":

@@ -11,3 +11,8 @@
   licence. Repaired with fontTools so Typst loads it: its OS/2 table was
   version 0 (now 4), it had no PostScript name, and its Mac name records said
   "Spirit Runes - Blocked" (now "Spirit Runes", as the Windows ones say).
+- `Beth_Luis_Fearn.ttf`: Beth-Luis-Fearn, the Ogham in *The Druids Way*,
+  rendered by `cipher-table("Beth-Luis-Fearn")`. "© 1995 by Curtis Clark, free
+  for personal use" (from the font's name table); it has no glyphs for J, K,
+  V, W and X, which the source leaves blank. Repaired with fontTools so Typst
+  loads it: its OS/2 table was version 0 (now 4).

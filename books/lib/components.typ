@@ -385,19 +385,30 @@
 
 // A letter-substitution cipher: A–Z, each beside its glyph in `font`, in two
 // halves side by side (A–M, N–Z), as printed for the Calabrim 'Scratching
-// Tongue'. `font` must be one the build ships (books/lib/fonts/).
-#let cipher-table(font) = {
-  let letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
-  let cell(l) = (
-    text(size: 20pt, weight: "bold")[#l],
-    text(font: font, size: 20pt, fallback: false)[#l],
-  )
+// Tongue'. `letters` gives other letters (e.g. lower case) in the same layout.
+// `blank` lists letters the font has no glyph for: their glyph cell is left
+// empty rather than showing the font's placeholder. `font` must be one the
+// build ships (books/lib/fonts/).
+#let cipher-table(font, letters: "ABCDEFGHIJKLMNOPQRSTUVWXYZ", blank: "") = {
+  let letters = letters.clusters()
+  let half = calc.ceil(letters.len() / 2)
+  let cell(l) = if l == none { ([], []) } else {
+    (
+      text(size: 20pt, weight: "bold")[#l],
+      if l in blank.clusters() { [] } else {
+        text(font: font, size: 20pt, fallback: false)[#l]
+      },
+    )
+  }
   cipher-frame(block(breakable: false, table(
     columns: (1fr,) * 4,
     align: center + horizon,
     inset: 8pt,
-    ..range(13)
-      .map(i => (..cell(letters.at(i)), ..cell(letters.at(i + 13))))
+    ..range(half)
+      .map(i => (
+        ..cell(letters.at(i)),
+        ..cell(letters.at(i + half, default: none)),
+      ))
       .flatten(),
   )))
 }

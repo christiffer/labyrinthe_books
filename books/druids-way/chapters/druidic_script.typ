@@ -1,5 +1,4 @@
-#import "/books/lib/components.typ": titled-table
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": cipher-table
 
 = Appendix Three: Druidic Script
 
@@ -7,12 +6,20 @@ The knowledge that Druids hold is passed on through oral tradition, often storie
 
 Capital letters are represented by turning the letter through ninety degrees but these are often not used.
 
-// The source meant the Ogham columns and the examples below to be set in an
-// Ogham font, but its PDF prints them in an ordinary sans-serif font (the
-// Ogham font was not embedded), so they show Latin letters. They are
-// transcribed as printed (#47).
-#each-file(yaml("../data/_files.yaml"), "druidic_script", titled-table)
+// The source's PDF prints its Ogham in a plain font (the Ogham font wasn't
+// embedded). Its tables leave J, K, V, W and X blank, the letters the
+// Beth-Luis-Fearn font (books/lib/fonts/) has no glyph for, so this is that
+// font (#47).
+#let font = "Beth-Luis-Fearn"
+#let ogham(t) = {
+  let t = text(font: font, fallback: false, t)
+  context if target() == "html" { html.frame(t) } else { t }
+}
 
-‘The Horned Man’ would be The Horned Man with capitals or the horned man without.
+#cipher-table(font, blank: "JKVWX")
 
-Likewise ‘Powers of Nature’ is rendered as Powers of Nature with capitals and powers of nature without.
+#cipher-table(font, letters: "abcdefghijklmnopqrstuvwxyz", blank: "jkvwx")
+
+‘The Horned Man’ would be #ogham[The Horned Man] with capitals or #ogham[the horned man] without.
+
+Likewise ‘Powers of Nature’ is rendered as #ogham[Powers of Nature] with capitals and #ogham[powers of nature] without.

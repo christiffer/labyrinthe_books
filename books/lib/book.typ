@@ -10,6 +10,7 @@
 // table of contents, as a show rule over the book's body.
 #import "index.typ": make-index
 #import "changes.typ": change-bars, changes-summary, show-changes
+#import "theme.typ"
 
 #let book(
   title: none,
@@ -28,7 +29,8 @@
     paper: "a4",
     header: context {
       if counter(page).get().first() > 1 {
-        align(right, title)
+        set text(10pt, fill: theme.muted)
+        align(right, smallcaps(title))
       }
     },
     footer: context {
@@ -50,43 +52,50 @@
   )
 
   set text(
-    font: "Liberation Serif",
+    font: theme.body-font,
+    fill: theme.ink,
     size: 12pt,
   )
+  set table(stroke: 0.6pt + theme.rule)
 
   // Cover page: the art fills the page above the logo and title, at most 90%
-  // of its width, in its own proportions.
+  // of its width, in its own proportions. Under it "Labyrinthe" and the title
+  // in red, as Cities and Wilds prints them, then the edition.
   if cover != none {
     set image(width: 100%, height: 100%, fit: "contain")
     align(center, block(width: 90%, height: 1fr, cover))
   }
   align(center, image("assets/labyrinthe.jpeg", width: 15%))
-  text(17pt, weight: "bold", align(center, smallcaps([Labyrinthe])))
+  align(center, par(leading: 0.5em, [
+    #text(36pt, theme.display[Labyrinthe])
+    #linebreak()
+    #text(18pt, fill: theme.accent, upper(title))
+  ]))
   align(center, par([
-    #text(13pt)[*#title*]
+    #set text(11pt, fill: theme.muted)
+    Edition #version · #date
     #linebreak()
-    #text(12pt)[Edition: #version]
-    #linebreak()
-    #text(12pt)[#date]
-    #linebreak()
-    #text(12pt)[© The Labyrinthe Club Ltd.]
+    © The Labyrinthe Club Ltd.
   ]))
   if changes != none {
     pagebreak()
     changes-summary(changes)
   }
 
-  // Heading styles: each level distinct, getting smaller and less formal.
-  //   1 chapter: large bold small caps, centred
-  //   2 entry (a race, a class, a status): bold small caps, centred
-  //   3 section within an entry: bold italic, centred
-  //   4 sub-section: bold italic, left
+  // Heading styles: each level distinct, getting smaller and less formal,
+  // in the Cities and Wilds style (theme.typ).
+  //   1 chapter: the display face, large, red, centred
+  //   2 entry (a race, a class, a status): the display face, red, centred
+  //   3 section within an entry: small caps, red, centred
+  //   4 sub-section: bold italic, red, left
   //   5+ minor heading: italic, left
   let heading-style(
     size,
     weight: "bold",
     style: "normal",
     caps: false,
+    display: false,
+    fill: theme.accent,
     centred: true,
   ) = it => block(
     width: 100%,
@@ -95,20 +104,36 @@
     sticky: true,
   )[
     #set align(if centred { center } else { left })
-    #set text(size, weight: weight, style: style)
-    #if caps { smallcaps(it.body) } else { it.body }
+    #set text(size, weight: weight, style: style, fill: fill)
+    #if display { theme.display(it.body) } else if caps {
+      smallcaps(it.body)
+    } else { it.body }
   ]
-  show heading.where(level: 1): heading-style(17pt, caps: true)
-  show heading.where(level: 2): heading-style(14pt, caps: true)
-  show heading.where(level: 3): heading-style(12.5pt, style: "italic")
+  show heading.where(level: 1): heading-style(26pt, display: true)
+  show heading.where(level: 2): heading-style(19pt, display: true)
+  show heading.where(level: 3): heading-style(
+    14pt,
+    weight: "regular",
+    caps: true,
+  )
   show heading.where(level: 4): heading-style(
-    11.5pt,
+    12pt,
     style: "italic",
     centred: false,
   )
   show heading: it => if it.level >= 5 {
-    heading-style(11pt, weight: "regular", style: "italic", centred: false)(it)
+    heading-style(
+      11.5pt,
+      weight: "regular",
+      style: "italic",
+      fill: theme.ink,
+      centred: false,
+    )(it)
   } else { it }
+
+  // Contents: chapters in red, as Cities and Wilds lists them.
+  show outline.entry.where(level: 1): set text(fill: theme.accent)
+  show outline.entry.where(level: 1): set block(above: 1em)
 
   pagebreak()
 

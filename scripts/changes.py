@@ -14,7 +14,7 @@ file that differs from OLD_BOOKS with its changes marked word by word:
 
 A deletion is wrapped in U+E001 … U+E002 and an insertion in U+E003 … U+E004.
 These private-use characters never appear in the sources; books/lib/changes.typ
-turns them into red, struck-through or plain, text. A marked run is always
+turns them into blue, struck-through or plain, text. A marked run is always
 plain text within one line: Markdown or Typst markup next to a change stays
 outside the markers (an insertion keeps its formatting, a deletion drops it),
 so the marked sources still parse as they did.

@@ -2,13 +2,14 @@
 //
 // scripts/changes.sh marks the sources (via scripts/changes.py): deleted text
 // is wrapped in U+E001 … U+E002 and inserted text in U+E003 … U+E004. These
-// rules turn the marks into red text, struck through when deleted, and leave a
+// rules turn the marks into coloured text (theme.typ's `change-colour`, blue),
+// struck through when deleted, and leave a
 // `<change>` marker for the margin bars and the list of changed pages. An
 // ordinary build has no marks, so none of this applies to it.
 
 #let deleted = regex("\u{e001}[^\u{e002}]*\u{e002}")
 #let inserted = regex("\u{e003}[^\u{e004}]*\u{e004}")
-#let change-colour = rgb("#d00000")
+#import "theme.typ": change-colour
 
 #let unmark(s) = s.replace(regex("[\u{e001}-\u{e004}]"), "")
 
@@ -27,7 +28,7 @@
   body
 }
 
-// A red bar in the left margin beside each change on the current page. For
+// A bar in the left margin beside each change on the current page. For
 // the page's `foreground`.
 #let change-bars() = context {
   let page = here().page()
@@ -52,7 +53,7 @@
   ])
   v(1em)
   [This edition shows every change to the rules text since *#base*.
-    #text(fill: change-colour)[Added text is red.]
+    #text(fill: change-colour)[Added text is blue.]
     #text(fill: change-colour, strike[Removed text is struck through.])
     A #box(rect(width: 2.5pt, height: 0.9em, fill: change-colour)) bar in
     the left margin marks each line with a change.]

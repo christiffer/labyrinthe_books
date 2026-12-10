@@ -3,7 +3,7 @@
 - Alfar follow the rules as per Half Elves, but can only be Spiritual Warriors and Pure Priests.
 - Ancient Folk and Silver Folk may only be Pure Priests, Warrior Priests or Spiritual Warriors.
 - Elysians may be Pure Priests or Hospitallers.
-- Orcs may only be Shaman, Spiritual Warriors and Wayfinders,
+- Orcs may only be Shaman, Spiritual Warriors and Wayfinders
 - Goblins may only be Shaman and Wayfinders as starting classes.
 - Barbarians may be Shamans, Spiritual Warriors and Wayfinders as starting classes, gaining life as normal humans of the class.
 - Trolls and Ogres may only be Shamans as starting spiritual classes.

@@ -1,9 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Immunity to Non-Standard Undead Touch Effects"
 stats:
-  Available To: "1st-class priests"
-  Cost: "225pts"
+  Available To: ["1st-class priests", "ALL"]
+  Cost: ["225pts", "300pts"]
 description: |-
-  **Available To:** ALL | **Cost:** 300pts
-
   Grants immunity to all undead touch effects except for Freeze, Paralysis, Level Drain, Disease and Fear.

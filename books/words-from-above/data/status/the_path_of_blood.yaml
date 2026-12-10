@@ -42,7 +42,7 @@ ranks:
 costs:
   - class: Pure Priest
     costs: [20, 40, 120, 140, 200, 250, 265, 325, 375, 500, 575, 775]
-  - class: Spirit Warrior
+  - class: Spiritual Warrior
     costs: [20, 40, 50, 70, 130, 180, 200, 270, 350, 425, 440, 650]
   - class: Other Priest
     costs: [40, 60, 150, 170, 230, 280, 295, 360, 430, 550, 640, 750]

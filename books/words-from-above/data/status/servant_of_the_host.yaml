@@ -15,7 +15,7 @@ stages:
     table: 5
     effects: |-
       Gains Attract Evil 1/day – Draws all Evil spirits within 20ft to the user.\
-      Gains an Innates Cold Rage vs. Evil 1/day
+      Gains an innate Cold Rage vs. Evil 1/day
   - stage: Three
     cost: "+70"
     table: 7

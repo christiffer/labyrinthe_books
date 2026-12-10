@@ -52,20 +52,20 @@ Once summoned a wraith will not return to its plane unless:
 - It is slain (it takes 8 spirit hits to destroy a wraith)
 - It has drained 6 levels
 - It has been controlled and ordered to return to its plane.
-- The miracle’s duration expires,
+- The miracle’s duration expires.
 
 A wraith can also walk through walls and cause fear by touch, at will. When leaving a wall it suffers a two second disorientation period during which it cannot move and is invulnerable to damage, but can be targeted by non-damaging effects. A wraith cannot attack whilst any part of it is in a wall. The fear induced by a wraith causes the victim to run away from that wraith if that wraith can be seen, and is generally as per the Cause Fear miracle.
 
 ## Wight
 
-A wight is also an intelligent purely spiritual creature, except that its presence chills the spirit. Its touch freezes victims still for 5 minutes, alternatively it may inflict purely spiritual single by unarmed combat. It can "plane shift" between locations when reappearing it suffers a two second disorientation period during which it cannot move and cannot suffer damage (but could be effect by spiritual effects that do not damage it).
+A wight is also an intelligent purely spiritual creature, except that its presence chills the spirit. Its touch freezes victims still for 5 minutes, alternatively it may inflict purely spiritual single by unarmed combat. It can "plane shift" between locations. When reappearing it suffers a two second disorientation period during which it cannot move and cannot suffer damage (but could be affected by spiritual effects that do not damage it).
 
 Once summoned a wight will not return to its own plane unless:
 
 - It is dismissed
 - It is slain.
 - It has been controlled and ordered to depart.
-- The miracles duration expires.
+- The miracle’s duration expires.
 
 It takes 10 spirit hits to destroy a wight. Wraiths and wights are only vulnerable to spirits. They cannot perceive or effect magical creatures such as elves, elementals etc. They cannot pick up or carry anything.
 

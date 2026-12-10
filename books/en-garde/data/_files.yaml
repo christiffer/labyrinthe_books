@@ -286,6 +286,8 @@
   - "/books/en-garde/data/post_8th/table_9/tempo_of_battle.yaml"
   - "/books/en-garde/data/post_8th/table_9/mystical_rages.yaml"
   - "/books/en-garde/data/post_8th/table_9/knights_armour.yaml"
+"skills":
+  - "/books/en-garde/data/skills/availabilities.yaml"
 "status":
   - "/books/en-garde/data/status/bildteve_pit_fighter.yaml"
   - "/books/en-garde/data/status/caravan_guard.yaml"

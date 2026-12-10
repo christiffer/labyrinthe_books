@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Spirit of Seeing and Hearing
+stats:
+  Level: "2sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Point in desired direction"
+  Verbal: "\"Spirit go hence and relate what is there\""
+description: |-
+  This miracle is very similar to the Spirit of Seeing miracle. It has all the effects of a Spirit of Seeing and can also read the surface thoughts of any spirits in the area and so tell their short-term intent. In general, non-animate spirits, such as those in items or active miracles, will not have thoughts!

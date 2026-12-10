@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Control Zombie
+stats:
+  Level: "2sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "10’"
+  Duration: "30 minutes"
+  Gesture: "Point at Zombie"
+  Verbal: "\"Spirit of zombie, thou art mine to command!\""
+description: |-
+  This miracle enables a priest to take over control of a spirit animating a zombie. If the level of the priest performing the miracle is higher or equal to the level of the priest currently controlling the zombie, then the miracle succeeds otherwise it fails.
+
+  For control purposes, an uncontrolled zombie or a zombie under the control that is inherent in the Animate Zombie miracle, is considered to be controlled only by a 1st level priest, and therefore any other control will take precedent. Once this miracle's duration is over, the zombie will continue to follow the last instruction it received and will accept no further instructions until another Control Zombie miracle is cast on it.
+
+  In the same way as with Dismiss miracles, the name Zombie can be replaced with the dismiss name of any other level one undead and will function in the same way.

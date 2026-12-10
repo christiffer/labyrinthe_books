@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ward the Supernatural"
+stats:
+  Level: 8
+  Colour: "Sorcorial"
+  Range: "Drawing the line."
+  Duration: "5 minutes"
+  Verbal: "“With my arts and powers and these runes I inscribe let those not of this world be barred from passage.”"
+description: |-
+  **Description:** Acts in a similar manner to Protection from Spirits, except it functions vs Demonkind, Angels, and similar otherworldly beings. It functions vs creatures below the caster’s skill level, and only vs those susceptible to magic. It does not affect Undead or Elementals. The Ward may be a 15ft Line, or a 6ft Radius circle.

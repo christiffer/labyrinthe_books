@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Control Animation"
+stats:
+  Level: 6
+  Colour: "Sorcery"
+  Range: "20'"
+  Duration: "5 minutes / until spell expires"
+  Verbal: "“By my mastery of the elements and the might of sorcery I bid thee obey me now, sword.”"
+description: |-
+  **Description:** This spell will allow the caster to take control of another's Dancing Sword/Dancing Venom Sword. It will not function on Intelligent Dancing Swords.

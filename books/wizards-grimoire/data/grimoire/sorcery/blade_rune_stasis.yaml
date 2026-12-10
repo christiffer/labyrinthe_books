@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade Rune – Stasis"
+stats:
+  Level: "4s"
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By my arts and sorcery I inscribe the rune of Stasis upon this blade - let any struck feel the clench and pause of my magics.”"
+description: |-
+  **Description:** This spell may be cast on any bladed weapon, with the caster inscribing a magical rune on the weapon (if even with his finger) as the spell is cast. The next blow struck with that weapon by the caster inflicts a stunning effect as per a magical Stasis, affecting those with a resistance level to grey mana less than the caster's skill level. Multiple Stasis runes may be drawn on the weapon, triggering with each successive blow, although a dagger-sized weapon can hold only a single rune, a broadsword-sized weapon at most 2 runes, a bastard sword-sized weapon 3 runes and a greatsword-sized weapon 5 runes.
+
+  If learnt with points this spell comes with 5 runes.
+
+  This spell cancels any other Blade Rune spell active on the target weapon when cast.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8).

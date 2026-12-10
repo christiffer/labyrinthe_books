@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Gauge Spirit"
+stats:
+  Available To: "ALL"
+  Cost: "40pts"
+description: |-
+  As Recognise Spirit but also reveals spirit size (see Spirit of Seeing miracle for definitions) and number of spirits present within Range. Still has 1” Range.

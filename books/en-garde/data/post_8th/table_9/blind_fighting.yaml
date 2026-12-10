@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blind-Fighting"
+stats:
+  Cost: "125pts"
+  Available To: "Warrior, Monk"
+description: |-
+  When in supernatural darkness, or otherwise blinded, may open eyes in combat solely for fighting, and continue to fight at -1 max damage. May not be used for navigation purposes, etc.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Study Opponent"
+stats:
+  Cost: "65pts*"
+  Available To: "Warrior"
+description: |-
+  1/day After 30 seconds of calm and passive observation of one opponent’s fighting style, gain a 6 point non cumulative damage reduction whilst fighting that opponent on that day.

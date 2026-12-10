@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Noble Warrior Stamina"
+stats:
+  Cost: "30pts*"
+  Available To: "Cavalier"
+description: |-
+  One Stamina owned by the character may be increased from 6/2 to 8/3, this only applies to Staminas acquired as a specialist skill or bought from the tables.

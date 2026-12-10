@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Combat Agility"
+stats:
+  Cost: "100pts"
+  Available To: "(1st Class Only) Berserker, Monk, Budoka"
+description: |-
+  During the initial jump of each series of jumps, the character may not be struck by those they pass; neither may they strike if they were allowed to. There must be a gap of at least 5 minutes between jumps to re-use this.

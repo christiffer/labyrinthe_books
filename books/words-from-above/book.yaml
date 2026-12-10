@@ -4,4 +4,5 @@ cover: assets/cover.jpeg
 source: Words From Above/Words From Above 16.3.pdf
 chapters:
   - intro
+  - life_scales
   - index

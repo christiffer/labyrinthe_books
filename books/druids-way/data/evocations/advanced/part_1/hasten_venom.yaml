@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Hasten Venom
+stats:
+  Level: 1
+  Range: Touch
+  Gesture: Cut palm
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Rivers, Horned Man
+  Verbal: “May poisons flow as raging rivers!”
+description: |-
+  **Notes:** As part of the casting of this evocation, the caster must lightly cut their own palm ~ inflicting 3 points of damage to themselves (1 HTK). Any poison applied to the weapon targeted by this evocation, and used within the duration of this evocation, will kick in after 5 seconds rather than after 30, as if used by someone with the scout specialist skill Poison Facility.

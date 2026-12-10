@@ -1,0 +1,1 @@
+This class is a cross between Wizard and Monk. These mystic monks are completely dedicated to their chosen element and the belief in self. You'll find more details on these characters in the Warrior’s Book: ***En Garde!***

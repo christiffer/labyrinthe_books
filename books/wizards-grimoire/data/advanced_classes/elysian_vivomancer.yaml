@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Level, Life, Mana, Spirits]
+rows:
+  - [1, "22/7", 1, 3]
+  - [2, "23/7", 3, 6]
+  - [3, "24/7", 6, 9]
+  - [4, "25/8", 10, 12]
+  - [5, "26/8", 15, 15]
+  - [6, "27/8", 21, 18]
+  - [7, "28/9", 28, 21]
+  - [8, "29/9", 36, 24]

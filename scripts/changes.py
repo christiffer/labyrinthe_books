@@ -36,7 +36,9 @@ INS = ("\ue003", "\ue004")
 # marked safely (it touches Typst code or markup). Still gets a change bar.
 CHANGED = INS[0] + INS[1]
 
-TOKEN = re.compile(r"\\.|[^\W_]+|\s+|.", re.S)  # `_` is markup, not part of a word
+# `_` is markup, not part of a word. A Markdown link's destination, "](#target)"
+# (a reference, books/lib/refs.typ) or "](url)", is one token, and markup.
+TOKEN = re.compile(r"\\.|\]\([^()\s]*\)|[^\W_]+|\s+|.", re.S)
 
 # Characters that are markup, not text, when not escaped. A marked run never
 # contains them: they stay outside the markers (insertions) or are dropped
@@ -64,7 +66,7 @@ def is_markup(tok, kind):
         # a space, in Typst) is a line break. Lines are marked one at a time,
         # so a line-end backslash arrives on its own.
         return tok == "\\" or tok[1:].isspace()
-    return tok in MARKUP[kind]
+    return tok in MARKUP[kind] or tok.startswith("](")
 
 
 def wrap_line(text, op, kind):

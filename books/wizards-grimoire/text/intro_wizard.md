@@ -30,7 +30,7 @@ A wizard may learn the following spells only:
 
 1. All spells of his own colour.
 2. All grey spells.
-3. A maximum of five spells total of other standard spells from other colours, called 'specialist glyphs'. These cannot be purchased for grulls, and may only be acquired from teaching scrolls or the teachings of powerful wizards. Multiple runes (see *Stackable Glyphs*) of the same spell only fill one specialist slot.
+3. A maximum of five spells total of other standard spells from other colours, called 'specialist glyphs'. These cannot be purchased for grulls, and may only be acquired from teaching scrolls or the teachings of powerful wizards. Multiple runes (see [*Stackable Glyphs*](#stackable-glyphs)) of the same spell only fill one specialist slot.
 4. Wizards may not learn spells of the colour opposite to their own.
 5. It is only possible for a wizard to purchase spells of his own colour, or grey, from the Desk, and only when preparing for an adventure.
 

@@ -1,3 +1,5 @@
+#import "/books/lib/refs.typ": xref
+
 == Dwarves
 An ancient race that normally lives in the hills and mountains. Some live within the tunnels that stretch across Primus. They are a hardy people, and while often short and broad this is not always the case.
 
@@ -10,7 +12,7 @@ Dwarves are subject to the following restrictions:
 
 However, Dwarves are naturally magic resistant, so they take only half effect from all magic, resisting spells as if they were twice their level. As a result of this Dwarven wizards only gain half their normal base mana (e.g. 36 at level 8).
 
-At 3rd level all Dwarves obtain the skill - Evaluate (see _'At the Sharp End'_) however they can only evaluate jewellery, metals, precious stones etc.
+At 3rd level all Dwarves obtain the skill - #xref("at-the-sharp-end:evaluate")[Evaluate] (see _'At the Sharp End'_) however they can only evaluate jewellery, metals, precious stones etc.
 
 Dwarves are not adversely affected by the use of darkness or light designed to obscure normal vision Specifically this includes the Darkness(self) and Darkness(ranged) spells and the Light spells (self) and (ranged) as detailed under the rules for wizards.
 

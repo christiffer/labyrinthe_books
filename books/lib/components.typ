@@ -1,5 +1,6 @@
 #import "index.typ": index
 #import "markdown.typ": prose
+#import "refs.typ": anchor
 
 // The cells of one power (`{title, stats, description}`, as power-entry()
 // takes) as an ability-table row: its Available To and Cost stats in their
@@ -18,6 +19,7 @@
     .filter(((label, _)) => label not in ("Available To", "Cost", "T"))
   // A description longer than about half a page may break across pages.
   let description = block(breakable: data.description.len() > 1500, {
+    anchor(data.title)
     index(data.title)
     strong(data.title)
     linebreak()
@@ -64,6 +66,7 @@
         (
           align(center)[#block(breakable: false, [
             #if "index" in row [
+              #anchor(row.index)
               #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
             ]
             #row.available])],

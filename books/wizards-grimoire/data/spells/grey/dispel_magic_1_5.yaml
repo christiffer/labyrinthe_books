@@ -7,6 +7,6 @@ stats:
   Duration: "Instant / 5 Minutes"
   Verbal: "“By my might dispel... (X)!” (where X is the dispel level)"
 description: |-
-  **Description:** See *Dispels*
+  **Description:** See [*Dispels*](#dispels)
 
   **Note:** You cannot learn Dispel 2 until you have Dispel 1, or Dispel 3 until you have Dispel 2, et cetera.

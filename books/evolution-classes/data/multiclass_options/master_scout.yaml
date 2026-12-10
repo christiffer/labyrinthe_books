@@ -19,4 +19,4 @@ levels:
   - level: 6
     description: Gains one specialist pathfinder skill
 post_6th:
-  - description: The ability + 3 skill levels may now be purchased as many times as desired.
+  - description: The ability [+ 3 skill levels](#at-the-sharp-end:3-skill-levels) may now be purchased as many times as desired.

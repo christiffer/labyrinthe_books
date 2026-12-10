@@ -1,0 +1,110 @@
+// References to a section or an entry, in the same book or in another (#36).
+//
+// Every heading in a book, and every entry that isn't one (a power or ability
+// in a table), gets an anchor: a label "<book>:<slug>", where <book> is the
+// book's folder name and <slug> is the title in lower case, with each run of
+// other characters than letters and digits a hyphen:
+//   "Stackable Glyphs" in wizards-grimoire   wizards-grimoire:stackable-glyphs
+//   "+3 Skill Levels" in at-the-sharp-end    at-the-sharp-end:3-skill-levels
+// An index entry's "!" (a sub-entry) is a hyphen too: "Immunity!Repel Evil" is
+// immunity-repel-evil.
+//
+// Write a reference in Markdown prose as a link to "#<slug>" (in the same
+// book) or "#<book>:<slug>" (in another):
+//   (see [*Stackable Glyphs*](#stackable-glyphs))
+//   [Rovfugr](#en-garde:rovfugr) (detailed in En-Garde)
+// and in a chapter as `#xref("<slug>")[text]`. The reference prints its text
+// as written, as a link to the target when the target is in the document: the
+// same book in a PDF, any book on the web site. In a PDF it is followed by the
+// target's page: "see Stackable Glyphs (p. 23)". Otherwise (another book, in a
+// PDF; a book not in this repository yet) it is the plain text, and becomes a
+// link once the target is there. A reference to a book that is in the
+// document but has no such target is an error, so a typo or a renamed heading
+// fails the build. Two targets with the same slug in one book can't be
+// referenced (Typst reports the label as ambiguous) until one gets a
+// different title.
+#import "changes.typ": deleted
+
+// The book being rendered, set at the start of each chapter by load-book().
+#let current-book = state("refs-book", none)
+
+// The plain text of content (a title), with changes-PDF marks dropped: deleted
+// text goes, inserted text stays.
+#let plain(it) = {
+  let s = if type(it) == str { it } else if it == none { "" } else if (
+    it.has("text")
+  ) { it.text } else if it.has("children") {
+    it.children.map(plain).join()
+  } else if it.has("body") { plain(it.body) } else if it.has("child") {
+    plain(it.child)
+  } else if it.func() == smartquote { "'" } else if it.func() == [ ].func() {
+    " "
+  } else { "" }
+  if s == none { "" } else {
+    s.replace(deleted, "").replace(regex("[\u{e001}-\u{e004}]"), "")
+  }
+}
+
+// A title as an anchor's slug: "Summon Elemental 'Child'" is
+// summon-elemental-child.
+#let slug(title) = (
+  lower(plain(title)).replace(regex("[^\p{L}\p{N}]+"), "-").trim("-")
+)
+
+// The label of a target: "<slug>" in the current book, or "<book>:<slug>".
+#let target-label(book, target) = label(
+  if target.contains(":") { target } else { book + ":" + target },
+)
+
+// An invisible anchor for `title` in `book`, to put just before it.
+#let anchor-in(book, title) = {
+  let s = slug(title)
+  if s != "" [#metadata((anchor: s))#label(book + ":" + s)]
+}
+
+// An anchor for an entry that isn't a heading, in the current book.
+#let anchor(title) = context anchor-in(current-book.get(), title)
+
+// A book's chapter: every heading in it gets an anchor, and the book is
+// marked as present, for xref(). load-book() wraps each chapter in this.
+// In a PDF the anchor follows the heading, which keeps with what follows it
+// (an anchor before it could be left at the foot of the previous page); on
+// the site it precedes it, so a link scrolls to the heading.
+#let book-chapter(book, body) = {
+  show heading: it => context if target() == "html" {
+    [#anchor-in(book, it.body)#it]
+  } else { [#it#anchor-in(book, it.body)] }
+  [#current-book.update(book)#metadata((book: book))#label("book:" + book)]
+  body
+}
+
+// A reference to `target` ("<slug>" or "<book>:<slug>"), printing `body`.
+#let xref(target, body) = context {
+  let target = plain(target)
+  let book = if target.contains(":") { target.split(":").first() } else {
+    current-book.get()
+  }
+  let l = target-label(current-book.get(), target)
+  let found = query(l)
+  if found.len() > 1 {
+    panic("two targets are labelled \"" + str(l) + "\": rename one")
+  } else if found.len() == 1 {
+    link(l, body)
+    // A printed copy can't follow a link: the PDF gives the target's page.
+    if std.target() != "html" {
+      let page = counter(page).at(found.first().location())
+      [ #link(l)[(p.~#numbering("1", ..page))]]
+    }
+  } else if (
+    query(label("book:" + book)).len() > 0
+      and sys.inputs.at("changes", default: none) == none
+  ) {
+    panic("no target \"" + str(l) + "\" for a reference")
+  } else { body }
+}
+
+// Markdown links: "#…" is a reference, anything else a link. For prose()'s
+// cmarker scope (cmarker turns "#target" into a label).
+#let md-link(dest, body) = if type(dest) == label {
+  xref(str(dest), body)
+} else { link(dest, body) }

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Water World"
+stats:
+  Available To: "1st Colour Green Wizard, 1st Colour Green Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: The Wizard may embrace the properties of water such that the weapon used for any one blow against the caster suffers a rust before it causes damage. If the weapon is not destroyed, has a physical component and is sharp [including arrows and bolts], then the Wizard only suffers 1pt of damage per grade called for that blow. This should be declared as "Water" within 2 seconds of the blow being suffered.

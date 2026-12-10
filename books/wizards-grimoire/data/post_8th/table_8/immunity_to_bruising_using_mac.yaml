@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Bruising Using MAC"
+stats:
+  Available To: "1st Class Warlock / 1st Class Wizard"
+  Cost: "30pts / 40pts"
+description: ""

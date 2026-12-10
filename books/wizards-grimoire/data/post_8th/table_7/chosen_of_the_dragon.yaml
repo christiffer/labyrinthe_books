@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chosen of the Dragon"
+stats:
+  Available To: "Any with a Colour of Magic"
+  Cost: "60pts"
+description: |-
+  This ability grants the mana user +2 Dexterity Armour Class, in a similar manner to Bless and, as such, it does not stack with any other form of Curse, Bless, Chosen, Awareness, Watching or similar.

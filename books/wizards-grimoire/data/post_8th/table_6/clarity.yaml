@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Clarity"
+stats:
+  Available To: "1st Colour Grey Wizard, 1st Colour Grey Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: The Wizard may increase the range of any one published spell cast, to the following formula. Range: Touch goes to 1"+, which goes to 20'+, which goes to Line of Sight. Should the spell have a radius of effect then the range of the radius is instead doubled. E.g. The range for Darkness (Self) would increase to 20' radius.

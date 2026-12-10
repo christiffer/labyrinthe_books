@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Specialists III"
+stats:
+  Available To: "High Wizard"
+  Cost: "+65pts"
+description: |-
+  From Specialist II: Gains +15 (total) from +10 (Specialist II) non-opposite spells into capacity.

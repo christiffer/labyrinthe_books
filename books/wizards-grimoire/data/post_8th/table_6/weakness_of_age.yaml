@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Weakness of Age"
+stats:
+  Available To: "1st Colour Onyx Wizard, 1st Colour Onyx Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: Versus one target the casting of Frailty of Age or Nature of the Child can reduce the persons Strength or DAC below 0. If it does reduce the target’s DAC/Strength below 0 then they are weak and unable to run, cast, fight, or similar (as per the 5 minute stage of a disease).

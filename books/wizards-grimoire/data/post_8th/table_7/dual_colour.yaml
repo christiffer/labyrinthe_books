@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dual Colour"
+stats:
+  Available To: "1st Class Wizard, 1st Class Warlock"
+  Cost: "40pts"
+description: |-
+  From Second Colour: The 2nd Colour acquired, along with the Wizard’s 1st Colour, are now both treated as 1st colour. This allows the Wizard to buy abilities available to 1st Colour wizards only. However, doing so causes the loss of all Standard grey glyphs, although they may be kept to fill specialist slots only. If one of the colours is Grey then the Wizard loses all specialist slots beyond those held at straight 8th, which may not be regained in anyway. This ability has the effect of allowing the magician to purchase the ability Elemental Apprentice / Elemental Squire as appropriate. The character may not learn a new or additional colour by any means. E.g. may not re-buy 2nd Colour. In a change from previous rules, wizards with this ability may path ’Mancer.

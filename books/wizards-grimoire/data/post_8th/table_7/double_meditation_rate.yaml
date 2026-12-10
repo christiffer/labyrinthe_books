@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Double Meditation Rate"
+stats:
+  Available To: "Any"
+  Cost: "50pts"
+description: |-
+  This increases the amount of mana regained via meditation to 2 per 15 minutes or 14 for a full hour.

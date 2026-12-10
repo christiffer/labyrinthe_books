@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strength of Form"
+stats:
+  Available To: "1st Colour Jade Wizard, 1st Colour Jade Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: Allows the Wizard to stack two Empower form spells on themselves, or one person.

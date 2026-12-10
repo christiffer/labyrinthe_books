@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Natural Death
+stats:
+  Level: 8/10
+  Range: Touch
+  Gesture: Touch target
+  Duration: 5 minutes
+  Pre Requisites: Greater Druidic Harm
+  Fields: Winter, Deserts, Shadow of the Dawn
+  Verbal: “May the world turn its hand against thee and may you suffer and die, the natural forces gather at my call and the end comes near…!”
+description: |-
+  **Notes:** As this evocation is cast upon a target Flesh & Blood creature they will collapse into a cataleptic state. At the end of the evocation’s duration the target will die. If the target has 1 resistance to Touch of Death they will not die, but will come round. If the victim receives 36 points of EP healing while unconscious they will come round (and thus not die at the end of the duration). If the target is immune to Catalepsy, uses a War-Cry or has Determination they can keep moving for the 5 minutes but will still die at the end of the duration unless they possess at least 1 resistance to Touch of Death or receive 36 points of Druidic Healing. This evocation will hang for 30secs.

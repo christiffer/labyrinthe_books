@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Walk Through Earth
+stats:
+  Level: 8/10
+  Range: Caster
+  Gesture: None
+  Duration: 5 minutes
+  Pre Requisites: Meld With Earth
+  Fields: Mountains, Father of the World
+  Verbal: “Powers of Earth embrace me and let me pass unhindered”
+description: |-
+  **Notes:** Upon casting this evocation the caster truly becomes one with the earth itself allowing him to simply pass through any non-supernatural earth or stone wall at will, with a 2 seconds disorientation emerging as normal (cf. Walk Through Walls).

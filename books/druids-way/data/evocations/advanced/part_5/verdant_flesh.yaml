@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Verdant Flesh
+stats:
+  Level: 8/10
+  Range: Self
+  Gesture: None
+  Duration: 3 Hours
+  Pre Requisites: Slow Healing
+  Fields: Mother Nature
+  Verbal: “Let the touch of nature be upon me and come to my aid as it is needed”
+description: |-
+  **Notes:** The evocation infuses the caster with exceptional healing powers. This results in the next 3 times they are struck they instantly receive a Druidic Heal (regardless of the damage suffered). An individual can only be under one such evocation at a time.

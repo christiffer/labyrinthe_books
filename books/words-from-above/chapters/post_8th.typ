@@ -31,7 +31,22 @@
 
 // The other tables: their number and points, and their folder in
 // data/post_8th/ (one file per ability, in the order of its _order.yaml).
-#for (n, points) in () [
-  #table-heading(n, points)
-  #each-file(files, "post_8th/table_" + str(n), ability)
-]
+#for (n, points) in (
+  (2, "200pts"),
+  (3, "250pts"),
+  (4, "275pts"),
+  (5, "450pts"),
+  (6, "600pts"),
+  (7, "650pts"),
+  (8, "1,000pts"),
+  (9, "1,500pts"),
+  (10, "3,000pts"),
+  (11, "5,250pts"),
+  (12, "7,500pts"),
+) {
+  // TEMPORARY while the tables are converted: skip a table with no folder yet.
+  if "post_8th/table_" + str(n) in files [
+    #table-heading(n, points)
+    #each-file(files, "post_8th/table_" + str(n), ability)
+  ]
+}

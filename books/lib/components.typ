@@ -137,7 +137,9 @@
 
 #let class-entry(data) = {
   heading(level: 2)[#data.title]
-  prose(data.description)
+  if "description" in data {
+    prose(data.description)
+  }
 
   // Restrictions, as a list after the description. (`path_cost` isn't
   // rendered: the description states it.)
@@ -159,7 +161,7 @@
     for t in data.tables {
       titled-table(t)
     }
-  } else {
+  } else if "levels" in data {
     level-table(data.levels)
   }
   if "levels_note" in data {

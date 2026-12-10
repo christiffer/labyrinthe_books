@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Hedge Saboteur
+description: |-
+  Part of the underground Hedge movement within the Baronies. They seek to undermine the social structure and bring down the Circle oppressors.
+
+  Requirements – Must be from the Baronies and opposed to the Circle.
+stages:
+  - stage: "One: Detractor"
+    cost: 40pts
+    table: 1
+    effects: |-
+      No longer requires a Baronial accent, but must have an accent of some kind.\
+      Discern Circle Member. Requires 30 seconds talking to an individual about Baronial matters. This is a physical informational effect.\
+      Is considered Hedge and is thus Ostracised within the Baronies.
+  - stage: "Two: Seditionist"
+    cost: "+80"
+    table: 5
+    effects: |-
+      Gains +3/1 life\
+      Gains immunity to any informational effect that would reveal they are a Hedge/directly opposed to the Circle.
+  - stage: "Three: Saboteur"
+    cost: "+50"
+    table: 7
+    effects: |-
+      Gains +6/2 (total) life.\
+      While off dungeon is immune to all informational effects and gains the CP Benefit “Haven” (Immunity to effects that target you off dungeon) as he has a network of safe houses in various locations.

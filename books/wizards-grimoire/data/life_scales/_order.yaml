@@ -1,0 +1,4 @@
+# Order of the life scale tables, as printed. Every file in this folder must be
+# listed here (scripts/generate.sh checks it).
+- human
+- other_races

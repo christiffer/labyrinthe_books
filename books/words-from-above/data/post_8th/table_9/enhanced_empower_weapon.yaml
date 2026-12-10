@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Empower Weapon"
+stats:
+  Available To: "All 1st Class"
+  Cost: "+100pts"
+description: |-
+  From Empower Weapon: Empowerment now applies to a second weapon used.

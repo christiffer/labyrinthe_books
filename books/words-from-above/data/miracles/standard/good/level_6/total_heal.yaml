@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Total Heal
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target’s head with both hands"
+  Verbal: "\"By the power of the spirits of light, I bid that thy life shall be as new ...\""
+description: |-
+  This miracle enables a priest to totally heal a character or monster of all damage, if both priest and recipient spend 30 seconds in calm preparation before the invocation, the priest praying to their patron and neither party in combat. If the miracle is cast without this preparation it cures only 72 tblp and 72 points of locational damage. This is an absolute system limit, and no ability under any circumstances circumvents this. Note that on creatures with half a spirit, like half-Elves, Total Heal only cures 72 points as above if prepared and only 36 points if unprepared.
+
+  This miracle does not affect the undead.

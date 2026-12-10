@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Remove Rune Of Power"
+stats:
+  Level: "1sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding"
+  Range: "1’"
+  Duration: "Instant"
+  Gesture: "Point at Rune"
+  Verbal: "“Spirit of power I deliver thee from this rune inscribed here!”"
+description: |-
+  This negates a Rune of Power which has not yet been activated. It is also possible to acquire this as a 3sp Universal miracle.

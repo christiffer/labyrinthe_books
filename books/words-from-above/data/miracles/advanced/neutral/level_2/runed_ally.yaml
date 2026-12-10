@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Runed Ally"
+stats:
+  Level: "2sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding"
+  Range: "Touch"
+  Duration: "Dungeon"
+  Gesture: "Draw rune on target"
+  Verbal: "\"Spirits I declare this person my Ally!\""
+description: |-
+  The caster draws a rune somewhere on the target. For the duration of this miracle the target is immune to any baneful effect from the caster’s Warding Tree/Sphere miracles. This is a releasable miracle.

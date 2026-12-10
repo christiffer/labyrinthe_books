@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Spirit Rend"
+stats:
+  Level: "8th (20sp)"
+  Alignment: "Neutral"
+  Sphere: "Shamanic"
+  Range: "Touch"
+  Duration: "30 secs"
+  Gesture: "Hands balled into fists"
+  Verbal: "“Feel now the wrath of my totem and let thy spirit be torn asunder... Spirit Rend!”"
+description: |-
+  Once cast the Shaman has 30 seconds to touch a target who then takes the effect of 6 simultaneously cast Spiritbolts. SAC and Resistances to Spiritbolt apply separately to each Spiritbolt. This miracle will not affect members of the Shaman’s own tribe.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Dismiss Level 10 Undead"
+stats:
+  Level: "8th (14sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal"
+  Range: "10’"
+  Duration: "Until dismissed"
+  Gesture: "Open palm towards target"
+  Verbal: "“Spirit of... (Dismiss Name)... I dismiss thee hence.”"
+description: |-
+  As Dismiss Vampire but will affect up to level 10 undead.
+
+  In order to acquire this miracle must first possess Dismiss Level 9. Note: Dismiss Levels 7 to 10 may be purchased as a single ability for 225pts.

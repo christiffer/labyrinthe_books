@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Force
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["5sp", "Neutral", "Focussed Spirit Bolt"]
+  - ["6sp", "Neutral", "Spirit Sundering"]
+  - ["6sp", "Neutral", "Overwhelming Force"]
+  - ["6sp", "Evil", "Dark Sundering"]
+  - ["7sp", "Neutral", "Spirit Storm"]
+  - ["7th (8sp)", "Neutral", "Pure Force"]
+  - ["7th (8sp)", "Neutral", "Storm of Power"]
+  - ["8th (10sp)", "Neutral", "Sunder Spirit"]
+  - ["8th (10sp)", "Neutral", "Bound Force of Stasis"]
+  - ["8th (10sp)", "Neutral", "Bound Force of Power"]
+  - ["8th (16sp)", "Neutral", "Spiritual Cataclysm"]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Claws of the Imbaiu"
+stats:
+  Level: "7th(8sp)"
+  Alignment: "Evil"
+  Duration: "15 minutes"
+  Range: "Self"
+  Faith: "Tryst"
+  Gesture: "Make claws of hands"
+  Verbal: "\"Mighty Imbaiu masters, lend me your talons that I too may rend the souls of the unwary!\""
+description: |-
+  The caster's hands are enveloped in a shadowy ethereal force that projects purely spiritual talons from their fingers. These talons inflict 9pt Double, and the caster may use each hand in fighting with them, even if E skill is not possessed. Strength may only be used with these talons if the appropriate ability has been bought post-8th level, and weapon masteries must be acquired specifically with the claws, as they are unique in their usage. This is a releasable miracle, and affects the undead.

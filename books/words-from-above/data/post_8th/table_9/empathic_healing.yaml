@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Empathic Healing"
+stats:
+  Available To: "ALL Goodly"
+  Cost: "150pts"
+description: |-
+  May transfer damage from touched target to self at the cost of 2pts to Priest for each 1pt from target. This is considered goodly spiritual healing and will not affect undead. Requires 2 seconds of contact for each 6 points of damage cured (and 12 received). Permanent damage may not be ‘transferred’ with this ability. Priest may choose to heal only locational damage, only tblp, or both, as desired, and receives the same sort of damage that is cured, to the same locations if appropriate.

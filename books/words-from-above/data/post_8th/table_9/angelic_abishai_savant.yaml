@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Angelic / Abishai Savant"
+stats:
+  Available To: "ALL"
+  Cost: "40pts"
+description: |-
+  Any standard Angel or Abishai summoned by the priest now automatically gain all standard priestly discerns and may use any published miracle of the appropriate alignment that the summoner possesses.

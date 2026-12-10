@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Focused Wisdom in the Scriptures"
+stats:
+  Available To: "ALL 1st Class"
+  Cost: "120pts"
+description: |-
+  From Wisdom in the Scriptures: The text must contain details and spiritual writings about any miracle to which the benefit is to be gained. With the appropriate preparation time spent, as above, the reduction for miracles within the priests 1st major sphere is increased as follows.\
+  1st-4th level miracles: -1 spirit [minimum 1]\
+  5th-7th level miracles: -2 spirits\
+  8th level miracles: -3 spirits\
+  Any miracles not of this major sphere cost 1 additional spirit to cast at all times, though this may be countered by the use of the basic tier of this ability.

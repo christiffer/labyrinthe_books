@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Other Priestly Church Member"
+stats:
+  Available To: "ALL"
+  Cost: "20pts*"
+description: |-
+  Spiritual informational effect with a 20’ Range, useable at will. Bought per Church.

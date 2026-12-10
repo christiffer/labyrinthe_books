@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Destiny Maker"
+stats:
+  Available To: "1st Class Evil Priest"
+  Cost: "100pts*"
+description: |-
+  When casting a Touch of Death Miracle the chance of a Touch of Death becoming a Suspend Life becomes 0%, normally from 30%. If a character has bought this ability twice, the least damage the Touch of Death can inflict, if it would normally be reduced to less than a Suspend Life by use of Resistance to Touch of Death is 36pts TBLP, 5 per location, even if the character has alternative reductions. The only manner that this damage can be reduced is by the priest ability Focused Spirit (see above), Greatness of Spirit or by having half a spirit. This ability does not modify the Suspend Life miracle, nor does the Touch of Death affect creatures who are unaffected by miracles of this nature e.g. elves or undead.

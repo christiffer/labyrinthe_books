@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Writhe"
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Minor Causing"
+  Range: "10ft"
+  Duration: "30 seconds"
+  Gesture: "Point at target"
+  Verbal: "“Spirits of Darkness cluster around this one’s soul and let them crumble before your caress!”"
+description: |-
+  Causes the target to collapse in agony as per a spasm (immunity to spasm applies). Resistances to causing reduce the time the miracle lasts by 15 seconds per resistance owned. If a resistance to causing is owned then the effects of this miracle will break if the target suffers damage.
+
+  This miracle does effect the undead and is releasable.

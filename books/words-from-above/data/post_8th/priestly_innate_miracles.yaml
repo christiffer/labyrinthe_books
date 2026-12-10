@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: Priestly Innate Miracles
+stats:
+  Cost: "10 pts / sp / day"
+  Verbal: "Full handbook verbal"
+  Gesture: "As handbook"
+  Effect: "As handbook - includes life point loss"
+description: |-
+  Any Priest may select from this table.
+
+  Any Priest may elect to learn some of their miracles innately, such that they can be cast without spirit cost, but still with any associated life point cost. Only standard miracles may be selected by the Priest, and the miracle must be on the priest’s miracle list. In a change Spirit Warriors and Wayfinders now buy miracle innates as all other priests do.
+
+  The relevant miracle trees (for Devotion and designing miracle lists) are below. Miracles which are asterisked are optional and can be ignored.

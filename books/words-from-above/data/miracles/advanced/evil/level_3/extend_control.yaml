@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Extend Control"
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "20’"
+  Duration: "Special"
+  Gesture: "Point at Target"
+  Verbal: "“Spirit of... thou art mine to command, spirit of evil thou art bound to my every will and desire!”"
+description: |-
+  The duration of a control undead miracle or raise, create, summon undead miracle is raised to 30 minutes for undead up to 4th level or 15 minutes for undead of 5th level and above.

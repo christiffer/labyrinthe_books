@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Curse of the Unlife"
+stats:
+  Available To: "1st Class Witch"
+  Cost: "25pts"
+description: |-
+  Should the witch be slain, All those present with a spirit at the time of her death suffer a curse that progresses in a similar manner to a Cause Disease, although it is not a disease so Immunity to Disease does not apply, until the witch has been restored to life in some manner, this could include raising as an undead. All those present means all allies on adventure and all monsters in the encounter. Immunity to non-handbook curses applies or if the witch is immune to Restore Life type abilities and has a Fortified Spirit then the disease freezes at the unconsciousness stage. This curse can be removed by a bless from an 8th level goodly witch.

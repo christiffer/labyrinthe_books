@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bound Lesser Wings of Darkness"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "Self"
+  Duration: "24 hours"
+  Gesture: "Raise hands above head"
+  Verbal: "“Spirits of darkness I bind you to my form. Abide with me to carry my words…”"
+description: |-
+  Allows the cast to cast lesser wings of darkness at will for 1 tblp with full verbal, to a maximum of 1 casting per 10 seconds for the duration of the miracle. If the caster receives any goodly spiritual healing while this miracle is active then the miracle fades. The spirits for this cannot be regained while it is active. This is a releasable miracle and can be cast by the undead.

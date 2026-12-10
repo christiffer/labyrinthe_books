@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Undead Visage"
+stats:
+  Available To: "Evil Priest"
+  Cost: "50pts"
+description: |-
+  Discerns as a particular standard undead at all times (even if not) if the character is actually undead this ability cannot be used.

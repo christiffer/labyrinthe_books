@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Paralysing Touch"
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch Target"
+  Verbal: "“By these evil spirits may I paralyse thee...”"
+description: |-
+  This miracle grants the priest the ability to paralyse a single target as thought the target had been touched by a ghoul, this touch will only inflict damage if the priest casting the miracle has the skill of unarmed combat. The miracle once incanted stays on the caster’s weapon hand for 30 seconds or until discharged. This is not considered an undead touch effect. In order to have this miracle on his miracle list the priest must also have the miracle of Create Ghoul.

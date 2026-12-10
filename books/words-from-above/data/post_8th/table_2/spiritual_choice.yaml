@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Choice"
+stats:
+  Available To: "Spirit Warriors and Wayfinders only"
+  Cost: "60pts"
+description: |-
+  Extra levels of spirits purchased can be assigned to miracle innates at the beginning of each adventure, of miracles on the character’s miracle list only. Once all three extra levels of spirits are bought may begin each adventure with 12 spirits of miracle innates chosen at that time. This also applies to spirits gained from other sources (e.g. Bound Spirits or similar).

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trust of the Spirit Realm"
+stats:
+  Available To: "Hermit Priest"
+  Cost: "15pts"
+description: |-
+  Now gains the ‘free’ 8th level miracle as appropriate to existing miracle list.

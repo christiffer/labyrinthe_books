@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Spiritual Candles"
+stats:
+  Level: "1sp"
+  Alignment: "Good or Evil"
+  Sphere: "Universal"
+  Range: "3’"
+  'Duration:': ""
+  Gesture: "Click fingers"
+  Verbal: "“Spirits of light come hither!” or “Spirits of shadow abate!”"
+description: |-
+  The goodly version of the miracle creates four spiritual candles suitable for the performing of a Restore Life. The evil version of this miracle causes all influence of shadow to dissipate effectively allowing four candles to form, suitable for the performing of an Animate Life miracle. These candles cannot be blown out or extinguished except by a spiritual or mantic extinguish or darkness. They serve no other purpose than to allow the safe casting of the associated miracle and are not bright enough to dispel any form of supernatural darkness, or shed light to see by.
+
+  Neutral Priests may acquire this as either a goodly or evil miracle as appropriate.

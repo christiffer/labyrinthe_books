@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Renewal"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Minor Healing"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch targets head"
+  Verbal: "“Spirits of light, I bid thee tend to this one’s wounds. Abide with them a time and ease their pain”"
+description: |-
+  The target receives a cure serious wounds miracle every minute for the duration as long as they remain at rest in the same general location that it is cast.

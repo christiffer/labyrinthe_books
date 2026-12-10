@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Spirits"
+stats:
+  Available To: "ALL"
+  Cost: "20pts"
+description: |-
+  Reveals to the priest the number of associated spirits they have remaining.

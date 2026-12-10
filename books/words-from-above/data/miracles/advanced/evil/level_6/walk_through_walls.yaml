@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Walk Through Walls"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Self only"
+  Duration: "5 minutes"
+  Gesture: "Hold arms above head or Touch shoulders"
+  Verbal: "“Undead spirits, aid me now and transform my body akin to that of a wraith.”"
+description: |-
+  This miracle grants the caster the ability to walk through walls as per a wraith for its duration. This doesn’t confer any other advantages. The caster may not cast any miracles within the wall which are not self or touch unless he is using Active Spirit Sight. It is possible to cast area affect miracles such as Flood of Putrescence and Spirit Storm while using a walk through walls miracle. This is in addition to being able to cast touch / self range miracles.

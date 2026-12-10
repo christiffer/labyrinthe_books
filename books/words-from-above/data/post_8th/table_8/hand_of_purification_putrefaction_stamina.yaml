@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hand of Purification / Putrefaction Stamina"
+stats:
+  Available To: "ALL"
+  Cost: "35pts*"
+description: |-
+  Grants +6 tblp casting stamina solely for the purpose of the use of Hand of Purification / Putrefaction.

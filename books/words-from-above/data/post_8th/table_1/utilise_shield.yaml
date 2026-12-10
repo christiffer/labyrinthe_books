@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Shield"
+stats:
+  Available To: "Armoured Priest"
+  Cost: "30pts"
+description: |-
+  Grants the priest the ability to use a Shield of any allowed size.

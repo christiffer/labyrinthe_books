@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Advanced Universal ~ Evil
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Evil", "Spiritual Candles"]
+  - ["2sp", "Evil", "Repel Good Spirits"]
+  - ["4sp", "Evil", "Invoke Evil"]
+  - ["6sp", "Evil", "Affinity with Evil"]
+  - ["6sp", "Evil", "Armour of the Spirit World"]
+  - ["6sp", "Evil", "Taint of Blood"]
+  - ["7th (8sp)", "Evil", "Pact of Blood"]
+  - ["7th (8sp)", "Evil", "Voice Of Retribution"]
+  - ["7th (8sp)", "Evil", "Wild Evil"]
+  - ["8th (10sp)", "Evil", "Spirit Strike"]
+  - ["8th (10sp)", "Evil", "Rod of Righteousness"]
+  - ["8th (10sp)", "Evil", "Word of Recall"]
+  - ["8th (10sp)", "Evil", "Spirit Form"]
+  - ["8th (14sp)", "Evil", "Animate Life"]
+  - ["8th (14sp)", "Evil", "Greater Word of Recall"]

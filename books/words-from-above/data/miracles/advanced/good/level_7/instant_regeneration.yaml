@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Instant Regeneration"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Healing"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch stump"
+  Verbal: "“Spirits of light bestow thy favour upon this severed limb, let bones grow, sinew strengthen and flesh reform instantly... Instant regeneration!”"
+description: |-
+  This acts as the 6sp standard miracle Regeneration in all respects except that it is instant in effect and cures the limb to full and an amount of tblp equal to the location's value (e.g. has 30 per location, is restored 30 tblp – not 60). This miracle does not affect the undead.

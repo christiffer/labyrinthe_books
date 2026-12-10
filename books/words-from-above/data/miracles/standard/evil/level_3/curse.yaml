@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Curse
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "24 hours / 1 hour"
+  Gesture: "Point at target"
+  Verbal: "\"By the power of my spirits, I curse you!\" or \"May my evil spirits' spite, aid thy might\""
+description: |-
+  This miracle, if cast with the first verbal, reduces the target’s dexterity armour class by 2 for 24 hours (as per Temporary Curse above). If cast with the second verbal instead it increases the targets dexterity armour class by 2 for 1 hour as long as the target is evil and does not act in a goodly manner for the duration of the miracle.
+
+  This miracle may also be used to curse objects. A cursed object now contains a faint spirit, and is not capable of inflicting spiritual damage nor can it be used block purely spiritual attacks. It is however warded from effects that would destroy it such as Shatter.
+
+  Any priest may cast a dying curse regardless of their alignment, assuming that they have 3 spirits remaining, on their killer.
+
+  Verbal- “With my dying breath I mark you!” This must be uttered at the instant of death and requires the expenditure of 3 spirits. It is not removed by the involuntary remove own miracle the dying priest performs. This is because they are just able to concentrate on revenge during the agony of the death trauma. The death ‘curse’ is permanent until a priest of at least equal level to the dying priest casts a cancelling bless or beneficial curse.

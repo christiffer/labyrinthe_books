@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Healing
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Good", "Healing Hand"]
+  - ["4sp", "Good", "Wound Staunch"]
+  - ["6sp", "Good", "Restoration"]
+  - ["6sp", "Good", "Passive Total Heal"]
+  - ["7th (8sp)", "Good", "Instant Regeneration"]
+  - ["8th (12sp)", "Good", "Purification"]
+  - ["8th (14sp)", "Good", "Rite of the Bright God"]

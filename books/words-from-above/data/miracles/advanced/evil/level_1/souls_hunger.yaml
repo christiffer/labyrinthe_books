@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Soul's Hunger"
+stats:
+  Level: "1sp"
+  Alignment: "Evil"
+  Sphere: "Minor Causing"
+  Range: "Self"
+  Duration: "Instant / 30 seconds"
+  Gesture: "Clench both fists"
+  Verbal: "\"Dark spirits feed me now… \""
+description: |-
+  This miracle only functions when cast while the priest already has a Causing miracle 'hanging' on their hands. It means that if that Causing miracle successfully injures a living spirit their life essence is taken for the casting priest, instead of going to feed the evil spirits as is normal. This means that according to the miracle's power level, the priest is cured 3 tblp and 1 to each loc per spirit of the Cause miracle 30 seconds later - so that a Cause Grievous Wounds miracle heals 15 and 5 to each loc. However, each Resistance to Causing possessed by the target halves the benefit to the caster. The caster may not use this ability to target themselves with a Causing miracle. Only damaging Causing miracles combine with this miracle - not Cause Disease, for example, nor Degeneration.
+
+  For ease of use in combat, the caster should call "Vampiric Cause XXX" when used - this allows the target (or the ref) to warn the priest if no benefit was received, within the 30 seconds before the curing is received.

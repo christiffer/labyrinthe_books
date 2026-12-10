@@ -1,0 +1,23 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- spiritual_empower_weapon
+- spiritual_invigorate_armour
+- spiritual_empower_armour
+- spiritual_empower_shield
+- spirit_sense
+- doubled_meditation_rate
+- active_spirit_sight
+- facility_major_sphere
+- greater_aware_meditation
+- path_of_purity_depravity
+- enhanced_dying_curse_of_unhealing
+- laxity
+- voice_of_reason
+- spiritual_facility_2
+- fortified_spirit
+- chosen_of_the_faithful
+- wisdom_in_the_scriptures
+- assess_spirit_previously_identify_spirit
+- fetch_spirit
+- flow_of_the_divine
+- power_mastered_stage_one

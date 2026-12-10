@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Blessed Watching"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Witchcraft"
+  Range: "Touch"
+  Duration: "1 Hour"
+  Gesture: "Touch target’s forehead"
+  Verbal: "\"Fortune favours thee for a while!\""
+description: |-
+  This advanced Bless makes the target immune to all detrimental Curses for the duration of the miracle.

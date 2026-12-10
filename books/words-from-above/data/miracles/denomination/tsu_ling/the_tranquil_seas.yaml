@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "The Tranquil Seas"
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Duration: "1 hour"
+  Range: "Touch"
+  Faith: "Tsu-Ling"
+  Gesture: "Touch targets head"
+  Verbal: "“May your spirit be as calm as the seas when the storm has passed”"
+description: |-
+  One willing target becomes unable to enter any form of rage (willing or otherwise) for the duration. Additionally they gain purest self-defence restrictions. This is NOT a releasable miracle, and does effect the undead.

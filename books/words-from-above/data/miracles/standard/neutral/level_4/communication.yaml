@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Communication
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Self"
+  Duration: "3 questions within 5 minutes"
+  Gesture: "Both hands touch temples"
+  Verbal: "\"All seeing, all knowing spirits! Answer me this......\""
+description: |-
+  This miracle enables the priest to ask the more knowledgeable spirits three questions. The spirits (referee) will answer yes or no, of if the answer is unknown, will remain silent. If the answer is unknown, the question is wasted. This miracle can only perceive the actions or knowledge of creatures with spirits but can be about any spirits, even those not present.

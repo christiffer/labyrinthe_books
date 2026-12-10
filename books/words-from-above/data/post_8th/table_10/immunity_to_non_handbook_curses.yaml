@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Non-Handbook Curses"
+stats:
+  Available To: "ALL"
+  Cost: "130pts"
+description: |-
+  Grants the priest Immunity to Non-Handbook Curses.

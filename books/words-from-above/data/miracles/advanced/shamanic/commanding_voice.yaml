@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Commanding Voice"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Shamanic"
+  Range: "20’"
+  Duration: "Permanent"
+  Gesture: "Point at target"
+  Verbal: "“By the power of our totem I command thee...”"
+description: |-
+  As Voice of Power except that it will only work on members of the Shaman’s tribe and has no level limit for resistance purposes. The only tribe member not normally affected by this miracle is the Witchdoctor. As well as being a releasable miracle this miracle is removed by the Remove Voice of Power miracle.

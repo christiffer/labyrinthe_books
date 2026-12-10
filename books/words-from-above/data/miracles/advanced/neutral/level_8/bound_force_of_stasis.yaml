@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bound Force of Stasis"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "Touch / Self"
+  Duration: "5 minutes"
+  Gesture: "Touch weapon"
+  Verbal: "“Spirits bide here and let all smitten stand and be held by thy power.”"
+description: |-
+  Cast on a normal, non-supernatural weapon wielded by the caster the weapon has a spirit bound to it which allows the priest to strike non-damaging blows for ‘Stasis 9 levels’ (i.e. affecting 8th level and below targets) instead of normal damage, at will. The priest may alternate, striking a blow for Stasis, then a damaging blow, then a Stasis blow again, and so forth. This miracle does not affect the undead.

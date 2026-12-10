@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Possession"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "Touch"
+  Duration: "5 minutes (Hangs for 5 seconds)"
+  Gesture: "Pass hand in front of target’s eyes"
+  Verbal: "“Spirits at my command possess this feeble shell and have it act as I desire, bent to my will and purpose.”"
+description: |-
+  This miracle possesses the target in a similar way to Spiritual Mastery, but more fully. It affects targets of equal to the caster’s level and below, and the target is completely unable to perform any act whatsoever other than those ordered by the caster. The possession is full enough that absolutely any command will be obeyed, even completely suicidal ones, but the target will be unable to use any abilities which require conscious thought, such as casting spells, miracles or neuronics. However they gain +1 stacking strength for the duration, without maximum.
+
+  This is a Domination effect and Immunity to Spiritual Mastery grants immunity. Spiritual Freedom will also remove the effects. The priestly ability to Discern Spiritual Mastery will reveal the presence of this miracle. This miracle does not affect the undead.

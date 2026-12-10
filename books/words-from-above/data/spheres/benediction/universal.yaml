@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Benediction
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Good", "Temporary Bless"]
+  - ["3sp", "Good", "Bless"]
+  - ["3sp", "Good", "Befriend Spirit"]
+  - ["5sp", "Good", "Remove Fear and Paralysis"]
+  - ["6sp", "Good", "Spiritual Freedom"]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Rite of the Bright God"
+stats:
+  Level: "8th(14sp)"
+  Alignment: "Good"
+  Sphere: "Major Benediction / Dismissal / Healing"
+  Range: "1 mile"
+  Duration: "24 hours"
+  Gesture: "See below"
+  Verbal: "[at start] \"Bright powers witness as I focus thy strength!\" [at end of rite]: \"By these acts do I seal our pact - let hope come to all!\""
+description: |-
+  To cast this miracle the priest needs a 'focus' of his faith, of significant size; this may be an altar, or a banner with his religious symbol, or similar. This must be Blessed before the rite begins. During the casting he must spend 15 minutes performing appropriate ritual acts to please his deity, with only the start and final incantations fixed. It is permissible during this period to cast appropriate Goodly miracles - their cost is taken from the total cost of the rite. These miracles must be targeted or centred on the focus - not for example a Total Heal miracle cast on another party-member. Once the rite is complete, an uplifting feeling fills the radius, strong enough that any priest is aware of the presence of the powers of light here. For the duration of the rite all undead touch effects which would last 5 minutes instead last only 30 seconds, and other undead touch effects are halved in effect. Restore Life miracles require no candles. To disrupt the rite, its focus must first be freed from the Bless, either with a Curse or by slaying the caster, and then the focus either destroyed physically or moved outside the radius of the rite. This is not a releasable miracle.

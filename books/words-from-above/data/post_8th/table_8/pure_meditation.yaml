@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pure Meditation"
+stats:
+  Available To: "ALL"
+  Cost: "30pts"
+description: |-
+  When meditating for spirits base amount gained for a full hour is increased to 7.

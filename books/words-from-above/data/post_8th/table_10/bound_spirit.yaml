@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bound Spirit"
+stats:
+  Available To: "1st-Class Neutral Priest"
+  Cost: "150pts"
+description: |-
+  The priest has powerful spirits bound in loyalty to him. These grant the priest 10 additional spirits which can only be used on neutral miracles. Unlike Allied Angel or Abishai Minion there is no penalty associated with this ability.

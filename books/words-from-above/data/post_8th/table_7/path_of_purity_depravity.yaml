@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Path of Purity / Depravity"
+stats:
+  Available To: "ALL Good / Evil"
+  Cost: "25pts"
+description: |-
+  Allows the priest to ‘path’ see the Evolution: Classes for further details.

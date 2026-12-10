@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Destroy Gaseous Form"
+stats:
+  Level: "Variable"
+  Alignment: "Good"
+  Sphere: "Major Dismissal"
+  Range: "20’"
+  Duration: "5 minutes"
+  Gesture: "Point at target"
+  Verbal: "“By the power of the spirits of light I bid that you return to your true form!”"
+description: |-
+  This miracle costs spirits equal to the dismiss level of the target minus two (so 4 sp for use on a level 6 vampire) to cast. If the target is not undead it costs 6 spirits. This causes any one target which is benefiting from a Vampiric Gaseous Form to return to their normal form and then be unable to turn Gaseous for the remainder of the miracle’s duration. Immunity to Involuntary Shapeshifting grants immunity to this miracle’s effects.
+
+  This miracle costs 40pts to buy

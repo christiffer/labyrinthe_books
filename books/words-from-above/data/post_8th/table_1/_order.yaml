@@ -1,0 +1,19 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- learning_new_miracles
+- priestly_spiritual_acceptance
+- utilise_shield
+- half_level_loss_miracle
+- third_level_loss_miracle
+- undead_visage
+- ranged_discerns
+- ranged_discern_nature_of_wounds
+- first_extra_level_of_spirits
+- second_extra_level_of_spirits
+- discern_associated_spirits
+- discern_poison
+- remember_unknown_undead_type
+- minority_spheres
+- witch_spirits
+- words_of_the_gods
+- gauge_spirit

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Bruising Using SAC"
+stats:
+  Available To: "ALL 1st Class"
+  Cost: "40pts"
+description: |-
+  Grants immunity to bruising using SAC and Immunity to Powercast.

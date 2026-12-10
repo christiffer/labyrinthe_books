@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Barkskin"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Forests"
+description: |-
+  1/day one casting of Barkskin grants the recipient immunity to bruising. This does not function with any ability to enhance the Barkskin’s duration beyond 5 minutes. May buy a second innate on table 8.

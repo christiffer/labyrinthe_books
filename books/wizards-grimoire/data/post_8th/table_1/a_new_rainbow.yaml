@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "A New Rainbow"
+stats:
+  Available To: "Grey Wizard"
+  Cost: "50pts"
+description: |-
+  Now gains 1 specialist slot per New colour.

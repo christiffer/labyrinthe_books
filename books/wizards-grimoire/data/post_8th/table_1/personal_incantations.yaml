@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Personal Incantations"
+stats:
+  Available To: "Any"
+  Cost: "25pts"
+description: |-
+  When casting any spell may alter the verbal slightly to call on a different patron power or similar. Note this only applies to normal spells and powers cast, not scrolls, written rituals or similar. Additionally, the verbal must still be similar to the published version and clearly identifiable for what it is.

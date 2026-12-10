@@ -3,7 +3,7 @@ title: "Shield Blessing"
 stats:
   Level: 6
   Colour: "Gold"
-  Range: ""
+  Range: Touch
   Duration: "1 hour"
   Verbal: "“The Gold Drake fills this shield with power, to guard and ward you.”"
 description: |-

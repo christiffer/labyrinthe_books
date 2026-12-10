@@ -11,10 +11,10 @@ A wizard may place a Dispel Magic upon himself. This lasts for 5 minutes and wil
 1. Dispels may be cast onto items. E.g. a Dispel 1 will protect a sword from one Shatter Touch. However, a subsequent shatter would affect the sword. Dispels cast on items will last for 5 minutes or until triggered. Dispel Magic works on the specific spell it was cast upon, not any other spell the target may have up.
 2. An elf can cast a passive Dispel upon themselves without triggering it. Similarly, a Dispel can be directed at an elf regardless of any spell he may have cast on him, but will be stopped by a passive dispel of the same level or higher.
 3. A passive Dispel is always the outermost magical defensive layer. A passive Dispel Magic goes down if any non-cantrip spell is cast at the individual with the passive Dispel, even if the spell is Dispel Magic. If the incoming spell is of greater mana than the passive Dispel then the spell takes full effect and the passive Dispel is also dissipated.
-4. If the incoming spell is of greater mana then the spell, it takes full effect and the passive Dispel dissipates.
+4. If the incoming spell is of greater mana than the Dispel, it takes full effect and the passive Dispel dissipates.
 5. In the case of stacked glyphs, each glyph must be dispelled separately and all the glyphs must be dispelled to remove an existing spell effect, such as the effects of the blue glyph Sleep.
 6. Dispel Magic works on the specific spell it was cast on, i.e. a Dispel on a Plate (self) would destroy that particular Plate spell, not any other spell the target may have up, though a passive Dispel will 'intercept' and try to negate it.
-7. Only one passive Dispel may be active on any person or object at a time. When casting Dispel Magic a wizard must include at the end of the vocal the name of the spell it is to effect, otherwise the target selects which is affected.
+7. Only one passive Dispel may be active on any person or object at a time. When casting Dispel Magic a wizard must include at the end of the verbal the name of the spell it is to affect, otherwise the target selects which is affected.
 
 ### Flying
 

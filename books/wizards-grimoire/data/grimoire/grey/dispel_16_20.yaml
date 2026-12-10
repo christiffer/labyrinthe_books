@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
-title: Dispel 16-20
+title: Dispel 16–20
 stats:
-  Level: "-"
+  Level: "16–20"
   Colour: Grey
   Range: 20'
   Duration: 5 Minutes

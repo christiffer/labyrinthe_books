@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse Of Unhealing"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "10’"
+  Duration: "Until blessed"
+  Gesture: "Point at target"
+  Verbal: "“May these evil spirits curse thee and cause your wounds to fester and burn!”"
+description: |-
+  This miracle is only removed by a bless from a Witch, Hospitaller or Paladin or 2 blesses from a normal 8th level goodly priest and causes spiritual healing rates for the afflicted character to be greatly reduced as follows:
+
+  - Cure Wound Cures 3/3
+  - Cure Serious Cures 6/6
+  - Cure Disease Slows to 1/2 rate
+  - Heal Cures 18/18
+  - Cure Critical Cures 24/4 to locs
+  - Total Heal Cures 36/36
+
+  If the character has a reduced effect from curing for any other reason this applies after the modifier listed above and is an extension of that listed above. If a character receives an increased benefit from curing abilities this is negated whilst the miracle is active upon him, in addition to the modifiers listed above! All other healing miracles only heal 1/2 of what they would normally cure. Other sources of healing work at normal rate including Empathic Healing.
+
+  An 8th level Witch who possesses this miracle may elect to use it as their dying curse in which case it may only be removed by an 8th level goodly Witch and until that point is permanent in duration. If used as a dying curse suffix the verbal with “...Forever!”. Should the Witch spend 25 points on Table 7 the dying curse will then need 3 different goodly witches to each cast a Bless before it is removed.

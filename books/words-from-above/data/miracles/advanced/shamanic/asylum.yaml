@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Asylum"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Shamanic"
+  Range: "Touch"
+  Duration: "Permanent"
+  Gesture: "Touch target’s head"
+  Verbal: "“Our totem shields you from the old and feeble totem you once served”"
+description: |-
+  This permits a shaman to enable a willing person of the same race but of a different tribe to leave his old tribe and join the shaman’s one without any side effects. This miracle may only be cast once ever on a character. The second time around the miracle simply does not work.

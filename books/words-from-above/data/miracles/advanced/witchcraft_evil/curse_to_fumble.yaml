@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse To Fumble"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "10’"
+  Duration: "Until blessed or 15 mins"
+  Gesture: "Point at target"
+  Verbal: "“May thee be afflicted with such great clumsiness!”"
+description: |-
+  The target becomes unable to manipulate objects with his hands to the degree that nothing may be held within them, though unarmed combat may still be used with a penalty of -1 maximum damage grade. Spells and miracles may still be cast without difficulty.

@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Seer
+description: |-
+  The Seer is a neuronicist who uses mental powers for information gathering and detection. Their powers are subtle and rarely suitable for combat, but they have a powerful capacity for knowledge.
+
+  Seers are always Human and lawful.
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 25, 8]
+      - [2, 27, 9]
+      - [3, 29, 10]
+      - [4, 31, 11]
+      - [5, 33, 12]
+      - [6, 35, 13]
+      - [7, 37, 14]
+      - [8, 39, 15]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O skill in Dagger only, "Auric Colour at will\\\nDetect Possible Neuronic Activity"]
+      - [2, "", Clairvoyance x1/level]
+      - [3, "", "Artefact Study at will\\\nMessage at will\\\nImmunity to Bless/Curse (All forms)"]
+      - [4, "", Precognition x1/2 levels]
+      - [5, "", Detect Lie at will]
+      - [6, "", Neuronic Penetration x1/level]
+      - [7, "", "Improved Message at will\\\nPsi-Scan x1/level\\\nHalf Damage Incoming Neuronics"]
+      - [8, "", "Probe x1/4 levels\\\nMajor Precognition x1/4 levels"]
+levels_note: Maximum Armour Class is 7. Seers may only ever wear up to Light Armour and may not use a shield.
+post_8th: |-
+  - Seers are limited to abilities available to Neuronic Classes.
+  - They may not acquire strength, as per Wizard.
+
+  Seers may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Seers.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuro Balance, 100, 1, At will]
+      - [Neuro-Mastery, 150, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Mind Bar, 100, 1, At will]
+      - [Detect Inanimate, 50, 1, At will]
+      - [Detect Mind, 30, 1, At will]
+  - title: Seer Advanced Neuronics
+    note: These need not be bought in order, but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Auric Sight, 30, 1, ∞]
+      - [Clairvoyance, 20, 1, ∞]
+      - [Forget, 20, 1, ∞]
+      - [Invisibility, 150, 1, At will]
+      - [Locational DPNA, 15, 1, ∞]
+      - [Major Precognition, 80, 1, ∞]
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Precognition, 30, 1, ∞]
+      - [Probe, 75, 1, At will]
+      - [Psi-Scan, 40, 1, At will]
+      - [Neuronic Competence, 30, 2, 3]
+      - [Speed of Thought, 50, 3, At will]
+      - [Precognitive Flash, 45, 4, 3]
+      - [Psychic Spy, 30, 4, 3]
+      - [Neuronic Flash, 40, 7, 4]
+      - [Neuronic Leap, 30, 7, 1]
+      - [Reflective Thought, 30, 7, 6]
+      - [Neuro-Synaptic Jump, 80, 7, ∞]
+      - [Intellect Fortress, 40, 8, 4]
+      - [Memory Death, 85, 8, 3]
+      - [Neuronic Wall, 200, 8, At will]
+      - [Psychic Guide, 150, 8, At will]
+      - [Psychic Link, 45, 8, 2]
+      - [Telekinesis, 125, 8, At will]
+      - [Telepathy, 50, 8, At will]
+      - [Shadowed Mind, 35, 8, 3]
+      - [Neural Purge, 50, 8, 4]
+      - [Greater Clairvoyance, 60, 8, 2]
+      - [Improved Telepathy, 90, 8, At will]
+      - [Mind Shield, 80, 8, 2]
+      - [Glimpse of Danger, 20, 8, 4]
+      - [Greater Forget, 80, 9, 1]
+      - [Mental Expansion, 100, 9, 2]
+      - [Precognitive Knowledge, 125, 8 +1st-class, 2]
+      - [Psionic Invasion, 45, 9, 3]
+      - [Deep Probe, 125, 9, 2]
+      - [Mind Over Body, 80, 10, 2]
+      - [Neuronic Overload, 110, 10, 1]
+      - [Purity of Mind, 100, 10+1st-class, 2]
+      - [Seventh Sense, 80, 10, At will]
+      - [Neuro-Planar Jump, 125, 10, 3]
+      - [Neuro-Planar Vortex, 180, 10, 2]

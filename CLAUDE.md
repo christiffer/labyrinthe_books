@@ -83,7 +83,8 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - `load-book(name)` reads `books/<name>/book.yaml` and includes its chapters; `book-pdf(name)` renders it with `book()`, a page break between chapters.
 - `components.typ`:
   - `ability-table(data, n)`: an ability table (`[{index, available, cost, description}]`). It adds index entries.
-  - `class-entry(data)`: a full class: title, description, levels or `versions`, `notes`, `post_6th`.
+  - `class-entry(data)`: a full class: title, description, levels, `versions` or `tables`, `notes`, `post_6th`, `post_8th` and `post_8th_tables`.
+  - `titled-table(data)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
 

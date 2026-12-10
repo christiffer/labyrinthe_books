@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wind Walk (Self)
+stats:
+  Level: 3
+  Range: Caster
+  Gesture: Arms held outwards
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “May the winds carry me aloft”
+description: |-
+  **Notes:** This allows the caster to fly but they may not carry anything that is too heavy to be carried normally in 1 hand (this would include another person). The rules on flying are found on the forums.

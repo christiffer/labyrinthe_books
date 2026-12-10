@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Font of Knowledge
+stats:
+  Level: 4
+  Range: Self
+  Gesture: Drink water
+  Duration: 2 minutes
+  Pre Requisites: Create Water
+  Fields: Rivers, Father of the World
+  Verbal: “As I drink from the Font of Knowledge I abjure thee, open my eyes and let me see!”
+description: |-
+  **Notes:** Gains three yes or no questions but they must be about something with a physical or natural aspect, which is “within the world”, i.e. on the same plane as the caster. Questions about subjects that are specifically magical and/or spiritual in nature will remain unanswered.
+
+  Before asking each question must drink some water, representing taking knowledge from the font.

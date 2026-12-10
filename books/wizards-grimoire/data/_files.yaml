@@ -6,6 +6,14 @@
   - "/books/wizards-grimoire/data/advanced_classes/sorcerer_glyph_list.yaml"
   - "/books/wizards-grimoire/data/advanced_classes/vochstelen.yaml"
   - "/books/wizards-grimoire/data/advanced_classes/vochstelen_specialist_skills.yaml"
+"classes":
+  - "/books/wizards-grimoire/data/classes/magic_colours.yaml"
+  - "/books/wizards-grimoire/data/classes/wizard.yaml"
+  - "/books/wizards-grimoire/data/classes/spell_casting_damage.yaml"
+  - "/books/wizards-grimoire/data/classes/warlock.yaml"
+  - "/books/wizards-grimoire/data/classes/warlock_specialists.yaml"
+  - "/books/wizards-grimoire/data/classes/stackable_glyphs.yaml"
+  - "/books/wizards-grimoire/data/classes/opposites.yaml"
 "grimoire/bronze":
   - "/books/wizards-grimoire/data/grimoire/bronze/involuntary_gesture.yaml"
   - "/books/wizards-grimoire/data/grimoire/bronze/power_word_trip.yaml"
@@ -173,6 +181,8 @@
   - "/books/wizards-grimoire/data/grimoire/white/dazzling_lights.yaml"
   - "/books/wizards-grimoire/data/grimoire/white/frost_blade.yaml"
   - "/books/wizards-grimoire/data/grimoire/white/glacier_field.yaml"
+  - "/books/wizards-grimoire/data/grimoire/white/touch_of_light.yaml"
+  - "/books/wizards-grimoire/data/grimoire/white/heart_of_ice.yaml"
 "grimoire/witch_doctor":
   - "/books/wizards-grimoire/data/grimoire/witch_doctor/enhance_tribe.yaml"
   - "/books/wizards-grimoire/data/grimoire/witch_doctor/fortify_tribe.yaml"
@@ -388,6 +398,8 @@
   - "/books/wizards-grimoire/data/spells/gold/hearten_self.yaml"
   - "/books/wizards-grimoire/data/spells/gold/strengthen_other.yaml"
   - "/books/wizards-grimoire/data/spells/gold/hearten_other.yaml"
+  - "/books/wizards-grimoire/data/spells/gold/warding.yaml"
+  - "/books/wizards-grimoire/data/spells/gold/forcewall.yaml"
 "spells/green":
   - "/books/wizards-grimoire/data/spells/green/create_water.yaml"
   - "/books/wizards-grimoire/data/spells/green/unlock_touch.yaml"

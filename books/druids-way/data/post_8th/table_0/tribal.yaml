@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tribal"
+stats:
+  Cost: "0pts"
+  T: 0
+  Available To: "Druid, High Druid"
+description: |-
+  Is a Barbarian rather than a Human.
+
+  If a High Druid now calculates EP in the same manner as a Shaman calculates Spirits, if a Druid then at a Shaman’s rate but never benefiting from more than at most 6 tribe members (including self).
+
+  Thus – Four members of the tribe on dungeon with their 8th level Tribal High Druid would generate 4+1x8 = 40EP
+
+  May not be of the same alignment as either the Tribe’s Witch Doctor or Shaman.
+
+  If a tribe member has an ability that prohibits them contributing power to either the Shaman or the Witch Doctor, they will not provide any EP to the Tribal Druid either unless that ability specifically says otherwise. A tribe member who counts as additional tribe members for both the Shaman and Witch Doctor also provides additional power to the Tribal Druid unless that ability specifically says otherwise.
+
+  No tribe may have more than 1 Druid, be it a Druid or High Druid. Tribes do not have Forest Guardians, as each tribe has only one ‘Druid’ role accepted - any with talent for EP are either encouraged to become a Druid, or are given no teaching and instead take more normal tribal paths.

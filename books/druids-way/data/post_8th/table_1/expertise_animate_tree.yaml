@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Animate Tree"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Forests"
+description: |-
+  1/day one Animated Tree (any type) lasts until killed rather than 5 minutes. Any published “tree enhancement” evocations used on it will likewise last until it dies. May buy a second innate on table 8.

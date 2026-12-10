@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Primal Being"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  20’ range, Y/N answer. Physical Informational Effect.
+
+  Tells the user if the target originates from Primus.
+
+  It does not include summoned Undead (but those that have multi-raced undead may be primal), Angelkind, Demonkind, Elementals, Elysians, Gythanki, Humans who have travelled from another plane and similar. It does include Baronial Demonkind.

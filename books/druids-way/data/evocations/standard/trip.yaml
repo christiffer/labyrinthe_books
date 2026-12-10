@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Trip
+stats:
+  Level: 2
+  Range: 20’
+  Gesture: Point
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Autumn, Forest, Father of the World
+  Verbal: “By the power of Earth trip”
+description: |-
+  **Notes:** The target must be moving over a stone or earthen surface and the evocation will cause them to trip over.

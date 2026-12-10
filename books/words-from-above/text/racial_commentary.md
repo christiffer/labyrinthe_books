@@ -1,0 +1,10 @@
+- Half Elves may be Spiritual Warrior, Crusading Priests, Battle Priests, Warrior Priests, Armoured Priests, Pure Priests and Hospitallers. They have life as per the Human equivalent, but only ½ the number of spirits per level [rounded up]. For Post 8th spiritual priestly class abilities they pay double normal cost, this would include Embody Angel, or an innate Cure Wound, but not +1 MAX AC nor resistance to Causing miracles.
+- Dwarves may only be Warrior Priests.
+- Alfar follow the rules as per Half Elves, but can only be Spiritual Warriors and Pure Priests.
+- Ancient Folk and Silver Folk may only be Pure Priests, Warrior Priests or Spiritual Warriors.
+- Elysians may be Pure Priests or Hospitallers.
+- Orcs may only be Shaman, Spiritual Warriors and Wayfinders,
+- Goblins may only be Shaman and Wayfinders as starting classes.
+- Barbarians may be Shamans, Spiritual Warriors and Wayfinders as starting classes, gaining life as normal humans of the class.
+- Trolls and Ogres may only be Shamans as starting spiritual classes.
+- Ratfolk may only be Warrior Priests, they may be members of the Church of Slavik or Hermit Warrior Priests – in which case they only have up to 40spirits of miracles on it, and if goodly no more than 10 spirits worth goodly miracles.

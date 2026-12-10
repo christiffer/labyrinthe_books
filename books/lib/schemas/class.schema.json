@@ -5,26 +5,31 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "title",
-    "description"
+    "title"
   ],
-  "oneOf": [
-    {
-      "required": [
-        "levels"
-      ]
-    },
-    {
-      "required": [
-        "versions"
-      ]
-    },
-    {
-      "required": [
-        "tables"
-      ]
-    }
-  ],
+  "not": {
+    "description": "At most one of levels, versions and tables. A class can have none (e.g. only restrictions).",
+    "anyOf": [
+      {
+        "required": [
+          "levels",
+          "versions"
+        ]
+      },
+      {
+        "required": [
+          "levels",
+          "tables"
+        ]
+      },
+      {
+        "required": [
+          "versions",
+          "tables"
+        ]
+      }
+    ]
+  },
   "properties": {
     "title": {
       "type": "string"
@@ -38,7 +43,7 @@
       "type": "string"
     },
     "restrictions": {
-      "description": "Not rendered yet (#13).",
+      "description": "Printed as a list after the description.",
       "type": "array",
       "items": {
         "description": "Markdown.",

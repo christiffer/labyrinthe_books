@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Dominion
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Evil", "Temporary Curse"]
+  - ["3sp", "Evil", "Curse"]
+  - ["4sp", "Evil", "Cause Fear"]
+  - ["4sp", "Evil", "Beguile Spirit"]
+  - ["6sp", "Evil", "Spiritual Mastery"]

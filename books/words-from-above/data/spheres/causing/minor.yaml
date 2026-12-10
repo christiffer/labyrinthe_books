@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Causing
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Evil", "Lesser Wings of Darkness"]
+  - ["1sp", "Evil", "Soul’s Hunger"]
+  - ["3sp", "Evil", "Writhe"]
+  - ["4sp", "Evil", "Steal Life Essence"]

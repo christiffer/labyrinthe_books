@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Dismissal
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Goodly", "Halt Undead"]
+  - ["2sp", "Goodly", "Repel Undead"]
+  - ["3sp", "Goodly", "Warming Touch"]
+  - ["4sp", "Goodly", "Blessing of Life"]
+  - ["4sp", "Neutral", "Reveal Undead Name"]
+  - ["5sp", "Good / Evil", "Reveal Undead Name"]
+  - ["6sp", "Good", "Light of Puritiy"]
+  - ["7th (8sp)", "Good", "Dismiss Level 7"]

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Dismissal
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["Varies", "Good", "Destroy Gaseous Form"]
+  - ["6sp", "Good", "Restoration"]
+  - ["6sp", "Good", "Ward against the Dead"]
+  - ["6sp", "Good", "Hand of Purity"]
+  - ["7th (8sp)", "Good", "Word of Banishment"]
+  - ["7th (8sp)", "Good", "Holy Ground"]
+  - ["7th (8sp)", "Good", "The Light of Faith"]
+  - ["8th (10sp)", "Good", "Cage of Light"]
+  - ["8th (10sp)", "Good", "Dismiss Level 8"]
+  - ["8th (12sp)", "Good", "Dismiss Level 9"]
+  - ["8th (12sp)", "Good", "Purification"]
+  - ["8th (14sp)", "Good", "Rite of the Bright God"]
+  - ["8th (14sp)", "Good", "Dismiss Level 10"]

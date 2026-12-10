@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Marked by Winter
+description: |-
+  The longest nights, and coldest days. Mastering Winter is to master the purge of the world. The dead is removed, the world cleansed and laid bare, ready for the Spring to bring new life.
+stages:
+  - stage: One
+    cost: 60
+    table: 1
+    effects: |-
+      Gains ½ effect natural cold.\
+      Gains the Advanced Evocation “Winter’s Touch” along with the ability to cast it for 4 EP.
+  - stage: Two
+    cost: "+70"
+    table: 5
+    effects: |-
+      Gains immunity to natural cold and ½ effect supernatural cold (as tables).\
+      May now see through blizzards/snowstorms at all times
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      Now gains complete Immunity to Cold in all forms.\
+      May now buy innates of advanced Winter field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.

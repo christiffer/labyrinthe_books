@@ -16,7 +16,7 @@ stages:
     table: 5
     effects: |-
       Gains a second use of Pact with the Efreeti.\
-      Pact with the Efreeti will now functions on Elemental spells up to 6th level, and Ebony spells to 4th level.\
+      Pact with the Efreeti will now function on Elemental spells up to 6th level, and Ebony spells to 4th level.\
       Magical Deception 1/day
   - stage: "Three: Pariah"
     cost: "+120"

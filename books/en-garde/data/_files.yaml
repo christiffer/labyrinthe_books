@@ -2,7 +2,10 @@
 # Data files per folder, in book order. To change a folder's order, give it an _order.yaml.
 "classes":
   - "/books/en-garde/data/classes/archer.yaml"
+  - "/books/en-garde/data/classes/cavalier.yaml"
+  - "/books/en-garde/data/classes/duellist.yaml"
   - "/books/en-garde/data/classes/monk.yaml"
+  - "/books/en-garde/data/classes/paladin.yaml"
   - "/books/en-garde/data/classes/ranger.yaml"
   - "/books/en-garde/data/classes/warrior.yaml"
 "post_8th/table_1":

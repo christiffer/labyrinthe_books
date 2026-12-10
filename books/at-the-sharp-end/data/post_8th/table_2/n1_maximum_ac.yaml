@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+1 Maximum AC"
+stats:
+  Cost: "60pts"
+  T: 2
+  Available To: "Any"
+description: |-
+  Increases the character’s Maximum Amour Class by +1.

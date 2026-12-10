@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warmth of the Fire"
+stats:
+  Level: 14
+  Colour: "Red"
+  Range: ""
+  Duration: "Up to 60 minutes / special"
+  Verbal: "“Great Salamanders of Fire I call to you. Come to this place grant us your warmth, protect us from the fire and brimstone, warm us against Winter’s cold. I offer the Warmth of the Fire to my companions. “"
+description: |-
+  **Description:** This spell may only be cast upon a fire of significant size, a bonfire, a tavern fireplace, a burning forge or similar. After spending 5 minutes within 20’ of the fire all participants gain +1MAC against Fire and Cold attacks. After 15 minutes they gain +1 level of resistance against Fire and Cold. After 60 minutes the previous benefits are doubled. Participants are free to leave the area of the fire, at any time taking with them the level of benefits they had accrued. The benefits of this last 1 hour per wizardly skill level of the caster. Those with ½ effect fire or similar reductions take twice as long to gain the benefits.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Light Step"
+stats:
+  Level: 4
+  Colour: "White"
+  Range: "Self"
+  Duration: "Instant"
+  Verbal: "“Let me move as light - Light step!\""
+description: |-
+  **Description:** Allows the caster to take 7 paces in Time Freeze, as he moves too fast for any to act. Those with Lightning Reactions may keep their eyes open and follow his progress. During this time the wizard may take no other actions than take steps.

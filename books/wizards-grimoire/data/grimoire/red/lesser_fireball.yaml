@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Lesser Fireball"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "Caster's Throw"
+  Duration: "Up to 5 seconds"
+  Verbal: "“Into my hand I call forth the purest power of fire to blast and destroy my foes!\""
+description: |-
+  **Description:** This spell generates a tennis-ball sized globe of magical flame. 5 seconds after creation, or whenever thrown against a solid surface, the fireball explodes, inflicting 12/2 magical fire damage to all within 20' (4 hits to monsters) and igniting all flammable objects within the area (i.e. this is a magical Incendiary Cache).

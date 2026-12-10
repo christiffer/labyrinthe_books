@@ -36,7 +36,7 @@ Most monsters have their own distinctive smell. By the use of this skill the Pat
 
 This skill allows the pathfinder to attempt to take on the disguise of a monster or character of a different race. It costs nothing for the scout to apply the disguise to themselves. It costs 200 grulls to disguise someone else for one adventure, buying them an appropriate card from the Desk before the adventure, or giving the money to the referee. Alternatively, if excellent in-character phys reps in non-20th (or 21st) Century containers are possessed it is free to apply a disguise during Time In on adventure. However, whilst it is possible to disguise your physical appearance you cannot change your smell, size of spirit etc. So a disguise is only as good as a disguise is good.
 
-If a non-human is to be disguised, they need to apply their normal make up first and then apply the ‘disguise’ over the top of this. Though it might be acceptable for him to be disguised as another non-human with appropriate face paint etc.
+If a non-human is to be disguised, they need to apply their normal make up first and then apply the ‘disguise’ over the top of this. A non-human may be disguised as another non-human by applying the appropriate face paint etc. over their normal make up.
 
 NB you cannot under any circumstances be disguised as another one of your own characters.
 

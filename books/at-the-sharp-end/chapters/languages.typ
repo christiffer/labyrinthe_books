@@ -14,9 +14,22 @@
 
 #cipher-table("Mana Glyphs", lowercase: true, keys: (Q: "KW", X: "KS"))
 
+// In the "Mana Glyphs" font TH is typed "T", and the vowels' dots "A", "E", "I".
+#cipher-row("Mana Glyphs", (("TH is", "T"),))
+
+#prose(read("../text/languages_mana_glyphs.md"))
+
+#cipher-row("Mana Glyphs", (("A is", "A"), ("E is", "E"), ("I is", "I")))
+
 == Spirit Runes
 
 #cipher-table("Spirit Runes")
+
+#cipher-row("Spirit Runes", (("TH is", "["), ("NG is", "}"), ("CH is", "]")))
+
+#prose(read("../text/languages_spirit_runes.md"))
+
+#cipher-row("Spirit Runes", "1234567890".clusters().map(n => (n, n)))
 
 == Ogham
 
@@ -33,24 +46,3 @@
 == Arcaad
 
 #cipher-table("Arcaad")
-
-== Language Notes
-
-#prose(read("../text/languages_notes.md"))
-
-=== Mana Glyphs
-
-// In the "Mana Glyphs" font TH is typed "T", and the vowels' dots "A", "E", "I".
-#cipher-row("Mana Glyphs", (("TH is", "T"),))
-
-#prose(read("../text/languages_mana_glyphs.md"))
-
-#cipher-row("Mana Glyphs", (("A is", "A"), ("E is", "E"), ("I is", "I")))
-
-=== Spirit Runes
-
-#cipher-row("Spirit Runes", (("TH is", "["), ("NG is", "}"), ("CH is", "]")))
-
-#prose(read("../text/languages_spirit_runes.md"))
-
-#cipher-row("Spirit Runes", "1234567890".clusters().map(n => (n, n)))

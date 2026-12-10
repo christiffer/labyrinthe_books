@@ -183,7 +183,9 @@
     }
   } else { strong(c) }
   table(
-    columns: is-left.map(l => if l or not any-left { 1fr } else { auto }),
+    columns: if "widths" in data { data.widths.map(w => w * 1fr) } else {
+      is-left.map(l => if l or not any-left { 1fr } else { auto })
+    },
     align: (x, y) => (
       (if is-left.at(x) { left } else { center })
         + (if rotated and y == 0 { bottom } else { horizon })

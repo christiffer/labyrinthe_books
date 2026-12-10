@@ -199,7 +199,6 @@
   - "/books/at-the-sharp-end/data/recipes/difficult/general/wild_frenzy.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/general/smelling_salts.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/general/sweet_dreams.yaml"
-  - "/books/at-the-sharp-end/data/recipes/difficult/general/herbal_infusion.yaml"
 "recipes/difficult/healing":
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/rejuvenation.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/regenerative_elixir.yaml"

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: Enhanced Judge Strength
 stats:
-  Cost: '+125'
+  Cost: '+125pts'
   T: 9
   Available To: 1st Class Any
 description: |-

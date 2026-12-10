@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Token of the City (Must Choose a City) Talisman"
+stats:
+  Cost: "75 pts"
+  Available to: "Any"
+description: |-
+  The owner gains basic tier Kallah benefits from the chosen city. This may upgraded to claim Intermediate tier for 50 points on table four and Advanced tier for 100 points on table nine.

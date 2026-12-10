@@ -1,0 +1,5 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- animal_ally
+- plant_ally
+- sacrifice_to_nature

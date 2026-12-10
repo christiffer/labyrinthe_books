@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Contra Mastery vs. Weapons
+stats:
+  Cost: 300pts
+  Available To: (1st-class only) Warrior, Monk or Battlemaster
+description: |-
+  From Contra Mastery weapons now gains Enhanced Contra Mastery vs. all weapons.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disciplined"
+stats:
+  Cost: "60pts*(Max 2)"
+  Available To: "1st Class Warrior"
+description: |-
+  Grants Immunity to Fear, Emotion Attacks, and Insanity for 5 minutes. Must be used within 2 seconds of the attack (cf. War Cry) 1/day

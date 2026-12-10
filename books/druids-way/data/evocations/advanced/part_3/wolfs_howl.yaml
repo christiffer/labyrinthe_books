@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wolf’s Howl
+stats:
+  Level: 4
+  Range: 20’
+  Gesture: Howl
+  Duration: 5 minutes
+  Pre Requisites: Bear’s Rage
+  Fields: Forest, Horned Man
+  Verbal: “May the world grant me the voice of a wolf”
+description: |-
+  **Notes:** This evocation Causes Fear in 1 target that can hear.

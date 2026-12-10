@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Conrad’s Cheeky Flick"
+stats:
+  Cost: "50pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  From 3 Masteries in the weapon being used. Disarms now function regardless of the opponent’s damage grade.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Birch Talisman"
+stats:
+  Cost: "100 pts"
+  Available to: "Any"
+description: |-
+  Any one, mundane, wooden weapon carried by the Druid is empowered with the Cudgel evocation at all times. The weapon so empowered can be changed during the day as the Druid changes weapons.

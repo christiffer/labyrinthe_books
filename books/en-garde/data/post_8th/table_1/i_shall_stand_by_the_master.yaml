@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "I Shall Stand by the Master"
+stats:
+  Cost: "30pts"
+  Available To: "Valdstayn"
+description: |-
+  Additional use of the 1st to 8th ability.

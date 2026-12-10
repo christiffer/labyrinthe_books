@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Extra Damage Focus innates"
+stats:
+  Cost: "10pts* (Max 8)"
+  Available To: "Samurai"
+description: ""

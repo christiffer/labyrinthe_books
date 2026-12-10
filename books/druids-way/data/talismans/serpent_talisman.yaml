@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Serpent Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The Lesser and Greater Water of Spite evocations now create two doses of venom each. The Envenom evocation now grants a dose of BV6 on the first blow struck every ten seconds rather than every thirty.

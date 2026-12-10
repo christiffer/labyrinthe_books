@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Cities
+columns: ["", ""]
+rows:
+  - ["Blessing of the City Spirit (5)", "Lost in the Crowd (4)"]
+  - ["Shroud of Halgar (10)", "The City Speaks (3)"]
+  - ["The Crowd Fades (8)", "Travel the Hidden Paths (12)"]

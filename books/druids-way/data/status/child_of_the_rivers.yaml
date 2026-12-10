@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Child of the Rivers
+description: |-
+  Some talk of living with the Fish, but Druids attuned to the rivers sometimes do. Be it diving into the lakes across the world, or even the depths of the seas, these Druids see the world beneath the waves as a freedom not given to them when walking on dry land.
+stages:
+  - stage: One
+    cost: 70
+    table: 1
+    effects: |-
+      Is now unimpeded by water as an Aquatic elf.\
+      Create Water may now be reduced to 0 EP, but costs 1 tblp (irreducible) when cast in this way.
+  - stage: Two
+    cost: "+50"
+    table: 5
+    effects: |-
+      Gains Walk through Water as an Evocation in the Rivers field. Costs 3EP to cast on self, and 4EP on anyone under a joining evocation, with the verbal “May I/you pass freely through the rivers like a fish in water”\
+      If Walk through Water is cast while in Water (a river/lake or similar) then it lasts 15 minutes.
+  - stage: Three
+    cost: "+50"
+    table: 7
+    effects: |-
+      Gains Water Cannon as an evocation in the Rivers Field. It costs 3EP to cast with the verbal “May the waters cast you away” and causing one target within 20ft to be driven back 20ft by a physical jet of water.\
+      May now buy innates of advanced River Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.

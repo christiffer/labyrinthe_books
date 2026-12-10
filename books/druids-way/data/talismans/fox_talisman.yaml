@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Fox Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Gains a Lucky Idea usable once every three hours, this may not be in answer to another’s spoken question.

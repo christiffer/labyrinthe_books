@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Life’s Link"
+stats:
+  Cost: "60pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  The user knows if any other known EP user on adventure is dead, their current location and the approximate circumstances of their death. This is an Earthpower informational effect.

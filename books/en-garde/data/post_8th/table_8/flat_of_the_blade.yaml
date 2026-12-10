@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Flat of the Blade"
+stats:
+  Cost: "60pts"
+  Available To: "Warrior Subclass"
+description: |-
+  May inflict ‘blunt’ damage with a sharp weapon, by using the flat part of the blade. When using this ability may choose to either fight at –1 normal Maximum Damage, OR fight without using weapon masteries.

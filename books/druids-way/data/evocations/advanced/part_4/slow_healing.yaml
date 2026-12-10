@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Slow Healing
+stats:
+  Level: "8/8"
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: Druidic Heal
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Water heal and fire seal as the world holds you in its embrace”
+description: |-
+  **Notes:** Target is healed 12/12 in a similar manner to Druidic Heal, for every 30 seconds within the duration. This evocation is broken if target moves from the point of casting in any significant way, casts or fights, i.e. the recipient could sit down, talk & generally be relaxed, but could not do anything that isn’t “restful”.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Blessing of the City Spirit
+stats:
+  Level: 5
+  Range: Self
+  Gesture: None
+  Duration: Until Sunrise
+  Pre Requisites: None
+  Fields: Cities
+  Verbal: “I call to the city of (name) and the spirit that dwells within. Grant me the gifts that you bestow on the Kallah that serve you”
+description: |-
+  **Notes:** Grants the caster the Basic Kallah benefits of the chosen city until sunrise. This evocation may be cast a second time to gain Intermediate tier benefits, and a third time for Advanced tier benefits. Only one set of Kallah benefits may be active at a time. Used Kallah innates are NOT regained if the Evocation is released and recast. If cast within the relevant city then the base cost of the evocation is reduced to 4.

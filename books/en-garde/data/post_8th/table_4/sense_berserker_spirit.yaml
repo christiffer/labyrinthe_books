@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sense Berserker Spirit 20' radius (Y/N only)"
+stats:
+  Cost: "40pts"
+  Available To: "Berserker"
+description: ""

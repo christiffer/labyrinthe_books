@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Spider’s Silk
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: Cat’s Grace
+  Fields: Mountains, Father of the World
+  Verbal: “May the world grant [me/thee] the nature of a spider”
+description: |-
+  **Notes:** Target gains the ability to traverse vertical surfaces in a manner similar to the Scout skill Climber. They also gain Sixth Sense, but do not require DAC 6 to utilise it.
+
+  May only be cast upon self, or upon a recipient of the 0 EP evocation “Joining”.

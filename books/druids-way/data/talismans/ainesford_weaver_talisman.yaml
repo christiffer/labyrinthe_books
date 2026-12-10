@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Ainesford Weaver Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Gains a limited talent for making poison and may make up to three batches of BV or IV 6 per week. Each dose costs 250 grulls and success is guaranteed. Additionally they gain the scout skill Poison Facility for all poisons.

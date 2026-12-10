@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Gauge Earthpower"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  When using Recognise Earthpower can now quantify the degree of Earthpower present, receiving information as to the level and quantity of any EP evocations that may be present. Requires 5 seconds concentration to use.

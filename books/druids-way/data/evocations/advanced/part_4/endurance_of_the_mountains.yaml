@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Endurance of the Mountains
+stats:
+  Level: 7
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: Stoneskin (Self)
+  Fields: Mountain, Father of the World
+  Verbal: “May the world grant [me/thee] the endurance of the ancient peaks”
+description: |-
+  **Notes:** The target gains +36/12 temporary life. This life is not cumulative with any other evocation, spell, miracle or ability that grants additional temp life, and is broken should the recipient leave contact with the ground.
+
+  May only be cast on self, or upon a recipient of the 0 EP evocation “Joining”.

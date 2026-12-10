@@ -1,0 +1,1 @@
+Maximum Armour Class is 7. High Druids may not wear any armour, even if they multi-class to/from a class that can do so. High Druids may not utilise a shield, and are prohibited from ever developing the skill, even if they multi-class to/from a class that can do so.

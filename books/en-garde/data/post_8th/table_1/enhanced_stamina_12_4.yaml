@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Stamina, +12/+4 (total)"
+stats:
+  Cost: "+45pts"
+  Available To: "Warrior Subclass"
+description: |-
+  From +6/+2 (1st Stamina).

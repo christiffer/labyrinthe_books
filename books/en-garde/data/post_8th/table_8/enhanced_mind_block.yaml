@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Mind Block"
+stats:
+  Cost: "150pts"
+  Available To: "Monk"
+description: |-
+  Character now suffers only 1/6th tblp damage, no locational damage and ½ specialist effects from neuronics. Must have Mind Block.
+
+  NOTE: It is not possible to own Enhanced Mind Block and be in the Neuronic bracket, be a Gythanki, an Elysian, have neural foci, or access to any Neuronics bar the passive or active trees. This applies to all similar permutations

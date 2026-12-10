@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Cobra Strike
+stats:
+  Level: 6
+  Range: Self
+  Gesture: None
+  Duration: Instant
+  Pre Requisites: Puma’s Speed
+  Fields: Horned Man
+  Verbal: “Let my body and poise become as one so I may strike with the speed of the Cobra”
+description: |-
+  **Notes:** Allows the caster to strike a single blow within a time freeze. They may not move to deliver the blow, so the target must already be in range. Lightning Reactions grants complete immunity to this evocation and the damage that can be delivered is limited to Quad. Due to the strain on the body the evocation can only be cast once in a 5 minute period.

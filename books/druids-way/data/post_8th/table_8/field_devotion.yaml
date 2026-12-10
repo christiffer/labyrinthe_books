@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Field Devotion"
+stats:
+  Cost: "60pts"
+  T: 8
+  Available To: "Any First Class"
+description: |-
+  Innates of Evocations for which the Druid receives an EP reduction from their "Chosen Field" or similar published or agreed reduction may now be purchased as if they were originally of this lower EP cost. Innates of other evocations are now bought at the higher EP cost.\
+  If the reduction in cost is for using evocations on specific targets then innates purchased at the lower cost may only be used upon those targets. This ability does not stack with any other reduction in the cost of buying innates.

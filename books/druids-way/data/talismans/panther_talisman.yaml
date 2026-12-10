@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Panther Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Ley Walker/Any"
+description: |-
+  Ley Walkers buy this talisman for 30 points. The owner is now immune to Supernatural Sights while hidden from real world view and motionless. While under a Tiger’s Prowl evocation they are immune to Supernatural Sights whilst out of real world view and moving very slowly (max 1/4 speed).

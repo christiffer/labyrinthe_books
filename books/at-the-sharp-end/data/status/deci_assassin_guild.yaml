@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Membership of the Deci Assassin Guild
+description: |-
+  The famous and terrifying assassins of Deci have a reputation throughout the Empire, able to twist through the shadows of reality to move into position to kill their victims. These are some of the most dangerous assassins in the Empire and Primus.
+
+  Requirements – 1st Class Assassin or Kallah Beggar from Deci.
+stages:
+  - stage: "One: Enforcer"
+    cost: 75pts
+    table: 1
+    effects: |-
+      Gains +3/1 life\
+      Step through the Shadows 1/day – Acts as a 20ft range Shadow Shift. This only functions in urban environments (including in buildings and the like).
+  - stage: "Two: Butcher"
+    cost: "+60"
+    table: 5
+    effects: |-
+      Gains +6/2 (total) life.\
+      Can now use Step through the Shadows while using a Stealth without breaking the Stealth.
+  - stage: "Three: Executioner"
+    cost: "+90"
+    table: 7
+    effects: |-
+      Is now Ostracised within the Labyrinthian Empire.\
+      Gains a second use of Step through the Shadows, as per Stage One. May buy extra innates at 60 points each, max 2.\
+      1/day may trigger a Step through the Shadows in response to a blow (must be declared within 2 seconds of the blow landing). Instead of shifting, gains ½ effect the blow. May buy extra innates at 40 points each, max 2.

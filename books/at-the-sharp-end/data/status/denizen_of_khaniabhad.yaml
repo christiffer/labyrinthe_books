@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Denizen of Khaniabhad
+description: |-
+  For whatever reason the scout has been forced to live outside of Ishmaic society. In order to survive he has sought refuge in the city of the outcasts and traitors to the confederacy.
+
+  Requirements – Must be an Ishmaic Scout subclass.
+stages:
+  - stage: "One: Leper"
+    cost: 50pts
+    table: 1
+    effects: |-
+      Is now Ostracised within Ishma.\
+      Pact with the Efreeti 1/day – With 30 seconds spent invoking the power can cast an Elemental spell of up to 4 mana.
+  - stage: "Two: Exile"
+    cost: "+90"
+    table: 5
+    effects: |-
+      Gains a second use of Pact with the Efreeti.\
+      Pact with the Efreeti will now functions on Elemental spells up to 6th level, and Ebony spells to 4th level.\
+      Magical Deception 1/day
+  - stage: "Three: Pariah"
+    cost: "+120"
+    table: 7
+    effects: |-
+      Gains a third use of Pact with Efreeti.\
+      May now use Pact with the Efreeti on Elemental Spells to 10th level and Ebony to 8th level.\
+      May buy extra uses of Magical Deception at 40 points each, max 3, and an extra Pact with the Efreeti for 80 points.

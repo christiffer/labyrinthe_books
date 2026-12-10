@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Rejection of the Art
+stats:
+  Cost: "+40pts*"
+  T: 5
+  Available To: "1st Class Special*"
+description: |-
+  From Rejection of the Art on Table 1 – May now learn any one of the following – listed on card when learnt.
+
+  - O skill
+  - Utilise Shield
+  - One specialist skill
+  - B skill [Staff and Spear only].
+
+  All the above as per the Psi-Master version of the skill. No longer counts as pure for bracket purposes and may only enter Scout or Warrior brackets. This ability may be purchased multiple times to gain more of the above.

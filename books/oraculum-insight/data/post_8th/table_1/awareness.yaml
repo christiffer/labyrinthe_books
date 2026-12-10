@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Awareness
+stats:
+  Cost: "60pts"
+  T: 1
+  Available To: "All"
+description: |-
+  Grants +2 Dexterity armour class [+2 DAC], which is non-cumulative with AC granted by Blesses / Watchings and other similar abilities.

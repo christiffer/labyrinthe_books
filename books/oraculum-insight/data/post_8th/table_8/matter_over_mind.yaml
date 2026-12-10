@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Matter Over Mind
+stats:
+  Cost: "80pts"
+  T: 8
+  Available To: "All 1st Class"
+description: |-
+  When meditating, instead of recovering tblp’s worth of neuronics may instead choose to recover an equal amount of Casting Stamina tblp. This is affected by meditation rate etc.

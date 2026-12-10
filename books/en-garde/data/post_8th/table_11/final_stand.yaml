@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Final Stand
+stats:
+  Cost: 50pts
+  Available To: Warrior, Kensai, Cavalier
+description: |-
+  Usable ONCE EVER. The Warrior announces their Final Stand and they may then not move more than 20’ from that spot. They will not die until the fight is over, nor will their locations stop working and they cannot be severed. They cannot be stopped by stopping effects, fall unconscious due to damage, or be otherwise prevented from engaging in combat (e.g. by a ‘Haven’ etc.). However if they take enough damage to die then they cannot be cured afterwards regardless of all other abilities.
+
+  Enemies may leave, in which case they will permanently hold the Warrior in awe and will not attack them in any way ever again, and they may not pass him by.

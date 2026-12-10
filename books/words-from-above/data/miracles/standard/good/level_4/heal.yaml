@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Heal
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch head with both hands"
+  Verbal: "\"Spirits, staunch these mortal wounds and let this person be healed!\""
+description: |-
+  This miracle enables a priest to cure up to 36 points of damage to a wounded character (or 12 hits on a monster), both TBLP and locational life is cured. This miracle will cure damage to one or more locations on a patient's body. The priest can specify the distribution of the points to be cured in each location. This miracle does not affect the undead.

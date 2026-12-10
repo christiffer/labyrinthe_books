@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Dismiss Wraith
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Until completed"
+  Gesture: "Open palm presented to undead"
+  Verbal: "\"Spirit of wraith, I dismiss thee hence!\""
+description: |-
+  The effects of this miracle are as in the Dismiss Zombie miracle except that:
+
+  1) One dismiss level 5 or below undead is affected.
+  2) Once the priest has finished the "I dismiss thee hence!" part of the verbal then the undead is in dismiss mode and cannot walk through walls.
+  3) Once the priest has backed the undead up against a solid object he must approach within 9' (3 paces) of the undead and then incant - "Spirit of Evil begone" and the spirit of the undead will be forced back to the spirit realm from which it came.
+
+  While being dismissed the undead cannot attack the priest or walk through walls but can attack anyone else that gets too close to it (as long as this does not slow its progress backwards).

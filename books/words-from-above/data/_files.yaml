@@ -12,6 +12,32 @@
 "life_scales":
   - "/books/words-from-above/data/life_scales/human.yaml"
   - "/books/words-from-above/data/life_scales/other_races.yaml"
+"miracles/standard/good/level_1":
+  - "/books/words-from-above/data/miracles/standard/good/level_1/dismiss_zombie.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_1/cure_wound.yaml"
+"miracles/standard/good/level_2":
+  - "/books/words-from-above/data/miracles/standard/good/level_2/temporary_bless.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_2/cure_serious_wounds.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_2/dismiss_skeleton.yaml"
+"miracles/standard/good/level_3":
+  - "/books/words-from-above/data/miracles/standard/good/level_3/befriend_spirit.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_3/cure_disease.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_3/bless.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_3/dismiss_ghoul.yaml"
+"miracles/standard/good/level_4":
+  - "/books/words-from-above/data/miracles/standard/good/level_4/dismiss_mummy.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_4/heal.yaml"
+"miracles/standard/good/level_5":
+  - "/books/words-from-above/data/miracles/standard/good/level_5/dismiss_wraith.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_5/remove_fear_and_paralysis.yaml"
+"miracles/standard/good/level_6":
+  - "/books/words-from-above/data/miracles/standard/good/level_6/dismiss_vampire.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_6/spiritual_freedom.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_6/regeneration.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_6/reveal_truth.yaml"
+  - "/books/words-from-above/data/miracles/standard/good/level_6/total_heal.yaml"
+"miracles/standard/good/level_8":
+  - "/books/words-from-above/data/miracles/standard/good/level_8/restore_life.yaml"
 "post_8th":
   - "/books/words-from-above/data/post_8th/priestly_innate_miracles.yaml"
 "post_8th/miracle_trees":

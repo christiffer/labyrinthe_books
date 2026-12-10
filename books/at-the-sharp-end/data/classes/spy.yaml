@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Spy
+description: |-
+  Anyone can play the part of a spy. Scout types are well-suited to the role, as many of the skills they learn are to do with investigation or concealment. Assassins in particular often play the role of a spy rather than a murderer. However, the Spy character class is one who not only has appropriate skills suited to surveillance work, but is also able to use certain natural mental talents to enhance their success.
+
+  Many races have a potential for neuronic activity, a potential which is usually only explored in a few individuals. Spies have an unusually strong potential for neuronic power, but this is mostly untrained, and exhibits itself only in certain ways useful to their profession, often used intuitively or even unconsciously to their benefit.
+
+  Spies may be Human, Silver Folk, Elven, Drave, or Half-Elven.
+tables:
+  - title: Human Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 24, 8, 0]
+      - [2, 27, 9, 0]
+      - [3, 29, 10, 1]
+      - [4, 32, 11, 1]
+      - [5, 35, 12, 1]
+      - [6, 37, 13, 1]
+      - [7, 40, 14, 2]
+      - [8, 42, 15, 2]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O + U skill, Disguise]
+      - [2, "-", One standard skill]
+      - [3, E skill, "Psi-Scan x1/level, one standard skill"]
+      - [4, "-", One standard skill]
+      - [5, H skill, Clairvoyance x1/2 levels]
+      - [6, MP skill, One standard skill]
+      - [7, B skill, "Forget x1/4 levels, one specialist skill"]
+      - [8, "-", One specialist skill]
+levels_note: |-
+  A Spy’s maximum armour class is 7. They may wear any sort of armour, to further their skill at disguise. They may also use shields as desired.
+
+  The use of the Spy’s neuronics cost tblp damage as if normally cast – see the ***Oraculum Insight*** for further details on neuronics.
+
+  Spies gain Utilise Neuronic Items from 1st Level.
+post_8th: |-
+  Spies may progress as per 1st-Class Pathfinders. They may also upgrade their neuronic talents: Psi-Scan now ‘at will’ – 60pts; extra Clairvoyance innates – 25pts per use; extra Forget innates – 35pts per use. Spies are not considered to be in the neuronic bracket, but may buy Neural Foci as neuronic classes.

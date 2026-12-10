@@ -8,10 +8,17 @@
   - "/books/at-the-sharp-end/data/appendices/potion_costs/general.yaml"
   - "/books/at-the-sharp-end/data/appendices/potion_costs/poison.yaml"
 "classes":
+  - "/books/at-the-sharp-end/data/classes/artificer.yaml"
   - "/books/at-the-sharp-end/data/classes/assassin.yaml"
+  - "/books/at-the-sharp-end/data/classes/beggar.yaml"
+  - "/books/at-the-sharp-end/data/classes/hanot_beggar.yaml"
+  - "/books/at-the-sharp-end/data/classes/kallah_beggar.yaml"
+  - "/books/at-the-sharp-end/data/classes/leywalker.yaml"
   - "/books/at-the-sharp-end/data/classes/pathfinder.yaml"
   - "/books/at-the-sharp-end/data/classes/rogue.yaml"
+  - "/books/at-the-sharp-end/data/classes/spy.yaml"
   - "/books/at-the-sharp-end/data/classes/thug.yaml"
+  - "/books/at-the-sharp-end/data/classes/wayfinder.yaml"
 "post_8th/table_1":
   - "/books/at-the-sharp-end/data/post_8th/table_1/additional_standard_skill.yaml"
 "post_8th/table_7":

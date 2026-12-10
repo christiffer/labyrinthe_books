@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity Tracking"
+stats:
+  Cost: "25pts"
+  T: 8
+  Available To: "Any"
+description: |-
+  The character moves lightly by habit, and is immune to the Tracking ability.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Really Knowing the Enemy
+stats:
+  Cost: +100pts
+  Available To: (1st-class only) Paladin, Unholy Champion
+description: |-
+  From ‘Knowing the Enemy’ Max damage is now Quin versus chosen group using only one weapon, i.e. ‘O’ class or B Class Quin not E class.

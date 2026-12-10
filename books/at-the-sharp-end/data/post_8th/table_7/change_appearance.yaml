@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Change Appearance"
+stats:
+  Cost: "30pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From Disguise skill: Now when used on self, a disguise worn cannot be penetrated by Penetrate Disguise. Must still be appropriately phys-repped on adventure, or no change (i.e. only as good a change as it is good).

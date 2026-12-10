@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Resilience"
+stats:
+  Cost: "50pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Any tblp gained that goes over the character’s life cap [Appendix 2 - Life Caps ] automatically becomes fully cumulative Live-to-Minus.

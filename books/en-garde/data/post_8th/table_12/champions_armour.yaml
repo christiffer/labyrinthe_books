@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Champion’s Armour
+stats:
+  Cost: 50pts
+  Available To: 6th Level Battlemaster
+description: |-
+  Knight’s Armour may now be used in conjunction with Armoured Defence.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Daring Deed"
+stats:
+  Cost: "80pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  This skill allows the warrior to perform a daring deed from the list below.\
+  Salmon Leap, physical Neuro Balance [1minute], Combat Wary [only against the next blow suffered at 12 levels], or Arrow Cutting [1minute] as tables ability.\
+  The use of any of these skills requires either 30seconds preparation, or costs 6tblp in effort to occur.\
+  This skill although, useable at will, can be used at most 1/15 minutes.

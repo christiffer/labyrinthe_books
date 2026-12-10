@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Learned"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Dabbler"
+description: |-
+  May now learn innates up to 3rd level for spells and 2nd level miracles. Those with Recognise Earth Power may now learn Earth Power innates at 12pts /EP up to 2nd level.

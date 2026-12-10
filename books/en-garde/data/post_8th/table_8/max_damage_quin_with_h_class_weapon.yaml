@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Max Damage Quin with H class Weapon"
+stats:
+  Cost: "75pts"
+  Available To: "Monk"
+description: ""

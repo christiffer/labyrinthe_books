@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pick Locks"
+stats:
+  Cost: "+30pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  From Lock-Picking standard skill, may now Pick Locks at will.

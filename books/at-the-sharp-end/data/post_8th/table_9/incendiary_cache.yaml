@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Incendiary Cache
+stats:
+  Cost: '40pts*'
+  T: 9
+  Available To: Pathfinder, Assassin, Thug, anyone with Tinker Tendency
+description: |-
+  This functions in all ways as a standard Cache as described above; however, on exploding it inflicts 12/2 non-supernatural flaming damage to all within 20’, to which only Innate PAC applies to reduce the damage. All objects within the radius suffer the effects of an Ignite spell, catching fire if flammable

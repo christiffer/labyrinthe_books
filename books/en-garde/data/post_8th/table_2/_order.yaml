@@ -1,0 +1,20 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- third_weapon_mastery_bow
+- fourth_weapon_mastery_bow
+- target_prediction
+- second_grade_of_strength_for_bow_archer
+- third_weapon_mastery
+- parry_versatility
+- enhanced_relaxed_fall
+- very_athletic
+- second_colour_ivory
+- second_grade_of_strength_for_bow_ranger
+- natural_learning
+- yell_of_disintegration
+- second_grade_of_strength
+- third_stamina
+- second_weapon_mastery
+- enhanced_reflexes_4
+- enhanced_reflexes_5
+- max_ac_2

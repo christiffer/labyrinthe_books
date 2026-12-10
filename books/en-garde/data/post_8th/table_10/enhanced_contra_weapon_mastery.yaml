@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Contra Weapon Mastery"
+stats:
+  Cost: "+100pts"
+  Available To: "(1st-class only) Warrior, Monk"
+description: |-
+  From Contra Mastery above, reduction is now 9pts (from -6 pts). Does not work with an ability that was previously a Lesser Contra Mastery.

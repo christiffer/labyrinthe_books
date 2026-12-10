@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Zombie
+stats:
+  Difficulty Level: 4
+  Cost per dose: 90G
+  Ingredients: Torsland Frog Gunk, Dead Man’s Breath
+description: |-
+  This salve is applied to the temples of the recipient and numbs their emotions. This
+  grants immunity to all forms of fear, emotion attacks, and prevents them raging (in any
+  form). While active the person is at -1 level of resistance. This lasts 5 minutes, or 15
+  minutes if applied by a person with the recipe.

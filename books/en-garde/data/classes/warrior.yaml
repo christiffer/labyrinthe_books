@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Warrior
+description: |-
+  *"If it moves hit it, if it doesn't move push it over then hit it, if neither of these two works it is probably a wall".*
+
+  Although the previous motto encompasses much of the technical information a new warrior needs to acquire, it is far from easy to play a warrior well, successfully and heroically.
+
+  Warriors come in all shapes and sizes; they can come from a virtually infinite range of backgrounds. Your warrior could be a noble but uncivilised barbarian warlord who normally adventures with a horde of equally ferocious tribesmen, or he could be of foreign parts with a strange accent and an even stranger taste in apparel and social etiquette. The warrior provides the main fighting arm of any party. Physical combat is his forte. He can wear the best armour, use the widest choice of weapons and is the most effective in combat.
+
+  A new warrior should quickly decide what weapon configuration suits him the best, and try to acquire a trustworthy sword brother, for the warrior who fights alone dies alone, whereas a partnered warrior is far more likely to enjoy a longer and more successful career.
+
+  Do not miss the opportunity to role-play this character class to the full. At times of stress you do not have a head full of spell or miracle verbals thus you are able to impress the opposition with your courage, determination and disdain for their powers.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills]
+    rows:
+      - [1, 30, 10, O & U skills]
+      - [2, 36, 12, "E,H & MP skills"]
+      - [3, 42, 14, B skill]
+      - [4, 48, 16, ""]
+      - [5, 54, 18, ""]
+      - [6, 60, 20, Specialist Skill]
+      - [7, 66, 22, Specialist Skill]
+      - [8, 72, 24, Specialist Skill]
+    after: |-
+      Maximum Armour Class is 9 for Warriors. Warriors may utilise any armour and any shield [U Skill]. The life track on the above table is for Human Warriors; refer to the appendix for details of other races.
+
+      At 6th, 7th and 8th levels Warriors may select a specialist skill from the below table.
+  - title: Warrior Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [1st Weapon Mastery, Unarmed Combat]
+      - [Smithing, Enhanced Reflexes]
+      - [+6/2 Stamina, Cold Rage]
+      - [War Cry, Athletic Training]
+post_8th: |-
+  Warriors may buy abilities as per Warrior.\
+  Warriors may buy abilities as per Warrior Subclass.

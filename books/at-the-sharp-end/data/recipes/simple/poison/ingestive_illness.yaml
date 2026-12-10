@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Ingestive Illness"
+stats:
+  Difficulty Level: "5"
+  Cost per dose: "120G"
+  Ingredients: "Berberis Berries"
+description: |-
+  Drinker suffers the effects of a Cause Disease miracle, except: it is not spiritual. If the drinker has 7th level resistance the effects vanish at the ‘30-minute’ stage (i.e. never falls unconscious), and if the drinker has 9th level resistance the effects vanish at the ‘10-minute’ stage. The potion induces noticeable feelings of nausea after only 2 minutes.

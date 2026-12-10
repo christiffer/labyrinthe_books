@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Specialist
+stats:
+  Cost: 125pts
+  T: 10
+  Available To: 1st Class Assassin or Kallah Caste Beggar, or 1st Class Any with buy as Assassin.
+description: |-
+  May now inflict maximum damage of Quin from behind. Damage from Surprise Blow is now based on Quin not Quad, so that Six may be called with Backstab. However blows not from behind or on a helpless target are at Max of Triple at all times unless the character is also in the Warrior Bracket.

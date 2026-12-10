@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magically Cloaked"
+stats:
+  Cost: "+60pts"
+  T: 8
+  Available To: "Any except Wayfinder"
+description: |-
+  From Immunity To Informational Spells: Grants immunity to all magical informational effects. Recognise Mana still gives a Yes / No answer. Does not grant immunity to magical sights but would stop it yielding extra information such as mana colour.

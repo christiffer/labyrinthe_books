@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: War Haft of the Host
+stats:
+  Cost: 300pts
+  Available To: Tribal Warrior
+description: |-
+  All tribal warriors on the adventure who acknowledge this character’s leadership gain +12/4 life and a Cold Rage x1/day. The Warhaft may command those who acknowledge his leadership as though he spiritually mastered them though no alignment modifications are imposed, and immunity to domination or spiritual mastery does not apply as they have willingly accepted his leadership.
+
+  If two War Hafts meet, they must fight to see which has mastery over the other, for the duration of that adventure. The first to surrender accepts the leadership of the victor, as do all the members of their Host.

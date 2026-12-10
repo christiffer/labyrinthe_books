@@ -403,12 +403,22 @@
 
 // A letter-substitution cipher: A–Z, each beside its glyph in `font`, in two
 // halves side by side (A–M, N–Z), as printed for the Calabrim 'Scratching
-// Tongue'. `font` must be one the build ships (books/lib/fonts/).
-#let cipher-table(font) = {
+// Tongue'. `font` must be one the build ships (books/lib/fonts/). With
+// `lowercase: true` the glyphs are typed as lowercase letters (Mana Glyphs).
+// Letters in `plain` have no glyph in the script and are printed as themselves
+// (Ogham's J, K, V, W, X). `keys` maps a letter to what is typed for it
+// instead, for a letter the script spells with others (Mana Glyphs' Q is K W).
+#let cipher-table(font, lowercase: false, plain: "", keys: (:)) = {
   let letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
+  let glyph(l) = if plain.contains(l) { text(size: 20pt)[#l] } else {
+    let typed = keys.at(l, default: l)
+    text(font: font, size: 20pt, fallback: false)[#if lowercase {
+      lower(typed)
+    } else { typed }]
+  }
   let cell(l) = (
     text(size: 20pt, weight: "bold")[#l],
-    text(font: font, size: 20pt, fallback: false)[#l],
+    glyph(l),
   )
   cipher-frame(block(breakable: false, table(
     columns: (1fr,) * 4,

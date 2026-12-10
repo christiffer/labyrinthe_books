@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "True Force"
+stats:
+  Available To: "1st Class Major Sphere Force"
+  Cost: "120pts"
+description: |-
+  All Force tree and Sphere miracles are now cast at a BASE of 9th level (from standard base of 8th).

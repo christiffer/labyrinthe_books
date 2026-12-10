@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Lay on Hands"
+stats:
+  Available To: "Hospitaller"
+  Cost: "10pts*"
+description: |-
+  Grants, per purchase, 6pts of Paladinic Lay on Hands curing. This may be purchased a maximum of 6 times.

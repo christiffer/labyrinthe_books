@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shielded Enquiries"
+stats:
+  Available To: "Major Sphere Communication (May not acquire Injunction)"
+  Cost: "60pts"
+description: |-
+  If the priest would have been subject to a disbeneficial supernatural effect from a third party as the direct result of, and triggered by, the casting of a communication Sphere or tree miracle, then the priest takes only 50% damage, has his level of resistance doubled, or may simply choose to ignore the effect and fall unconscious for 5 minutes.

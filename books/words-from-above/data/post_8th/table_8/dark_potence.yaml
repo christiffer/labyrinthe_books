@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dark Potence"
+stats:
+  Available To: "Major Sphere Necromancy (May not acquire Depraved Cunning)"
+  Cost: "80pts"
+description: |-
+  Undead raised by this character gain the first grade of strength, adding to the damage they inflict in combat as well as their carrying capacity.

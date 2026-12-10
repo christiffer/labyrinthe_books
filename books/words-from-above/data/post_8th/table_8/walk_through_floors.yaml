@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk through Floors"
+stats:
+  Available To: "All"
+  Cost: "60pts* Max 3."
+description: |-
+  Enhances one active walk through walls so that it allows travel through the floor as well usable 1/day and lasts a maximum of 5 minutes even if the walk through walls lasted longer.

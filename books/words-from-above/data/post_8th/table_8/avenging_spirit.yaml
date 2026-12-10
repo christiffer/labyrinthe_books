@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Avenging Spirit"
+stats:
+  Available To: "ALL"
+  Cost: "80pts"
+description: |-
+  Should the priest be slain, their slayer is immediately slain spiritually as their spirit avenges its death.

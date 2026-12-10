@@ -12,5 +12,4 @@ The druid rulebook: the druidic classes, their evocations, talismans, post-8th t
 - `data/status/`: the druidic statuses (`status-entry`).
 - `data/conclaves/`: each sample conclave's evocation list (`titled-table`); its prose is in `text/conclaves/`.
 - `data/evocations_by_field/<learning>/`: Appendix Two, one table per field (`titled-table`).
-- `data/druidic_script/`: the Common/Ogham letter tables (`titled-table`).
 - `data/life_scales/`: the appendix's life scale tables (`titled-table`).

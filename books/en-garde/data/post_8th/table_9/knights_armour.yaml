@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
-title: "Knights Armour"
+title: "Knight's Armour"
 stats:
   Cost: "300pts"
   Available To: "Battlemaster, 1st Class Warrior or 1st Class Cavalier"

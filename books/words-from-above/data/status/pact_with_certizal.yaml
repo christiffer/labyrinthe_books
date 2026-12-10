@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Pact with Certizal
+description: |-
+  The priest forms a bargain with the Demon of Corruption, in exchange for service Certizal grants the priest power, at the small price of his immortal soul.
+stages:
+  - stage: One
+    cost: 80 points
+    table: 1
+    effects: |-
+      Only available to Evil Priests.\
+      If ever ceases to be Evil then permanently dies, instantly.\
+      Gains +3 Evil spirits (not stacking with spirits from another Status).\
+      Gains the miracle “Strength of Evil” which has the verbal “Evil is stronger” costs 6 spirits and has a range of 20ft. It causes one goodly other effecting miracle cast within the last 2 seconds to fail. This would function on a total heal even if cast on self, but would not function on a Goodly Spirit form.
+  - stage: Two
+    cost: "+50 points"
+    table: 5
+    effects: |-
+      Gains + 6 (total) Evil spirits.\
+      May now use Strength of Evil as a pure force vs. Goodly spiritual effects targeting the caster.\
+      Is now Ostracised from the Empire.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Now gains + 9 (total) Evil Spirits.\
+      Gains 1 spirit off Evil miracles.\
+      Is now an Outlaw.

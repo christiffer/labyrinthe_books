@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Servant of Carnage
+description: |-
+  The priest feeds on battle, the carnage of battle, the bloodshed as people die. They long for it, they need it and their spirits hearken to it.
+stages:
+  - stage: One
+    cost: 100 points
+    table: 1
+    effects: |-
+      Only available to Evil Priests.\
+      Gains +3/1 life (Not stacking with life from another Status).\
+      Gains an innate Cold Rage 1/day.\
+      Can always cast offensive miracles regardless of what form of rage the priest is in.
+  - stage: Two
+    cost: "+120 points"
+    table: 5
+    effects: |-
+      Gains +6/2 life (total)\
+      Gains a Berserk Rage 1/day.\
+      May now cast any form of combat related miracles while raging.
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      Gains 1 spirit off all miracles while in combat (not-stacking with other spirit reductions), and all miracles cast out of combat cost an additional spirit.
+notes: |-
+  May buy extra Cold Rages at 60 points each max 3, and extra Berserk Rages 90 points each max 2.

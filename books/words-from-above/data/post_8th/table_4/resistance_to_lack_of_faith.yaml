@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Resistance to Lack of Faith"
+stats:
+  Available To: "ALL"
+  Cost: "75pts*"
+description: |-
+  Resistance to Lack of Faith miracle.

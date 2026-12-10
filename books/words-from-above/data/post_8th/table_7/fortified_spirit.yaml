@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fortified Spirit"
+stats:
+  Available To: "ALL"
+  Cost: "40pts"
+description: |-
+  Priest cannot be raised as Undead unless willing.

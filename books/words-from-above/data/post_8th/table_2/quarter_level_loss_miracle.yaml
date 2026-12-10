@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "1/4 Level Loss “Miracle”"
+stats:
+  Available To: "ALL"
+  Cost: "+35pts"
+description: |-
+  From 1/3 level Loss: Now only losses 1/4 of a level.

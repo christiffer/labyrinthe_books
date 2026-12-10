@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dark Knowledge"
+stats:
+  Available To: "Minor Necromancy Sphere"
+  Cost: "20pts"
+description: |-
+  Standard Handbook undead when summoned are now under the summoner’s control for twice as long as published.

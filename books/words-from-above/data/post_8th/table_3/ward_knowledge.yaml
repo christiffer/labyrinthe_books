@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ward Knowledge"
+stats:
+  Available To: "ALL"
+  Cost: "40pts"
+description: |-
+  Spiritual informational effect with a 1” Range. Will discern a Ward of Power or Protection from Spirits. Reveal if it is a Minor or Major Ward of power, Protection from spirits, or other “Warding line” (Bar spirit etc.). Non-Standard warding miracles are revealed at ref’s discretion.

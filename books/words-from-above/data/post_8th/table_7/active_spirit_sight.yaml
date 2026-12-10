@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Active Spirit Sight"
+stats:
+  Available To: "ALL"
+  Cost: "50pts* Max: 3"
+description: |-
+  Grants one 5 minute uses per day of fully active spirit sight. Active spirit sight allows the user to see spirits of all sorts, even through solid physical objects. They are able to see the size and alignment (colour) of these spirits, and can recognise the presence of associated spirits (spirit points possessed by a priest). Even in complete darkness they are able to see spirits, if nothing else. Only spiritual darkness would prevent this.

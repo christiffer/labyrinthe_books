@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Knowledge of Dominion"
+stats:
+  Available To: "Minor Dominion Sphere"
+  Cost: "20pts"
+description: |-
+  Will reveal the level of effects of an identified spiritual domination effect.

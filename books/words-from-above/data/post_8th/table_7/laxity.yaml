@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Laxity"
+stats:
+  Available To: "Friar"
+  Cost: "30pts"
+description: |-
+  The Friar is reduced to only 2 sp per level, and may not cast 7th or 8th level miracles, but he may not be excommunicated by the guild master of his spiritual guild (though the guild master may ask the deity (club management) to do so) and he counts as neutral for the purposes of any spell or miracle damaging effect (not for any other purpose).

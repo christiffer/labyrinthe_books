@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Assess Spirit (Previously Identify Spirit)"
+stats:
+  Available To: "Major Sphere Communication priests or any priest post 6th Scholar."
+  Cost: "+50pts"
+description: |-
+  From Gauge Spirit & Discern Spirit of Miracle: As Gauge Spirit but also reveals miracle name(s) present, if any.

@@ -1,0 +1,11 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- proficient_cure_wound
+- proficient_cause_wound
+- forced_dismissal
+- dark_knowledge
+- written_knowledge
+- knowledge_of_dominion
+- knowledge_of_possession
+- reaching_force
+- passing_time

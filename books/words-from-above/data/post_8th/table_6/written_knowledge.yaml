@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Written Knowledge"
+stats:
+  Available To: "Minor Communication Sphere"
+  Cost: "20pts"
+description: |-
+  Grants the skill Read Languages, see the scout book At The Sharp End for further information on this skill.

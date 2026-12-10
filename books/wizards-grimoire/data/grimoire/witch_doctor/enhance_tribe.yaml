@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhance Tribe"
+stats:
+  Level: "-"
+  Colour: "Witchdoctor"
+  Range: "Adventure"
+  Duration: "24 hours"
+  Verbal: "Please feel free to make up your own verbal for this spell - as to incorporate own tribal figureheads. It should be no less than 12 words long - alternatively, a simple ceremony taking at least 1 minute is acceptable."
+description: |-
+  **Description:** Power cost to cast is 3 mana per tribe member to be affected. The casting level of the spell is 18 minus one per tribe member to be affected. Obviously the Shaman or any tribe member in the Priest bracket are not affected by this spell. Once cast the tribe members affected gain +2 dexterity armour class, which does not stack with Bless or Curse, and +2 magical armour class. The casting of this spell will cause animosity between witchdoctor and Shaman with the Shaman's blesses being removed for any tribe member affected by the spell. A tribe member may make it known that they do not wish to be affected by the spell. The spell then will not affect him and thus they will stay in the Shaman's favour. This counts as a 3 mana spell for the purposes of dispelling.
+
+  **Note:** This spell is considered an 8 mana spell for the purposes of purchasing the glyph.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Knockback Blow"
+stats:
+  Cost: "35pts*"
+  Available To: "Monk"
+description: |-
+  1/day As Warrior, but needs no strength, and may use any weapon in which at least +2 mastery is possessed, including unarmed combat.

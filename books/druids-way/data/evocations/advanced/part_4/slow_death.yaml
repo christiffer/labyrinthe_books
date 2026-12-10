@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Slow Death
+stats:
+  Level: "8/8"
+  Range: Touch
+  Gesture: Touch target with both hands
+  Duration: 5 minutes
+  Pre Requisites: Druidic Harm
+  Fields: Winter, Deserts, Shadow of the Dawn
+  Verbal: “May the world turn its hand against thee and may you suffer in lingering agony”
+description: |-
+  **Notes:** This evocation causes the target to suffer a Druidic Harm to the locations touched when this evocation was cast upon them, and then again at the end of every 30 seconds for the duration of this evocation. If the target receives a Druidic Heal whilst this evocation is upon them then this will be removed from them. If a target should be suffering from multiple castings of this evocation, each requires a separate Druidic Heal to remove. This evocation hangs for 30 seconds on the caster’s hands.

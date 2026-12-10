@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Poised and Ready"
+stats:
+  Cost: "30pts*"
+  Available To: "Warrior Subclass"
+description: |-
+  May reduce the preparation time for any published Mighty Strike ability by 30seconds per purchase of this ability. To a minimum of 0 seconds.

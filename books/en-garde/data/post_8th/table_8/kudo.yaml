@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Kudo"
+stats:
+  Cost: "100pts"
+  Available To: "Archer"
+description: |-
+  Grants +1 DAC and + 1 Weapon Mastery on the first shot.

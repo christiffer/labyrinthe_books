@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Survival"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  As per the Ranger specialist skill.

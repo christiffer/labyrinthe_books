@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Servant of the Shadow of the Dawn
+description: |-
+  The Harbingers of the End. Some see this as a duty tied to darkness and evil, others believe that they are preparing the world for its renewal and rebirth.
+stages:
+  - stage: One
+    cost: 60
+    table: 1
+    effects: |-
+      Stay Death’s Hand – Gains Live to Minus 6\
+      Gains Disintegrate (touch) as a 1 EP evocation, which works on non-supernatural objects that have a physical component. Verbal: “Let the age of the years be upon this (Object)”
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      Stay Death’s Hand now grants Live to Minus 12 (Total)\
+      Touch of the Dawn - 1/day may enhance a Disintegrate (touch) evocation to work on a supernatural object that contains a physical component.
+  - stage: Three
+    cost: "+120"
+    table: 7
+    effects: |-
+      Stay Death’s Hand now grants Live to Minus 18.\
+      The Dawn’s End - 1/day may end (Dispel) an ongoing durational EP effect, costs 1 tblp per EP in it, or 18 tblp if no level. This does not affect EP creatures.\
+      May now buy innates of advanced Shadow the Dawn Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innates of Touch of the Dawn for 40 points each, max: 2, and extra innates of The Dawn’s End for 60 points each, Max: 2

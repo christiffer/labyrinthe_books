@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "At One With the Land"
+stats:
+  Cost: "+40pts"
+  T: 8
+  Available To: "Any First Class"
+description: |-
+  From Understanding the Land the Druid can now probe further to gain more information. This allows them to ask a Yes/No question for 1 EP, or a Major Prayer style question for 2 EP. As many questions as desired can be asked, but no more than one per 30 seconds of concentration.

@@ -463,24 +463,39 @@
 // Letters in `plain` have no glyph in the script and are printed as themselves
 // (Ogham's J, K, V, W, X). `keys` maps a letter to what is typed for it
 // instead, for a letter the script spells with others (Mana Glyphs' Q is K W).
-#let cipher-table(font, lowercase: false, plain: "", keys: (:)) = {
-  let letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
-  let glyph(l) = if plain.contains(l) { text(size: 20pt)[#l] } else {
+// `letters` gives other letters (e.g. a lower-case table) in the same layout.
+// Letters in `blank` have no glyph and their glyph cell is left empty (The
+// Druids Way's Ogham tables).
+#let cipher-table(
+  font,
+  letters: "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  lowercase: false,
+  plain: "",
+  blank: "",
+  keys: (:),
+) = {
+  let letters = letters.clusters()
+  let half = calc.ceil(letters.len() / 2)
+  let glyph(l) = if blank.contains(l) { [] } else if plain.contains(l) {
+    text(size: 20pt)[#l]
+  } else {
     let typed = keys.at(l, default: l)
     text(font: font, size: 20pt, fallback: false)[#if lowercase {
       lower(typed)
     } else { typed }]
   }
-  let cell(l) = (
-    text(size: 20pt, weight: "bold")[#l],
-    glyph(l),
-  )
+  let cell(l) = if l == none { ([], []) } else {
+    (text(size: 20pt, weight: "bold")[#l], glyph(l))
+  }
   cipher-frame(block(breakable: false, table(
     columns: (1fr,) * 4,
     align: center + horizon,
     inset: 8pt,
-    ..range(13)
-      .map(i => (..cell(letters.at(i)), ..cell(letters.at(i + 13))))
+    ..range(half)
+      .map(i => (
+        ..cell(letters.at(i)),
+        ..cell(letters.at(i + half, default: none)),
+      ))
       .flatten(),
   )))
 }

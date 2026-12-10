@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Custodian of the Horned Man Talisman"
+stats:
+  Cost: "60 pts"
+  Available to: "Members of the Custodians of the Horned Man Conclave"
+description: |-
+  Gains immunity to Sniff, Acute Hearing and Tracking.

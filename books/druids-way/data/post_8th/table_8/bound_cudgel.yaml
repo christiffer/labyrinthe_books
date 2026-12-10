@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bound Cudgel"
+stats:
+  Cost: "100pts"
+  T: 8
+  Available To: "Any First Class"
+description: |-
+  First Cudgel cast per day lasts 24 hours or until the Druid has not touched the weapon for over 5 minutes.

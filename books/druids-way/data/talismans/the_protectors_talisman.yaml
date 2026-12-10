@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "The Protectors Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Members of the Protectors Conclave"
+description: |-
+  May cast the Neutrality to Plants and Animals evocations on other people at touch range. The target must be under a joining evocation. Should the subject break the neutrality then they may never hold any form of neutrality to plants or animals again.

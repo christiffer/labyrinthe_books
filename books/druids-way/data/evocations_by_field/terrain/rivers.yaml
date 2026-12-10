@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Rivers
+columns: ["", ""]
+rows:
+  - ["Breath of Life (10)", "Corroding Touch (1)"]
+  - ["Corrosion (2)", "Create Water (1)"]
+  - ["Cure Disease (5)", "Druidic Heal (3)"]
+  - ["Druidic Total Heal (10)", "Envenom (7)"]
+  - ["Font of Knowledge (4)", "Greater Druidic Heal (6)"]
+  - ["Greater Water of Life (3)", "Greater Water of Spite (3)"]
+  - ["Hasten Venom (1)", "Lesser Water of Life (1)"]
+  - ["Lesser Water of Spite (1)", "Natural Brew (2)"]
+  - ["Neutralise Poison (6)", "Regrowth (7)"]
+  - ["Resist Fire (4)", "Salmon Leap (3)"]
+  - ["Slow Healing (8)", "Slow Poison (2)"]
+  - ["Soothe Wounds (5)", "Water from the Fountain of Youth (4)"]
+  - ["Well of Knowledge (10)"]

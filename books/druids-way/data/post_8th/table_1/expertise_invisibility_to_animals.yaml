@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Invisibility to Animals"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Horned Man"
+description: |-
+  1/day one casting of Invisibility to Animals does not go down if the caster attacks animals. May buy a second innate on table 8.

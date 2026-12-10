@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Ensnare"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Spring"
+description: |-
+  1/day one casting of Ensnare is enhanced so that it can’t be cut out of as the foliage regrows instantly. If 2 grades of strength are possessed then the individual can break out of it. May buy a second innate on table 8.

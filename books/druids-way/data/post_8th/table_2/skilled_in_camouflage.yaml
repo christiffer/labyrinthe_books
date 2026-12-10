@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Skilled in Camouflage"
+stats:
+  Cost: "40pts"
+  T: 2
+  Available To: "Any"
+description: |-
+  May now ‘camouflage’ against any natural surrounding not just forests.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Meerkat Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The owner gains the Aware Meditation skill while passively meditating in natural surroundings and Danger Sense (as the Scout ability) while within natural surroundings.

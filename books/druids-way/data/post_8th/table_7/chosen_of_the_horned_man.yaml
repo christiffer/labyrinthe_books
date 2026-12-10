@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chosen of the Horned Man"
+stats:
+  Cost: "60pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Gains an additional +6/2 life.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Favoured of the Horned Man"
+stats:
+  Cost: "+60pts"
+  T: 9
+  Available To: "Any First Class"
+description: |-
+  From Chosen of the Horned Man – Now gains +10/4 additional life, from +6/2.\
+  First Class Forest Guardians can buy this for 50 pts.

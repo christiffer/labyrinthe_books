@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cold Rage"
+stats:
+  Cost: "65pts*(Max 3)"
+  Available To: "Monk"
+description: |-
+  As per the Warrior Specialist ability.

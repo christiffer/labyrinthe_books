@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "5th Weapon Mastery (total)"
+stats:
+  Cost: "+40pts"
+  Available To: "Warrior, Monk, Duellist"
+description: |-
+  From +4 WM total.

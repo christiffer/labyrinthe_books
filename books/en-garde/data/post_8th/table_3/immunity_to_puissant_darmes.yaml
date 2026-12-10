@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Puissant D’armes"
+stats:
+  Cost: "80pts"
+  Available To: "Warrior Subclass"
+description: ""

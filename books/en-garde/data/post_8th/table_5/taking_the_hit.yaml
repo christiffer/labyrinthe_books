@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Taking the Hit"
+stats:
+  Cost: "40pts"
+  Available To: "1st Class Warrior"
+description: |-
+  1/day, while wearing Master-Crafted armour, gains a “Rockskin” reduction vs. one weapon blow. Must be declared within 2 seconds of the blow landing. Only applies to blows the armour would apply against. A second innate may be purchased on table 10, and a third on table 11.

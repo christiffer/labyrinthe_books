@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Earth Power Items"
+stats:
+  Cost: "40pts"
+  T: 8
+  Available To: "Pathfinder, Dabbler, Spy, anyone with Loner tendency"
+description: |-
+  From Recognise Earth Power. May now use Earth Power items with the same facility as a Druid.

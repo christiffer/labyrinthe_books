@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Beggar
+description: |-
+  The Beggars of Primus are a strange brood, split into two castes within each city.
+
+  There are the traditional Hanot caste Beggars: Men and women who are simply down on their luck – transients, paupers without the will or means to work, often invalided troopers, or injured peons. Then there are the Kallah, the ‘professional’ beggars: Those who rose from the Hanot caste inspired by the leadership of the Kallah Lord of the city.
+
+  The Kallah caste of each city is governed by a Lord, a mysterious figure known only to his lieutenants, and reputed to be amongst the most deadly men on Primus. Conflict between these Lords is apparently only avoided by each staying within their own city, and rumours link the Beggar Lord of a city in some kind of deeply soulful relationship with the City Spirit of the settlement. Therefore, beggars of each city are often nervous of contact with those of other cities, uncertain what secrets they might unwittingly give away by their actions, but at the same time desperately hopeful that they may learn something that earns favour from their own Lord. Or, perhaps, that this person could well be one of the few peers met outside the alleys of their home cities with whom a drink and a relaxed talk can be had.
+
+  It is said that Kallah caste beggars greet each other by shaking the left hands. Why? Well the right hand clutches the Poinard tight just in case...
+
+  As described above, there are two castes of beggar, and their details are slightly different. Both sorts must name their city of origin when first played, and that city must be a recognised location / settlement.

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Pledged to the Angels
+description: |-
+  Possibly the result of growing up in a goodly monastery, or maybe from an earlier age, whatever the reason the warrior is pledged to the service of the Angels and the Spirits of Light, and fights in their name.
+stages:
+  - stage: One – Virtuous One
+    table: 1
+    cost: 60
+    effects: |-
+      Must be Goodly in alignment. If ever suffers a black mark then loses all benefits until it is removed.\
+      Gains +3/1 life (not-stacking with life from another status).\
+      Angel Blade 1/day – Allows the character to inflict Goodly Spirit damage for 5 minute in a similar manner to Primal Strike.
+  - stage: Two – Vessel of the Angels
+    table: 5
+    cost: "+ 70"
+    effects: |-
+      Now gains +6/2 life (total).\
+      Angel’s Shield 1/day – Acts as a self only Spirit Shield that only applies vs. Evil Spirits.
+  - stage: Three - Paragon of the Angels
+    table: 7
+    cost: "+ 110"
+    effects: |-
+      Gains +9/3 life (total).\
+      Angelic Belief 1/day – With 30 seconds prayer can cast a single standard goodly miracle up to 4th level.
+notes: |-
+  May buy extra Angels Blades at 40 points each, max 2, Extra Angel’s Shields at 30 points, max 4, and an extra Angelic Belief at 70 points max 1.

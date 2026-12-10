@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Master Armourer"
+stats:
+  Cost: "50pts"
+  Available To: "Warrior"
+description: |-
+  Whilst wearing master-crafted Heavy armour gains Immunity to Accuracy vs. PAC in that location.

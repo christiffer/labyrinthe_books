@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: 3rd Backstab
+stats:
+  Cost: '+120pts'
+  T: 10
+  Available To: (1st-class only) Any
+description: |-
+  From 2nd Backstab: Now adds +3 grades of damage to attacks from behind in the same way as basic Backstab.

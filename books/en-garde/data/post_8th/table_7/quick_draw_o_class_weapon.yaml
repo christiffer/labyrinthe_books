@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Quick-Draw ‘O’ Class Weapon"
+stats:
+  Cost: "30pts"
+  Available To: "Warrior, Monk, Duellist"
+description: |-
+  At will may call a Time Freeze to draw an ‘O’ Class weapon.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Monk Locational Curing"
+stats:
+  Cost: "80pts"
+  Available To: "Samurai"
+description: |-
+  As per the Monk Specialist skill.

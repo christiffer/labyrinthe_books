@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chi Perfection"
+stats:
+  Cost: "200pts"
+  Available To: "1st Class Monk"
+description: |-
+  From Rebirth. The Character becomes immune to effects and damage that are purely magical, purely spiritual or purely earthpower in nature (except for things created by these powers with a physical component e.g. Wall of Stone, Bind, and Undead).
+
+  Additionally, this ability does not cover effects that target the Monk’s possessions rather than them – for example they could still have their weapon shattered, or their potions boil away. They cannot be seen by elemental sight / spiritual sights etc.
+
+  Magical, Spiritual and Earthpower effects that target the monk as an individual do not work – even if they inflict physical damage.
+
+  The Monk is affected by effects that have a physical component that affect an area rather than an individual e.g. Entangle.
+
+  The character may never upset his balance by being the first person to initiate any combat and thus may only attack in purest self-defence, they die instantly and permanently should they break this of their own choice.
+
+  The character is still fully affected by a supernatural weapon with a physical component, though for example he would be immune to a sword of power. This character may never be restored to life by ANY means including physical, as his essence unravels far too swiftly as he dies passing onto its next life instantly (beginning the rebirth as soon as the character dies)
+
+  A Monk with Chi Perfection cannot inflict supernatural damage.

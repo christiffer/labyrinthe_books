@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Super Ghost
+stats:
+  Cost: '+100pts'
+  T: 10
+  Available To: All 1st Class bar Thug
+description: |-
+  From Ghost: May now cross wardings that are warding barriers under the same conditions as listed previously.

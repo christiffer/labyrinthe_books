@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Swarm of Flies
+stats:
+  Level: 8/10
+  Range: 20’
+  Gesture: Point at target
+  Duration: 5 minutes
+  Pre Requisites: Control Animal
+  Fields: Summer, Deserts, Horned Man
+  Verbal: “Flies rise up and engulf thee!”
+description: |-
+  **Notes:** This evocation causes flies and other insects to swarm around the target in a distracting fashion. The victim cannot use any melee skill based abilities (weapon masteries, back stab, counter mastery etc) while under this effect unless they have Insensitive Skin or Immunity to Loss of Weapon Masteries due to Visual Environment, or do not have physical hits at all. Any ‘blast’ style damage to the target ends the spell – e.g. a Fireblast, or Call Lightning spell as this will kill the flies.

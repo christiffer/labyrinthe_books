@@ -6,3 +6,6 @@
   - "/books/at-the-sharp-end/data/post_8th/table_1/additional_standard_skill.yaml"
 "recipes/simple/healing":
   - "/books/at-the-sharp-end/data/recipes/simple/healing/12pt_tblp_herbal_cure.yaml"
+"skills":
+  - "/books/at-the-sharp-end/data/skills/standard.yaml"
+  - "/books/at-the-sharp-end/data/skills/specialist.yaml"

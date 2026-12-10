@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Word of Banishment"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal"
+  Range: "Self"
+  Duration: "5 minutes"
+  Gesture: "Raise hands in supplication"
+  Verbal: "“Spirits of light I call you to my side, empower my words with your power to bring the dead low”"
+description: |-
+  Allows the caster to cast Dismiss Ghoul at will for 3 tblp for the duration (full verbal required). This is a releasable miracle, and clearly does effect the undead.

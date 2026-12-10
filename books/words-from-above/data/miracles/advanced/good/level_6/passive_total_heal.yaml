@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Passive Total Heal"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Major Healing"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Touch targets head"
+  Verbal: "“Spirits of light abide with this one until their need is desperate”"
+description: |-
+  Must be able to cast passive heal. This acts in a similar manner to a passive heal except any healing Sphere/tree miracle that cures damage can be placed in it. The miracle triggers when a critical location goes below 1 point, or the person falls to 1 (or less) tblp. If the miracle’s duration expires then the healing is wasted.
+
+  The maximum that can be healed by the triggered healing is 72 points of damage (cf. an Un-prepped Total heal).

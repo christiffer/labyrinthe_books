@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Stronghold of Goodness"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Minor Warding"
+  Range: "Touch"
+  Duration: "15 mins"
+  Gesture: "As Protection From Spirits"
+  Verbal: "“Spirits of light I bid thee defend me from all evil!”"
+description: |-
+  This functions in all exactly as per a Protection from Spirits cast versus evil in every way except where noted above and will act as a barrier to keep out any evil spirit regardless of level. The miracle stops if the casting Priest leaves the area of effect. This miracle is releasable.

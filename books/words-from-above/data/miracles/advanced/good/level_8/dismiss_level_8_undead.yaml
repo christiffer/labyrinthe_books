@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Dismiss Level 8 Undead"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal"
+  Range: "20’"
+  Duration: "Until dismissed"
+  Gesture: "Open palm towards target"
+  Verbal: "“Spirit of... (Dismiss Name)... I dismiss thee hence.”"
+description: |-
+  As Dismiss Vampire but will affect up to level 8 undead.
+
+  In order to acquire this miracle must first possess Dismiss Level 7.

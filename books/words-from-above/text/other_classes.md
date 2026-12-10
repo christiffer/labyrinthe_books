@@ -1,6 +1,6 @@
 ## Paladins/Unholy Champions/Grey Knights
 
-In a change Paladins etc. may no longer buy innates of advanced miracles.
+Paladins etc. may not buy innates of advanced miracles.
 
 ## Wayfinders
 

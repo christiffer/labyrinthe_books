@@ -22,7 +22,7 @@ When choosing miracles for a new guild, there are certain rules that must be fol
 3. It is not possible for a guild to use miracles of both good and evil alignment.
 4. It is possible to have 10sp worth of miracles from the advanced selection on a guild’s miracle list. These miracles are detailed after the standard miracles. If a new spiritual guild wishes to include any of these miracles on their miracle list they may do so to a maximum of 10 spirits’ worth of new miracles. These may include Major Sphere miracles (see below), but only from one Sphere. In this case priests of the guild may use those miracles without primary specialisation in that Sphere. Similarly, Minor Sphere miracles on the guild's list may be used by any priest in the guild, even if the priest has Primary and Secondary Spheres which are not the Sphere of the miracle.
 
-In a change from previous rules Churches that have more than ten spirits worth of goodly miracles on their miracle lists are considered to be Goodly.
+Churches that have more than ten spirits worth of goodly miracles on their miracle lists are considered to be Goodly.
 
 Churches with more than ten evil spirits on their miracle lists are considered Evil.
 
@@ -52,7 +52,7 @@ Hermit priest is no longer a specific class. Instead any priestly class may choo
 
 ## Grey Wardens
 
-Grey Wardens and, as an extension, Guardians of the Balance, are no longer standalone classes. Instead any priest class (including Wayfinders) may choose to be a “Grey Warden”. Grey Wardens may design their own miracle list in a similar manner to hermits except they may have 30 spirits of neutral miracles, 15 good and 15 evil. They must be N/N in alignment.
+Grey Wardens and, as an extension, Guardians of the Balance, are not standalone classes. Instead any priest class (including Wayfinders) may choose to be a “Grey Warden”. Grey Wardens may design their own miracle list in a similar manner to hermits except they may have 30 spirits of neutral miracles, 15 good and 15 evil. They must be N/N in alignment.
 
 Grey Wardens often dress in grey or similarly neutral colours, or alternatively balanced black and white. It is essential that their appearance presents a balanced image. Breaking their restrictions would cause them to lose their neutrality and become ordinary hermit priests without the ability to cast 8th level miracles.
 
@@ -72,7 +72,7 @@ Grey Wardens advance as normal priests, however if they wish to acquire an align
 
 Each miracle has a verbal and gesture component. A miracle is deemed to have failed if the correct phrase and gesture are not performed accurately and audibly. Most miracles have a range. If this range is exceeded, the miracle is deemed to have failed.
 
-In a change to previous rules priests are now free to cast miracles while being struck, providing they can maintain the correct gesture and verbal.
+Priests are free to cast miracles while being struck, providing they can maintain the correct gesture and verbal.
 
 Power Points can be regained with a good night’s sleep. They are normally regained at the rate of 1 point per 15 minutes of meditation or sleep, or all are regained after a good night’s rest.
 

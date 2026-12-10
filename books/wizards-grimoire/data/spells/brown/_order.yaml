@@ -1,0 +1,24 @@
+# Order of the Brown (Earth Magic) Spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- pebble_cantrip
+- warp_touch
+- stoneskin_self
+- reshape_touch
+- warp_range
+- stoneskin_other
+- bind
+- magnetise
+- entangle
+- reshape_range
+- magic_missile
+- walk_on_earth_self
+- passwall
+- walk_on_earth_other
+- chameleon_other
+- wall_of_stone
+- plate_other
+- supermissile
+- talk_to_gnome
+- summon_gnome_child
+- summon_gnome_prince
+- summon_gnome_lord

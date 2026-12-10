@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Supermissile"
+stats:
+  Level: 5
+  Colour: Brown
+  Range: "Throw"
+  Duration: "5 seconds or until thrown"
+  Verbal: "“I call upon the mighty gnomes of earth imbue this rock with great power – supermissile!”"
+description: |-
+  **Description:** As Magic Missile (3 MP), above, but it does 12 points of damage to players via the location it hits and TBLP, to which only MAC applies, plus a further 12 TBLP and 2pts damage to each location as a blast effect. This blast effect ignores all armour, including MAC, as the missile detonates within the target. It does 8 hits to monsters.

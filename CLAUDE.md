@@ -54,6 +54,8 @@ books/
     assets/                cover art etc.
 ```
 
+`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
+
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
 - Inside a book, use relative paths: `yaml("../data/costs/any.yaml")`, `image("assets/cover.jpeg")`.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Shroud of Halgar
+stats:
+  Level: 8/10
+  Range: Self
+  Gesture: None
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Cities
+  Verbal: “Let my presence in this world be touched by the throne and become one with nature”
+description: |-
+  **Notes:** Grants the caster Immunity to Magic and Spirit for the duration. This evocation can only be cast while on Primus.

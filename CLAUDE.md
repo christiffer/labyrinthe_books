@@ -20,6 +20,9 @@ devbox run check                       # pre-commit on all files + build everyth
 devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
 devbox run changes [ref] [book…]       # books with rules changes since ref highlighted -> build/changes/ (default: latest release tag)
 devbox run generate                    # regenerate books/*/data/_files.yaml after adding/removing/renaming data files
+devbox run new-book <book> "<Title>" "<Folder>/<File>.pdf"   # start a book from a source rulebook
+devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
+devbox run proof <book> first-last     # build, then print the words that differ from those source pages
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
 `scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` (edition, date, font path, book list).
@@ -97,6 +100,10 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - Use data files for repetitive content like class abilities.
 - Encapsulate reusable layouts in `books/lib/components.typ` (kebab-case names).
 - Use labels and references (`<label>`, `@label`) for cross-references.
+
+## Converting a rulebook
+
+Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its PDF in `source`, relative to `$LABY_SOURCES` (default `~/Nextcloud/Rulebooks/Labyrinthe`). They are © The Labyrinthe Club Ltd.: never commit them. Each rulebook to convert has an issue labelled `new book`, and the `convert-book` skill (`.claude/skills/convert-book/SKILL.md`) is the procedure: a plan of chunks on the issue, then one chunk per session, transcribed from `devbox run source` text (never by reading the PDF) and checked with `devbox run proof`. One branch (`book/<book>`) and draft PR per book.
 
 ## Task Tracking
 

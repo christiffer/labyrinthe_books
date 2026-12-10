@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Stoneskin (Other)"
+stats:
+  Level: 3
+  Colour: Brown
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the gnomes of earth to imbue this person's skin with the strength of stone”"
+description: |-
+  **Description:** As Stoneskin (Self), bar range.

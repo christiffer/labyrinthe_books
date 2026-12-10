@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on or through Water (Self)"
+stats:
+  Level: 3
+  Colour: Green
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Undines of water grant me the power to walk on / through water”"
+description: |-
+  **Description:** This spell has two applications. It can be used to allow the wizard to walk on water as if it was normal ground or it can be used to allow him to breathe and move normally underwater. Either version of this spell grants the caster 50% off Acid, water-based attacks, poisons and potions. This includes beneficial potions.
+
+  **Note:** To gain both effects (walk on water / breathe and move normally underwater) the wizard will need to cast the spell twice.

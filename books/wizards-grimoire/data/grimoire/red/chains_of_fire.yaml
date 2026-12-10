@@ -5,7 +5,7 @@ stats:
   Colour: "Red"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“By the powers of fire and brimstone, let all my enemies be burnt as I gather now the Chains of Fire.\""
+  Verbal: "“By the powers of fire and brimstone, let all my enemies be burnt as I gather now the Chains of Fire.”"
 description: |-
   **Description:** This spell allows the caster to 'cast' the Fire Blast spell for 0 mana for the duration. The full verbal must be used and the caster takes 1TBLP per casting, which is unreducible and unavoidable by any means.
 

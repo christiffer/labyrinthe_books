@@ -1,8 +1,12 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Second Colour"
 stats:
-  Available To: "Wizard\nWarlock, Sorcerer"
-  Cost: "100pts\n120pts"
+  Available To:
+    - "Wizard"
+    - "Warlock, Sorcerer"
+  Cost:
+    - "100pts"
+    - "120pts"
 description: |-
   Gains a second colour. Must still be appropriate to the wizard’s alignment and may not be the opposite colour to any racial colour of magic held.
 

@@ -5,6 +5,6 @@ stats:
   Colour: "Brown"
   Range: "Self"
   Duration: "5 seconds"
-  Verbal: "“Mighty lords of the earth, infuse this rock with all thy power... Great Missile\""
+  Verbal: "“Mighty lords of the earth, infuse this rock with all thy power... Great Missile”"
 description: |-
   **Description:** As Supermissile, except that the damage inflicted is 18 points to the location, 3pts to each other location, and 36 tblp overall (12 general hits to monsters).

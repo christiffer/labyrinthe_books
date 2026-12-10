@@ -5,6 +5,6 @@ stats:
   Colour: "Black"
   Range: "Touch"
   Duration: "5 Minutes"
-  Verbal: "“Shades grant this person the ability to see his foes in the darkness.\""
+  Verbal: "“Shades grant this person the ability to see his foes in the darkness.”"
 description: |-
   **Description:** This spell grants the person it is cast upon the ability to see through magical darkness. Also any Darkness (R) cast upon the target moves with him whilst under the Ally Darkness spell works as though the wizard cast the Darkness (R) spell on himself, i.e. it moves with the recipient.

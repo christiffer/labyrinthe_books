@@ -5,6 +5,6 @@ stats:
   Colour: "Black"
   Range: "Touch"
   Duration: "30 seconds"
-  Verbal: "“By the power of the shades of dark my touch leaves you to die... Cataleptic Touch\""
+  Verbal: "“By the power of the shades of dark my touch leaves you to die... Cataleptic Touch”"
 description: |-
   **Description:** Once cast, the wizard has 5 seconds to touch a target, which affects them as if they had suffered a Catalepsy spell at the caster's skill level (e.g. a wizard who has bought 9th level mana and casting would cause a Catalepsy 9 levels by touch with this spell). Note however the decreased duration.

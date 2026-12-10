@@ -5,6 +5,6 @@ stats:
   Colour: "Gold"
   Range: "Special"
   Duration: "Instant"
-  Verbal: "“May the gold drake guide me to thee ... my ally.\""
+  Verbal: "“May the gold drake guide me to thee ... my ally.”"
 description: |-
   **Description:** Grants the caster knowledge of the location of one named Marked Ally, if anywhere on the same plane. If on another plane, the caster is aware of this but nothing else. The caster is also aware of the general state of the Ally, e.g. unconscious, dead, badly injured, fine, etc. Immunity to Informational Spells grants immunity to this spell.

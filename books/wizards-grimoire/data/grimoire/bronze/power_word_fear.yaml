@@ -5,6 +5,6 @@ stats:
   Colour: "Bronze"
   Range: "20’"
   Duration: "5 Minutes"
-  Verbal: "“By the might of the Bronze Drake... Fear X levels\""
+  Verbal: "“By the might of the Bronze Drake... Fear X levels”"
 description: |-
   **Description:** This spell only affects the target if it has a resistance level lower than the wizard's skill level (not casting level) as measured by the zero mana Bronze cantrip Tell Strength. In addition, this spell will only affect living creatures that are vulnerable to magical effects. Apart from where detailed above this spell is identical to the evil miracle Cause Fear. It is also a Domination Effect.

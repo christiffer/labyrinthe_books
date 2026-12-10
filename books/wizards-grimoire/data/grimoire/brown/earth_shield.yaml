@@ -5,6 +5,6 @@ stats:
   Colour: "Brown"
   Range: "Self"
   Duration: "5 Minutes"
-  Verbal: "“Mighty Gnomes of earth shield me from all magic!\""
+  Verbal: "“Mighty Gnomes of earth shield me from all magic!”"
 description: |-
   **Description:** This spell grants the wizard total immunity to all forms of magic, including dispels to remove this glyph. Note: if cast by a magical creature such as an Elf, Drave or Faerie, the creature instantly dies and if cast mantically by a creature with a spirit, that creature also instantly dies. Whilst this spell is running the wizard may not use spells or magical items or benefit from any source of magic.

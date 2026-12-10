@@ -5,6 +5,6 @@ stats:
   Colour: "Gold"
   Range: "10'"
   Duration: "Instant / 5 minutes"
-  Verbal: "“The Golden Drake wishes calm and peace here ... Pacification.\""
+  Verbal: "“The Golden Drake wishes calm and peace here ... Pacification.”"
 description: |-
   **Description:** One target not immune to Emotion Attacks is caused to leave any form of 'rage' or berserk which they are currently in, and may not use any such ability for 5 minutes. If this is used on a Marked Ally the mana cost is reduced by 2.

@@ -5,6 +5,6 @@ stats:
   Colour: "Black"
   Range: "Touch"
   Duration: "Instant"
-  Verbal: "“By the power of darkness I disintegrate this...\""
+  Verbal: "“By the power of darkness I disintegrate this...”"
 description: |-
   **Description:** This spell will disintegrate one normal (non-magical or non-spiritual) item with a volume of less than 27 cubic feet.

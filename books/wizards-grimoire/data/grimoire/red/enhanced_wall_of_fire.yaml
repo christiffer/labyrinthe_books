@@ -5,6 +5,6 @@ stats:
   Colour: "Red"
   Range: "10'"
   Duration: "5 Minutes"
-  Verbal: "“Salamanders of fire build for me a great wall of intense fire.\""
+  Verbal: "“Salamanders of fire build for me a great wall of intense fire.”"
 description: |-
   **Description:** This creates a wall of fire that delivers 24/4 points of magical fire damage (8 Hits) to all who pass through it. An enhanced wall of fire cannot be created within 2 paces of another wall of fire or enhanced wall of fire due to the disrupting effects the two will have on each other. If they are created too close both are negated. Otherwise all details are as for wall of fire.

@@ -5,7 +5,7 @@ stats:
   Colour: "Ele bar GR"
   Range: "Same plane"
   Duration: "Instant / 2 seconds"
-  Verbal: "“By the greatest power of the lords of the (B)s of (A) let me be taken away!\""
+  Verbal: "“By the greatest power of the lords of the (B)s of (A) let me be taken away!”"
 description: |-
   **Description:** This spell transports the wizard from a spot immersed in the appropriate element to another similar point on the same plane. It may only be used for elements that the Wizard holds as a colour. There is a 2 second period of disorientation on arrival exactly as per the Standard 6mp Blue Glyph Blink.
 

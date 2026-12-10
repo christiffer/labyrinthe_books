@@ -5,7 +5,7 @@ stats:
   Colour: "Blue"
   Range: "Special"
   Duration: "Instant"
-  Verbal: "“By the powers of the sylphs of air let there be a universal shattering!\""
+  Verbal: "“By the powers of the sylphs of air let there be a universal shattering!”"
 description: |-
   **Description:** All objects which can be shattered on the below list which are within line of sight and within 20' are shattered as the Shatter (R) spell. Note that for the purpose of this spell living or animate undead creatures do not obstruct line of sight, neither do objects which are shattered by this spell.
 

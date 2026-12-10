@@ -5,6 +5,6 @@ stats:
   Colour: "Brown"
   Range: "20' radius"
   Duration: "Instant"
-  Verbal: "“Mighty gnomes of earth twist and shake this place such that my foes are toppled.\""
+  Verbal: "“Mighty gnomes of earth twist and shake this place such that my foes are toppled.”"
 description: |-
   **Description:** This causes all creatures within 20' to fall to the floor. The Tables ability Stability grants immunity to this spell.

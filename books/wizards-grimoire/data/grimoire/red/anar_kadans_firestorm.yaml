@@ -5,6 +5,6 @@ stats:
   Colour: "Red"
   Range: "20' Radius"
   Duration: "Instant"
-  Verbal: "“By the powers of fire and brimstone, let all around be burnt and charred... Firestorm!\""
+  Verbal: "“By the powers of fire and brimstone, let all around be burnt and charred... Firestorm!”"
 description: |-
   **Description:** A mass of fire explodes outwards from the caster, inflicting 24/4 magical fire damage (8 Hits) to all within the radius and hurling them back 6 paces unless they are Immune to Repels. The caster also takes 24/4 magical fire damage, to which he may not apply MAC.

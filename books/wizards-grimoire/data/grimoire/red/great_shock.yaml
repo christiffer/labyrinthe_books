@@ -5,6 +5,6 @@ stats:
   Colour: "Red"
   Range: "Touch"
   Duration: "Instant / 5 Seconds"
-  Verbal: "“Into my hand I call forth the power of fire and brimstone...Great Shock\""
+  Verbal: "“Into my hand I call forth the power of fire and brimstone...Great Shock”"
 description: |-
   **Description:** As the Standard spell Shock in all ways, except that the damage inflicted is 24/24 (8 Hits to monsters).

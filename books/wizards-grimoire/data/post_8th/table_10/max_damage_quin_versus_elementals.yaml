@@ -1,7 +1,11 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Max Damage Quin Versus Elementals"
 stats:
-  Available To: "1st Class Warlock / 1st Class Wizard in the Warrior Bracket"
-  Cost: "50pts / 60pts"
+  Available To:
+    - "1st Class Warlock"
+    - "1st Class Wizard in the Warrior Bracket"
+  Cost:
+    - "50pts"
+    - "60pts"
 description: |-
   Grants max damage Quin when fighting Elementals and whilst using a two-handed weapon in two hands.

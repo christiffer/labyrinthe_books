@@ -5,6 +5,6 @@ stats:
   Colour: "Blue"
   Range: "Touch"
   Duration: "Instant"
-  Verbal: "“Into my hand I call forth lightning... Lightning Shock\""
+  Verbal: "“Into my hand I call forth lightning... Lightning Shock”"
 description: |-
   **Description:** Functions as the Red Spell Shock, except that the damage is blue magic lightning and Resistance to Lightning, not fire, applies.

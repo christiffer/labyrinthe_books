@@ -5,6 +5,6 @@ stats:
   Colour: "White"
   Range: "Special"
   Duration: "Instant"
-  Verbal: "“Cold wind blow, winds of winter show - and chill all those before me...Chill Wind.\""
+  Verbal: "“Cold wind blow, winds of winter show - and chill all those before me...Chill Wind.”"
 description: |-
   **Description:** This spell conjures a very cold wind, causing all those within its cone of effect. [60 degrees 20'] to suffer the loss of 2 DAC, unless Immunity to Cold or Immunity to Dexterity Drain is possessed. This spell inflicts 4 hits to monsters statted without AC. The DAC loss lasts 5 minutes.

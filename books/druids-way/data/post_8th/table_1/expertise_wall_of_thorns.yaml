@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Wall of Thorns"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Spring"
+description: |-
+  1/day at the point of casting may empower a Wall of Thorns so that it regenerates all non-flaming damage. May buy a second innate on table 8.

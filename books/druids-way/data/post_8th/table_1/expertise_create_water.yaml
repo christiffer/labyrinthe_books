@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Create Water"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Rivers"
+description: |-
+  1/day one casting of Create Water is sufficient to negate any form of hunger/starvation as if the person had eaten a full meal. If the hunger is induced supernaturally this makes the drinker immune to its effects for 5 minutes. May buy a second innate on table 8.

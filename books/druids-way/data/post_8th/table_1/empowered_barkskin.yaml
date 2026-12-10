@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Empowered Barkskin"
+stats:
+  Cost: "60pts"
+  T: 1
+  Available To: "High Druid"
+description: |-
+  Standard, unenhanced Barkskins cast on any Druid Class are now permanent in effect. These Barkskins need to be countersigned at the checking in desk.

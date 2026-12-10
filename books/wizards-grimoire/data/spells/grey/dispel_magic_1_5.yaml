@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dispel Magic 1 – 5"
+stats:
+  Level: "-"
+  Colour: Grey
+  Range: "20’"
+  Duration: "Instant / 5 Minutes"
+  Verbal: "“By my might dispel... (X)!” (where X is the dispel level)"
+description: |-
+  **Description:** See Dispels on page 8
+
+  **Note:** You cannot learn Dispel 2 until you have Dispel 1, or Dispel 3 until you have Dispel 2, et cetera.

@@ -29,7 +29,7 @@ VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition an
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up.
 
-`scripts/changes.sh` builds the "changes" PDFs (#24) for readers: added text in red, removed text struck through in red, a red bar in the margin beside each change, and a list of the changed pages after the cover. `scripts/changes.py` diffs the sources word by word against the base ref (data YAML, `text/*.md`, the prose lines of `chapters/*.typ`) and writes a marked copy of `books/` to a temporary root: deletions wrapped in U+E001…U+E002, insertions in U+E003…U+E004, markup kept outside the marks. Removed data files are put back, marked as deleted. `books/lib/changes.typ` renders the marks with regex show rules, enabled by `--input changes=<base>`, so ordinary builds are untouched. Typst code changes aren't marked.
+`scripts/changes.sh` builds the "changes" PDFs (#24) for readers: added text in blue, removed text struck through in blue, a blue bar in the margin beside each change (not red, which is the theme's heading colour), and a list of the changed pages after the cover. `scripts/changes.py` diffs the sources word by word against the base ref (data YAML, `text/*.md`, the prose lines of `chapters/*.typ`) and writes a marked copy of `books/` to a temporary root: deletions wrapped in U+E001…U+E002, insertions in U+E003…U+E004, markup kept outside the marks. Removed data files are put back, marked as deleted. `books/lib/changes.typ` renders the marks with regex show rules, enabled by `--input changes=<base>`, so ordinary builds are untouched. Typst code changes aren't marked.
 
 CI: `.github/workflows/check.yml` runs `devbox run check` on PRs and on pushes to main, plus `compare` against the base branch on PRs. The result is posted as a single PR comment (marker `<!-- pdf-compare -->`) that is updated on each push. It links each changed book (`build/compare/changed.txt`) to its PDF and changes PDF, which the `pdfs` job uploads unzipped (`<book>.pdf`, `<book>-changes.pdf` artifacts) so they open directly. It also uploads the site as the `site` artifact, and on PRs the changes PDFs against the base branch as `changes`. `release.yml` publishes a GitHub release with every book attached (`<book>-<version>.pdf`), each book's changes since the previous release (`<book>-<version>-changes.pdf`) and the zipped site (`site-<version>.zip`), and its `pages` job deploys that site to GitHub Pages (https://christiffer.github.io/labyrinthe_books/; not for pre-releases). Versions are CalVer `vYY.MM.N` (N = release within the month). The release notes (`scripts/release-notes.sh`) group the merged PRs under each book and Framework, by the `book: <book>` / `framework` labels that `label.yml` adds to every PR (`scripts/pr-labels.sh`); a PR without them is grouped by its merge's diff. Run the workflow on main (`gh workflow run release.yml`) to tag the next version automatically (`scripts/next-version.sh`), or push a `vYY.MM.N` tag by hand.
 
@@ -43,6 +43,7 @@ books/
     index.typ              pins the in-dexter version; re-exports index, make-index
     markdown.typ           pins the cmarker version; prose() renders Markdown fields
     changes.typ            renders change marks in a changes PDF (scripts/changes.sh)
+    theme.typ              the Labyrinthe look (#93): colours, fonts, display(); the site's theme.css
     schemas/*.schema.json  JSON Schema per data type (class, ability/cost/level table) and book.yaml
     site.css               the web site's stylesheet
     assets/labyrinthe.jpeg
@@ -97,9 +98,12 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 `@preview/in-dexter:0.7.2` for the index. Import it only through `books/lib/index.typ`.
 `@preview/cmarker:0.1.10` for Markdown prose. Import it only through `books/lib/markdown.typ`.
 
+### Theme (#93)
+`books/lib/theme.typ` is the look, taken from the Cities and Wilds rulebook: its red (`accent`, `#951e12`) for headings, the cover title and table header rows (`header-fill`), black text in Alegreya, and chapter and entry titles in Germania One capitals and small capitals (`display()`), the nearest free face to the source's commercial CC Prince of Darkness. The fonts are OFL files in `books/lib/fonts/`. `book.typ` and `components.typ` take every colour and font from it, and `books/site.typ` writes it out as the site's `theme.css` (`@font-face` rules and CSS variables that `site.css` uses), so a change there restyles the PDFs and the site together.
+
 ## Typst Conventions
 
-- Keep content and styling separate. Styles live in `books/lib/book.typ`.
+- Keep content and styling separate. Styles live in `books/lib/book.typ`, colours and fonts in `books/lib/theme.typ`.
 - Use data files for repetitive content like class abilities.
 - Encapsulate reusable layouts in `books/lib/components.typ` (kebab-case names).
 - Use labels and references (`<label>`, `@label`) for cross-references.

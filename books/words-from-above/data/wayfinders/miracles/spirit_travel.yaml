@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Travel"
+stats:
+  Level: "7th (8sp)"
+  Cost: "80*"
+  Duration: "Instant"
+  Range: "Caster"
+  Sphere: "Universal / Any"
+  Gesture: "Point in direction of travel"
+  Verbal: "“May the power of my spirits take me from here to there!”"
+description: |-
+  As per the 6mp standard Blue Glyph Blink except is spiritual. I.e. allows the caster to travel up to 20’ in distance or within line of sight. On arriving at destination it takes the caster 2 seconds to re-materialise, during which time he is not vulnerable to damage.

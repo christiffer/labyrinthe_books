@@ -1,4 +1,4 @@
-#import "/books/lib/components.typ": titled-table
+#import "/books/lib/components.typ": power-entry, titled-table
 #import "/books/lib/data.typ": each-file
 #import "/books/lib/markdown.typ": prose
 
@@ -10,6 +10,12 @@
 #each-file(yaml("../data/_files.yaml"), "wayfinders", titled-table)
 
 #prose(read("../text/wayfinder_miracles.md"))
+
+#each-file(
+  yaml("../data/_files.yaml"),
+  "wayfinders/miracles",
+  power-entry.with(heading-level: 3),
+)
 
 == Total Heal Capping
 

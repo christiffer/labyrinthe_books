@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Puma’s Speed
+stats:
+  Level: 5
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: Instant
+  Pre Requisites: Cat’s Grace
+  Fields: Deserts, Horned Man
+  Verbal: “May the world grant [me/thee] the speed of a puma”
+description: |-
+  **Notes:** This evocation allows the beneficiary to take 7 paces in Time Freeze as he moves too fast for any to act. Those with Lightning Reactions may keep their eyes open and follow his progress. The beneficiary may perform no other action bar stepping.\
+  May only be cast upon self, or upon a recipient of the 0 EP evocation “*Joining*” that has been cast by self.

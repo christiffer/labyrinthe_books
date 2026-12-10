@@ -9,7 +9,7 @@ stats:
   Gesture: "Point at undead"
   Verbal: "\"Spirit of wraith, thou art mine to command!\""
 description: |-
-  The effects of this miracle are as in the Control Zombie miracle with the following exceptions:
+  The effects of this miracle are as in the [Control Zombie](#control-zombie) miracle with the following exceptions:
 
   1) One level 5 or below undead is affected
   2) If this miracle is used immediately after a Summon miracle cast by the same priest, then the summoned target is controlled for 30 minutes, otherwise the miracle duration is 5 minutes.

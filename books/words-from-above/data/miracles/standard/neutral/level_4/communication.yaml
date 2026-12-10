@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
 title: Communication
+id: communication-miracle
 stats:
   Level: "4sp"
   Alignment: "Neutral"

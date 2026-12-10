@@ -4,7 +4,7 @@ Warlocks may only cast spells that are used to assist in combat. This now includ
 
 For example it is acceptable to cast Blink in order to catch up with a fleeing Goblin but not to cross a fast-flowing river.
 
-Human life scales are used above. For other races, and for information on which races can be Warlocks, please refer to ***Appendix I: Life Scales and Possible Combinations, and Appendix II: Multi Classing Warlock***, towards the back of this book.
+Human life scales are used above. For other races, and for information on which races can be Warlocks, please refer to [***Appendix I: Life Scales and Possible Combinations, and***](#appendix-i-life-scales-and-possible-combinations) [***Appendix II: Multi Classing Warlock***](#appendix-ii-multi-classing-warlock), towards the back of this book.
 
 Warlocks, like Wizards, must choose a Magical Colour. However, they do not gain access to grey spells as a normal wizard does (unless grey is their colour, of course). In addition to this, Warlocks are able to learn up to 3 specialist spells, all of which must be combat related, and could be grey. If a Grey Warlock, then they may learn 1 offensive specialist of each Elemental colour.
 

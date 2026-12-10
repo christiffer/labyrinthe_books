@@ -1,6 +1,6 @@
 #import "index.typ": index
 #import "markdown.typ": prose
-#import "refs.typ": anchor
+#import "refs.typ": anchor, anchor-id
 #import "theme.typ": header-fill
 
 // The cells of one power (`{title, stats, description}`, as power-entry()
@@ -21,6 +21,7 @@
   // A description longer than about half a page may break across pages.
   let description = block(breakable: data.description.len() > 1500, {
     anchor(data.title)
+    anchor-id(data)
     index(data.title)
     strong(data.title)
     linebreak()
@@ -69,6 +70,7 @@
           align(center)[#block(breakable: false, [
             #if "index" in row [
               #anchor(row.index)
+              #anchor-id(row)
               #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
             ]
             #row.available])],
@@ -221,6 +223,7 @@
 
 #let class-entry(data) = {
   heading(level: 2)[#data.title]
+  anchor-id(data)
   if "description" in data {
     prose(data.description)
   }
@@ -356,6 +359,7 @@
 // notes and post-6th text. Every field but the title is optional.
 #let race-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
+  anchor-id(data)
   index(data.title)
   // The entry's own `###` sub-headings sit one level below it.
   let prose = prose.with(h1-level: heading-level - 1)
@@ -444,6 +448,7 @@
 // stages, notes, costs. A stage's heading line gives its cost and table.
 #let status-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
+  anchor-id(data)
   index(data.title)
   let prose = prose.with(h1-level: heading-level - 1)
   prose(data.at("description", default: none))
@@ -532,6 +537,7 @@
 // Immunities, … in the source's order) two to a row, then its description.
 #let power-entry(data, heading-level: 2) = {
   heading(level: heading-level)[#data.title]
+  anchor-id(data)
   index(data.title)
   // A stat printed on several rows is a list: one line per row.
   let stats = data

@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Tell Strength"
+id: bronze-tell-strength
 stats:
   Level: 0
   Colour: Bronze

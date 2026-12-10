@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Mage Sight"
+id: mage-sight-ability
 stats:
   Available To:
     - "Wizard"
@@ -8,4 +9,4 @@ stats:
     - "40pts* max 3"
     - "50pts* Max 3"
 description: |-
-  1/Day for 5 minutes the user is able to see size and colour of mana, elven flux or wizard rune flux. For further information please see the spell 'Mage Sight' in [*The Advanced Grimoire*](#the-advanced-grimoire).
+  1/Day for 5 minutes the user is able to see size and colour of mana, elven flux or wizard rune flux. For further information please see the spell '[Mage Sight](#mage-sight-glyph)' in [*The Advanced Grimoire*](#the-advanced-grimoire).

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Caravan Guard
+description: |-
+  A life travelling from city to city, and town to town, keeping an eye out for Bandits, Raiders, or great beasts to ensure the Trade Caravans reach their destination intact. They are particularly adept at using the secret paths of the Mittlenacht to avoid the worst dangers, and to increase the caravans speed.
+stages:
+  - stage: One - Lookout
+    table: 1
+    cost: 50
+    effects: |-
+      Gain Perception. If this is already owned then this is upgraded to Supernatural Perception.\
+      If the character is travelling through the Mittlenacht they have a rough idea of which way to go to reach their destination.
+  - stage: Two – Picket
+    table: 5
+    cost: "+ 70"
+    effects: |-
+      The character gains Danger Sense as per the Guard Tradition.\
+      Upon entering the Mittlenacht/similar places gains a 7 word Lucky Idea about the general area/dangers of this specific part of the mittlenacht. This is gained once per “area” they enter.
+  - stage: Three – Sentry
+    table: 7
+    cost: "+ 40"
+    effects: |-
+      Bandit Knowledge – Gains a Pre-Dungeon Lucky idea about Bandits/Raiders in the general area that the brief (or other relevant location) is happening.\
+      The Caravan Guard is unaffected by effects from the Mittlenacht that would cause them to become lost.

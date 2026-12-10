@@ -1,0 +1,31 @@
+# Order of the Grey spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- magical_glimpse_cantrip
+- improved_detect_magic
+- force
+- twilight
+- acquisition
+- twilight_r
+- artefact_shield
+- harmonic_enchantment
+- spleenrippers_magical_nexus
+- prismatic_blade
+- strength_of_the_magi
+- disrupt_essence
+- mage_sight
+- talk_to_elementals
+- prismatic_ward
+- mana_shield
+- damage_shield
+- disenchant
+- phase_trap
+- phase_barrier
+- superplate
+- dispel_11_15
+- transient_artificing
+- embody_elemental
+- devastate_the_magic
+- summon_elemental_champion
+- dispel_16_20
+- negation
+- zeniths_magical_destruction

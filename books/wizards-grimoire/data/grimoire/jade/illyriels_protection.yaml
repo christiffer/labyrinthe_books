@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Illyriel’s Protection
+stats:
+  Level: 5
+  Colour: Jade
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“May Jade power strengthen your blood and ward it from harm.”"
+description: |-
+  **Description:** Grants the recipient immunity to all forms of blood drain, or other attacks on the blood.

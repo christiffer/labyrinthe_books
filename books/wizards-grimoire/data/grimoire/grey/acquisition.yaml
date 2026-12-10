@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Acquisition
+stats:
+  Level: 3
+  Colour: Grey
+  Range: 20'
+  Duration: 24 hours
+  Verbal: "“May the elements be called into this ..[object]... for a while.”"
+description: |-
+  **Description:** This spell may be cast upon any physical object under 27 cubic feet, and not containing a spirit. For its duration the object will not count against a magician’s metal allowance. It only works on singular objects like a Plate and a Sword. For suits of armour, each location will require a separate glyph.

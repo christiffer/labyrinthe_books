@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Devastate the magic
+stats:
+  Level: 14
+  Colour: Grey
+  Range: 10ft
+  Duration: Instant
+  Verbal: "“By my might and the potency of magic I sunder the magic from you!”"
+description: |-
+  **Description:** Causes all active spells on the target to suffer a dispel 6. This does not harm animate creatures.

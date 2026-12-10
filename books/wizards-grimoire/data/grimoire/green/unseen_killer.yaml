@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Unseen Killer
+stats:
+  Level: 16
+  Colour: Green
+  Range: 10ft
+  Duration: 5 minutes
+  Verbal: "“Undines at my command I summon thee forth, I conjure thee to hunt down my foe!”"
+description: |-
+  **Description:** Acts in a similar manner to Unseen Servant (including the number of hits). However it is summoned with O and E skill, and a pair of invisible daggers. It has 3 grades of backstab and will hunt down one chosen target, attacking only them.

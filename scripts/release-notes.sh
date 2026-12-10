@@ -23,6 +23,12 @@ if [[ $# -lt 1 ]]; then
   exit 2
 fi
 tag="$1"
+for ref in "$tag" ${2:+"$2"}; do
+  if ! git rev-parse -q --verify "$ref^{commit}" >/dev/null; then
+    echo "No such tag or commit: $ref" >&2
+    exit 1
+  fi
+done
 prev="${2-$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$tag^" 2>/dev/null || true)}"
 version="${tag#v}"
 repo="${GITHUB_REPOSITORY:-$(gh repo view --json nameWithOwner --jq .nameWithOwner)}"

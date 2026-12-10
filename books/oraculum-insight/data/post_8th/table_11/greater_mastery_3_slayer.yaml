@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Mastery 3
+stats:
+  Cost: "+120pts"
+  T: 11
+  Available To: "1st Class Slayer"
+description: |-
+  From Greater Mastery II – May now gain Maximum Damage Quin whilst using any weapon combination – including in either hand – Otherwise as Greater Mastery I.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Destructive Thoughts
+stats:
+  Cost: "80pts"
+  T: 10
+  Available To: "1st Class Mystic"
+description: |-
+  May cast a single neuronic from their 1st to 8th innates without using an innate. Foci may not be applied to this neuronic. Usable 1/15 minutes.

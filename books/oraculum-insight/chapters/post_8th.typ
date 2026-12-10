@@ -14,6 +14,9 @@ These abilities are available to “All” – which means any Neuronic Class, a
   (6, "600pts"),
   (7, "650pts"),
   (8, "1000pts"),
+  (9, "1500pts"),
+  (10, "3000pts"),
+  (11, "5250pts"),
 ) [
   == Table #table (#points)
   #each-file(

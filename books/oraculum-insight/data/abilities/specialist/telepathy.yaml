@@ -6,4 +6,4 @@ stats:
   Duration: "Instant"
   Immunities: ""
 description: |-
-  One target receives a neuronic message, exactly as per the Message ability above. After the message the target is Psi-Scanned, effectively allowing them to reply.
+  One target receives a neuronic message, exactly as per the [Message](#message) ability above. After the message the target is Psi-Scanned, effectively allowing them to reply.

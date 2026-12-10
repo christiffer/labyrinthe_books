@@ -7,6 +7,6 @@ stats:
   Duration: "Special"
   Verbal: "“Golden Drake I require rest and shelter - I seek peace and tranquillity in this place”"
 description: |-
-  **Description:** As per the Haven spell, but the only person affected by the spell and its Pacification effect is the caster. The spell grants a temporary version of Greater Aware Meditation [see Post 8th tables for details].
+  **Description:** As per the [Haven](#haven) spell, but the only person affected by the spell and its Pacification effect is the caster. The spell grants a temporary version of [Greater Aware Meditation](#greater-aware-meditation) [see Post 8th tables for details].
 
   The spell lasts as long as the casting wizard remains within the area of effect [30' radius], during which time the wizard counts as though meditating and gains +x1 Meditation Rate [non-stacking with any other temporarily increase].

@@ -7,7 +7,7 @@ stats:
   Duration: "Instant"
   Verbal: "“By the powers of the shades of dark let there now be a disintegration!”"
 description: |-
-  **Description:** All objects which can be disintegrated on the below list which are within line of sight and within 20' are disintegrated as the Disintegrate (R) spell. Note that for the purpose of this spell, living or animate undead creatures do not obstruct line of sight, neither do objects which are disintegrated by this spell.
+  **Description:** All objects which can be disintegrated on the below list which are within line of sight and within 20' are disintegrated as the [Disintegrate (R)](#disintegrate-range) spell. Note that for the purpose of this spell, living or animate undead creatures do not obstruct line of sight, neither do objects which are disintegrated by this spell.
 
   1: Weapons\
   2: Armour\

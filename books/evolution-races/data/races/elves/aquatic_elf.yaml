@@ -14,6 +14,6 @@ levels:
   - level: 6
     description: Vanish 1/day
 notes: |-
-  \* As per Detect Inanimate spell, but for liquids/fluids only. It can determine specific types of potion.
+  \* As per [Detect Inanimate](#wizards-grimoire:detect-inanimate) spell, but for liquids/fluids only. It can determine specific types of potion.
 
   \*\* Aquatic Elves are unimpeded/not hindered by water. This means they may move freely under water, do not suffer adverse effects from the Drown or Water Cannon spells, and similar.

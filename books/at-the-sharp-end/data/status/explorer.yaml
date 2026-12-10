@@ -14,7 +14,7 @@ stages:
     cost: "+70pts"
     table: 5
     effects: |-
-      Gains Linguist skill as per Scholar (after 5 minutes exposure to an unknown language can speak/understand the language at pigeon speed using small/simple words). If already owned then no longer needs to speak at pigeon speed as becomes fluent in the language quickly.\
+      Gains Linguist skill as per [Scholar](#evolution-classes:scholar) (after 5 minutes exposure to an unknown language can speak/understand the language at pigeon speed using small/simple words). If already owned then no longer needs to speak at pigeon speed as becomes fluent in the language quickly.\
       +3/1 life.
   - stage: "Three: Voyager"
     cost: "+60pts"

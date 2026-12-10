@@ -6,4 +6,4 @@ stats:
   Duration: "Instant / 2 seconds"
   Immunities: "Involuntary Mystical Transportation"
 description: |-
-  One target within 20’ is instantly transported to any other point within 20’, subject to the below limitations. This functions as per a Neuro-Synaptic Jump, including a 2-second phase-in period. Because the target takes 2 seconds to fully arrive at the destination, it is impossible to transport the target somewhere where they will not remain at rest – for example, in mid-air. If this is attempted, the target simply reappears where they vanished. They cannot be transported into solid objects.
+  One target within 20’ is instantly transported to any other point within 20’, subject to the below limitations. This functions as per a [Neuro-Synaptic Jump](#neuro-synaptic-jump), including a 2-second phase-in period. Because the target takes 2 seconds to fully arrive at the destination, it is impossible to transport the target somewhere where they will not remain at rest – for example, in mid-air. If this is attempted, the target simply reappears where they vanished. They cannot be transported into solid objects.

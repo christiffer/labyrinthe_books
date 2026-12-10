@@ -23,7 +23,7 @@ tables:
       - [7, 66, 22, Specialist Skill]
       - [8, 72, 24, Specialist Skill]
     after: |-
-      Maximum Armour Class is 9 for Warriors. Warriors may utilise any armour and any shield [U Skill]. The life track on the above table is for Human Warriors; refer to the appendix for details of other races.
+      Maximum Armour Class is 9 for Warriors. Warriors may utilise any armour and any shield [U Skill]. The life track on the above table is for Human Warriors; refer to [the appendix](#appendix-one-life-scales) for details of other races.
 
       At 6th, 7th and 8th levels Warriors may select a specialist skill from the below table.
   - title: Warrior Specialist Skills

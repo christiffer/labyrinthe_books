@@ -102,9 +102,13 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 Writing references:
 - **When:** whenever text points the reader at another section, entry or table ("see Teleport above", "as per the Incineration spell", "(see *Stackable Glyphs*)", "Evaluate (see 'At the Sharp End')"), in a conversion or a content change. Link the words that name the target, and leave the rest of the wording as it is: "above"/"below" and a book's name stay. The source's page numbers ("on page 8", "(page 86)") go, because the PDF prints the right page itself.
 - **Finding the slug:** `devbox run targets <book> [regex]` lists a book's targets and marks the shared ones `(×n)`. Pick the target the source means, not just one with a matching name: "the Tell Strength spell listed above" in Bronze magic is the Bronze one.
-- **A shared title:** give the entry you mean an `id:` of its own (the line after `title:`, in any power, class, race or status file, or beside an ability row's `index`), e.g. `id: bronze-tell-strength`, and reference that. A heading in a chapter or in Markdown can't have an `id` yet. Rename it, or leave the reference as text.
+- **A shared title:** give the entry you mean an `id:` of its own (the line after `title:`, in any power, class, race or status file, or beside an ability row's `index`), e.g. `id: bronze-tell-strength`, and reference that. A heading takes one as a label: `== Cold Rage <cold-rage-skill>` in a chapter, and in Markdown the heading written as HTML, `<h2 id="cold-rage-skill">Cold Rage</h2>` (cmarker ignores `{#id}`). It renders the same.
 - **Another book:** use its folder name, `#en-garde:rovfuger`. For a book not in the repository yet, use the folder name it will get (its title in kebab-case) and your best guess at the slug. It prints as text until the book arrives, and then the build tells you if the guess was wrong.
-- **Leave as text:** a pointer to a whole book ("see Words from Above"), to something outside the books (the forums, a download), or one too vague to pick a target ("the Blue magic glyph in the Advanced Grimoire"). If it needs rewording to name its target, that's a rules question for #14, not something to change in passing.
+- **Leave as text:**
+  - a pointer to a whole book ("see Words from Above") with no section to point at;
+  - a pointer outside the rulebooks: add it to that publication's issue (the Handbook #100, the Almanac #101, the Manufacturers' Guide and makes system #102, the forums and wiki #103, Divine Guidance #104, World of Primus #105, the Companion #106), or open one for a publication that has none;
+  - one with no target to pick: the name is ambiguous or missing, or only "above", "this book" or "the tables ability" says where. Add it to #107; rewording it to name the target is a content change, not something to do in passing.
+- **Use YAML quotes** when a value would start with a link: `description: '[Cold Rage](#en-garde:cold-rage-skill) (as per …)'`. A plain YAML value can't start with `[`.
 - **Check:** build the book (`devbox run build <book>`) for references within it, and `devbox run site` for references to other books.
 
 ### Web site (#20)
@@ -133,7 +137,7 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.
 
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
-- Rules-content problems (typos, wording, suspect values, `TO DO`s) go in the content-pass issue (#14). Don't fix them in framework PRs.
+- Rules-content problems (typos, wording, suspect values, `TO DO`s) go in an issue: the content pass (#14) is closed, so add them to an open issue on the same subject or open one. Don't fix them in framework PRs.
 - Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
 
 ## Licensing

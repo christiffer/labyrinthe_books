@@ -20,7 +20,7 @@ By means of rigorous training, the warrior may learn greater agility in combat, 
 
 By means of rigorous exercise and training the warrior may become extremely fit. This fitness has the effect of giving him an extra 6 total body life points, and an extra 2 life points per location, it does not however increase his level for resisting magic or spirits. This skill may only be taken once by a character.
 
-## Cold Rage
+<h2 id="cold-rage-skill">Cold Rage</h2>
 
 This ability allows the Warrior to enter a Rage – such that for the next 5 minutes, the Warrior takes 25% less from any damage suffered – bar that suffered from purely magic weapons and magical spells. In a Cold Rage the Warrior is able to distinguish friend from foe and as such is not required to attack them. In a Cold Rage you may use ‘offensive powers’ such as Knock Back, but not other powers like Monk Locational Curing or using your magical ring to Blink away. This ability is usable 1/day.
 
@@ -30,7 +30,7 @@ This ability allows the Warrior to negate one listed stopping effect, and grants
 
 ## Athletic Training
 
-This skill grants the Warrior the ability to jump a large distance. Also found listed under the spell Jump, or Salmon Leap, the distance jumped cannot be more than 20’ forwards, 10’ backwards, or 15’ upwards. Jumping past a person will enable that person to take one swing at the jumper; simple actions or other ‘instant’ abilities which need no verbal can be used (just one ability – not a string of Neuronic Penetrations!) instead of a weapon swing, including speaking a single word. This ability is usable 2/day.
+This skill grants the Warrior the ability to jump a large distance. Also found listed under the spell [Jump](#wizards-grimoire:jump-self), or [Salmon Leap](#salmon-leap), the distance jumped cannot be more than 20’ forwards, 10’ backwards, or 15’ upwards. Jumping past a person will enable that person to take one swing at the jumper; simple actions or other ‘instant’ abilities which need no verbal can be used (just one ability – not a string of Neuronic Penetrations!) instead of a weapon swing, including speaking a single word. This ability is usable 2/day.
 
 ## Shadowing
 
@@ -48,7 +48,7 @@ This ability allows the Monk to take only half damage from a Neuronic attack. It
 
 Through their knowledge of anatomy the Monk may stop a location bleeding by delivering a sharp (non-damaging) blow to that location. This will stop the bleeding for one hour.
 
-## Monk Locational Curing
+<h2 id="monk-locational-curing-skill">Monk Locational Curing</h2>
 
 This skill allows the Monk to cure a certain amount of locational damage on himself, or on others. The total curable in this way is 1/3rd of the Monk’s tblp per day. Thus a Monk with 60 tblp could cure 20pts of locational damage. Monk locational curing and similar abilities require a certain amount of time to successfully apply. Not more than 2 points per second can be administered, and during this time both the giver and the recipient must be otherwise inactive (not in a fight, for example).
 
@@ -82,7 +82,7 @@ This skill allows the Unholy Champion to make full use of an evil spiritual item
 
 ## Make Poison
 
-This skill allows the Unholy Champion to make Blade Venom and Ingestive Poisons. The poisons made can be either IV6 or BV6, chosen at the time of making them – For further information on these you should consult the Scout source book ‘At the Sharp End’. The Unholy Champion may make 2 doses of each per week at 7th level, or 3 doses of each if 8th level. They cost 400 grulls per dose. This skill does not allow the UC to recognise poisons.
+This skill allows the Unholy Champion to make Blade Venom and Ingestive Poisons. The poisons made can be either IV6 or BV6, chosen at the time of making them – For further information on these you should consult the Scout source book ‘[At the Sharp End](#at-the-sharp-end:poison-potions)’. The Unholy Champion may make 2 doses of each per week at 7th level, or 3 doses of each if 8th level. They cost 400 grulls per dose. This skill does not allow the UC to recognise poisons.
 
 ## Read Spiritual Runes and Utilise Evil Scrolls
 

@@ -9,7 +9,7 @@ stats:
 description: |-
   **Description:** This spell is a stackable glyph that may be cast on any bladed weapon, with the caster inscribing a magical rune on the weapon (if even with his finger) as the spell is cast. The next blow struck with that weapon by the caster inflicts a cumulative 3 TBLP magical touch effect (1 hit to monsters) per stackable rune - So two runes would inflict a 6pt touch effect. MAC applies on a 1:1 ratio.
 
-  Additionally it causes unconsciousness (as per Catalepsy) for 1 minute per 6 TBLP inflicted after the target's defences. Resistances to Catalepsy apply as normal. Resistance to Death Rune applies.
+  Additionally it causes unconsciousness (as per [Catalepsy](#catalepsy)) for 1 minute per 6 TBLP inflicted after the target's defences. Resistances to Catalepsy apply as normal. Resistance to Death Rune applies.
 
   If learnt with points this spell comes with 5 runes.
 

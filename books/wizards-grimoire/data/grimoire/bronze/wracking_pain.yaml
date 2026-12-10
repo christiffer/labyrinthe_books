@@ -7,4 +7,4 @@ stats:
   Duration: "15 seconds"
   Verbal: "“By the power of the Bronze Drake I smite thee down... Wracking Pain!”"
 description: |-
-  **Description:** This spell causes the target to be struck down with pain as per the Words of Pain spell, although the caster need not continue talking to maintain it. The target suffers 6/1 damage (2 hits) and can take no action other than writhing on the floor in agony until the spell expires or they are struck or harmed. Resistances to Words of Pain apply to both the damage and the incapacitating effect, but this is not a stopping effect.
+  **Description:** This spell causes the target to be struck down with pain as per the [Words of Pain](#words-of-pain) spell, although the caster need not continue talking to maintain it. The target suffers 6/1 damage (2 hits) and can take no action other than writhing on the floor in agony until the spell expires or they are struck or harmed. Resistances to Words of Pain apply to both the damage and the incapacitating effect, but this is not a stopping effect.

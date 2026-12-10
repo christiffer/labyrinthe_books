@@ -9,7 +9,7 @@ stages:
     effects: |-
       Loses the Ability to utilise a shield and may never regain it.\
       May never wear above light armour\
-      Gains Forearm Parry (as Monk Skill)
+      Gains [Forearm Parry](#forearm-parry) (as Monk Skill)
   - stage: Two - Brawler
     table: 5
     cost: "+ 60"

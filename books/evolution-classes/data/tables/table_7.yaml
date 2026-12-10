@@ -12,7 +12,7 @@
   available: ALL
   cost: +25 each
   description: |-
-    “True Kin” from “Kin” the two characters may send messages (as per improved message the neuronic skill, but it is not neuronic in nature) between each other at the cost of 3 tblp per use.
+    “True Kin” from “Kin” the two characters may send messages (as per [improved message](#oraculum-insight:improved-message) the neuronic skill, but it is not neuronic in nature) between each other at the cost of 3 tblp per use.
 - index: 'Casting Stamina!4: 24 TBLP'
   available: ALL
   cost: "+50"

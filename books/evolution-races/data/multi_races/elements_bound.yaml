@@ -18,7 +18,7 @@ levels:
 
       Gains Elemental Resistance (as Power Master) vs. own colour.
   - level: 3
-    description: Elemental Sight (as per Wizards Grimoire advanced spell) 1/3 levels.
+    description: '[Elemental Sight](#wizards-grimoire:elemental-sight) (as per Wizards Grimoire advanced spell) 1/3 levels.'
   - level: 4
     description: Now gains a Medium Talent
   - level: 5

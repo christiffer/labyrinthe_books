@@ -13,7 +13,7 @@ stages:
     table: 5
     cost: "+ 70"
     effects: |-
-      The character gains Danger Sense as per the Guard Tradition.\
+      The character gains Danger Sense as per the [Guard Tradition](#guard).\
       Upon entering the Mittlenacht/similar places gains a 7 word Lucky Idea about the general area/dangers of this specific part of the mittlenacht. This is gained once per “area” they enter.
   - stage: Three – Sentry
     table: 7

@@ -78,7 +78,7 @@ The scout may begin the adventure with two daggers that are designed to be easil
 
 Discern General Potion must be taken before this skill can be learnt.
 
-Details of this skill’s uses are found in the Potion Making section of this book.
+Details of this skill’s uses are found in the [Potion Making](#potion-making) section of this book.
 
 ## Make Healing Potion
 
@@ -126,7 +126,7 @@ May Tell Wounds on self after 2 seconds consideration. This reveals how wounded 
 
 ## Stealth
 
-The Pathfinder is naturally inclined to stealth and concealment. By dint of long practice, they may hide themselves as per a non-magical Chameleon(s), once per day for each four skill levels or fraction thereof (so that with 5th level skill the user gains 2 innate Chameleons).
+The Pathfinder is naturally inclined to stealth and concealment. By dint of long practice, they may hide themselves as per a non-magical [Chameleon(s)](#wizards-grimoire:chameleon-self), once per day for each four skill levels or fraction thereof (so that with 5th level skill the user gains 2 innate Chameleons).
 
 ## Tell Time and Direction
 

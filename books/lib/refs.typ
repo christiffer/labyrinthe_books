@@ -75,10 +75,17 @@
 // In a PDF the anchor follows the heading, which keeps with what follows it
 // (an anchor before it could be left at the foot of the previous page); on
 // the site it precedes it, so a link scrolls to the heading.
+// A heading with a label of its own (a Typst `== Cold Rage <monk-cold-rage>`,
+// or `<h3 id="monk-cold-rage">Cold Rage</h3>` in Markdown) is a target under
+// that slug too, for a title another target in the book shares.
 #let book-chapter(book, body) = {
-  show heading: it => context if target() == "html" {
-    [#anchor-in(book, it.body)#it]
-  } else { [#it#anchor-in(book, it.body)] }
+  show heading: it => {
+    let anchors = {
+      anchor-in(book, it.body)
+      if it.has("label") { anchor-in(book, str(it.label)) }
+    }
+    context if target() == "html" [#anchors#it] else [#it#anchors]
+  }
   [#current-book.update(book)#metadata((book: book))#label("book:" + book)]
   body
 }

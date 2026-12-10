@@ -30,7 +30,7 @@ Neutral churches may choose to align to either the spirits of light or darkness.
 
 ## Independent Priests
 
-Priests who have not chosen to join a priest guild yet are considered ‘independent’ (unless they are hermits – see Hermit Priests). Independent priests are able to use standard-only neutral miracles of up to 4th level, and either Cure Wound and Dismiss Zombie if they are Goodly in their alignment or choose to align to the spirits of light if neutral. Alternatively, they can choose Cause Minor Wound and (at 2nd level) Create Zombie if they are Evil in their alignment or neutral and choose to align to the spirits of darkness. They may not use miracles above 4th level without buying them post-8th (see later in this book for details of acquiring miracles post-8th).
+Priests who have not chosen to join a priest guild yet are considered ‘independent’ (unless they are hermits – see [Hermit Priests](#hermit-priests)). Independent priests are able to use standard-only neutral miracles of up to 4th level, and either Cure Wound and Dismiss Zombie if they are Goodly in their alignment or choose to align to the spirits of light if neutral. Alternatively, they can choose Cause Minor Wound and (at 2nd level) Create Zombie if they are Evil in their alignment or neutral and choose to align to the spirits of darkness. They may not use miracles above 4th level without buying them post-8th (see later in this book for details of acquiring miracles post-8th).
 
 ## Outlawed Guilds
 

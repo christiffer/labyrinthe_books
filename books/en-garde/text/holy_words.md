@@ -14,7 +14,7 @@ In addition, no same Un / Holy Word may be used within 15 minutes of each other 
 
 ## Healing
 
-By shouting this Holy Word the shouter is instantly cured 60 tblp & 60pts of locational damage by a goodly spiritual source, as per Cure Critical Wounds.
+By shouting this Holy Word the shouter is instantly cured 60 tblp & 60pts of locational damage by a goodly spiritual source, as per [Cure Critical Wounds](#words-from-above:cure-critical).
 
 ## Benediction
 

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Child of the Forests
+description: |-
+  From the Wild Beasts that live in the Shedeff, to the Dark Evil in the Dark Forest, and beyond to the new Forest of Trovil brimming with life, the Druid lives as one with the trees and the animals within. Becoming one of the creatures of the forest more than a man in some cases.
+stages:
+  - stage: One
+    cost: 60
+    table: 1
+    effects: |-
+      Immunity to Entangle, Druidic Trip, and similar.\
+      While in a forest the Druid is able to distinguish between animate trees/plants and normal not moving ones when he sees them (even if they are not moving at that moment).
+  - stage: Two
+    cost: "+60"
+    table: 5
+    effects: |-
+      Life of the Forest – Gains +3/1 life.\
+      Ties That Bind (if owned) no longer costs EP to cast instead costs 3 tblp to use.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Life of the Forest now grants +6/2 life (Total)\
+      When in a Forest the Forest Shift evocation becomes a base of 5 EP to cast if it is only used to travel 20ft.\
+      May now buy innates of advanced Forest Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.

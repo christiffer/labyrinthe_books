@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sense Good"
+stats:
+  Cost: "40pts"
+  Available To: "Unholy Champion"
+description: |-
+  Sense Good 20' radius Y/N only – A spiritual informational effect.

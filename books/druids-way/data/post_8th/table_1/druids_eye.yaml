@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Druid’s Eye"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  With 10seconds examination of a target within line of sight will reveal the target’s resistance level for the purposes of Control Animal or Control Plant.

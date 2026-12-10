@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Combatant"
+stats:
+  Cost: "40 pts"
+  Available To: "Warrior Subclass"
+description: |-
+  This ability increases the classes base maximum armour class [max AC] to 9.

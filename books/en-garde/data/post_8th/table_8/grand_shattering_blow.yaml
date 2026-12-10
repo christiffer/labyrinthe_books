@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Grand Shattering Blow [Grand Tanashiwara]"
+stats:
+  Cost: "40pts*"
+  Available To: "1st Class Monk."
+description: |-
+  As per Shattering Blow /Tanashiwara, but will function against magic or spirit or “Item” objects as normal. Should this ability be used against an object without a physical component then the blow dealt must contain at least the power source of the object to be destroyed. Objects may be mended as normal, by whatever means appropriate, as long as they are mended within 15 minutes. In addition the monk is required to possess at least +2 weapon masteries in the weapon used to facilitate this attack.

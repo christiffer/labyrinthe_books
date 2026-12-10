@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Nature of Undead"
+stats:
+  Cost: "10pts"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  As the Priest ability.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Call Location Shot"
+stats:
+  Cost: "40pts"
+  Available To: "Archer"
+description: |-
+  If a target is struck by a bolt or an arrow then the Archer may nominate the location actually struck. An archer may not call a different location if a shield was struck.

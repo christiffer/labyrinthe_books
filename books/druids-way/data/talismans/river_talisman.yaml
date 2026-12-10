@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "River Talisman"
+stats:
+  Cost: "50 pts"
+  Available to: "Any"
+description: |-
+  If the owner spends thirty seconds in quiet preparation with the recipient prior to casting a ‘Rivers and Lakes’ field evocation upon them then they receive a 33% increase in effect from that evocation (in duration if there is no numerical effect to boost). This increase, obviously, is not cumulative with any other increase in effect.

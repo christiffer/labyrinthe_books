@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Ranger
+description: |-
+  The Ranger is a warrior who has foregone the luxuries of civilisation in exchange for the hardships and pleasures of the wilderness. As such, his powers are designed to enable his survival in a natural setting.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, Class Skills]
+    rows:
+      - [1, 28, 9, O & U, ""]
+      - [2, 33, 11, "E,H & MP", Tracking]
+      - [3, 38, 13, "", Survival]
+      - [4, 43, 14, B, Perception]
+      - [5, 48, 16, "", ""]
+      - [6, 53, 18, "", Stop Bleeding]
+      - [7, 58, 19, Specialist Skill, ""]
+      - [8, 63, 21, Specialist Skill, ""]
+    after: |-
+      Maximum Armour Class is 9. Rangers may wear light and medium armour and may gain the ability to use heavy armour later, they may use any shield. Rangers may be of any alignment. The above life scale is for Humans. Alfar, ½ Wood Elves, Crol and Barbarians may be Rangers, their respective life scales are found in the appendix.
+
+      ### Class Skills
+
+      #### Tracking
+
+      The Ranger can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at referee’s discretion, this skill can be used to provide further details, such as following a specific target’s trail. Its use requires slow and careful inspection of surrounding terrain, and will only work in ‘natural environments’ – not towns and cities for example.
+
+      #### Survival
+
+      The Ranger can find food, water and shelter in the wilderness. In practical terms this means that on extended length adventures the player may supply their own provisions, which may be kept in an Out-Of-Character location until foraged for.
+
+      #### Perception
+
+      Due to the Ranger’s heightened senses they can spot all forms of supernaturally hidden / chameleoned targets, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+
+      #### Stop Bleeding
+
+      The Ranger may treat a wounded location with a piece of flora, for which a real or realistic physical representation is needed, and by doing so prevent the wound from bleeding.
+  - title: Ranger Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [1st Weapon Mastery, Unarmed Combat]
+      - [+6/2 Stamina, Enhanced Reflexes]
+      - [Shadowing, ""]
+post_8th: |-
+  Rangers may buy abilities as per Rangers.\
+  Rangers may buy abilities as per Warrior Subclass.

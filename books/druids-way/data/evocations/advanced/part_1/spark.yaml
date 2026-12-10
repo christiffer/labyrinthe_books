@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Spark
+stats:
+  Level: 2
+  Range: 40’
+  Gesture: Indicate target
+  Duration: Instant
+  Pre Requisites: Call Lightning
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “By the powers of air and thunder I strike thee”
+description: |-
+  **Notes:** As per the 8EP evocation Call Lightning, but only inflicts 12/2 damage. (4HTK). Requires cloud cover as Call Lightning does.

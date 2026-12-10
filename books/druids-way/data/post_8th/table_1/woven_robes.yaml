@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Woven Robes"
+stats:
+  Cost: "60pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  If wearing thick long robes has PAC 1, non stacking with any armour. Specifically this ability is useable by High Druids & Samila, who can not normally wear armour. If these robes are of sufficiently high quality and visually impressive, they may count as Master Crafted (thus granting an extra +2 PAC), at the referee’s discretion. Armour cards for these robes must be purchased as normal armour, but they have only 3 adventure uses, 6 if master crafted.

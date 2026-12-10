@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hand of Banishment"
+stats:
+  Cost: "90pts*"
+  T: 7
+  Available To: "Any"
+description: |-
+  Banishes one Unnatural, Non-Primal being to its home plane by touch 1/day.
+
+  The druid takes 10 TBLP per resistance level to physical effects the victim has. Should this damage kill the druid he dies, but can be restored to life.
+
+  Immunity to involuntary mystic transportation applies. Once banished by this means a victim cannot normally return for 24 hours.
+
+  This is an EP effect, so will not function on purely spiritual (or magical) beings, but could work on a Ghoul.

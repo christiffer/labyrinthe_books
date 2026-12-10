@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Plant Seed
+stats:
+  Level: 3
+  Range: Touch
+  Gesture: Plant seed
+  Duration: 30 seconds/5 minutes
+  Pre Requisites: Animate Small Tree
+  Fields: Spring, Forest, Father of the World
+  Verbal: “Grow now in the land’s embrace and be strong for me”
+description: |-
+  **Notes:** After placing a small seed within earthen ground then casting this evocation a tree will grow at amazing speed, becoming fully grown in only 30 seconds. It will only remain in existence for 5 minutes after this evocation was cast however. The size of the tree this evocation produces is dependent upon the caster ~ it will usually produce a large tree, but if desired can be used to produce a medium tree (for only 2 EP) or a small tree (for only 1 EP).

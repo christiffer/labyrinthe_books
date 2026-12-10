@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Create Water
+stats:
+  Level: 1
+  Range: Fingertips
+  Gesture: Open hand as verbal is said
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Purest Water come unto me.”
+description: |-
+  **Notes:** The evocation creates a pint of pure fresh drinking water which is seen to appear from the Druid’s fingertips.

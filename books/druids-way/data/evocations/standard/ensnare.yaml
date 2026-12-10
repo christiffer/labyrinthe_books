@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ensnare
+stats:
+  Level: 2
+  Range: 20’
+  Gesture: Grasping motion with hands
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Autumn, Forest, Horned Man
+  Verbal: “May the powers of Nature hold thee!”
+description: |-
+  **Notes:** This evocation animates nearby vegetation to entrap those within the area of effect (3’ by 3’). The size of the vegetation available is proportional to the size of creature that may be entangled. Anything in excess of grass should be able to entangle a normal creature. It should be noted that normally only legs are entangled leaving the target free to use its arms etc. It is not magical, and cannot of course be dispelled. At the ref’s discretion the target may be able to cut themselves out with a sharp blade.

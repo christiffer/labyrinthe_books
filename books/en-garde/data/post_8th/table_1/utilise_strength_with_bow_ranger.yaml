@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Strength With Bow"
+stats:
+  Cost: "140pts"
+  Available To: "Ranger"
+description: |-
+  May use strength with a bow.

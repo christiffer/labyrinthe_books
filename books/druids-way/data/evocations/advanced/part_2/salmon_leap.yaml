@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Salmon Leap
+stats:
+  Level: 3
+  Range: Self
+  Gesture: None
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Rivers
+  Verbal: “With the powers of nature may I leap as a Salmon”
+description: |-
+  **Notes:** This allows the caster to jump 20’ forward, 10’ backwards or 15’ upwards in Time Stop. Generally passing within reach of another character allows them to take one simple action.

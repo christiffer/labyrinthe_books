@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Human Life Points
+columns: [Level, Total Body, Per Location, EP]
+rows:
+  - [1, 25, 8, 4]
+  - [2, 27, 9, 8]
+  - [3, 29, 10, 12]
+  - [4, 31, 11, 16]
+  - [5, 33, 12, 20]
+  - [6, 35, 13, 24]
+  - [7, 37, 14, 28]
+  - [8, 39, 15, 32]

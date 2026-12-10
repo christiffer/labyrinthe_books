@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tempo of Battle"
+stats:
+  Cost: "100pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Physical ‘power ups’ now last length of combat [to a minimum of 5 minutes] if they previously lasted 5 minutes or greater. If combat ends ‘power ups’ go down. A ‘power up’ is defined in this case as an ability that is used in order to grant a combat advantage, and more specifically in this ability defined as a physical talent, e.g. Cold Rage, not a Plate [o] spell from the party wizard. This cannot enhance an ability’s duration beyond 30 minutes by any means.
+
+  NB: The end of a combat is at ref’s discretion, while some leeway will be given for the setting of monsters, moving between encounters ends a tempo, as would receiving prepared healing.

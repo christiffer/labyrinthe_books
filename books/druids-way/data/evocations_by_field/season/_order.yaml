@@ -1,0 +1,6 @@
+# Order of the season fields in Appendix Two, as printed (The Druids Way pp. 81–86).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- winter
+- spring
+- summer
+- autumn

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Resist Cold
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Summer, Deserts, Father of the World
+  Verbal: “Let the warmth of the sun be upon me/thee”
+description: |-
+  **Notes:** Protects the beneficiary so that they take no effect from natural cold, and only ½ effect from supernatural cold for the duration. This is cumulative with published resistances but not other spells or temporary abilities.

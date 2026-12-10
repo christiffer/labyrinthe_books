@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Midnight Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  May now cast the Forest Shift evocation without the need for a tree, instead it must be cast within an area of deep shadow/darkness and move to a similar point. May now cast the Camouflage evocation without the need for plants, instead may be cast in an area of deep shadow/darkness. It will go down if a light source is brought within three feet. May now cast the Tiger’s Prowl evocation in areas of deep shadow/darkness.

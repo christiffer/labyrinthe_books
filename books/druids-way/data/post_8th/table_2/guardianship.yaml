@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Guardianship"
+stats:
+  Cost: "30pts"
+  T: 2
+  Available To: "Forest Guardian"
+description: |-
+  The player chooses one Druid [or High Druid], that must be recorded on his card, whom they are the guardian of. Whilst on adventure with that [High] Druid the Guardian gains sixth sense within 20’, and the Druid a cumulative live to minus 6. Should the Druid die the Forest Guardian gains 1/2 points from the adventure.

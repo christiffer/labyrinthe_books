@@ -1,0 +1,20 @@
+# Order of the White (Light Magic) spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- flash
+- farsee
+- snowflake_self
+- light_self
+- snowball
+- walk_on_light_self
+- snowflake_other
+- light_range
+- wall_of_ice
+- see_through_magical_darkness_other
+- walk_on_light_other
+- freeze
+- laser_bolt
+- summon_sprite_child
+- talk_to_sprite
+- sabre_of_light_and_truth
+- summon_sprite_prince
+- summon_sprite_lord

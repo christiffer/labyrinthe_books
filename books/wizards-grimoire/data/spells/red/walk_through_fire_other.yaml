@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk Through Fire (Other)"
+stats:
+  Level: 4
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Salamanders of fire, grant this person the power to walk through fire.”"
+description: |-
+  **Description:** As Walk through Fire (Self) above.

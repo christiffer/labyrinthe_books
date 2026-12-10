@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fireblade"
+stats:
+  Level: 4
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the power of the salamanders to imbue this blade with fire”"
+description: |-
+  **Description:** When cast on a bladed weapon it adds +1 hit of magical fire damage to that weapon's normal damage when wielded by the casting wizard. If the firebladed weapon is used by anyone else the weapon's damage is not enhanced, but it still does magical fire damage.

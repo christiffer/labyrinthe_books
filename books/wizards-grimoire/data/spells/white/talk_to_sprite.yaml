@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Talk to Sprite"
+stats:
+  Level: 6
+  Colour: "White"
+  Range: "N / A"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty sprite speak to me and relate what thou knowest”"
+description: |-
+  **Description:** The sprite knows what has happened in a 15' radius and only whilst the area was lit. If outdoors the sprite will only know what has happened in the daytime.

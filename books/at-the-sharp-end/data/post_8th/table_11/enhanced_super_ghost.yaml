@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Super Ghost
+stats:
+  Cost: '+75pts'
+  T: 11
+  Available To: 1st Class ALL Bar Thug
+description: |-
+  From Super Ghost: Need not be aware of the wardings transgressed but must still be moving at a max of ½ speed.

@@ -8,6 +8,12 @@
   - "/books/en-garde/data/classes/paladin.yaml"
   - "/books/en-garde/data/classes/ranger.yaml"
   - "/books/en-garde/data/classes/warrior.yaml"
+"life_caps":
+  - "/books/en-garde/data/life_caps/maximum_tblp.yaml"
+"life_scales":
+  - "/books/en-garde/data/life_scales/human.yaml"
+  - "/books/en-garde/data/life_scales/elven.yaml"
+  - "/books/en-garde/data/life_scales/miscellaneous.yaml"
 "post_8th/table_1":
   - "/books/en-garde/data/post_8th/table_1/trained_warrior.yaml"
   - "/books/en-garde/data/post_8th/table_1/hardened_warrior.yaml"

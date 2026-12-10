@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Meditation Status"
+stats:
+  Cost: "40pts"
+  T: 5
+  Available To: "Any"
+description: |-
+  Can tell if another Druid is meditating and if so how long until their next influx of EP.

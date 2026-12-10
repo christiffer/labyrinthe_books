@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Journey Home"
+stats:
+  Cost: "60pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Upgrades a single use of the Forest Shift Evocation such that provided it is being used to return home it can cross all barriers, including planes (cf. Word of Recall).

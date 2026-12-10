@@ -1,0 +1,8 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- discern_remaining_daily_ep_innates
+- familiar
+- cudgel_mastery
+- lifes_link
+- repel_non_primal_being
+- sense_the_flow

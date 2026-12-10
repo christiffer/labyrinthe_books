@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Druid’s Circle"
+stats:
+  Cost: "30pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Any Druid purchasing this ability gains 1 EP for every other holder of the Druids Circle ability on adventure (not counting themselves).

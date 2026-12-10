@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Animal Ally"
+stats:
+  Cost: "60pts"
+  T: 3
+  Available To: "Any"
+description: |-
+  This ability grants the Druid neutrality to all natural animals. Must be able to cast neutrality to animals.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Greater Bless"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Witchcraft"
+  Range: "Touch"
+  Duration: "24 Hours"
+  Gesture: "Touch Recipient"
+  Verbal: "“Spirits of light I call upon thee to bless this person here and watch over him/her upon this day.”"
+description: |-
+  As per standard 3sp Bless miracle in all respects except it grants +3 DAC instead of +2. Recipient must be Goodly. Will not stack with any other Bless. This is a releasable miracle.

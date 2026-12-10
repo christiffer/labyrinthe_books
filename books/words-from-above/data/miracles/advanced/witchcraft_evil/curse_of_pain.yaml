@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse Of Pain"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "10’"
+  Duration: "Until blessed or 15 mins"
+  Gesture: "Point at target"
+  Verbal: "“By my evil spirits I curse thee to suffer greater pain!”"
+description: |-
+  Any damage suffered by the target is increased by 25% before armour and other damage reductions. For monsters reduce their hits by 1/4 for the duration. The 25% increase in damage is unlike cold rage or berserk rage abilities in that rages are deducted after all armour calculations, whereas this curse is before all armour calculations. The effect of multiple castings of this miracle is not cumulative and is removed by a single bless. This miracle does not affect the undead.

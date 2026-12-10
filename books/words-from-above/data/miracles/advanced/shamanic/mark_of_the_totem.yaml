@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Mark Of The Totem"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Shamanic"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Rest palm on target’s head"
+  Verbal: "“You who carry the hope of the tribe, stand strong against our foes and know that our totem stands with you.”"
+description: |-
+  The recipient of the casting of this miracle gains +6/2 life points per tribe member standing around him at the time the miracle is cast. If more than 3 tribe members are standing around him when it is cast he gains +1 DAC, +1 SAC and +1 PAC. If more than 9 tribe members are standing around him when it is cast he also gains immunity to listed stopping effects for duration. “Standing around him” means within 20’ and focusing their attention on the casting of the miracle.

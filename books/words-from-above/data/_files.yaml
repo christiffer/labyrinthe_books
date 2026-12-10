@@ -17,6 +17,9 @@
 "life_scales":
   - "/books/words-from-above/data/life_scales/human.yaml"
   - "/books/words-from-above/data/life_scales/other_races.yaml"
+"miracles/advanced/balance":
+  - "/books/words-from-above/data/miracles/advanced/balance/judgement.yaml"
+  - "/books/words-from-above/data/miracles/advanced/balance/interdiction.yaml"
 "miracles/advanced/evil/level_7":
   - "/books/words-from-above/data/miracles/advanced/evil/level_7/pact_of_blood.yaml"
   - "/books/words-from-above/data/miracles/advanced/evil/level_7/bound_spirit_of_causing.yaml"
@@ -97,6 +100,12 @@
   - "/books/words-from-above/data/miracles/advanced/good/level_8/purification.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_8/rite_of_the_bright_god.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_8/dismiss_level_10_undead.yaml"
+"miracles/advanced/good_or_evil":
+  - "/books/words-from-above/data/miracles/advanced/good_or_evil/spiritual_candles.yaml"
+  - "/books/words-from-above/data/miracles/advanced/good_or_evil/voice_of_retribution.yaml"
+  - "/books/words-from-above/data/miracles/advanced/good_or_evil/spirit_strike.yaml"
+  - "/books/words-from-above/data/miracles/advanced/good_or_evil/rod_of_righteousness.yaml"
+  - "/books/words-from-above/data/miracles/advanced/good_or_evil/unholy_warding.yaml"
 "miracles/advanced/neutral/level_1":
   - "/books/words-from-above/data/miracles/advanced/neutral/level_1/remove_rune_of_power.yaml"
   - "/books/words-from-above/data/miracles/advanced/neutral/level_1/spirit_dart.yaml"
@@ -155,6 +164,23 @@
   - "/books/words-from-above/data/miracles/advanced/neutral/level_8/spiritual_cataclysm.yaml"
   - "/books/words-from-above/data/miracles/advanced/neutral/level_8/communication_with_the_gods.yaml"
   - "/books/words-from-above/data/miracles/advanced/neutral/level_8/knowledge_of_the_gods.yaml"
+"miracles/advanced/shamanic":
+  - "/books/words-from-above/data/miracles/advanced/shamanic/asylum.yaml"
+  - "/books/words-from-above/data/miracles/advanced/shamanic/commanding_voice.yaml"
+  - "/books/words-from-above/data/miracles/advanced/shamanic/mark_of_the_totem.yaml"
+  - "/books/words-from-above/data/miracles/advanced/shamanic/spirit_rend.yaml"
+"miracles/advanced/witchcraft_evil":
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_to_trip.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_to_smell.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_to_fumble.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_of_pain.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_of_death.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_of_unhealing.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_evil/curse_of_unliving.yaml"
+"miracles/advanced/witchcraft_goodly":
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_goodly/blessed_watching.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_goodly/greater_bless.yaml"
+  - "/books/words-from-above/data/miracles/advanced/witchcraft_goodly/bless_of_warding.yaml"
 "miracles/denomination/any":
   - "/books/words-from-above/data/miracles/denomination/any/wrath_of_the_lord.yaml"
 "miracles/denomination/border":

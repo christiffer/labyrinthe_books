@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Perception"
+stats:
+  Cost: "50pts"
+  T: 8
+  Available To: "Any"
+description: |-
+  As the Ranger skill, but only operates in natural surroundings.

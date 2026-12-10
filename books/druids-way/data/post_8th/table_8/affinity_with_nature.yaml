@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Affinity With Nature"
+stats:
+  Cost: "50pts"
+  T: 8
+  Available To: "Any"
+description: |-
+  If 10 seconds preparation to receive the Evocation is spent in natural surroundings of any sort, the next Druidic Heal cures 24/24 on self, from any source. This is non-stacking with any other increase in base effect.

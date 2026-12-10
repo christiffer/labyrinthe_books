@@ -3,7 +3,7 @@
 From the lands of Amles come a truly secret sect of trained assassins – the Ninja. Many legends have been told of these trained killers, though few in those distant lands would go even so far as to acknowledge their existence.
 
 - To be a ninja requires great skills in stealth and action – this tendency may only be taken by Evil Lawful Amlesian Human Assassins.
-- Existing class Ninja may choose to have their cards reissued with their class altered to Assassin – or remain as they are printed in 3rd Edition Supplement –though the onus is on the player to prove these previous powers.
+- Existing class Ninja may choose to have their cards reissued with their class altered to Assassin – or remain as they are printed in 3rd Edition Supplement – though the onus is on the player to prove these previous powers.
 - Ninja as a basic character class may no longer be started as a new character.
 - All Amlesian characters must still have an appropriate accent – even when disguised.
 - Ninjas are immune to all informational powers that will reveal their true identity or alignment – the result of any alignment check is always Neutral.
@@ -16,7 +16,7 @@ From the lands of Amles come a truly secret sect of trained assassins – the Ni
 - Gains read languages and read glyphs skill at 6 skill levels. If both these skills are already possessed gains +3 skill levels [max 12] in read languages and read glyphs skills.
 - May choose up to 12 mana’s worth of standard magical innates to add to battle-board – these may be of any level – though casting damage is taken based on magical scroll skill level.
 - Instead of using the normal verbal for these may instead spend 10secs in complete silent concentration and cause the spell to occur.
-- May buy innates of standard spells at 10pts per mana point to a maximum spell level of post 8th table threshold, e.g. 8th level spells on table 8 [1000pts] .
+- May buy innates of standard spells at 10pts per mana point to a maximum spell level of post 8th table threshold, e.g. 8th level spells on table 8 [1000pts].
 - Is now no longer ‘pure’ for bracket purposes and may only ever enter the Wizard bracket.
 - Now has metal restrictions as per Rogue.
 
@@ -57,7 +57,7 @@ Gains:
 
 ## Temple Assassin
 
-Whatever their outlook, churches need those that kill with stealth. While the Evil faiths may be more open about it, often the martial churches of light will have “Blessed Assassins” that serve them. The Temple Assassin’s first loyalty is to the church and the religion, above all others. When purchased, the individual must chose a religion to align to, which must be of the appropriate alignment.
+Whatever their outlook, churches need those that kill with stealth. While the Evil faiths may be more open about it, often the martial churches of light will have “Blessed Assassins” that serve them. The Temple Assassin’s first loyalty is to the church and the religion, above all others. When purchased, the individual must choose a religion to align to, which must be of the appropriate alignment.
 
 - Gains Lay Believer in the chosen religion, and as such is bound by its ethos/restrictions.
 - Gains an innate True Believer (as Paladin ability in En-Garde).

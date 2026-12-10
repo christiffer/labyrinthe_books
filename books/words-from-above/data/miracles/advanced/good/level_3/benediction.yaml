@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Benediction"
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "10’"
+  Duration: "Instant"
+  Gesture: "Outstretched hands towards target"
+  Verbal: "“The spirits of light bless thee and watch over thee”"
+description: |-
+  One curse is removed from the target. This includes witches’ curses and permanent curses but not dying curses of any sort. This miracle does not affect the undead.
+
+  Goodly Witches may learn this as a Universal miracle.

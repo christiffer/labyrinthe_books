@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cloak of Fear"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "Self / 20’"
+  Duration: "5 minutes"
+  Gesture: "Touch opposite shoulders with hands"
+  Verbal: "“Dark spirits of terror shroud my form, let all see their nemesis and be afraid.”"
+description: |-
+  The caster is surrounded by evil spirits of fear which touch any who approach him too closely. All creatures which come within 20’ of him are affected as if by a Cause Fear miracle. This Cause Fear does not affect the undead.

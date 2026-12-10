@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Steal Life Essence"
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Minor Causing"
+  Range: "Touch"
+  Duration: "Max 1 minute"
+  Gesture: "Touch targets chest"
+  Verbal: "“Spirits of Darkness I bid thee steal this one’s life essence so I may sustain myself on it”"
+description: |-
+  (Note this has been changed)
+
+  This allows the caster to drain the life of one willing or helpless individual. For every 3 points (1 hit) of damage inflicted (tblp and loc) the user is cured 1 (tblp and to the same location) in a similar manner to empathic healing. A maximum of 3 life (1 hit) may be drained (so 1 cured) per 5 seconds. (Effectively this allows 12 life to per cured). This miracle may be cast by undead and benefit from it, but not used on an undead. Resistance to empathic harm increase the time taken to gain the healing.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summoned Weapon Division"
+stats:
+  Available To: "ALL"
+  Cost: "90pts"
+description: |-
+  The table 4 Summon Spirit Weapon or Summon Aligned Spirit Weapon may now be used in 8 blocks of 5 minutes if preferred.

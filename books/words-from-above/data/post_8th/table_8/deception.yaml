@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Deception"
+stats:
+  Available To: "Evil Priest"
+  Cost: "30pts*"
+description: |-
+  May lie to one spiritual informational miracle or effect.

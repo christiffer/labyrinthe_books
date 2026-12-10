@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Abishai Minion"
+stats:
+  Available To: "1st-Class Evil Priest"
+  Cost: "150pts"
+description: |-
+  The priest has an Abishai spirit forced into servitude to their spirit. The abishai grants the priest 10 additional spirits which can only be used on evil miracles. The priest now discerns as Daemonkind, and should they be hit with an effect which would banish or destroy Daemonkind they are rendered unconscious for 5 minutes and lose the additional spirits for the rest of the day.

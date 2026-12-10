@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Broken Heart"
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Duration: "One Year"
+  Range: "20'"
+  Faith: "Sacred Heart"
+  Gesture: "None"
+  Verbal: "\"With my dying breath I turn thy sting, that my death not be in vain.\""
+description: |-
+  May only be used on the priest's slayer, as they die, in a manner similar to Curse. This is not a Curse however, but a dying effect. The target will be completely unable to harm any living being while they have a spirit. The only way to be freed from this effect is to receive either the forgiveness of the dead priest, or the forgiveness of the High Priest of the Sacred Heart. This miracle affects the undead.

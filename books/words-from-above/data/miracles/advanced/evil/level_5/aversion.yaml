@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Aversion"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Sphere: "Minor Dominion"
+  Range: "20’"
+  Duration: "5 minutes"
+  Gesture: "Hold palm towards target"
+  Verbal: "“Spirit, my power is greater – you dare not approach me.”"
+description: |-
+  The target is held unable to approach the caster or in fact perform any act towards the caster other than speak (not cast). However this only holds while the caster continues to hold their palm outwards towards the target, and takes no other actions themselves. This miracle only affects targets of lower than or equal to the priest’s level. If the target is struck or harmed the miracle is broken. This is a Domination effect.

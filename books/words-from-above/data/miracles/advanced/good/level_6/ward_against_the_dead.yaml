@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Ward against the Dead"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Major Dismissal"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch targets head"
+  Verbal: "“Spirits of light ward this one against the touch of the undead”"
+description: |-
+  Grants the recipient immunity to undead touch effects for the duration. This is a releasable miracle.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wisdom in the Scriptures"
+stats:
+  Available To: "ALL"
+  Cost: "80pts"
+description: |-
+  This requires an excellent ‘religious’ text that contains details on, as a minimum, all miracles on the priest’s base list, with the verbals written in spiritual runes. If at least 10seconds per miracle level is spent preparing the reading from the book, then the next immediate casting at the end of the preparation of the miracle is at -1 spirit. This reduction is non-cumulative with any other reduction, or increase in effect, and to a minimum of 1 spirit. This preparation is cumulative with any other such as that used for Total Heal.

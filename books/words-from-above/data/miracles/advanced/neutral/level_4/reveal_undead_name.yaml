@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Reveal Undead Name"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Minor (Dismissal / Comms / Necromancy)"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Point at Undead"
+  Verbal: "“Undead spirit reveal your true name!”"
+description: |-
+  The caster is told the full true dismiss/control name of the indicated undead. A Good or Evil version of this miracle is available as a 5sp miracle.

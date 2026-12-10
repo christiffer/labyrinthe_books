@@ -1,0 +1,17 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- discern_own_remaining_spiritual_innates
+- weapon_mastery_pure
+- 2_max_ac
+- resistance_to_lack_of_faith
+- repel_undead
+- greater_invoke_evil
+- devotion_i
+- devotion_ii
+- spirit_link
+- summon_minor_angel
+- embody_minor_angel
+- summon_abishai
+- embody_abishai
+- summon_spirit_weapon
+- summon_good_evil_spirit_weapon

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strike Blows Vs Angelkind / Demonkind"
+stats:
+  Available To: "ALL"
+  Cost: "40 pts"
+description: |-
+  Where each damage grade by a weapon called by the character becomes a separate blow. E.g. double is 2 blows, triple is three blows etc versus Angelkind / Demonkind.

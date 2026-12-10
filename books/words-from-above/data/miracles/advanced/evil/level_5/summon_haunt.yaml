@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Summon Haunt"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "N/A"
+  Duration: "1 Hour"
+  Gesture: "Curl arms around body"
+  Verbal: "“Creature of the night I conjure thee, let the lords of the dark and princes of the ice let thee manifest, your prying claws are desired here to strike fear into the hearts of mine enemies!”"
+description: |-
+  This miracle summons a non corporeal spirit which inflicts Fear (as the miracle) by each touch at will. It is slain by a total of 12 spirit only hits. The Haunt has a Dismiss / Control level of 4 and is controlled by its summoner only for the first 5 minutes of its existence. The Haunt’s general outlook on life is that it likes to be scary, and should be given due respect, it is an intelligent undead. It may walk through walls at will, in the same fashion as a wraith.

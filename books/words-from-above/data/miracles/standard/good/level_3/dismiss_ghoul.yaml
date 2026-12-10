@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Dismiss Ghoul
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "10’"
+  Duration: "Until ghoul is dismissed"
+  Gesture: "Open palm towards target"
+  Verbal: "\"Spirit of ghoul, I dismiss thee hence!\""
+description: |-
+  The effects of this miracle are as in the Dismiss Skeleton miracle except that:
+
+  1) 1 ghoul or other level 3 undead is affected.
+  2) Once the priest has backed the ghoul up against a solid object, he must approach within 9' (3 yards) of the ghoul and then incant - "Spirit of evil begone", and then the spirit of the ghoul will collapse "lifeless".
+  3) While being dismissed the ghoul can do nothing except gibber piteously while being forced backwards.

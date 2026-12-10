@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Animate Zombie
+stats:
+  Level: "2sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "10’"
+  Duration: "Permanent until destroyed"
+  Gesture: "Pass hands over body ending with upwards motion"
+  Verbal: "\"Spirit at my command I bind thee into this body as a zombie to do my will \" (for one zombie) or \"Spirits at my command I bind ye into these bodies as zombies to do my will\""
+description: |-
+  This miracle enables a priest to summon spirits to enter dead bodies to create zombies. A priest can generally create zombies out of bodies that are up to 28 days old, or otherwise ruled by the ref to have remained fleshy. The priest is able to animate 4 hits + 1 hit per level of the priest in zombies and can spread this number of hits amongst the zombies in any combination he likes.
+
+  e.g. A 5th level priest can animate 9 hits of zombies. He could either animate:\
+  1 x 9 hit zombie, or\
+  1 x 5 hit zombie + 1 x 4 hit zombie or\
+  3 x 3 hit zombies and so on.
+
+  On completion of the miracle the zombies will arise and stand waiting for instructions. The zombies are under the control of the animator (the Animate Zombie miracle gives a weak control equivalent to a Control Zombie miracle cast by a 1st level priest). The duration of this control is for 30 minutes after the zombies have been animated. Once the control has worn off, the zombies will continue obeying their last command until they are slain, dismissed or controlled by another priest.
+
+  Should a Zombie move more than 6 paces (18ft) from the point they are created at (referred to as a creation point) they die.

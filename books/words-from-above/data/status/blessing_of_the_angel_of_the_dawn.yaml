@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Blessing of the Angel of the Dawn
+description: |-
+  The priest has ties with the Angel of the Dawn, a powerful Angel of the Creator that offers guidance and protection to those in need. Its power is at its greatest during the hours around Dawn. Those that are blessed by him are sworn to offer the same protection and aid to those in need.
+stages:
+  - stage: One
+    cost: 70 points
+    table: 1
+    effects: |-
+      Only available to Goodly priests.\
+      Gains a Major Prayer 1/day that can only be used about helping people or countering Evil miracles/spirits.\
+      Gains + 3 Goodly Spirits not stacking with spirits from another Status.
+  - stage: Two
+    cost: "+70 points"
+    table: 5
+    effects: |-
+      Light of the Dawn 1/day – Acts as a Spiritual Light Range.\
+      Now gains 6 (total) Goodly spirits.
+  - stage: Three
+    cost: "+70"
+    table: 7
+    effects: |-
+      Light of the Dawn now counts as Sunlight for the purposes of undead. Additionally it counts as the rays of dawn for the purposes of damage from Barrows Wights and similar.\
+      Now gains +9 (total) goodly spirits.
+notes: |-
+  May purchase extra Light of the Dawns for 60 points each, max 3, and extra Major Prayers (as stage one) at 30 points each, max 4.

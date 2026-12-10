@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Foul Touch"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Touch undead"
+  Verbal: "\"Let the corruption of your spirit rise to the surface and your touch burn.\""
+description: |-
+  May be cast on any full undead (not just the subject of an Animate Life). The target undead now inflicts a Foul Touch of equal to its dismiss level, every blow (as per points tables ability). This damage cannot stack above Quad, as normal. Foul Touch inflicts 1 Hit to monsters for every 3 pts or part thereof. It is spiritual damage.
+
+  This miracle costs 40pts to buy.

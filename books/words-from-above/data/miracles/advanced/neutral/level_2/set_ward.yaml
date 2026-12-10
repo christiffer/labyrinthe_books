@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Set Ward"
+stats:
+  Level: "2sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding"
+  Range: "As per Ward set"
+  Duration: "Touch"
+  Gesture: "Touch ward's corners"
+  Verbal: "“Ward that I have inscribed be held firm and remain set in my absence.”"
+description: |-
+  Priest may cast this on any Minor or Major Ward of Power that he has cast allowing him to freely pass in and out the ward without him suffering any ill effects or the ward collapsing.

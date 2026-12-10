@@ -1,0 +1,7 @@
+# Order of the advanced classes in the book, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it). Names are file names
+# without the extension.
+- hospitaller
+- witch
+- friar
+- shaman

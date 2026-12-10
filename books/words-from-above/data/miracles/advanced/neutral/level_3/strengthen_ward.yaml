@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Strengthen Ward"
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Sphere: "Major Warding"
+  Range: "Touch"
+  Duration: "Permanent"
+  Gesture: "Touch ward's corners"
+  Verbal: "\"Ward that I have inscribed be held firm and remain in this place forever.\""
+description: |-
+  May be cast on any Minor or Major Ward of Power that the priest has cast themselves. That Ward no longer has a duration, but lasts until the caster releases it or it is assaulted with sufficient miracle attacks to destroy it. However while the Ward remains, the spirits used on the Strengthen Ward miracle may not be regained.
+
+  This is not a releasable miracle, although releasing the ward upon which it was cast will end it automatically.

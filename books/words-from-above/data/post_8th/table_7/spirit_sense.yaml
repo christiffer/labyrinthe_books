@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Sense"
+stats:
+  Available To: "ALL"
+  Cost: "60pts"
+description: |-
+  Whenever a creature with a spirit is moving unseen in the priest’s rear arc the priest is aware of their presence. This covers creatures shifting, walking through walls, chameleoned, and so on. It does not include creatures moving normally but which the priest happens not to have noticed. The priest will feel generally uncomfortable whenever a creature fits the above descriptions, and be aware that there is a presence behind them. The onus is on the player, not the ref or monster, to make use of this ability by role-playing their feelings appropriately.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greatness of Spirit"
+stats:
+  Available To: "ALL"
+  Cost: "450pts"
+description: |-
+  Now takes half damage from all spirits of opposite Alignment (this does not include attacks with a non-spiritual aspect, such as a +0 spiritual weapon, but would include a purely spiritual weapon). If the priest is Neutral, they may elect at time of purchase to apply this either to both Good and Evil, or to Neutral spirits, but not both.

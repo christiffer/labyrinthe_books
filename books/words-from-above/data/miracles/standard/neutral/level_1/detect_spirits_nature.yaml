@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Detect Spirit’s Nature
+stats:
+  Level: "1sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "10’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "“Spirit, what art thou?”"
+description: |-
+  This miracle is used to determine a spirit's alignment. The target should answer "Good/neutral/evil" whichever is the case. If the target has no spirit no answer will be gained.

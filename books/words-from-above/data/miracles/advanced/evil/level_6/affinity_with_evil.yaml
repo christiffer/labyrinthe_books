@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Affinity with Evil"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "Self"
+  Duration: "1 Hour"
+  Gesture: "Draw hands across face"
+  Verbal: "\"Minion spirit I bind thee now to my protection. Find those spirits that art thy brothers and draw them to thee.\""
+description: |-
+  This miracle binds one of the priest's associated spirits to his form. The next time the priest is targeted by an evil spiritual effect (not blow), e.g. Cause Grievous, the minion spirit will interpose itself and take the effect instead. This does not affect powers used by the priest himself, but will stop even beneficial powers from other sources. Only one such miracle may be active on a priest at one time.

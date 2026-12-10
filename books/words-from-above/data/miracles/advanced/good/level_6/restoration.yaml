@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Restoration"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Major (Benediction / Dismissal / Healing)"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target with palms"
+  Verbal: "“Spirits of hope, restore this person’s power.”"
+description: |-
+  This miracle must be cast upon a person who has been level drained within the course of the adventure in which they were drained. When it is cast it restores one level lost to evil spiritual level drain effects (not self-inflicted). Additional levels may be restored at the cost of 1sp each per lost level at the time of casting.

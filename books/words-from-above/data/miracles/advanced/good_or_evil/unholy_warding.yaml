@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "(Un)Holy Warding"
+stats:
+  Level: "6sp"
+  Alignment: "Good or Evil"
+  Sphere: "Major Warding"
+  Range: "One (closed) line"
+  Duration: "24 hours"
+  Gesture: "Inscribe line as below"
+  Verbal: "\"By the blessing of [God], let this place be sanctified in his/her name!\""
+description: |-
+  A line must be drawn in chalk or otherwise visibly on the ground, around the area - this line must be closed (join its end to its beginning). The words must be spoken once the line is inscribed. Each creature of the opposite alignment to the caster who crosses into the area so warded, by any means at all, takes 18 tblp of spiritual aligned damage, irreducible by any means (6 Hits to monsters). The Warding can be cancelled by casting a Curse on the line and then again at the centre of the area warded if it was a Holy Warding, or Bless instead if an Unholy Warding. [God] indicates the name of the priest's deity, as appropriate.

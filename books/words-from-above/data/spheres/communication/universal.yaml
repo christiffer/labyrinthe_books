@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Communication
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Neutral", "Detect Spirits Nature"]
+  - ["1sp", "Neutral", "Spirit of Seeing"]
+  - ["2sp", "Neutral", "Spirit of Seeing and Hearing"]
+  - ["3sp", "Neutral", "Talk To Spirit"]
+  - ["3sp", "Neutral", "Detect Lie\\*"]
+  - ["4sp", "Neutral", "Communication"]
+  - ["4sp", "Evil", "Conceal Lie\\*"]
+  - ["6sp", "Good", "Reveal Truth\\*"]
+  - ["8th (10sp)", "Neutral", "Greater Communication"]

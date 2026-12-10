@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Grows"
+stats:
+  Available To: "1st Class non-weapon using Priest"
+  Cost: "150"
+description: |-
+  When using Power Mastered may now be any standard miracle in the Sphere up to 5th.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Mass Paralysis"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "10ft radius"
+  Duration: "5 minutes"
+  Gesture: "Throw arms out"
+  Verbal: "“By these evil spirits may I paralyse thee all!”"
+description: |-
+  Must be able to cast Paralysis touch. This causes all within 10ft to suffer a paralysis as per the miracle. This is a releasable miracle, but doing so release all of those affected by it at once. This miracle does effect the undead.

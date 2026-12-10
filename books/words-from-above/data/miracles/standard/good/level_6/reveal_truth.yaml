@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Reveal Truth
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Self"
+  Duration: "30 minutes"
+  Gesture: "Both hands raised in supplication"
+  Verbal: "\"Spirits, reveal to me the truth!\""
+description: |-
+  The effects of this miracle are as in the Detect Lie miracle, except that a Conceal Lie miracle does not work against it. For the duration of the miracle the priest recognises any and all lies spoken by someone with a spirit.

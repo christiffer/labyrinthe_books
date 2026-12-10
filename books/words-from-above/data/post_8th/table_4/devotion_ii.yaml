@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Devotion II"
+stats:
+  Available To: "ALL 1st Class"
+  Cost: "80pts"
+description: |-
+  This ability allows the priest to specialise in one of the miracle ‘trees’ listed above. If they choose to do so, they may not have any Major Sphere miracles other than those that fall within that Sphere – the only exception to this is the control undead tree, which if chosen does not prevent the priest from acquiring a Sphere as normal. The priest may buy one of each innate on the ‘tree’ at half-cost, for each points threshold achieved. However, the entire tree must be bought once before any miracle on it can be bought again. For example, a priest on Table 8 with Devotion: Healing could buy up to eight of every miracle from Cure Wound to Restore Life at half-cost, but would have to buy one of each before he could buy a second of any, and so on. Asterisked miracles may be skipped on each time round the tree or purchased as desired. May not possess Devotion I.

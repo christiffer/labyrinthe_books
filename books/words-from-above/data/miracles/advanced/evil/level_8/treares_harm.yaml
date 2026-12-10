@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Treare’s Harm"
+stats:
+  Level: "8th (12sp)"
+  Alignment: "Evil"
+  Duration: "Instant"
+  Range: "Touch"
+  Sphere: "Major Causing"
+  Gesture: "Touch target"
+  Verbal: "“Spirits of Darkness and Suffering answer my call! I summon you here to bring my foes low. Spirit feel now the anguish as they life suffers mortal….. Harm!”"
+description: |-
+  Must be able to cast Touch of Death, and be on table 10. This miracle hangs for 30 seconds as with most causing miracles. When touched it causes the target to suffer causing equal to their starting tblp. SAC applies at 6 points for every point of SAC the target has. Resistances to causing then apply. This miracle costs the caster a level to cast (reductions can be purchased as per level loss from Touch of Death). It does not affect the undead.

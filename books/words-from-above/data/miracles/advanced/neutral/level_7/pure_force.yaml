@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Pure Force"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "Self"
+  Duration: "Instant"
+  Gesture: "None"
+  Verbal: "“My spirits are stronger!”"
+description: |-
+  Negates any one purely spiritual effect (not blow) directed at the caster. Must be called within 2 seconds of the attack. It is possible to use this to cross a ward or protection which would otherwise block the caster’s passage, as long as it is purely spiritual.

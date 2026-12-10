@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Touched by Evil"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "1’"
+  Duration: "15 minutes"
+  Gesture: "Hold both hands above the targets head"
+  Verbal: "\"Walk in the realm of the dead. None shall touch you whilst you bear this spirit!\""
+description: |-
+  For the duration of the miracle, dark evil spirits cloak the target’s spirit. Undead spirits recognise this and cannot, and will not, attack the beneficiary. This effect is broken should the beneficiary attack any Undead, and they may not benefit from it again for 1 year. This thus in effect grants the target Neutrality to all Undead for the duration. While active the target is immune to beneficial goodly miracles as if undead (e.g. healing). This IS NOT a releasable miracle.

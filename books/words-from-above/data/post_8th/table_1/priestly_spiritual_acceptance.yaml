@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Priestly Spiritual Acceptance"
+stats:
+  Available To: "1st-class Spirit Warriors only"
+  Cost: "40pts"
+description: |-
+  This ability causes the Spiritual Warrior to count as a 0 spirits per level priest allowing them to use and benefit normally from Spirits and Extra Levels of Spirits acquired. Becomes fully restricted to sharp weapons as per normal priest.

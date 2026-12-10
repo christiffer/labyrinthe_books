@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Repel Undead"
+stats:
+  Level: "2sp"
+  Alignment: "Good"
+  Sphere: "Minor (Dismissal / Force / Warding)"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Throw arms outwards"
+  Verbal: "“Undead spirits I repel thee!”"
+description: |-
+  As per the Paladinic ability, causing all undead in front of the user to be repelled until a solid wall is met, to a maximum of 21’.

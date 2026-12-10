@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Sight of the Blind"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Duration: "15 minutes"
+  Range: "Touch"
+  Faith: "St Michael"
+  Gesture: "Cover recipient's eyes with hand"
+  Verbal: "\"Saint Michael in your wisdom show this spirit that your sight is true even in darkness.\""
+description: |-
+  Recipient must be a worshipper of St Michael (either a priest or a Lay Believer). For duration of the miracle, the beneficiary may not see colours, read writing, see two-dimensional pictures or similar. However they gain full spirit-sight, which allows them to perceive spirits even when in walls or when normal vision is blocked by other non-spiritual barriers. It does not allow them to gain other information by spirit-sight, such as size or alignment of spirits. It also grants them the ability to see through spiritual darkness. This is a releasable miracle.

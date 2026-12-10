@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Own Priestly Church Member"
+stats:
+  Available To: "ALL"
+  Cost: "10pts"
+description: |-
+  Spiritual informational effect with a 20’ Range, which reveals if the target is a member of the same Church as the user. Useable at will.

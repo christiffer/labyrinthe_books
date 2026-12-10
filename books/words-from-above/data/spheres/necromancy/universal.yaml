@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Necromancy
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Evil", "Animate Zombie"]
+  - ["3sp", "Evil", "Animate Skeleton"]
+  - ["4sp", "Evil", "Create Ghoul"]
+  - ["5sp", "Evil", "Create Mummy"]
+  - ["6sp", "Evil", "Summon Wraith / Wight"]
+  - ["8th (10sp)", "Evil", "Summon Vampire"]

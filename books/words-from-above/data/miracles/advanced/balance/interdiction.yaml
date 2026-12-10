@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Interdiction"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Neutral"
+  Sphere: "Balance"
+  Range: "20’"
+  Duration: "1 hour"
+  Gesture: "Point at target"
+  Verbal: "“You have infracted the balance of good and evil, and as such to restore the balance I place thee under interdiction!”"
+description: |-
+  The caster must have observed the target performing one of the following overtly good or evil acts in order to cast this miracle upon them:
+
+  - Casting a Restore Life miracle or Casting a Touch of Death miracle
+  - Curing a non party member or Stealing another’s property
+  - Slaying an evil party member or Slaying a goodly party member
+  - Use of any Paladinic Spiritual power or Use of any Unholy Champion’s Spiritual power
+
+  This is by no means a complete use of overt acts of good or evil but represents the limits for this miracle. The target of this miracle will no longer benefit from miracles cast upon him, suffers twice normal effect from miracles cast by priests of the opposite alignment and if he dies whilst this miracle is active upon him will gain no benefit from owning a returner or having a dying effect. This miracle may only be used by the Grey Warden in part of his balance keeping operation. i.e. if the party consists of 5 good characters, the Grey Warden and 3 evil characters he will not use it upon the evil characters, only the good ones. If the miracle is being cast upon an NPC or monster, then the alignment of the mission with regards to its aims should be determined by the referee in advance; on a 'Goodly' mission the miracle may only be cast on Goodly NPC’s, and the converse for Evil. If the mission is deemed 'Neutral' by the referee then the Grey Warden may use his own judgement as to when the casting of this miracle is appropriate. This miracle affects the undead.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Benediction
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Good", "Cure Insanity"]
+  - ["3sp", "Good", "Warming Touch"]
+  - ["4sp", "Good", "Blessing of Life"]
+  - ["5sp", "Good", "Calming Trance"]
+  - ["5sp", "Good", "Shield against the Dark"]
+  - ["6sp", "Neutral", "Greater Spirit Shield"]

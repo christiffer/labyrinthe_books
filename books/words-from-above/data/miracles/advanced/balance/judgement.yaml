@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Judgement"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Balance"
+  Range: "20' radius"
+  Duration: "15 minutes"
+  Gesture: "Arms upraised"
+  Verbal: "\"Powers of balance weigh all upon the scales of justice, and let those found wanting suffer the due penalty!\""
+description: |-
+  All within the radius are weighed up by the spirits of balance. Whichever alignment of Good and Evil is found to be predominant (i.e. whichever there is more of) among the spirits of the creatures in the area (not associated spirits, items, etc), all those of that alignment suffer a neutrally aligned Diminish Spirit and Curse. Immunity to either grants immunity to that effect. This miracle and its results affect the undead.

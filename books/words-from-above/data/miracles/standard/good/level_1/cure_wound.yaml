@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cure Wound
+stats:
+  Level: "1sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch injured part with open palm"
+  Verbal: "“Spirits aid me, I abjure thee to staunch this wound.”"
+description: |-
+  This miracle enables a priest to cure 6 life points to the total body and touched location of one wounded character or 2 hits to one monster. It does not affect the undead.

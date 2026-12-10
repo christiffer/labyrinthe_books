@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Repel Good Spirits"
+stats:
+  Level: "2sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Throw arms outward"
+  Verbal: "“Spirits of good I repel thee!”"
+description: |-
+  As per the Unholy Champion ability, repelling the targets in the front arc of the caster 20’. This miracle is cheaper than the converse Goodly miracle as Evil spirits lend themselves more readily to such tasks.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spirit Sundering"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Point at Spirit"
+  Verbal: "“By all the powers of the spirits let thy spirit be smitten and struck…”"
+description: |-
+  This miracle affects the target as a double-effect Spirit Bolt, doing 36 tblp of neutral spirit damage to the target, with SAC and resistances to Spirit Bolt applying appropriately. [Note that Dark Sundering is an identical evil version of this miracle, and also available as Major Force Sphere – Evil priests may therefore buy either if desired.]

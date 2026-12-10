@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Identify Spirit"
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Major Communication"
+  Range: "1’"
+  Duration: "Instant"
+  Gesture: "Point at Spirit"
+  Verbal: "“Spirit, what is thy nature?”"
+description: |-
+  Only usable on inanimate spirits such as artefacts or wards – not on any sort of creature, even undead. The caster is made aware immediately of all (spiritual) properties of the spirit. In the case of an item of power, this would mean exactly what powers it had and how it was activated. In the case of a ward, this would mean exactly what effects the ward had and how it was triggered and deactivated. An object which also has magical or other non-spiritual properties will reveal only the spiritual ones, revealing nothing about other aspects of its power.

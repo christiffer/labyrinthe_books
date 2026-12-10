@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Freezing Touch"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch Target"
+  Verbal: "“Let the chill of the night freeze thy spirit...Freeze!”"
+description: |-
+  This miracle grants the priest the ability to freeze a single target as though the target was touched by a Wight. The miracle once incanted stays on the caster’s weapon hand for 30 seconds or until discharged. This is not considered an undead touch effect.
+
+  In order to have this miracle on his miracle list the priest must also have the Summon Wraith / Wight miracle.

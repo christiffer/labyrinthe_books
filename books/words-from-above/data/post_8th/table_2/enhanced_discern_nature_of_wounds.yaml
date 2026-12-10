@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Discern Nature of Wounds"
+stats:
+  Available To: "ALL"
+  Cost: "+20pts"
+description: |-
+  From Ranged Discern Nature of Wounds: Discern Nature of Wounds is now Line of Sight

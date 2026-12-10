@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cause Critical Wounds"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "Touch"
+  Duration: "As Cause Grievous"
+  Gesture: "Both hands touch target"
+  Verbal: "“Spirits of evil I call upon thee to inflict these critical wounds, such that this spirit may suffer great torment and depart its mortal form...!”"
+description: |-
+  As per the standard miracle Cause Grievous but inflicts 60 tblp and 10 to each location (20 Hits to monsters).

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Rite of the Bane God"
+stats:
+  Level: "8th (14sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "1 mile"
+  Duration: "24 hours"
+  Gesture: "See below"
+  Verbal: "[At start] \"Dark powers witness now as I focus thy strength.\" [At completion of rite] \"By these acts so do I seal our pact - let harm come to all!\""
+description: |-
+  To cast this miracle the priest needs a 'focus' of his faith, of significant size; this may be an altar, or a banner with his religious symbol, or similar. This must be Cursed before the rite begins. During the casting he must spend 15 minutes performing appropriate ritual acts to please his deity, with only the start and final incantations fixed. It is permissible during this period to cast appropriate Evil miracles - their cost is taken from the total cost of the rite. These miracles must be targeted on/centred on the focus - not a Beguile on another party-member, for example. At the end of the rite, a pall falls across every spirit within the radius, as dark powers watch. This feeling of foreboding is strong enough that any Priest within the radius is aware that there is an evil presence here. All Causing miracles cast within the area inflict 1pt of permanent damage to tblp and loc for each 6 pts they normally inflict - so that a Cause Wound inflicts 6 tblp and loc, of which 1pt is permanent and cannot be cured. Resistance to Cause miracles halves the amount of permanent damage (round up). Resisted TODs and Suspend Lifes inflict permanent harm in the same way, and unresisted their effects cannot be removed for the duration - so that a Suspend Life'd target is not brought round by a Heal miracle. The effects of Cause Disease are not restored when the miracle is removed - so that if a sufferer of a disease has reached the stage where they are no longer conscious, curing the disease only prevents further progression - the victim remains unconscious.
+
+  This damage (or other effect) fades only after a full day's rest, or may be healed if the focus of the rite is desecrated. To disrupt the rite, its focus must first be freed from the Curse, either with a Bless or by slaying the caster, and then the focus either destroyed physically or moved outside the radius of the rite. This is not a releasable miracle, and does affect the undead.

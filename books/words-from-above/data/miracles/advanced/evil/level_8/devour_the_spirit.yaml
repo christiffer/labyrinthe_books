@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Devour the Spirit"
+stats:
+  Level: "8th (14sp)"
+  Alignment: "Evil"
+  Duration: "Instant"
+  Range: "Touch"
+  Sphere: "Major Necromancy"
+  Gesture: "Hands open palms up."
+  Verbal: "“Shiver as I feed on thy life essence and devour thy mortal spirit. Feel the anguish and suffering as your life is devoured and your soul consumed!”"
+description: |-
+  Must be able to cast Wraith’s Touch. Causes the touched target to lose 8 levels, as per the wraith’s touch miracle. Immunity to level drain applies. This does effect the undead. This miracle costs a level to cast, and reductions in level loss may be purchased as per reductions in level loss to Touch of Death. Those that have multi-raced Vampire or Wraith may learn this as a minor necromancy miracle.
+
+  A priest must be table 8 to cast this miracle.

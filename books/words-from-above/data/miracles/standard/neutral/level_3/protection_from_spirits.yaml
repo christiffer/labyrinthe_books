@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Protection from Spirits
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "6’ radius circle or 15’ length line"
+  Duration: "15 minutes"
+  Gesture: "Draw line on ground – see below"
+  Verbal: "\"Let my spirits defend me from the spirits of good/evil!\""
+description: |-
+  This miracle can be used as protection against either good or evil spirits. The priest must specify whether he wants good or evil spirits to be affected, it should be noted that a priest of any alignment may cast either version of this miracle. This miracle prevents creatures of the specified alignment from passing over the line or attacking through it. This includes striking melee blows but not thrown weapons or cast spells. However miracles of the alignment it bars will generally be blocked, unless of a higher miracle level than the protection.
+
+  This protection is subject to the following restrictions and qualifications:
+
+  1) Neutrally aligned creatures are not affected by this miracle and thus can walk through it.
+  2) Creatures greater than the caster's level are not affected by this miracle.
+  3) Undead are affected by a Protection from Evil Spirits according to their dismiss level, not their resistance level to spirits.
+
+  The line must be drawn with a piece of chalk or a stick (not a weapon) on the ground, and be unbroken. The drawing of the line is part of the casting of the miracle, so it is not possible to empower an already drawn line, although the incantation may be spoken as the drawing is completed (to prevent long drawn-out syllables as the priest crawls around the floor!). Tiny breaks in the line caused by the irregularity of the floor or similar will not influence this miracle, but breaks large enough to fit a hand through or larger will mean that the miracle fails.

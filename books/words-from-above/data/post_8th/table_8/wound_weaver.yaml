@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wound Weaver"
+stats:
+  Available To: "Major Sphere Causing (May not acquire Channel Spirits of Harm)"
+  Cost: "60 pts"
+description: |-
+  May hold Causing miracles on hands as long as desired, as long as hands are kept open and upwards, and no other Causing miracles are cast. Additionally, Causing miracles no longer discharge on self if the priest touches his own body, unless desired.

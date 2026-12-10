@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Invoke Evil"
+stats:
+  Available To: "1st Class Evil Priest"
+  Cost: "50pts"
+description: |-
+  Invoke Evil when cast inflicts 72/12 from 36/6.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Sunder Spirit"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Two Handed Touch"
+  Verbal: "\"By all my powers, and the powers of these spirits gathered here I strike thee down…Sunder Spirit!\""
+description: |-
+  The effect of this miracle is as per Spirit Bolt but it inflicts 72 tblp [24HTK]. Resistances to Spirit Bolt and SAC apply as normal.

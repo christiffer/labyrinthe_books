@@ -1,0 +1,9 @@
+# Order of the basic classes in the book, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it). Names are file names
+# without the extension.
+- pure_priest
+- armoured_priest
+- warrior_priest
+- battle_priest
+- crusading_priest
+- spiritual_warrior

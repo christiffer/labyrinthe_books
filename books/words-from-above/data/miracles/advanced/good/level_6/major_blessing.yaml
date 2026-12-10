@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Major Blessing"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "Touch"
+  Duration: "1 hour"
+  Gesture: "Touch both temples of target"
+  Verbal: "“Great spirits of light, I call upon thee to bring thy favour to this spirit.”"
+description: |-
+  This miracle functions as Bless in all ways, except that it is much more powerful, granting 6 points of Dexterity AC for the duration. This AC of course does not stack with that from other Blesses, Watchings or similar.
+
+  Witches may learn this as a Minor Benediction miracle.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Insight of the Gods"
+stats:
+  Level: "8th (12sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Communication"
+  Range: "Self"
+  Duration: "24 hours"
+  Gesture: "Touch temples"
+  Verbal: "“Spirits of Knowledge I call to you, Remain with me for a time so I may call upon your aid when it is needed”"
+description: |-
+  Must be able to cast Commune with the Gods. Allows the caster to ask a single question of a communication miracle once per 15 minutes. The spirits for the miracle cannot be regained while it is active.

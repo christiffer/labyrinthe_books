@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bound Force of Power"
+stats:
+  Level: "8th (12sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "Touch / Self"
+  Duration: "5 minutes"
+  Gesture: "Touch weapon"
+  Verbal: "“Spirits of power bide here and let all spirits be smitten by thy strength.”"
+description: |-
+  One normal non-supernatural weapon wielded in two hands by the caster is imbued with spiritual power such that every blow it may now inflict Spirit Bolt rather than any normal damage. It cannot inflict normal damage and Spirit Bolt every blow; one or the other must be called only.

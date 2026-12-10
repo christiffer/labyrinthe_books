@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Voice of Command"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Force"
+  Range: "20’"
+  Duration: "30 seconds"
+  Gesture: "Point at target"
+  Verbal: "“Spirit, by the power of my voice and my spirits, I command thee […]”"
+description: |-
+  This miracle is as Voice of Power except that it affects targets of a level equal to the caster, rather than one below, making it far more versatile. Note however the extremely short duration! This miracle does not affect the undead.

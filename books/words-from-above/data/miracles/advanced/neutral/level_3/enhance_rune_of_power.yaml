@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Enhance Rune Of Power"
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "As per Rune of Power"
+  Gesture: "Touch Rune of Power"
+  Verbal: "“Rune that I have inscribed grow now and become mighty.”"
+description: |-
+  This causes a rune of power inscribed by the Priest to affect up to 11 levels of spiritual resistance. This must be cast on the rune within 30 seconds of placing the rune. A 2sp version of this miracle is available in the Minor Warding Sphere.

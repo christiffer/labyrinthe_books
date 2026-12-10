@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Protection from All Spirits"
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Major Warding"
+  Range: "As Protection"
+  Duration: "15 minutes"
+  Gesture: "As Protection from Spirits"
+  Verbal: "\"Let my spirits defend me from the spirits of all. Let none cross the barriers I erect!\""
+description: |-
+  As Protection from Spirits, except that it will keep out spirits of any alignment, level-based as normal.

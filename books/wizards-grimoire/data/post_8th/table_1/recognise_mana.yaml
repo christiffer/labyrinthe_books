@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Recognise Mana"
+stats:
+  Available To: "Power Master"
+  Cost: "30pts"
+description: |-
+  As per the standard Wizard ability.

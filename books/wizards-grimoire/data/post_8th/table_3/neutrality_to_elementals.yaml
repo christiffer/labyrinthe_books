@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neutrality to Elementals"
+stats:
+  Available To: "Any with a Colour"
+  Cost: "100pts"
+description: |-
+  This ability grants the mana user neutrality to all Elementals of his own colour or colours. The spell user must possess the colour in full, as such does not apply to ability like Chromatic Wizard, or to Sorcerers unless they acquire a specific colour. The state of neutrality means that neither the spell user nor the Elemental may willingly initiate any harm or deliberately cause any detrimental effect to the other. If broken by the spell caster the ability is lost and may not be bought again.

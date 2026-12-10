@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Good Memory for Languages"
+stats:
+  Available To: "Silver Wizard"
+  Cost: "25pts"
+description: |-
+  This allows the Wizard to retain enough language knowledge from a casting of Silver Tongue of Daysaris to remember how to speak and understand a slow broken form of that language for the rest of the adventure. Immunity to Informational Spells on the part of the foreign-language speaker prevents the spell from functioning.

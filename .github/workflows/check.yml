@@ -41,7 +41,7 @@ jobs:
           } >>"$GITHUB_ENV"
 
       - name: Lint and build all books and the web site
-        run: PDF_DIR="$PWD/build" devbox run check
+        run: devbox run check
 
       - name: Compare PDFs with the base branch
         if: github.event_name == 'pull_request'

@@ -1,0 +1,3 @@
+The Circle trains Vochstelen to seek out those with power who, if native to the Southern Baronies, should be brought into the Circle. It is also the duty of the Vochstelen to hunt down those who refuse to accept the authority of the Circle: Hedge Wizards. Remember, only those who are Barony Humans can count as Hedge. Finally, Vochstelen are also responsible for locating outposts of the Fey, who drift into the Southern baronies on a regular basis, perhaps from the Mittlenacht and perhaps from somewhere else.
+
+In Labyrinthia, a similar role is sometimes performed by the Spiritual Warriors of some of the more militant faiths.

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Circle Membership
+background: |-
+  Because of their history the use of power in the southern Baronies is carefully monitored and controlled by a group called [The Circle](#dominion-of-the-circle:the-circle-history). Fearful of the bad old days when power used frivolously or maliciously smashed its way around the Baronies, the Circle recognises that such regulating of use is very important.
+
+  ***Inquisidore.***\
+  A Circle member should attempt to capture any Baronies Human who is a Hedge Wizard as detailed below. Only Barony Humans can qualify as this as Labyrinthian Humans, even those who are travelling through the Southern Baronies, are normally granted honorary Circle membership by default. Once captured they should be taken to a Commissionaire of the Circle, one of these centres of the Circle exists in Takalia.
+
+  Circle members are expected to give absolute loyalty to the Circle - they are not permitted to be members of any other professional organisation, be it a guild, church or similar. Members of the Circle vary dramatically in moral and political outlook but all, when it comes down to it, support the basic political principles of the Southern Baronies. Circle members often find it simple to gain appointments as advisors to lords of manors both north in the Empire or south in the Baronies, but sometimes feel the need not to identify their nature to a Labyrinthian lord, too many years of bad feelings have left them concerned over what kinds of treatment they may receive, what bias or bigotry might be unleashed upon them.\
+  Members of the Circle in full regalia, when displaying their post in the order of things publicly, often wear the symbol of the Circle (rather unsurprisingly a Circle) upon their garb. Often the colouration, size and pattern of the circle says a lot about the wearer a loud and boisterous magician might wear a gold scaled circle proudly upon his tabard, whilst a quieter Mystic might have a simple ivory badge an inch across over his breast.
+description: |-
+  In addition the Circle offers an excellent range of tuition and political support within the Baronies, and as such the following modifiers are accrued by a character who is a Circle Wizard or a Circle Hermit Priest or similar. Circle Unholy Champions are not outlawed as they normally would be.
+
+  If a Circle member casts a magical spell, the casting damage for that spell is reduced by 1pt if the spell consumes at least one power point and is normally one point of TBLP damage. This does not help in the casting of cantrips or innate spells which cause casting damage as no power points are consumed.
+
+  If a Circle member uses a Neuronic power, they are assumed to have two more [Neural Foci](#oraculum-insight:neural-foci) (as per Oraculum Insight) than normal, and take no life points at all when casting neuronics that would otherwise cost only 1 life point.
+
+  If a Circle member casts a miracle which is level based, then by doubling the casting damage taken in its casting, the miracle affects targets of 1 level higher than normal. If no damage is normally taken then normal casting damage is taken (if No Damage Casting is owned twice, this could be reduced to 0).
+
+  ***Censure.***\
+  Should a member of the Circle perform a mystic event which is in breach of the ethos of the Circle, then the above benefits are reversed until the end of the adventure. For example level based miracles have one less level of effect unless double casting damage is taken. Such acts would include acting against the Circle, drawing power from a God.

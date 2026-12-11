@@ -44,6 +44,8 @@
 
 == Vochstelen
 
+// Dominion of the Circle also prints the background (#161, #201).
+#part("_vochstelen_background")
 #part("_vochstelen")
 #class-table("vochstelen")
 #part("_vochstelen_2")

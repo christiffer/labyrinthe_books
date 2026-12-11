@@ -21,6 +21,9 @@ sections:
         - [5th, VoP (N) Spirit Invis (N) Dismiss Wraith (G)]
         - [6th, Total Heal (G) Dismiss Vampire (G)]
         - [7th, Pure Force (N)]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/empress_goddess/the_empress_sacrifice.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

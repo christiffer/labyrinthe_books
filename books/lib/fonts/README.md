@@ -1,7 +1,8 @@
 # Fonts the books ship
 
 `scripts/build.sh` adds this folder to Typst's font path, and the web site
-serves the theme's fonts from it (`web-fonts` in `../theme.typ`).
+serves the theme's fonts from it (`web-fonts` in `../theme.typ`), as WOFF2
+copies `scripts/site.sh` makes.
 
 The theme's fonts (#93), both under the SIL Open Font License 1.1 (the
 licence texts are beside them):

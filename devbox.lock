@@ -103,6 +103,54 @@
         }
       }
     },
+    "libwebp@latest": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#libwebp",
+      "source": "devbox-search",
+      "version": "1.6.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/lkia9lv9v5xpswyzpbalzwhg2w7s6rz7-libwebp-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/lkia9lv9v5xpswyzpbalzwhg2w7s6rz7-libwebp-1.6.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/sib4m3k7s7ys7prckxw9l4q65qazncds-libwebp-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/sib4m3k7s7ys7prckxw9l4q65qazncds-libwebp-1.6.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/fc9p9gichj64pw1k31drlyrlfbivcmrx-libwebp-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/fc9p9gichj64pw1k31drlyrlfbivcmrx-libwebp-1.6.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/5kj6g7ww8aarq3hw3k14g2vx2gfnw3cc-libwebp-1.6.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/5kj6g7ww8aarq3hw3k14g2vx2gfnw3cc-libwebp-1.6.0"
+        }
+      }
+    },
     "pagefind@1.6.0": {
       "last_modified": "2026-12-03T14:10:04Z",
       "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#pagefind",
@@ -361,6 +409,86 @@
             }
           ],
           "store_path": "/nix/store/pb7iil9987mwjxdrf3hms6yqkxzdaxpc-typstyle-0.15.3"
+        }
+      }
+    },
+    "woff2@latest": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#woff2",
+      "source": "devbox-search",
+      "version": "1.0.2",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ig9lr7pliy91cf89ynlb3lqp23gw84pz-woff2-1.0.2",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/pvby6fyj3w2cyi4jrazpsnjv4v32z00s-woff2-1.0.2-dev"
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/kxvg949va4vsxmg4c2g3hmpxknw1bxv1-woff2-1.0.2-lib"
+            }
+          ],
+          "store_path": "/nix/store/ig9lr7pliy91cf89ynlb3lqp23gw84pz-woff2-1.0.2"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/2iz21ldd07mx9y6d9sxpfbyvd36qbhz4-woff2-1.0.2",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/mn5y3q3xg7f3whrhrd53qvci0qya51qa-woff2-1.0.2-dev"
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/alpfn8zcnw1r90v6gxqnch3d2hf9ip78-woff2-1.0.2-lib"
+            }
+          ],
+          "store_path": "/nix/store/2iz21ldd07mx9y6d9sxpfbyvd36qbhz4-woff2-1.0.2"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xm3yrbnyjx272g80qj5xa84hbc47hvvh-woff2-1.0.2",
+              "default": true
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/j5mar5z39kpcy2n71182xg1km9xffifk-woff2-1.0.2-lib"
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/lknyqizv6zgchgkpqcf3zyyw0kz8gpxy-woff2-1.0.2-dev"
+            }
+          ],
+          "store_path": "/nix/store/xm3yrbnyjx272g80qj5xa84hbc47hvvh-woff2-1.0.2"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9l839cbbc5fqyk2ap8gqcghmga7fgq6d-woff2-1.0.2",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/ypgp4m5pi2dps01gc3s0r5nf0y8j3ppg-woff2-1.0.2-dev"
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/43yn4p3y70pcmpi7b832m0v3c7v55p59-woff2-1.0.2-lib"
+            }
+          ],
+          "store_path": "/nix/store/9l839cbbc5fqyk2ap8gqcghmga7fgq6d-woff2-1.0.2"
         }
       }
     },

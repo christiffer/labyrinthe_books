@@ -3,7 +3,7 @@
 The build and maintenance scripts. Run them through Devbox (`devbox run <command>`, see `devbox.json`), which provides the pinned tools and fonts. Each script's header explains its options.
 
 - `build.sh`: builds the books into `build/<book>.pdf` (`devbox run build`, `watch`).
-- `site.sh`: builds the web site into `build/site/` (`devbox run site`).
+- `site.sh`: builds the web site into `build/site/` (`devbox run site`), with WebP copies of the covers and WOFF2 fonts in place of the originals (#172).
 - `env.sh`: settings and helpers `build.sh`, `site.sh` and `changes.sh` share (edition, date, font path, the book list in the order of `books/_order.yaml`, checked to name every book, and compiling several books at once).
 - `generate.sh`: writes each book's `data/_files.yaml` (`devbox run generate`).
 - `check-schemas.sh`: validates data files against their schemas (pre-commit and CI).

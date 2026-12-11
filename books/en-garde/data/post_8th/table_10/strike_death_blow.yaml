@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
-title: "Strike Death Blow"
+title: Strike Death Blow
 stats:
-  Cost: "225pts"
-  Available To: "Warrior, Unholy Champion"
+  Cost: [175pts, 225pts]
+  Available To: ["Monk, Budoka", "Warrior, Unholy Champion"]
 description: |-
   If the target of the blow is unconscious or unable to act even if hit, is of flesh and blood nature and is susceptible to the type of damage inflicted by the character using this ability then the target may be slain in a single blow, with a 10 second concentration period preceding the blow.

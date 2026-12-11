@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Parry More"
+stats:
+  Cost: "40* (Max 3)"
+  Available To: "Battlemaster"
+description: '1/day Instead of its normal benefits can use a Blade Fury to turn any and all counter/contra masteries owned into numerical damage reductions such that [Unique Fighting style](#unique-fighting-style)/similar do not negate them.'

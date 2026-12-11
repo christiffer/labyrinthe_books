@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Targeted for Destruction"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "50pts*"
+description: |-
+  1/day for 5 minutes vs a single target gains 1 mana off all offensive spells cast vs them, per offensive spell cast vs them while the innate is running. This only stacks with itself and expertise, and the reduction cannot reduce a spell below ½ of its original cost.
+
+  EG The first casting of a lightning bolt is at normal cost, the second has 1 mana off, the third 2 mana off and so on.
+
+  The innate ends if the Wizards casts spells at another target, or any non-offensive spells.
+
+  (High Wizards can purchase a second innate on Table 11)

@@ -40,6 +40,12 @@
 
 #each-file(files, "grimoire/general", power-entry.with(heading-level: 3))
 
+=== Any Published Colour
+
+#prose(read("../../text/advanced_grimoire_1_any_colour.md"))
+
+#each-file(files, "grimoire/any_colour", power-entry.with(heading-level: 4))
+
 == Black Magic
 
 #each-file(files, "grimoire/black", power-entry.with(heading-level: 3))

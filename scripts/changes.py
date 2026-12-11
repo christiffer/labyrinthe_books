@@ -8,7 +8,10 @@ file that differs from OLD_BOOKS with its changes marked word by word:
 
   data/**/*.yaml   every string and number in the data (written back as JSON,
                    which Typst's yaml() reads); removed entries, rows and files
-                   are kept, marked as deleted
+                   are kept, marked as deleted. A root-relative path
+                   ("/books/...", shared content or an image) is never
+                   marked; one added or removed in a list is replaced by its
+                   file's data, marked
   text/*.md        Markdown prose
   chapters/*.typ   the prose lines of chapters (code lines are left alone)
 
@@ -257,14 +260,35 @@ def typst_code_lines(src):
 # Layout settings, not rules text: never marked (a marked number is a string).
 LAYOUT_KEYS = {"widths"}
 
+# The old and new books/ folders, set by main(): a root-relative path in the
+# data ("/books/<book>/...") names a file in one of them.
+ROOTS = {}
+
+
+def is_path(value):
+    """A root-relative file path (shared content, an image): never marked,
+    since a marked path no longer names its file."""
+    return isinstance(value, str) and value.startswith("/books/")
+
+
+def inline_path(value, op):
+    """A list item that is the path of a data file (a post-8th row, a guild's
+    power) marked as inserted or deleted: the file's data, marked, which the
+    components take in place of the path. Any other path stays as it is."""
+    if value.endswith(".yaml") and op in ROOTS:
+        src = ROOTS[op] / Path(value).relative_to("/books")
+        if src.is_file():
+            return mark_all(load_yaml(src), op)
+    return value
+
 
 def mark_all(value, op):
     """Mark every string and number in a value as inserted or deleted."""
     if isinstance(value, dict):
         return {k: v if k in LAYOUT_KEYS else mark_all(v, op) for k, v in value.items() if not (op == "-" and k in LAYOUT_KEYS)}
     if isinstance(value, list):
-        return [mark_all(v, op) for v in value]
-    if isinstance(value, bool) or value is None:
+        return [inline_path(v, op) if is_path(v) else mark_all(v, op) for v in value]
+    if isinstance(value, bool) or value is None or is_path(value):
         return value
     if isinstance(value, (int, float, str)):
         return wrap(str(value), op, "md", True)
@@ -282,10 +306,13 @@ def diff_list(old, new):
         if tag == "equal":
             out.extend(new[j1:j2])
             continue
+        # A path paired with something else is a removed item and an added one.
         pairs = min(i2 - i1, j2 - j1)
-        out.extend(diff_value(old[i1 + k], new[j1 + k]) for k in range(pairs))
-        out.extend(mark_all(v, "-") for v in old[i1 + pairs : i2])
-        out.extend(mark_all(v, "+") for v in new[j1 + pairs : j2])
+        for k in range(pairs):
+            a, b = old[i1 + k], new[j1 + k]
+            out.extend(mark_all([a], "-") + mark_all([b], "+") if is_path(a) or is_path(b) else [diff_value(a, b)])
+        out.extend(mark_all(old[i1 + pairs : i2], "-"))
+        out.extend(mark_all(new[j1 + pairs : j2], "+"))
     return out
 
 
@@ -301,6 +328,8 @@ def diff_value(old, new):
         return out
     if isinstance(old, list) and isinstance(new, list):
         return diff_list(old, new)
+    if is_path(old) or is_path(new):
+        return new
     scalar = (int, float, str)
     if isinstance(old, scalar) and isinstance(new, scalar) and not isinstance(old, bool):
         return diff_text(str(old), str(new))
@@ -323,6 +352,7 @@ def is_data(rel):
 
 def main(old_root, new_root, out_root):
     old_root, new_root, out_root = Path(old_root), Path(new_root), Path(out_root)
+    ROOTS.update({"-": old_root, "+": new_root})
     if out_root.exists():
         shutil.rmtree(out_root)
     shutil.copytree(new_root, out_root)

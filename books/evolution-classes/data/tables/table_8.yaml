@@ -107,15 +107,3 @@
     Available To: Devout Believer
     Cost: 80
   description: May now read spiritual scrolls of own alignment (Good/Evil/Neutral) of up to 4th level.
-- title: Inner Magic
-  index: Inner Magic
-  stats:
-    Available To: Elves/Draves/Fairies/Similar
-    Cost: 50
-  description: From ½ effect own racial colour of magic. Now gains full effect own colour of magic. This ability can only be purchased once as an elf.
-- title: Magical Sustenance
-  index: Magical Sustenance
-  stats:
-    Available To: Elves/Draves/Fairies/Similar
-    Cost: 25* (max 3)
-  description: 1/day with 30 seconds preparation may, at the point of casting, absorb the power of an Affirm to instead heal the character. Rather than the normal benefit the affirm provides 6/6 magical curing. If the character has the ability to stack affirms then they can use additional affirms to increase the healing gained (EG 3 affirms = 18/18 healing). This healing cannot heal damage from dispels.

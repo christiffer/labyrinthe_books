@@ -92,7 +92,7 @@
   stats:
     Available To: All
     Cost: 120
-  description: Complete immunity to Halt, from 3 resistances to Halt
+  description: Complete immunity to [Halt](#words-from-above:halt), from 3 resistances to Halt
 - title: Tempo of Power
   index: Tempo of Power
   stats:

@@ -50,4 +50,4 @@
   stats:
     Available To: All
     Cost: 200
-  description: Must have the Fully Active (including 10 pens) and Fully Passive trees. Now gains Mind block (as monk skill), however can never use Neural Foci, nor purchase the ability to utilise Neuronic items.
+  description: Must have the Fully Active (including 10 Neuronic Penetrations) and Fully Passive trees (see [*Active and Passive Neuronic Trees*](#oraculum-insight:active-passive-neuronic-trees)). Now gains [Mind block](#en-garde:mind-block) (as monk skill), however can never use [Neural Foci](#oraculum-insight:neural-foci), nor purchase the ability to utilise Neuronic items.

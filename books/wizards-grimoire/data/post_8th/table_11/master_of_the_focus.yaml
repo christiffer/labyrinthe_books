@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Master of the Focus"
 stats:
   Available To: "1st Class Warlock, 1st Class Wizard or High Wizard"

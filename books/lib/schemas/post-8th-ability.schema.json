@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Post-8th ability",
+  "description": "An ability bought after 8th level, in any book: a row of ability-table() in books/lib/components.typ. Its title is the name written on the character card, printed in bold above its description, indexed and a reference target. A file of its own (data/post_8th/table_<n>/), or an item of an ability table or a race table.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "stats",
+    "description"
+  ],
+  "properties": {
+    "title": {
+      "description": "Plain text: the ability's name.",
+      "type": "string"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "index": {
+      "description": "The index term, for an ability indexed under other words than its title, e.g. \"Immunity!Wither\" (\"!\" separates levels). It is then the ability's reference target instead of the title.",
+      "type": "string"
+    },
+    "stats": {
+      "$ref": "power.schema.json#/$defs/stats",
+      "required": [
+        "Available To",
+        "Cost"
+      ],
+      "properties": {
+        "Available To": {
+          "description": "Who can buy it, e.g. \"ALL\" or \"ALL bar Wizard\". A list for one row per class, beside a list of costs."
+        },
+        "Cost": {
+          "description": "Points as printed, e.g. 50, \"+50\", \"40*\" or \"70pts\". A list for one row per class."
+        },
+        "T": {
+          "description": "The table number, where the source prints it with each ability. Not printed: the table's heading gives it."
+        }
+      }
+    },
+    "description": {
+      "description": "Markdown.",
+      "type": "string"
+    }
+  }
+}

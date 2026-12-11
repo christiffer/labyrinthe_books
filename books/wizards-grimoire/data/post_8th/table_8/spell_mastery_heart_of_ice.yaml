@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Spell Mastery Heart of Ice"
 stats:
   Available To: "1st Class White Wizard or 1st Class White Warlock"

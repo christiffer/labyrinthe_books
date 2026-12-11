@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Discern Magical Illusion"
 stats:
   Available To: "1st Class 1st Colour Green Wizard, 1st Class 1st Colour Green Warlock"

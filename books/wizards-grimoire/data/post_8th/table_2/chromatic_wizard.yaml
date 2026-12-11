@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Chromatic Wizard"
 stats:
   Available To: "1st Class 1st Colour Grey Wizard"

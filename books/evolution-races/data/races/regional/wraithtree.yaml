@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Wraithtree
+description: |-
+  **Wraithkin Peons:** These peons are not without oddness, as is the nature of things they are touched by the undead, perhaps from blood heritage or simply just as a result of living where they are but they have some unusual racial abilities.
+
+  **Race:** As per Human or [Peon](#peon) in all respects except as below:
+
+  **Alignment:** May only be Evil
+
+  **Life Scale:** As per Human but at all times is calculated as one level lower due to their sickly life and unwholesome dwelling place.
+
+  **Class:** They can be any class available to a human except if a Spirit User may only belong to the Church of Iron and Empire and thus may not be any of the [Hermit Priest](#words-from-above:hermit-priests) Classes (e.g. Witch) unless they are aligned to the Church of Iron and Empire, which they may freely do.
+
+  **Special:**\
+  1st Level: [Immunity to Level Drain](#immunity-to-level-drain)\
+  6th Level: Wraithshield, 1/Day may, in a warcry style, shrug off a single weapon blow or a single effect that a Wraith would be immune to. On use they shimmer ever slow slightly becoming etheric for but an instant and the entirety of their eyes turning black.
+
+  **NOTE:** Hermit Subclasses may elect to be played as full members of the Church of Iron and Empire and must use their miracle list.

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Heightened Meditation
+stats:
+  Level: 4
+  Range: Self
+  Duration: One period of meditation
+  Pre Requisites: Meerkat Talisman
+  Fields: Desert
+  Verbal: “As I sit ready to be one with nature I call to the Meerkat to awaken me.”
+description: |-
+  **Notes:** The caster must have [Meerkat talisman](#meerkat-talisman). Enhances the aware meditation gained from the Meerkat talisman to be Greater Aware meditation. The caster must enter meditation as soon as this evocation is cast and it lasts until the meditation is broken.

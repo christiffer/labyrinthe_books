@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Hell Company
+officers:
+  - Guild Sire Thor
+sections:
+  - label: PREREQUISITES
+    description: All members of Hell Company must be goodly aligned.
+  - label: ETHOS
+    description: |-
+      Hell Company was formed to combat the minions of the Lords of Hell. Whenever Demonkind are summoned or sent into the exostance they are to be driven back to the hells. This is not to say that if a Demon is seeking redemption that they should not be helped but... they rarely are...
+  - label: RESTRICTIONS
+    description: |-
+      Members of Hell Company must be willing to fight the denizens of the hells wherever they raise their heads. If a member leaves an adventure where any evil Demonkind that they are aware of and were able to affect remain alive, and not on their own plane, then the member gains no points or levels for the adventure. This does not apply if the Demon has fled beyond reach.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Demon shield: This grants +1 MAC and +1 SAC only versus attacks from Demonkind.
+          - Demon bane: 1/day may call forth ‘holy fire’ to cover any one normal weapon, whatever it may be. Whilst wielded by a goodly target it inflicts +0 light-based white mana damage for the next 5 minutes versus Demonkind only with the verbal “Powers of light imbue this weapon of vengeance with thy strength, to spell the downfall of Demonkind”.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Sight Through Shadow: 1/Day user is to see through magical and spiritual darkness for 5 minutes, with the verbal “I call upon the powers of light and truth, let me walk unhindered through midnight’s shadow”.
+          - Empowered defence: Any member may apply their guild MAC and SAC versus red or black mana, and against evil spirits, regardless of the source, as well as against attacks from Demonkind.
+          - Discern Demonkind: 20’ Y/N mantic info effect.
+          - Enhanced Discern Demonkind: 1/day 20’ Y/N mantic info effect that reveals the demonic racial name [or approximately if a unique creature] and up to 3 useful words describing the creatures powers of an identified Demonkind. E.g. Shadow Demon – assassin fears light.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Heavens Shield: 1/day acts as a 36 point mantic Shield against the Dark vs attacks from Demonkind.
+          - Gains a Second Enhanced Discern Demon kind.
+          - Hand of Truth: 1/day Acts as a Hand of purity, only vs Demonkind. Death from casting is not permanent.
+  - label: Guild Statuses
+  - label: DEFENDER OF HEAVEN - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "75\\\nTable 5"
+          - "**Enemy of the Hells**\\\nStage One"
+          - |-
+            - Demon shield – The guild ability now grants an additional +1 MAC and SAC versus demons only (not red / black etc).
+            - Enhanced Discern Demon Kind – Gains a further Innate as per the base abilities.
+        - - "+125\\\nTable 8"
+          - "**Demonbane**\\\nStage Two"
+          - |-
+            - Hand of Truth – A second innate from the base abilities.
+            - Sight through Shadow – This innate now additionally grants wanderers hunch versus Demonkind for 5 minutes.
+        - - "+75\\\nTable 9"
+          - "**Champion of Heaven**\\\nStage Three"
+          - |-
+            - Demon Slayer; Demonbane from base tier acts as per a “Summon Weapon of Retribution” from level 6 Demonslayer.
+            - Heavens Shield now acts as a last line of defence vs attacks from Demonkind (i.e. applies after A/C and all reductions).

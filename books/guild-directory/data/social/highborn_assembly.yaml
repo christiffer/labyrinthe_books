@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Highborn Assembly
+officers:
+  - Guild Head Vacant
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a non-outlawed character prepared to work towards the greater good of all planes of existence and those in need. The greater good relates to the continuance of our existence, accepting that Primus does not exist in isolation, and that the bearing of other worlds impacts our own for good or ill, and often requires our intervention. A member of the Highborn Assembly should be prepared to lay down their lives in order to achieve the safety of all. No evil characters, Undead or demons - Whilst this guild does not specifically discriminate against such individuals, so long as they continue to act in ways such that they defend Primus, its people and beyond, it is less likely that such individuals are able to adhere to the self-sacrificing and heroic nature of this organisation. Exceptions surely exist, but in the interests of keeping the Highborn Assembly as one that stands apart from others this restriction is now in place.
+  - label: ETHOS
+    description: |-
+      Primus sits at the centre of a tumultuous universe, with the power flowing through the Throne of Glass drawing the attention of multiple planes of existence for good and ill. History has shown many races seeking refuge here, and many other creatures seeking to control or destroy us. For our own part, we have ventured beyond our world to help others or defeat our enemies with strength and purpose for generations. The Highborn Assembly seek to protect those that need it, regardless of place or even plane of origin. We do not exist in isolation; the death of another world impacts upon our own.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Heroic Stand 1/day \~ Grants one member of the guild (does not have to be the person using the benefits) the benefits as per Illusions of Grandeur but it is physical in nature and not an insanity. Lasts 5 minutes as normal.
+          - Strength of Numbers \~ Gain Live to Minus equal to twice the number of the guild members on dungeon, max 12 points.
+          - The Greater Good 1/day \~ Acts as a lucky idea about a “plan” and if it is broadly beneficial or dis beneficial to the greater good.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Lucky idea is now a full major prayer.
+          - Take Killing blow/effect for a peasant/innocent type at own resistances 1/day
+          - Discipline 1/day
+          - Live to minus from the guild now applies to critical locations.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Ref can now trigger the lucky idea.
+          - Take killing blow from lvl 2 can be used for guild members now.
+          - Can use lvl 2 discipline on someone else.

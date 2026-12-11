@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Forge
+officers:
+  - "Guild Sire (High Forger): None at this time"
+sections:
+  - label: PRE-REQUISITE
+    description: |-
+      Anyone eligible for membership of a Church may join regardless of their alignment.
+
+      This guild was created by Jander Sunstar (The Forge), and is supported by his actions
+  - label: ETHOS
+    description: |-
+      “You do fine work? It would be good if you remember that a smith does not turn down work. You seem to be goodly fellow but you do a neutral craft. It is good to have things grounded a little.” - The Spirit of Primus
+  - label: MIRACLE LIST
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Detect Spirit’s Nature, Remove Rune of Power, Spirit of Seeing, Halt, Power Meld"]
+        - [2nd, Spirit of Seeing and Hearing]
+        - [3rd, "Protection From Spirits, Spirit Shield, Talk To Spirits"]
+        - [4th, "Rune of Power, Communication I, Spirit Bolt, Control Ghoul"]
+        - [5th, "Minor Ward of Power, Spiritual Invisibility, Remove Voice of Power, Control Wraith"]
+        - [6th, Bind Weapon Spirit]
+        - [8th, Major Ward of Power]
+  - description: |-
+      Individuals may add extra miracles to their miracle list as normal appropriate to their actual alignment. E.g. NN may only add neutral miracles to the base list; LG, NG, CG & LN may add goodly miracles to the base list and CN, LE, NE & CE may add evil miracles to the base list.

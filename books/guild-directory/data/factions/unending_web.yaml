@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Unending Web
+retained: true
+officers:
+  - "Founding Druid: Shadowmoss Despana"
+description: |-
+  The Leylines that are woven through Primus are often buried deep and form the most intricate and powerful of webs intrinsic to the stability and strength of the world. Through ensuring the depths of Primus remain strong it is believed that the web can be nurtured to anchor and draw back places lost from and forgotten by the world.
+
+  The very nature of webs is they can be spun, woven and even torn down echoing the power of the ritual worlds. As such many of the conclave revere, nurture and wield powers of arachnids and other web spinning creatures seeing them as natural tenders of the Unending Web. However, while a common tradition it is not one held by all its members.
+sections:
+  - label: Evocation List
+    table:
+      columns: [Level, Evocations]
+      rows:
+        - [0, Joining]
+        - [1st, Control Animal]
+        - [2nd, "Slow Poison, Stoneskin Self, Trip"]
+        - [3rd, "Camouflage, Cat’s Grace, Druidic Heal, Invisibility to Animals, Speak with Animals"]
+        - [4th, "Quake, Spider’s Silk"]
+        - [5th, —]
+        - [6th, Neutralise Poison]
+        - [7th, "Meld with Earth, Forest Shift"]
+        - [8th, Walk Through Earth]
+  - label: "Talisman: The Spider's Web"
+    description: |-
+      Gains Familiar (as tables) to Spiders - may still buy a different familiar. Gains the scout skill Climber at 6 levels.
+
+      Cost: 40pts.

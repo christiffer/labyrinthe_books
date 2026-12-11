@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Soothspaaken
+retained: true
+description: |-
+  As the Final Dawn settles, those sensitive to such things feel the slight pull of various threads stretching off into the future . . .
+
+  If you have one of the Soothspaaken from the Tombola you may allocate one to one of your characters. The name of the character and player should be written on the Soothspaaken card. You may only allocate one Soothspaaken to one character and one character may only have one Soothspaaken allocated to it (ie. you may not chop and change).
+
+  The Soothspaaken needs to be signed on to your character card at the desk.
+
+  Depending on which Soothspaaken is chosen, each one grants the following abilities. These abilities may change over time.
+
+  Prophecy Touched characters may choose any one of the Soothspaaken below – they do not need a card and they may change which Soothspaaken they battleboard between adventures. They do not need to get a Soothspaaken signed on their card.
+sections:
+  - label: In summary
+    description: |-
+      - Anyone with a Tombola Soothspaaken may allocate it to a single character.
+      - It is only possible to be under one Soothspaaken at a time.
+      - Those few Prophecy Touched out there may choose one Soothspaaken to be under.
+  - label: Soothspaaken Benefits
+    table:
+      columns: [Soothspaaken, Benefit]
+      rows:
+        - - "**The Cleansing**"
+          - Heralds the coming of the Waste Storm – those with a Soothspaaken may protect one artefact of power from the effects of The Waste Storm should it come.
+        - - "**The Coming of Fortis**"
+          - Those who worship Fortis – must have Lay Believer or relevant apps, may claim a True Believer (up to 6th) innate from Fortis (use the Church of Michael list).
+        - - "**Streets of Reflection**"
+          - 1/day, when in a town or city, or its environs, may walk the streets of reflection. Disappears into an alternate secundal version of the city for up to 30 seconds, reappearing at a space within walking distance. On departure and arrival, a strange rune appears on the floor for a few seconds before fading.
+        - - "**End of Time**"
+          - Gains “sense anomaly”, which works as per lay of the land and understanding the land but for temporal anomalies and influence of the old gods instead of the usual.
+        - - "**Burning of the Tree**"
+          - |-
+            On life, death and rebirth – 1/day may invoke the fires of life, death or rebirth (choose one).
+
+            Choose life, a dead body is restored as per Breath of Life, 5 min ritual needed which must include some burnt offerings.
+
+            Choose death, after 30 seconds making a burnt offering may cast Natural Death.
+
+            Choose rebirth, a 5 minute ritual over a dead body without vitae (which chooses to rebirth) will either give them Rebirth (if they don’t have it), or Enhanced Rebirth (if they don’t have it and have Rebirth), or Survival of a Mercenary (if they don’t have it but have Rebirth and Enhanced Rebirth).

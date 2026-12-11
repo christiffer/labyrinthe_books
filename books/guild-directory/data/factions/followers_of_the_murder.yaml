@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Followers of the Murder
+retained: true
+officers:
+  - "Head: Don Argoth III, aka The Murder"
+  - "Power Base: Criminal, Supernatural"
+  - "The Argoth Principle: Never let little problems become big problems"
+description: |-
+  "Do you know why I stay at the top? Because I never let little problems become big problems." The Murder
+
+  The rise of a lowly Drowe by the name of Argoth through the ranks of Asgui's Sin Lads in the city of Deci is a long one. He is infamous for a great many acts, few of which have ever been conclusively tied to him. Few factions in Deci of Mercenary origin can claim the longevity of action in the modern city greater than that of Argoth III. He is one of Deci's most infamous sons and even amongst the powerful Mercenaries of the Empire his name commands fear and begrudging respect. His rise to power in the city has not been a typical one but it culminated in him becoming the Primal Force of Murder, the dark hand of Primus. It is said that, at the behest of The Lord Inquisitor, it was at his hand that the Primal Spirit of the 2nd Age met its end as required to allow the start of the 3rd Age.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Characters able to join guilds may join this faction with the head’s permission. The head may remove them as members simply by putting up a notice or a public post on the Labyrinthe forum. Whilst a member they may choose to battle-board the following benefits in place of their social guild if desired. Characters may not be a member of more than one such faction. Followers of the Murder gain 2 * Lucky ideas that may only be used to work out the best way to kill something. Any character taking this option is Ostracised as per cutthroat.

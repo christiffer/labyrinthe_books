@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Knights of the Risen Phoenix
+officers:
+  - Guild Sire Bosun Starling
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Membership is open to those who seek to protect the weak and the downtrodden of Primus and any other land. Those who are dark of heart may join with the guild master’s permission, having attended at least one quest with members of the order.
+  - label: ETHOS
+    description: |-
+      The order follows the Mother Phoenix, a kind and nurturing creature who seeks to protect the weak and bring peace to the world. Our order judges people by their actions, not by the colour of their soul. The light-hearted fascist who smites the helpless due to the colour of their soul and the dark-hearted bringer of chaos who revels in destruction are both to be equally thwarted. We seek to protect, through strength of arms, intelligence and guile, those who do not have the ability to protect themselves and to try and bring peace and harmony where we tread.
+  - label: RESTRICTIONS
+    description: |-
+      Members of the Knights of the Risen Phoenix may not attack peons and other weak or defenseless creatures except in defense of self or the party and will actively seek to protect non-aggressive peons/defenseless creatures against the un-warranted aggressive actions of others, including those of the party.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Life of the phoenix – 1/day with 30 seconds meditation triggers benefits as per a regeneration Elixir on self, but is not a flesh and blood effect, rather mantic (Gold/Red/Good spirit).
+          - Fires of the Phoenix – 1/day acts as a mantic (Red/Goodly) fire blade, guild members that are not evil gain utilise good spirit item for this.
+          - Heart of the Fire – 1st time a day needed gains live to minus 6 TBLP that cannot be inflicted by fire and while in this live to minus regens 1/1 to the most injured location per 30 seconds, or until out of the live to.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Life of the Phoenix from basic tier may now be used on other guild members. Alternatively if 2 minutes of calm meditation is used it instead acts as per a power master self-heal, but only curing 36/36.
+          - Fire of the Phoenix may instead be used as one of:
+            - Mantic Summon Salamander Child
+            - Mantic Talk to Salamander
+            - Mantic sword of power (again gaining utilise goodly spirit item as above).
+          - Shield of fire: Gains mantic walk through fire (self) 1/day.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Life of the phoenix may instead be used as a mantic Life Overwhelms (as Jade spell) but is red/gold/good spirit in nature. Verbal: The Phoenix overwhelms!
+          - Fire of the phoenix – If unused then upon death can be triggered acting as a Mantic (flaming) Avenging spirit on the guild members slayer.
+          - Heart of the Fire – When triggered the live to minus is empowered so that for the first minute of it it can only be inflicted by evil spirits, cold, or water based attacks.
+          - Shield of fire: If the user already has table 3 Immunity to Fire then when used it grants either:
+            - Complete immunity to fire for 5 minutes
+            - Resilience (as per Pasha status) equal to the users table vs fire for the 5 minute duration.

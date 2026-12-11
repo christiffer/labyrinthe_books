@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Mortai
+officers:
+  - Immortal High Priest Lithmore
+  - Custodian of the Faith Squire
+  - Guild Symbol White dove motif on black shield background.
+sections:
+  - label: PRE-REQUISITES
+    description: Be a goodly weapons-wielding priest (not pure priest, hospitaller, armoured priest), or a paladin.
+  - label: ETHOS
+    description: |-
+      Mortai is the brother god of Shaehan, and her defender. He strongly believes in the sanctity of life, and is the overseer of Undead across the planes. His role is to ensure that they do not stray outside the restrictions to which they are bound, by invading the dead bodies of mortals or otherwise seeking to take revenge on living spirits. His priests are expected to harm no living thing except where it is essential to defend a life, although those who raise Undead are an exception to this rule and may be acted against as the priest sees fit. Undead must be returned to their own plane, by force if necessary, and trapped mortal bodies freed from their corruption. Antagonistic daemonkind should also be destroyed or banished, as their spirits are also perversions of lost souls and they are drawn to harm the living.
+  - label: MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Dismiss Zombie, Cure Wound"]
+        - [2nd, "Dismiss Skeleton, Halt Undead, Cure Serious Wounds"]
+        - [3rd, "Dismiss Ghoul, Protection from Spirits, Talk to Spirits, Spirit Shield, Cure Disease, Bless"]
+        - [4th, "Spirit Bolt, Heal, Dismiss Mummy"]
+        - [5th, "Spiritual Invisibility, Dismiss Wraith"]
+        - [6th, "Total Heal, Dismiss Vampire"]
+        - [7th, Dismiss Level 7 Undead]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Guild Miracle: Reveal Undead Name added to own miracle list. If desired may instead battle-board this miracle as a 1/day innate.
+          - Sanctified Ground: 1/day may cast a Protection from Spirits [Evil] solely against Undead, in which case it does not require a line/circle to be drawn but is created around the caster in a radius of up to 6’ or in a line up to 15’ across up to 3’ distance from the caster.
+          - The Enemy Predictable: Gains Combat Wary against Undead. The skill level is equal to the highest dismiss miracle known. [Max 10pts].
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Guild Miracle: Righteous Aura 8th level [10spirits]
+            - The priest's spirit is concentrated more fully in opposition of Undead spirits. For the duration, the priest may not cast any miracle unless directly against Undead. However, any Undead creature of level 5 or below which touches or is touched by the priest is destroyed instantly, costing the priest 3 TBLP per level of the Undead. Undead of level 6 take 12 TBLP (4 hits) of goodly spiritual damage for each touch. This is a releasable miracle, and does affect the Undead.
+          - If desired may instead battle-board this miracle as a 1/day innate.
+          - Enhanced Sanctified Ground: Either may use a second innate of the Basic Tier ability or use it to act as per an innate of ‘The Light of Faith’, but with only a 15 minute duration.
+          - Fortified Spirit: as per the tables ability, If already possessed then gains Immunity to Slayer and similar effects.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - The Shield of Mortai: 1/day as Spirit Shield but only against Undead Touch Effects, the user may choose whether to apply it or not against the attacks suffered. This innate only works on members of the Church of Mortai.
+          - Stalwart Against Undeath: Gains +18tblp casting stamina for the purposes of Dismissal Tree and Sphere miracles, Righteous Aura, and Hand of Purity.
+          - Undead Sense: As per the tables ability Spirit Sense but only applies against Undead. If Spirit Sense is already owned, then this ability is enhanced to grant Spiritual Vigilance against Undead.
+  - label: Guild Statuses
+  - label: LIFE’S DEFENDERS – CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Holy Squire — Stage one**"
+          - |-
+            - One use of Sanctified Ground is upgraded to act as a stronghold of goodness vs undead.
+            - Gains + 2 levels of combat wary for The Enemy predictable (max 12).
+        - - "+75 / T5"
+          - "**Righteous Champion — Stage Two**"
+          - |-
+            - Gains an additional Innate of sanctified ground.
+            - Members gain 3 spirits of published dismissal innates (chosen at the start of the day) per member of the Church of Mortai that has this ability on dungeon (including self).
+        - - "+125 / T9"
+          - "**Radiant Archon — Stage Three**"
+          - |-
+            - Gains an additional shield of Mortai innate.
+            - 1/day May enhanced a shield of Mortai innate to act as a Ward against the dead.
+            - 1/day May enhance a sanctified ground so that rather than acting as a prot all goodly individuals with a spirit (not undead) within 20ft of where it was used gains the benefits of a spiritual sanctuary vs undead. This lasts 5 minutes.

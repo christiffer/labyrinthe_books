@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Knights of the Land
+officers:
+  - Lord Knight Gimly
+  - Lord of Unity Tai
+  - Voice of the Knights TBC
+  - Lord Battle Blaize Hashmere vo Moradin
+  - Lord of the Watch Lune bin Moon
+  - Lord Seeker Lord Jesiah Blackheart
+  - Lord Templar Gilbert Jackal
+  - Lord Warmage Tertius Stone
+  - Lord Arcanus Alechim Ossarian
+  - Custodian of Legend Ezeikial
+  - Quartermaster Malcom
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Any who are able to understand the oath and wants to uphold it may join.
+  - label: ETHOS
+    description: |-
+      The Knights exist to protect the Land, now commonly referred to as Primus, and its people. In order to better function as an order, the Knights treat one another as brothers, seeking at all times to protect and nurture our fellows. This, however, does not hold more importance than the fundamental reason for our existence – the protection of the Land and its people. No cause, whether religious or political, can take precedence over this. Thus, whilst anyone is welcome to join the Knights, there will always be those whose views and (more importantly) activities are not compatible. It is not, for example, fitting behaviour for a Knight of the Land to sacrifice innocent peasants to dark gods. Furthermore, the Knight’s brotherhood is not a hiding place for those who seek only safety for themselves.
+  - label: RESTRICTIONS
+    description: |-
+      - You must not harm knights directly or indirectly and are required to help each other to the extent of sharing all equipment during an adventure, acting honourably and without treachery at any time.
+      - A knight will never hide his membership as it is a thing to be proud of.
+      - Anyone ostracised, outlawed or Wolfshead in any place (Empire, Amles, Ishma, Baronies etc) must have the current Lord Knight’s permission to join – or remain a knight (must be signed on to character card).  If you become any of the above on dungeon, you must report to the Lord Knight before you travel again, but you don't stop being a Knight on that dungeon.
+      - Any individual who is completely immune to comms/info effects must be signed in/have their membership of the Order’s countersigned by the current Lord Knight, Lord Unity, or Lord Seeker.
+      - Members are no longer cast out for striking a Knight, only willing killing them.
+      - Treachery is defined as working against another Knight, or the oath.
+      - No level or points are earned from an adventure if a fellow knight is left behind on an adventure, dead or alive. If this does happen then the Lord Knight and the GSM must be notified by the referee. They will then discuss if this warrants casting out or not.
+      - It should be clear that once a Knight of the Land has been ‘cast out’ for whatever reason they may not rejoin the guild.
+      - At the beginning of each adventure each knight must announce their presence by clearly and audibly affirming their oath: “Shield on arm, sword in hand, Brothers together, we defend the land” Failure to perform as above may result in the knight being cast out as detailed below:
+      - They may never again be Immune to Fear.
+      - All previous Knight of the Land abilities are applied in reverse.
+      - Any knight cast out for cowardice will never be able to use a sword or shield again. Cowardice involves leaving another Knight of the Land behind on an adventure (alive or dead)
+      - Any Knight who refused aid to another Knight or is cast out for acts of treason will never again be able to use strength in combat.
+      - Any Knight cast out for acts of treason also suffers -6 max. AC to attacks to their back, from surprise or from range. When an individual is cast out for whatever reason, the Lord Knight may choose to apply none, any or all of the “punishments” as he/she deems fit.
+
+      Those of the faiths of Azrai, Bhaal, Certizal, The Cult of the Eternal Vampire, The Cult of Sunshine, The Destroyer, Dunatis, Lost Salvation, The Church of Malice, The Murder, Shadow of the First Evil and Thomas (including hangers on and lay believers) may not join the Knights or remain a Knight while following these faiths. As the ethos' of these faiths are to opposed to the beliefs of the Knights to be compatible.
+
+      Those that lose control in combat and can not tell friend from foe also may not be Knights of the Land.
+
+      Any with other oaths, family rules or teachings that require them to kill certain individuals no matter what should not join Knights if they could see a time when they may allow these other requirements to outweigh their Knightly Oath.
+
+      The Lord Knight can be removed by a majority decision of the Lords of Orders, if they deem him/her unfit. This does not mean the Lord Knight is cast out, just that they are not fit for the job. The Lord Unity will act as Lord Knight until a new Lord Knight is elected. The Lord Unity/Voice must begin the election process again.
+
+      On guild specials, every Knight of the Land’s basic potion allowance (including additions for being spiritless or a neuronicist) is paid for out of the Knights stores. Additionally, any Knight of the Land gains the benefit of a Crypt when/if they rebirth.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Fearless: Grants Immunity to fear as per tables.
+          - Skilled: Gains 1st Weapon Mastery Broadsword (ability gained at 7th level). This does not stack with mastery broadsword from other sources.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Weapon Mastery Shield: As tables
+          - Blooded Knight: Gains +1 Max AC and +6/2 life.\
+            Saladin's Gift: Gains immunity to insanity. If already owned gains an innate discipline.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          Full Blooded Knight: Gains + 1 DAC and +1 Strength (Max +2)
+
+          Saladin's Gift: Gains immunity to emotional attacks. If already owned gains an innate discipline.\
+          At 3000 points (table 10) gains a stacking resistance to sever and location to zero.
+  - label: Guild Statuses
+  - label: KNIGHTS OF THE LAND STATUS
+    description: |-
+      A character can only purchase one Order Status, and must have the relevant buy as to do so (EG being a 1st level Warrior is not enough to buy the Knights of Battle Status)
+  - label: KNIGHTS OF BATTLE OPEN TO ANY WITHIN THE WARRIOR SUBCLASS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Squire — Stage one**"
+          - |-
+            - \+3/1 life with another Knight of the Land
+            - \+1 DAC with another knight of the land.
+        - - +110 / T3
+          - "**Unblooded Knight — Stage two**"
+          - |-
+            - \+1 Max. AC (to Max. 12) with another KOTL
+            - \+6/2 life at times.
+            - \+6/2 with another Knight of the Land. [total from +3/1]
+        - - +130 / T7
+          - "**Knight of Battle — Stage three**"
+          - |-
+            - Broken Bones: 1/day for 5 mins gains a stacking resistance to sever and loc to zero. May be used retroactively against a singular effect. (75, 1)
+            - Imrazil: 1/day acts as per a war cry (50, 1)
+            - Cold Rage 1/day (55, 1)
+  - label: KNIGHTS OF THE WATCH OPEN TO ANY ABLE TO WIELD A WEAPON
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T1
+          - "**Guardsman — Stage one**"
+          - |-
+            - \+1 PAC, +1 Max AC in master crafted armour
+            - Stacking Live to minus 4 TBLP
+        - - +100 / T3
+          - "**Defender — Stage two**"
+          - |-
+            - Live to -8 TBLP
+            - \+3/1 life points
+            - Immunity to bruising when wearing master crafted armour.
+        - - +120 / T7
+          - "**Knight of the Watch — Stage three**"
+          - |-
+            - Live to -16 TBLP [total from -8]
+            - \+6/2 life [total from +3/1]
+            - Set to Defend 1/day ~ May select a chosen area (30ft in radius, a courtyard, a chamber etc.) and while actively gains immunity to repels, involuntary mystical transportation and Stability. Additionally gains 6th Sense and immunity to back stab. Lasts for 15 minutes unless the Knight leaves the area early.
+  - label: WAR MAGES OPEN TO ANY WITHIN THE WIZARD BRACKET
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Initiate — Stage one**"
+          - |-
+            - Gains O skill broad sword and the ability to utilise shield.
+            - \+ 3/1 life
+        - - +100 / T3
+          - "**Adept — Stage two**"
+          - |-
+            - Gains +6 casting stamina while on adventure with another KotL.
+            - \+ 1 DAC
+            - Gain the spell Knights Blade, which creates a +1 magic broad sword usable by any KotL. The colour is any colour held by the wizard, it costs 6 mana and lasts 5 minutes. Verbal: Into my hands I call forth Blade, Hilt, and Guard, Sword of the Knights I conjure thee to defend the land.
+        - - +100 / T7
+          - "**War Mage — Stage three**"
+          - |-
+            - \+6/2 life total
+            - \+1 level of casting for offensive spells
+            - Brothers: 1/day the caster can cast a self only power on another KotL. Must be published and cannot exceed the beneficiary’s threshold table post 8th in power points. Stacking runes limited to 3 runes. (60, 1).
+  - label: "THE TEMPLARS OPEN TO: ANY WITHIN THE PRIEST BRACKET"
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 60 / T1
+          - "**Acolyte — Stage one**"
+          - |-
+            - \+3/1 life when on adventure with another KotL
+            - Crusade 1/day – May inspire one KotL (including self) into a 25% rage that lasts 5 minutes. (60, 1)
+        - - +80 / T3
+          - "**Devotee — Stage two**"
+          - |-
+            - \+6/2 life (Total) when on adventure with another KotL
+            - For Imrazil 1/day – Acts as a War cry but is only usable on another KotL. It can be used at any time they are under the stopping effect, not just in the first 2 seconds. (75, 1)
+        - - +120 / T7
+          - "**Templar — Stage three**"
+          - |-
+            - Knights Oath: 1/day may use the KotL Oath to replace the verbal of a published miracle (not restore life/ similar).
+            - Quest 1/day – Vs one opponent the Templar or one chosen KotL gains +12/4 life and immunity to listed stopping effects from them for 5 minutes. (90, 1)
+  - label: SEEKERS OPEN TO ANY WITHIN THE SCOUT BRACKET
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Stalker — Stage one**"
+          - |-
+            - Tracking as ranger, if already owned gains: Seekers Instinct: 1/Day Grants a Lucky Idea about a creature has tracked or stalked. (40,2)
+            - Counts as knowing the Vision Salve recipe when applying it to KotL. If already knows it then it now lasts 45 minutes on KotL.
+            - \+1 DAC with another KotL.
+        - - +110 / T3
+          - "**Trail Breaker — Stage two**"
+          - |-
+            - \+1 cumulative mastery with crossbow, Broadsword OR daggers (thrown or hand-held),
+            - \+1 skill levels [max 12] in one standard scout skill but only usable on adventure.
+            - \+3/1life.
+        - - +80 / T7
+          - "**Knight Seeker — Stage three**"
+          - |-
+            - Advance Scouting: Gains a pre-dungeon lucky idea about useful things to know or equipment to bring. This is based on reports of the area, general insights, just a bit of blind luck. If multiple seekers are on dungeon the information is compiled and bigger (if relevant).
+            - One Seekers instinct is now upgraded to a “Know your Foe” (as per privileged tradition). (50,2)
+            - Physical Chameleon x1/day that may only be used on another KotL member after 10 seconds preparation and phys-repping.
+  - label: KNIGHTS ARCANUS OPEN TO ANY SUPERNATURAL POWER USER
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 125 / T1
+          - "**Field Practice — Stage one**"
+          - |-
+            - Knight Arcanus may add a published spell, miracle or evocation to their list at the start of the day, this is limited to the characters tables. Alternatively Neuronicists gain 2 neural foci and 6 casting stamina.
+            - 1/day may use Knowledge of the Arcane as per the scholar ability
+        - - 125 / T5
+          - "**Field Understanding — Stage two**"
+          - |-
+            - Knights Oath: 1/day may use KotL oath to replace the verbal of a published spell/miracle/evocation; cannot be used on an effect with a timer on casting (e.g. Restore life or Right of the Bright God). Neuronicists instead take no damage casting a published neuronic if they use the oath 1/day.
+            - Brother: 1/day can cast a published unenhanced self-affecting spell/miracle/evocation/neuronic on a fellow Knight at touch range. Alternatively can use this to take another willing Knight when using a self only shift.
+        - - 125 / T7
+          - "**Field Ritualist — Stage three**"
+          - |-
+            - \+1 power per KotL on adventure (max of Character’s Table post 8th & for one power type). The power may not be medded back, only recovered after a night’s sleep. This may be assigned to a published handbook innate should they not have any power points. Neuronicists gain an innate of a published neuronic up to a TBLP cost of the power points they would have gained x3.
+            - Ritual understanding: 1/day acts as per the silver spell investigation, but is of the characters primary power base. Alternatively it can always be used on a ritual regardless of the number and type of power bases in it.

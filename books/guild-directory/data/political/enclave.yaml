@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Enclave
+officers:
+  - Guild Sire Lucius D’treal
+sections:
+  - label: PRE-REQUISITES
+    description: Must be a mana-using class or have innate mana due to race or class, not from an item.
+  - label: ETHOS
+    description: |-
+      The Enclave was created to act as a voice for the needs of Wizards and their lesser brethren, and to gain power, respect and influence for all mana users.
+  - label: RESTRICTIONS
+    description: |-
+      As the Enclave seeks to curry favour with the Imperium, Outlawed characters may join only on a guild special. Nobody who is outlawed for party killing may join or remain a member of the Enclave without the direct permission of the guild master.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Library Access: 1/Day after 10 seconds meditative thought a guild member may confirm or deny a question regarding magical issues, as magical Minor Prayer.
+          - Library Study: 1/Day after 30 seconds meditative thought a guild member may remember an important piece of information, relevant to magical matters only, as magical Major Prayer.
+          - Scholarly Leanings: Gains the ability to Recognise Mana and Read Mana Glyphs (not use scrolls).
+          - If these skills are already both owned then may choose to be well equipped with any one standard handbook scroll.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Library Access: Additional use of Library Access innate above (2/day total).
+          - Elemental Bonding: 1/Day may magically Befriend Spirit, only usable on a mana-user of own colour (may be primary or secondary colour).
+          - Discern Own Mana-User: 20' range, at will, a magical informational effect with a Yes / No answer that identifies someone who shares a colour of mana with the user.
+          - Vague Reality: 1/day, acts in all ways as a Passive Illusion, except - no verbal required, instead takes 10 seconds preparation. It is not magical, but (effectively) physical in nature.
+          - Practised Scribing: 1/day, the character may write out a scroll of any handbook spell they can cast (even as an innate, but not due to items or guild benefits). This scroll lasts the length of the adventure, and may be used as normal by any person capable, assuming the phys rep has been written properly. Appropriate in-character phys reps for items such as quills must be used. The writer takes whatever casting damage would be normal for casting that glyph, but no mana or innates are used.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Elemental friendship: When using an Elemental bonding innate it will affect all within a group not just an individual (e.g. a red wizard could befriend a group of fire elves not just one of them). Also gains a second Elemental Bonding.
+          - Gains a 3rd innate of Library Access.
+          - Gains a 2nd innate of Library Study.
+  - label: Guild Statuses
+  - label: STUDIOUS WIZARD - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "75\\\nTable 1"
+          - "**Bronze Library Membership**\\\nStage One"
+          - |-
+            - Magical Foresight - Gains a pre-adventure lucky idea on matters pertaining to magic. This can be about what spells may be of particular use or broader magical threats etc.
+            - Innately Magical - Gains 4 mana's worth of standard magical innates of any colour held (be it elven/fairy colour, or as a wizard) chosen at the start of the day. If no colour is held then the innates must be grey.
+        - - "+90\\\nTable 5"
+          - "**Silver Library Memberships**\\\nStage Two"
+          - |-
+            - Understanding of the Arcane: Library Access now grants one word answers, rather than yes/no.
+            - Even More Real - Intermediate tier vague reality now benefits from clairaudiency. Is still physical in nature but illusion may speak etc.
+            - Innately Magical now grants 8 mana's worth of innates.
+        - - "+150\\\nTable 8"
+          - "**Gold Library Membership**\\\nStage Three"
+          - |-
+            - Delve into the Arcane: 1/day can enhance a Library Access that is used on a magical object/ritual to allow an additional question for every 30 seconds spent puzzling over it/discussing it. This ends if the individual engages in combat or is attacked, or 5 minutes pass.
+            - Innately Magical now grants 12 mana's worth of innates, and the innates may now be any published spell of the individuals colours. For those without a colour (e.g. Rogues) they may now take innates of any standard spell, not just grey.

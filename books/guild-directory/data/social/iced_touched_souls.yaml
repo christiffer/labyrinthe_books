@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Iced Touched Souls
+officers:
+  - Guild Head Mawkin
+sections:
+  - label: GUILD MOTTO
+    description: “Wash your own stuff, or die!"
+  - label: PRE-REQUISITES
+    description: |-
+      Players who took part in the 2024 extended length, Ice Touched Souls or those who subsequently have the permission of the Guild Head.
+  - label: ETHOS
+    description: |-
+      Working towards the health, security and wellbeing of a newly hatched Dragon located in the Far North and its symbiosis with the land while also assisting the Far North in its efforts to remain free from subduction, demonic entities who intend harm to the area and to ensure the ‘Great Freedom’ is enforced and encouraged regardless of race, creed, or background.
+  - label: RESTRICTIONS
+    description: |-
+      Demonic, Outlawed and Ostracised players must seek permission of the Guild Head prior to joining this Guild (excluding those who took part in the extended length). Any characters fundamentally opposed to the Far North are also prohibited from joining.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Guided by the Lights - can always find home regardless of being lost (included in the 'nacht or similar) Can take one other person with them. There must be a way home (eg if on a plane with no portals back, then is still trapped)
+          - Written in the Stars - gains a pre-dungeon lucky idea that may be prophetic in nature.
+          - Blessed of the Spring Dragon - gains 4th level Spring Elf innates.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Draw on the Aurora Lights - 1/day, takes 30 seconds preparation and acts as a standard 1st - 4th level spell of any elemental colour or 1st to 3rd handbook miracle of own alignment.
+          - Blessing of the Spring Dragon - now grants 6th level Spring Elf innates.
+          - Written in the stars can be used on dungeon (in addition to pre-dungeon) if real world (or ref described) star lit sky appears 1/day.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

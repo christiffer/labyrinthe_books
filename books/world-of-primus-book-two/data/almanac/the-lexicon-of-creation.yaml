@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: The Lexicon of Creation
+description: |-
+  ### The Lexicon of Power
+
+  In order to use this item the individual must have the specific prop for it. In order to use the item an individual must have the ability "Understanding of the Lexicon" below.
+  The book has 12 power in it that can be used to fuel "Words". This regenerates at 1 per 15 minutes.
+  To speak a word the person must have purchased the ability to do so below, to buy a word the person must have the book, show the GSM/Chris Andrews (Tiffer) where in the book the word is and then spend the points. Learning a word may have specific consequences, however they won't "overcast" or similar.
+  Speaking a word uses power from the book equal to its cost. If the book does not have enough power to fuel the word the user dies and the word fails.
+  If a person spends 30 seconds reading the text on the word and focusing on the book the cost of the word is reduced by 1 (minimum 1)
+  The book is indestructible (including negation and similar) and never blows up.
+
+  ### Abilities
+
+  #### Understanding the Lexicon
+
+  Requires [read languages](#at-the-sharp-end:read-languages) to purchase.
+  This allows the individual to use the "Lexicon of Power" and to learn Words and abilities related to it.
+  Evil characters cannot learn words marked goodly, nor can those that use evil spirits (except [grey wardens](#words-from-above:grey-wardens)).
+  Goodly characters cannot learn words marked Evil, nor can those that use goodly spirits (except [grey wardens](#words-from-above:grey-wardens)).\
+  Cost: 50 points, or 20 points post 6th [Scholar](#evolution-classes:scholar).
+
+  #### Channel the power
+
+  From above.
+  The character can now use words when the book is out of power/does not have sufficient power without dying. For every point of power the book is short the character loses a level of resistance until they have a good night's rest/use a [supreme sacrifice](#evolution-classes:supreme-sacrifice) or similar. Levels of resistance must be permanent levels not temp ones. If a character reaches 0 levels of resistance then they die and the word fails.\
+  Cost: 50 Table: 9
+
+  #### Dragons Whispers
+
+  This allows a character to turn a spoken word mantic (white mana for goodly words, Grey for Neutral, and Black for Evil words). This doubles the cost of the word before reductions from prepping it.\
+  Cost: 50 Table 10
+
+  #### Mastery of Words
+
+  When prepping a word using the book the reduction is increased to:
+  1 off words that cost a base of 6 or less, 2 off 7-12, and 3 off 13+\
+  Cost: 50 Table 9
+
+  #### Use of Relics
+
+  Allows the individual to use relics to fuel Words. It should be noted relics are not easy to obtain, they can be located via CC contracts and provide a different amount of power based on their nature. When applying for the contract you should state the word you are looking to locate a relic that is suitable for.\
+  Cost: 50 points, Table 10
+
+  #### Hidden Power
+
+  The individual knows hidden secrets in the book to draw on power. As such the first word spoken in any 15 minute period costs 1 power less. This stacks with the book, and mastery of the words, but applies after Dragons whispers. (EG a 7 power word using the books base reduction and dragons whispers costs 12 power then this reduction).
+  This cannot reduce a word to below half its original cost.\
+  Cost: 50 points, 2nd purchase 100 points, 3rd 150 points, etc.\
+  The ability can be purchased once per table.
+
+  ### The Words
+
+  Understanding the Lexicon is required to purchase any of the following abilities. Immunity to holy/unholy word applies, as do other relevant immunities (EG Non-published dispelling effects, [Bar Spirit](#words-from-above:bar-spirit) etc.)
+
+  #### Basic Words
+
+  These words cost 0pts each. Unless noted there is no other requirement beyond showing the word to the GSM/Chris Andrews (Tiffer)
+
+  | Word | Effect | Power | Notes |
+  | --- | --- | --- | --- |
+  | Benediction 1 | As published benediction holy word. | 7 | |
+  | Healing 1 | As published Healing holy word. | 7 | |
+  | Dismissal 1 | As published dismissal holy word. | 7 | |
+  | Communication 1 | As published comm holy word. | 7 | |
+  | Force 1 | As published force holy word. | 7 | |
+  | Warding 1 | As published warding holy word. | 7 | |
+  | Causing 1 | As published causing unholy word. | 7 | |
+  | Dominion 1 | As published dominion unholy word. | 7 | |
+  | Necromancy 1 | As published necromancy unholy word. | 7 | |
+  | Death 1 | One target within 20ft suffers a [Touch of Death](#words-from-above:touch-of-death). No protection is required and the caster suffers level loss as normal. | 8 | Requires a make slot to learn |
+  | Life 1 | One target within 10ft is restored to life and fully healed via the [Restore Life](#words-from-above:restore-life) miracle. No protection or candles are required and the caster suffers level loss as normal (Can't be reduced below 1 level). | 12 | Requires a make slot to learn |
+
+  #### Advanced Words
+
+  These words require all require a make slot to be used at the desk including loss of a level. As with the basic words you are required to show the word you wish to learn to the GSM/Tiffer. You must already know the basic word to learn these.
+  It should be noted that this is not an exhaustive list - there are words that are not listed below which you may attempt to learn.
+
+  | Word | Effect | Power | Points | Notes |
+  | --- | --- | --- | --- | --- |
+  | Benediction 2 | Retroactive Shield Against the Dark. Must be declared within 2 seconds c.f. Warcry | 12 | 50 | |
+  | Healing 2 | One word [Total heal](#words-from-above:total-heal) (self only), still capped at 72/72 unless prepped | 12 | 50 | |
+  | Dismissal 2 | Mass Dismiss 5 | 12 | 50 | |
+  | Communication 2 | [Greater Communication](#words-from-above:greater-communication) | 12 | 50 | |
+  | Force 2 | Speaker benefits from a [Pure Force](#words-from-above:pure-force). May be used retroactively as per the miracle. | 12 | 50 | |
+  | Warding 2 | [Bar Spirit](#words-from-above:bar-spirit) vs one target with 20ft, in a 6ft radius around the target, does not move from that spot. | 12 | 50 | |
+  | Causing 2 | Mass [Cause Grievous](#words-from-above:cause-grievous-wounds) within 60ft, Caster is cured 60/60 | 12 | 50 | |
+  | Dominion 2 | One target suffers a 7 Word [VOP](#words-from-above:voice-of-power). Effects 8th and below targets. | 12 | 50 | |
+  | Necromancy 2 | As per twist the form from [Vessel of the Dead](#evolution-races:vessel-of-the-dead). | 12 | 50 | |
+  | Death 2 | Mass Slayer on all dead bodies within 60ft. | 12 | 100 | |
+  | Life 2 | Speaker becomes Immune to Causing for 5 minutes. | 18 | 100 | |
+  | Time 1 | Gains [tempo of battle](#en-garde:tempo-of-battle) for 1 effect (can be supernatural) | 12 | 75 | |
+  | Time 2 | All ongoing effects on the speaker reach their duration | 18 | 100 | |
+  | Magic 1 | Target suffers +33% effect from one colour of magic | 12 | 75 | |
+  | Recreation | [Supreme Sacrifice](#evolution-classes:supreme-sacrifice) (self or willing target) | 10 | 50 | |
+  | Power | [Act of Faith](#evolution-classes:act-of-faith), max 1 running at a time and can't be ended early. | 18 | 100 | |
+  | Destruction | The effect is only found out when learnt | 0 | 0 | |
+  | Creation | The effect is only found out when learnt | 1000 | 0 | |

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "The World of Primus: Book Three — The Jade Empire"
+cover: assets/cover.jpeg
+source: World of Primus/World of Primus Vol 3 - Amlas.pdf
+chapters:
+  - intro
+  - history
+  - empire
+  - clans
+  - places
+  - heavens
+  - appendices
+  - map
+  - index
+  - acknowledgement

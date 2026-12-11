@@ -1,4 +1,4 @@
-== Barbarians
+== Barbarians <tribal-barbarians>
 
 These are those who are descended from the first humans that refused to seek shelter behind the walls of the cities as they were formed. They held to the old ways, remembering the ancient truths, and passing them down through tale and song.
 

@@ -21,6 +21,9 @@ sections:
         - [5th, "Spiritual Invisibility, Dismiss Wraith"]
         - [6th, "Total Heal, Dismiss Vampire"]
         - [7th, Dismiss Level 7 Undead]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/mortai/righteous_aura.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

@@ -18,6 +18,9 @@ sections:
         - [5th, "Spiritual Invisibility, Cause Grievous Wounds"]
         - [6th, "Control Wraith, Serin’s Bound Spirit of Undeath, Walk Through Walls"]
         - [7th, "Suspend Life"]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/the_tryst/claws_of_the_imbaiu.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

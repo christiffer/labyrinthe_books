@@ -25,15 +25,7 @@ sections:
   - label: DENOMINATIONAL MIRACLE
     description: This miracle may be learnt by priests of the Church post 8th.
     powers:
-      - title: Fated Destruction
-        stats:
-          Level: 7th level (8sp)
-          Alignment: Evil
-          Duration: 1 minute
-          Range: Self
-          Gesture: Palms out and facing upwards
-          Verbal: Spirits of destruction cluster around my form to lay the souls of the weak to rest.
-        description: Grants the caster + 1 [destiny maker](#words-from-above:destiny-maker) for the next touch of death cast and discharged within the duration. This can stack to three destiny makers, however if used to gain a 3rd destiny maker the caster cannot reduce the level loss from the Touch of Death. The effects of the third destiny maker are that the minimum effect of the Touch of Death is a suspend life. Despite this miracle being published secondary resistance can be applied to this. Undecided Destiny still grants immunity.
+      - /books/words-from-above/data/miracles/denomination/destroyer/fated_destruction.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

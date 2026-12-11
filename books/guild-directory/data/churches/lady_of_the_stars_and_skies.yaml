@@ -21,6 +21,9 @@ sections:
         - [5th, "Dismiss Wraith, Voice of Power, Spiritual Invisibility"]
         - [6th, "Total Heal, Dismiss Vampire"]
         - [8th, Restore Life]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/lady_of_the_stars/soul_sharing.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

@@ -21,6 +21,9 @@ sections:
         - [5th, "Remove Fear And Paralysis, Remove Voice of Power, Spiritual Invisibility"]
         - [6th, "Total Heal, Spiritual Freedom, Stronghold of Goodness"]
         - [8th, Restore Life]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/tsu_ling/the_tranquil_seas.yaml
   - table:
       columns: [Benefits]
       rows:

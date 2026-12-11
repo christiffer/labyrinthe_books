@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Heart of Iron
+stats:
+  Level: 4sp
+  Alignment: Evil
+  Gesture: Point at Target
+  Duration: Instant/10secs
+  Range: 20’
+  Verbal: “The willing dark spirits of the Empire strike thee…Heart of Iron”
+description: One nominated target within 20’ range suffers a Cause Serious Miracle targeted to their chest. Should the target also be an Outlaw, Ostracised by the Empire, or a clear enemy of the Empire then they also suffer a non-level based Halt.

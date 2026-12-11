@@ -728,3 +728,18 @@
     }
   })
 }
+
+// Markdown prose that includes power files: a line
+// `<!-- power: /books/<book>/data/….yaml -->` in the text renders that file
+// with `power-entry` in its place (shared content, #161), e.g. a church's
+// denominational miracle, which Words From Above owns.
+#let prose-with-powers(text, heading-level: 4) = {
+  let marker = regex("<!-- power: (\\S+) -->")
+  let at = 0
+  for m in text.matches(marker) {
+    prose(text.slice(at, m.start))
+    power-entry(yaml(m.captures.at(0)), heading-level: heading-level)
+    at = m.end
+  }
+  prose(text.slice(at))
+}

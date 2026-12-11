@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Slayer’s Inquiry
+stats:
+  Verbal: “Lady of struggle, How do I defeat that?”
+  Sphere: Universal
+  Cost: 3 spirits
+description: Must be cast after at least 30 seconds fighting a target (or assisting in fighting e.g. healing other combatants etc) Gains a major prayer about the target – how to harm/slay or otherwise defeat the target, and/or the impact and consequences of doing so. This is an informational miracle.

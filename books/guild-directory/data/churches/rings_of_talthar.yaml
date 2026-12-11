@@ -25,6 +25,9 @@ sections:
         - [5th, "Voice of Power, Remove Voice of Power, Spiritual Invisibility"]
         - [6th, "Total Heal, Dismiss Vampire, Regeneration"]
         - [8th, Restore Life]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/talthar/blessing_of_the_aspects_of_hope.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

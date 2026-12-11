@@ -18,6 +18,9 @@ sections:
         - [5th, "Dismiss Wraith, Voice of Power, Spiritual Invisibility"]
         - [6th, "Total Heal, Dismiss Vampire"]
         - [8th, "Restore Life"]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/st_michael/sight_of_the_blind.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

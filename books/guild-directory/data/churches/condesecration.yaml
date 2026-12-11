@@ -30,6 +30,9 @@ sections:
         - ["6:", Control Wraith]
         - ["7:", Suspend Life]
         - ["8:", Touch Of Death]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/condesecration/lakh.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: The Evil Within
+stats:
+  Level: 6sp
+  Alignment: Evil
+  Verbal: “Let the touch of the Shadow be upon thee.”
+  Duration: 5 minutes
+  Range: 20ft
+description: The target counts as evil for the duration. Immunity to alignment change applies. Willingly accepting this miracle is an Evil act and causes the person to gain a black mark.

@@ -20,6 +20,9 @@ sections:
         - [5th, "Dismiss Wraith, Remove Fear and Paralysis, Spiritual Invisibility"]
         - [6th, "Total Heal, Dismiss Vampire, Spiritual Freedom"]
         - [8th, "Restore Life"]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/shaehan/shaehans_mercy.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

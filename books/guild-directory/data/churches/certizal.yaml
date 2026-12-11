@@ -23,14 +23,7 @@ sections:
   - label: DENOMINATIONAL MIRACLE
     description: This miracle may be learnt as normal by priests of Certizal post 8th.
     powers:
-      - title: The Evil Within
-        stats:
-          Level: 6sp
-          Alignment: Evil
-          Verbal: “Let the touch of the Shadow be upon thee.”
-          Duration: 5 minutes
-          Range: 20ft
-        description: The target counts as evil for the duration. Immunity to alignment change applies. Willingly accepting this miracle is an Evil act and causes the person to gain a black mark.
+      - /books/words-from-above/data/miracles/denomination/certizal/the_evil_within.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

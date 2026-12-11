@@ -66,12 +66,4 @@ sections:
           - Song of Blood is added to miracle list, if learnt elsewhere the beguile effect is at +2 levels of effect.
   - label: DENOMINATIONAL MIRACLE
     powers:
-      - title: Song of Blood
-        stats:
-          Level: 5sp
-          Alignment: Evil
-          Duration: 15 minutes
-          Range: 10'
-          Gesture: Pass both hands in front of eyes
-          Verbal: '"Your strength is ours now, and your blood sings as I call to it."'
-        description: One target is Level Drained and then Beguiled (as miracle). The lost level returns at the end of the miracle's duration. This miracle does not affect the undead.
+      - /books/words-from-above/data/miracles/denomination/cult_of_the_eternal_vampire/song_of_blood.yaml

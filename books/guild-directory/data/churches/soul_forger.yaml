@@ -21,15 +21,7 @@ sections:
   - label: DENOMINATIONAL MIRACLE
     description: This miracle may be learnt by priests of the Church post 8th.
     powers:
-      - title: Armour of the Forge
-        stats:
-          Level: 8th level (10sp)
-          Alignment: Goodly
-          Duration: 5 minutes
-          Range: Self
-          Gesture: Fist over heart
-          Verbal: Great Soul forger I ask you infuse my armour with the blessings of thy most Holy Forge. Allow me to enter the fray and don thy most Holy armour.
-        description: Empowers one spiritual suit of metal armour worn by caster so that it grants a “Rockskin” style reduction (EG 1 point per damage grade) vs weapon blows the armour applies against.
+      - /books/words-from-above/data/miracles/denomination/soul_forger/armour_of_the_forge.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

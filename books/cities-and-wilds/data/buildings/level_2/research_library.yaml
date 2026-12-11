@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Research Library
+stats:
+  Creation Cost: '+500s from Scriptorium'
+  Special Output: 1 chosen Level 3 or lower Plan
+  Upkeep: 10s, 1 Paper, 1 Inspiration
+  Special Costs: 10 Paper, 5 Inspiration
+  Toughness: 2
+  Repair Cost: 250s, 10 Paper

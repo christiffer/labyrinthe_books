@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Banneret Garrison 4
+note: Billets up to 90
+stats:
+  Creation Cost: '+250s +15 Steel from Banneret Garrison'
+  Special Output: 30 Knights
+  Upkeep: 80s, 10 Steel, 1 Wood, 3 Clothing, 2 Oil
+  Special Costs: 200s, 15 Steel, 5 Wood
+  Toughness: 9
+  Repair Cost: 240s, 5 Steel

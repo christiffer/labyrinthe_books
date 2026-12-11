@@ -1,10 +1,8 @@
 # yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
-title: Business – Retail
-id: level-2-business-retail
-note: Choose an object on creation
+title: Business – Retail 2
 stats:
-  Creation Cost: 300s, 5 Timber, 5 Worked Stone
-  Output: 40s
-  Upkeep: 15 of chosen object
-  Toughness: 5
-  Repair Cost: 80s
+  Creation Cost: '+500s from Business - Retail'
+  Output: 80s
+  Upkeep: 15 of initial chosen object
+  Toughness: 6
+  Repair Cost: 100s

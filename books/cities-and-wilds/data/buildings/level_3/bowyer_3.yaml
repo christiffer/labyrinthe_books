@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Bowyer 3
+note: Billets up to 60
+stats:
+  Creation Cost: '+150s, +30 Timber from Garrison 2'
+  Special Output: 30 Archers
+  Upkeep: 80s, 1 Steel, 10 Wood, 2 Clothing, 2 Oil
+  Special Costs: 200s, 15 Steel, 30 Wood
+  Toughness: 6
+  Repair Cost: 120s, 10 Wood

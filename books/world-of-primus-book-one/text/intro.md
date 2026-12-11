@@ -1,0 +1,9 @@
+The Empire of Labyrinthia, home to the Throne of Glass. Said, by those that hold it or covet it, to be the centre of power for Primus, and by extension all of existence. A place where Heroes are made and fall, where Villains rise and are crushed. Where friendships are formed and blood feuds last a decade. A land where enemies stand side by side against those that would invade from other worlds, and then return to their own battles when the danger has passed.
+
+The Empire, as it is often referred to, is the single most powerful Nation within Primus, and the place where most of the daily adventures of the Mercenary Caste happen. It is a large swathe of land, a continent. Much of it remains unexplored and untamed. Dangers lurk off every trail, hidden tribes, forgotten tombs, rifts to other worlds. Even in the cities the caverns that lay beneath the streets are filled with the bitter and twisted, those that swear revenge on the Empire for perceived wrongs. Built on the power of the Nobility, the strength of the Cities, the need for Trade, and of course the desire of the Mercenary Caste to seek fame and fortune, the Empire is a nation where dreams can become reality, where the lowest born can rise to the Senate, where a lost child can become the greatest mage of his time, a place of magic and mystery.
+
+Contained within this book are the beginnings of understanding the complexities of the Empire. Its history, how it was forged, the events that lead to Amora's fall and the rise of the Mercenaries to power.
+
+It contains details on the Senate and the Imperial Bureaucracy, the Legions, trade and the power of the Merchant Sires, the Craft Guilds that hold close to the power of the Nobility, and of course the Nobility and the Houses that hold the power. It shows the races that dwell here and why.
+
+The secrets of the Empire and how it runs, held previously by a few, await….

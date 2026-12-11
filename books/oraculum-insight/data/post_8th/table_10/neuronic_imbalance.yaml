@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Neuronic Imbalance
+stats:
+  Cost: "80pts* (max 2)"
+  T: 10
+  Available To: "1st Class Any"
+  Range: "20ft"
+  TBLP: 24
+  Duration: "30 seconds"
+  Immunities: "See below"
+description: |-
+  The target becomes unable to use neuronics for 30 seconds. Any that are already active remain in effect, but if they require concentration or ongoing casting damage (EG neuronic wall) they end.
+
+  Mental Fortitude (or similar) means the character can continue to use Neuronics but cannot use Foci for the duration.

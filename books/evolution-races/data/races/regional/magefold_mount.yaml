@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Magefold Mount
+description: |-
+  Magefold characters may only be human, and may not be evil. Characters must start as Warrior or Scout Subclasses, but can later enter other brackets.
+
+  Due to their distance from Primus from years they may not join any political guilds, and may only belong to Catskinners as a Social guild.
+
+  However due to their life hardened by the mittlenacht and the fact they survive the mental demons assaults they calculate their life as one level higher (CF [Ishmaics](#ishmaic-humans)) and Gain [psionic retardation](#evolution-classes:psionic-retardation) for free.

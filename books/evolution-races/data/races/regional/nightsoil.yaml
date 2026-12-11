@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Nightsoil
+description: |-
+  Nightsoil may now be started as a playable race, with the following details:
+
+  Each club member may only ever have one Nightsoil character, and they cost 75 monster points to start.
+
+  Nightsoil may only be warriors, archers, pathfinders or thugs, and currently may only be in the warrior or scout bracket. They may be of any alignment. They have abilities and restrictions as per human except as noted below:
+
+  - Nightsoil require excellent “corpse” make up
+  - All Nightsoil are peons, and they gain the published “[peon](#peon)” ability for free.
+  - They may not currently purchase, or otherwise gain vitae.
+  - They are immune to life and death effects – specifically – Restore Life (and similar ressing abilities – Animate Life, Breath of Life etc), Touch of death, Suspend Life, Steal Life Essence, abilities that specifically only effect the living (eg. “Power word Frenzy”) and appropriate non-standards that logically only effect the living.
+  - They are Immune to beneficial F&B effects. They may purchase ½ effect dis-beneficial F&B for 40 points on Table 3, and may purchase full immunity to F & B (as [Angel of War](#angel-of-war)) for an additional 60 points on Table 8.
+  - Nightsoil, are currently unable to benefit from any form of rebirth or survival abilities.
+  - On the 1st January each year, the Empress’ rite re-animates all Nightsoil. This means that should they have ‘died’ at any point earlier in the year, they are ‘ressed’ and may again be played, regardless of how long they have been dead. This could mean that a PC Nightsoil plays a dungeon in Feb, unfortunately dies, remains dead until the following 1st January. The ritual will work even if the Nightsoil’s body has been destroyed or otherwise lost, as it re-creates their body.
+  - All Nightsoil are fiercely loyal to the empire. They fought and died for it, and were rewarded by the Empress for their devotion. Should any Nightsoil become outlawed, they immediately collapse lifeless, never to move again. (In system terms, they permanently die, and don’t auto res next January). Should they be pardoned for their crime and have their outlawhood removed, they then will be able to be auto-ressed the following January.
+  - ¼ levels (at 4th and 8th) they gain an innate “Feign Death” – this will for 5 mins, mean that they discern in all ways and to all powers as dead. Should they be knocked unconscious via damage (not via use of own abilities) and have an innate remaining then it will automatically kick in.
+  - Nightsoil benefit from a “Fortified Spirit”
+  - Nightsoil may purchase immunities/resistances to miracles which do not affect the undead at half normal cost.
+
+  To be clear, Nightsoil are not creatures of undeath – they do not discern as such, and are not dismissable. Referees should avoid setting them as undead.
+
+  Should any club member have an existing base race change Nightsoil, then they should see the GSM to check for appropriateness.

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Spellblade (3)
+subtitle: "2/2 - Magical"
+description: Generates a 1/1 temporary Elemental when enters combat

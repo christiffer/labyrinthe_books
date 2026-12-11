@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Windmaster (3)
+subtitle: "1/1"
+description: When you give your first order in Sea Combat, you can also direct the wind to blow in a chosen direction

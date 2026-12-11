@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Whaler (4)
+stats:
+  Crew: 30
+  Starboard Flank: 8; Harpoon Ballista
+  Port Flank: 8; Ballista
+  Starboard Aft: 3
+  Port Aft: 3
+  Deck Capacity: 2
+  Repair Cost: 25 Timber, 500s

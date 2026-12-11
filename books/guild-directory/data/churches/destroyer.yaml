@@ -1,31 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Destroyer
-officers:
-  - High Priest Malakir
+faith: /books/divine-guidance/text/churches/destroyer.md
 sections:
-  - label: PRE-REQUISITES
-    description: Be a priest or ley-believer of the Destroyer. Hermit priests may join and become full members and may choose to retain their own miracle lists.
-  - label: ETHOS
-    description: |-
-      In the beginning was The Creator. The first word he spoke was the Word of Creation, forming The Goddess of Creation. She created the universe and created all of the angels. However, everything created by the Goddess is imperfect. The Creator saw that this was wrong, with only the force of Creation there could be no change, everything was in stasis so there could be no life. So, the Creator spoke the second word, the Word of Destruction, and The Destroyer was formed. Only through Destruction can impurity be cleansed. Destruction drives change and perfection. Many of the Angels decided to follow the force of Destruction, and they became Abashai. The forces of Creation and Destruction are forever locked in battle. We serve a higher purpose; we are not just mindless killers (well not all of the time) and there must be a balance. Many groups, such as the St Michael's Church, mercenaries, goodly faiths and the Knights of the Land have upset this balance. It has been pushed too far towards the forces of Creation and we need to strike back.
-  - label: RESTRICTIONS
-    description: The Guild is a full black guild (as per WFA rules).
-  - label: MIRACLE LIST
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Halt, Lesser Wings of Darkness, Soul’s Hunger, Milly’s Detect Spirits"]
-        - [2nd, "Cause Wound, Spirit of Seeing and Hearing"]
-        - [3rd, "Cure Serious Wounds, Protection from Spirits, Spirit Shield, Writhe, Force of Will"]
-        - [4th, "Cause Disease, Spirit Bolt"]
-        - [5th, "Voice of Power, Cause Grievous Wounds, Spiritual Invisibility"]
-        - [6th, Spiritual Mastery]
-        - [7th, Suspend Life]
-        - [8th, Touch of Death]
-  - label: DENOMINATIONAL MIRACLE
-    description: This miracle may be learnt by priests of the Church post 8th.
-    powers:
-      - /books/words-from-above/data/miracles/denomination/destroyer/fated_destruction.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

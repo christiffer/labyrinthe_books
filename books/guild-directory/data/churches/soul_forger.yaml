@@ -1,27 +1,8 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Soul Forger
-officers:
-  - High Priest Dagda Sonnlinor Note Dagda (James Pink) has Spirit Link to all Guild members, so they may freely tell him if they have been killed.
+faith: /books/divine-guidance/text/churches/moradin.md
+description: Note Dagda (James Pink) has Spirit Link to all Guild members, so they may freely tell him if they have been killed.
 sections:
-  - label: PRE-REQUISITES
-    description: Goodly Humans and Dwarven Priests. Other races may be accepted at the discretion of the High Priest on an individual basis.
-  - label: ETHOS
-    description: The Soul forger forged the dwarven race from iron and mithril, and then breathed life into them as they cooled upon his forge. Priests of the Soul Forger are charged with upholding the dwarven virtues of law and light, and with guiding their people in the arts the dwarves hold dear. The dwarves have always revered the Master of the Forge, attempting to emulate his masterful work with metals and stone. Honesty and hard work pay off just as often in the mines and the forges, as they do on the battlefield, or so the dwarves claim. As such all priests of the Soul Forger are encouraged to spend at least some of their time at a forge learning and honing their skills.
-  - label: NEUTRAL GOOD MIRACLE LIST
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Cure Wound, Detect Spirits Nature"]
-        - [2nd, "Cure Serious Wounds, Spirit of Seeing and Hearing"]
-        - [3rd, "Cure Disease, Bless, Healing Hand, Talk to Spirit, Spirit Shield, Protection from Spirits, Dismiss Ghoul"]
-        - [4th, "Heal, Spirit Bolt, Passive Heal, Communication I"]
-        - [5th, "Spiritual Invisibility"]
-        - [6th, "Total Heal, Dismiss Vampire"]
-        - [8th, "Restore Life"]
-  - label: DENOMINATIONAL MIRACLE
-    description: This miracle may be learnt by priests of the Church post 8th.
-    powers:
-      - /books/words-from-above/data/miracles/denomination/soul_forger/armour_of_the_forge.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

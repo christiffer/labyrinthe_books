@@ -15,7 +15,7 @@
 ### Miracle List ~ Lawful Good
 
 1st: [Dismiss Zombie](#words-from-above:dismiss-zombie), [Cure Wound](#words-from-above:cure-wound)\
-2nd: [Dismiss Skeleton](#words-from-above:dismiss-skeleton), [Halt Undead](#words-from-above:halt-undead), [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
+2nd: [Dismiss Skeleton](#words-from-above:dismiss-skeleton), Halt Undead, [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
 3rd: [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection from Spirits](#words-from-above:protection-from-spirits), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Cure Disease](#words-from-above:cure-disease), [Bless](#words-from-above:bless)\
 4th: [Spirit Bolt](#words-from-above:spirit-bolt), [Heal](#words-from-above:heal), [Dismiss Mummy](#words-from-above:dismiss-mummy)\
 5th: [Spiritual Invisibility](#words-from-above:spiritual-invisibility), [Dismiss Wraith](#words-from-above:dismiss-wraith)\

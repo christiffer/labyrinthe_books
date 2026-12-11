@@ -17,12 +17,14 @@ Wear Black. Wear armour and carry weapons, there are no Rosarian armoured or pur
 1st: [Halt](#words-from-above:halt), [Cure Wound](#words-from-above:cure-wound), [Detect Spirit’s Nature](#words-from-above:detect-spirit-s-nature), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
 2nd: [Spirit of Seeing and Hearing](#words-from-above:spirit-of-seeing-and-hearing)\
 3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Detect Lie](#words-from-above:detect-lie)\
-4th: [Communication](#words-from-above:communication), [Spirit Bolt](#words-from-above:spirit-bolt), [Control Ghoul](#words-from-above:control-ghoul)\
+4th: [Communication](#words-from-above:communication-miracle), [Spirit Bolt](#words-from-above:spirit-bolt), [Control Ghoul](#words-from-above:control-ghoul)\
 5th: [Minor Ward of Power](#words-from-above:minor-ward-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Control Wraith](#words-from-above:control-wraith), [Total Heal](#words-from-above:total-heal)\
 8th: [Greater Communication](#words-from-above:greater-communication)
 
 ### Denominational Miracle
+
+This miracle may be learnt by priests of the Church post 8th.
 
 <!-- power: /books/words-from-above/data/miracles/denomination/rosarian/rosarians_batton.yaml -->
 

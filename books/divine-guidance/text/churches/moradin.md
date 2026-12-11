@@ -1,30 +1,34 @@
 ## Moradin
 
 **Name of Deity:** Moradin\
-**High Priest:** Ashalan\
+**High Priest:** Dagda Sonnlinor\
 **Avatar:** Queen Gerehax of Al-Macsar, Mortal Hand of Moradin\
 **Guild Founder:** Ashalan\
 **Spherical Leaning:** None\
 **Diametrical Opposition:**\
 **Centres of Religion:** Al-Macsar
 
-**Pre-Requisites:** Goodly Humans and Dwarven Priests. Other races may be accepted at the discretion of the High Priest on an individual basis. We respect the elves as they have aided the Dwarven nation in the past but their ways are too different from ours and they cannot join the hearth.
+**Pre-Requisites:** Goodly Humans and Dwarven Priests. Other races may be accepted at the discretion of the High Priest on an individual basis.
 
-### Miracle List ~ Lawful Good
+### Miracle List ~ Neutral Good
 
-1st: [Cure Wound](#words-from-above:cure-wound), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature)\
-2nd: [Cure Serious](#words-from-above:cure-serious-wounds), [Spirit of Seeing and Hearing](#words-from-above:spirit-of-seeing-and-hearing)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Healing Hand](#words-from-above:healing-hand), [Bless](#words-from-above:bless), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection From Spirits](#words-from-above:protection-from-spirits), [Talk To Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield)\
-4th: [Heal](#words-from-above:heal), [Passive Heal](#words-from-above:passive-heal), Communication, [Spiritbolt](#words-from-above:spirit-bolt)\
+1st: [Cure Wound](#words-from-above:cure-wound), Detect Spirits Nature\
+2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds), [Spirit of Seeing and Hearing](#words-from-above:spirit-of-seeing-and-hearing)\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Bless](#words-from-above:bless), [Healing Hand](#words-from-above:healing-hand), [Talk to Spirit](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Dismiss Ghoul](#words-from-above:dismiss-ghoul)\
+4th: [Heal](#words-from-above:heal), [Spirit Bolt](#words-from-above:spirit-bolt), [Passive Heal](#words-from-above:passive-heal), Communication I\
 5th: [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire)\
 8th: [Restore Life](#words-from-above:restore-life)
 
+### Denominational Miracle
+
+This miracle may be learnt by priests of the Church post 8th.
+
+<!-- power: /books/words-from-above/data/miracles/denomination/soul_forger/armour_of_the_forge.yaml -->
+
 ### Ethos
 
-Moradin forges the dwarven race from iron and mithril, and then breathes life into them as they cool upon his forge. As the prime creator, he is revered by many good and neutral dwarves regardless of clan. Priests of Moradin are charged with upholding the dwarven virtues of law and light, and with guiding their people in the arts the dwarves hold dear.
-
-The dwarves have always revered the Master of the Forge, attempting to emulate his masterful work with metals and stone. Honesty and hard work pay off just as often in the mines and the forges, as they do on the battle-field, or so the dwarves claim. As such all priests of Moradin are encouraged to spend at least some of their time at a forge learning and honing their skills. Any forged items of obvious quality if not able to be used by the bearer or finder should be given to the Church to either redistribute to other church members or to be kept within Moradin's Hearth in Al-Macsar as an example to those who wish to enter his priesthood. Moradin Soulforger is our spiritual father. As such we are his children, often we will be praised and supported by him but when we go against his wishes he will not stop loving us but will punish us as we deserve.
+The Soul forger forged the dwarven race from iron and mithril, and then breathed life into them as they cooled upon his forge. Priests of the Soul Forger are charged with upholding the dwarven virtues of law and light, and with guiding their people in the arts the dwarves hold dear. The dwarves have always revered the Master of the Forge, attempting to emulate his masterful work with metals and stone. Honesty and hard work pay off just as often in the mines and the forges, as they do on the battlefield, or so the dwarves claim. As such all priests of the Soul Forger are encouraged to spend at least some of their time at a forge learning and honing their skills.
 
 ### Restrictions
 

@@ -1,8 +1,8 @@
 # The books in the order the web site lists them and a full build makes them.
 # Every book folder must be here, once (scripts/env.sh checks);
 # scripts/new-book.sh adds a new one at the end.
-- at-the-sharp-end
 - basic-handbook
+- at-the-sharp-end
 - cities-and-wilds
 - dominion-of-the-circle
 - druids-way

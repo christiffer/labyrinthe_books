@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: The Local Gods of the Torsland Dales
+description: |-
+  The Dales are home to a few small faiths that are unknown outside the area. In other places these are the sort of religions that make up the Independent Guild. However, here, even though their number of worshippers are tiny compared to churches that span Labyrinthia, the churches seem to have enough spiritual power from their shrines and holy places to support a full selection of miracles for their priests. Some of the more prominent ones are listed here, but there are many others hidden away
+
+  ### Sorcha
+
+  *Sorcha the Dark, Lady of War, Patron of Adventurers, Huntress of Beasts*
+
+  A temple to Sorcha stands upon Harrowreve Field, the site of a great battle in the Chaos Wars. It is said to have been founded by some of the victorious soldiers in gratitude for their patron's blessing.
+
+  Sorcha is a chaotic deity, a fickle goddess said to favour the brave and the bold. She teaches her followers to stand up for themselves, not to be overly bound by rules. She gives her followers access to dark powers but encourages them only to use them with good reason, not from spite or vindictiveness.
+
+  There's a lot of debate among her followers as to how she should be portrayed in religious imagery – as to whether she would have scars and heavy armour or be shown as the more alluring figure of some followers' imaginations. She is often pictured as having dark hair with a lighter streak.
+
+  **Pre-requisites** – must not have a self-defence restriction.
+
+  **Ethos** – Sorcha grants strength to those in need, but they need to stand up and use it. She has no time for bullies and little for rules.
+
+  Followers of Sorcha rarely marry – they say that anyone who expects them to turn down a better offer on the grounds of some words said in a temple ages ago clearly doesn't know them.
+
+  **Sayings** – "No one can tell you what to do.", "Violence is always an option", "Fight your own battles", "Learn from conflict, struggle and grow", "Lift people up, don't drag them down.", "Be neither oppressor nor oppressed"
+
+  **Miracle List (Chaotic Neutral)**
+
+  1. [Spirit Dart](#words-from-above:spirit-dart), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature), [Remove Rune of Power](#words-from-above:remove-rune-of-power), [Halt](#words-from-above:halt)
+  2. [Spirit of Seeing & Hearing](#words-from-above:spirit-of-seeing-and-hearing)
+  3. [Spirit Shield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Talk to Spirit](#words-from-above:talk-to-spirit)
+  4. [Spiritbolt](#words-from-above:spirit-bolt), [Create Ghoul](#words-from-above:create-ghoul), [Communication](#words-from-above:communication-miracle), [Control Ghoul](#words-from-above:control-ghoul)
+  5. [Spiritual Invisibility](#words-from-above:spiritual-invisibility), [Cause Grievous](#words-from-above:cause-grievous-wounds), [Remove Voice of Power](#words-from-above:remove-voice-of-power)
+  6. [Control Wraith](#words-from-above:control-wraith)
+  7. [Pure Force](#words-from-above:pure-force)
+
+  **Denominational Miracle: Slayer's Inquiry**
+
+  **Verbal:** "Lady of struggle, How do I defeat that?"\
+  **Sphere:** Universal\
+  **Cost:** 3 spirits\
+  **Description:** Must be cast after at least 30 seconds fighting a target (or assisting in fighting e.g. healing other combatants etc) Gains a major prayer about the target – how to harm/slay or otherwise defeat the target, and/or the impact and consequences of doing so. This is an informational miracle.
+
+  Currently a priest of Sorcha must battle-board the Faith as their professional guild to use the miracle list. They may purchase/learn their denominational miracle as normal.
+
+  ### Lazar
+
+  *Renewal, redemption & rebirth, transformation and metamorphosis*
+
+  Lazar teaches his followers to strive to be better people. That no matter what you have done in the past, you can always seek to renew yourself and redeem past failures.
+
+  The sect were pacifist in the past but now many are weapon using priests and are no longer restricted – they say they have had to learn to defend themselves because over frequent renewal was setting them too far back on the path.
+
+  For them, self-improvement is a mandate and great transformations (in game terms - such as multiracing or rebirth) are acts sacred to Lazar. They actively talk to the faithful about the importance of preparing for your next life, and how the right actions in this life will be tangibly rewarded in the next. In the past there have been controversies where they have accepted someone into number as a redeemed sinner but the past victims of that person still seek revenge or justice
+
+  **Miracle List (Chaotic Good)**
+
+  1. [Cure Wound](#words-from-above:cure-wound), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature), [Dismiss Zombie](#words-from-above:dismiss-zombie)
+  2. [Cure Serious Wounds](#words-from-above:cure-serious-wounds)
+  3. [Cure Disease](#words-from-above:cure-disease), [Talk to Spirit](#words-from-above:talk-to-spirit), [Bless](#words-from-above:bless), [Protection From Spirits](#words-from-above:protection-from-spirits), [Cure Poison](#words-from-above:cure-poison), [Cure Insanity](#words-from-above:cure-insanity), [Befriend Spirit](#words-from-above:befriend-spirit)
+  4. [Heal](#words-from-above:heal), [Wound Staunch](#words-from-above:wound-staunch), [Control Ghoul](#words-from-above:control-ghoul)
+  5. [Remove Fear & Paralysis](#words-from-above:remove-fear-and-paralysis), [Dismiss Wraith](#words-from-above:dismiss-wraith)
+  6. [Total Heal](#words-from-above:total-heal), [Spiritual Freedom](#words-from-above:spiritual-freedom)
+  7. –
+  8. [Restore Life](#words-from-above:restore-life)
+
+  **Denominational Miracle: Rite of Renewal**
+
+  **Verbal:** "20+ appropriate words"\
+  **Sphere:** Universal\
+  **Cost:** 6 spirits\
+  **Description:** Must be cast with at least 5 minutes ritual preparation in the manner of a restore life. It can only be cast on a dead being, and may only be cast on dungeon and within one hour of the targets death. It may be cast to achieve one of two effects and the caster must choose which they desire at time of casting. They may alter the verbal slightly to indicate which.
+
+  Caster chooses one of –
+
+  - If willing, the target's alignment changes to neutral or good. Immunity to alignment change prevents this. If willing they may then also change their resurrection name.
+  - Alternatively, the subject gains rebirth, even if not previously owned or a peon. If the target already owns standard rebirth, then such is upgraded to 'enhanced rebirth'.
+
+  Currently a priest of Lazar must battle-board the Faith as their professional guild to use the miracle list. They may purchase/learn their denominational miracle as normal.
+
+  ### Helak, the Herald of the Sun
+
+  **Ethos** – Bring light and warmth into the lives of all around
+
+  Helak is an easy to follow deity. He asks his followers to be kind, to protect the weak and help those in need. He does not ask his followers to eschew violence nor to crusade relentlessly against evil. They aren't completely opposed to all undead, but will happily fight those that are causing harm or making trouble. They tend to err on the side of seeing those undead that cannot enter daylight as a mark of real evil however.
+
+  They do have an annoying habit of being morning people & lecturing those slow to rise about how they are missing out on the day. Some can be annoyingly cheerful in their disposition.
+
+  Unsurprisingly some of their more powerful priests tread the path of holiness to study light and/or gold magic.
+
+  **Symbol** – An eagle flying in front of the sun, or a golden eagle.
+
+  **Miracle List (Lawful Good)**
+
+  1. [Cure Wound](#words-from-above:cure-wound), [Spiritual Candles](#words-from-above:spiritual-candles)
+  2. [Cure Serious Wounds](#words-from-above:cure-serious-wounds)
+  3. [Cure Disease](#words-from-above:cure-disease), [Warming Touch](#words-from-above:warming-touch), [Protection from Spirits](#words-from-above:protection-from-spirits), [Talk to Spirit](#words-from-above:talk-to-spirit), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Spirit Shield](#words-from-above:spirit-shield), [Bless](#words-from-above:bless)
+  4. [Heal](#words-from-above:heal), [Spirit bolt](#words-from-above:spirit-bolt), [Communication](#words-from-above:communication-miracle)
+  5. [Spiritual Invisibility](#words-from-above:spiritual-invisibility)
+  6. [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire), [Light of Faith](#words-from-above:the-light-of-faith)
+  7. –
+  8. [Restore Life](#words-from-above:restore-life)
+
+  **Denominational Miracle: Sun's Blessing**
+
+  **Verbal:** "Gentle Helak, let your wondrous power flow through us. Through your warmth and kindness may we be restored as we rest here"\
+  **Sphere:** Universal\
+  **Cost:** 6 spirits\
+  **Duration:** 15 minutes\
+  **Range:** Touch\
+  **Description:** May only be cast outdoors in daylight. Creates a calm meditational state within the target. If, upon casting this miracle, the target meditates for fifteen minutes (must be sitting down with their eyes closed and not using aware/greater aware med or similar), they gain the benefit of an hour's meditation but may not then gain any power for the next three hours. This miracle may be cast on self.
+
+  Currently a priest of Helak must battle-board the Faith as their professional guild to use the miracle list. They may purchase/learn their denominational miracle as normal.

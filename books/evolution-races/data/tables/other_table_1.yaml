@@ -35,14 +35,14 @@ entries:
       Available To: All Primal Humans
       Cost: 75
     description: |-
-      Acquisition of this ability precludes the purchase or possession of a multi-race, even a multi-race which is a 'pure' or 'enhanced' version of basic humanity. The ability is bought in three stages, and must be bought before other abilities are acquired once available. Should the character have several abilities with this requirement, then they may be bought in any order desired. With each acquisition of this ability the character gains +1 level of resistance to stopping effects of a Physical, Magical, Earthpower or Neuronic nature, but not against a Spiritual source. The character also gains one use of the War Cry ability per acquisition of Pure Humanity. Also a character with Pure Humanity gains the benefits of Fated Hero (As table 1 ability)
+      Acquisition of this ability precludes the purchase or possession of a multi-race, even a multi-race which is a 'pure' or 'enhanced' version of basic humanity. The ability is bought in three stages, and must be bought before other abilities are acquired once available. Should the character have several abilities with this requirement, then they may be bought in any order desired. With each acquisition of this ability the character gains +1 level of resistance to stopping effects of a Physical, Magical, Earthpower or Neuronic nature, but not against a Spiritual source. The character also gains one use of the War Cry ability per acquisition of Pure Humanity. Also a character with Pure Humanity gains the benefits of [Fated Hero](#evolution-classes:fated-hero) (As table 1 ability)
   - title: Scion of Primus 1
     stats:
       Available To: All Primal Non-Humans
       Cost: 75
     description: |-
       Restrictions as per Pure Humanity, benefits:\
-      With each acquisition of this ability the character gains +1 level of resistance to stopping effects of a power base for which racial innates are gained from 1st to 8th level as well as physical resistance levels. e.g. an Elf would apply this to Magic and Physical, a Farfolk would apply it to Neuronics and Physical. In the case of a race with no racial innate abilities (e.g. an Ogre) the benefit applies solely to Physical stopping effects but grants +2 resistance levels. Additionally all gain a use of the War Cry ability per acquisition of Scion of Primus. Also a character with Scion of Primus gains the benefit of Fated Hero (as per the Table 1 ability).
+      With each acquisition of this ability the character gains +1 level of resistance to stopping effects of a power base for which racial innates are gained from 1st to 8th level as well as physical resistance levels. e.g. an Elf would apply this to Magic and Physical, a Farfolk would apply it to Neuronics and Physical. In the case of a race with no racial innate abilities (e.g. an Ogre) the benefit applies solely to Physical stopping effects but grants +2 resistance levels. Additionally all gain a use of the War Cry ability per acquisition of Scion of Primus. Also a character with Scion of Primus gains the benefit of [Fated Hero](#evolution-classes:fated-hero) (as per the Table 1 ability).
   - title: Peon
     stats:
       Available To: Any Non-Noble Human

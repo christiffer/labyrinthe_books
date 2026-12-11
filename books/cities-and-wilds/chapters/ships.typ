@@ -4,7 +4,7 @@
 
 #let files = yaml("../data/_files.yaml")
 
-= Ships
+= Ships <ships-chapter>
 
 #prose(read("../text/ships.md"))
 

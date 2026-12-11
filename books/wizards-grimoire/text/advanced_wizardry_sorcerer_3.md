@@ -8,4 +8,4 @@ Ritual Arts: This expertise allows the Sorcerer to reduce the amount of mana nee
 
 Sorcerers buy and learn skills and abilities as per 1st Class Warlock. They additionally buy as Sorcerer.
 
-Sorcerers do not have a 'colour' but rather can acquire glyphs of a sorcerous nature instead. These are listed after all the other colours in the Grimoire section of this book. Like Warlocks, they are deemed to be in both the Warrior and Wizard class brackets.
+Sorcerers do not have a 'colour' but rather can acquire glyphs of a sorcerous nature instead. These are listed after all the other colours in the [Grimoire section](#sorcery) of this book. Like Warlocks, they are deemed to be in both the Warrior and Wizard class brackets.

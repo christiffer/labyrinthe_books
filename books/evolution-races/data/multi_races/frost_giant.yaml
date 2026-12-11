@@ -22,7 +22,7 @@ levels:
     description: Suffers only half damage from purely magical damaging blows or effects.
   - level: 5
     description: |-
-      Gains Immunity to Cold as per the post eighth tables ability, if the tables ability is owned then now gains complete Immunity to Cold.
+      Gains [Immunity to Cold](#evolution-classes:immunity-natural-cold) as per the post eighth tables ability, if the tables ability is owned then now gains complete Immunity to Cold.
 
       Also gains +1 stacking strength, to max +3.
   - level: 6

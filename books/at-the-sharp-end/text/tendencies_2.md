@@ -24,13 +24,13 @@ From the lands of Amles come a truly secret sect of trained assassins – the Ni
 
 - This pathway relies on the assassin training his mind to accomplish ‘supernatural’ feats often required on mercenary quests – or assassinations. Requires Recognise Neuronics.
 - Gains +3 Neural Foci
-- Gains Neuronic Chameleon 1/day [as per Oraculum Insight]
-- Gains Neuro Mastery 2/day [as per Oraculum Insight]
+- Gains [Neuronic Chameleon](#oraculum-insight:chameleon) 1/day [as per Oraculum Insight]
+- Gains [Neuro Mastery](#oraculum-insight:neuro-mastery) 2/day [as per Oraculum Insight]
 - May buy Neural Foci as per neuronic class.
 - May buy Neuro Mastery at will – for 100pts on table 8.
 - Gains Utilise Neuronic item.
 - Is no longer ‘pure’ for bracket purposes and may only ever enter the Neuronic bracket.
-- Now has potion restrictions as per Neuronic class ‘Psi-Master’.
+- Now has potion restrictions as per Neuronic class ‘[Psi-Master](#oraculum-insight:psi-master)’.
 
 ## Poisoner
 

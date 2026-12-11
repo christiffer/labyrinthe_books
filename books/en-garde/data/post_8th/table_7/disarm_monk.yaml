@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Disarm"
+id: monk-disarm
 stats:
   Cost: "20pts"
   Available To: "Monk, Duellist"

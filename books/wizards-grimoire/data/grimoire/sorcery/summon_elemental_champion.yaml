@@ -7,7 +7,7 @@ stats:
   Duration: "5 Minutes"
   Verbal: "“By the power at my command I summon the element of ...(A)..., I entreat the elements of Fire, Air, Earth, Water, Light and Darkness. Come forth Champion of ...(A)... let a ...(B)... of ...(A)... appear to do my will.”"
 description: |-
-  **Description:** This spell conjures an elemental ‘Champion' to be commanded. An elemental 'Champion' may take 40 hits before being destroyed, inflicts 15pts of damage with its hands and has 10th Level Resistances. It will not be negated by being struck by a 4 or 6 mana elemental, only by an 8 mana or higher elemental. All other details are as the standard Summon Elemental spell, such as Sylph '6'.
+  **Description:** This spell conjures an elemental ‘Champion' to be commanded. An elemental 'Champion' may take 40 hits before being destroyed, inflicts 15pts of damage with its hands and has 10th Level Resistances. It will not be negated by being struck by a 4 or 6 mana elemental, only by an 8 mana or higher elemental. All other details are as the standard Summon Elemental spell, such as [Sylph '6'](#summon-sylph-child).
 
   **Note:** This version may be used to summon any elemental of the Sorcerer’s choice at time of casting.
 

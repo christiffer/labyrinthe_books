@@ -8,7 +8,7 @@ As this is the 3rd Edition of the At the Sharp End some of the originally produc
 
 *Notes:*
 
-Standard and specialist skills for each class are listed after the classes section of the book, while life-points for non-human variants of these classes are also listed at the back.
+[Standard and specialist skills for each class](#skill-availabilities-by-class) are listed after the classes section of the book, while [life-points for non-human variants of these classes](#appendix-one-life-scales-and-class-variations) are also listed at the back.
 
 Dexterity from these classes will stack with racial dexterity, such as that possessed by goblins.
 

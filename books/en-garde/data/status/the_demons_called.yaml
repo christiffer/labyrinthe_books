@@ -22,4 +22,4 @@ stages:
     effects: |-
       +9/3 life (total).\
       All Rages are increased one stage vs. the Goodly, as follows: 25% goes to 33% goes to 50% goes to 66% goes to 75%.\
-      Innates gained from stage one and two are now mantic (evil spirit).
+      Innates gained from stage one and two are now [mantic](#basic-handbook:mantic) (evil spirit).

@@ -3,7 +3,7 @@ title: Thug
 description: |-
   Thugs are the bully boys, rousters and bouncers for the shadowy underworld of the streets of the Empire. They have some of the skills of a Pathfinder, but have a more rough-and-ready attitude which has led to the development of some combat skills. However, this extra time spent in pursuit of martial skill, and their general attitude towards life, means that they will not manufacture potions.
 
-  Allowable races are listed within the life scale section at the end of this book. Most commonly found on the streets of the Empire are Human and city Orcs (Orcs have the same life scale as listed below).
+  Allowable races are listed within the [life scale section](#appendix-one-life-scales-and-class-variations) at the end of this book. Most commonly found on the streets of the Empire are Human and city Orcs (Orcs have the same life scale as listed below).
 tables:
   - title: Life Points
     columns: [Level, Total Body, Per Location, Dexterity AC]
@@ -30,7 +30,7 @@ tables:
 levels_note: |-
   Maximum Armour Class is 8. May wear light and medium as per Pathfinder and may use a shield [U skill].
 
-  \*This is a Warrior specialist skill, exactly as per those available to Warriors, from the following list:
+  \*This is a Warrior specialist skill, exactly as per [those available to Warriors](#en-garde:warrior-specialist-skills-chapter), from the following list:
 
   **Weapon Mastery**\
   By means of training and practice, the Thug may become more skilled with any one specific weapon, e.g. Broadsword, Handmace, Battleaxe, Bastard Sword, Spear, etc. This mastery means that one grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the character may be chosen, including ‘B’ class weapons.

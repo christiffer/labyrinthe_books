@@ -40,7 +40,7 @@ We are initially inviting a small number of adult players to take part in Battle
 
 The same restrictions apply to adult players interacting with young players on-dungeon as always:
 
-- All adults on a Battle School dungeon must have a current DBS check from the caves.
+- All adults on a Battle School dungeon must have a current DBS check, arranged through the caves.
 - Adult players can take part in combat with young players, provided they play within the rules of the system: fight safely, pull your blows, do not aim for the face and do not hurt anyone. Our combat rules will be enforced rigorously when adults are fighting alongside young players.
 
 ### Club Membership

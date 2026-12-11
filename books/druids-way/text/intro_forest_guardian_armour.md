@@ -4,7 +4,7 @@ Forest guardians may select from the following Warrior specialist skills:
 
 ### Weapon Mastery
 
-By means of training and practice the warrior may become more skilled with any one specific weapon e.g. Broadsword, Handmace, Battleaxe, Bastard Sword, Spear etc. This mastery means that one grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the Forest Guardian may be chosen, including ‘B’ class weapons.
+<!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 
 ### Unarmed Combat
 
@@ -12,8 +12,8 @@ This skill allows the Forest Guardian to do damage per blow with his hands (and 
 
 ### Enhanced Reflexes
 
-By means of rigorous training, the Forest Guardian may learn greater agility in combat, thus giving them a bonus of +1 Dexterity Armour Class. This replaces the first point of Dexterity Armour Class available post eighth on table one and may only be taken once. Note: If you are a class which naturally gains innate DAC this extra DAC will stack with the DAC that you already have. This skill is sometimes referred to as Dexterity Training.
+<!-- include: /books/en-garde/text/skills/enhanced_reflexes.md -->
 
 ### +6/2 Stamina
 
-By means of rigorous exercise and training the Forest Guardian may become extremely fit. This fitness has the effect of giving him an extra 6 total body life points, and an extra 2 life points per location, it does not however increase his level for resisting magic or spirits. This skill may only be taken once by a character.
+<!-- include: /books/en-garde/text/skills/stamina.md -->

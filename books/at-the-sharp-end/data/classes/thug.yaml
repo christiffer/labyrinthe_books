@@ -33,7 +33,7 @@ levels_note: |-
   \*This is a Warrior specialist skill, exactly as per [those available to Warriors](#en-garde:warrior-specialist-skills-chapter), from the following list:
 
   **Weapon Mastery**\
-  By means of training and practice, the Thug may become more skilled with any one specific weapon, e.g. Broadsword, Handmace, Battleaxe, Bastard Sword, Spear, etc. This mastery means that one grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the character may be chosen, including ‘B’ class weapons.
+  <!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 
   **Smithing**\
   This skill allows the Thug to manufacture weapons and armour.
@@ -41,9 +41,9 @@ levels_note: |-
   Unlike other specialist skills, this skill costs 1000 grulls to learn as the thug sets up a smithy. The cost of armour made by the character is only 10 grulls per location per point of A/C (e.g. AC 3 all over is 210 grulls). The cost of the skill mostly comprises the cost of materials wasted in getting used to the equipment and preparing the forge. Thus another individual could not benefit from the forge without similar expenditure. The amount of equipment the character with this skill may manufacture is 700 grulls per weekly visit to Labyrinthe. It is assumed that a Smith will adjust and make running repairs to their own armour, preventing wear and, as such, someone with this skill does not lose adventure ‘uses’ on their own armour. Standardly weapons in Labyrinthe are assumed to be free, but in cases where it may matter a Smith can manufacture a weapon at 1/3 of the ‘bought price’.
 
   **Enhanced Reflexes**\
-  By means of rigorous training, the Thug may learn greater agility in combat, thus giving him a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of dexterity armour class available post eighth on table one and may only be taken once. Note: If you are a class which naturally gains innate DAC, this extra DAC will stack with the DAC that you already have. This skill is sometimes referred to as Dexterity Training.
+  <!-- include: /books/en-garde/text/skills/enhanced_reflexes.md -->
 
   **+6/2 Stamina**\
-  By means of rigorous exercise and training the Thug may become extremely fit. This fitness has the effect of giving him an extra 6 total body life points, and an extra 2 life points per location. It does not however increase his level for resisting magic or spirits. This skill may only be taken once by a character.
+  <!-- include: /books/en-garde/text/skills/stamina.md -->
 post_8th: |-
   Thugs may buy abilities as per Thug, and [non-1st class] Pathfinder; however they may not acquire potion recipes or the ability to make potions.

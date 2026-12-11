@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "Basic Handbook"
+cover: assets/cover.jpeg
+source: Handbook/handbook_labyrinthe_3_5.pdf
+chapters:
+  - intro
+  - game_system
+  - basic_classes
+  - basic_races
+  - background
+  - advanced_classes
+  - post_8th
+  - appendices
+  - index

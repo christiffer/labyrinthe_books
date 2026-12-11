@@ -1,3 +1,4 @@
+#import "/books/lib/refs.typ": xref
 #import "/books/lib/components.typ": class-entry, titled-table
 #import "/books/lib/markdown.typ": prose
 
@@ -32,6 +33,8 @@
 
 // One Rogue class: At the Sharp End's entry, shared rather than copied.
 #class-entry(yaml("/books/at-the-sharp-end/data/classes/rogue.yaml"))
+
+Magical creatures that are Rogues have further racial bonuses: see #xref("at-the-sharp-end:racial-modifiers")[Racial Modifiers] in _At the Sharp End_.
 
 == Sorcerer
 

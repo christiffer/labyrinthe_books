@@ -11,7 +11,8 @@
     "yamlfmt@latest",
     "check-jsonschema@latest",
     "pagefind@1.6.0",
-    "python@3.12"
+    "python@3.12",
+    "ghostscript@latest"
   ],
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"
@@ -29,14 +30,14 @@
         "STRICT=1 scripts/build.sh",
         "STRICT=1 scripts/site.sh"
       ],
-      "compare": "scripts/compare.sh $@",
+      "compare":  "scripts/compare.sh $@",
       "generate": "scripts/generate.sh $@",
-      "site": "scripts/site.sh $@",
-      "changes": "scripts/changes.sh $@",
+      "site":     "scripts/site.sh $@",
+      "changes":  "scripts/changes.sh $@",
       "new-book": "scripts/new-book.sh \"$@\"",
-      "source": "scripts/source.sh $@",
-      "proof": "scripts/proof.sh $@",
-      "targets": "scripts/targets.sh $@"
+      "source":   "scripts/source.sh $@",
+      "proof":    "scripts/proof.sh $@",
+      "targets":  "scripts/targets.sh $@"
     }
   }
 }

@@ -8,7 +8,7 @@ This repository contains Typst source files for the Labyrinthe live role-playing
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, ImageMagick (for book covers), yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, ImageMagick and Ghostscript (for book covers), yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
 ```sh
 devbox run build                       # all books -> build/<book>.pdf
 devbox run build evolution-classes     # one book (the folder name under books/)

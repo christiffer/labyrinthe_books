@@ -9,7 +9,7 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `check-schemas.sh`: validates data files against their schemas (pre-commit and CI).
 - `compare.sh`: compares rendered pages with another git ref (`devbox run compare`).
 - `changes.sh` and `changes.py`: build PDFs with the rules changes since a release highlighted (`devbox run changes`).
-- `new-book.sh`: starts a book from a source rulebook PDF: the folder, `book.yaml`, `main.typ` and the cover (`devbox run new-book`).
+- `new-book.sh`: starts a book from a source rulebook PDF: the folder, `book.yaml`, `main.typ` and the cover (`devbox run new-book`; `COVER_NO_TEXT=1` renders page 1 without its text, for art drawn around the title).
 - `source.sh`: prints a book's source PDF as compact text, page by page, or a map of its pages (`devbox run source`).
 - `proof.sh` and `proof.py`: build a book and print the words that differ from the source pages it was transcribed from (`devbox run proof`).
 - `targets.sh`: list the reference targets (slugs) of a book, for writing references (`devbox run targets`; see `books/lib/refs.typ`).

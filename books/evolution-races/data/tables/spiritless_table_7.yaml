@@ -10,7 +10,8 @@ entries:
     stats:
       Available To: 1st Race Elf
       Cost: 350
-    description: Makes any one O or B class weapon +0 magical whilst the character uses it.
+    description: |-
+      <!-- include: /books/wizards-grimoire/data/post_8th/table_7/magical_empower_weapon.yaml#description -->
   - title: Extra Shadow Shift abilities
     stats:
       Available To: Dark Elf

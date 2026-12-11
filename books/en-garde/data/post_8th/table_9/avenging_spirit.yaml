@@ -4,4 +4,4 @@ stats:
   Cost: "90pts"
   Available To: "Unholy Champion"
 description: |-
-  As [Priest ability](#words-from-above:avenging-spirit) – see Words from Above sourcebook.
+  <!-- include: /books/words-from-above/data/post_8th/table_8/avenging_spirit.yaml#description -->

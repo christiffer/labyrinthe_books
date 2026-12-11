@@ -4,4 +4,4 @@ stats:
   Cost: "95pts*"
   Available To: "Unholy Champion."
 description: |-
-  As the [Evil Priest Ability](#words-from-above:hand-of-putrefaction) (see Words from Above)
+  <!-- include: /books/words-from-above/data/post_8th/table_8/hand_of_putrefaction.yaml#description -->

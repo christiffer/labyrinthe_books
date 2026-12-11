@@ -5,4 +5,4 @@ stats:
   T: 9
   Available To: Pathfinder, Assassin
 description: |-
-  1st blow of combat cuts through PAC.
+  <!-- include: /books/en-garde/data/post_8th/table_7/accuracy.yaml#description -->

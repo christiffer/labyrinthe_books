@@ -4,4 +4,4 @@ stats:
   Cost: "50pts"
   Available To: "Paladin, Unholy Champion, Grey Knight"
 description: |-
-  Cannot be raised as an undead unless willing.
+  <!-- include: /books/words-from-above/data/post_8th/table_7/fortified_spirit.yaml#description -->

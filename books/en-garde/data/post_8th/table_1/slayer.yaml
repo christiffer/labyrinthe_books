@@ -4,4 +4,4 @@ stats:
   Cost: "60pts"
   Available To: "Unholy Champion"
 description: |-
-  May permanently kill any already dead target in such a manner that a spiritual Restore Life will not work. Though other forms (such as a ‘mantic one) would. Has a range of touch and takes 10 seconds concentration/ritual to use.
+  <!-- include: /books/words-from-above/data/post_8th/table_3/slayer.yaml#description -->

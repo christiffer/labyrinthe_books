@@ -103,6 +103,9 @@ main {
   font-weight: 700;
 }
 .sidebar .chapters .here { margin-left: -2px; border-left: 2px solid var(--link); border-radius: 0 4px 4px 0; }
+/* The current chapter's sections, under its title. */
+.sidebar .sections { margin: 0.2rem 0 0.1rem; font-size: 0.875rem; font-weight: 400; }
+.sidebar .chapters .sections li { padding: 0.15rem 0 0.15rem 0.6rem; }
 .sidebar .edition { margin-top: 1.5rem; color: var(--muted); font-size: 0.875rem; text-align: center; }
 #search {
   margin-bottom: 1rem;

@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: The Stone Right Hand
+prerequisite: You are a non-weapons using class.
+description: |-
+  You have the services of a ritually created golem. This golem is a 4/4 troop that does not require food or billeting. If it is slain, you can expend one ritual (of any kind) and 500s as an action to revive it. You can only benefit from one The Stone Right Hand.

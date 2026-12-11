@@ -1,7 +1,7 @@
 #import "index.typ": index
 #import "markdown.typ": prose
 #import "refs.typ": anchor, anchor-id
-#import "theme.typ": header-fill
+#import "theme.typ": accent, header-fill
 
 // The cells of one power (`{title, stats, description}`, as power-entry()
 // takes) as an ability-table row: its Available To and Cost stats in their
@@ -566,4 +566,20 @@
       prose(data.description, h1-level: heading-level - 1),
     ),
   )
+}
+
+// A feature (`{title, prerequisite?, description}`): a titled entry with a
+// prerequisite line under its title, e.g. a Cities and Wilds archetype. The
+// prerequisite is in red italics, kept with the title and the description.
+#let feature-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  anchor-id(data)
+  index(data.title)
+  if "prerequisite" in data {
+    block(sticky: true, below: 0.65em, text(
+      fill: accent,
+      emph(prose(data.prerequisite)),
+    ))
+  }
+  prose(data.description, h1-level: heading-level - 1)
 }

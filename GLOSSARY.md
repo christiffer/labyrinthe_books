@@ -18,6 +18,7 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Magiocracial | The adjective of Magiocracy ("the great Magiocracial wars", "the Magiocracial states"). The source's "Magiocrial" and "Magiocracal" were normalised to it. (#118) | "Magiocratic" |
 | Mittlenacht, ’Nacht | A place (cities can fade to it). A proper noun: capitalised. (#118) | |
 | Night of Levity | An event and ritual of IM 979 (Amora's burning of knowledge). | |
+| Rovfugr | The Duidoin warrior class. En Garde's "Rovfuger" and "Rovfugar" were normalised to it. (#107) | "Rovfuger", "Rovfugar" |
 | Soothspaaken | A setting term (used of the Final Dawn). (#118) | |
 | The Rest | Short for Mordred's Rest, a city. (#118) | |
 | The Spiter | The title of Baldaraz Spite. Both names are right. (#118) | |

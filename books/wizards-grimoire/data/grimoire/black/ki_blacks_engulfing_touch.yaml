@@ -7,4 +7,4 @@ stats:
   Duration: "30 seconds"
   Verbal: "“Shadows of the night come forth and take this one into your realm...Engulf”"
 description: |-
-  **Description:** This spell covers the touched target in a magical shadow. They are held immobile as per a Magical Paralysis. It will end prematurely should the target be placed in Magical Light. The spell, once cast, will hang on the caster’s hands for up to 5 seconds. Immunity to Paralysis applies, and it is considered a listed stopping effect.
+  **Description:** This spell covers the touched target in a magical shadow. They are held immobile as per a Magical [Paralysis](#basic-handbook:stopping-effects). It will end prematurely should the target be placed in Magical Light. The spell, once cast, will hang on the caster’s hands for up to 5 seconds. Immunity to Paralysis applies, and it is considered a listed stopping effect.

@@ -8,7 +8,7 @@ Wizards have the ability to wear light and medium armour, however as per the sec
 
 Wizards may carry only two non-magical metallic items; each may be no bigger than a dagger. If they carry more they are unable to use their magical abilities at all. Note: Elven enchanted items do not count as magical items. Buckles, eyelets and ornaments such as jewellery are generally exempt from this rule.
 
-### Recognise Mana
+<h3 id="recognise-mana-ability">Recognise Mana</h3>
 
 This allows the wizard to discern if an item is magical or not. It has a 1" range, and allows the user to identify magic in any creature or object. If the target has a specific spell or spells present upon it, an exact mana level will be given in reply, and whether the magic is currently active or not. In the case of innately magical objects, such as a magical sword or a wizard, these are considered to be “Artefact Level”, indicating that their magic is strong but not a fixed quantity as a spell is.
 

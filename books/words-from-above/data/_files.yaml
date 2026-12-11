@@ -12,6 +12,8 @@
   - "/books/words-from-above/data/classes/basic/battle_priest.yaml"
   - "/books/words-from-above/data/classes/basic/crusading_priest.yaml"
   - "/books/words-from-above/data/classes/basic/spiritual_warrior.yaml"
+"faiths":
+  - "/books/words-from-above/data/faiths/church_of_night_and_day.yaml"
 "innates":
   - "/books/words-from-above/data/innates/innate_abilities.yaml"
 "life_scales":

@@ -11,7 +11,7 @@ The book you now hold in your hands is the third in an ongoing series of source 
 
 A decision was made by the staff to bring out the background to the Baronies and the Empire first (since obviously they were of more immediate need) and only now do we return to our original work, that which you have before you now.
 
-What you won't find in this book is a huge wealth of new classes. The Ishmaic's are not *that* far removed from their Imperial cousins and unlike the Baronies they haven't had centuries to develop too far down their own professional path.
+What you won't find in this book is a huge wealth of new classes. The Ishmaics are not *that* far removed from their Imperial cousins and unlike the Baronies they haven't had centuries to develop too far down their own professional path.
 
 Rather, this book covers the background, clans and the southern and central continent of the Seven Winds – there are tweaks, but very few out-and-out changes.
 

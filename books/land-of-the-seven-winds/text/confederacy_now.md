@@ -38,7 +38,7 @@ Labyrinthian merchants arriving with a cargo of metal swords would find such a b
 
 The richer Hetyan, those pre-eminent in their clan, have more metal and have more elaborate weaponry. Swords such as those seen in the Empire are common amongst the Ghalabhad, who have stronger links with the outside world and the Salahman who are gifted with metal by the other Clans for their continual conflict with the Athfanal. Cooking pots and skillets are valued highly and amongst the Hetyan the tinker smiths are extremely important, their work has often been a good, tradable resource.
 
-Metal armour is a sign of weakness and one which the Ishmaic's sneer at when they see the chainmail of the Empire.
+Metal armour is a sign of weakness and one which the Ishmaics sneer at when they see the chainmail of the Empire.
 
 Within the first five years of the founding of the Confederacy alternatives were found. The skins of large lizards of Ishma and especially the strong hides and ribs of the Sandwhales, provided the materials needed.
 

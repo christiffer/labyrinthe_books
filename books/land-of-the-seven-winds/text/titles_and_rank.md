@@ -1,4 +1,4 @@
-The Banished firmly rejected the titles of the Nobility from the Magocracies they fled - though it took only a few years for a similar class system to rise based upon power, charisma and deeds.
+The Banished firmly rejected the titles of the Nobility from the Magiocracies they fled - though it took only a few years for a similar class system to rise based upon power, charisma and deeds.
 
 The old ways went deep, the Banished still had a desire to rise and gain glory and soon the names and ranks of their foes, the Athfanal, came to be used so as to compare with the enemy.
 

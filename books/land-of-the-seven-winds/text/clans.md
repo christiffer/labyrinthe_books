@@ -22,7 +22,7 @@ Given the Galahbhad's warrior tradition it is not surprising that it was they wh
 
 The Galahbhad make the finest hide protection - indeed each person is brought up in the knowledge of how to care for the precious armour - the constant tiny repairs that protect the laminates. Without the years of practise and dedication to the talents needed the skilfully crafted hides peel and decay in a few days.
 
-The Galahbhad are definitely the most closely aligned Clan with the previous generations Labrynthian roots and any of the Ishmaics seen outside of the Confederacy in recent years will almost certainly have been from this Clan. Similarly, it is only from the Galahbhad that the Confederacies sailors are drawn.
+The Galahbhad are definitely the most closely aligned Clan with the previous generations Labyrinthian roots and any of the Ishmaics seen outside of the Confederacy in recent years will almost certainly have been from this Clan. Similarly, it is only from the Galahbhad that the Confederacies sailors are drawn.
 
 When the population grew large enough to form a concept of 'nation', Astolay took on the powers of a City Spirit and truly became the Confederacy. General Astolay died and He-Who-Is-Ishmael rose from the blood that spilt from his sacrificial wounds.
 
@@ -98,7 +98,7 @@ These scars reveal a lot about the individual Salahman. The left side of their f
 
 Only elementals of greater power than can normally be summoned are included in this (10th level Elemental or higher). These marks are only gained from a personal, not a group, kill. Some of their number spend more time in the tunnels of the Athfanal than in the deserts of their adopted homeland and other Clans worry that they take on too many of the traits of the enemy. Displaying the captured wealth of the Athfanal, they appear similar in appearance to them, even adopting the weapons and tactics of the Athfanal themselves.
 
-The Salahman tolerate the other Clans but have no time at all for outsiders - they would not even acknowledge the presence of Labrynthians if they found themselves in the same room, unless those people had proved themselves against the Athfanal. The other Clan's tend to send them food and gifts in order that more of the Salahman can continue the fight. After all, it is in the interest of the other Clans of the Confederacy that they themselves are not drawn into conflict more than they have to be, and since the Salahman are so willing...
+The Salahman tolerate the other Clans but have no time at all for outsiders - they would not even acknowledge the presence of Labyrinthians if they found themselves in the same room, unless those people had proved themselves against the Athfanal. The other Clan's tend to send them food and gifts in order that more of the Salahman can continue the fight. After all, it is in the interest of the other Clans of the Confederacy that they themselves are not drawn into conflict more than they have to be, and since the Salahman are so willing...
 
 Much of the contact with the Salahman is maintained through the Rainfinders who journey at will throughout the Confederacy and are as respected by the Salahman as they are elsewhere.
 

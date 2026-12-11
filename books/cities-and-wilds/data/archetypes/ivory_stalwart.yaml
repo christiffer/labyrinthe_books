@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Ivory Stalwart
+prerequisite: You have Ivory as a colour or you are an Ivory magical creature.
+description: |-
+  The first troop in your party gets +0/+2 at all times.

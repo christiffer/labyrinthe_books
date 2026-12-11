@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Monster Slayer
+prerequisite: You are a weapon using class.
+description: |-
+  Whenever you slay an individual monster in the Wilderness, you gain an additional 10s per level of the monster. Whenever you clear a monster camp in the Wilderness or a level of a structure in the Wilderness that had monsters in it, you gain an additional 100s per level of the highest level monster that was in it.

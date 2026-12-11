@@ -50,3 +50,9 @@
   description: |-
     This ability grants immunity to an "offensive effect" if that "effect" has no published immunity or resistance available which is not a spell/miracle/Racial Ability etc. e.g. "Turn to Toad spell, regardless of resistance" would be blocked but "Turn to Toad, UNLESS immune to involuntary shape shifting owned" would not be, since a resistance is available.\
     May be used 3 times per day only, each use granting immunity to the specific effect for 5 minutes and must be declared within 2 seconds of suffering the effect.
+- title: ¼ Effect Second Element
+  index: Second Element!¼ Effect
+  stats:
+    Available To: All
+    Cost: 175
+  description: ¼ Effect second Element.

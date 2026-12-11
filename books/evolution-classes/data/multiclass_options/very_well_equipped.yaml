@@ -46,10 +46,10 @@ versions:
     levels:
       - level: 1
         description: |-
-          Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion antidotes (as handbook) per level of multiclass, which are adventure temp only (no cards issued) (5, ∞). Potions from this class may be distilled if the Distilling skill is owned.
+          Starts each adventure with one dose of any of [Blindness, Dumbness, Paralysis, Deafness or Sleep II potion antidotes](#at-the-sharp-end:general-potions) (as handbook) per level of multiclass, which are adventure temp only (no cards issued) (5, ∞). Potions from this class may be distilled if the Distilling skill is owned.
       - level: 2
         description: |-
-          Starts each adventure with one dose of any of Blindness, Dumbness, Paralysis, Deafness or Sleep II potion (as handbook) per level of multiclass, as above (5, ∞).
+          Starts each adventure with one dose of any of [Blindness, Dumbness, Paralysis, Deafness or Sleep II potion](#at-the-sharp-end:general-potions) (as handbook) per level of multiclass, as above (5, ∞).
       - level: 3
         description: |-
           Starts each adventure with two doses of any of Strength, Dexterity or Endurance potions per level of multiclass, as above. (20, ∞).

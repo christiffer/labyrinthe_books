@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Expertise Aerie’s Foul Feast"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Deserts"
+description: |-
+  Enhances a single casting of [Aerie’s foul feast](#aerie-s-foul-feast) so that the healing gained from it is doubled (not with other increases in effect). A second innate may be purchased on table 8 by first class druidic classes.

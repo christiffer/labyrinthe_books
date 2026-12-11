@@ -14,13 +14,13 @@ Deep in the south-eastern area of Sellaville is a vast and ancient burial ground
 
 ## Bromsgrove
 
-Sitting in the south of the Empire, close to the Kiresh Mar pass the Barony gained fame in the early part of the Age. Mercenaries uncovered a plot being spun by a Schtoy Baron, Fey Prince, and several local lords to overthrow and kill Duke Batholomew and blame the killing on the Baronies. The man at the centre of the plot, Baron Bromsgrove was unveiled and defeated. The Barony passed to Nathaniel, who became its Baron.
+Sitting in the south of the Empire, close to the Kiresh Mar pass the Barony gained fame in the early part of the Age. Mercenaries uncovered a plot being spun by a Schtoy Baron, Fey Prince, and several local lords to overthrow and kill Duke Bartholomew and blame the killing on the Baronies. The man at the centre of the plot, Baron Bromsgrove was unveiled and defeated. The Barony passed to Nathaniel, who became its Baron.
 
 The Barony, close to the Brandins, still forms a point of strategic importance for the Empire. And mercenaries regularly travel there to head into the Brandins and hunt great beasts said to reside there.
 
 ## Eldith
 
-The Barony of Eldith is found in the south west corner of the Empire. It shares its southern border with Schtoy of the Baronies, however running across the no-man's land between them are the tall and imposing Brandin Mountains with few passes through. Schtoy was known for raiding frequently cross the mountains in search of plunder. Two weeks walk to the east is the closest Imperial City of Sellaville. Walking north out of the Barony you will soon enter the barren misty lands of the Barrowdells.
+The Barony of Eldith is found in the south west corner of the Empire. It shares its southern border with Schtoy of the Baronies, however running across the no-man's land between them are the tall and imposing Brandin Mountains with few passes through. Schtoy was known for raiding, frequently crossing the mountains in search of plunder. Two weeks walk to the east is the closest Imperial City of Sellaville. Walking north out of the Barony you will soon enter the barren misty lands of the Barrowdells.
 
 Eldith itself is largely covered by forest that spreads from the Brandin Mountains, named the Evergreen Forest, it was a dark and beautiful place once. At the centre of the Forest is the Tree of Life, a huge oak that towers above all other trees, and some ten miles from it, still surrounded in forest, lies the village of Evergreen itself now a refuge for the Old Ways.
 
@@ -42,11 +42,11 @@ The Shadowdells has recently been married by Tarquin Stoneheart, severing the la
 
 For nearly 2 years from IM1014 to IM1016 a shifting supernatural dome formed around the boundary of the Shadowdells, known now to be linked with the demonic portal that opened around the time it appeared. Its influence changed over time, as did its size, and the boundary of the dome encroached on the lands around it. At the same time the demonic forces still bound to serve an ancient Magiarch started to travel through from their home plane, as part of a plan to be ready to serve him when his shooting star prison was to return to the area.
 
-A band of mercenaries heroically battled their way through the demonic forces that had flooded through the portal in the Shadowdells and met with the coven of witches who acted as supernatural guardians of the land, slew the corrupted place spirit of the ’Dells after the witches had severed his link with the land — allowing him to be reborn without his corruption They then stormed the demonic force's underground lair at the Heart of the Dells, and Bartimaeus — Champion of the Ivory Drake, fought an epic battle with their dark general. After calling upon his very vitae for renewed power, he slew the Demonic Lord before breaking the rite keeping the portal open to the dark and desolate demonic plane the Shadowdells had been linked with.
+A band of mercenaries heroically battled their way through the demonic forces that had flooded through the portal in the Shadowdells and met with the coven of witches who acted as supernatural guardians of the land, slew the corrupted place spirit of the ’Dells after the witches had severed his link with the land — allowing him to be reborn without his corruption. They then stormed the demonic force's underground lair at the Heart of the Dells, and Bartimaeus — Champion of the Ivory Drake, fought an epic battle with their dark general. After calling upon his very vitae for renewed power, he slew the Demonic Lord before breaking the rite keeping the portal open to the dark and desolate demonic plane the Shadowdells had been linked with.
 
 A few days later and inhabitants from the rural lands started to arrive at the City, telling tales of how the supernatural dome that surrounded the Shadowdells had disappeared, and how demons had started venturing out from within — though without any seeming order.
 
-The remains of the demonic army were left trapped in The Shadowdells after their general was slain and the portal to their home world closed
+The remains of the demonic army were left trapped in The Shadowdells after their general was slain and the portal to their home world closed.
 
 It is now a vibrant and lush area, almost jungle like. It is strong in the powers of nature and with a powerful network of ley-lines constantly moving throughout the land to its Place Spirit, Braghorn.
 
@@ -76,6 +76,6 @@ Once a place left to the most foolhardy of adventurers, swiftly forgotten, in re
 
 For those that survive, it is a place with a rich history and countless places to explore. From the annual Quarryingheath Market "Scarecrow Smackdown", to the restored Glorianave ritual chambers of Taltasir, to the peaks of the Dragonspine mountains, to the temple at Sorcha's Cross, to the now silent Heart of the Eternal Stand and to many many more, there is always somewhere to find adventure within the Dales.
 
-The faiths of the Dales are equally varied, from those of Sorcha, who see life as a series of struggles, none too great or too dangerous to be overcome; to those of Lazar who believe in metamorphosis, redemption and evolution; to those of Helak who lazily, but effectively, oppose the undead, even on "no violence Sunday".
+The faiths of the Dales are equally varied, from those of Sorcha, who see life as a series of struggles, none too great or too dangerous to be overcome; to those of Lazar who believe in metamorphosis, redemption and evolution; to those of Helak who lazily, but effectively, oppose the undead, even on "no violence Sunsday".
 
 All in all the Dales have a fearsome reputation but are a place in which adventurers can always find myth, intrigue and some would say, a healthy amount of danger.

@@ -50,7 +50,7 @@ Perhaps only Deci is less Imperial than Miere.
 
 When the city emerged from the ’Nacht in late 1017 the majority of its larger buildings were in ruins. The Citadel remained intact, as did the Salt Miners guild in the east of the city.
 
-The Port, while damaged, survived the time in the ’nacht remarkably well and is already fully repaired. Within the Southern Quarter the large boatyards of the Shipwrights exist. While not as large as those in Bildteve or Scarlene, they produce faster, if slightly smaller, ocean going vessels.
+The Port, while damaged, survived the time in the ’Nacht remarkably well and is already fully repaired. Within the Southern Quarter the large boatyards of the Shipwrights exist. While not as large as those in Bildteve or Scarlene, they produce faster, if slightly smaller, ocean going vessels.
 
 ### Taverns
 
@@ -68,7 +68,7 @@ A run down battered old tavern. It somehow has survived throughout all of the pr
 
 #### The Octoshark Tavern
 
-Named after the giant stuffed Octoshark that sits on the wall. The creature was some sort of twisted mittlenacht beast that the owner, a retired mercenary called Kelvax, slew. He decided that he could never top it so set up the tavern, put it on the wall, and the tale has been making him money ever since.
+Named after the giant stuffed Octoshark that sits on the wall. The creature was some sort of twisted Mittlenacht beast that the owner, a retired mercenary called Kelvax, slew. He decided that he could never top it so set up the tavern, put it on the wall, and the tale has been making him money ever since.
 
 Open to, and indeed encouraging of, mercenaries the place has a warm feel to it, and in the evenings is filled with the sounds of bar brawls and shouting.
 
@@ -136,7 +136,7 @@ Realising the danger posed to Port Miere the Empire quickly set about sending me
 
 There they discovered that Port Miere was full of anomalies, almost fifty in total - a variety of strange phenomena from convergences to temporal bubbles and many more. The largest of these was located in Salas's ritual chamber, deep beneath the Citadel itself. Investigation revealed that these anomalies each had an anchor, an object or person who held the anomaly together - once dead or resolved, that anchor's power would fade and the anomaly with it.
 
-Amidst many other problems in the city, multiple groups of mercenaries worked throughout the year to resolve the anomalies. Along the way they made unlikely allies in the Reaver's Chosen Five, and an enemy in the one of them that had sold his soul to the Shadow of the First Evil - Louhi, the Eternal Darkness. Killed by mercenaries at the Dawn, he had been resurrected by his sister Achramas, who had once been the Spear of the Reaver Lord. It was Louhi who was the anomaly for the anchor for Salas's ritual chamber.
+Amidst many other problems in the city, multiple groups of mercenaries worked throughout the year to resolve the anomalies. Along the way they made unlikely allies in the Reaver's Chosen Five, and an enemy in the one of them that had sold his soul to the Shadow of the First Evil - Louhi, the Exalted Darkness. Killed by mercenaries at the Dawn, he had been resurrected by his sister Achramas, who had once been the Spear of the Reaver Lord. It was Louhi who was the anchor for the anomaly of Salas's ritual chamber.
 
 Eventually the mercenaries had resolved almost all of the anomalies. All that remained to secure Port Miere was to kill Louhi, the Exalted Darkness - but to kill him outside the anomaly would be to render it impossible to close. So they lured him into a trap, thus tricked, Louhi died at their hands, the largest anomaly resolved.
 

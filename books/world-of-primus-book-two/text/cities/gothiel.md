@@ -124,7 +124,7 @@ To the north of Gothiel, even beyond the Greenwood, is Ockley Village which is t
 
 #### Magefold Mount
 
-Newly arrived, even for the city. The village sits to the west of the city, on what was once the borders of Kessleharn and Seval. It was drawn back from the Mittlenacht by the efforts of the Catskinners in 1013. It is slowly integrating with the city as a whole. The village is home to a Shrine to the Dead Heroes, though over-all is filled with nice people. The village is watched by an angel, thought the village call it a hero, that assaults any undead that approach, It is also believe be hunting the Great Black Anchor. The village is popular with the city's ritualists as it sits on a well of raw elemental power that can be used to enact rites.
+Newly arrived, even for the city. The village sits to the west of the city, on what was once the borders of Kessleharn and Seval. It was drawn back from the Mittlenacht by the efforts of the Catskinners in 1013. It is slowly integrating with the city as a whole. The village is home to a Shrine to the Dead Heroes, though over-all is filled with nice people. The village is watched by an angel, though the village calls it a hero, that assaults any undead that approach. It is also believed to be hunting the Great Black Anchor. The village is popular with the city's ritualists as it sits on a well of raw elemental power that can be used to enact rites.
 
 #### Upman Lowing
 
@@ -132,7 +132,7 @@ A small village that is home to an emerald mine, the main trade of the village. 
 
 #### Tomey Marsh
 
-Yet further away, touching on the Rothril Fens is Tomey Marsh. A small village that is dedicated to fen mining. They drag peat, and anything they find, from the marsh. The village has been here for decades, previously serving Kessleharn. The people are cautious of the city still, mostly because of the fanatical nature of some of the priests. Stories say that the village was once the gateway to a great fey realm, but the guardian of the realm was slain which causes the path to seal. The ghost of this creature can be heard in the marsh, and on some rare nights even seen. Few consider this to be more than folklore, but the occasional explorer and hunter come to find out for themselves.
+Yet further away, touching on the Rorthril Fens is Tomey Marsh. A small village that is dedicated to fen mining. They drag peat, and anything they find, from the marsh. The village has been here for decades, previously serving Kessleharn. The people are cautious of the city still, mostly because of the fanatical nature of some of the priests. Stories say that the village was once the gateway to a great fey realm, but the guardian of the realm was slain which causes the path to seal. The ghost of this creature can be heard in the marsh, and on some rare nights even seen. Few consider this to be more than folklore, but the occasional explorer and hunter come to find out for themselves.
 
 #### Stowerly Cross and Star Haven
 
@@ -152,7 +152,7 @@ This first challenge to face the city came in late 1007. A great force of silver
 
 #### Magefold Appears
 
-It was early summer in 1013 when Magefold mount re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
+It was early summer in 1013 when Magefold mount re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the Mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
 
 #### The Pine Attack
 

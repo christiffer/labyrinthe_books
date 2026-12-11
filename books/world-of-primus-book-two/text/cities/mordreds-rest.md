@@ -42,7 +42,7 @@ The other source of trade for the City is with the Land of Legend through the st
 
 ### Craft Guilds of Note
 
-The city was quick to establish the Foundation Guilds and ensure their presence was welcomed. Then the Warsmiths were formed. Dispute exists within the guild if its centre is in Deci or Mordred's rest. Those of Mordred's rest point out that Jander runs the Warsmiths, and as Knight of the Land he clearly answers to the Lord Knight, and so Mordred's Rest, while smaller, is the superior guild because it is within the City of the Knights.
+The city was quick to establish the Foundation Guilds and ensure their presence was welcomed. Then the Warsmiths were formed. Dispute exists within the guild if its centre is in Deci or Mordred's Rest. Those of Mordred's Rest point out that Jander runs the Warsmiths, and as Knight of the Land he clearly answers to the Lord Knight, and so Mordred's Rest, while smaller, is the superior guild because it is within the City of the Knights.
 
 While not guilded in a traditional sense those skilled in building walls, fortifications, and siege engines gather in the city. Organised as many a guild is they hold significant power, and are much sought after by the Nobility and the Bastion.
 
@@ -104,7 +104,7 @@ No city can rival the Rest's ties to mercenaries. Founded by, and around, the mo
 
 Outside the ’Rest itself Mordred's Rest is much like the remainder of the Heartlands, open plains dotted with forests. It stretches as far south as the borders of Scarlene, across to the Dark Forest, and even to parts of the Eastern Coast. Scores of farmsteads and hamlets litter the countryside, some have grown to a reasonable size.
 
-#### Ander's Mill, Fellows Abbey, and Levelled Hill
+#### Ander's Mill, Fellow's Abbey, and Levelled Hill
 
 A triangle of settlements can be found to the south of the city. At the northern point is Ander's Mill a village on the river Eichian. It is based on a large water mill, and a couple of wind mills. While it has its own farms for the most part it imports wheat from the farms to the south of it, Fellow's Abbey and The Levelled Hill. The Abbey and Hill sit perhaps two miles apart. Fellow's Abbey set on the side of a large hill. Atop the hill sits the ruins of an old abbey. The Levelled Hill is just that, a village upon what is a levelled hill. The ruins of an old keep can be found around the village. Both settlements have sprawling farms around them, the furthest a clear day's walk from the villages themselves. The lands are held by House Bless.
 
@@ -136,7 +136,7 @@ Mordred's Rest has survived the Third Age better than most cities. Perhaps the d
 
 #### The Knights of Dark Renown and Legend (1004-1009)
 
-A rip appeared in the heart of the ’Rest, a portal to Legend. A squire from the Knights within Legend, a man called the Keeper of the Ways, arrived seeking aid. It seems that in the years since the Knights had last travelled there Imrazil had been attacked and the land was falling into the hands of the Knights of Renown. While the battle was mostly fought in Legend Mordred's Rest felt its presence. Over the five years of conflict the city sent weapons, and food, to Jayrek's Stand in Legend to aid in the battle.
+A rip appeared in the heart of the ’Rest, a portal to Legend. A squire from the Knights within Legend, a man called the Keeper of the Ways, arrived seeking aid. It seems that in the years since the Knights had last travelled there Imrazil had been attacked and the land was falling into the hands of the Knights of Dark Renown. While the battle was mostly fought in Legend Mordred's Rest felt its presence. Over the five years of conflict the city sent weapons, and food, to Jayrek's Stand in Legend to aid in the battle.
 
 The village of Am Na Nog was also saved from the Witches of Legend in 1006 and now forms a key part of the city's rural lands.
 

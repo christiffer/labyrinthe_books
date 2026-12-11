@@ -30,11 +30,11 @@ Set in the north west of the island a reasonable size lake amidst a pine forest.
 
 A set of caves upon the island that lead deep into the earth. It is here that the hatcheries of the House's Dragons were found in the decades gone by. Now they sit empty, waiting to be filled anew.
 
-## Dem' Oristel
+## Dem'Oristel
 
-Deep within the fens around Rothril lie entrances to a thousand miles of twisting interconnected caves, snaking their way through the damp rock of the area. Some are man-made, but most are the natural fissures that snake throughout the Empire. The surface lands crawl with ghouls, trolls, orcs and the giant insect-like creatures native to the area.
+Deep within the fens around Rorthril lie entrances to a thousand miles of twisting interconnected caves, snaking their way through the damp rock of the area. Some are man-made, but most are the natural fissures that snake throughout the Empire. The surface lands crawl with ghouls, trolls, orcs and the giant insect-like creatures native to the area.
 
-A mile and more beneath the surface however, and the spider-webs start to appear along with a wide variety of interesting mushrooms and faintly luminescent plants, marking the beginnings of the Drowe city of Dem'Orristal.
+A mile and more beneath the surface however, and the spider-webs start to appear along with a wide variety of interesting mushrooms and faintly luminescent plants, marking the beginnings of the Drowe city of Dem'Oristel.
 
 This is no giant cavern set with twinkling lights, rather collections of fortified tunnels collapsed or warded by clusters of families, strung out in their own lairs. Some are well appointed, carved and beautiful, filled with treasures and luxury. Others hold a quavering family huddled around a single blanket on a stone floor against the ever-present chill.
 
@@ -74,7 +74,7 @@ They also have intermittent visits from priests and mages of the Grand Abbey, al
 
 Little Hollow itself is the neat and domestic home to around 250 to 300 halflings, numbering all manner of professions from farmers to smiths, tinkers to toymakers, chandlers and tailors. Locals pride themselves on their pipe weed, although making home brew is another favourite past time.
 
-There is a town council who generally follow the "If it's not broken, then it don't need fixing" school of governance, and also the women's circle, which although it doesn't hold any power as such is itself – has been described as "Nothin' short of a force o' nature" by more than one male resident (usually if they have any sense – very quietly). They are unofficially responsible for the bustling - and ever expanding Little Hollow social calendar.
+There is a town council who generally follow the "If it's not broken, then it don't need fixing" school of governance, and also the women's circle, which, although it doesn't hold any power as such, has been described as "Nothin' short of a force o' nature" by more than one male resident (usually if they have any sense – very quietly). They are unofficially responsible for the bustling - and ever expanding Little Hollow social calendar.
 
 There is also one Shire Reeve who works every other Tuesday and Thursdays, and a gaol – which is usually full to the brim (of home brewing equipment, or pipe weed drying racks).
 

@@ -6,7 +6,7 @@ Some of these form part of the Empire; others stand separate to it, nations in t
 
 This is a realm steeped in history, deep in the Brandin Mountains, both above and below ground. The pathways to this realm are protected and hidden by the land itself and the Queen of the realm alone has the power to open them to who she so wishes.
 
-Home of the Dwarves, a stubborn and proud group, yet loyal even noble friends if ever one can gain their trust. The dwarves worship the Soul Forger, a goodly deity of stone, earth and forge and they revere the mountain's heart. Despite the fact they follow a generally goodly deity some of the dwarves of the Kingdom are more neutral in their outlook, but none are evil. They are great believers in doing what is necessary and this sometimes conflicts with their general good nature but does not stop them.
+Home of the Dwarves, a stubborn and proud group, yet loyal, even noble, friends if ever one can gain their trust. The dwarves worship the Soul Forger, a goodly deity of stone, earth and forge and they revere the mountain's heart. Despite the fact they follow a generally goodly deity some of the dwarves of the Kingdom are more neutral in their outlook, but none are evil. They are great believers in doing what is necessary and this sometimes conflicts with their general good nature but does not stop them.
 
 The city is ruled by Queen Gerehax, an experienced mercenary and disciple of the Soul Forger. They sit apart from the Empire, and the Baronies, a nation in their own right.
 

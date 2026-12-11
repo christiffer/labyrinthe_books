@@ -26,7 +26,7 @@ The Western Quarter is perhaps what makes Scarlene unique. The majority of the T
 
 ### Religion
 
-Under the Governorship of Gysmo in the early years of the Third Age the city made an effort to set aside the normal bickering of faiths and instituted the Scarlene Accords. Any faith wishing a temple within the city had to sign up to these accords. The Accords were a broad pledge to deal with issues with words and not violence. Until the Void War of 1004 this led to the strange sight of the Morgoth Cathedral sitting across the street from the Shaehan Temple. Despite his retirement the Accords have remained in place and continue to provide a degree of stability in the city with the people viewing them as a welcome barrier against the overbearing effects of religion across the Empire. The result is people tend to follow more than one religion in the city.
+Under the Governorship of Gysmo in the early years of the Third Age the city made an effort to set aside the normal bickering of faiths and instituted the Scarlene Accords. Any faith wishing a temple within the city had to sign up to these accords. The Accords were a broad pledge to deal with issues with words and not violence. Until the Void War of 1002 this led to the strange sight of the Morgoth Cathedral sitting across the street from the Shaehan Temple. Despite his retirement the Accords have remained in place and continue to provide a degree of stability in the city with the people viewing them as a welcome barrier against the overbearing effects of religion across the Empire. The result is people tend to follow more than one religion in the city.
 
 ### Law and Order
 
@@ -60,7 +60,7 @@ A Bastion of loyalty to the Empire this has been driven in over the last two dec
 
 ### Structures of Note
 
-The port is perhaps the most impressive of places within the city. Made of marble and stretching out into the ocean it can easily hold 20 ships in dock, with more space not far out to sea to moor safe from the tidal dangers. The Central Quarter is home to the city's university. A large building with many chambers. It can easily hold 500 students for lessons at any time. It also has a large collection of ancient texts and tablets that survived the Night of Levity. The Eastern Quarter has numerous temples within in but the largest remains the Hallowed Temple of Talthar that is set away from the evil faiths. Finally within the Northern Quarter sits the Palace of the Golden Princes, a large sprawling Estate, walled within the quarter's walls. The entrance has large golden gates always protected by some of the best trained guards in the city. The city is also home to the Guardians of the Cosmic Balance. Their large, bland, grey structure sits just outside the city sealed behind its own walls. Few travel to it, and they rarely travel out of it.
+The port is perhaps the most impressive of places within the city. Made of marble and stretching out into the ocean it can easily hold 20 ships in dock, with more space not far out to sea to moor safe from the tidal dangers. The Central Quarter is home to the city's university. A large building with many chambers. It can easily hold 500 students for lessons at any time. It also has a large collection of ancient texts and tablets that survived the Night of Levity. The Western Quarter has numerous temples within it but the largest remains the Hallowed Temple of Talthar that is set away from the evil faiths. Finally within the Northern Quarter sits the Palace of the Golden Princes, a large sprawling Estate, walled within the quarter's walls. The entrance has large golden gates always protected by some of the best trained guards in the city. The city is also home to the Guardians of the Cosmic Balance. Their large, bland, grey structure sits just outside the city sealed behind its own walls. Few travel to it, and they rarely travel out of it.
 
 ### Taverns of the City
 
@@ -110,7 +110,7 @@ Of course, as a city of trade, all of this changes when the Mercenary is spendin
 
 The Lands of Scarlene stretch 4-5 days travel to the north reaching the borders of Mordred's Rest, south to the Tor Marsh, and west till they touch upon the Dark Forest.
 
-The land is home to numerous mittlenacht paths that make travel easy. These are safer than most places in the Empire, not least due to the efforts of the City in the mid 990's to make them safe for use by mercenaries, and to allow the Legions to respond quickly to any threats from the Dark Forest or the south. Knowledge of many of these paths has been lost but local Tinkers and Traders still use them to great effect.
+The land is home to numerous Mittlenacht paths that make travel easy. These are safer than most places in the Empire, not least due to the efforts of the City in the mid 990's to make them safe for use by mercenaries, and to allow the Legions to respond quickly to any threats from the Dark Forest or the south. Knowledge of many of these paths has been lost but local Tinkers and Traders still use them to great effect.
 
 #### Ander's Mill
 
@@ -118,7 +118,7 @@ A quaint, almost idyllic, village. It sits on a small river and is dominated by 
 
 #### County of Lochmere
 
-A Barony drawn to Scarlene from the mittlenacht in 1012 by Petulia Hylos. The people had spent a hundred years in the ’nacht so are hardy folk. The land is now expanding, and has been recognised as a County. It is rapidly turning into a thriving farming estate and the village within is growing.
+A Barony drawn to Scarlene from the Mittlenacht in 1012 by Petulia Hylos. The people had spent a hundred years in the ’Nacht so are hardy folk. The land is now expanding, and has been recognised as a County. It is rapidly turning into a thriving farming estate and the village within is growing.
 
 #### Farthing Reach
 
@@ -160,7 +160,7 @@ Some suggest that whatever happened to the Tor Marsh is the reason the area has 
 
 ### Scarlene in the Third Age
 
-The city has been a hive of mercenary activity over the Third Age, exploring the Tor Marsh, investigating the Dark Forest, even the hidden coves that touch on the ’nacht.
+The city has been a hive of mercenary activity over the Third Age, exploring the Tor Marsh, investigating the Dark Forest, even the hidden coves that touch on the ’Nacht.
 
 #### The Scarlene Accords
 

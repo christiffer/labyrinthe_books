@@ -8,12 +8,12 @@ Removing a Marque once given is extremely difficult, and anything short of treas
 
 ## Merchant houses
 
-Powerful bodies that control the trade between cities. Often holders of the Cerus Marque this is not always the case. The greatest of them wield as much power as some of the smaller noble houses, and are often richer than the more powerful ones. It is of little surprise then that Earl Duff is a successful Merchant in his own right. The Merchants have little to do with the common mercenary's fares such as potions or single suits of armour, they deal in quantities of thousands. Feeding a village, equipping an army, or ensuring a new fort is built.
+Powerful bodies that control the trade between cities. They are often holders of the Cerus Marque, though this is not always the case. The greatest of them wield as much power as some of the smaller noble houses, and are often richer than the more powerful ones. It is of little surprise then that Earl Duff is a successful Merchant in his own right. The Merchants have little to do with the common mercenary's fares such as potions or single suits of armour, they deal in quantities of thousands. Feeding a village, equipping an army, or ensuring a new fort is built.
 
 ## Traders
 
-Lone figures, or small groups, they normally operate between rural settlements and the local cities. Travelling the roads they buy up a farmer's crop, or the fabric a village produces in the evening. Some have become extremely successful and managed to go onto form a Merchant House of their own.
+Lone figures, or small groups, they normally operate between rural settlements and the local cities. Travelling the roads they buy up a farmer's crop, or the fabric a village produces in the evening. Some have become extremely successful and managed to go on to form a Merchant House of their own.
 
 ## Bargees
 
-While not new they found a resurgence in the late 990's. Based in Alguz the Bargee guild was restored and it allowed for smaller traders to hire space on a barge to have their goods shipped down the rivers to another city where a better price can be had.
+While not new they found a resurgence in the late 990's. Based in Alguz the Bargees guild was restored and it allowed for smaller traders to hire space on a barge to have their goods shipped down the rivers to another city where a better price can be had.

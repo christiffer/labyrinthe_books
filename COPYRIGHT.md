@@ -8,6 +8,7 @@ The rules, the text and the artwork of the Labyrinthe rulebooks are © The Labyr
 
 - everything in each book's folder, `books/<book>/` (chapters, `text/`, `data/`, `assets/` and `book.yaml`);
 - `books/lib/assets/` (the Labyrinthe logo);
+- `GLOSSARY.md` (the setting's terms and names);
 - the PDFs and web site built from them.
 
 You may read them and build the books from this repository for your own use, but don't republish, sell or adapt them without the club's permission.

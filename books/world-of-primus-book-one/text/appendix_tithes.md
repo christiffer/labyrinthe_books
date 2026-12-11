@@ -6,7 +6,7 @@ This is done by a CC contract. Anyone can do it, but Nobles will find it a lot e
 
 The question is presented by applying as usual and once the CC is completed it will be published in the Almanac.
 
-What a Tithe can do is almost unlimited, but the number of CP's required will represent the difficulty in getting it called.
+What a Tithe can do is almost unlimited, but the number of Campaign Points required will represent the difficulty in getting it called.
 
 Once published in the Almanac there is a 6-8 week window to cast votes, this is done by email, and the deadlines will be listed with the Tithe.
 
@@ -34,11 +34,11 @@ A rank 10 Noble Repudiare gains 5 votes, however if they were also a rank 10 Nob
 
 **Extra Votes:** These are based on titles owned, or Imperial Positions held. Only one set of extra votes can be claimed so only the highest number applies.
 
-**5 Extra votes** – The character is a member of the Senate.\
-**4 Extra votes** – Character holds the Imperial title Duke, or is a Senatorial Reeve (as listed in the Almanac).\
+**5 Extra Votes** – The character is a member of the Senate.\
+**4 Extra Votes** – Character holds the Imperial title Duke, or is a Senatorial Reeve (as listed in the Almanac).\
 **3 Extra Votes** – Character is the head of a Guild with three tiers of benefits, holds the Imperial Title of Earl, is a city Governor, or holds a named position within the Inquisition (Malefactum, Spiratus etc.) or equivalent (e.g. Warden for the Bastion).\
 **2 Extra Votes** – Character is the head of a Guild with two tiers of benefits, is the Head of a recognised Imperial Legion (listed in the Almanac) or holds the Imperial Noble title of Count (or equivalent).\
-**1 Extra Votes** – Character holds a recognised city position below governor, or is the head of a Guild with one tier of benefits, or is an Imperial Baron as listed in the Almanac.
+**1 Extra Vote** – Character holds a recognised city position below governor, or is the head of a Guild with one tier of benefits, or is an Imperial Baron as listed in the Almanac.
 
 It is then possible to gain more Votes through CC contracts and the like.
 

@@ -3,18 +3,7 @@ title: Retrained Psi-Scout
 description: |-
   A crazed and dangerous individual captured by the Imperial Seers, or a free willed individual forced into a trained ideal. Whatever it was the individual was previously a Psi-Scout that has been trained as something else…
 
-  The Psi-Scout neuronics are:
-
-  | Level | Neuronic | Life Point Cost |
-  | :-: | --- | :-: |
-  | 1 | [Auric Colour](#auric-colour) | 1 |
-  | 2 | [Neuronic Penetration](#neuronic-penetration) | 3 |
-  | 3 | [Neuro Balance](#neuro-balance) | 6 |
-  | 4 | [Artefact Study](#artefact-study) | 6 |
-  | 5 | [Neuro-Mastery](#neuro-mastery) | 9 |
-  | 6 | Neuro-Cosmic Flare | 9 |
-  | 7 | [Neuro-Synaptic Jump](#neuro-synaptic-jump) | 12 |
-  | 8 | [Neuro-Planar Vortex](#neuro-planar-vortex) | 18 |
+  The Psi-Scout neuronics are [Auric Colour](#auric-colour), [Neuronic Penetration](#neuronic-penetration), [Neuro Balance](#neuro-balance), [Artefact Study](#artefact-study), [Neuro-Mastery](#neuro-mastery), [Neuronic Flare](#neuronic-flare), [Neuro-Synaptic Jump](#neuro-synaptic-jump) and [Neuro-Planar Vortex](#neuro-planar-vortex).
 stages:
   - stage: One
     cost: 100pts

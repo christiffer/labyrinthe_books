@@ -11,3 +11,13 @@
 == City Council Capital Buildings
 
 #each-file(files, "council_buildings", levelled-entry)
+
+== Non-Governmental Capital Buildings
+
+#prose(read("../text/capitals_non_governmental.md"))
+
+#each-file(files, "other_capital_buildings", levelled-entry)
+
+== City Council Members
+
+#prose(read("../text/council_members.md"))

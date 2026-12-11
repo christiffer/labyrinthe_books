@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "10th Level Mana and Casting"
 stats:
   Available To: "1st Class High Wizard"

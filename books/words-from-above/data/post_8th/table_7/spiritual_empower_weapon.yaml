@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Spiritual Empower Weapon"
 stats:
   Available To: ["ALL", "1st-class or Pathed priests only", "1st-class Spiritual Warriors only"]

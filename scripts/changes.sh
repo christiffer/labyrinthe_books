@@ -50,8 +50,8 @@ mkdir -p "$work/base"
 git -C "$root" archive "$base_ref" books | tar -x -C "$work/base"
 python3 "$root/scripts/changes.py" "$work/base/books" "$root/books" "$work/tree/books"
 
-args=(--root "$work/tree" --input version="$version" --input date="$date" --input changes="$label")
-mkdir -p "$out"
+typst_args=(--root "$work/tree" --input version="$version" --input date="$date" --input changes="$label")
+marked=()
 for book in "${books[@]}"; do
   if [[ ! -f "$work/tree/books/$book/main.typ" ]]; then
     echo "No such book: $book (one of: $(list_books | tr '\n' ' '))" >&2
@@ -61,15 +61,9 @@ for book in "${books[@]}"; do
     echo "==> $book: not in $label, skipped"
     continue
   fi
-  echo "==> $book (changes since $label)"
-  log="$work/typst.log"
-  if ! typst compile "${args[@]}" "$work/tree/books/$book/main.typ" "$out/$book.pdf" 2>"$log"; then
-    cat "$log" >&2
-    exit 1
-  fi
-  cat "$log" >&2
-  if [[ "${STRICT:-}" == 1 ]] && grep -q '^warning' "$log"; then
-    echo "error: $book compiled with warnings (STRICT=1)" >&2
-    exit 1
-  fi
+  marked+=("$book")
 done
+# Several books at once (compile_books in env.sh).
+if [[ ${#marked[@]} -gt 0 ]]; then
+  compile_books "$work/tree" "$out" "(changes since $label)" "${marked[@]}"
+fi

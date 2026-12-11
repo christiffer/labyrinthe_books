@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Assess Spirit (Previously Identify Spirit)"
 stats:
   Available To: "Major Sphere Communication priests or any priest post 6th Scholar."

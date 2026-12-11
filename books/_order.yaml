@@ -2,7 +2,9 @@
 # Every book folder must be here, once (scripts/env.sh checks);
 # scripts/new-book.sh adds a new one at the end.
 - at-the-sharp-end
+- basic-handbook
 - cities-and-wilds
+- dominion-of-the-circle
 - druids-way
 - en-garde
 - evolution-classes

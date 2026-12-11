@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Monk Locational Curing 2/3"
 stats:
   Available To: "1st class Goodly Priest [non-weapon using]"

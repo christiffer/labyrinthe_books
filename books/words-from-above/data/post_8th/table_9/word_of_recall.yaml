@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Word of Recall"
 stats:
   Available To: ["ALL 1st class", "1st class Wayfinder"]

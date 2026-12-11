@@ -2,27 +2,38 @@
 title: Tribal Table 2
 prerequisite: 200pts
 entries:
-  - available: Orc
-    cost: 75
+  - title: Human Heritage
+    stats:
+      Available To: Orc
+      Cost: 75
+    description: Lose all Orc tribal abilities, gain human life appropriate to class
+  - title: Double Regeneration rate
+    stats:
+      Available To: Troll
+      Cost: 100
+    description: "[1]"
+  - title: Vicious Strike 1/day
+    stats:
+      Available To: Goblin
+      Cost: 40*
     description: |-
-      Human Heritage - lose all Orc tribal abilities, gain human life appropriate to class
-  - available: Troll
-    cost: 100
-    description: "[1] Double Regeneration rate"
-  - available: Goblin
-    cost: 40*
-    description: |-
-      Vicious Strike 1/day - using the Backstab skill the Goblin may physically Halt 8 levels/24 hits as the target reels in pain (as per the miracle).
-  - available: Goblin
-    cost: 50
+      Using the Backstab skill the Goblin may physically Halt 8 levels/24 hits as the target reels in pain (as per the miracle).
+  - title: No Maximum Armour Class When Running Away
+    stats:
+      Available To: Goblin
+      Cost: 50
     description: No maximum armour class when solely running away screaming (not verbals!)
-  - available: Goblin
-    cost: 50
-    description: Immunity to Backstab
-  - available: Goblin
-    cost: 100
-    description: +2 Backstab
-  - available: Shaman, Witch Doctor
-    cost: 150
+  - title: Immunity to Backstab
+    stats:
+      Available To: Goblin
+      Cost: 50
+  - title: +2 Backstab
+    stats:
+      Available To: Goblin
+      Cost: 100
+  - title: Casting Out
+    stats:
+      Available To: Shaman, Witch Doctor
+      Cost: 150
     description: |-
-      Casting Out - if a member of the tribe commits a serious crime against the tribe then they may be cast out. The result is normally a -2 curse and loss of All points abilities until forgiven but the precise penalty is actioned by deity (Desk). If misused then the Shaman/Witch Doctor is cast out instead
+      If a member of the tribe commits a serious crime against the tribe then they may be cast out. The result is normally a -2 curse and loss of All points abilities until forgiven but the precise penalty is actioned by deity (Desk). If misused then the Shaman/Witch Doctor is cast out instead

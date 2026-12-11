@@ -10,6 +10,14 @@
 #
 # Both sides are built with the same fixed cover edition, date and creation
 # timestamp, so a page only counts as changed when its rendered pixels differ.
+#
+# To compare PDFs already built from the working tree instead of building it
+# again (CI reuses those of `devbox run check`), name their folder in HEAD_DIR
+# and set VERSION, DATE and SOURCE_DATE_EPOCH to what they were built with. The
+# base is built with the same. The folder must hold every book's PDF and no
+# others, as build.sh leaves build/:
+#   HEAD_DIR=build VERSION=… DATE=… SOURCE_DATE_EPOCH=… scripts/compare.sh
+#
 # A book whose PDF is byte-identical on both sides isn't rendered at all, and
 # the rest are rendered in parallel. Output goes to
 # build/compare/:
@@ -37,7 +45,19 @@ trap cleanup EXIT
 
 # SOURCE_DATE_EPOCH fixes the PDF's creation date, which makes the build
 # reproducible: an unchanged book gives a byte-identical PDF.
-export VERSION=compare DATE=compare SOURCE_DATE_EPOCH=0
+if [[ -n "${HEAD_DIR:-}" ]]; then
+  for var in VERSION DATE SOURCE_DATE_EPOCH; do
+    if [[ -z "${!var:-}" ]]; then
+      echo "HEAD_DIR needs the $var its PDFs were built with." >&2
+      exit 2
+    fi
+  done
+  export VERSION DATE SOURCE_DATE_EPOCH
+  head="$(cd "$HEAD_DIR" && pwd)"
+else
+  export VERSION=compare DATE=compare SOURCE_DATE_EPOCH=0
+  head="$work/head"
+fi
 
 base_sha="$(git -C "$root" rev-parse --short "$base_ref")"
 git -C "$root" worktree add --detach --quiet "$work/base-src" "$base_ref"
@@ -54,8 +74,12 @@ for pair in ${RENAMED:-}; do
   old="${pair%%=*}" new="${pair#*=}"
   [[ -f "$work/base/$old.pdf" ]] && mv "$work/base/$old.pdf" "$work/base/$new.pdf"
 done
-echo "Building head (working tree)…"
-OUT_DIR="$work/head" "$root/scripts/build.sh" >/dev/null
+if [[ -n "${HEAD_DIR:-}" ]]; then
+  echo "Head: the PDFs in $HEAD_DIR"
+else
+  echo "Building head (working tree)…"
+  OUT_DIR="$head" "$root/scripts/build.sh" >/dev/null
+fi
 
 # Render each page to PNG and record "<page number> <sha256>" per line.
 page_hashes() { # <pdf> <png-dir>
@@ -97,12 +121,12 @@ summary="$out/summary.md"
 } >"$summary"
 
 total_changed=0
-mapfile -t books < <(ls "$work/base" "$work/head" | grep '\.pdf$' | sed 's/\.pdf$//' | sort -u)
+mapfile -t books < <(ls "$work/base" "$head" | grep '\.pdf$' | sed 's/\.pdf$//' | sort -u)
 
 # Render the books that differ, every book and side at once.
 jobs=()
 for book in "${books[@]}"; do
-  b="$work/base/$book.pdf" h="$work/head/$book.pdf"
+  b="$work/base/$book.pdf" h="$head/$book.pdf"
   if [[ -f "$b" && -f "$h" ]] && ! cmp -s "$b" "$h"; then
     jobs+=("$b" "$work/png/$book/base" "$work/$book.base" "$h" "$work/png/$book/head" "$work/$book.head")
   fi
@@ -113,7 +137,7 @@ if [[ ${#jobs[@]} -gt 0 ]]; then
 fi
 
 for book in "${books[@]}"; do
-  b="$work/base/$book.pdf" h="$work/head/$book.pdf"
+  b="$work/base/$book.pdf" h="$head/$book.pdf"
   if [[ ! -f "$b" ]]; then
     echo "| $book | new book | – |" >>"$summary"
     echo "$book" >>"$out/changed.txt"

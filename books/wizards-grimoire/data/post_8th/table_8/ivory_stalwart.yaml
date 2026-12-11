@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Ivory Stalwart"
 stats:
   Available To: "Any Wizard subclass with Ivory as a colour"

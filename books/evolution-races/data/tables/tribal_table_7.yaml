@@ -2,30 +2,46 @@
 title: Tribal Table 7
 prerequisite: 650pts
 entries:
-  - available: Ogre
-    cost: 50
-    description: Toughened skin, gives the Ogre +1 P.A.C. innate
-  - available: Ogre
-    cost: "+65"
-    description: Toughened skin, gives the Ogre +2 (total) P.A.C. innate from +1
-  - available: Ogre
-    cost: 20
-    description: +2 locational hits to abdomen
-  - available: Ogre
-    cost: "+25"
-    description: +4 (total) from +2 locational hits to abdomen
-  - available: Ogre
-    cost: "+30"
-    description: +6 (total) from +4 locational hits to abdomen
-  - available: Orc
-    cost: 30
-    description: Toughened skin, gives the Orc +1 P.A.C. innate
-  - available: Orc
-    cost: "+75"
-    description: Toughened skin, gives the Orc +2 (total) P.A.C. innate from +1
-  - available: Troll
-    cost: "+60"
-    description: +7 PAC from +6 PAC
-  - available: Goblin
-    cost: 125
-    description: Immunity to Bruising using only DAC
+  - title: Toughened skin +1 P.A.C. (Ogre)
+    stats:
+      Available To: Ogre
+      Cost: 50
+    description: Gives the Ogre +1 P.A.C. innate
+  - title: Toughened skin +2 P.A.C. (Ogre)
+    stats:
+      Available To: Ogre
+      Cost: "+65"
+    description: Gives the Ogre +2 (total) P.A.C. innate from +1
+  - title: +2 locational hits to abdomen
+    stats:
+      Available To: Ogre
+      Cost: 20
+  - title: +4 locational hits to abdomen
+    stats:
+      Available To: Ogre
+      Cost: "+25"
+    description: Total, from +2
+  - title: +6 locational hits to abdomen
+    stats:
+      Available To: Ogre
+      Cost: "+30"
+    description: Total, from +4
+  - title: Toughened skin +1 P.A.C. (Orc)
+    stats:
+      Available To: Orc
+      Cost: 30
+    description: Gives the Orc +1 P.A.C. innate
+  - title: Toughened skin +2 P.A.C. (Orc)
+    stats:
+      Available To: Orc
+      Cost: "+75"
+    description: Gives the Orc +2 (total) P.A.C. innate from +1
+  - title: +7 PAC
+    stats:
+      Available To: Troll
+      Cost: "+60"
+    description: From +6 PAC
+  - title: Immunity to Bruising using only DAC
+    stats:
+      Available To: Goblin
+      Cost: 125

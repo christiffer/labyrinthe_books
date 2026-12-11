@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Power",
-  "description": "A power with stats and a description: a neuronic ability, spell, miracle or evocation, rendered by power-entry() in books/lib/components.typ, or as a row of ability-table() when it is a post-8th ability (its Available To and Cost stats are its columns).",
+  "description": "A power with stats and a description: a neuronic ability, spell, miracle or evocation, rendered by power-entry() in books/lib/components.typ. A post-8th ability is post-8th-ability.schema.json, which shares its stats.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -14,10 +14,17 @@
       "type": "string"
     },
     "id": {
-      "type": "string",
-      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+      "$ref": "common.schema.json#/$defs/id"
     },
+    "stats": {
+      "$ref": "#/$defs/stats"
+    },
+    "description": {
+      "description": "Markdown.",
+      "type": "string"
+    }
+  },
+  "$defs": {
     "stats": {
       "description": "The stats as printed, label to value, in the source's order (e.g. Range, TBLP, Duration, Immunities). A stat printed with no value is an empty string. A stat printed on several rows (e.g. one Available To and Cost per class) is a list, one item per row.",
       "type": "object",
@@ -42,10 +49,6 @@
           }
         ]
       }
-    },
-    "description": {
-      "description": "Markdown.",
-      "type": "string"
     }
   }
 }

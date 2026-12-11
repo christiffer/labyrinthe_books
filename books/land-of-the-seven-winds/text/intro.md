@@ -15,7 +15,7 @@ What you won't find in this book is a huge wealth of new classes. The Ishmaics a
 
 Rather, this book covers the background, clans and the southern and central continent of the Seven Winds – there are tweaks, but very few out-and-out changes.
 
-We learnt a lot from the Realm of Glass and Dominion of the Circle and thus this book has been updated and revised since its early incarnation. The Ishmaic people are a very different culture from those found on the main continent, descended from those who were Banished from the early days of the reign of Amora, they are a tough and hardy folk, a mixture of both the fleeing criminal and the (then) politically vanquished those that now live amongst the sands and tunnels of Ishma are fiercely independent folk, survivors all.
+We learnt a lot from the Realm of Glass and Dominion of the Circle and thus this book has been updated and revised since its early incarnation. The Ishmaic people are a very different culture from those found on the main continent, descended from those who were Banished from the early days of the reign of Amora, they are a tough and hardy folk, a mixture of both the fleeing criminal and the (then) politically vanquished. Those that now live amongst the sands and tunnels of Ishma are fiercely independent folk, survivors all.
 
 The information within these pages has been steadily 'leaked' over the last year through both selected LRP adventures and the PBM games. For some of you much of this will seem familiar, for some of you it will be very new indeed.
 

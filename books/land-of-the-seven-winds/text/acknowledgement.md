@@ -1,4 +1,4 @@
-## Principle Authoring
+## Principal Authoring
 
 Alan Maugrim\
 Jan McManus\

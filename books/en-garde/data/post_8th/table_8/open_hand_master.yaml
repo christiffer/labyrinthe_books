@@ -4,4 +4,4 @@ stats:
   Cost: "200pts"
   Available To: "1st Class Monk, Budoka."
 description: |-
-  May use only one chosen O or E class weapon. Grants Immunity to Loss of Weapon Masteries, Immunity to Counter- and Contra-Masteries, +1 cumulative Mastery in the chosen weapon, Disarm x1/day, Tanashiwara x1/day, opponents using Distancing Combat abilities have their damage reduction lessened by 3pts (Distancing only grants -3pt reduction, Enhanced Distancing a -6pt reduction, etc).
+  May use only one chosen O or E class weapon. Grants Immunity to Loss of Weapon Masteries, Immunity to Counter- and Contra-Masteries, +1 cumulative Mastery in the chosen weapon, Disarm x1/day, Tanashiwara x1/day, opponents using Distancing Combat abilities have their damage reduction lessened by 3pts (Distancing grants no reduction, Enhanced Distancing a -3pt reduction, etc).

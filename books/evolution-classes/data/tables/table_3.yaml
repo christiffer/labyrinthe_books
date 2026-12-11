@@ -548,7 +548,7 @@
     Available To: ALL bar Wizard
     Cost: 60
   description: |-
-    Whilst using a weapon of at least 30" in length the character can reduce damage from an opponent’s unarmed combat (or monster’s hand attack) by 6 points.
+    Whilst using a weapon of at least 30" in length the character can reduce damage from an opponent’s O class weapons by 3 points.
 - title: Spiritual Celerity
   index: Spiritual Celerity
   stats:

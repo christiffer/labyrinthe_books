@@ -88,11 +88,16 @@
 // with it. On the site, alignment and columns are left to the stylesheet, page
 // breaks go, and a grid becomes a CSS grid with columns in the same proportions
 // (a 20% column is 20fr, so the gaps fit). A list numbered "a)" keeps its
-// letters, which plain HTML export would turn into 1, 2, 3.
+// letters, which plain HTML export would turn into 1, 2, 3. A table goes in a
+// <div class="table-wrap">, which scrolls one too wide for the screen, so the
+// table itself can be as wide as the text.
 #let site-rules(body) = {
   show align: it => it.body
   show columns: it => it.body
   show pagebreak: none
+  show table: it => context if target() == "html" {
+    html.elem("div", attrs: (class: "table-wrap"), it)
+  } else { it }
   show enum.where(numbering: "a)"): it => html.elem(
     "ol",
     attrs: (type: "a", class: "paren"),
@@ -217,7 +222,9 @@
         #el("span", class: "topbar-title", link(home-label, brand(root)))
       ]
       #sidebar(book, chapter, root)
-      #el("main", data-pagefind-body: "")[#site-rules(body)]
+      #el("main", data-pagefind-body: "")[
+        #el("div", class: "page")[#site-rules(body)]
+      ]
     ]
   ]
 ]

@@ -68,9 +68,11 @@ a { color: var(--link); }
 
 main {
   margin-left: var(--sidebar);
-  max-width: calc(var(--sidebar) + 52rem);
   padding: 1.5rem 2.5rem 4rem;
 }
+/* The page: one column of text, centred beside the sidebar. Tables, grids
+   and images are as wide as the text. */
+.page { max-width: 48rem; margin: 0 auto; }
 
 /* The brand (the logo, "Labyrinthe" and "Rulebooks"), as on the covers. */
 .logo { filter: var(--logo-filter); mix-blend-mode: var(--logo-blend); }
@@ -166,12 +168,12 @@ main h4 { font-size: 1.3rem; margin: 1.75rem 0 0.5rem; }
 main h5 { font-size: 1.05rem; font-style: italic; font-weight: 700; color: var(--title); margin: 1.25rem 0 0.4rem; }
 main h6 { font-size: 1rem; font-style: italic; font-weight: 400; margin: 1.25rem 0 0.4rem; }
 
+/* Every table is as wide as the text, as in the PDF. A table too wide for a
+   narrow screen scrolls inside its wrapper (site.typ), not the page. */
+.table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
 table {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
+  width: 100%;
   border-collapse: collapse;
-  margin: 1rem 0 1.5rem;
   font-size: 0.9375rem;
   line-height: 1.4;
 }
@@ -184,7 +186,7 @@ td > div > p:last-child { margin-bottom: 0; }
 .grid > div > p:first-child { margin-top: 0; }
 
 /* Figures Typst lays out itself (html.frame), e.g. the cipher: black on white. */
-main svg { max-width: 100%; height: auto; background: #fff; }
+main svg { display: block; max-width: 100%; height: auto; margin: 0 auto; background: #fff; }
 
 /* The landing page: the brand as on a cover, then the books' covers. */
 .hero { text-align: center; margin: 1rem 0 2.5rem; }

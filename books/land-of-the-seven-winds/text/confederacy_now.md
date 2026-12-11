@@ -1,4 +1,4 @@
-Since IM948, when the Banished first arrived in Ishma, further generations have been born. Even now the third youthful generation of the Banished are shaping the society of the Ishmaic Confederation.
+Since IM948, when the Banished first arrived in Ishma, further generations have been born. Even now the third youthful generation of the Banished are shaping the society of the Ishmaic Confederacy.
 
 Large numbers of small social or family groups ('Hetyan') roam the vast sands of Ishma - each being associated with one of the larger Clans that form the Confederacy. These groups either live in contentment or aspire to Clanship themselves.
 
@@ -8,7 +8,7 @@ The land controlled by the Confederacy is vast, especially for the number of peo
 
 But this is far from the entirety of the continent itself. The numbers and the assembled power of the Banished was enough to see off the attempts of the Athfanal to enslave them, as they did with the first-comers, and they have been able to hold the wastes that they call their own – but expansion has so far not been possible.
 
-An impasse exists - the Ishmaic's raid into the central Athfash Ban Mir and the Athfanal foray into Ishma. The resources of the fertile Athfash are of course valuable, but the Ishmaics perform their raids for glory or indeed excitement as much as for the booty they can gain. What lies to the west of the Athfash Ban Mir is not known.
+An impasse exists - the Ishmaics' raid into the central Athfash Ban Mir and the Athfanal foray into Ishma. The resources of the fertile Athfash are of course valuable, but the Ishmaics perform their raids for glory or indeed excitement as much as for the booty they can gain. What lies to the west of the Athfash Ban Mir is not known.
 
 Each of the Clans maintains goats as the standard domestic animal, mostly for milk and its by-products, but such animals are far from the only life in the sands. A large array of lizard life exists - ranging from the small Bootvipers right up to the immense Sandwhales that live almost entirely beneath the ground, and have to be tempted to the surface in order to be killed and eaten.
 

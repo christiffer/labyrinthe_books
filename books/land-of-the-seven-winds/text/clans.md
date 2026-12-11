@@ -22,7 +22,7 @@ Given the Galahbhad's warrior tradition it is not surprising that it was they wh
 
 The Galahbhad make the finest hide protection - indeed each person is brought up in the knowledge of how to care for the precious armour - the constant tiny repairs that protect the laminates. Without the years of practise and dedication to the talents needed the skilfully crafted hides peel and decay in a few days.
 
-The Galahbhad are definitely the most closely aligned Clan with the previous generations Labyrinthian roots and any of the Ishmaics seen outside of the Confederacy in recent years will almost certainly have been from this Clan. Similarly, it is only from the Galahbhad that the Confederacies sailors are drawn.
+The Galahbhad are definitely the most closely aligned Clan with the previous generations' Labyrinthian roots and any of the Ishmaics seen outside of the Confederacy in recent years will almost certainly have been from this Clan. Similarly, it is only from the Galahbhad that the Confederacy's sailors are drawn.
 
 When the population grew large enough to form a concept of 'nation', Astolay took on the powers of a City Spirit and truly became the Confederacy. General Astolay died and He-Who-Is-Ishmael rose from the blood that spilt from his sacrificial wounds.
 
@@ -70,7 +70,7 @@ The Benhai are always silent at the Confederacy meetings - indeed they often fai
 
 Not wishing to hold any overt power, they are content to live their lives grubbing in the sands and at the sites they have found where relics from the dead races may be more easily found.
 
-Barely (if at all) self sufficient as they are, they trade pieces of what they dig up with the other Clan's for goats, food and the jewellery that they need for their marriage ceremonies.
+Barely (if at all) self sufficient as they are, they trade pieces of what they dig up with the other Clans for goats, food and the jewellery that they need for their marriage ceremonies.
 
 All the members of the Benhai are taught to read the written languages to facilitate the trade of what they find in the sands, since much of what they discover takes the form of scrolls of one kind or another.
 
@@ -78,7 +78,7 @@ It is this grubbing in ancient sites however that has been their bane. Often the
 
 Indeed it is for this that they are most commonly known, the hunter and diplomatic groups they send to other Clans are often accompanied by the tied madmen that they have become associated with.
 
-This has lead to their patronage by Ragravagh's people who often protect them from other, stronger clans who would wish to covertly take the treasures from the weaker Benhai.
+This has led to their patronage by Ragravagh's people who often protect them from other, stronger clans who would wish to covertly take the treasures from the weaker Benhai.
 
 Besides, the madmen, or 'Windtouched', are said to be able to see flashes of the past through the eyes of the spirits that inhabit them, leading to better hauls of treasures for the Benhai.
 
@@ -88,25 +88,25 @@ The Windtouched occasionally escape from their Clan and roam the sands. It is ra
 
 > We were forced to stop for a day on our journey to Galahbhad as Kalib announced he had to give praise to the Winds. The ritual seemed to involve the making of a rag doll which he hung with small charms until it had the rough appearance of the Athfanal.
 >
-> I did not want to involve myself in the traditions of other Clan's and took myself towards Noryassa who, filthy as always actually managed to say almost ten words to me. We waited patiently until Kalib was finished, the doll he had fashioned torn to pieces, by which time it was almost night and I had to spend another night in the desert.
+> I did not want to involve myself in the traditions of other Clans and took myself towards Noryassa who, filthy as always actually managed to say almost ten words to me. We waited patiently until Kalib was finished, the doll he had fashioned torn to pieces, by which time it was almost night and I had to spend another night in the desert.
 
-When Ragravagh and Nayve returned from their foray into the lands of the Athfash Ban Mir, Nayve planted his masters standard and many of the younger men and women came to his call to fight the Athfanal. The Salahman gained a voice due to their numbers and their aggressive exploits. Members of this Clan descend in the main from those few of the banished who hailed from the Southern Baronies.
+When Ragravagh and Nayve returned from their foray into the lands of the Athfash Ban Mir, Nayve planted his master's standard and many of the younger men and women came to his call to fight the Athfanal. The Salahman gained a voice due to their numbers and their aggressive exploits. Members of this Clan descend in the main from those few of the banished who hailed from the Southern Baronies.
 
-The Salahman raid into the Athfanal lands continually and have the best knowledge of the enemy. The current generation has been brought up within a society that subjects it's people to many rites of testing and passage. Scarred, and covered in the ritual branding of their ordeals the Salahman see themselves as the pre-eminent Clan in the Confederacy who defend the nation against the might of the Foe.
+The Salahman raid into the Athfanal lands continually and have the best knowledge of the enemy. The current generation has been brought up within a society that subjects its people to many rites of testing and passage. Scarred, and covered in the ritual branding of their ordeals the Salahman see themselves as the pre-eminent Clan in the Confederacy who defend the nation against the might of the Foe.
 
 These scars reveal a lot about the individual Salahman. The left side of their faces are dominated by the marks (kill scars) of each Athfanal whose life they have taken. The right side of the face is reserved for powerful elemental creatures they have slain, the colour depicting the type.
 
 Only elementals of greater power than can normally be summoned are included in this (10th level Elemental or higher). These marks are only gained from a personal, not a group, kill. Some of their number spend more time in the tunnels of the Athfanal than in the deserts of their adopted homeland and other Clans worry that they take on too many of the traits of the enemy. Displaying the captured wealth of the Athfanal, they appear similar in appearance to them, even adopting the weapons and tactics of the Athfanal themselves.
 
-The Salahman tolerate the other Clans but have no time at all for outsiders - they would not even acknowledge the presence of Labyrinthians if they found themselves in the same room, unless those people had proved themselves against the Athfanal. The other Clan's tend to send them food and gifts in order that more of the Salahman can continue the fight. After all, it is in the interest of the other Clans of the Confederacy that they themselves are not drawn into conflict more than they have to be, and since the Salahman are so willing...
+The Salahman tolerate the other Clans but have no time at all for outsiders - they would not even acknowledge the presence of Labyrinthians if they found themselves in the same room, unless those people had proved themselves against the Athfanal. The other Clans tend to send them food and gifts in order that more of the Salahman can continue the fight. After all, it is in the interest of the other Clans of the Confederacy that they themselves are not drawn into conflict more than they have to be, and since the Salahman are so willing...
 
 Much of the contact with the Salahman is maintained through the Rainfinders who journey at will throughout the Confederacy and are as respected by the Salahman as they are elsewhere.
 
 ## The Harazaen ('Har-aza-een')
 
-Under Magiarchal rule all users of power were committed to the State they served. This was not a voluntary state and hedge-wizards and witches were ruthlessly hunted down (much as they still are in the Baronies). The Magiocratic States opposed any power that was not under their direct control on principal. Certain of the Banished were composed of such people who developed their powers naturally and though not as powerful as the traditionally trained wizards they had enough power to have brought them to the attention of those in power.
+Under Magiarchal rule all users of power were committed to the State they served. This was not a voluntary state and hedge-wizards and witches were ruthlessly hunted down (much as they still are in the Baronies). The Magiocratic States opposed any power that was not under their direct control on principle. Certain of the Banished were composed of such people who developed their powers naturally and though not as powerful as the traditionally trained wizards they had enough power to have brought them to the attention of those in power.
 
-Most would have be hunted, converted or killed. Some few evaded detection, others escaped from capture and some of these found their way to Bildteve when they heard of the imminent departure of the Banished. Obviously, in the Confederacy their powers were extremely valuable and these Hedge-wizards, along with their more conventional brethren soon earned their keep against the elemental attacks in the first few months of the Galahbhad Settlements life. When Colombine split the Banished, many of the mages, especially those ritualists present, went with him.
+Most would have been hunted, converted or killed. Some few evaded detection, others escaped from capture and some of these found their way to Bildteve when they heard of the imminent departure of the Banished. Obviously, in the Confederacy their powers were extremely valuable and these Hedge-wizards, along with their more conventional brethren soon earned their keep against the elemental attacks in the first few months of the Galahbhad Settlements life. When Colombine split the Banished, many of the mages, especially those ritualists present, went with him.
 
 Initially the Hedge-wizards and Witches stayed with Colombine, but after a year the old prejudices began to emerge and they elected to make their own way in the new nation.
 
@@ -120,7 +120,7 @@ Initially the Hedge-wizards and Witches stayed with Colombine, but after a year 
 
 ## The Rain
 
-> As we headed to the Bazaar we were forced to stand aside as a well dressed and robed Emir of the Rain walked sternly down the street. His sash was blue and green indicating the elements he had mastered, five warriors walked in a cordon around him, three of them also wearing sash's of green to show their power also.
+> As we headed to the Bazaar we were forced to stand aside as a well dressed and robed Emir of the Rain walked sternly down the street. His sash was blue and green indicating the elements he had mastered, five warriors walked in a cordon around him, three of them also wearing sashes of green to show their power also.
 >
 > Kalib and I stood back and watched as they parted the crowds around them. All make way for the Rain and we hurried to fall in a few paces behind so as to move quickly through the throng in their wake.
 
@@ -136,7 +136,7 @@ With the succession of the Banished, Colombine took the ritualists with him and 
 
 There they began to research and look further into the use of Ritual to enhance magic, to go beyond simple evocations by verbal evocation and focussed element.
 
-It was their ritual, lead by Colombine, that brought the rains upon the Confederacy to end the drought twelve years ago. Colombine took his place as Elemental Pasha of Water for the Confederacy and became renamed for the Rain he had conjured.
+It was their ritual, led by Colombine, that brought the rains upon the Confederacy to end the drought twelve years ago. Colombine took his place as Elemental Pasha of Water for the Confederacy and became renamed for the Rain he had conjured.
 
 The ascendancy of the ritualist was complete and the Clan established a portion of its membership to separate and become as clanless as the Rainfinders that journey the Confederacy giving magical support to which Clan or travellers need it.
 

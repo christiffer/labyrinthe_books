@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: Other Realms
+cover: assets/cover.png
+source: Almanacs Collated 2019/Labyrinthe Almanacs Collated 2019.pdf
+chapters:
+  - intro
+  - index

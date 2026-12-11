@@ -43,7 +43,7 @@ sections:
       - tier: Intermediate
         requirement: 250 points
         benefits: |-
-          Drain Soul may now be used 1/hour is Slayer is already owned or 1/3 hours if not.
+          Drain Soul may now be used 1/hour if Slayer is already owned or 1/3 hours if not.
 
           Draw on the Suffering - 1/day, with 30 seconds preparation, can reverse the effects of a causing miracle cast on the user by a Condesecration member, so that it heals the base amount of damage it would cause. Suspend Life heals 72/72 for these purposes.
 

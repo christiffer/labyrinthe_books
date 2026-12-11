@@ -124,7 +124,7 @@ The Soldier has been trained in a military organisation; this may be one of the 
 
 Here are listed the adjustments to the traditions available according to your race.
 
-- Rovfugar as per Budoka
+- Rovfugr as per Budoka
 - Silver Folk Slayer as per Silver Warden
 - Vochstelen who have selected the Martial option gain Traditions as per a Warlock
 - Beggars (Kallah and Hanot) eligible for a Tradition learn Commoner as per a Ranger.

@@ -40,6 +40,10 @@
         "type": "string"
       }
     },
+    "background": {
+      "description": "Markdown: the background (setting, not rules), printed before the description. Kept apart so another book can print it on its own with prose(yaml(path).background) (shared content, #161).",
+      "type": "string"
+    },
     "description": {
       "description": "Markdown. Use ### for a sub-heading the source has.",
       "type": "string"

@@ -4,7 +4,6 @@
 **High Priest:** Vacant\
 **Avatar:** Chernobyl\
 **Guild Founder / Celestial High Priestess:** Lady Torwin Mortis Blacksoul\
-**Guild Founder:** Torwin\
 **Spherical Leaning:** Healing\
 **Centres of Religion:** Sellaville, Scarlene and the Heartlands of the Empire\
 **Symbol:** A Dove

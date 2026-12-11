@@ -33,7 +33,7 @@ This tendency may only be taken by Evil characters.
 - Gains +1 cumulative Backstab – but to a maximum of 3.
 - 2/day Additional Stealth innate
 - 1/day Additional Greater Stealth innate
-- 1/day Vicious Strike – as per Stunning Blow but may be on a damaging blow and is non-level based.
+- 1/day Vicious Strike – as per [Stunning Blow](#en-garde:flick-of-the-wrist) but may be on a damaging blow and is non-level based.
 - Any Stunning Blow innates owned now enhanced to become as per Vicious Strike above.
 - 1/day Murderers Eye: Acts as per [Judge Strength](#judge-strength), Judge Profession, Tell Wounds and [Assassins Eye](#assassin-s-eye) – this takes 30secs visual observation of the target who must be within 9’ [3paces].
 - Gains Assassin’s Eye ability [without the need for the prerequisites] – if this is already owned then it is enhanced such that it only takes 15secs, and has a full 18’ range [6paces] from 9’ [3paces].
@@ -98,7 +98,7 @@ This tendency must be chosen for a specific settlement. The scout has grown up o
 - Also may use Rumour Lore, functioning as a physical Communication II, only about events in his own city or Empire-wide known events (at ref’s discretion). This may be used before adventure wherever adventure is taking place, or after 5 minutes of absence during Time In if in own settlement.
 - Non-magical Chameleon innate once per day, no maximum duration – in urban areas only.
 - May acquire up to 600grulls of immediately available standard potions either before the adventure or after 5 minutes of Time In absence if in own settlement (once per day only).
-- Gains Shadowing and Perception specialist skills in urban environment if not already possessed. If they are possessed, Shadowing now functions as per Enhanced Tracking in urban environments, and Perception as Supernatural Perception in urban environments. Urban environment means on the streets of a village, town or city, or in buildings. Natural tunnels and catacombs are not included, but regular ones made roughly in the style of building passage-ways and similar are, at ref’s discretion.
+- Gains Shadowing and Perception specialist skills in urban environment if not already possessed. If they are possessed, Shadowing now functions as per [Enhanced Tracking](#en-garde:tracking) in urban environments, and Perception as Supernatural Perception in urban environments. Urban environment means on the streets of a village, town or city, or in buildings. Natural tunnels and catacombs are not included, but regular ones made roughly in the style of building passage-ways and similar are, at ref’s discretion.
 
 ## Loner
 

@@ -22,7 +22,7 @@ levels:
     description: |-
       Cloak of Darkness x1/3 levels. As Invisibility, with the additional restriction that it cannot be used under the conditions listed for Shadowmeld above - immediately goes down if within 5' of any light-source (80, 2).
   - level: 6
-    description: Shadowshift x1/day as Wizard's Grimoire spell (60, 3).
+    description: "[Shadowshift](#dark-elf) x1/day as Wizard's Grimoire spell (60, 3)."
 post_6th: |-
   **Post-6th:** may buy:
 

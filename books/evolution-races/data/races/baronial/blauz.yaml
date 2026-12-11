@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Blauz
-description: |-
+background: |-
   The Blauz are the slyest of the naturalised Daemonkind in the southern Baronies, even their visage is only just about discernible as not human, with tiny horns upon the forehead being the only clue.
 
   The Blauz are perhaps the most diplomatic of the Daemonkind within the southern Baronies, and their species carved this role using their natural talents in concealing the truth and manipulating those with whom they are negotiating.
@@ -8,7 +8,7 @@ description: |-
   It would therefore be easy to dismiss the Blauz as completely untrustworthy and impossible to have any form of dealings with, if it were not for the fact that they do often hold information or objects, treaties or rituals which other groups would need and are capable of trading for them.
 
   Blauz are clever, clever enough to know that mixing some truth in with the lies makes them much more dangerous, and much more difficult to dismiss out of hand.
-
+description: |-
   Blauz may be Warriors, Assassins, Wizards, or Pure Priests. If Wizards, their statistics are exactly as normal Human Wizards, although they may not ever have a colour of Ivory.
 
   Pure Priests may either be Hermit Priests that served the Spiter (and thus are Evil) but now have no god or serve Shining Rael (and thus are goodly).

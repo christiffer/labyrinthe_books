@@ -4,7 +4,7 @@
 #let class(name) = class-entry(yaml("../../data/classes/" + name + ".yaml"))
 
 #class("valdstayn")
-#class("rovfuger")
+#class("rovfugr")
 #class("wind_dancer")
 
 == Warrior Sub-Classes Covered Elsewhere

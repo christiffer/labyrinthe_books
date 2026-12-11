@@ -61,7 +61,7 @@ General Inquisition
 13th Aipirus ~ Night of Deismaar\
 7th Jurrle ~ Day of Cerilian Summer [Shadow Day]\
 17th Septus ~ Fulcrum of Shadows\
-5th Novaus ~ Raseens Birthday
+5th Novaus ~ Raseen's Birthday
 
 ### Major Exponents of the Faith
 

@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Frozen Tiger Tribe
 description: |-
-  Members of the Frozen Tigers are human [barbarians](#tribal-barbarians) with the following benefits and restrictions: They must be goodly in alignment. They may be any non-priest class normally available to barbarians, or any priest subclasses (not shaman) or paladins. If they are a priest or paladin they must be part of the church of the Lady of Stars.
+  Members of the Frozen Tigers are human [barbarians](#tribal-barbarians) with the following benefits and restrictions: They must be goodly in alignment. They may be any non-priest class normally available to barbarians, or any priest subclasses (not shaman) or [paladins](#en-garde:paladin). If they are a priest or paladin they must be part of the church of the Lady of Stars.

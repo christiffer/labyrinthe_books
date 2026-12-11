@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Ggrutuck
+background: |-
+  Ggrutuck are fierce, warlike creatures. They have green or grey skin, often with artistic designs tattooed or carved into it. They often have many protruding horns, teeth or tusks. Ggrutuck are known for their determined, one-track minds, which, once they get hold of an idea or a purpose, will not let it go until their final death throes. These are not stupid Daemons, Ggrutuck have a great capacity for admiring beauty and achievement, and can make formidable debating opponents when a passionate matter is at hand. The real problem is that they are powerfully strong warriors, and exceptionally developed culturally.
 description: |-
-  Ggrutuck are fierce, warlike creatures. They have green or grey skin, often with artistic designs tattooed or carved into it. They often have many protruding horns, teeth or tusks. Ggrutuck are known for their determined, one-track minds, which, once they get hold of an idea or a purpose, will not let it go until their final death throes. These are not stupid Daemons, Ggrutuck have a great capacity for admiring beauty and achievement, and can make formidable debating opponents when a passionate matter is at hand. The real problem is that they are powerfully strong warriors, and exceptionally developed culturally.\
   Ggrutuck may be Warriors, Warlocks (of colours permitted by their alignment), Artificers, and Warrior Priests. Warrior Priests must be hermits and may either be ex-servants of the Spiter, and thus evil and now without a god, or L/N in alignment as servants of Uk.
 
   Ggrutuck gain their first grade of strength at 6th level, and have life as their Human equivalent, except for Warriors. Ggrutuck Warriors have life as per a Half Ogre (except the additional life to the abdomen), however they may not utilise a shield.

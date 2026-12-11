@@ -18,6 +18,7 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Magiocracial | The adjective of Magiocracy ("the great Magiocracial wars", "the Magiocracial states"). The source's "Magiocrial" and "Magiocracal" were normalised to it. (#118) | "Magiocratic" |
 | Mittlenacht, ’Nacht | A place (cities can fade to it). A proper noun: capitalised. (#118) | |
 | Night of Levity | An event and ritual of IM 979 (Amora's burning of knowledge). | |
+| On dungeon | In game: "may only be cast on dungeon" means only during play. (#251) | |
 | Rovfugr | The Duidoin warrior class. En Garde's "Rovfuger" and "Rovfugar" were normalised to it. (#107) | "Rovfuger", "Rovfugar" |
 | Soothspaaken | A setting term (used of the Final Dawn). (#118) | |
 | The Rest | Short for Mordred's Rest, a city. (#118) | |
@@ -42,5 +43,9 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Dalron, Rutgeth | Dalron is a person ("Dalron's"); Rutgeth a house, which may also mean its head. (#118) |
 | Count Synovious | Head of House Halgar. (#118) |
 | Sunner, Deeber | Sallow month and season names, as printed. (#118) |
+| Seanchan | A sea deity (Divine Guidance's Lesser Faiths). The source's heading "Sean Chan" was normalised to it. (#332) |
+| De’Ville | Amora De’Ville, Aramis De’Ville. The source's De’ville, De-Ville and DeVille were normalised to it. (#332) |
+| Ling Chan Noh Panama, Shao-Ling Noh Panama | Panama is a family name (Tsu-Ling). (#332) |
+| Benefatum, Statafactum, Mittlesmith | Inquisition departments and the Mittlesmith, spelt so. The source's Benefactum and Statfactum were normalised to them. (#332) |
 | Laiu | A glossary term in script in Book One's appendix. (#118) |
 | Sasanat | The Ggrutuck's war tigers ("Sasanat Wartiger", "Sasanat War Tiger Essence"). Dominion of the Circle's one "Sasnat" was normalised to it. (#167) |

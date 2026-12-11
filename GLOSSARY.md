@@ -21,6 +21,7 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | On dungeon | In game: "may only be cast on dungeon" means only during play. (#251) | |
 | Rovfugr | The Duidoin warrior class. En Garde's "Rovfuger" and "Rovfugar" were normalised to it. (#107) | "Rovfuger", "Rovfugar" |
 | Soothspaaken | A setting term (used of the Final Dawn). (#118) | |
+| Sunsday | The setting's name for Sunday ("Last Sunsday of Novaus"). (#331) | "Sunday" |
 | The Rest | Short for Mordred's Rest, a city. (#118) | |
 | The Spiter | The title of Baldaraz Spite. Both names are right. (#118) | |
 | Unificative Years | The last stage of the Chaos Wars (IM 975–977). (#118) | "Unifacative" |
@@ -43,6 +44,7 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Dalron, Rutgeth | Dalron is a person ("Dalron's"); Rutgeth a house, which may also mean its head. (#118) |
 | Count Synovious | Head of House Halgar. (#118) |
 | Sunner, Deeber | Sallow month and season names, as printed. (#118) |
+| Soulforger | The dwarven deity of Divine Guidance's church, which the source calls Moradin. (#330) |
 | Seanchan | A sea deity (Divine Guidance's Lesser Faiths). The source's heading "Sean Chan" was normalised to it. (#332) |
 | De’Ville | Amora De’Ville, Aramis De’Ville. The source's De’ville, De-Ville and DeVille were normalised to it. (#332) |
 | Ling Chan Noh Panama, Shao-Ling Noh Panama | Panama is a family name (Tsu-Ling). (#332) |

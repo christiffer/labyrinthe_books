@@ -1,6 +1,6 @@
 ## Background
 
-There are those who say it could have ended there. We could have simply opened the voidal gate and sent the Namers into The Void to face the Voidgod, hindsight is a remarkable thing. This was not done and the gods from a distant place that eventually revealed itself to be a place from the far future were able to enter Primus and out rime and challenge the current pantheon for a right to exist. Such challenge was met with by each deity in their own particular way true to their unbending natures, even when they could see and sense another path existed. Again seeming to prove the inability of gods to choose and revealing how they are at the mercy of their followers.
+There are those who say it could have ended there. We could have simply opened the voidal gate and sent the Namers into The Void to face the Voidgod, hindsight is a remarkable thing. This was not done and the gods from a distant place that eventually revealed itself to be a place from the far future were able to enter Primus and out of time and challenge the current pantheon for a right to exist. Such challenge was met with by each deity in their own particular way true to their unbending natures, even when they could see and sense another path existed. Again seeming to prove the inability of gods to choose and revealing how they are at the mercy of their followers.
 
 ## The Conclusion
 
@@ -116,7 +116,7 @@ Basil simply tightened his lips, his view of Elbereth standing stooped shoulders
 
 As I see it, Thomas is doing what he sees is best for the faith but once this council ends I can see only two paths ahead of us. The first is that the two of you cannot agree to only support one of us, and I would not expect Thomas to drop his worship of my older form any more than Grace would demand so of Basil. In this case, as happened in the past I foresee a holy war.
 
-The god born or killed by the number of worshippers who stand at any one time, for without worshippers a god is nothing. Alternatively should the two of you agree that Grace and Elbereth both deserve to exist then we combine, obliterating alternate parts of each other until only one stands before you, the young and the mature, and we take our title as our name to please both factions. Thus those who stand by me can speak with the half that is Elbereth, and those who stand with Thomas can speak with the half which is Grace, but as the whole we shall be the Lady of the Stars.
+A god is born or killed by the number of worshippers who stand at any one time, for without worshippers a god is nothing. Alternatively should the two of you agree that Grace and Elbereth both deserve to exist then we combine, obliterating alternate parts of each other until only one stands before you, the young and the mature, and we take our title as our name to please both factions. Thus those who stand by me can speak with the half that is Elbereth, and those who stand with Thomas can speak with the half which is Grace, but as the whole we shall be the Lady of the Stars.
 
 How you divide temporal leadership will probably initiate a whole new series of wars, or you may divide the lands of Primus north and south, east and west, it matters not. When this council ends, Thomas and Basil needs speak and make their choices in the matter, and as such the two of you will be left linked with words to share with each other. Such matters are worthy of respect, and it seems that the Namer War is not one single conflict, but nine such battles, each with two bands of allies it seems.
 
@@ -266,7 +266,7 @@ Elbereth and Grace looked at each other in agreement. As the two settled to wait
 
 We could enter the void together.
 
-What?"
+What?
 
 I said we could enter the void together, since we are in a state of balance, there stands a good chance we would not negate each other, and we could take the conflict to Morgoth.
 

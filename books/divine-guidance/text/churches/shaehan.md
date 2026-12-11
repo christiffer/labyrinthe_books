@@ -86,7 +86,7 @@ May you live in Peace
 3rd Juon ~ Illumination Day [Holy Day]\
 *The birthday of Torwin, Celestial High Priestess and Founder of the Church of Shaehan. Date is as near as can be calculated.*
 
-1st October ~ Contemplation of Shaehan [High Holy Day]\
+1st Octuar ~ Contemplation of Shaehan [High Holy Day]\
 *Celebration of the successful harvest and conclusion of the "living" year. Praise rises to Shaehan for the food given to sustain people for another winter and asking for her mercy and protection as the nights of dark winter close in.*
 
 ### Commentary

@@ -33,19 +33,43 @@
 #let chapter-start(b, c) = label("start:" + b.name + ":" + c.name)
 #let chapter-end(b, c) = label("end:" + b.name + ":" + c.name)
 
-// The current chapter's sections in the sidebar (#172): its level-2 headings,
-// each a link to the heading.
-#let sections(b, c) = context {
+// A chapter's contents (#111, #172): its level-2 headings, each a link to
+// the heading, with its level-3 headings under it in a list that opens and
+// closes (<details>), as the PDF's table of contents goes three levels deep.
+// The sidebar shows it under the current chapter, and on a narrow screen,
+// where the sidebar is behind the menu, it opens the chapter too (`box`).
+// Nothing for a chapter without sections.
+#let sections(b, c, box: false) = context {
   let found = query(
     selector(heading).after(chapter-start(b, c)).before(chapter-end(b, c)),
-  ).filter(h => h.level == 2)
-  if found.len() > 0 {
-    html.elem(
-      "ul",
-      attrs: (class: "sections"),
-      found.map(h => html.elem("li", link(h.location(), h.body))).join(),
-    )
+  ).filter(h => h.level in (2, 3))
+  // Level-3 headings go under the level-2 heading before them.
+  let groups = ()
+  for h in found {
+    if h.level == 3 and groups.len() > 0 {
+      groups.last().subs.push(h)
+    } else { groups.push((head: h, subs: ())) }
   }
+  let entry(h) = link(h.location(), h.body)
+  let item((head, subs)) = html.elem("li", if subs.len() == 0 {
+    entry(head)
+  } else {
+    html.elem("details", {
+      html.elem("summary", entry(head))
+      html.elem("ul", subs.map(h => html.elem("li", entry(h))).join())
+    })
+  })
+  let list = html.elem(
+    "ul",
+    attrs: (class: "sections"),
+    groups.map(item).join(),
+  )
+  if groups.len() == 0 {} else if box {
+    html.elem("details", attrs: (class: "contents", data-pagefind-ignore: ""), {
+      html.elem("summary")[Contents]
+      list
+    })
+  } else { list }
 }
 
 // A chapter's title: its first level-1 heading.
@@ -322,6 +346,17 @@
         chapter: c.name,
       )[
         #metadata(none)#chapter-start(b, c)
+        // The narrow-screen contents, under the chapter's title (its first
+        // level-1 heading).
+        #show heading.where(level: 1): it => {
+          it
+          context {
+            let first = query(
+              selector(heading.where(level: 1)).after(chapter-start(b, c)),
+            ).first()
+            if first.location() == it.location() { sections(b, c, box: true) }
+          }
+        }
         #c.body
         #metadata(none)#chapter-end(b, c)
         #el(

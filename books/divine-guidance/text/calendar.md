@@ -87,7 +87,7 @@ What follows is a list of recognised Holy Days and Shadow days attributed to pow
 **1st Januar ~ Inceptus Majius [All Powers High Shadow Day]**\
 It was on this day, so many years ago that a possibly mythical event created all power within Primus and its surrounding territories. This day is a high shadow day for all powers, as gods, dragons and other powers bow their heads in respect for the very creation of what gave birth to them - power.
 
-**21st Januar ~ Winters Heart [Druidic Shadow Day]**\
+**21st Januar ~ Winter's Heart [Druidic Shadow Day]**\
 This day symbolises the low point for natural life, snow covers the ground and there are no leaves on the trees. It is considered bad luck to leave open a door on this day, allowing the winter frost into the hearth of the house bringing ill luck for the year. Many rural families spend this day behind locked doors, though druids should perform rites calling to the Spring warmth.
 
 **31st Januar ~ Up-helly-naa [Triune Mother Holy Day/Maiden Shadow Day]**\

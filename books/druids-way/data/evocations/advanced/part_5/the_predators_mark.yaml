@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: The Predator’s Mark
+stats:
+  Level: 6
+  Range: Self/20ft at casting
+  Duration: 15 minutes
+  Pre Requisites: Predator Talisman
+  Fields: Horned Man
+  Verbal: “You are marked for the hunt!”
+description: |-
+  **Notes:** To learn this evocation the druid must have [predator talisman](#predator-talisman). Vs the chosen target (who must be within 20ft and visible) the caster gains Wanderers Hunch for the duration.

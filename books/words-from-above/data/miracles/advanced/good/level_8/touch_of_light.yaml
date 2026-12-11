@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Touch of Light"
+stats:
+  Level: "8th (12sp)"
+  Alignment: "Good"
+  Sphere: "Major Healing"
+  Range: "Self"
+  Duration: "Instant"
+  Verbal: "“Spirits of light abide with me for a while, let my touch tend to the suffering of others.”"
+description: |-
+  Allows the caster to cast [cure wound](#cure-wound) for 0 spirits and 1 TBLP every 5 minutes. This curing cannot be used on self, and cannot be stored in any way.
+
+  If the caster is struck by a fully cast touch range causing miracle then this miracle ends.
+
+  While active the spirits cannot be regained, and they may only have the miracle active once.

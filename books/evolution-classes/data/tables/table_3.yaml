@@ -567,3 +567,9 @@
     Available To: ALL Good/Evil
     Cost: 50
   description: Immunity to the blast effect of Sabre of Darkness & Deceit or Sabre of Light & Truth
+- title: Magical Resistance to “Element”
+  index: Resistance!Magic!To Element
+  stats:
+    Available To: All
+    Cost: 30
+  description: From ½ effect an element (EG Fire) now gains ½ effect the relevant colours (EG Red). To purchase this for White both ½ effect Light and ½ effect Cold must be owned. Must be purchased per colour.

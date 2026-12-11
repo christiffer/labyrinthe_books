@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "The Body Reclaimed"
+stats:
+  Cost: "80pts"
+  T: 7
+  Available To: "1st Class Druid, High Druid, Forest Guardian, Leywalker"
+description: |-
+  With 30 seconds concentration or appropriate ritual the user can cause the flesh and bones of a target to decay and crumble. The result is the body cannot be restored to life, or used to raise an undead, until a [regeneration](#regrowth) (or [regrowth](#regrowth)) has been cast on it. Immunity to Slayer applies, and this ability only functions on targets with normal bodies.

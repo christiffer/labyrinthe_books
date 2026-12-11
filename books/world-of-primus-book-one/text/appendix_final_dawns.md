@@ -38,7 +38,7 @@ After arguments, and debates, amongst the gathered mercenaries, most notably the
 
 ## 1003 – The City of Orith
 
-In late 1003 the power of the Sanguine Nagrech was felt in primus. Drawn from the Secundal city of Orith it began to touch the lives of people and twist the nature of the Throne of Glass. After unweaving the complex rituals that prevented entry to the City mercenaries entered the 'Nacht, and Orith. There the ritual linking the Throne to Primus was broken, and the souls trapped in Orith were laid to rest.
+In late 1003 the power of the Sanguine Nagrech was felt in primus. Drawn from the Secundal city of Orith it began to touch the lives of people and twist the nature of the Throne of Glass. After unweaving the complex rituals that prevented entry to the City mercenaries entered the ’Nacht, and Orith. There the ritual linking the Throne to Primus was broken, and the souls trapped in Orith were laid to rest.
 
 ## 1004 – Mastery of the Spirits
 
@@ -154,11 +154,11 @@ A group within the Unbound World was enacting rituals to try and return the city
 
 However they were almost distractions compared to the main threats. A man called Tyler Wrath was seeking to enact a powerful ritual. It was unclear what it was at first but the Inquisition revealed the danger and so sought to stop it. As his inner chambers were broken into the ritual was found and it was revealed it was attempting to speak the word that was used to turn the Gods and Dragons gaze from Bourthek. His aim was to speak it within the Empire to bring the Churches of the Empire to their Knees.
 
-While this threat was being dealt with the issue of Salas the Deep having claimed Port Miere with the aid of Asa had to be resolved. Salas was aiming to send tidal waves across the Ocean to strike the City of Keys so he can steal the power of the Green Dragon. Fortunately the gathered mercenaries thwarted him. They deconsecrated the Cathedral to the Green Dragon before the Tidal Wave arrived. Unfortunately in the process they were unable to save Keys, and Miere was taken by its rituals into the 'Nacht.
+While this threat was being dealt with the issue of Salas the Deep having claimed Port Miere with the aid of Asa had to be resolved. Salas was aiming to send tidal waves across the Ocean to strike the City of Keys so he can steal the power of the Green Dragon. Fortunately the gathered mercenaries thwarted him. They deconsecrated the Cathedral to the Green Dragon before the Tidal Wave arrived. Unfortunately in the process they were unable to save Keys, and Miere was taken by its rituals into the ’Nacht.
 
 ## 1017 – The First Age Reawakened
 
-It had begun decades before. A lone beggar outcast from his city travelled north, walking and never stopping until he passed into the 'Nacht. There the beggar continued to walk becoming lost until he saw a faint golden glow ahead. Moving towards it the glow expands and the beggar was turned to amber, time passed.
+It had begun decades before. A lone beggar outcast from his city travelled north, walking and never stopping until he passed into the ’Nacht. There the beggar continued to walk becoming lost until he saw a faint golden glow ahead. Moving towards it the glow expands and the beggar was turned to amber, time passed.
 
 In mid-1016 the Amber around the beggar began to break, no longer a beggar he had become the Duke of Amber and he sought to return home, and so his power touched Primus. As 1016 ended the world changed.
 

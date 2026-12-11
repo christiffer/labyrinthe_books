@@ -2,4 +2,11 @@
 # Data files per folder, in book order. To change a folder's order, give it an _order.yaml.
 "almanac":
   - "/books/world-of-primus-book-two/data/almanac/dark-phoenix.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/demon-touched.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/draconians.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/free-republic-of-sweethaven.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/house-dtreal-isle-of-the-dragons.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/owilrhatha.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/shadowfell.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/the-forgotten-year.yaml"
   - "/books/world-of-primus-book-two/data/almanac/wraithtree.yaml"

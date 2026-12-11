@@ -29,7 +29,7 @@
       "check": [
         "pre-commit run --all-files --show-diff-on-failure",
         "STRICT=1 scripts/build.sh",
-        "STRICT=1 scripts/site.sh"
+        "STRICT=1 PDF_DIR=\"$PWD/build\" scripts/site.sh"
       ],
       "compare": "scripts/compare.sh $@",
       "generate": "scripts/generate.sh $@",

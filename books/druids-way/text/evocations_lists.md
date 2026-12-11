@@ -10,7 +10,7 @@ With the rise of druidic power over the Third Age groups of Druids have begun to
 
 A Druid can only belong to one Conclave, and normally they will remain within it forever. However some may seek to leave and follow a different branch of the teaching, forming their own Conclave.
 
-Details of Conclaves can be found on the Labyrinthe Forums, or within the Almanac. They will also be included in future versions of Divine Guidance. A few [sample Conclaves](#appendix-one-conclaves) are included at the end of this book.
+Details of Conclaves can be found on the Labyrinthe Forums, or in the Guild Directory (e.g. [The Verdant Grove](#guild-directory:the-verdant-grove)). They will also be included in future versions of Divine Guidance. A few [sample Conclaves](#appendix-one-conclaves) are included at the end of this book.
 
 How is a Conclave formed? It is not as simple as gathering a set of Druids together and saying it is so. The Druids involved must seek out a place they can call home, and gain sufficient support to be recognised by other Druids. This is achieved via a CC contract (details of how these work are on the Labyrinthe forums) and the difficulty depends on the reputation of the founding Druid(s) and how many are involved.
 

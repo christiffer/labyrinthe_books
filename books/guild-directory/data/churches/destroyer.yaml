@@ -14,7 +14,7 @@ sections:
     table:
       columns: [Level, Miracles]
       rows:
-        - [1st, "Halt, Lesser Wings of Darkness, Soul’s Hunger, Millie’s Detect Spirits"]
+        - [1st, "Halt, Lesser Wings of Darkness, Soul’s Hunger, Milly’s Detect Spirits"]
         - [2nd, "Cause Wound, Spirit of Seeing and Hearing"]
         - [3rd, "Cure Serious Wounds, Protection from Spirits, Spirit Shield, Writhe, Force of Will"]
         - [4th, "Cause Disease, Spirit Bolt"]
@@ -33,7 +33,7 @@ sections:
           Range: Self
           Gesture: Palms out and facing upwards
           Verbal: Spirits of destruction cluster around my form to lay the souls of the weak to rest.
-        description: Grants the caster + 1 destiny maker for the next touch of death cast and discharged within the duration. This can stack to three destiny makers, however if used to gain a 3rd destiny maker the caster cannot reduce the level loss from the Touch of Death. The effects of the third destiny maker are that the minimum effect of the Touch of Death is a suspend life. Despite this miracle being published secondary resistance can be applied to this. Undecided Destiny still grants immunity.
+        description: Grants the caster + 1 [destiny maker](#words-from-above:destiny-maker) for the next touch of death cast and discharged within the duration. This can stack to three destiny makers, however if used to gain a 3rd destiny maker the caster cannot reduce the level loss from the Touch of Death. The effects of the third destiny maker are that the minimum effect of the Touch of Death is a suspend life. Despite this miracle being published secondary resistance can be applied to this. Undecided Destiny still grants immunity.
   - label: Guild Benefits
     benefits:
       - tier: Basic

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Sun’s Blessing
+stats:
+  Verbal: “Gentle Helak, let your wondrous power flow through us. Through your warmth and kindness may we be restored as we rest here”
+  Sphere: Universal
+  Cost: 6 spirits
+  Duration: 15 minutes
+  Range: Touch
+description: May only be cast outdoors in daylight. Creates a calm meditational state within the target. If, upon casting this miracle, the target meditates for fifteen minutes (must be sitting down with their eyes closed and not using aware/greater aware med or similar), they gain the benefit of an hour’s meditation but may not then gain any power for the next three hours. This miracle may be cast on self.

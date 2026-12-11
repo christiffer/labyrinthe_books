@@ -32,6 +32,15 @@
   ("the_forge", "The Forge"),
   // Not in the source: shared with the Guild Directory's Lazar (#346).
   ("lazar", "Lazar"),
+  // Not in the source: from the Guild Directory, shared with it.
+  ("certizal", "Certizal"),
+  ("destroyer", "Destroyer"),
+  ("iron_and_empire", "Iron and Empire"),
+  ("rosarian", "Rosarian Faith"),
+  ("soul_forger", "Soul Forger"),
+  ("cenric", "Cenric"),
+  ("helak", "Helak"),
+  ("sorcha", "Sorcha the Dark"),
 )
 
 #for (folder, name) in faiths {

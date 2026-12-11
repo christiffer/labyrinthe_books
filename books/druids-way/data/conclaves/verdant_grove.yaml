@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+# From the Guild Directory (its Factions), moved here (review on #370).
+columns: [Level, Evocations]
+rows:
+  - [1st, "Control Animals, Joining"]
+  - [2nd, Slow Poison]
+  - [3rd, Druidic Heal]
+  - [4th, "Cudgel, Neutrality to Animals, Neutrality to Plants, Resist Cold, Resist Fire"]
+  - [5th, Cure Disease]
+  - [8th, Slow Healing]
+  - [10th, "Druidic Total Heal, Breath of Life"]

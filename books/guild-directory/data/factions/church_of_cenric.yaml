@@ -28,19 +28,4 @@ sections:
     description: |-
       This miracle may be learnt by priests of the church post 8th. Deliberate abuse and breaking of it could be considered an excommunicable offence.
     powers:
-      - title: Pact of the Guardian
-        stats:
-          Level: 5sp
-          Alignment: Neutral
-          Duration: 15 minutes
-          Range: Self
-          Gesture: Scribe the pact
-          Verbal: “By the power vested in me I invoke the watchful one, protect me from all (insert name of targets here eg. Undead) you are compelled to negotiate!”
-        description: |-
-          The caster must spend at least 2 minutes scribing the pact immediately before casting.
-
-          This miracle grants the caster a temporary wardpact as per the ancient folk racial ability (see Evolution – Races). This pact cannot be vs Elements, Elves or Supernatural minions of Dragons/Drakes. While active the caster cannot attack those he has the pact with except in purest self-defence, even if it has not been announced, doing so is considered breaking the pact.
-
-          If the priest breaks the pact they may never cast this miracle again, nor may they ever benefit from any form of Ward Pact.
-
-          This miracle may be cast for 10 spirits without the need to spend 2 minutes to scribe the pact.
+      - /books/words-from-above/data/miracles/denomination/cenric/pact_of_the_guardian.yaml

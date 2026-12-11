@@ -1,25 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Shaehan
-officers:
-  - High Priest Vacant
+faith: /books/divine-guidance/text/churches/shaehan.md
 sections:
-  - label: PREREQUISITES
-    description: Goodly non weapon using priest.
-  - label: ETHOS
-    description: Shaehan is the Goddess of Healing, Mercy and Charity. Shaehan priests will cure all who ask for it, though may ask those of evil alignment to repent before doing so. The priests have a similar outlook to Hospitallers but realise that fighting is a way of life and thus will not always try to stop a fight, although they will advise against it and will tidy up afterwards. They must never kill, or they will be instantly excommunicated by the goddess, unless it is against Undead or evil supernatural creatures which are antagonistic. Above all Shaehan priests believe in healing, mercy and the right of life regardless of alignment.
-  - label: RESTRICTIONS
-    description: They must never kill, or they will be instantly excommunicated by the goddess (referee), unless it is against Undead or evil supernatural creatures which are antagonistic. May never manufacture anything supernatural except spiritual scrolls.
-  - label: Miracle List
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Cure Wound, Detect Spirit’s Nature, Halt"]
-        - [2nd, "Cure Serious Wounds"]
-        - [3rd, "Cure Disease, Talk to Spirit, Dismiss Ghoul, Protection from Spirits, Spirit Shield, Bless"]
-        - [4th, "Heal"]
-        - [5th, "Dismiss Wraith, Remove Fear and Paralysis, Spiritual Invisibility"]
-        - [6th, "Total Heal, Dismiss Vampire, Spiritual Freedom"]
-        - [8th, "Restore Life"]
   - label: Guild Benefits
     benefits:
       - tier: Basic

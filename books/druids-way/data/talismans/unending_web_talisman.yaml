@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+# From the Guild Directory (The Unending Web), moved here (#345).
+title: "The Spider's Web"
+stats:
+  Cost: "40 pts"
+  Available to: "Members of the Unending Web Conclave"
+description: |-
+  Gains Familiar (as tables) to Spiders - may still buy a different familiar. Gains the scout skill Climber at 6 levels.

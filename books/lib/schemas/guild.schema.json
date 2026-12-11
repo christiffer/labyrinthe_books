@@ -14,6 +14,11 @@
     "id": {
       "$ref": "common.schema.json#/$defs/id"
     },
+    "faith": {
+      "description": "A church: the root-relative path of its Divine Guidance file (books/divine-guidance/text/churches/), whose officers, prerequisites, restrictions, miracle list, denominational miracle and ethos print before the guild's sections.",
+      "type": "string",
+      "pattern": "^/books/divine-guidance/text/.+\\.md$"
+    },
     "officers": {
       "description": "The lines under the title, as printed, one per line: \"Guild Head Jesiah Blackheart\", \"High Priest: Sol\". Markdown.",
       "type": "array",

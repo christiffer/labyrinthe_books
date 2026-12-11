@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Rosarian's Batton
+stats:
+  Level: 5sp
+  Alignment: Neutral
+  Gesture: Touch Weapon
+  Duration: 15 minutes
+  Range: Touch
+  Verbal: “Spirits of the ancients, I bind thee to this [weapon], aid me in my fight!”
+description: May only be cast by a Rosarian on their own O-class weapon and may only be used by them. Weapon becomes +0 spiritual (neutral) for the duration.

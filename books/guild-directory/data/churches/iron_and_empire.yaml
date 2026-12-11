@@ -30,15 +30,7 @@ sections:
   - label: DENOMINATIONAL MIRACLE
     description: This miracle may be learnt by priests of the Church post 8th.
     powers:
-      - title: Heart of Iron
-        stats:
-          Level: 4sp
-          Alignment: Evil
-          Gesture: Point at Target
-          Duration: Instant/10secs
-          Range: 20’
-          Verbal: “The willing dark spirits of the Empire strike thee…Heart of Iron”
-        description: One nominated target within 20’ range suffers a Cause Serious Miracle targeted to their chest. Should the target also be an Outlaw, Ostracised by the Empire, or a clear enemy of the Empire then they also suffer a non-level based Halt.
+      - /books/words-from-above/data/miracles/denomination/iron_and_empire/heart_of_iron.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

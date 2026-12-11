@@ -1,7 +1,7 @@
 ## Saint Michael
 
 **Name of Deity:** Michael\
-**High Priest:** Anarchus\
+**High Priest:** Castiel\
 **Cardinal:** Martaine Ettien Navar\
 **Bishop:** Dalin\
 **War Abbots:** Vayle D'Lyte & Kamac MacCloud\
@@ -14,17 +14,21 @@
 
 ### Miracle List ~ Neutral Good
 
-1st: [Halt](#words-from-above:halt), [Cure Wound](#words-from-above:cure-wound), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
-2nd: [Cure Serious](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spiritshield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Bless](#words-from-above:bless), [Dismiss Ghoul](#words-from-above:dismiss-ghoul)\
-4th: [Heal](#words-from-above:heal), [Spiritbolt](#words-from-above:spirit-bolt)\
+1st: [Cure Wound](#words-from-above:cure-wound), [Detect Spirit’s Nature](#words-from-above:detect-spirit-s-nature), [Halt](#words-from-above:halt), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
+2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirit](#words-from-above:talk-to-spirit), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection from Spirits](#words-from-above:protection-from-spirits), [Spirit Shield](#words-from-above:spirit-shield), [Bless](#words-from-above:bless)\
+4th: [Heal](#words-from-above:heal), [Spirit Bolt](#words-from-above:spirit-bolt)\
 5th: [Dismiss Wraith](#words-from-above:dismiss-wraith), [Voice of Power](#words-from-above:voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire)\
 8th: [Restore Life](#words-from-above:restore-life)
 
+### Denominational Miracle
+
+<!-- power: /books/words-from-above/data/miracles/denomination/st_michael/sight_of_the_blind.yaml -->
+
 ### Ethos
 
-Priests of Saint Michael follow the Creator of all things and on the whole try to reason with most problems before beating it to death, a guild for reasonable characters. *E.g. will try to persuade those of a dark disposition to repent rather than kill them, as opposed to other religion's fanatics (though fanatics can be fun!).* However, many of the longer-standing members of the Church tend to interpret St Michael's teachings in more 'extreme' ways, and this has led to some discussion about the possible division of the guild. The High Priest is at pains to point out, however, that the scriptures can be read in more than one way.
+Priests of Saint Michael follow the Creator of all things and on the whole try to reason with most problems; a guild for reasonable characters. However, many of the longer-standing members of the Church tend to interpret St Michael’s teachings in more ‘extreme’ ways, and this has led to some discussion about the possible division of the guild. The High Priest is at pains to point out, however, that the scriptures can be read in more than one way. Robert - It is worth noting that Robert, Cardinal of Saint Michael (Forum name - Mart07), has a Spirit Link, as per the tables ability, with all Guild members.
 
 ### Major Exponents of the Faith Past and Present
 
@@ -174,11 +178,11 @@ The Life of Saint Michael before he ascended to become an Arch Angel of the Crea
 
 ### Commentary
 
-In its time the Church of St Michael has been one of the single most powerful and influential Churches in the Empire. Its long history is filled with the names of great martial Heroes of the Empire, a list rivalled only by the Churches of [Border](#border) and [Elbereth](#elbereth).
+In its time the Church of St Michael has been one of the single most powerful and influential Churches in the Empire. Its long history is filled with the names of great martial Heroes of the Empire, a list rivalled only by the Churches of [Border](#divine-guidance:border) and [Elbereth](#divine-guidance:elbereth).
 
 **Leadership:** The Church has always followed closely the lead of its High Priest, almost without question and as a result the style of the High Priest has always coloured the attitudes of its most active members. At this time the current holder of the post is Anarchus, Deva of Light. His strange combination of pragmatism and fiercely strong belief in the correctness of his faith in all things has lead many to observe that he does not act as a traditional proponent of the ways of Law and Light, however the blessing of his god has never left him and he has died untold deaths as a direct result of his unwavering beliefs. However he should not be underestimated as he is an extremely shrewd man and despite his very strong personal beliefs insists that each may follow St Michael in their own fashion. It is important to him that his Church remains strong and he is aware that the diversity of skills and attitudes amongst his priests grants it great strength and fortitude, something many outside the Church fail to recognise.
 
-**The Faith:** As noted previously the faith encompasses many different views but the most fundamental are as follows: St Michael is an Arch Angel of the Creator. In time he ascended to god hood in his own right, he is still however a servant of the Creator and many Creator priests are members of the faith of St Michael as it provides the shelter of a strong organisation. Likewise many of the priests of St Michael acknowledge that through their devotion to him they support the Creator. St Michael is a Martial God and his worship demands that all his priests are in some fashion able to support the battle against darkness either by direct conflict or through support roles such as Healing and as a result all the Spheres of Spirituality available to the followers of light are employed by the priests of Michael in their crusade. It is interesting to note that at this time the Church, unlike those of [Shaehan](#shaehan) and [Elbereth](#elbereth), has few exponents of vivemantic powers but it has several Holy Berserkers. The Church is based in the Imperial Capital of Halgar and has its Cathedral there, though strangely the main Tryst Temple backs onto it. Unsurprisingly another fundamental belief of the Church most is the vehement opposition to worshippers of the Destroyer, the antithesis of the Creator.
+**The Faith:** As noted previously the faith encompasses many different views but the most fundamental are as follows: St Michael is an Arch Angel of the Creator. In time he ascended to god hood in his own right, he is still however a servant of the Creator and many Creator priests are members of the faith of St Michael as it provides the shelter of a strong organisation. Likewise many of the priests of St Michael acknowledge that through their devotion to him they support the Creator. St Michael is a Martial God and his worship demands that all his priests are in some fashion able to support the battle against darkness either by direct conflict or through support roles such as Healing and as a result all the Spheres of Spirituality available to the followers of light are employed by the priests of Michael in their crusade. It is interesting to note that at this time the Church, unlike those of [Shaehan](#divine-guidance:shaehan) and [Elbereth](#divine-guidance:elbereth), has few exponents of vivemantic powers but it has several Holy Berserkers. The Church is based in the Imperial Capital of Halgar and has its Cathedral there, though strangely the main Tryst Temple backs onto it. Unsurprisingly another fundamental belief of the Church most is the vehement opposition to worshippers of the Destroyer, the antithesis of the Creator.
 
 **The Namer War:** The events of the Namer War were most interesting and had several effects, some obvious, some less so. It consolidated the Church in a way unlike any other and it made St Michael himself the Champion of the Pantheon of Light and fully placed him in the role of War God. However less well documented is the fact that it also catalysed the organisation of the Church. During this period the political influence of the Church grew in order of magnitudes as did the strength of its Military Arm, Lyte Force, by the skilled leadership of the Church's hierarchy. It still remains one of the most influential factions in the Empire and its military arm probably the biggest private army in the Empire.
 

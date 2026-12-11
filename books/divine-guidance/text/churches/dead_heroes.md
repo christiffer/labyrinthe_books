@@ -1,21 +1,19 @@
 ## Dead Heroes
 
 **Name of Deity:** Milora\
-**High Priest:** Arius De’Ville\
+**High Priest:** Andric\
 **Guild Founder:** Amora De’Ville & Gustav Thorenstein\
 **Centres of Religion:** Halgar
 
-**Pre-Requisites:** Priests of Dead Heroes may be of any alignment as this represents the fact that the church has many, many heroes it follows and they are of different alignments. Outlaws may not join without the council’s permission and outlaws may not remain without the council permission. No member of the church may act against the Empire as it is the current belief of the church that the Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the council.
+**Pre-Requisites:** Priests or Lay Believers of Dead Heroes may be any alignment. Outlaws may not join without the high priest’s permission, and members who are Outlawed may not remain without his permission. No member of the church may act against the Empire of Glass as it is the current belief of the Church that this Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the High Priest. People belonging to other churches or who worship other deities may not join.
 
 ### Ethos
 
-In our past hundreds and thousands have died defending both the Empire and Primus from threats and conflict. Some have died willingly, many of the vitae infused heroes, and others less willingly, the soldiers of the armies of the Empire. As such these people responsible for our existence today should be remembered and their names and stories passed from generation to generation. Further more, when times are troubled who better to call upon for aid or advice than those that have been there and done it before?
+In our past hundreds and thousands have died defending both the Empire and Primus from threats and conflict. Some have died willingly, many of the vitae infused heroes, and others less willingly, the soldiers of the armies of the Empire. As such these people, these Heroes, responsible for our existence today should be remembered and their names and stories passed from generation to generation. However we should remember that one man’s hero may be another’s villain. While we venerate Heroes and remember them, they are not our gods. It may be required for us to stand against them, and even kill them. The faith’s duty is in inspiring – remembering the deeds of a Hero and inspiring others with it, not bending knee to them. Kurten D’treal has spirit link to all dead guild members, and can choose to Word of Recall them to him. As such members are free to inform him OOC of their death and he can choose to rescue them, or leave them to ascend to being a Dead Hero as he wishes.
 
-The memories, powers, knowledge and strength of the dead heroes can all be called on by the faithful who cause the dead to be remembered. Finally in the darker recesses of the church when other solutions fail there are those priests willing to call back the spirits of the dead to once more fight for Primus and the Empire.
+### Denominational Miracle
 
-It should be noted that the general ethos of the church is pro existence, pro primus, pro empire and vaguely on the whole heroic and doing the right thing for people. Various priests within the church have more specific roles - keepers of knowledge, tellers of stories, raisers of the angry dead, channeler of the spirits of aid, communicators with the knowledgeable dead etc.
-
-Anyone, with the Guild Master’s permission, may join as a lay believer if they are both from the Empire and Primus. Again due to the nature of the church alignment is not relevant. People belonging to other churches or who worship other deities may not join. Outlaws may not be lay believers in this church without permission of the council.
+<!-- power: /books/words-from-above/data/miracles/denomination/dead_heroes/death_rites.yaml -->
 
 ### History
 
@@ -141,65 +139,5 @@ The second was the Lord of House De’Ville, Amora De’Ville, Noble of the Bloo
 The Church is one that seems to enjoy strong support amongst the Nobility of the Empire and the higher echelons of Imperial Society as a whole. In fact fearing the strength of the faith of St Michael amongst the ranks of the Legions, the then natural choice for the common soldier, Warlord Thorenstein strongly supported the growth of the church amongst soldiers. This eventually reduced the hold of the Church of St Michael on the Empire’s military.
 
 This strong support by the Warlord for the Church in turn lead to the misconception, by Mercenaries, that the Church of Dead Heroes was about Soldiers who died heroically. Not so, for the death of any in dire circumstances for a cause is the essence of a Hero.
-
-*Watching-Owl*
-
-## Disciples of the Bright Lady
-
-**Name of Deity:** “The Bright Lady”\
-**High Priest:** Frater Placido\
-**Guild Founder:** Frater Placido\
-**Spherical Leaning:** Healing\
-**Centres of Religion:** Bildteve & Halgar\
-**Symbol:** An Ankh
-
-**Prerequisites:** Goodly aligned, non-weapon using Priest.
-
-### Miracle List ~ Lawful Good
-
-1st: [Cure Wound](#words-from-above:cure-wound), Summon Candles\
-2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), Protection from evil spirits, [Talk to Spirits](#words-from-above:talk-to-spirit) (with the same restrictions that a goodly aligned Pathed character has.) [Healing Hand](#words-from-above:healing-hand), [Bless](#words-from-above:bless)\
-4th: [Wound staunch](#words-from-above:wound-staunch), [Heal](#words-from-above:heal)\
-5th: Angelic Shift\
-6th: [Total heal](#words-from-above:total-heal), [Spiritual freedom](#words-from-above:spiritual-freedom) Armour of Purity \*\
-7th: [Instant Regeneration](#words-from-above:instant-regeneration)\
-8th: [Restore life](#words-from-above:restore-life)\
-NOTE: All miracles on this list are goodly aligned.
-
-\*Armour of Purity: 6 spirit miracle as Spiritual Invisibility, verbal: "Blessed spirits I pray thee, shield thy servant from the realm of spirits!"
-
-### Ethos
-
-The disciples follow the "Bright Lady", the nameless aspect of all that is love and healing, they preach love and succour, and believe that all sentient creatures have an equal right to life, Undead and Supernatural evil beings are people too! On the other hand we should respect the free will of free beings to fight each other, if it is truly wished by both sides, intervening in such cases should be handled very carefully, attempting to persuade rather than to force.
-
-### Notes From Frater Placido
-
-**Headquarters:** A large converted townhouse near the docks area of Bildteve, in what was once a rich area but now exists in poverty and disrepair. The house, which dates back to the times of the magiocracies, was purchased with the limited funds of the guild several years ago and has been rebuilt and redecorated from its run down state to support living quarters for the priests of the order, various small shrines and medical facilities. The living quarters are obviously of limited capacity, and most of the Disciples live in private residences scattered around the city. They live a simple, communal life, and the townhouse carries with it a strange air of being separate from the hustle and bustle of the city, an aura of peace, perhaps a holdover from the early monastic practices of the group.
-
-**Day-to-Day Activities:** Though the core activity of the group is mystical exploration and spiritual practice, the day-to-day activities for the average Disciple could be seen as disappointingly mundane. Typically the craft skills of each Disciple are used to their best to produce materials that will be of use both to their community and to the poor and needy of the Empire. So a carpenter might make furniture, a baker make bread and a weaver make clothes. Those that have no craft skills, or those who are done with their work might work with the less fortunate in society, distributing the Disciples’ surplus and lending what aid they can.
-
-Spiritual lessons are held in an open daily format, with those who are wise in a discipline teaching others who will listen. The practices are a mixture of shamanism and mystical spiritualism, focussing on channelling the powers of Harmony and the ancestors of mortal man.
-
-**Supernatural Patrons:** The Bright Lady / The Spirit of Harmony plus countless ancestral, shamanic and house spirits. The guildmaster also propitiates the Golden Drake, and those few Disciples who have interests in the magical path also predominately use golden magic.
-
-**Membership:** Several hundred priests and lay members, plus their families, mostly in Bildteve but also with a small presence in Port Miere and travelling across the Empire. The nature of the Disciples is too extreme for most mercenaries and the powers granted to mercenaries not strong, so the mercenary membership is extremely low, at this time low enough to name individually. In practice, most mercenaries who feel the call of the healer's path join less restrictive churches that are more focussed upon the mercenary way.
-
-**Purpose:** To make life as enjoyable as possible for as many people as possible, by teaching them to remember the world as it was before it was devastated with the power of Separation.
-
-**Why was the guild formed?** The founder of the guild found that his personal beliefs had evolved away from the mainstream of his previous faith, and felt the need to find his own path. Having done this, he spread his beliefs to all who would listen and follow him, forming the church upon tenets and teachings that were fundamental to his personal beliefs, though trying to adapt them for more general understanding.
-
-### Holy Days
-
-20th Februar Holy Day ~ Day of Awakening\
-*The day on which Frater Placido was "born", a day of contemplation, illumination and rebirth*
-
-### Commentary
-
-This Church was formed by Frater Placido, once of the Church that is now [Shaehan](#shaehan). A man of special conscience Placido felt that the ways of Shaehan, whilst pacifistic, to be too accepting of the violence. Few would claim to understand the difference between a Priest of Shaehan and a Disciple of the Bright lady and often the Bright Lady is simply confused with Shaehan.
-
-It is apparent that the followers of this Church are tied more to the concepts of Mercy, Healing and Light rather than into following a specific deity. Placido himself will point out that *The Bright Lady* is really a term given to name that which has no need of a name.
-
-I admit that I too have some difficulty in understanding the nature of the Church and am less qualified than some to comment on it. To my mind perhaps the simplest way of understanding the Church when comparing it to Shaehan is to say that it does not believe in destruction but rather construction. As a faith it focuses on addressing the problems rather than just patching it up. This of course is a somewhat unfair on the Church of Shaehan but the wielding of weapons of some description by those of Shaehan is not unknown, where as I have never known a follower of the Bright Lady to do such a thing.
 
 *Watching-Owl*

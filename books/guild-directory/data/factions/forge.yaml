@@ -23,5 +23,8 @@ sections:
         - [5th, "Minor Ward of Power, Spiritual Invisibility, Remove Voice of Power, Control Wraith"]
         - [6th, Bind Weapon Spirit]
         - [8th, Major Ward of Power]
+  - label: DENOMINATIONAL MIRACLE
+    powers:
+      - /books/words-from-above/data/miracles/denomination/the_forge/the_touch_of_the_forge.yaml
   - description: |-
       Individuals may add extra miracles to their miracle list as normal appropriate to their actual alignment. E.g. NN may only add neutral miracles to the base list; LG, NG, CG & LN may add goodly miracles to the base list and CN, LE, NE & CE may add evil miracles to the base list.

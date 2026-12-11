@@ -31,10 +31,5 @@ sections:
         - [7, Pure Force]
   - label: Denominational Miracle
     powers:
-      - title: Slayer’s Inquiry
-        stats:
-          Verbal: “Lady of struggle, How do I defeat that?”
-          Sphere: Universal
-          Cost: 3 spirits
-        description: Must be cast after at least 30 seconds fighting a target (or assisting in fighting e.g. healing other combatants etc) Gains a major prayer about the target – how to harm/slay or otherwise defeat the target, and/or the impact and consequences of doing so. This is an informational miracle.
+      - /books/words-from-above/data/miracles/denomination/sorcha/slayers_inquiry.yaml
   - description: Currently a priest of Sorcha must battle-board the Faith as their professional guild to use the miracle list. They may purchase/learn their denominational miracle as normal.

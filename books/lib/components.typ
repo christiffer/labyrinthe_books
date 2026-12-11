@@ -1,6 +1,6 @@
 #import "index.typ": index
 #import "markdown.typ": prose
-#import "refs.typ": anchor, anchor-id
+#import "refs.typ": anchor, anchor-id, slug, xref
 #import "theme.typ": accent, header-fill, retained-colour
 
 // The cells of one post-8th ability (`{title, index?, stats, description?}`,
@@ -684,6 +684,52 @@
 // Tier | Benefits table) and its powers (a denominational miracle), which are
 // headings and reference targets a level below the entry. Anything marked
 // `retained` is in the source's blue.
+// Markdown prose that includes power files: a line
+// `<!-- power: /books/<book>/data/….yaml -->` in the text renders that file
+// with `power-entry` in its place (shared content, #161), e.g. a church's
+// denominational miracle, which Words From Above owns.
+#let prose-with-powers(text, heading-level: 4, ..args) = {
+  let marker = regex("<!-- power: (\\S+) -->")
+  let at = 0
+  for m in text.matches(marker) {
+    prose(text.slice(at, m.start), ..args)
+    power-entry(yaml(m.captures.at(0)), heading-level: heading-level)
+    at = m.end
+  }
+  prose(text.slice(at), ..args)
+}
+
+// The sections of a Divine Guidance church that a guild of its faith prints
+// (guild-entry's `faith`), by the start of their heading.
+#let faith-sections = (
+  "prerequisites",
+  "pre-requisites",
+  "restrictions",
+  "miracle list",
+  "denominational miracle",
+  "ethos",
+)
+
+// A church's essentials from its Divine Guidance file: the lines under its
+// title (officers, deity, prerequisites), then its sections in
+// `faith-sections`, each under a red label, then a pointer to the whole
+// church in Divine Guidance.
+#let faith-essentials(path, label-block, heading-level: 3, ..args) = {
+  let lines = read(path).split("\n")
+  let title = lines.at(0).trim("#").trim()
+  let parts = lines.slice(1).join("\n").split(regex("(?m)^### "))
+  prose-with-powers(parts.at(0), heading-level: heading-level, ..args)
+  for part in parts.slice(1) {
+    let (head, ..body) = part.split("\n")
+    if faith-sections.any(s => lower(head).starts-with(s)) {
+      label-block(head)
+      prose-with-powers(body.join("\n"), heading-level: heading-level, ..args)
+    }
+  }
+  par(emph[See #xref("divine-guidance:" + slug(title), title) in Divine
+    Guidance for the whole church.])
+}
+
 #let guild-entry(data, heading-level: 2) = {
   heading(level: heading-level, retained-text(
     data.at("retained", default: false),
@@ -692,19 +738,27 @@
   anchor-id(data)
   index(data.title)
   let prose = prose.with(h1-level: heading-level - 1)
+  let label-block(body) = block(above: 1.2em, below: 0.65em, sticky: true, text(
+    fill: accent,
+    weight: "bold",
+    body,
+  ))
   retained-text(data.at("retained", default: false), {
+    // A church's faith text is Divine Guidance's (shared content).
+    if "faith" in data {
+      faith-essentials(
+        data.faith,
+        label-block,
+        heading-level: heading-level + 1,
+        h1-level: heading-level - 1,
+      )
+    }
     // One paragraph per line, as printed.
     prose(data.at("officers", default: ()).join("\n\n", default: none))
     prose(data.at("description", default: none))
     for s in data.at("sections", default: ()) {
       retained-text(s.at("retained", default: false), {
-        if "label" in s {
-          block(above: 1.2em, below: 0.65em, sticky: true, text(
-            fill: accent,
-            weight: "bold",
-            s.label,
-          ))
-        }
+        if "label" in s { label-block(s.label) }
         prose(s.at("description", default: none))
         if "table" in s { titled-table(s.table) }
         if "benefits" in s {

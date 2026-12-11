@@ -1,46 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Eternal Vampire
-officers:
-  - "High Priest: Alexander Anderson (Damian Sutherland)"
-  - "Lector Sanguinis: Kalwick (Josh Day)"
-  - "Custos Sigillorum Sanguinis: Zaall Taloghast (Tony Raven)"
+faith: /books/divine-guidance/text/churches/cult_of_the_eternal_vampire.md
 sections:
-  - label: PRE-REQUISITES
-    description: Any non-outlawed Evil Character in the Priest bracket may join, along with Unholy Champions who are not outlawed.
-  - label: ETHOS
-    description: |-
-      The Crimson Reverence believes Vampires to be the highest form of existence — eternal beings freed from the weakness, fear, and decay of mortal life. To walk in darkness is not corruption, but transcendence.
-
-      Its followers do not seek dominion over the undead, but service to them. Blood freely given is sacred, and to nourish the children of night is considered a holy act. Members are taught never to raise a hand against Vampiric beings except in unavoidable self-defence, and many would sooner die willingly than destroy one they revere.
-
-      The Church survives in the shadows of the Empire, small in number and feared by many. Yet the faithful endure, united by the belief that mortal kingdoms fade, while the blood of the eternal dead will outlast them all.
-
-      For the living perish. For the dead endure. For the blood is eternal.
-  - label: RESTRICTIONS
-    description: |-
-      No member shall reveal the identities, sanctums, or dealings of the Blooded to outsiders. Betrayal is punishable by death. (conditioned heart stop – which can be activated by the high priest at any time)
-
-      No member may act against a Vampiric patron, sacred undead, or ordained leader of the Reverence except in immediate self-defence.
-
-      The will of the High Reverent and those they appoint is absolute within the Church. Open defiance is heresy.
-
-      No member may bring hunters, templars, or agents of the law upon the Church through recklessness, vanity, or loose speech.
-
-      The secrets, rites, and blood-sacraments of the Reverence are never to be shared beyond the faithful.
-
-      Any member judged to endanger the Church, its masters, or its sanctuaries shall be cast out and offered to the night.
-  - label: MIRACLE LIST
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Detect Spirits Nature (N), Power Meld (N)"]
-        - [2nd, "Animate Zombie (E), Temp Curse (E)"]
-        - [3rd, "Animate Skeleton (E), Protection from Spirits (N), Spirit Shield (N)"]
-        - [4th, "Create Ghoul (E), Spirit Bolt (N)"]
-        - [5th, "Create Mummy (E), Voice of Power (N), Cause Grievous Wounds (E)"]
-        - [6th, "Summon Wraith (E), Spiritual Mastery (E)"]
-        - [7th, Suspend Life (E)]
-        - [8th, Summon Vampire (E)]
   - label: Guild Benefits
     benefits:
       - tier: Basic
@@ -64,14 +25,3 @@ sections:
           - Vampire's Gift becomes a one minute Gaseous Form (no total heal at the end.)
           - Gains 2 additional Devour the Living innates.
           - Song of Blood is added to miracle list, if learnt elsewhere the beguile effect is at +2 levels of effect.
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - title: Song of Blood
-        stats:
-          Level: 5sp
-          Alignment: Evil
-          Duration: 15 minutes
-          Range: 10'
-          Gesture: Pass both hands in front of eyes
-          Verbal: '"Your strength is ours now, and your blood sings as I call to it."'
-        description: One target is Level Drained and then Beguiled (as miracle). The lost level returns at the end of the miracle's duration. This miracle does not affect the undead.

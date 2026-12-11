@@ -1,6 +1,6 @@
 On acquiring the basic Making skill for a particular category, certain recipes are immediately available to the pathfinder. These are listed below:
 
-### Healing
+<h3 id="healing-potions">Healing</h3>
 
 **1pt tblp Cure – Difficulty Level 0 – Cost 10₲ per dose**\
 **4pt tblp Cure – Difficulty Level 2 – Cost 40₲ per dose**\
@@ -10,7 +10,7 @@ These potions when drunk simply cure the requisite amount of tblp damage.
 
 For poison antidotes, see [Poisons](#poison-potions) below.
 
-### General
+<h3 id="general-potions">General</h3>
 
 The below ingestive potions, in a similar manner to poisons, take 30 seconds after ingesting to ‘kick-in’. Antidotes function instantly however. In each case the appropriate tables immunity negates the effect, and of course complete immunity to all flesh-and-blood effects also grants immunity, as it does to all potions and poisons.
 

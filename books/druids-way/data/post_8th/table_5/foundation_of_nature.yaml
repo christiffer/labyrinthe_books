@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Foundation of Nature"
+stats:
+  Cost: "80pts"
+  T: 5
+  Available To: "1st Class Druid, High Druid, Forest Guardian"
+description: |-
+  (May not own the [Narrow Path](#narrow-path) or [Field Devotion](#field-devotion))\
+  Allows the druid to buy a single innate of every standard evocation that is on their list at ½ cost. This does not stack with other reductions in the cost of innates.

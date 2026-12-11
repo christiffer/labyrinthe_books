@@ -37,7 +37,7 @@ Moving between heights takes 5 seconds to do so. During this time you can defend
 
 ### Magical Races
 
-There are three main types of magical creatures playable: Elves, Draves and Faeries. For more details on these creatures please check the ***Basic Handbook*** and ***Evolution: Races***.
+There are three main types of magical creatures playable: Elves, Draves and Faeries. For more details on these creatures please check the ***Basic Handbook*** and [***Evolution: Races***](#evolution-races:the-children-of-magic).
 
 ### Magic and Spirit
 

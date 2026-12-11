@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Humans
+id: amlesian-humans
 description: |-
   Humans from Amles may be any class they may normally be and be of any alignment. However due to the rigid Caste System individuals must, upon starting, select a Caste to belong to, and purchase the relevant ability post 8th as the first ability bought. Once selected an individual’s Caste can only change as a result of a CC contract, or by becoming the head of an Amlesian Clan/Family.
 

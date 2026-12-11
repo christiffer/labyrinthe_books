@@ -1,0 +1,11 @@
+## The Spiter
+
+Of all the Primal Deities this one has been the one most hounded by Mercenaries and those of power. His grip on his realm has been tenuous and he has been most shaped by being forced into actions not of his own choosing. Few would realise the effect of the sheer number of victories arrayed against him by the Heroes of the Empire in one form or another and even by the other Primal Deities. Actively opposed by Ikhala, who quite quickly wiped his influence out in the Far North, Asa Volki who took the fight to him and destroyed much of his fleet, [Tsu-Ling](#divine-guidance:tsu-ling) who unravelled the madness he had spread and directed mercenaries against him and now Milora who stands where Heroes are needed to stem the tide of Spiter’s influence.
+
+Yet still he exists, spreading his power in yet more and more devious ways… The history of and tactics of The Spiter could fill a tome on its own and provide invaluable lessons in smoke and mirrors.
+
+Of amusement though was the incident of "The Choice". As the Primal Forces gathered in their meeting cave to vote on their choice of the Primal Spirit, a choice between the Sire and the Sallow, it was discovered that Spiter was incapable of telling the truth, even when he wanted to. Faced with an either or decision and forced to answer of forever be condemned to remain trapped within the cave he could only give the answer he least wanted and had no choice but to lie and answer "Sire" when he really wished "Sallow", in the end events transpired that the vote stood with the Sallow but still Spiter left enraged.
+
+At this time it is said that Spiter has transferred his power beyond Primus and ascended from a Demigod to a full deity. The truth of this is as yet unconfirmed. However he has made of parts of the Southern Baronies a terrible wasteland, the Sunless Lands, where he has shaped and moulded the world around him and learnt to shape and mould the very flesh of the Blauze.
+
+It should be noted that The Spiter is not without a sense of humour though in the evil manner of his kind and he takes great pleasure in his manipulation of truth and the physical world around him. And even now he works great rites of the Tree of Flesh that constantly reshape the form of the Blauze.

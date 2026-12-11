@@ -1,0 +1,1 @@
+The races and variants below belong to particular places and peoples, on Primus and on the worlds beyond it. They were first published in the Labyrinthe Almanacs. Each entry gives the rules for characters from its place or people; the places themselves are described in *The World of Primus: Book Two* and *Other Realms*.

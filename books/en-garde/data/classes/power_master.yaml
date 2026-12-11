@@ -13,7 +13,7 @@ description: |-
 
   A Power Master may only use one O class weapon type, chosen when started (recorded on their card). Additionally no armour of any kind may ever be worn, and no shield may ever be utilised.
 
-  For information on their magical skills and Spells in general please consult ’The Wizard’s Grimoire’ or the Basic Handbook.
+  For information on their magical skills and Spells in general please consult ’The Wizard’s Grimoire’ or the [Basic Handbook](#basic-handbook:wizards-spells-and-mana).
 tables:
   - title: Skills and Life Points
     columns: [Level, Total Body, Per Location, Dexterity AC, Weapon Skills, Abilities, Mana]

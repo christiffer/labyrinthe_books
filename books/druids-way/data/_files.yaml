@@ -122,6 +122,10 @@
   - "/books/druids-way/data/evocations/advanced/part_5/well_of_knowledge.yaml"
   - "/books/druids-way/data/evocations/advanced/part_5/travelling_the_world_tree.yaml"
   - "/books/druids-way/data/evocations/advanced/part_5/springs_soothing_rain.yaml"
+  - "/books/druids-way/data/evocations/advanced/part_5/pass_without_trace.yaml"
+  - "/books/druids-way/data/evocations/advanced/part_5/resist_lightning.yaml"
+  - "/books/druids-way/data/evocations/advanced/part_5/the_predators_mark.yaml"
+  - "/books/druids-way/data/evocations/advanced/part_5/heightened_meditation.yaml"
 "evocations/standard":
   - "/books/druids-way/data/evocations/standard/control_animal.yaml"
   - "/books/druids-way/data/evocations/standard/create_water.yaml"
@@ -224,6 +228,9 @@
   - "/books/druids-way/data/post_8th/table_1/expertise_animate_tree.yaml"
   - "/books/druids-way/data/post_8th/table_1/expertise_cure_disease.yaml"
   - "/books/druids-way/data/post_8th/table_1/expertise_neutralise_poison.yaml"
+  - "/books/druids-way/data/post_8th/table_1/expertise_aeries_foul_feast.yaml"
+  - "/books/druids-way/data/post_8th/table_1/expertise_cats_grace.yaml"
+  - "/books/druids-way/data/post_8th/table_1/expertise_soothe_wounds.yaml"
 "post_8th/table_10":
   - "/books/druids-way/data/post_8th/table_10/life_returned_to_nature.yaml"
   - "/books/druids-way/data/post_8th/table_10/draw_upon_natures_bounty.yaml"
@@ -262,6 +269,8 @@
   - "/books/druids-way/data/post_8th/table_5/guardianship_ranger.yaml"
   - "/books/druids-way/data/post_8th/table_5/discern_meditation_status.yaml"
   - "/books/druids-way/data/post_8th/table_5/cornerstones_of_nature.yaml"
+  - "/books/druids-way/data/post_8th/table_5/foundation_of_nature.yaml"
+  - "/books/druids-way/data/post_8th/table_5/narrow_path.yaml"
 "post_8th/table_7":
   - "/books/druids-way/data/post_8th/table_7/improved_tell_wounds.yaml"
   - "/books/druids-way/data/post_8th/table_7/sense_the_flow.yaml"
@@ -277,6 +286,7 @@
   - "/books/druids-way/data/post_8th/table_7/draw_upon_nature.yaml"
   - "/books/druids-way/data/post_8th/table_7/the_journey_home.yaml"
   - "/books/druids-way/data/post_8th/table_7/aware_med.yaml"
+  - "/books/druids-way/data/post_8th/table_7/the_body_reclaimed.yaml"
 "post_8th/table_8":
   - "/books/druids-way/data/post_8th/table_8/greater_aware_med.yaml"
   - "/books/druids-way/data/post_8th/table_8/rites_of_nature.yaml"
@@ -299,6 +309,7 @@
   - "/books/druids-way/data/post_8th/table_9/no_damage_casting_earthpower_evocations_of_8th_level.yaml"
   - "/books/druids-way/data/post_8th/table_9/advocate_of_field.yaml"
   - "/books/druids-way/data/post_8th/table_9/gift_to_nature.yaml"
+  - "/books/druids-way/data/post_8th/table_9/sacred_preparation.yaml"
 "status":
   - "/books/druids-way/data/status/marked_by_summer.yaml"
   - "/books/druids-way/data/status/marked_by_spring.yaml"

@@ -2,3 +2,4 @@
 # Data files per folder, in book order. To change a folder's order, give it an _order.yaml.
 "almanac":
   - "/books/world-of-primus-book-two/data/almanac/demon-touched.yaml"
+  - "/books/world-of-primus-book-two/data/almanac/wraithtree.yaml"

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Lingering Anti-Venom
+stats:
+  Difficulty Level: 10
+description: |-
+  Once drunk the recipients body begins to produce natural anti-venoms. They are considered to have a dose of AV2 in their system at all times. This lasts an hour. An individual can only benefit from this potion once in a day.
+
+  Prerequisites/Notes: To learn this the [AV True](#anti-venom-true) recipe must be known.

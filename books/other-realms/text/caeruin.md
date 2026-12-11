@@ -4,11 +4,11 @@ The world of Dia is one in which evil has triumphed, thanks in large part to the
 
 Within the Realm of Caeruin, the greatest power is the High King. Much of the continent of Thernea lies under his sway – many lesser kings, princes, dukes, theocrats and chieftains of an array of races pledge fealty to him for their lands, with varying degrees of willingness. None disobey openly however – those who have in the past are ornaments upon the road of skulls that leads to the capital, endlessly bewailing their error of judgement.
 
-The High King is said to be immortal, commanding great powers of magic and pacts with all of the Dark Pantheon. His true origins are not commonly known. Centuries ago he came to power in the land of Ibatrus and piece by piece added the neighbouring states as either conquests or willing vassals to the rising power. His might is not limitless however – fifty years ago his forces were checked by the so called Free League – a rag-tag alliance of the eastern realms of the continent, who gathered together under the leadership of the heroic King Athain of Prydell. At the battle of Iceford, the two kings came face to face, the young paladin daring the High King into a duel of champions. King Athain's blade was had been greatly ensorcelled by the pious preachers of the Halls of Light, said to have been bathed in the tears of the Goddess Kagathia herself. When it struck the High King but once, he was sorely wounded and forced to quit the field. Dazed and confused without their leader, his forces were defeated in battle and driven back to their current borders.
+The High King is said to be immortal, commanding great powers of magic and pacts with all of the Dark Pantheon. His true origins are not commonly known. Centuries ago he came to power in the land of Ibatrus and piece by piece added the neighbouring states as either conquests or willing vassals to the rising power. His might is not limitless however – fifty years ago his forces were checked by the so called Free League – a rag-tag alliance of the eastern realms of the continent, who gathered together under the leadership of the heroic King Athain of Prydell. At the battle of Iceford, the two kings came face to face, the young paladin daring the High King into a duel of champions. King Athain's blade had been greatly ensorcelled by the pious preachers of the Halls of Light, said to have been bathed in the tears of the Goddess Kagathia herself. When it struck the High King but once, he was sorely wounded and forced to quit the field. Dazed and confused without their leader, his forces were defeated in battle and driven back to their current borders.
 
 The High King recovered from the terrible wound received and has spent the intervening decades rebuilding his forces and re-entrenching. King Athain, was slain by an assassin's knife and his holy sword disappeared. This last year, a sustained campaign of espionage, sabotage and assassination by a particularly devious band of agents crippled many of the forces and defences of the Free League. Allies were turned upon each other, charismatic leaders assassinated by stealth or by summoned demon, holy sites and temples of light were turned to darkness. So complete was the preparation, the forces of the High King stormed into Prydell with ease.
 
-King Gwydion, Athain's son, marshaled his remaining forces and put up a fierce final stand. However, he was defeated by the same band that had so crippled his defenses and was finally cut down by the now and unhallowed blade that once belonged to his father, wielded by Rufio, a man they call the Kingslayer. After this defeated, those who would fight for Prydell fled into hiding or exile, the remainder surrendered.
+King Gwydion, Athain's son, marshaled his remaining forces and put up a fierce final stand. However, he was defeated by the same band that had so crippled his defenses and was finally cut down by the now unhallowed blade that once belonged to his father, wielded by Rufio, a man they call the Kingslayer. After this defeat, those who would fight for Prydell fled into hiding or exile, the remainder surrendered.
 
 With Prydell conquered, the other nations of the Free League sued for peace and so fell under the sway of darkness. One of the side effects of the war however was the opening of a portal to Labyrinthia from Prydell. King Gwydion's wizards opened the portal of light to bring through Labyrinthian mercenaries in the last desperate stages of the war. The mercenaries, fared poorly and were killed or driven off and the portal is under the control of the High King's champions. Some few loyal servants may have been allowed to pass through it to explore this new land. The techniques needed to open the portal remain in the hands of the desperate remnants of the Free League however.
 
@@ -88,7 +88,7 @@ Experts in poisons, caches and traps, they put their knowledge to use as assassi
 
 ### The Hell-Knights
 
-– Followers of Dameos, heavily armoured black knights who drink the blood of demons to gain their strength and fortitude. Their number also include chirugeons whose medicine involves taking body parts for fallen foes, demons and other beasts and turning these into strange forms of medicine, to impart the strengths of the slain creature to the one consuming it.
+– Followers of Dameos, heavily armoured black knights who drink the blood of demons to gain their strength and fortitude. Their number also include chirurgeons whose medicine involves taking body parts for fallen foes, demons and other beasts and turning these into strange forms of medicine, to impart the strengths of the slain creature to the one consuming it.
 
 ### The Covenant of Winter Midnight
 
@@ -154,11 +154,7 @@ The dwarves have sometimes come out of their mountain holds at the call of the F
 
 Raiders from the eastern isles. A mix of humans, [aquatic elves](#evolution-races:aquatic-elf) and sea [alfar](#evolution-races:alfar), these pirates often raid coastal settlements. Occasionally they show up as mercenaries in a land based conflict. They care little who their fight for, seeking gold and glory.
 
-**Rules for Sea Wolf characters**
-
-Sea Wolf characters may be human barbarians, sea alfar or aquatic elves, following the normal rules for such, with the following changes. They are non-primal - They gain guild benefits one table later than normal.
-
-Their great navigational skills grant them tell time and direction as per the scout skill.
+*The rules for Sea Wolf characters are in* [Evolution (Races)](#evolution-races:sea-wolves).
 
 ### The Southern Continent
 
@@ -166,23 +162,13 @@ An unscrupulous trading nation, Euphabas, lies across the seas to the south. Its
 
 The Euphabans are a matriarchal society and will only attack women in self-defence. They worship the goddesses of the pantheons of both Light and Dark – Eleria, Vauhauka, Kagathia and Saena, who they refer to as the "four goddesses". Some expand this to the "five goddesses" to include Hebsia or even "the six goddesses" to include Kerkya, but such people are as much outcasts in the south as worshippers of Kerkya would be in the north.
 
-**Rules for Euphaban characters**
-
-Euphaban characters are human and may be the following classes - [assassin](#at-the-sharp-end:assassin), [warrior](#en-garde:warrior), scout, [ranger](#en-garde:ranger), [archer](#en-garde:archer), [wizard](#wizards-grimoire:wizard), [sorcerer](#wizards-grimoire:sorcerer) (human sorcerer gaining life as per warlock), [rogue](#at-the-sharp-end:rogue), [hermit priest](#words-from-above:hermit-priests), [grey warden](#words-from-above:grey-wardens) or guardian of the balance, following the normal rules for such, with the following changes:
-
-They are non-primal. They gain guild benefits one table later than normal. They gain healing potion facility as per the scout specialist skill and the ability to use it
+*The rules for Euphaban characters are in* [Evolution (Races)](#evolution-races:euphabans).
 
 ### The Ice Tribes
 
 In the north around Marrowcastle, numerous tribes of nomadic barbarians scratch an existence alongside the winter elves. Some pledged loyalty to the high king one day and the free league the next, others call no one friend. A complex array of feuds and alliances exists between the tribes. Ironically those who once served as mercenaries are now finding their position tenuous – unable to play one side off against the other, they worry that the Hell Knights may just decide to conquer them all now and have been forced to distance themselves from their former paymasters.
 
-**Rules for Ice Tribe characters**
-
-Ice Tribe characters are human barbarians, following the normal rules for such, with the following changes:
-
-They are non-primal
-
-They gain/may buy guild benefits one table later than normal. They may, 1/day, gain 1⁄2 effect cold as per tables (lasting 5 mins). They may, on table 3, upgrade this to immunity cold (as published table 3 ability) for 50pts. They may be humans, elves, halflings, dwarves or faeries.
+*The rules for Ice Tribe characters are in* [Evolution (Races)](#evolution-races:ice-tribes).
 
 ### The Dispossessed
 

@@ -132,7 +132,7 @@ Celebrated on the longest day of the year. It marks the fact, that in this time,
 
 #### Aranal's Day (Diplomacy)
 
-The tale of Aranal comes from the plane of Razcar. Aranal was a young noble man, heir to a vast fortune. Whilst serving in his nation's army Aranal fell in battle and was captured by his enemies. In prison he impressed his captors with his humility and kind nature, by his willingness to work at the most menial of tasks. He found the time while he worked to speak with his jailors and to tell them of his faith. There came a time when his homeland paid for Aranal's ransom and he was set free. Rather than return to his estates and riches Aranal remained within the realm of his foes. There he worked to spread the Word of Talthar among the people and thus he spent his life. While no one is certain when the actual release or capture occurred but the day is celebrated on 10th October, the day he died.
+The tale of Aranal comes from the plane of Razcar. Aranal was a young noble man, heir to a vast fortune. Whilst serving in his nation's army Aranal fell in battle and was captured by his enemies. In prison he impressed his captors with his humility and kind nature, by his willingness to work at the most menial of tasks. He found the time while he worked to speak with his jailors and to tell them of his faith. There came a time when his homeland paid for Aranal's ransom and he was set free. Rather than return to his estates and riches Aranal remained within the realm of his foes. There he worked to spread the Word of Talthar among the people and thus he spent his life. While no one is certain when the actual release or capture occurred but the day is celebrated on 10th Octuar, the day he died.
 
 #### Day of Flowering (Adversity)
 
@@ -170,7 +170,7 @@ This is a day when the faithful consider the horrors of war. A day of quiet mour
 
 #### Day of the Fallen Hero (Adversity)
 
-The day is a calm and solemn one. Services commence in the holy places at sunset. They consist of each of the candles in the temple being extinguished, except for the Altar candle. Then the story of Francis is read. The tale is one of a simple priest of the church striving to carry the word of Talthar through a land ruined by Despair, who’s people were all but lost and the battle she endured. Of the conflicts he fought, with words as often as blade. The story ends with his eventual defeat on the steps of an Altar to the Goddess of despair, striving to save the women he loved from being sacrificed. Francis’ acts are remembered on the 17th of Aiprus, the day he is said to have entered the church and began his fight at the steps of her altar.
+The day is a calm and solemn one. Services commence in the holy places at sunset. They consist of each of the candles in the temple being extinguished, except for the Altar candle. Then the story of Francis is read. The tale is one of a simple priest of the church striving to carry the word of Talthar through a land ruined by Despair, who’s people were all but lost and the battle she endured. Of the conflicts she fought, with words as often as blade. The story ends with her eventual defeat on the steps of an Altar to the Goddess of despair, striving to save the women she loved from being sacrificed. Francis’ acts are remembered on the 17th of Aiprus, the day she is said to have entered the church and began her fight at the steps of her altar.
 
 #### The day of Madness (Serenity)
 
@@ -196,7 +196,7 @@ For a long time a mortal priest of Talthar called Thor worshipped no aspect, jus
 
 #### ~ Aven ~
 
-The metaphorical son of Talthar, Aven was once a renowned and famous mercenary of the empire, now Aven has faded into the background. He travelled from the faith after disagreements over his father’s teachings. He searched within himself and undertook a pilgrimage that spanned the worlds for nigh on a year. He returned to the faithful a quieter and more thoughtful man, the burdens he once had gone. Rarely seen acting as a mercenary, Aven currently holds a position on the Senate and can be found in the various temples and shrines across the empire.
+The metaphorical son of Talthar, Aven was once a renowned and famous mercenary of the empire, now Aven has faded into the background. He travelled away from the faith after disagreements over his father’s teachings. He searched within himself and undertook a pilgrimage that spanned the worlds for nigh on a year. He returned to the faithful a quieter and more thoughtful man, the burdens he once had gone. Rarely seen acting as a mercenary, Aven currently holds a position on the Senate and can be found in the various temples and shrines across the empire.
 
 #### ~ Baron Selgard ~
 

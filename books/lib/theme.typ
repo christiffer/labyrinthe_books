@@ -37,7 +37,9 @@
 // The web site (books/site.typ): the font files it serves from
 // books/lib/fonts/, as (family, file, weight, style), and its theme.css, the
 // fonts and colours above as CSS for site.css to use. The red is lightened for
-// dark mode, where the dark red would be hard to read.
+// dark mode, where the dark red would be hard to read. With `woff2: true` the
+// CSS names each font's WOFF2 copy (Alegreya-Regular.woff2), which
+// scripts/site.sh makes from the TTF.
 #let web-fonts = (
   ("Alegreya", "Alegreya-Regular.ttf", 400, "normal"),
   ("Alegreya", "Alegreya-Italic.ttf", 400, "italic"),
@@ -46,12 +48,15 @@
   ("Germania One", "GermaniaOne-Regular.ttf", 400, "normal"),
 )
 #let css-family(families) = families.map(f => "\"" + f + "\"").join(", ")
-#let theme-css = {
+#let theme-css(woff2: false) = {
   let face((family, file, weight, style)) = (
     "@font-face { "
       + (
         "font-family: \"" + family + "\"",
-        "src: url(\"fonts/" + file + "\")",
+        if woff2 {
+          let name = file.replace(regex("\\.ttf$"), ".woff2")
+          "src: url(\"fonts/" + name + "\") format(\"woff2\")"
+        } else { "src: url(\"fonts/" + file + "\")" },
         "font-weight: " + str(weight),
         "font-style: " + style,
         "font-display: swap",

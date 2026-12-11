@@ -33,7 +33,7 @@ These are the remaining Holy days observed and empowered by my people, the Lo-Th
 9th Novaus ~ The Dreaming Day [Shadow Day]\
 *On this day many totems enter a hibernation state, being bound by the turning of the seasons. Shaman's spend this day coaxing their totems back to the real world, and seeking contact with the drowsy forces of the totems.*
 
-13th October ~ Shamanistra [True Holy Day]\
+13th Octuar ~ Shamanistra [True Holy Day]\
 *All Shaman's Day links all totems in a mighty circle for though they are many and varied, these primal forces ultimately work together. On this day they hold council amongst themselves, renewing ancient pacts and agreements that, despite their individual desires and conflicts they may continue to act in unity.*
 
 9th Februar ~ The Awakening of Totems [Shadow Day]\

@@ -21,7 +21,7 @@
 
 **To:** Spiratus Watching Owl\
 **From:** Inquisitorial agent Maxian Greensby\
-**Date:** 3rd Aipirus IM998
+**Date:** 3rd Aiprus IM998
 
 My Lord Spiratus,
 
@@ -50,7 +50,7 @@ Maxian Greensby\
 Spiratus Department\
 General Inquisition
 
-**Report Addendum Deebar IM 999:** Baron Ma’ar Saldana has ascended to the position of high priest of Azrai.
+**Report Addendum Deeber IM 999:** Baron Ma’ar Saldana has ascended to the position of high priest of Azrai.
 
 *Jonas Silasian*\
 *on behalf of the Imperial seers.*
@@ -58,7 +58,7 @@ General Inquisition
 ### Holy Days
 
 25th of Januar ~ Day of Cerilian Winter\
-13th Aipirus ~ Night of Deismaar\
+13th Aiprus ~ Night of Deismaar\
 7th Jurrle ~ Day of Cerilian Summer [Shadow Day]\
 17th Septus ~ Fulcrum of Shadows\
 5th Novaus ~ Raseen's Birthday

@@ -45,3 +45,9 @@ entries:
     stats:
       Available To: Goblin
       Cost: 125
+  - title: Walk the Worlds Bridges
+    stats:
+      Available To: Trolls of the Broken Lands
+      Cost: 100 (max 3)
+    description: |-
+      1/Day performs a ritual using an existing bridge, or recreating one during the rite, as described for the trolls of [The Broken Lands](#the-broken-lands). Everyone crossing the bridge must pay a toll to the troll, which is consumed and destroyed in the ritual.

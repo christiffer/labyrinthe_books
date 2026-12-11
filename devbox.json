@@ -10,6 +10,8 @@
     "yamlfmt": "latest",
     "check-jsonschema": "latest",
     "pagefind": "1.6.0",
+    "libwebp": "latest",
+    "woff2": "latest",
     "python": {
       "version": "3.14",
       "patch": "never"

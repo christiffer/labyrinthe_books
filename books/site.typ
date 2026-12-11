@@ -14,6 +14,12 @@
 // `pdfs` ("1" when scripts/site.sh puts each book's PDF in the site, at
 // <book>/<book>-<version>.pdf). The book's "index" chapter is left out: the
 // site has full-text search (Pagefind) instead.
+//
+// Web assets (#172): scripts/site.sh shrinks what this writes at full size.
+// With `cover-widths` (e.g. "300,600,900") it makes cover-<width>.webp from
+// each raster cover, and the pages pick one by its displayed width (srcset);
+// with `woff2` ("1") it makes fonts/*.woff2 from the TTFs, and theme.css
+// names those. Without them (`devbox run site --watch`) the originals serve.
 #import "/books/lib/book.typ": load-book
 #import "/books/lib/theme.typ": accent, theme-css, web-fonts
 
@@ -23,6 +29,24 @@
 #let home-label = label("page:home")
 #let book-label(b) = label("page:" + b.name)
 #let chapter-label(b, c) = label("page:" + b.name + ":" + c.name)
+// Markers around a chapter's body, for the sidebar to find its sections.
+#let chapter-start(b, c) = label("start:" + b.name + ":" + c.name)
+#let chapter-end(b, c) = label("end:" + b.name + ":" + c.name)
+
+// The current chapter's sections in the sidebar (#172): its level-2 headings,
+// each a link to the heading.
+#let sections(b, c) = context {
+  let found = query(
+    selector(heading).after(chapter-start(b, c)).before(chapter-end(b, c)),
+  ).filter(h => h.level == 2)
+  if found.len() > 0 {
+    html.elem(
+      "ul",
+      attrs: (class: "sections"),
+      found.map(h => html.elem("li", link(h.location(), h.body))).join(),
+    )
+  }
+}
 
 // A chapter's title: its first level-1 heading.
 #let chapter-title(body) = {
@@ -67,6 +91,10 @@
 #let version = sys.inputs.at("version", default: "0.0.1")
 #let date = sys.inputs.at("date", default: "Jan 0000")
 #let pdfs = sys.inputs.at("pdfs", default: "0") == "1"
+#let cover-widths = (
+  sys.inputs.at("cover-widths", default: "").split(",").filter(w => w != "")
+)
+#let woff2 = sys.inputs.at("woff2", default: "0") == "1"
 #assert(
   books.len() > 0,
   message: "no books: pass --input books=<book>,<book>,…",
@@ -123,7 +151,8 @@
   #el("span", class: "subtitle")[Rulebooks]
 ]
 
-// The sidebar: every book, the current one's chapters, search and the edition.
+// The sidebar: every book, the current one's chapters, the current chapter's
+// sections, search and the edition.
 #let sidebar(current-book, current-chapter, root) = el(
   "nav",
   class: "sidebar",
@@ -152,11 +181,12 @@
               class: "chapters",
               b
                 .pages
-                .map(c => el(
-                  "li",
-                  class: if c.name == current-chapter { "here" } else { none },
-                  link(chapter-label(b, c), c.title),
-                ))
+                .map(c => if c.name == current-chapter {
+                  el("li", class: "here", {
+                    link(chapter-label(b, c), c.title)
+                    sections(b, c)
+                  })
+                } else { el("li", link(chapter-label(b, c), c.title)) })
                 .join(),
             )
           }
@@ -194,7 +224,7 @@
       #void("link", rel: "stylesheet", href: root + "theme.css")
       #void("link", rel: "stylesheet", href: root + "style.css")
       #void("link", rel: "stylesheet", href: root + "pagefind/pagefind-ui.css")
-      #el("script", src: root + "pagefind/pagefind-ui.js")[]
+      #el("script", src: root + "pagefind/pagefind-ui.js", defer: "")[]
       #el(
         "script",
         "window.addEventListener('DOMContentLoaded', () => { if (window.PagefindUI) new PagefindUI({ element: '#search', showSubResults: true, showImages: false }); });",
@@ -214,6 +244,24 @@
 
 #let cover-path(b) = b.name + "/cover." + b.cover.split(".").last()
 
+// A book's cover as an <img>: `src` is its path from the page, and `sizes` its
+// displayed width. A raster cover offers its WebP copies (cover-widths above)
+// for the browser to pick from; an SVG scales as it is.
+#let cover-img(b, src, sizes, ..attrs) = {
+  let raster = not b.cover.ends-with(".svg") and cover-widths.len() > 0
+  let dir = src.slice(0, src.len() - src.split("/").last().len())
+  if raster {
+    let srcset = cover-widths.map(w => dir + "cover-" + w + ".webp " + w + "w")
+    void(
+      "img",
+      src: dir + "cover-" + cover-widths.last() + ".webp",
+      srcset: srcset.join(", "),
+      sizes: sizes,
+      ..attrs,
+    )
+  } else { void("img", src: src, ..attrs) }
+}
+
 // The landing page: the brand, as on a book's cover, then every book's cover.
 #site-page("index.html", root: "")[
   #el("div", class: "hero")[
@@ -227,7 +275,13 @@
     class: "covers",
     books
       .map(b => el("li", link(book-label(b), {
-        void("img", src: cover-path(b), alt: "", loading: "lazy")
+        cover-img(
+          b,
+          cover-path(b),
+          "(max-width: 30rem) 100vw, 14rem",
+          alt: "",
+          loading: "lazy",
+        )
         el("span", b.title)
       })))
       .join(),
@@ -248,9 +302,10 @@
       = #b.title
       #el("p", class: "edition")[Edition #version · #date]
       #if pdfs { el("a", href: pdf-path(b), class: "pdf")[Download the PDF] }
-      #void(
-        "img",
-        src: cover-path(b).split("/").last(),
+      #cover-img(
+        b,
+        cover-path(b).split("/").last(),
+        "(max-width: 30rem) 100vw, 28rem",
         alt: "Cover of " + b.title,
         class: "cover",
       )
@@ -266,7 +321,9 @@
         book: b.name,
         chapter: c.name,
       )[
+        #metadata(none)#chapter-start(b, c)
         #c.body
+        #metadata(none)#chapter-end(b, c)
         #el(
           "nav",
           class: "pager",
@@ -287,7 +344,7 @@
 }
 
 #asset("style.css", read("/books/lib/site.css"))
-#asset("theme.css", theme-css)
+#asset("theme.css", theme-css(woff2: woff2))
 #asset("labyrinthe.jpeg", read(
   "/books/lib/assets/labyrinthe.jpeg",
   encoding: none,

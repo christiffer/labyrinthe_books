@@ -72,7 +72,7 @@ For an explanation of this need we must again look at the concept of perception.
 
 ## The Word
 
-The creation and activities of priesthood appear to be a vital lynch pin in the existence and lifespan of a deity.
+The creation and activities of priesthood appear to be a vital linchpin in the existence and lifespan of a deity.
 
 Priesthoods are a very common sight in and on Primus, and indeed in the empire surrounding the central hub of primus they are perhaps society's greatest focus, leading the population and guiding them in their perceptions of deities.
 
@@ -82,7 +82,7 @@ We can draw conclusions that perception of a deity's existence is vital to its c
 
 This act creates a being commonly referred to as angel kind; the free will of such individuals becomes focused down a preferred thought pattern. Limiting the change such exponents of the faith are able to implement upon the perception of the deity.
 
-And so a priesthood, stand not only to assist in the continued empowerment of a deity but also to reinforce the manner in which it is perceived. For without a priesthood and thus without a renewable source of perception circumstances begin to grow grim for deities.
+And so a priesthood stand not only to assist in the continued empowerment of a deity but also to reinforce the manner in which it is perceived. For without a priesthood and thus without a renewable source of perception circumstances begin to grow grim for deities.
 
 ## Dying for the Truth
 
@@ -116,7 +116,7 @@ Ultimately it is clear that a deity's weakness is rarely physical or related to 
 
 Deity's inherent weaknesses come from the manner in which they are forced to exist. By this I refer to the tunnelling of their natures, and their reliance upon continued perception and faith.
 
-Perhaps a mortal's greatest weapon against the divine is a knowledge of the thought process the deity will follow. Once you understand the actions the creature will take then one may plan a course of action by which a deities hand is forced.
+Perhaps a mortal's greatest weapon against the divine is a knowledge of the thought process the deity will follow. Once you understand the actions the creature will take then one may plan a course of action by which a deity's hand is forced.
 
 It is also possible to target the perception of that deity and thus force change upon it in a way that it may not wish. Ultimately however opposing the will of a deity is an inadvisable course of action, and if required should be approached with extreme caution.
 

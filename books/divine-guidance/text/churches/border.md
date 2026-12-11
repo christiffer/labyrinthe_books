@@ -32,8 +32,6 @@ There are no dictates laid down by the Church, but rather each member has his ow
 
 Each member will view individuals or each instance as they would see fit and do what “was right” at that time. There is only one thing that Border hates, and that is Thanatar. Thanatari steal souls and memories, take away the concept of what makes a person, they destroy free will. They are the enemy of the church of Border.
 
-The Stealer of Souls: Thanatar is the enemy, and even though his priesthood is nearly extinct, those of the Church are still vigilant. Thanatar is the one thing Border hates, Thanatari steal souls and memories thus destroying the concept of what makes a person, freewill.
-
 The priesthood of Border is very close knit, more like a family than a Church and because of this its membership has always been relatively small. Each priest has a very special and personal link with the Goddess Border and is within the church for those reasons, and everyone else is part of that family.
 
 The Church of Border has always been martial, the majority of the Church being spirit warriors, paladins, battle priests and warrior priests, although with his recent Epiphany Ulric has chosen to tread a path of healing and tranquillity (though not a philosophical pacifist).

@@ -18,6 +18,10 @@
 #                  ones. A "was ignored during HTML export" warning means a
 #                  page lost content.
 #
+# The covers and fonts are shrunk for the web (#172): each raster cover becomes
+# WebP copies $cover_widths pixels wide (cwebp), and each font WOFF2
+# (woff2_compress). --watch serves the originals.
+#
 # Search loads its index with fetch(), so it only works when the site is served
 # (--serve, or GitHub Pages), not opened as files.
 set -euo pipefail
@@ -36,6 +40,9 @@ case "${1:-}" in
 esac
 
 mapfile -t books < <(list_books)
+# The covers' WebP widths: the landing page shows a cover about 14rem wide, a
+# book's page at most 28rem; 900 covers that at twice the pixel density.
+cover_widths=300,600,900
 args=(
   --root "$root" --features html,bundle --format bundle
   --input books="$(IFS=,; echo "${books[*]}")"
@@ -52,7 +59,9 @@ fi
 
 log="$(mktemp)"
 trap 'rm -f "$log"' EXIT
-if ! typst compile "${args[@]}" --input pdfs=1 "$root/books/site.typ" "$out" 2>"$log"; then
+if ! typst compile "${args[@]}" --input pdfs=1 \
+  --input cover-widths="$cover_widths" --input woff2=1 \
+  "$root/books/site.typ" "$out" 2>"$log"; then
   cat "$log" >&2
   exit 1
 fi
@@ -62,6 +71,20 @@ if [[ "${STRICT:-}" == 1 ]] && grep '^warning' "$log" | grep -qv 'export is expe
   exit 1
 fi
 rm -f "$log"
+
+# The web copies of the covers and fonts, in place of the originals.
+shopt -s nullglob
+for cover in "$out"/*/cover.{jpeg,jpg,png}; do
+  for w in ${cover_widths//,/ }; do
+    cwebp -quiet -mt -q 80 -resize "$w" 0 "$cover" -o "${cover%/*}/cover-$w.webp"
+  done
+  rm "$cover"
+done
+for font in "$out"/fonts/*.ttf; do
+  woff2_compress "$font" >/dev/null 2>&1
+  rm "$font"
+done
+shopt -u nullglob
 
 # Each book's PDF, where the site links it: from $PDF_DIR, or built here.
 if [[ -n "${PDF_DIR:-}" ]]; then

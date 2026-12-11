@@ -1,41 +1,16 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": titled-table
+#import "/books/lib/markdown.typ": prose
 
-=== Magical Armour Class ~ MAC
+#prose(read("../../text/game_system/2_1.md"))
 
-=== Spiritual Armour Class ~ SAC
+#titled-table(yaml("../../data/game_system_2/armour_costs.yaml"))
 
-=== Supernatural Armour
+#prose(read("../../text/game_system/2_2.md"))
 
-=== Layering armour
+#titled-table(yaml("../../data/game_system_2/weapons.yaml"))
 
-== Costume, Weapons & Equipment
+#prose(read("../../text/game_system/2_3.md"))
 
-=== Money ~ Grulls
+#titled-table(yaml("../../data/game_system_2/alignments.yaml"))
 
-=== Tavern & Gopher
-
-=== Armour
-
-=== Weapons
-
-=== Potions and Poisons
-
-=== Items
-
-== Weapon Skills
-
-=== O ~ One Handed Weapon
-
-=== E ~ Either Handed Weapons
-
-=== H ~ Hand Thrown
-
-=== MP ~ Machine Propelled
-
-=== B ~ Both Handed Weapon
-
-=== U ~ Shield
-
-== Alignment
-
-_Not transcribed yet._
+#prose(read("../../text/game_system/2_4.md"))

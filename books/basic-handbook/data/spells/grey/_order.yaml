@@ -1,0 +1,20 @@
+# Order of the spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- detect_magic
+- shatter_touch
+- mend_touch
+- reform_touch
+- dispel_magic_1_5
+- trip
+- rope_trick
+- detect_inanimate
+- detect_animate
+- magic_lock
+- talk_to_inanimate
+- plate_self
+- chameleon_self
+- see_through_magical_darkness_self
+- enchant_item
+- silence
+- dispel_magic_6_10
+- summon_elemental_child

@@ -1,0 +1,5 @@
+Magical and spiritual scrolls must be written on a piece of paper of at least A5 size, in mana glyphs if magical or spirit runes if spiritual. The whole verbal should be written down, then the phrase “Scroll do thy work”, and then the name of the effect. For example, a scroll of Cure Wound would read as follows, in spirit runes: “Spirits aid me, I abjure thee to staunch this wound... Scroll do thy work... Cure Wound”. The scroll must be read when it is used - in other words the user must have the scroll in a position in which he may read from it, and he must decipher each word one by one - this means that normally reading a scroll will be a relatively slow process. The user need not touch the scroll, but must instead perform the appropriate gestures, if necessary, or indicate the target.
+
+Attempts to make Spiritual Scrolls cost 300 Grulls per level of the miracle being made.
+
+Attempts to make Magical Scrolls cost 200 Grulls per level of the spell being made (cantrips count as ½ a mana point).

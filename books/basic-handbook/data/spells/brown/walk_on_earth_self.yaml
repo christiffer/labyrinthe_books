@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on Earth (Self)"
+stats:
+  Level: 3
+  Colour: "Brown"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Gnomes of earth grant me the power to walk on earth”"
+description: |-
+  **Description:** Allows the spell caster to walk on any stone or earthen surface whether it is a cave wall or a stone roof or marshy ground etc. While so benefiting the caster is also rendered immune to ground-shaking ‘knockdown’ type effects like Earth Tremor.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Light (Range)"
+stats:
+  Level: 4
+  Colour: "White"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“Sprites of light I conjure thee shine forth over there/around me”"
+description: |-
+  **Description:** As [Light (self)](#light-self) except that the light centres on a point up to 20’ distant from the wizard, alternatively it can be cast on the wizard and move with him.

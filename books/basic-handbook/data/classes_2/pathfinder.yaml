@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Scout Skills (Max AC = 7)
+columns: [Level, Life, DAC, Weapon Skills, Scout Skills]
+rows:
+  - [1, "26 / 9", 0, O, "-"]
+  - [2, "29 / 10", 0, H, Two standard skills]
+  - [3, "32 / 11", 1, E, One standard skill]
+  - [4, "35 / 12", 1, MP, One standard skill]
+  - [5, "38 / 13", 1, B, One standard skill]
+  - [6, "41 / 14", 1, "-", One standard skill]
+  - [7, "44 / 15", 2, "-", One specialist skill]
+  - [8, "47 / 16", 2, "-", One specialist skill]

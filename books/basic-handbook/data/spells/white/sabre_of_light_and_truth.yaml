@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sabre of Light and Truth"
+stats:
+  Level: 7
+  Colour: "White"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Into my hands I call forth the purest light a blade, a hilt and a guard, sabre of light and truth I conjure thee to smite the darkness”"
+description: |-
+  **Description:** This spell creates a bastard sword of pure light, useable only by the spell caster and grants the caster B Skill with it. It does 12 points of pure magical damage if wielded in one hand or 15 points of pure magic damage if wielded in two hands. Whilst the spell is active the caster may not wield any other weapon. Additionally versus any evil or darkness based creature it inflicts a 6/1 Blast as well to which MAC does not apply (2 Hits). The extra damage will not exceed the user’s maximum damage, however so even though when used in 2 hands vs. evil it would inflict Triple+2 hits in a blast, the user may only call Quad without additional abilities to increase their max damage. The wielder can also see through magical darkness.\
+  **Note:** This spell is useable only by characters of good alignment

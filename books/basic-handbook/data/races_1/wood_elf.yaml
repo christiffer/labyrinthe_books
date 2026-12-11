@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+note: '**Alignments:** Any Neutral (this may include NE and NG)'
+columns: [Lvl, Ability]
+rows:
+  - [2, Body of Wood 1 / Level]
+  - [3, Warp (R) 1 / 2 levels]
+  - [6, "Entangle 1 / 2 levels\\\nTalk To Animate (Plant life only) 1 / 2 levels works as talk to Inanimate Spell"]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Freedom"
+stats:
+  Alignment: "Good"
+  Sphere: "Universal Benediction"
+  Level: "6th"
+  Range: "Touch"
+  Gesture: "Touch target’s head with both hands"
+  Duration: "Instant"
+  Verbal: "“Spirits of light, hear me!, I abjure thee by the power of rune lore! By the power vested in me succour this unfortunate spirit! Help me to drive the evil from this person! Evil spirit there is no place for thee here! By my power and the power of these spirits I now summon, you are cast out! Evil spirit, begone!”"
+description: |-
+  **Description:** This miracle enables the priest to remove a Spiritual Mastery miracle. It also removes Beguile and Befriend Spirit miracles.

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Create Water"
+stats:
+  Level: 0
+  Colour: "Green"
+  Range: "10’"
+  Duration: "Infinite"
+  Verbal: "“Embodiment of water come to me”"
+description: |-
+  **Description:** By casting this spell the wizard creates half a pint of pure water within 10' of himself.\
+  **Note:** Water cannot be created inside an animate object or person.

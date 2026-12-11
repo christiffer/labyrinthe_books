@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Animate Scarecrow"
+stats:
+  Level: 4
+  Colour: "Black"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“By the shades of the dark, scarecrow arise”"
+description: |-
+  **Description:** By the use of this spell the caster creates an animate scarecrow from sticks and rags etc. The scarecrow can take 6 hits and it delivers 6 points of damage with hands. After taking 6 hits it is destroyed but a Mend spell will restore it to full hits again, once only, as will a Shatter destroy it. Any fire damage inflicted on the scarecrow is permanent and cannot be mended. Scarecrows can only accept simple commands i. e. 12 words or less. Scarecrows cannot perform complex acts. Scarecrows have no intelligence and have 4th Level Resistances.

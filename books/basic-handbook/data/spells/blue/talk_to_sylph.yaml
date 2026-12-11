@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Talk to Sylph"
+stats:
+  Level: 6
+  Colour: "Blue"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty sylph speak to me and relate what thou knowest”"
+description: |-
+  **Description:** The Sylph will have knowledge of what has transpired in the air of the area (10’ radius) of the caster and it will have knowledge of such things as conversation etc. A Sylph’s memory is not reliable when recalling things of a week of more in the past. Otherwise see [Talk to Shade](#talk-to-shade).

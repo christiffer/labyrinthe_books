@@ -1,0 +1,19 @@
+# Order of the spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- puff_of_air
+- jump_self
+- mend_range
+- shatter_range
+- storm_blast
+- jump_other
+- telekinesis
+- walk_on_air_self
+- walk_on_air_other
+- blink
+- lightning_bolt
+- sleep
+- talk_to_sylph
+- summon_sylph_child
+- dancing_sword
+- summon_sylph_prince
+- summon_sylph_lord

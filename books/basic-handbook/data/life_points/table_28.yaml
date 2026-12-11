@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: ["Ratfolk - Slav", 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th]
+rows:
+  - ["Slav Assassin", "26/9", "29/10", "32/11", "35/12", "38/13", "41/14", "44/15", "47/16"]
+  - ["Slav Psi-Master", "24/8", "27/9", "29/10", "32/11", "35/12", "37/13", "40/14", "42/15"]
+  - ["Slav Spy", "24/8", "27/9", "29/10", "32/11", "35/12", "37/13", "40/14", "42/15"]

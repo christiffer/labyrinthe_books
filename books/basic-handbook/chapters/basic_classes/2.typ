@@ -1,17 +1,18 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/markdown.typ": prose
+#import "/books/lib/components.typ": titled-table
 
-== Scout
+#prose(read("../../text/basic_classes/2_a.md"))
 
-=== Pathfinder
+#titled-table(yaml("../../data/classes_2/pathfinder.yaml"))
 
-=== Thug
+#prose(read("../../text/basic_classes/2_b.md"))
 
-=== Assassin
+#titled-table(yaml("../../data/classes_2/thug.yaml"))
 
-=== Standard Scout Skills
+#titled-table(yaml("../../data/classes_2/thug_warrior_skills.yaml"))
 
-=== Specialist Scout Skills
+#prose(read("../../text/basic_classes/2_c.md"))
 
-=== Alchemy And Potions
+#titled-table(yaml("../../data/classes_2/assassin.yaml"))
 
-_Not transcribed yet._
+#prose(read("../../text/basic_classes/2_d.md"))

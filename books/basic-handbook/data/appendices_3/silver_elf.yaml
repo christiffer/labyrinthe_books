@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+note: "**Alignments:** LN, NN, CN"
+columns: [Lvl, Ability]
+rows:
+  - [2, "Tell Wounds Spell at will with full verbals only"]
+  - [3, "Tell Strength 1 / Level"]
+  - [6, "Inquiry 1 / 2 Levels"]

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+note: '**Alignments:** LE, NE & CE'
+columns: [Lvl, Ability]
+rows:
+  - [2, Body of Darkness 1 / Level]
+  - [3, "May cast *Darkness (Range)* 1 / 2 Levels ~ Note that Dark Elves do not innately have the power to see through magical darkness"]
+  - [6, "Shadowshift 1 / 4 Levels:\\\n*As per a Shade’s Shadowshift but max range is 5’ per Elf’s level. No verbal is required*"]

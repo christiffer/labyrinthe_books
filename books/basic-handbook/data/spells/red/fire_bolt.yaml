@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fire Bolt"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "20’"
+  Duration: "Instant"
+  Verbal: "“By the powers of fire and scorching brimstone. . . Fire bolt!”"
+description: |-
+  **Description:** This spell inflicts 24 points of damage on **one** character’s total body life points (TBLP) and 4 points of damage to each of his locations (LOC). This spell damage ignores any non-magical armour. Alternatively it delivers 8 hits of damage to a monster.\
+  **Expertise:** Firebolt is considered a 5 mp glyph.

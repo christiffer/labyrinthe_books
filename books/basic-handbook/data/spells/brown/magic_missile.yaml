@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magic Missile"
+stats:
+  Level: 3
+  Colour: "Brown"
+  Range: "Throw"
+  Duration: "5 seconds or until thrown"
+  Verbal: "“I call upon the gnomes of earth, imbue this rock with power - magic missile!”"
+description: |-
+  **Description:** This spell charges one rock (a safe phys-rep must be used) with power. Thrown it does 12 points of damage to the first player's location it hits he also loses 12 points from his total life points alternatively it does 5 hits to monsters. It disregards all forms of armour bar actual MAC, E.G. a suit of +0 Magic Armour would not offer any protection against a Magic Missile. The first object struck causes the rock to be discharged so no rebounds.\
+  **Note:** Players must provide their own safe phys-rep.\
+  **Expertise:** May now inflict a 6/1 blast regardless of MAC. This spell now inflicts 7 hits to monsters rather than 5

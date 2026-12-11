@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+note: "**Alignments:** LG, LN & LE"
+columns: [Lvl, Ability]
+rows:
+  - [1, "An Ivory Drave suffers the same restrictions as regards an Ivory Wizard with regards the code for servants of the Ivory Drake but should it be broken an Ivory Drave who is not a Wizard only need spend 50pts post 8th atoning"]
+  - [2, "Mark Ally at will, Traitor’s Shield at will"]
+  - [4, "Ivory Warrior (1 Rune) 1 / 4 Levels (These may be cast together or separately)"]
+  - [6, "Mobility 1 / Day"]

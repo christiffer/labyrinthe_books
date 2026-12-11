@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Light (Self)"
+stats:
+  Level: 3
+  Colour: "White"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Sprites of light I conjure thee shine forth on all before me”"
+description: |-
+  **Description:** This spell creates sufficient light to illuminate a 20’ diameter area. The lit area cannot be moved. The spell Darkness cancels the effect of this spell for the duration of the Darkness Spell and vice versa - a ‘Light cancels the effect of a ‘Darkness’ spell.

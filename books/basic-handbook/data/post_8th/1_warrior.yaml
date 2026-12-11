@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: "Enhanced reflexes"
+  available: "Warrior Subclass"
+  cost: "+45"
+  description: |-
+    Enhanced reflexes +3 (total) from +2
+- index: "Specialist skill!Warrior"
+  available: "Warrior Subclass"
+  cost: "40* (1/ Skill)"
+  description: |-
+    Any Warrior handbook specialist skill not on Table #1
+- index: "Enhanced stamina"
+  available: "Warrior Subclass"
+  cost: "+45"
+  description: |-
+    Enhanced stamina, +12/+4 (total) from +6/+2
+- index: "Max AC!Warrior"
+  available: "Warrior Subclass"
+  cost: "20"
+  description: |-
+    Max AC increased by 1 to +1 (total)
+- index: "Strength!+1"
+  available: "Warrior Subclass"
+  cost: "70"
+  description: |-
+    +1 Strength (total) Allows a character to inflict an extra grade of damage and may be used to carry dead, inert bodies, or willing bodies. Strength should not be used to restrain or push anyone around; Grappling is not part of the game system!
+- index: "Weapon mastery!Shield"
+  available: "Warrior"
+  cost: "40"
+  description: |-
+    Weapon mastery shield, +1 front MAX. AC. (Max. D. A. C. = 6)
+- index: "Sword Brother"
+  available: "1st Class Warrior only"
+  cost: "50"
+  description: |-
+    Sword Brother, two warriors must buy this simultaneously, and the fellow warrior must be named on the character card, grants tell wounds as per the druid upon each other (only) and +1 DAC when together
+- index: "Strength with bow!Archer"
+  available: "Archer"
+  cost: "120"
+  description: |-
+    May use strength with bow
+- index: "Enhanced Perception"
+  available: "Ranger"
+  cost: "80"
+  description: |-
+    Enhanced Perception, grants immunity to an attack or an enemies defence which is based on sight, (E.G. Bedazzle) except for blindness
+- index: "Strength with bow!Ranger"
+  available: "Ranger"
+  cost: "140"
+  description: |-
+    May use strength with bow

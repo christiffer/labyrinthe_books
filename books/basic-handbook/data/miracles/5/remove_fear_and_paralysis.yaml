@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Remove Fear and Paralysis"
+stats:
+  Alignment: "Good"
+  Sphere: "Universal Benediction"
+  Level: "5th"
+  Range: "Touch"
+  Gesture: "Touch recipient’s forehead"
+  Duration: "Instant"
+  Verbal: "“Spirits of light banish away all fear and paralysis!”"
+description: |-
+  **Description:** This miracle stops effect of a Cause Fear miracle. It will also negate the effects of any other spiritually or physically caused fear or paralysis, E.G. Paralysis caused by ghouls or similar.

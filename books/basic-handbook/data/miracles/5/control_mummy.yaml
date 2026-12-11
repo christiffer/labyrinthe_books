@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Control Mummy"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Level: "5th"
+  Range: "21’"
+  Gesture: "Point at target"
+  Duration: "10 minutes"
+  Verbal: "“Spirit of mummy, thou art mine to command!”"
+description: |-
+  **Description:** The effects of this miracle are as in the Control Zombie miracle except that one level 4 or below undead is affected.

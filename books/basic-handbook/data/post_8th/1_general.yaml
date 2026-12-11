@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: "Rebirth"
+  available: "ALL"
+  cost: "10"
+  description: |-
+    Rebirth - player character can restart character at 1st level with same memories but with no abilities. This cannot be done on the same dungeon that character dies and takes at least a day.
+- index: "Specialist skill"
+  available: "ALL"
+  cost: "40*  (1 / Skill)"
+  description: |-
+    Buy specialist skill of own character class not already acquired
+- index: "Max AC!Master crafted armour"
+  available: "ALL"
+  cost: "15"
+  description: |-
+    +1 Max AC (Max 12) where wearing Master crafted Armour. This is cumulative with other max AC increases up to max AC 12.
+- index: "Immunity!Alignment change"
+  available: "ALL"
+  cost: "40 (20)"
+  description: |-
+    Immunity to alignment change except through Spiritual Mastery - half cost for Paladins and A-Ps
+- index: "Large Lung Capacity"
+  available: "ALL"
+  cost: "20"
+  description: |-
+    Large Lung Capacity - Character can hold their breath for up to 5 minutes.
+- index: "Trusty Old Weapon"
+  available: "ALL"
+  cost: "25"
+  description: |-
+    Trusty Old Weapon - The first non-“item” weapon (of type specified when ability bought) that the character begins the adventure with is immune to Shatter, Rust, Disintegrate and Warp until the end of the adventure. If this weapon is somehow destroyed or lost before the end of the adventure, the character gains failure points for the mission (but gains a new weapon for the next adventure).
+- index: "DAC!+1"
+  available: "ALL"
+  cost: "35"
+  description: |-
+    +1 DAC (Total)
+- index: "DAC!+2"
+  available: "ALL except Wiz"
+  cost: "+40"
+  description: |-
+    +2 DAC (Total) from +1
+- index: "Burst of Strength"
+  available: "ALL"
+  cost: "35"
+  description: |-
+    Burst of Strength - 1/day for 5 minutes character gains +1 stackable strength (max. +3!), but for the next 15 minutes afterwards is reduced to a maximum of +0 strength.
+- index: "Superstitious Nature"
+  available: "ALL"
+  cost: "40"
+  description: |-
+    Superstitious Nature - Character may not use any form of magic spell, innate ability or item, but may sense magic 20’ radius at will (Yes / No answer, not locational) and gains +1 MAC. Character is feared for 5 minutes if directly attacked by visible magic, to which immunity to fear does not apply.
+- index: "Brute"
+  available: "All bar ½ Ogre and ½ Troll"
+  cost: "50"
+  description: |-
+    “Brute” - Character is very stupid (akin to ½ ogre intelligence) and may not cast any form of supernatural effect, including spells, miracles, neuronics, earthpower or ki powers even from items. Character gains +1 stackable strength (max. +2), +6/2 life and +1 innate PAC.
+- index: "Animal Friend"
+  available: "All bar Silver Folk"
+  cost: "90"
+  description: |-
+    Animal Friend - Character will not attack normal (not giant) animals save in purest self-defence, and will encourage others not to do so. No normal animal will attack the character save in self-defence.
+- index: "Extra level of TBLP/Loc. Life"
+  available: "ALL exc. War. Subclass"
+  cost: "40"
+  description: |-
+    1st extra level of TBLP/Loc. Life, calculated as the same as the gain of your final level’s life progression, buyable only once on this table (grants max of +5/2)
+- index: "Weapon Mastery"
+  available: "ALL except Wiz"
+  cost: "40* (1/ wpn)"
+  description: |-
+    Weapon Mastery

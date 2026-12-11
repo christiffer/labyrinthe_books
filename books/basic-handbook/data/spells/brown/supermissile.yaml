@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Supermissile"
+stats:
+  Level: 5
+  Colour: "Brown"
+  Range: "Throw"
+  Duration: "5 seconds or until thrown"
+  Verbal: "“I call upon the mighty gnomes of earth imbue this rock with great power – supermissile!”"
+description: |-
+  **Description:** As Magic Missile (3 MP) on pg 86, but it does 12 points of damage to players via the location it hits, to which only MAC applies, and 2 points to every other location. These 2 points ignore all armour including MAC as the missile detonates from within the target. It also reduces the players total life points by 24. It does 9 hits to monsters.

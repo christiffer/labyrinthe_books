@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Create Ghoul"
+stats:
+  Alignment: "Evil"
+  Sphere: "Universal Necromancy"
+  Level: "4th"
+  Range: "18’"
+  Gesture: "Pass both hands above body ending in upward motion"
+  Duration: "Permanent until destroyed"
+  Verbal: "“Spirit at my command I bind thee into this body as a ghoul to do my will”"
+description: |-
+  **Description:** This miracle enables a priest to create a ghoul (only) out of a recently dead body. A priest can create a ghoul out of a humanoid body that is less than 15 days old. The ghoul created by this miracle can receive 8 hits, plus 1 hit per level of creator, of damage before being destroyed. On completion of the miracle the ghoul will arise and act as it wills, unless given instructions. The ghoul is initially under the complete control of its creator (the Animate Ghoul miracle gives a weak - 1st level - control over the ghoul). The duration of this control is for the first 15 minutes after the ghoul has been created. Once this control has worn off, the ghoul will become a free agent and probably try to attack its creator unless constrained in some way. However, the ghoul's creator can avoid this fate by feeding it until it is sated (with a fresh body), at which point the ghoul will return to its creation point and will then only venture out from that point at night to feed, or if it is re-controlled. A ghoul inflicts Single with unarmed combat. In addition, its blows paralyse the target regardless of level or size for 5 minutes. It should be noted that whilst paralysed one cannot move, or even speak.
+
+  **Note:** A ghoul cannot be created in daylight, and will not venture out into daylight even while controlled.
+
+  **Ghoul:** A ghoul is a semi-intelligent undead. It can be created from the body of a recently dead humanoid, man-sized creature. A body can be used in the creation of ghoul up to 2 weeks (14 days) after the original death of the body. They have an animal-like cunning, and an ability to think that parallels the most intelligent of wild beasts. They will sometimes hunt in packs, and often drag helpless victims off for later feeding.
+
+  Unlike zombies, skeletons and mummies, ghouls eat flesh where possible. A ghoul eats dead humanoids and prefers to eat 1 man-sized body per week to survive.
+
+  A ghoul will only venture from its place of creation if it is:\
+  Controlled, Feeding or its place of creation is outdoors
+
+  A ghoul can paralyse its victims by merely striking them (duration of 5 minutes). In addition its unarmed blows inflict 6pt Single. The paralysis is a spiritual effect. If a ghoul is able to feed regularly its body remains in relatively good repair, and they maintain their physical eyesight indefinitely. Ghouls have a dismiss level of 3. A paralysed target is unable to move of their own accord or to talk though they remain conscious and fully aware of their surroundings.
+
+  A Ghoul has 4th level resistances.

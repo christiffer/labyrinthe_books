@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dismiss Mummy"
+stats:
+  Alignment: "Good"
+  Sphere: "Universal Dismissal"
+  Level: "4th"
+  Range: "18’"
+  Gesture: "Open palm presented to target"
+  Duration: "Until completed"
+  Verbal: "“Spirit of mummy, I dismiss thee hence!”"
+description: |-
+  **Description:** The effects of this miracle are as in the Dismiss Zombie miracle except that:\
+  1\) One mummy or other dismiss level 4 or below undead is affected\
+  2\) While being dismissed, a mummy cannot attack the priest, but can attack anyone or anything else that gets too close to it (as long as this does not slow its progress backwards). It cannot use other powers if they would normally have been available to it.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Suspend Life"
+stats:
+  Alignment: "Evil"
+  Sphere: "Universal Causing"
+  Level: "7th"
+  Range: "Touch"
+  Gesture: "Hands raised in appeal, touch victim"
+  Duration: "Permanent"
+  Verbal: "“By the power of my spirits I command that thy life shall stop!”"
+description: |-
+  **Description:** Once the priest has finished incanting the verbal, he has 30 seconds in which to touch the victim of the miracle with the open palms of both hands. If he does so, then the victim falls unconscious. This is a listed stopping effect. The victim is not dead and has a very faint pulse (only discern nature of wounds or similar will tell that the character is still alive). If he receives 5 points of spiritual curing to every location he can regain consciousness. This miracle just renders its victim unconscious, it does not do any damage. This miracle does not affect the undead.

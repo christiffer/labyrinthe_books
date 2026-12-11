@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Elemental Child"
+stats:
+  Level: 8
+  Colour: "Grey"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By the power at my command I summon the element of ‘A’, come forth child of ‘A’ I conjure thee, let a ‘B’ of ‘A’ appear!”"
+description: |-
+  ‘A’ - one of: fire, air, earth, water, darkness, light\
+  ‘B’ - Matching one of “A” - salamander, sylph, gnome, undine, shade or sprite respectively
+
+  **Description:** The spell caster causes the named elemental to appear under his control. Only one elemental, regardless of type, may be controlled at a time. Elementals, regardless of type or size, upon contact cancel each other immediately. A wizard cannot summon elementals of the type that directly oppose his element. For a further description on elementals see [Elementals](#elementals) pg 24. An elemental Child has 4th level resistances.

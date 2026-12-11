@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cause Grievous Wounds"
+stats:
+  Alignment: "Evil"
+  Sphere: "Universal Causing"
+  Level: "5th"
+  Range: "Touch"
+  Gesture: "Touch target with both hands"
+  Duration: "Instant"
+  Verbal: "“Spirits of evil I call upon thee to inflict these mortal wounds and let this person die”"
+description: |-
+  **Description:** A PC victim suffers 36 points of spiritual damage to his total life points, and 5 points to each location. Alternatively a monster receives 12 hits. After reciting the verbal the priest has 30 seconds in which to touch a victim with both hands. Naturally the miracle only works on the first target struck. This miracle is basically similar to the miracles Cause Minor Wound, Cause Wound Cause Serious Wound etc. Spiritual AC will reduce the damage by 6 TBLPp and 1 to each location for every point possessed.

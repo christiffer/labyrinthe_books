@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reshape (Touch)"
+stats:
+  Level: 2
+  Colour: "Brown"
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By the powers of earth reshape this… into a…”"
+description: |-
+  **Description:** This spell enables the wizard to reshape any normal item that does not exceed 27 cu ft in volume into another item of roughly the same size and material. It is not possible to reshape metal into swords or armour etc, even if the caster has weapon or armour making abilities, as the product is not well-made, balanced, weighted or similar. Similarly uncut gems cannot be made into polished valuable items, or lumps of gold into valuable goblets etc. However reshape can reverse the effect of a ‘Warp’.\
+  **Note:** A piece of armour has numerous components and any new items will have very limited durability.

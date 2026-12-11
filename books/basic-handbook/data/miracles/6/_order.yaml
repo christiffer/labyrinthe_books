@@ -1,0 +1,10 @@
+# Order of the level 6 miracles, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- dismiss_vampire
+- spiritual_freedom
+- regeneration
+- reveal_truth
+- total_heal
+- control_wraith
+- spiritual_mastery
+- summon_wraith

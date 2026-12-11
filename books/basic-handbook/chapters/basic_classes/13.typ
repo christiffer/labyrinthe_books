@@ -1,17 +1,12 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": power-entry
+#import "/books/lib/data.typ": each-file
+#import "/books/lib/markdown.typ": prose
+#let files = yaml("../../data/_files.yaml")
 
 === 8th Level Priestly Miracles
 
-== Undead
+#prose(read("../../text/basic_classes/13.md"))
 
-=== Undead Spirit sight
+#each-file(files, "miracles/8", power-entry.with(heading-level: 4))
 
-=== Commanding the Undead
-
-=== Undead Communication
-
-=== Undead Resistance Levels
-
-=== Undead Taint
-
-_Not transcribed yet._
+#prose(read("../../text/basic_classes/13_undead.md"))

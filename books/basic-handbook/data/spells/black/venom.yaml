@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Venom"
+stats:
+  Level: 2
+  Colour: "Black"
+  Range: "Touch"
+  Duration: "5 minutes/til discharged"
+  Verbal: "“Darkest venom taint this edge/drink”"
+description: |-
+  **Description:** Imbues a blade or a liquid with a BV or Ingestive poison ‘2’ which stays until used or fades after 5 minutes. This poison is in all ways physical poison as per the published potion, but can be dispelled (before discharge only). Note that its range is touch, and if cast on a liquid the liquid retains its other properties after the spell fades.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Control Wraith"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Level: "6th"
+  Range: "24’"
+  Gesture: "Point at undead"
+  Duration: "5 mins / 30 mins"
+  Verbal: "“Spirit of wraith, thou art mine to command!”"
+description: |-
+  **Description:** The effects of this miracle are as in the Control Zombie miracle with the following exceptions:\
+  1\) 1 level 5 or below undead is affected\
+  2\) If this miracle is used immediately after a Summon miracle cast by the same priest, then the summoned target is controlled for 30 minutes, otherwise the miracle duration is 5 minutes.

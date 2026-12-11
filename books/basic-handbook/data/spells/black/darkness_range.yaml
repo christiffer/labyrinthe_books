@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Darkness (Range)"
+stats:
+  Level: 4
+  Colour: "Black"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“By the power of the shades of the dark let darkness descend over there”"
+description: |-
+  **Description:** As [Darkness (Self)](#darkness-self) except it can be cast up to 20’ distant from the caster. Alternatively it can be cast centred on the spell caster (only) and thus can move with him

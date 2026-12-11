@@ -1,5 +1,7 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": power-entry
+#import "/books/lib/data.typ": each-file
+#let files = yaml("../../data/_files.yaml")
 
 === 5th Level Priestly Miracles
 
-_Not transcribed yet._
+#each-file(files, "miracles/5", power-entry.with(heading-level: 4))

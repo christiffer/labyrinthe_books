@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Invisibility"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Warding"
+  Level: "5th"
+  Range: "Touch"
+  Gesture: "Touch head with both hands"
+  Duration: "5 minutes"
+  Verbal: "“Spirits hide my spirit from the sight of my foes”"
+description: |-
+  **Description:** The caster's spirit cannot be perceived by any spirit and thus is immune to ALL spiritual effects. This includes all miracles. The caster cannot cast miracles or even use innate (spiritual) abilities, excepting that the priest may remove his own cast Spiritual Invisibility miracle. Spiritual Invisibility can only be cast on the caster. This miracle does not affect the undead.
+
+  **Addendum:** Ongoing effects resume after the Spirit Invisibility drops, but don't apply while it's active. This would apply to benefits from a spirit item. *E.G. a spiritual disease would be halted in its progress for the duration of the spirit invis.*

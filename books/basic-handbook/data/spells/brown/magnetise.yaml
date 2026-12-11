@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magnetise"
+stats:
+  Level: 3
+  Colour: "Brown"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the powers of earth I magnetise that…”"
+description: |-
+  **Description:** By the casting of this spell the wizard causes 1 metal object to be irresistibly attracted to the nearest wall or the ground. If a players' armour is magnetised, the spell does not take effect until the character wearing the metal armour moves, i. e. that item must be in motion for the effect to be realised. This spell does not work on objects containing a spirit.

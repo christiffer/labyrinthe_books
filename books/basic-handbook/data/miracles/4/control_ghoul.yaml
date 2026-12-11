@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Control Ghoul"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Level: "4th"
+  Range: "18’"
+  Gesture: "Point at target"
+  Duration: "15 minutes"
+  Verbal: "“Spirit of ghoul, thou art mine to command!”"
+description: |-
+  **Description:** The effects of this miracle are as in the Control Zombie miracle with the following exceptions:\
+  1\) One ghoul or other level 3 or below undead is affected\
+  2\) The ghoul can perform complex tasks for its controller, but once the duration of the control has expired, the ghoul regains its own free will and will probably return to its creation point and will then only venture out from that point at night to feed.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on Light (Self)"
+stats:
+  Level: 3
+  Colour: "White"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Sprites of light grant me the power to walk on light”"
+description: |-
+  **Description:** This spell allows the wizard to walk on rays of light (equal to a strong “candlelight” or greater intensity). Should the light disappear the wizard will fall to the ground.

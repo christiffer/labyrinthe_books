@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Illusions of Grandeur"
+stats:
+  Level: 4
+  Colour: "Green"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Undines grant him/her phantasms of power and valor to aid him.”"
+description: |-
+  **Description:** This spell grants the beneficiary immunity to non-spiritual Fear and Emotion Attacks, and +6/2 temporary life (non-stacking with other temporary life increases), unless they are immune to insanity (or to illusions for any reason). It may not be cast on any person capable of casting the glyph themselves, as the deeper understanding of the glyph precludes the needed subconscious belief. It cannot otherwise be ‘disbelieved’.

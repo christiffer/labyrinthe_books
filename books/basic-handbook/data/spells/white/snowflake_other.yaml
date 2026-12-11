@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Snowflake (Other)"
+stats:
+  Level: 3
+  Colour: "White"
+  Range: "40’"
+  Duration: "The time it takes to fall"
+  Verbal: "“Snowflake!”"
+description: |-
+  **Description:** This spell when cast allows the target to fall any distance and take no damage.\
+  **Note:** The spell must be cast before the target hits the ground.

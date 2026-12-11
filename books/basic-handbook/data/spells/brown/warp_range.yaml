@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warp (Range)"
+stats:
+  Level: 2
+  Colour: "Brown"
+  Range: "20’"
+  Duration: "Instant"
+  Verbal: "“By the powers of earth I warp that…”"
+description: |-
+  **Description:** See Warp (Touch)

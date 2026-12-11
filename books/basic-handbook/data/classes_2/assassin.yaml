@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Assassin Skills (Max AC = 7)
+columns: [Level, Life, DAC, Weapon Skills, Scout Skills]
+rows:
+  - [1, "26 / 9", 0, O and U, "-"]
+  - [2, "29 / 10", 0, MP, Discern and Make Poisons]
+  - [3, "32 / 11", 1, E, "One standard skill, Conditioned Heart-Stop"]
+  - [4, "35 / 12", 1, H, One standard skill]
+  - [5, "38 / 13", 1, B, "+1 Backstab"]
+  - [6, "41 / 14", 1, "", Disguise skill]
+  - [7, "44 / 15", 2, "", One specialist skill]
+  - [8, "47 / 16", 2, "+1 mastery dagger", One specialist skill]

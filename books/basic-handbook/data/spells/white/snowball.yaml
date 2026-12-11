@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Snowball"
+stats:
+  Level: 3
+  Colour: "White"
+  Range: "Throw"
+  Duration: "5 seconds or until thrown"
+  Verbal: "“By the might of ice… snowball!”"
+description: |-
+  **Description:** As Magic Missile except that this spell does double damage vs. fire based creatures, and does not need a pebble to be cast on. It does not gain Expertise benefits as Magic Missile however.

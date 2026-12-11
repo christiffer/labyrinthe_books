@@ -1,21 +1,26 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": titled-table
+#import "/books/lib/markdown.typ": prose
 
 == Priest
 
-=== Priests And Alignment
+#prose(read("../../text/basic_classes/7_1.md"))
 
-=== Miracles & Power Points
+#titled-table(yaml("../../data/classes_7/power_points.yaml"))
 
-=== Priestly Meditation
+#prose(read("../../text/basic_classes/7_2.md"))
 
-=== Priestly Discerns
+#titled-table(yaml("../../data/classes_7/discerns.yaml"))
 
-=== Pure Priest
+#prose(read("../../text/basic_classes/7_3.md"))
 
-=== Warrior Priest
+#titled-table(yaml("../../data/classes_7/pure_priest.yaml"))
 
-=== Spiritual Warrior
+#prose(read("../../text/basic_classes/7_4.md"))
 
-=== Priestly Spheres
+#titled-table(yaml("../../data/classes_7/warrior_priest.yaml"))
 
-_Not transcribed yet._
+#prose(read("../../text/basic_classes/7_5.md"))
+
+#titled-table(yaml("../../data/classes_7/spiritual_warrior.yaml"))
+
+#prose(read("../../text/basic_classes/7_6.md"))

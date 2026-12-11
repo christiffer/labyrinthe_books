@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Weapon Skills (Max AC = 7)
+columns: [Level, Life, Spirits, Weapon Skills]
+rows:
+  - ["1", 25 / 8, "5", O (UX)]
+  - ["2", 27 / 9, "10", ""]
+  - ["3", 29 / 10, "15", E]
+  - ["4", 31 / 11, "20", ""]
+  - ["5", 33 / 12, "25", B]
+  - ["6", 35 / 13, "30", ""]
+  - ["7", 37 / 14, "35", H]
+  - ["8", 39 / 15, "40", ""]

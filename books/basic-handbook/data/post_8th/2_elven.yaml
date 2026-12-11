@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: Darkness!See through supernatural
+  available: Drowe, Dark Elf
+  cost: 80
+  description: See through All forms of Supernatural Darkness at All times
+- index: Make Lembas!+1
+  available: Elf
+  cost: 25
+  description: Skill level in Make Lembas increased to +1 (total)
+- index: Make Lembas!+2
+  available: Elf
+  cost: "+30"
+  description: Skill level in Make Lembas increased to +2 (total) from +1
+- index: Elven abilities!Double uses
+  available: Elf except Drowe
+  cost: 60
+  description: Double number of times Elf may use handbook Elven abilities. Also doubles racial bonuses, E.G. Light Elves gain an additional point of DAC
+- index: Drowe abilities!Double uses
+  available: Drowe Elf
+  cost: 80
+  description: Double number of Drowe abilities (not returner)

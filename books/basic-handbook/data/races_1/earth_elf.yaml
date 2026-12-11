@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+note: '**Alignments:** NN'
+columns: [Lvl, Ability]
+rows:
+  - [2, Body of Earth 1 / Level]
+  - [3, May cast *Chameleon (Self)* 1 / 2 Levels but will only hide elf against earth or stone]
+  - [6, May cast *Talk To Inanimate* 1 / 2 Levels but only earth or stone objects will hear and respond]

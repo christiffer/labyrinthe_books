@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: ["Ratfolk - Horstval", 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th]
+rows:
+  - ["Horstval Druid", "25/8", "27/9", "29/10", "31/11", "33/12", "35/13", "37/14", "39/15"]
+  - ["Horstval High Druid", "25/8", "27/9", "29/10", "31/11", "33/12", "35/13", "37/14", "39/15"]
+  - ["Horstval Warrior Priest", "25/8", "27/9", "29/10", "31/11", "33/12", "35/13", "37/14", "39/15"]
+  - ["Horstval Wizard", "24/7", "25/8", "26/9", "27/9", "28/10", "29/10", "30/11", "32/12"]

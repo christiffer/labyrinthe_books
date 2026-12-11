@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Talk to Inanimate"
+stats:
+  Level: 3
+  Colour: "Grey"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“By the powers of the elements of fire, air, earth and water speak to me… and tell me what you know”"
+description: |-
+  **Description:** This spell empowers the wizard to talk to a specific non-living and non-fluid item. The item will answer truthfully if it is not spiritual or magical. Spiritual items do not answer and magical items may answer as they choose, but will generally have no reason not to be truthful. Non-supernatural items will only be aware of themselves, supernatural items may have more extensive perceptions at the ref’s discretion.

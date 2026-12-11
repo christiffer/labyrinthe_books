@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Semi-Active Illusion"
+stats:
+  Level: 6
+  Colour: "Green"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“Undines at my command create a phantasm of… to do my will and embody it with thy power”"
+description: |-
+  **Description:** As Passive Illusion except that the semi-active illusion is capable of doing 6 points of damage per blow it strikes. It can be dispelled in the normal manner or disbelieved. The illusion will waver and fade after taking 15 hits. If disbelieved the damage does not vanish. It otherwise follows the same strictures as Passive Illusion, but must be at least the size of a small humanoid or it is incapable of inflicting damage at all.\
+  **Note:** The wizard may NOT play his own semi-active illusion.

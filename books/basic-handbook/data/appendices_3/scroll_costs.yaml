@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Lvl, Cost, Lvl, Cost, Lvl, Cost, Lvl, Cost, Lvl, Cost, Lvl, Cost]
+rows:
+  - [0th, "80", 1st, "200", 2nd, "400", 3rd, "600", 4th, "800", 5th, "1,000"]
+  - [6th, "1,200", 7th, "1,400", 8th, "1,600", 9th, "1,800", 10th, "2,000", "", ""]

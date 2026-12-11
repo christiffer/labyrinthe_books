@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+note: '**Alignments:** CG, CN & CE'
+columns: [Lvl, Ability]
+rows:
+  - [2, Body of Fire 1 / Level]
+  - [3, May cast *Shock* 1 / 2 Levels]
+  - [6, Walk Through Fire ~ Permanent]

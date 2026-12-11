@@ -1,21 +1,3 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/markdown.typ": prose
 
-== The Mercenary Caste
-
-=== Recognition of the Mercenary Caste
-
-=== Vitae
-
-== Religion
-
-=== Church of Elbereth
-
-=== Church of Saint Michael
-
-=== Church of Shaehan
-
-== Heroes of the Empire
-
-== Primus
-
-_Not transcribed yet._
+#prose(read("../../text/background/1.md"))

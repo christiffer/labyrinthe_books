@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Meld"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Force"
+  Level: "1st"
+  Range: "Touch"
+  Gesture: "Join both hands with donating priest"
+  Duration: "Instant / 5mins (see below)"
+  Verbal: "“Spirits aid me, my power is slight. Come from him/her to lend me thy might!\""
+description: |-
+  **Description:** This miracle enables a priest to gain power points by taking them from a priest who is a willing donor. To perform this miracle, the priest joins hands with the donor priest and utters the incantation. **All** the donor's remaining spirits are transferred to the priest. This transfer of power is subject to the following restrictions:\
+  1\) The donor must be of **lower** level than the priest who is performing the power meld, and be willing. Domination effects do **not** cause willingness!\
+  2\) The donor is drained of **all** his remaining spirits, which are transferred to the caster. The donor also loses 1 life point per spirit drained.\
+  3\) If the power meld results in the priest having more than his maximum amount of spirits, then the excess is wasted.\
+  4\) These gained spirits must be used within 5 minutes of receiving them, since after 5 minutes they dissipate and are lost.\
+  5\) Should a priest power meld with another priest of the opposite alignment _(E.g. a good priest taking power from an evil one)_ then the donated spirits may only be used for the casting of neutral miracles.

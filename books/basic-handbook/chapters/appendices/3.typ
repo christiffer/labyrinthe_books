@@ -1,55 +1,38 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/markdown.typ": prose
+#import "/books/lib/components.typ": titled-table
 
 == Appendix V: Scrolls
 
-== Appendix VI: Advanced Game System
+#prose(read("../../text/appendices/3_scrolls.md"))
 
-=== Class-granted Dexterity
+#titled-table(yaml("../../data/appendices_3/scroll_costs.yaml"))
 
-=== Casting Languages
+#prose(read("../../text/appendices/3_advanced_1.md"))
 
-=== Combat System
+#titled-table(yaml("../../data/appendices_3/life_cap.yaml"))
 
-=== Contracts
-
-=== Inflicting Damage
-
-=== Level Drain
-
-=== Life Capping
-
-=== Meditation: Active
-
-=== Meditation: Multiple
-
-=== Movement by Mystic Means
-
-=== Points Loss
-
-=== Post Adventure Effects
-
-=== Pure: Sharp & Blunt
-
-=== Pure: Weapon Masteries
-
-=== Rages
-
-=== Resisting Damage
-
-=== Returners
-
-== Appendix VII: Draves
+#prose(read("../../text/appendices/3_advanced_2.md"))
 
 === Gold Drave <appendix-gold-drave>
 
+#titled-table(yaml("../../data/appendices_3/gold_drave.yaml"))
+
 === Ebony Drave <appendix-ebony-drave>
+
+#titled-table(yaml("../../data/appendices_3/ebony_drave.yaml"))
 
 === Ivory Drave <appendix-ivory-drave>
 
+#titled-table(yaml("../../data/appendices_3/ivory_drave.yaml"))
+
 === Bronze Drave <appendix-bronze-drave>
+
+#titled-table(yaml("../../data/appendices_3/bronze_drave.yaml"))
 
 === Silver Elf (Empowered Drave) <appendix-silver-elf>
 
+#titled-table(yaml("../../data/appendices_3/silver_elf.yaml"))
+
 == Credits
 
-_Not transcribed yet._
+#prose(read("../../text/appendices/3_credits.md"))

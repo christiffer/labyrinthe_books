@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warp (Touch)"
+stats:
+  Level: 1
+  Colour: "Brown"
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By the powers of earth I warp this…”"
+description: |-
+  **Description:** By casting this spell the wizard can warp one normal item with a volume of 27 cu ft. Warped items are basically shapeless and useless. Warping a helmet will not cause it to damage the wearer. A warped object cannot be Mended although it can be Reshaped.

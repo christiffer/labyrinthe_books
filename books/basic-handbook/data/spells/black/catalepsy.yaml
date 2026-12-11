@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Catalepsy"
+stats:
+  Level: 6
+  Colour: "Black"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“By the shades of dark, I command that you shall die . . . . . . . catalepsy”"
+description: |-
+  **Description:** This spell causes one target creature that has no more than 4 levels to fall into a cataleptic state.
+
+  **Note:** This is a Stackable Glyph (See [Stackable Glyphs](#stackable-glyphs) pg 25).
+
+  **Expertise:** If expertly cast the 1st Rune of Catalepsy affects at 5 levels resistance and each rune only costs 4 mana

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Major Ward of Power"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Warding"
+  Level: "8th"
+  Range: "As drawn"
+  Gesture: "Draw required shape and inscribe runes"
+  Duration: "50 minutes"
+  Verbal: "“Great spirits, whose powers are mighty! I bind thee by the rune I now inscribe! Protect all within its boundaries from all who seek to gain entrance!”"
+description: |-
+  **Description:** The effects of this miracle are as in Minor Ward of Power except for the following differences:\
+  1\) All undead are kept out\
+  2\) Creatures with up to 7th level and below resistance levels are kept out\
+  3\) All characters suffer 60 life points of spiritual damage when they cross the ward from the outside. Alternatively monsters receive 20 spiritual hits of damage.\
+  4\) The ward can absorb 20 power points of miracles before collapsing\
+  **Addendum:** Regardless of what method is used to cross a warding, e.g. shifting, the ward still activates. So if you could not walk past a Minor Ward you could not shift past it or you would still suffer the damage if shifting past.

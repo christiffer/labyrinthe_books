@@ -1,23 +1,22 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": titled-table
+#import "/books/lib/markdown.typ": prose
 
 == Wizard
 
-=== Wizard Colours
+#prose(read("../../text/basic_classes/3_1.md"))
 
-=== Wizard Skills
+#titled-table(yaml("../../data/classes_3/wizard_colours.yaml"))
 
-=== Learning Spells
+#prose(read("../../text/basic_classes/3_2.md"))
 
-=== Spell Casting
+#titled-table(yaml("../../data/classes_3/wizard_skills.yaml"))
 
-=== Magical Meditation
+#prose(read("../../text/basic_classes/3_3.md"))
 
-=== Elementals
+#titled-table(yaml("../../data/classes_3/spell_casting.yaml"))
 
-=== Stackable Glyphs
+#prose(read("../../text/basic_classes/3_4.md"))
 
-=== Expertise
+#titled-table(yaml("../../data/classes_3/stackable_glyphs.yaml"))
 
-=== Dispels
-
-_Not transcribed yet._
+#prose(read("../../text/basic_classes/3_5.md"))

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Undine Child"
+stats:
+  Level: 6
+  Colour: "Green"
+  Range: "N / A"
+  Duration: "5 Minutes"
+  Verbal: "“By the power at my command I summon the element of water, come forth child of water, let an undine of water appear”"
+description: |-
+  **Description:** Summons an Undine with 10 hits that inflicts 6pt Single by Unarmed Combat. An Undine 6 has 4th level resistances.

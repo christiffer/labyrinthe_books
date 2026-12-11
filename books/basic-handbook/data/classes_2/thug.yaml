@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Thug Skills (Max AC = 8)
+columns: [Level, Life, DAC, Weapon Skills, Scout Skills]
+rows:
+  - [1, "28 / 9", 0, O and UL, "-"]
+  - [2, "32 / 11", 0, MP, One standard skill]
+  - [3, "36 / 12", 1, E, "-"]
+  - [4, "40 / 14", 1, H, "-"]
+  - [5, "44 / 16", 1, B, Unarmed combat]
+  - [6, "48 / 17", 1, "-", One warrior skill*]
+  - [7, "52 / 19", 2, "-", One standard skill]
+  - [8, "56 / 21", 2, "+1 Mastery O-class weapon", One specialist skill]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Detect Lie"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Communication"
+  Level: "3"
+  Range: "Self"
+  Gesture: "Both hands raised in supplication"
+  Duration: "Max 5 mins after statement"
+  Verbal: "Priest repeats statement heard then asks: “Spirits, have lies been spoken?”"
+description: |-
+  **Description:** This miracle enables a priest to ask a spirit whether a statement he has heard recently has been the truth or a lie. The statement must have been made by a being with a spirit. The ref should inform the caster whether the speaker believed the statement or did not believe it (i. e. was lying). The actual truth of the statement does not matter, only the speaker’s perception of it.

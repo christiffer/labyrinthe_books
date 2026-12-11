@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Vampire"
+stats:
+  Alignment: "Evil"
+  Sphere: "Universal Necromancy"
+  Level: "8th"
+  Range: "-"
+  Gesture: "Hands raised in supplication"
+  Duration: "Permanent until destroyed"
+  Verbal: "“Lord of the undead, I name thee…! I summon thee from the deepest pits of darkness! I summon thee from the citadel of evil! By my powers I summon thee here! By the kindred creatures thou art summoned! By the bat, the rat and the wolf! Wherever thou art, hear my call! Come forth into this arena and take my offering! By my powers and this incantation thou art called to this spot! Come forth!”"
+description: |-
+  **Description:** This miracle enables a priest to summon a vampire from the spirit plane. The ritual to summon a vampire is as follows:\
+  vampire name must be used (see notes under Summon Wraith for comments on these)\
+  2\) Inscribe the name on a living human/humanoid "sacrifice" (this should be phys-repped but not necessarily made visible)\
+  3\) Place the sacrifice in a circle of Protection from spirits (good), draw in chalk and then seal the circle from the outside.\
+  4\) Utter the incantation, the vampire spirit will appear 5 minutes after the end of the incantation. It will then enter the body of the sacrifice so slaying the sacrifice. The vampire so summoned is not in any way controlled by the priest and so must be persuaded to do any task the priest wishes done.\
+  A vampire is not to be trifled with, requests to bring in the milk etc. are unlikely to be greeted with delight. Remember it could still be there when your own protection runs out!\
+  **Note:** A vampire cannot be summoned in daylight.
+
+  **Vampires:** A vampire is an undead of almost genius intelligence. Their statistics can vary, but those summoned by this miracle have the following stats:\
+  25 Hits, and has 8th level resistances.
+
+  Inflicting damage by unarmed combat or with weapons with +1 strength
+
+  Their touch or bite may inflict a double level drain, draining **two** levels from the victim, four times only. Once a Summoned Vampire has drained 8 levels, it is sated and will depart. Other Vampires may behave differently, however.
+
+  They may control undead of level 5 and below at will, as if they were a 6th level priest, merely by gaze.
+
+  Beguile Spirit five times per day, as the miracle. They may turn into a rat, bat or wolf at will, and while in this form can control other normal animals of the same type.
+
+  Gaseous Form three times per day, where the vampire becomes a cloud of mist, which can only be affected by miracles, but may use no powers itself. This lasts up to 5 minutes or until the vampire chooses to reform.
+
+  Should they be slain by non-spiritual damage they automatically enter gaseous form, which they may not leave for 5 minutes. At the end of 5 minutes they reform fully healed.\
+  Many vampires are also capable of healing their wounds by drinking blood from willing or helpless victims.\
+  Vampires cannot be summoned in daylight, and the touch of daylight burns them terribly, destroying them within a few seconds. They will not enter grounds consecrated to a non-evil god. They have physical sight as well as spiritual.

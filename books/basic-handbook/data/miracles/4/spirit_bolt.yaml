@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Bolt"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Force"
+  Level: "4th"
+  Range: "18’"
+  Gesture: "Point at target"
+  Duration: "Instant"
+  Verbal: "“By all my powers, let thy spirit be smitten… Spirit Bolt!”"
+description: |-
+  **Description:** This miracle enables a priest to spiritually attack another spirit. The attack does 6 hits of damage to monsters or 18 points to the TBLP (only) of a character. This miracle does not do any damage to locations. If the target has spiritual armour class, then the spiritual armour class of the least protected location is applied against the 18 points of damage.

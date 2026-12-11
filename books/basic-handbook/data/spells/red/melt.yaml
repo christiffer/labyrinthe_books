@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Melt"
+stats:
+  Level: 3
+  Colour: "Red"
+  Range: "20’"
+  Duration: "Instant"
+  Verbal: "“By the powers of fire I melt that…”"
+description: |-
+  **Description:** This spell affects one, non-spiritual, metal object that does not exceed 27 cu ft in volume, to become heated such that it melts. This spell can affect a single location’s worth of metal armour. If used on metal armour or on a metal object that is being held then the wielder takes 6/6 damage to that location exactly as per [Shock](#shock). A melted object cannot be repaired by a Mend, Reform or Reshape spell.

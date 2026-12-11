@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dancing Venom Sword"
+stats:
+  Level: 8
+  Colour: "Black"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“Shades of the dark I conjure thee, imbue this blade with power and the darkest venom and let it dance to my tune”"
+description: |-
+  **Description:** This spell creates an ordinary bastard sword coated with magical venom to dance as directed by the spell caster. The spell is ended if the caster loses sight of the sword even for a second, takes damage, or goes out of range. The damage done by the sword is 9 points Bastard Double (normal) + 15 points of poison damage (for a total of 24pt Venom Quad). Any creature immune to normal weapons will be unaffected by this spell. Creatures that are immune to poison will take only the 9 points of normal damage. The sword cannot be further enhanced by any means (E.G. poison, Blackblade, Fireblade).
+
+  **Note:** Unlike normal poisons it is not necessary for a DVS to cut the target for the magical poison to take effect. All the damage from such a weapon is LOC and TBLP and added to the base damage of the weapon. Despite having magically generated poison a DVS does not inflict magical damage. Magic only to hit creatures cannot be affected by either Blackblade or Dancing Venom Sword.

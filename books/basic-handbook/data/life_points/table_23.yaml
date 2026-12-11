@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: ["Ogre", 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th]
+rows:
+  - ["Ogre Shaman", "25/8", "27/9", "29/10", "31/11", "33/12", "35/13", "37/14", "39/15"]
+  - ["Ogre Warrior", "33/1", "40/13", "47/16", "54/18", "61/20", "68/23", "75/25", "82/27"]
+  - ["Ogre Witchdoctor", "24/7", "25/8", "26/9", "27/9", "28/10", "29/10", "30/11", "32/12"]

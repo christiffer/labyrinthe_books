@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Halt"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Force"
+  Level: "1st"
+  Range: "9’"
+  Gesture: "Open palm of empty weapon hand towards target"
+  Duration: "10 seconds"
+  Verbal: "\"Halt! I command thee be still!\""
+description: |-
+  **Description:** The victim of this miracle is frozen for 10 seconds after which he is able to move again as normal. If during the 10-second duration, the victim is touched or suffers damage then the miracle is broken instantly and the victim may act normally. The victim must be of a lower level than the caster. This miracle does not affect the undead.

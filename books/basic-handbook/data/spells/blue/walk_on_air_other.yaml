@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on Air (Other)"
+stats:
+  Level: 4
+  Colour: "Blue"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Sylphs of the air grant this person the power to walk on air”"
+description: |-
+  **Description:** As [Walk on Air (Self)](#walk-on-air-self).

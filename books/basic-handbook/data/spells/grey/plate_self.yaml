@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Plate (Self)"
+stats:
+  Level: 3
+  Colour: "Grey"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“I call upon the power of the elements to imbue my skin with the strength of steel”"
+description: |-
+  **Description:** This spell confers both MAC 5 and PAC 5. all over the wizard. This armour class does not stack with any other armour, dexterity, etc.

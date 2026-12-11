@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Gnome Lord"
+stats:
+  Level: 10
+  Colour: "Brown"
+  Range: "N / A"
+  Duration: "5 Minutes"
+  Verbal: "“By the power at my command I summon the element of earth. I abjure the elements of water, darkness, light, fire and air and I conjure thee. Come forth lord of earth I summon thee let a gnome of earth appear”"
+description: |-
+  **Description:** Summons a Gnome with 25 hits, which inflicts 12pt double by Unarmed Combat. A Gnome 10 has 8th level resistances

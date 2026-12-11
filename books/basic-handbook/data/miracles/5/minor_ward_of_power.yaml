@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Minor Ward of Power"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Warding"
+  Level: "5th"
+  Range: "As drawn"
+  Gesture: "Draw shape and inscribe runes"
+  Duration: "25 minutes"
+  Verbal: "“Spirit of power, I bind thee to this shape I now inscribe. Protect me from all who seek to enter!”"
+description: |-
+  **Description:** The lines delineating the edges of a Minor Ward must be clear and visible, and unbroken. They must be drawn or inscribed by the caster as he invoked the miracle. The effects of a Minor Ward of Power are as follows:\
+  1\) Undead requiring a dismiss of level 5 or below cannot cross or attack through.\
+  2\) Creatures of up to 4th level and below cannot cross or attack through.\
+  3\) All other creatures take 10 hits (or 30 life points) damage if they cross from outside to within. This is non-locational spiritual damage, reduced only by Spiritual AC by 1 point for each point of SAC possessed.\
+  4\) The ward can absorb 10 spirit points worth of miracles directed at it before collapsing – these miracles do not have their usual effect, serving only to weaken the warding. They can be any sort of miracle, as long as they are specifically targeted at the ward rather than elsewhere, and have a range of greater than ‘self only’.\
+  5\) If the caster leaves the ward it cancels the ward.\
+  6\) The ward has no effect against magical attacks or magic except that if someone tries to cross the ward magically (E.G. jump or teleport) then effects 1, 2 or 3 occur,\
+  7\) The ward may be of any shape and size but it must have four (and only four) distinguishable corners. In each corner a rune for N, E, S and W must be inscribed in that order, clockwise. To benefit, the caster must be inside the ward when the shape is closed.
+
+  **Addendum:** Regardless of what method is used to cross a warding, e.g. shifting, the ward still activates. So if you could not walk past a Minor Ward you could not shift past it or you would still suffer the damage if shifting past.

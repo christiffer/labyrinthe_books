@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Lighting, Effect]
+rows:
+  - [In normal daylight, "-2 DAC"]
+  - [In magical light, "-1 DAC"]
+  - [In candle or lamplight, Normal]
+  - [In darkness, "+1 DAC"]

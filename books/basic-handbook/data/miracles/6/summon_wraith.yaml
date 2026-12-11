@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Wraith"
+stats:
+  Alignment: "Evil"
+  Sphere: "Universal Necromancy"
+  Level: "6th"
+  Range: "-"
+  Gesture: "Hands raised in supplication"
+  Duration: "30 minutes"
+  Verbal: "“By all the powers of darkness spirit of evil, I summon thee forth! By the shades of the netherworld, wraith I name thee! Come forth from the land of spirits. By my powers I summon thee here! Behold! By the power of my spirits thou art summoned here! Come forth!”"
+description: |-
+  **Description:** This miracle enables a priest to summon a wraith (or a Wight) from the spirit plane. The ritual to summon a wraith is as follows:\
+  1\) Obtain the name of the wraith (any evil priest of suitable level can be assumed to have learnt some of these names as part of their training, so this simply requires an appropriate in-character name to be chosen)\
+  2\) Inscribe the name on a scroll of parchment\
+  3\) Place the scroll within a circle of Protection from Good Spirits\
+  4\) Utter the incantation while holding a sacrificial dagger\
+  5\) Throw the dagger into the circle whilst uttering the “By my powers. . . ” section of the incantation.
+
+  The wraith will appear in the circle at the end of the incantation. The wraith so summoned is under the control of the summoner (the Summon Wraith miracle gives a weak control equivalent to a Control Wraith miracle cast by a 6th level priest). The duration of this control is only for the first five minutes after the wraith has appeared. Once this control has worn off, the wraith will be free to act as it wills. As the wraith may well not be under the priest’s control for most of its stay on this, the real plane, it is suggested that the priest take certain precautions when summoning the wraith, i. e. use the full Control Wraith miracle or stand in a Protection from Evil spirits or stand in one of the Wards of Power when summoning the creature. A wraith is very intelligent and it may be susceptible to persuasion to do his summoner’s bidding. Great care must, however, be taken when treating with these spirits as they normally resent being summoned and may attack the priest.
+
+  This miracle can be used equally to summon a Wight, simply by substituting Wight for wraith in the verbal of the miracle.
+
+  **Note:** Wraiths and Wights cannot be summoned in daylight nor will either venture forth into daylight unless controlled and even then reluctantly.
+
+  **Wraith:** A wraith is an intelligent purely spiritual undead. It can be summoned anywhere as long as it is not in bright light or daylight, which it will not willingly enter. A wraith does not cause damage but is able to drain levels by touch. Once summoned a wraith will not return to its plane unless:\
+  It is dismissed\
+  It is slain (it takes 8 spirit hits to destroy a wraith)\
+  It has drained 6 energy levels\
+  It has been controlled and ordered to return to its plane.
+
+  Wraiths can also Walk Through Walls and Cause Fear by touch, at will. When entering or leaving a wall it suffers a two second disorientation period during which it cannot move but can take spiritual damage. A wraith cannot attack whilst any part of it is in a wall. The fear induced by a wraith causes the victim to run away from that wraith if that wraith can be seen, and is generally as per the Cause Fear Miracle, although it’s duration is only 5 minutes. Wraiths have 6th Level Resistances
+
+  **Wights:** A Wight is also an intelligent purely spiritual creature, except that its presence chills the spirit. Its touch freezes victims still for 5 minutes, alternatively it may inflict purely spiritual single by unarmed combat. It can “plane shift” between locations when reappearing it suffers a two second disorientation period during which it cannot move but can suffer spiritual damage\
+  Once summoned a Wight will not return to its own plane unless:\
+  It is dismissed\
+  It is slain.\
+  It has been controlled and ordered to depart.
+
+  It takes 10 spirit hits to destroy a Wight. Wraiths and Wights are only vulnerable to spirits. They cannot perceive or effect magical creatures such as elves, elementals etc. They cannot pick up or carry anything.
+
+  Wights have 6th Level Resistances.

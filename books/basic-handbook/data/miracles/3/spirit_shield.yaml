@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Shield"
+stats:
+  Alignment: "Neutral"
+  Sphere: "Universal Warding"
+  Level: "3rd"
+  Range: "Touch"
+  Gesture: "Touch target’s head with open hand"
+  Duration: "15 minutes / until used"
+  Verbal: "“Spirits shield this spirit from the assault of my / his / her foes”"
+description: |-
+  **Description:** This miracle causes the first 18 life points of purely spiritual damage to the recipient to be absorbed by the shield. This will apply equally to a weapon blow or a miracle, but not to anything with a component other than spiritual. For example: a normal spiritual weapon (which has a physical aspect) will not have its damage prevented. Alternatively, the shield prevents undead touch effects such as a ghoul’s paralysis. Each undead touch effect prevented is considered to cost 6 pts from the shield. A Spirit Shield is applied to damage at the first stage, i. e. before applying any armour class, reductions or resistances. This means that a character immune to Paralysis will still lose 6 pts from their shield if touched by a ghoul, for example. In the case of miracles like Cause Grievous Wounds, each 6 TBLP damage reduced prevents 1 point of damage to each location.

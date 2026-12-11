@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Mastery"
+stats:
+  Alignment: "Evil"
+  Sphere: "Universal Dominion"
+  Level: "6th"
+  Range: "3’"
+  Gesture: "Point at target"
+  Duration: "Permanent"
+  Verbal: "“Spirits at my command go forth and enter this body, to do as I command!”"
+description: |-
+  **Description:** This miracle enables the priest to summon a spirit to take control of a character or monster whose resistance level is lower than the priest’s casting level. Short of suicide, the victim will do the priest’s bidding unhesitatingly and without question. A “controlled” priest loses the ability to use any good aligned miracles whilst “controlled”. If a spiritually mastered character should increase in levels to parity with the level of the priest when he performed the spiritual mastery, the spiritual mastery still holds but the character may distort any of his master’s instructions. Note that the target may still perform actions of their choice as long as these do not conflict with any orders given to them by their master. A person can only have one spiritual mastery spirit within his body at any one time. The latest spiritual mastery overrides any other, but if the previous master is of a higher level then his spiritual mastery holds. A priest may only have a number of victims up to his level of experience mastered at one time, and these should be recorded on the priest’s character card. A person detects as being evil whilst spiritually mastered and has this additional spirit hovering around the body. This miracle only works on characters of less than the caster’s level. It does not affect the undead.

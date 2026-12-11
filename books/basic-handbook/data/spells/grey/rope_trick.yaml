@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rope Trick"
+stats:
+  Level: 2
+  Colour: "Grey"
+  Range: "20’"
+  Duration: "5 Minutes"
+  Verbal: "“May the elements imbue this rope with power - rope trick”"
+description: |-
+  **Description:** When he casts this spell the wizard holds one end of a 20’ rope and orders the other end to attach to any one thing.
+
+  **Note:** If the “target” is animate it is able to simply shrug off the rope if it desires. You cannot rope trick a monster or character’s neck.

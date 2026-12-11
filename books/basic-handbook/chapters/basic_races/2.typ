@@ -1,73 +1,12 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": titled-table
+#import "/books/lib/markdown.typ": prose
 
-== Halflings
+#prose(read("../../text/basic_races/2.md"))
 
-== Half-Elves
+#titled-table(yaml("../../data/races_2/halfling_levels.yaml"))
 
-== Orcs
+#prose(read("../../text/basic_races/2_2.md"))
 
-== Tribal Races
+#titled-table(yaml("../../data/races_2/orc_lighting.yaml"))
 
-=== Barbarians
-
-=== Goblins
-
-=== Ogres
-
-=== Trolls
-
-== Magical Races - Draves
-
-=== Gold Drave
-
-=== Ebony Drave
-
-=== Ivory Drave
-
-=== Bronze Drave
-
-=== Silver Elf (Empowered Drave)
-
-== Magical Races - Faeries
-
-== Psychic Races
-
-=== Elysians
-
-=== Farfolk
-
-=== Silver Folk
-
-== Demonic Races
-
-=== Ggrutuck
-
-=== Duodoin
-
-=== Blauz
-
-== Ishmaic Races
-
-=== Athfanal
-
-=== Calabrim
-
-=== Crol
-
-=== Half-Athfanal
-
-=== Samila
-
-== Other Races
-
-=== Alfar
-
-=== Ancient Folk
-
-=== Half Draves
-
-=== Ratfolk
-
-=== Seasonal Elf
-
-_Not transcribed yet._
+#prose(read("../../text/basic_races/2_3.md"))

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on Earth (Other)"
+stats:
+  Level: 4
+  Colour: "Brown"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Gnomes of earth grant this person the power to walk on earth”"
+description: |-
+  **Description:** See walk on earth (Self)

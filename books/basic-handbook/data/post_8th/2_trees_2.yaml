@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Causing, Warding, Communication, Benediction, Dominion]
+rows:
+  - [Cause Minor\*, Prot. From Spirits, Det. Spirits Nature, Temporary Bless, Temporary Curse]
+  - [Cause Light, Spirit Shield, Spirit of Seeing, Bless, Curse]
+  - [Cause Serious, Rune of Power, Spirit of Seeing/Hearing, Befriend Spirit, Cause Fear]
+  - [Cause Disease, Minor Ward, Talk to Spirit, Remove Fear/Paralysis, Beguile Spirit]
+  - [Cause Grievous, Spirit. Invisibility, Detect Lie\*, Spiritual Freedom, Spiritual Mastery]
+  - [Suspend Life, Major Ward, Communication I, "", ""]
+  - [Touch of Death, "", Conceal Lie\*, "", ""]
+  - ["", "", Reveal Truth\*, "", ""]
+  - ["", "", Communication II, "", ""]

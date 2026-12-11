@@ -1,35 +1,8 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/components.typ": titled-table
+#import "/books/lib/markdown.typ": prose
 
-== Game Mechanics
+#prose(read("../../text/game_system/1.md"))
 
-=== Hand In The Air
+#titled-table(yaml("../../data/game_system_1/pac.yaml"))
 
-=== “Time In”
-
-=== “Time Out”
-
-=== “Time Stop”
-
-=== “Time Freeze”
-
-=== Battleboarding
-
-=== “Time Faff”
-
-== Combat
-
-=== Safety
-
-=== Monstering
-
-=== Damage Grades
-
-=== Life, Death & The Bits In Between!
-
-== Armour Class - AC
-
-=== Physical Armour Class ~ PAC
-
-=== Dexterity Armour Class ~ DAC
-
-_Not transcribed yet._
+#prose(read("../../text/game_system/1b.md"))

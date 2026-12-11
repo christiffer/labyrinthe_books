@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Gnome Child"
+stats:
+  Level: 6
+  Colour: "Brown"
+  Range: "N / A"
+  Duration: "5 Minutes"
+  Verbal: "“By the power my command I summon the element of earth, come forth child of earth I conjure thee let a gnome of earth appear”"
+description: |-
+  **Description:** Summons a Gnome with 10 hits, which inflicts 6pt Single by Unarmed Combat. A Gnome 6 has 4th level resistances.

@@ -1,17 +1,3 @@
-// Placeholder: the headings from the source's contents. Replace with the transcription.
+#import "/books/lib/markdown.typ": prose
 
-== The Supernatural
-
-=== Wizards, Spells And Mana
-
-=== Priests, Miracles and Spirits
-
-=== Psionicists, Neuronics and Focus
-
-=== Druids, Evocations and Earthpower
-
-== Pre 8th Development
-
-== Multiple Characters
-
-_Not transcribed yet._
+#prose(read("../../text/game_system/3.md"))

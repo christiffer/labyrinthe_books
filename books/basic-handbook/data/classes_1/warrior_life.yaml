@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Warrior Life And Skills (Max AC = 9)
+columns: [Level, Life, Weapon Skills]
+rows:
+  - [1, 30 / 10, O and U]
+  - [2, 36 / 12, "May learn E, H and MP"]
+  - [3, 42 / 14, May learn B]
+  - [4, 48 / 16, ""]
+  - [5, 54 / 18, ""]
+  - [6, 60 / 20, May learn a specialist skill]
+  - [7, 66 / 22, May learn a specialist skill]
+  - [8, 72 / 24, May learn a specialist skill]

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reform (Touch)"
+stats:
+  Level: 1
+  Colour: "Grey"
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“By the powers of the elements I reform this…”"
+description: |-
+  **Description:** This spell reforms one normal item that does not exceed 27 cu ft in volume that has been disintegrated.

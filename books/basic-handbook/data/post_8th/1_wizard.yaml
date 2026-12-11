@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: "Apprentice bonding"
+  available: "1st Class Wizard"
+  cost: "15"
+  description: |-
+    Apprentice bonding. Two wizards must buy this simultaneously, and the fellow wizard must be named on the character card, the apprenticeship grants the apprentice +3 MP of the colour of the Master, the Master (who must buy this ability on table 9) gains +1 casting level in his colour only. Both Wizards must be the same primary colour.
+- index: "Magical Focus"
+  available: "1st Class Wizard"
+  cost: "45"
+  description: |-
+    Magical Focus, whilst one or both hands are holding a non weapon or shield magical focus and neither are holding a weapon, usually a wand, non combat staff which is never used to strike blows or similar, the character temporarily gains 2 casting levels until the item is put down again. This ability is usable at will but not during research of new spells. An excellent phys rep is required. Should the phys rep not be excellent or used to strike or parry a blow, the points on this ability are lost and wasted.
+- index: "Draconic Advocate"
+  available: "1st Class Wizard"
+  cost: "125"
+  description: |-
+    Draconic Advocate. +1 level of mana and casting cumulative with the table 9 and 12 abilities. May not path or multiclass outside the wizard bracket, may not buy as any ability except those available to wizard or All classes. May not path or acquire mantic power points.
+- index: "Minor item!Another"
+  available: "Wizard"
+  cost: "30*"
+  description: |-
+    Make one other minor item, or major if minor already taken
+- index: "Glyphs!Extra"
+  available: "Wizard"
+  cost: "Special*"
+  description: |-
+    May purchase extra glyphs with points - 10pts + 5 points / mana point
+- index: "Overcasting!Survive"
+  available: "Wizard"
+  cost: "50"
+  description: |-
+    Instead of Dying from overcasting the character is reduced 1 TBLP from dying and loses 10% restore life chance. The character is also unable to cast any more spells that day.
+- index: "Spell capacity!Non-grey non-opposite"
+  available: "Wizard not Warlock"
+  cost: "50"
+  description: |-
+    +5 (total) non-grey non-opposite spells into capacity
+- index: "Extra mana!+10"
+  available: "Wizard, Warlock"
+  cost: "40"
+  description: |-
+    Extra mana +10 (total)
+- index: "Extra mana!+19"
+  available: "Wizard, Warlock"
+  cost: "+40"
+  description: |-
+    Extra mana +19 (total) from +10
+- index: "Discern associated mana points"
+  available: "Wizard, Warlock"
+  cost: "20"
+  description: |-
+    Discern associated mana points (self)
+- index: "Weapon mastery!Sword of Power"
+  available: "Wizard, Warlock"
+  cost: "40"
+  description: |-
+    Weapon mastery with Sword of Power or Sabre of Light and Truth or Sabre of Darkness and Deceit.
+- index: "Spell-casting damage!+1"
+  available: "Wizard, Warlock"
+  cost: "35"
+  description: |-
+    +1 level for calculation of spell-casting damage only
+- index: "Spell-casting damage!+2"
+  available: "Wizard, Warlock"
+  cost: "+40"
+  description: |-
+    +2 levels for calculation of spell-casting damage only, from +1
+- index: "Spell-casting damage!+3"
+  available: "Wizard, Warlock"
+  cost: "+45"
+  description: |-
+    +3 levels for calculation of spell-casting damage only, from +2

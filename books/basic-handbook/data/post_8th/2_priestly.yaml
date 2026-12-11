@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
+- index: Spirit Warrior!Unlimited miracle innates
+  available: 1st Class Spirit Warrior
+  cost: 40
+  description: Once a miracle tree has been ‘completed’ once (one of each innate has been purchased), may purchase unlimited numbers of each miracle innate, without needing to have more of earlier miracles
+- index: Discern!Undead type
+  available: Evil Priest
+  cost: 50
+  description: Discern as a particular handbook undead at All times (even if not) If the character is actually undead then this ability cannot be used.
+- index: Restore Life!Level loss, ½
+  available: Priest
+  cost: 30
+  description: ½ level loss from Restore Life or Touch of Death
+- index: Restore Life!Level loss, 1/3
+  available: Priest
+  cost: "+30"
+  description: 1/3 level loss from Res. Life or Touch of Death - must have ½ level loss
+- index: Miracles!Additional
+  available: Priest
+  cost: Special*
+  description: Additional miracle for Priest - 10pts + 5pts/power point
+- index: Discern!Ranged
+  available: Priest
+  cost: "10*"
+  description: Standard discern abilities ranged to line of sight, not Recognise Spirit or Discern Nature of Wounds (1 / Disc)
+- index: Discern!Nature of wounds
+  available: Priest
+  cost: 20
+  description: Discern nature of wounds (20' range)
+- index: Discern!Associated spirit points
+  available: Priest
+  cost: 20
+  description: Discern associated spirit points (self)
+- index: Discern!Poison in spiritual being
+  available: Priest
+  cost: 30
+  description: Discern poison within a spiritual being
+- index: Undead!Remember unknown types
+  available: Priest
+  cost: 30
+  description: Remember unknown undead types - list kept by Priest
+- index: Extra spirits!1st level
+  available: Priest
+  cost: 40
+  description: 1st level of extra spirits (minimum = 4)
+- index: Extra spirits!2nd level
+  available: Priest
+  cost: "+45"
+  description: 2nd level of extra spirits (minimum = 8, must have 1st level first)

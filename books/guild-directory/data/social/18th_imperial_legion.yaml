@@ -33,7 +33,7 @@ sections:
         benefits: |-
           - Now gains \+12/4 guild life OR the first 2 Warrior Staminas OR the first two extra levels of life.
           - Together also acts as a warcry vs all stopping effects
-          - Tied to Bildteve - 1/day may choose to have an undead returner (as Unholy Champion) that does not tain their body on death. If not used, can instead be triggered as an Animate Life on self (no prot or candles needed, takes 5 minutes from triggering to kick in, must rest in location it was used for 5 minutes to gain the total heal)
+          - Tied to Bildteve - 1/day may choose to have an undead returner (as Unholy Champion) that does not taint their body on death. If not used, can instead be triggered as an Animate Life on self (no prot or candles needed, takes 5 minutes from triggering to kick in, must rest in location it was used for 5 minutes to gain the total heal)
   - label: Guild Statuses
     table:
       columns: [Cost / Table, Status / Stage, Description]
@@ -52,4 +52,4 @@ sections:
           - "**RANK 3**"
           - |-
             Returner from Tied to Bildteve can now be mantic (evil spirit/black mana)\
-            Touch of the Heighlands 2/day - Acts as a handbook undead touch effect, or can use both innates to act as a touch effect from any published undead tree.
+            Touch of the Highlands 2/day - Acts as a handbook undead touch effect, or can use both innates to act as a touch effect from any published undead tree.

@@ -12,10 +12,10 @@ Fey Touched can gain the benefits of a single fey court if they wish (or gain no
 
 | Court | Benefits |
 | ----- | -------- |
-| **The Court of Black Briar** | Alignment takes one step to evil (G to N, N to E). Gains poison facility; if owned becomes enhanced poison facility. Gains the black spell “Venom” if has mana (even if a white mana user) or 2 innates of the spell if doesn’t have mana.<br><br>At the start of the day, can swap magical innates to become Venom, Blackblade or Dancing Venom Sword at the same rate (e.g. could trade 3 2nd level spells for a Blackblade). |
+| **The Court of Blackbriar** | Alignment takes one step to evil (G to N, N to E). Gains poison facility; if owned becomes enhanced poison facility. Gains the black spell “Venom” if has mana (even if a white mana user) or 2 innates of the spell if doesn’t have mana.<br><br>At the start of the day, can swap magical innates to become Venom, Blackblade or Dancing Venom Sword at the same rate (e.g. could trade 3 2nd level spells for a Blackblade). |
 | **The Court of Delerium** | Alignment takes one step towards Chaotic (L to N, N to C).<br><br>Members can choose to embrace the madness at will: if targeted by an insanity effect can instead of its normal effect choose to gain benefits as per an Illusions of Grandeur but lose a level of resistance for the day (if they reach 0 they die). While under this effect, they are immune to further insanity effects. |
 
-## Court at Blackbriar
+## Court of Blackbriar
 
 Within this unseelie court, dark elves, trolls, goblins and fae (of varied kinds), among other mythical beasts, monsters, and wild nature, all pledge allegiance to Prince Hemlock. It is more akin in nature to the old fae/folk tales from Slavic, Germanic, Gaelic and Celtic origins than the more fantastical courts of elsewhere. A place where the wild hunt roams, witches lurk and mythical creatures dwell, in the gloaming wilderness and twisted thorns of fae trees and groves.
 
@@ -25,7 +25,7 @@ The fae of the court are of several types, as true fae tend to be, and are often
 
 Within the court, Blend, the Fey Lord of Weeping Thorns, is Hemlock's right hand. He acts as a bridge between Deci and the Court, and Deci and Ceruin, something he has worked at for years and which the events of last summer and his oath and sacrifice bound them closer together.
 
-The Court at Blackbriar has many alliances, largely with other fae courts, druidic conclaves or witchly covens. And is always seeking to extend its reach and forge alliances with like minded groups.
+The Court of Blackbriar has many alliances, largely with other fae courts, druidic conclaves or witchly covens. And is always seeking to extend its reach and forge alliances with like minded groups.
 
 The Court has a reputation for working with the many and varied mystical poisonous plants of the fae. Potent, yet deadly to most mortals, they are a wellspring of power and sustenance to the fae. Fermented and distilled into fae wine, is the most commonly known use for such flora, though there are many others.
 
@@ -33,7 +33,7 @@ The Court has a reputation for working with the many and varied mystical poisono
 
 Prince Hemlock, the Briar King – ancient head of the court.
 
-Blend, Lord of Twisted Thorns – Hemlock's right hand and spy master.
+Blend, Lord of Weeping Thorns – Hemlock's right hand and spy master.
 
 Oleander, Herald – seneschal, valet and herald. Keeper of the coffers.
 

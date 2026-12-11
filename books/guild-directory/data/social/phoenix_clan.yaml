@@ -13,13 +13,23 @@ sections:
     benefits:
       - tier: Basic
         requirement: 1st level
-        benefits: Phoenix Flames - if commits Seppuku then gains benefits of Rebirth @ 8th and Survival of a Mercenary - only on dungeon. Life of the Phoenix - Gains LTM12 the first time a day it's needed, and when entered begins to regen at 1/1 per minute until out of the live to minus. Fire Within - Gains +1 MAC vs Fire.
+        benefits: |-
+          - Phoenix Flames - if commits Seppuku then gains benefits of Rebirth @ 8th and Survival of a Mercenary - only on dungeon.
+          - Life of the Phoenix - Gains LTM12 the first time a day it's needed, and when entered begins to regen at 1/1 per minute until out of the live to minus.
+          - Fire Within - Gains +1 MAC vs Fire.
       - tier: Intermediate
         requirement: 250 points
-        benefits: Phoenix Flames now grants Survival of a Hero Fire Within now grants +2 MAC (total) vs Fire Life of the Phoenix - the LTM now applies to crits Blade of the Worthy - Gains a single master status weapon (can enhance an item owned) if lost, counts as failure for an honoured one/samurai.
+        benefits: |-
+          - Phoenix Flames now grants Survival of a Hero.
+          - Fire Within now grants +2 MAC (total) vs Fire.
+          - Life of the Phoenix - the LTM now applies to crits.
+          - Blade of the Worthy - Gains a single master status weapon (can enhance an item owned) if lost, counts as failure for an honoured one/samurai.
       - tier: Advanced
         requirement: 1,000 points
-        benefits: Phoenix Flame now grants Survival of a Legend If witnesses another Amlesian committing Seppuku can allow them to benefit from Phoenix Flame (on dungeon only) if does so cannot benefit from it themselves that day. Life of a Phoenix - Live to Minus can not be inflicted by weapon blows, cannot have any way of remaining active in this LTM.
+        benefits: |-
+          - Phoenix Flame now grants Survival of a Legend.
+          - If witnesses another Amlesian committing Seppuku can allow them to benefit from Phoenix Flame (on dungeon only); if does so cannot benefit from it themselves that day.
+          - Life of a Phoenix - Live to Minus can not be inflicted by weapon blows, cannot have any way of remaining active in this LTM.
   - label: Guild Statuses
     table:
       columns: [Cost / Table, Status / Stage, Description]

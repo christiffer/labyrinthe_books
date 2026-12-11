@@ -48,4 +48,9 @@ sections:
   - table:
       columns: [Additional Purchasable Abilities]
       rows:
-        - ["May buy extra: - The Dead will speak for 50 points, max 2 Death within us all for 100 points, max 1 Heart of the Empire for 60 points, max 1"]
+        - - |-
+            May buy extra:
+
+            - The Dead will speak for 50 points, max 2
+            - Death within us all for 100 points, max 1
+            - Heart of the Empire for 60 points, max 1

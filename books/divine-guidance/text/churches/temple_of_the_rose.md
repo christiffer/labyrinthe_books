@@ -26,7 +26,7 @@ Wear Black. Wear armour and carry weapons, there are no Rosarian armoured or pur
 
 This miracle may be learnt by priests of the Church post 8th.
 
-<!-- power: /books/words-from-above/data/miracles/denomination/rosarian/rosarians_batton.yaml -->
+<!-- power: /books/words-from-above/data/miracles/denomination/rosarian/rosarians_baton.yaml -->
 
 ### Ethos
 

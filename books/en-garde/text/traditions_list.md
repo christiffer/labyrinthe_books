@@ -81,7 +81,7 @@ A Samurai will commit Seppuku if:
 - They run from a fight.
 - They contract to perform a task and fail (e.g. agree to rescue a princess, but she is already dead when the samurai gets there).
 
-For more information on this please see the section in Evolution: Races or The World of Primus Book 3, The Jade Empire
+For more information on this please see the [section in Evolution: Races](#evolution-races:amlesian-humans) or [The World of Primus Book 3, The Jade Empire](#world-of-primus-book-three:jade-code)
 
 - Samurai are Immune to all forms of Fear.
 - They gain the following innate abilities:

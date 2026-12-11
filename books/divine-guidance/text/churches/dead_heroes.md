@@ -19,7 +19,7 @@ In our past hundreds and thousands have died defending both the Empire and Primu
 
 For many many decades the church was quiet, one monastery in the mountains near the southern border where monks kept records and stories of the dead, various noble houses sent their youngest sons to join the monastery as a sign of respect for its work and once in a while legions would take up the religion as their own. This changed when the battle of Rothril killed the two oldest sons of House De’Ville and this tragedy caused the madness and then death of the father the then head of House De’Ville Anton. With no other male of inheriting age available Amora De’Ville was called back from the Monastery where he had spent the last decade as a priest and the religion was once again introduced to Noble, Military and Mercenary circles.
 
-With the work of the then Warlord, Gustav Thorenstein, promoting the religion, the then Magistrate of Halgar, Jonquil Masters, work, the Death of Amora De’Ville and the appearance of the god Milora the aged council of the monastery of the Church of Dead Heroes have decided it is time for its priests to go out in to the world, spread the word of the dead and find new Heroes to immortalise.
+With the work of the then Warlord, Gustav Thorenstein, promoting the religion, the then Magistrate of Halgar, Jonquil Masters, worked on the Death of Amora De’Ville and the appearance of the god Milora the aged council of the monastery of the Church of Dead Heroes have decided it is time for its priests to go out in to the world, spread the word of the dead and find new Heroes to immortalise.
 
 ### The Tale of Orgay and Omgay
 
@@ -30,7 +30,7 @@ Now, in the Dark Baronies, there are those men amongst the rulers there who woul
 Now, Omgay and Orgay were brother and sister. They lived before there was an Empire, but they lived in the lands that would become the Empire, at the foot of the Brandins. Their village has long since turned to dust and its name is forgotten, but I know that it lay at the end of a narrow pass, which ran through the mountains. That pass is still there and the demons do know of it still.
 
 Now, Omgay was a woodcutter and his sister Orgay also. Omgay stood tall and proud, his limbs strong from long and hard toil. His sister was ruddy cheeked and strong of back. Still, she was beautiful, but her beauty was the strong and honest beauty of the girl who toils in the fields. Many men courted her, but none found her favour and brother and sister lived together in the sturdy cabin that had been built by their father when he courted their mother.\
-Now, times were hard and too little firewood and cut planks were sold by Omgay and Orgay for both of them to work in the forests. So, Orgay went alone into the pass whilst her brother cut wood to hunt and trap the wild goats that lived there so that they would have meat to eat and perhaps, if she was lucky and skilled, to sell.
+Now, times were hard and too little firewood and too few cut planks were sold for both of them to work in the forests. So, Orgay went alone into the pass whilst her brother cut wood to hunt and trap the wild goats that lived there so that they would have meat to eat and perhaps, if she was lucky and skilled, to sell.
 
 For many months Orgay hunted in the hills, a few days at a time, between each trip returning to the sturdy cabin and bringing with her each time the carcasses of goats. She did well in her hunting, for few had the courage to walk the high crags of the Brandins, which are treacherous and cold.
 
@@ -44,11 +44,11 @@ Now, you might be thinking, ‘Where is the army?’ Now, I have to tell you tha
 
 So brother and sister went into the village and told them of the coming of the demons and what must be done. Both were astounded at what they heard and what they saw. Some of the people there gathered up their chattels and fled, others cowered in their homes and bolted the doors and hoped the demons would not come. The hope was futile, of course, for no bolted door will stop a Grutuuck and they love to destroy the houses of men so they can erect their own foul cities upon the ruins.
 
-The names of these villagers do not matter, for they are dust, whilst Omgay and Orgay are remembered.”
+The names of these villagers do not matter, for they are dust, whilst Omgay and Orgay are remembered.
 
 Omgay and Orgay despaired and talked between them of fleeing and perhaps hiding in the mountains. But they did not, for they were and are heroes and, though they were as afraid as the others of their village they would not give up the cabin their father built for their mother.
 
-So, Omgay took his axe, and Orgay took hers also and they headed up into the pass. Orgay picked a narrow spot, wide enough for his great blade to swing, but only just, such that when he swung it sparks flew from the rocks on either side of him. And there he stood, and waited.
+So, Omgay took his axe, and Orgay took hers also and they headed up into the pass. Omgay picked a narrow spot, wide enough for his great blade to swing, but only just, such that when he swung it sparks flew from the rocks on either side of him. And there he stood, and waited.
 
 Orgay went up into the crags that overlooked the pass and made her way along them, leaping from one to t’other until she spied the demons making their way along the pass.
 
@@ -92,7 +92,7 @@ Then Omgay rose and, though he had no spit to spit with, he stood over the bleed
 
 Now the demons, seeing their strongest slain and a dead man crying defiance at them, took tail and fled.
 
-And Omgay stood resolutely in the pass, where he stands still, and no demon shall ever pass him.”
+And Omgay stood resolutely in the pass, where he stands still, and no demon shall ever pass him.
 
 And what of Orgay? Well, she was consumed with a great rage for the loss of her noble brother. I say ‘noble’ for, while he was not noble by birth, he most certainly was of spirit. Orgay followed the fleeing demons, leaping from crag to crag and raining rocks and pushing boulders down upon them. Some tried to come up into the rocks after her, but none could match her skill in the high places and one and all they fell screaming to their deaths.
 

@@ -11,7 +11,7 @@
 
 1st: [Cure Wound](#words-from-above:cure-wound), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature), [Dismiss Zombie](#words-from-above:dismiss-zombie), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing), [Halt](#words-from-above:halt)\
 2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds), [Spirit of Seeing And Hearing](#words-from-above:spirit-of-seeing-and-hearing), [Temporary Bless](#words-from-above:temporary-bless)\
-3rd: Befriend, [Bless](#words-from-above:bless), [Cure Disease](#words-from-above:cure-disease), [Protection From Spirits](#words-from-above:protection-from-spirits),\
+3rd: Befriend, [Bless](#words-from-above:bless), [Cure Disease](#words-from-above:cure-disease), [Protection From Spirits](#words-from-above:protection-from-spirits)\
 4th: [Heal](#words-from-above:heal)\
 5th: [Voice of Power](#words-from-above:voice-of-power), [Remove Voice of Power](#words-from-above:remove-voice-of-power), [Remove Fear & Paralysis](#words-from-above:remove-fear-and-paralysis)\
 6th: [Total Heal](#words-from-above:total-heal), [Regeneration](#words-from-above:regeneration), [Spiritual Freedom](#words-from-above:spiritual-freedom)\

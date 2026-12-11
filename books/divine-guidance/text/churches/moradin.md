@@ -1,8 +1,8 @@
-## Moradin
+## Soulforger
 
-**Name of Deity:** Moradin\
+**Name of Deity:** Soulforger\
 **High Priest:** Dagda Sonnlinor\
-**Avatar:** Queen Gerehax of Al-Macsar, Mortal Hand of Moradin\
+**Avatar:** Queen Gerehax of Al-Macsar, Mortal Hand of Soulforger\
 **Guild Founder:** Ashalan\
 **Spherical Leaning:** None\
 **Diametrical Opposition:**\
@@ -39,24 +39,24 @@ The Soul forger forged the dwarven race from iron and mithril, and then breathed
 
 - Our oath is our bond.
 - Stone and the working of stone and metal into items of beauty should be admired and treated as objects of art.
-- From Fire and the Earth are we born. Fear nothing for when we die we return to the earth for Moradin to reforge us once more.
+- From Fire and the Earth are we born. Fear nothing for when we die we return to the earth for Soulforger to reforge us once more.
 - If the dwarven nation or people under their protection are threatened, we will respond with force if necessary. We will back down from no threat as our god is at our backs and the fire of the hearth drives us with a wild fury when required.
 
 ### Creation of the Dwarves
 
-After Moradin the creator had forged the world and made the dwarves from the very stone, he became weary and slept. Some lesser Gods jealous of his skill bound him as he slept. They heated the forge and made their own races of men and Elves. These they placed upon the home world of the dwarves, but they fell to arguing amongst themselves over which part of the world should be given to their people.
+After Soulforger the creator had forged the world and made the dwarves from the very stone, he became weary and slept. Some lesser Gods jealous of his skill bound him as he slept. They heated the forge and made their own races of men and Elves. These they placed upon the home world of the dwarves, but they fell to arguing amongst themselves over which part of the world should be given to their people.
 
 The dispute woke the creator who saw what they had done and became angry. But the others laughed at him for they had bound him fast, and he could cause them no harm. They continued to fuel the fire of the forge and work. However they did not know how to control the great forge and it became too hot. Great globules of molten rock stone flew into the air and fell to the earth. As they fell the creator breathed on them to cool them so that they did not harm his people. The force of his breath gave life to the molten fragments and these became Dragons.
 
-The Moradin warned the lesser Gods that they could not rule a world if they could not work the forge. The lesser Gods ignored Moradin and he warned once More: "One day the forge will burn beyond your control and the world will be seared by the heat of the flames. Then you shall free me or all will perish, even we. Then I will bring Justice to the World you have abused and my people shall be saved from your waging of war."
+The Soulforger warned the lesser Gods that they could not rule a world if they could not work the forge. The lesser Gods ignored Soulforger and he warned once More: "One day the forge will burn beyond your control and the world will be seared by the heat of the flames. Then you shall free me or all will perish, even we. Then I will bring Justice to the World you have abused and my people shall be saved from your waging of war."
 
-Years passed by with things as they were, then finally the forge burned so bright they could not even look upon it, great fires rained down upon the people of the world, leaving only blackness in their wake. In the panic that ensued the lesser Gods, freed Moradin, who lifted his people from the realm and placed them in a New World, that of Primus.
+Years passed by with things as they were, then finally the forge burned so bright they could not even look upon it, great fires rained down upon the people of the world, leaving only blackness in their wake. In the panic that ensued the lesser Gods, freed Soulforger, who lifted his people from the realm and placed them in a New World, that of Primus.
 
 In these Mountains the Creator's people would thrive for thousands of years, and so they have. The creator then turned to the lesser Gods, seeking injustice, they were stripped of their divinity and cast down upon the blackened World, with only the powers to mend that which they had undone. Over thousands of years their protective nature grew and they became known as the Seven Tears of the World. Walking the Land as Mortals until the waging of war becomes peace and so still they are on the Blackened Realm Healing the wounds.
 
 ### The Dwarves of Al-Macsar
 
-The Dwarves of Al-Macsar all Follow Moradin, and tend to be neutral or Goodly in nature, They are Famous for their Forging
+The Dwarves of Al-Macsar all Follow Soulforger, and tend to be neutral or Goodly in nature, They are Famous for their Forging
 
 - The arm Elsolaris of the Elves
 - The Shriven Blade, The Axe Wielded by General Rimirill Icewarden
@@ -66,9 +66,9 @@ The dwarves give sanctuary to wolves and wolven-kind including Werewolves (weste
 
 ### Commentary
 
-The religion of the Dwarves has never been strong in the Empire, hardly surprising given the relative rarity of the Dwarves. Concentrated and concealed as they are in Al-Macsar so has their faith been. It is only recently that the Priest Ashalan has brought the faith of Moradin to the other races.
+The religion of the Dwarves has never been strong in the Empire, hardly surprising given the relative rarity of the Dwarves. Concentrated and concealed as they are in Al-Macsar so has their faith been. It is only recently that the Priest Ashalan has brought the faith of Soulforger to the other races.
 
-The Dwarves of Al-Macsar are known in the Empire primarily due to their Queen Gerehax, and her bodyguard Gere. The alliances extended by the Queen to her
+The Dwarves of Al-Macsar are known in the Empire primarily due to their Queen Gerehax, and her bodyguard Gere.
 
 Not being of Dwarven blood himself Ashalan perhaps has been well placed to bring the Forge Faith to the non dwarven races and perhaps in time this faith will spread across the Empire.
 

@@ -54,7 +54,7 @@ To quote the Realm Spirit Primus: *"Goodly spiritual people! That's all we need 
 
 The Benefatum is responsible for overseeing the forces of Light, namely the highly organised goodly churches, especially those of a militaristic bent. It is not an easy job, the goodly Churches strongly believe in their god given right to cleanse the world around them.
 
-There are problems with this though, not least the strong held belief in the Decree of Night and Day, that decree imposed by a past Master of Primus that declared that Primus should never be a haven of light, a bastion against the dark or a cruel darkened realm but rather to swing between the
+There are problems with this though, not least the strong held belief in the Decree of Night and Day, that decree imposed by a past Master of Primus that declared that Primus should never be a haven of light, a bastion against the dark or a cruel darkened realm but rather to swing between the light and the dark.
 
 ### Malefactum
 

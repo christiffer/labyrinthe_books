@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Totemic Guardians
+officers:
+  - "Guild Sires: Oggrod, Muttley, and King Snuffy"
+sections:
+  - label: PRE-REQUISITES
+    description: Be tribal.
+  - label: ETHOS
+    description: |-
+      We stand together to answer the call of the tribes and totems of the lands. Holding moots and tribal gatherings throughout the wilds the Totemic Guardians seek to gather tribal heroes together so we can aid and strengthen our tribes and clans....UG!!!
+
+      Muttley, Grand High Shamanic Magi of Thunder and Storms (who many thought was dead) has a spirit link to all guild members and can summon dead bodies. As such individuals are free to inform him OOC of their death and he can decide if they are worthy of being saved or left to rot like a goblin.
+  - label: RESTRICTIONS
+    description: If asked must always lend aid in any form or help other tribals, unless you’re fighting against them...then kill them and eat them!! Any guild member who attacks and kills a fellow tribal guild member will be cast out of the guild. The Totemic guardians understand that your tribe always comes first, but you must always seek to aid and stand by your fellow Guild members. Outlaws must ask permission from guild heads before joining.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - If a guild members own Shaman is not on dungeon may choose to give another Shaman that is present spirits as if a member of their tribe.
+          - If a guild members own Witchdoctor is not on dungeon may choose to give another Witchdoctor that is present mana as if a member of their tribe.
+          - When a Shaman or Witch Doctor casts a published Miracle or Spell that normally effects their own tribe it may instead be cast to benefit their own tribe and all members of the Totemic Guardians, with all members of the Totemic Guardians counting towards its effect.
+          - Totems Watching: May choose a totemic spirit at the start of the day and gains a Minor Talent from Primal Soul Predator or Prey that is appropriate to the totem.
+          - Gains + 1 Strength for not combat purposes.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Now gains + 1 Strength for all purposes (max 2 for combat purposes).
+          - Totems Watching now also grants an intermediate predator or prey ability (must be same type as basic tier)
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Strength of the Totems 1/day ~ Acts as a physical mark of the totems, but with all members of the guild counting as members of the tribe for the benefits. Requires 30 seconds “Bigging Up” the person getting it.
+          - Not going down 1/day ~ If a member of the Totemic Guardians is killed can choose to gain the benefits of a stand and die vs the person that killed them.
+  - label: Guild Statuses
+    description: |-
+      **Totemic Guardians Guild Status – A Character can only buy one of these status.**
+  - label: Wise Ones (available to Shaman, Witch Doctors, and other power users)
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "60\\\nTable 5"
+          - "**Soothsayer**\\\nStage One"
+          - |-
+            - Talking to the Totems 1/day – Acts as a Major prayer of the characters primary supernatural power base.
+            - Dreams of the Future 1/day – If uses a Comm can spend 1 minute in a trance and receive the answer as a vision. This vision may be cryptic and predict the future (as per casting the runes).
+        - - "+60\\\nTable 7"
+          - "**Wise One**\\\nStage Two"
+          - |-
+            - Strength of the totems is now additionally the characters primary supernatural powerbase as an innate.
+            - Gains a second Talking to the totems innate.
+            - Totems gift 1/day can cast a published self only spell/miracle/evocation on a willing member of own tribe.
+        - - "+100\\\nTable 8"
+          - "**Spirit Walker**\\\nStage Three"
+          - |-
+            - Not going down – Instead of normal benefits can instead be used to grant the ability to overcast (as per Thaumaturge) for 5 minutes.
+            - Gains a third Talking to the totems innate.
+            - Gains a second dreams of the future innate.
+  - label: The Glorified (available to Warriors & Scouts)
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "60\\\nTable 5"
+          - "**Brawler**\\\nStage One"
+          - |-
+            - Gains +3/1 Status life
+            - Strength from Intermediate tier will now stack to 3.
+        - - "+75\\\nTable 7"
+          - "**Battle Hardened**\\\nStage Two"
+          - |-
+            - Gains +6/2 Status life
+            - Now counts as an additional tribe member for use of Strength of the totems.
+        - - "+80\\\nTable 8"
+          - "**Tribal Hero**\\\nStage Three"
+          - |-
+            - If on dungeon with another member of the totemic guardians life from this status is increased to 9/3
+            - Not going down now also grants benefits of a mobility vs all power bases and locations will continue to function until severed.
+            - Strength of the totems when used is always counted as having 4 members, even if less are present.

@@ -15,6 +15,7 @@
   - "/books/druids-way/data/conclaves/blood_sacrificed.yaml"
   - "/books/druids-way/data/conclaves/protectors.yaml"
   - "/books/druids-way/data/conclaves/imperial_nature.yaml"
+  - "/books/druids-way/data/conclaves/unending_web.yaml"
 "evocation_fields":
   - "/books/druids-way/data/evocation_fields/evocation_fields.yaml"
 "evocation_lists":

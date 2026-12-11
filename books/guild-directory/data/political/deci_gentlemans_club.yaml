@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Deci Gentleman's Club
+officers:
+  - Guild Sire Troy Majius
+  - Advisors Virgil Majius (Under Threat) and ‘Rus
+sections:
+  - label: PRE-REQUISITES
+    description: Guild member must be a person who was born or is resident within the jurisdiction of the City of Deci.
+  - label: ETHOS
+    description: |-
+      The basis of the guild is for the future of Deci. Members have banded together to form Political and Military support for the city and nearby villages. This guild believes in using all the citizens of Deci for the defence and the improvement of the city and has no worries if the members use the powers of good or evil so long as all strive for one thing; the future of the lives of the people of Deci and the Empire.
+  - label: RESTRICTIONS
+    description: |-
+      Guild Members are required to act in the best interests of the city of Deci. Those failing to do so may be cast from the guild, and while within the City of Deci are at -1 level of resistance.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Hard Upbringing: gains +3/1 Life
+          - Agile: gains +1 DAC
+          - Shrouded: Club Member may call upon the ritual shroud that protects the privacy of the club. This grants complete immunity to all forms of information effects for 5 minutes. Requires 30 seconds of quiet preparation in order to be able to call upon the ritual shroud.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Hard Upbringing: now gains +6/2 Life
+          - When using Shrouded can choose to also gain the benefits of a Mantic Pass Unknown.
+          - The Darkness of Deci 1/day – Grants See through Supernatural Darkness for 5 minutes. If already owned instead gains Senseless Vision.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

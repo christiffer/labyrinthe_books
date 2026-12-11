@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Creduin’s Fury (Afora’nir’Creduin)
+retained: true
+description: |-
+  Creduin’s Fury are a group of mostly druids who follow the great spirit Creduin, the Summer Sun, of the far north. They pledge allegiance to him and to the High King who stands above. Nobody knows, really, who the High King is. Some claim to have seen him, some to have met him or be blessed by him (the latter is certainly true), but nothing firm or reliable. Perhaps he’s merely a myth, though that seems unlikely, or perhaps he works unseen, preferring to touch the world though the great place spirits that rule beneath him – notably Creduin, and historically Anthuinn, though his power now lies with King Sigurd. Some have claimed that the High King is actually the place/realm spirit of Primus, and of the theories, though it feels a little off, is perhaps the one that makes the most sense.
+
+  This particular group of Creduin’s followers have been based in the Highlands for some while, having moved down as a tribe about 30-40 years ago. They generally kept themselves to themselves, striking down the undead that came too close, for they have no love for them, and making offerings and blessings to the Summer Sun.
+
+  In recent times however, since more of the ancient houses became active again, they’ve been having a tough time. With the war between Wax, Ash and Splinters, the land has been carved up and the druids find themselves very much in the middle of a fight they don’t entirely have the resources to fight. Much of their old land has been taken, corrupted and invaded by the tides of undeath. So much so, in fact, that they’ve taken to wandering all year round, moving from camp to camp seeking rest, shelter and ways to combat the undead on at least even keel.
+
+  In recent months they have formed a tentative alliance with the Church of Mortai, or at least it’s druidic and non- angelic member(s), but in late Octuar had to flee a combined attack by the houses of Wax and Splinters. The attack was believed to be in revenge for providing haven to those of Mortai when perused by the Caged Lady.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Druids, alfar, scouts with loner tendency and rangers may choose to join or be members of Creduin’s Fury. This replaces their political guild and they may never then join or be a member of a political guild. They gain sun’s healing and 1/4 level scorching ray as per seasonal elves. They may buy double innates (also doubling regen rate) for 80pts on table 3 and triple for 100pts on table 7.

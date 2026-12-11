@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Lekki Goblins — Social Guild Alternative
+retained: true
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - As standard goblins, may be goodly, may not be evil. If desired, they may claim the following benefits as their social guild. If so gains 20 ISP of adventure temp items (as per standard item rules, maximum of 12 ISP in any one item). These must be decided at the start of the day but can be spent on an item to be personalised

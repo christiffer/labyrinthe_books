@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: JS Armouries
+retained: true
+officers:
+  - "Head: Jander Sunstar, aka The Forge"
+  - "Power Base: Industrial, Military"
+  - "Motto: Everyone deserves at least one chance."
+description: |-
+  “I believe that you should treat all with fairness and respect regardless of their past reputations until they prove themselves unworthy. Everyone deserves at least one chance.” Jander Sunstar
+
+  Jander Sunstar, one-time commander of the Shadow Legion, Ex-Lord Knight of the Knights of the Land, Ex-Magistrate General of the Empire, Ex-Quarter Marshall of the IMC, Legend, Primal Deity and one-time Governor of Deci is possibly the most underrated and misunderstood of the major powers in Deci by those outside of the city. His quiet, unassuming nature and simple determination to get on with the job at hand without fuss combined with his long retirement from the daily Mercenary path has left him somewhat overlooked by the current crop of mercenaries, but his influence within Deci and his legacy across the Empire as a whole should not be forgotten or underestimated.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Characters able to join guilds may join this faction with the head’s permission. The head may remove them as members simply by putting up a notice or a public post on the Labyrinthe forum. Whilst a member they may choose to battle-board the following benefits in place of their social guild if desired. Characters may not be a member of more than one such faction. Members of JS Armouries may battle-board up to two apprentice crafted or one journeyman crafted weapon, shield or suit of armour. These can be used by other characters on that dungeon if desired.

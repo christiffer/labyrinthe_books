@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Shaehan
+officers:
+  - High Priest Vacant
+sections:
+  - label: PREREQUISITES
+    description: Goodly non weapon using priest.
+  - label: ETHOS
+    description: Shaehan is the Goddess of Healing, Mercy and Charity. Shaehan priests will cure all who ask for it, though may ask those of evil alignment to repent before doing so. The priests have a similar outlook to Hospitallers but realise that fighting is a way of life and thus will not always try to stop a fight, although they will advise against it and will tidy up afterwards. They must never kill, or they will be instantly excommunicated by the goddess, unless it is against Undead or evil supernatural creatures which are antagonistic. Above all Shaehan priests believe in healing, mercy and the right of life regardless of alignment.
+  - label: RESTRICTIONS
+    description: They must never kill, or they will be instantly excommunicated by the goddess (referee), unless it is against Undead or evil supernatural creatures which are antagonistic. May never manufacture anything supernatural except spiritual scrolls.
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Cure Wound, Detect Spirit’s Nature, Halt"]
+        - [2nd, "Cure Serious Wounds"]
+        - [3rd, "Cure Disease, Talk to Spirit, Dismiss Ghoul, Protection from Spirits, Spirit Shield, Bless"]
+        - [4th, "Heal"]
+        - [5th, "Dismiss Wraith, Remove Fear and Paralysis, Spiritual Invisibility"]
+        - [6th, "Total Heal, Dismiss Vampire, Spiritual Freedom"]
+        - [8th, "Restore Life"]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Discern Associated Spirits: If already possessed then gains Discern Nature of wounds to 20’ .
+          - Extra Miracle: If battle boarding the Church as a Professional Guild gains the miracle Spirit Shift: As Words From Above but is a 4sp goodly miracle. Verbal: “Shaehan, Take me hence!”
+          - Haven: 1/Day. The Shaehan priest must audibly and clearly speak the Prayer of Haven immediately before meditating, the priest then speaks no further words before going into the meditative trance (Max. 3 seconds later). As the meditation starts the priest disappears from the point of meditation and appears at Shaehan's side where he/she is totally safe and gains +x1 meditation rate [max 5]. However the meditation ends after the pre-set time or when on full spirits which ever happens first, and cannot end before. The priest re-appears at the point where he/she started, unless the party have moved on in which case the priest will reappear at the safest place within 20' of the party.
+          - Should any person within the party which the priest left call the name of the priest three times while they are in Haven, the priest becomes aware that they are being called and may elect to end the meditation early and return at that time. The meditation is not broken if they do not choose to do so. Oh Mistress Shaehan, Lady of Light Listen I plea to the prayer of Haven Oh Lady of Mercy Grant me sanctuary
+
+            In which to meditate Protect and watch over me As I pray for the power To continue your work Shelter me under the wings Of the sacred dove Bathe me in your Holy Light Oh Lady Shaehan Goddess of Forgiveness and Mercy Let thy love shine over the lands Let me spread the word of your love As I preach your message of peace Grant me the power with which to heal And cure the wounds This mortal life doth cause Show kindness to me thy priest And mercy to the persecuted Grant me thy servant The shelter of thy sacred abode I beseech thee Show your humble servant The tender mercies that this Mortal world doth lack Defend me from those who Would strike the defenceless Protect me from those Who would show no mercy.
+
+            NOTE: As Haven exists within the very essence of the goddess, entrance to it is barred to all except Priests of Shaehan. It is not possible to use means of interplanar transport to enter Haven. Shaehan Priests in “Haven” also count as benefiting from the CP benefit “Haven” (just in case)
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Haven: 2nd innate of Haven ability from Basic Tier.
+          - Strengthened: +4/2 life, non cumulative with any other life from guild abilities
+          - Death Link: Death Link to the High priest - dead member may inform Torwin, Latona or Chernobyl, s/he is then considered to have retrieved the corpse by spiritually shifting the body to them in the manner of a Word of Recall. If performed on adventure this costs the summoning priest 10 spirits.
+          - Guild Link: Torwin, Chernobyl and Gysmo are linked to all guild-members, and all guild members are linked to them. This allows the sending of spiritual messages via this link. Any guild member may send a message, as per Improved Message except spiritual, to any of these three, or to any Church of Shaehan member on adventure. Each such message costs 18 tblp, or may be sent at no life cost after 5 minutes concentration. Messages sent ‘off-adventure’ to a high priest cannot generally be acted on until after the end of adventure. All members also gain Death Link with other guild members on adventure.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Haven: 3rd innate of Haven ability from Basic Tier.
+          - Temple Altars: The altars of the three main temples of Shaehan, in Scarlene, Sellville and the Halgar, are empowered to allow transport between them. A guild member may spend 30 seconds in prayer before one, name one of the other two and touch the altar to be transported to it instantly. This may be done once per day from each altar for each guild member, and may be repeated at will with the addition of casting the Spirit-Shift miracle after the prayer. This only transports guild members to one of the other two altars.
+          - Passive Heal: Member is aided by the Lady Shaehan such that they are considered to have a ‘Passive Heal’ miracle active on them at all times. This means that should a Heal miracle be cast specifically into this ‘receptacle’ it will be held in abeyance, and only activate on the priest should they be down more than 36 life, or have a location fall to zero or below. In all respects this functions like the Words from Above miracle, except that it has no duration, and may be replenished if desired whenever it is used.
+  - label: Guild Statuses
+  - label: SHAEHAN CHURCH STATUS
+    description: Individuals can choose to follow either the Path of Torwin or Latona and buy one status.
+  - label: Path of Torwin
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T1
+          - "**Mercy’s Champion — Stage One**"
+          - |-
+            - Gains Forearm Parry.
+            - Gains Discern Demonkind.
+        - - +90 / T7
+          - "**Defender of the Innocent — Stage Two**"
+          - |-
+            - \+3/1 status life.
+            - Gains Summon Sun Sword 1/day, As sabre of light and truth but spiritual in nature and can only harm Demonkind and Undead.
+        - - +150 / T9
+          - "**Beloved of Torwin — Stage Three**"
+          - |-
+            - \+6/2 (total) life,
+            - Gains a 2nd innate Sun sword.
+            - If a dismiss cast by the priest would directly kill a living being that isn’t a Demonkind it fails and the power is wasted (e.g. dismissing a living person using an Embody Wight).
+  - label: Path of Latona
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 60 / T5
+          - "**Bringer of Peace — Stage One**"
+          - |-
+            - Can never use a weapon.
+            - Gains 3 healing spirits.
+            - If ever uses an ability that would harm a living being the ability fails and the power is wasted.
+        - - +90 / T7
+          - "**Embodiment of Love — Stage Two**"
+          - |-
+            - Gains 6 healing spirits (total)
+            - If using Prayer to Aid to cast a Heal into the Shaehan Passive heal then the passive heal will kick in when the priest is down 48 tblp, not 36, IF they wish to have it do so. Must be chosen at the point of casting the Heal.
+        - - +150 / T9
+          - "**Beloved of Latona — Stage Three**"
+          - |-
+            - Gains 9 healing spirits (total)
+            - When casting a passive Heal (the miracle) on self can choose for it to have no duration and only kick in when a crit reaches 0 or lower, rather than when down 36 TBLP or any loc reaching 0.

@@ -7,4 +7,4 @@ stats:
   Duration: 5 Minutes
   Verbal: "“By the power at my command I summon the element of ...(A)..., I entreat the elements of Fire, Air, Earth, Water, Light and Darkness. Come forth Champion of ...(A)... let a ...(B)... of ...(A)... appear to do my will.”"
 description: |-
-  **Description:** This spell conjures an elemental '12' to be commanded. An elemental '12' may take 40 hits before being destroyed and inflicts 15pts of damage with its hands. It will not be negated by being struck by a 4 or 6 mana elemental, only by an 8 mana or higher elemental. All other details are as standard summon elemental such as sylph '6'.
+  **Description:** This spell conjures an elemental '12' to be commanded. An elemental '12' may take 40 hits before being destroyed and inflicts 15pts of damage with its hands. It will not be negated by being struck by a 4 or 6 mana elemental, only by an 8 mana or higher elemental. All other details are as standard summon elemental such as [sylph '6'](#summon-sylph-child).

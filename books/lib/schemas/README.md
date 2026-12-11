@@ -13,6 +13,7 @@ Every post-8th ability, in any book, is a `post-8th-ability.schema.json`: a file
 - `levelled-entry`: an entry built up in levels, each with a score, a description and effects (a Capital Building).
 - `feature`: a titled entry with a prerequisite line and a description (a Cities and Wilds archetype).
 - `stat-entry`: an entry with its stats one to a line (a building, ship or troop).
+- `guild`: a guild, church or faction, with its sections, benefit tiers and statuses (the Guild Directory).
 
 A data file names its schema on its first line:
 

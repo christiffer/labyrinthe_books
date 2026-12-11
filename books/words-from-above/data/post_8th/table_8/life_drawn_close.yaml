@@ -4,4 +4,4 @@ stats:
   Available To: "Post 6th Lifes Avenger or Spiritual Exorcist, and from Forced Dismissal (only available to 1st class priests)"
   Cost: "20pts* Max: 3"
 description: |-
-  The priest may cast a dismissal miracle upon themselves, including naming the type of undead effected, so that they may trigger it by touch. The miracle will hang for 30 seconds and does not trigger unless the named type of undead is touched. If the duration expires then the power is wasted.
+  The priest may cast a [dismissal](#dismissal) miracle upon themselves, including naming the type of undead effected, so that they may trigger it by touch. The miracle will hang for 30 seconds and does not trigger unless the named type of undead is touched. If the duration expires then the power is wasted.

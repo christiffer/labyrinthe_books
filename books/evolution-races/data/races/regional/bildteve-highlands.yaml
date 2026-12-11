@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: The Bildteve Highlands
+description: |-
+  Characters from the Bildteve Highlands may belong to one of the houses of noble knights that hold it. Each house is described in *The World of Primus: Book Two*; its rules for characters are below.
+
+  ### House Thyrll – The House of Wax & The House of Wetherlaine
+
+  *From the beginning of IM 1013.* Characters may be of any alignment, and must pick a family line. Neither line can join a social guild, as most of their time is spent helping rebuild the reputation of the House.
+
+  **The Line of Thyrll** – as human. They gain an innate discipline ¼ levels (based on their refusal to ever be shackled & enslaved again).
+
+  **The Line of Wetherlaine** – as human, and of any class a human can be, but gain [aquatic elf](#aquatic-elf) innates by level. They lose a level of base life.
+
+  ### House Yllren – The House of Chains
+
+  *From the start of IM1012.* Existing members of the house of chains may choose to have been freed, and swap to the new base stats for the house of swords (below), OR to have been re-enslaved by some minor minion of Yllren (or Allockra, or another figure of their choosing), or indeed continue to serve his ideals and causes through choice, and remain as they are.
+
+  Chains (Yllren) are all Human, and may be of any alignment. They may be of any class capable of wielding a sword (all the time, rather than just via summoned weapons, etc.). Cannot use any weapon other than a single sword type, chosen at creation (c.f. [Weapon Master](#en-garde:weapon-master)). Their chosen weapon counts as "Trusty and Old" while they are wielding it (no dis-benefit to loss). They are all permanently cursed (but with no stat benefit or disbenefit), which cannot be removed by any means, and are immune to beneficial blesses and curses. Cannot buy any (or benefit from any form of temporary) immunity to any form of domination effect before T11. Requires single black line makeup over one eye.
+
+  ### House Corvack – The House of Splinters
+
+  Splinters (Corvack) are human of non-goodly alignment. They may be [pure priests](#words-from-above:pure-priest), [armoured priests](#words-from-above:armoured-priest), [druids](#druids-way:druid) or [forest guardians](#druids-way:forest-guardian). Life scales are as [alfar](#alfar). All, may 1/day after 30 seconds prayer to the house cast a basic druidic evocation up to 3rd level, (c.f. draw on EP) or a 1st to 4th basic priestly miracle of own alignment (c.f. [True Believer](#en-garde:true-believer)).
+
+  ### House Bamael – The House of Ash
+
+  Ash (Bamael) - Ashen Man/Woman – may be of any evil alignment only. May be warriors, red wizards or [pure priests](#words-from-above:pure-priest). As per human except has life as [fire elf](#fire-elf) if warrior or wizard or life as [ancient folk](#ancient-folk) if priest. Gains fire elf innates by level. Are automatically ostracised. Must have pale grey makeup.
+
+  ### House Rekthenan – The House of Sand
+
+  Sand (Rekthenan) are human, and must be either lawful neutral or true neutral in alignment. They may be [grey wardens](#words-from-above:grey-wardens), guardians of the balance or wizards. Grey wardens and guardians of the balance may not cast or utilise neutral miracles in any way, but instead split their spirits into equal goodly/evil pools, which they may cast freely from without the need to alternate. The only church/faith can be a member of is Night & Day or [Dead Heroes](#words-from-above:dead-heroes). In all other ways they are as published.
+
+  If Wizards, they are dual 1st colour light/dark (cannot cast/gain cold or poison spells – may only use light or dark based spells) but they may never acquire a second colour nor use any colour of magic (even by item) other than light or dark.
+
+  ### House Allockra – The House of Whispers
+
+  Whispers (Allockra) - Human. N or E in alignment. May be [seers](#oraculum-insight:seer)/[mystics](#oraculum-insight:mystic) or armoured/pure/hermit priests. Cannot join any guilds, and have they have one less level of life than normal, but gain equivalent benefits to those of the Circle for use of neuronics/spirits.
+
+  ### The House of Swords
+
+  *New from IM1012.* Freed swordsmen have the following stats. They are all Human, and may be of any goodly alignment. They may be of any class capable of wielding a sword (all the time, rather than just via summoned weapons, etc.). Cannot use any weapon other than a single sword type, chosen at creation (c.f. [Weapon Master](#en-garde:weapon-master)). Their chosen weapon counts as "Trusty and Old" while they are wielding it (no dis-benefit to loss).
+
+  The only church they may join is [Mortai](#words-from-above:mortai), but gain ley believer to it for free if desired and may buy an innate true believer for 60pts on table 6.
+
+  They may not "suffer an undead to live" – unless on a plane of undeath. They lose half points for the day's play if there is an undead they could practically have fought that they retreat from. Does not apply to situations where fighting would be utterly pointless – such as limitless undead from a generator that cannot be removed or an undead the character has no practical ability to harm.
+
+  Requires single black line makeup over one eye.

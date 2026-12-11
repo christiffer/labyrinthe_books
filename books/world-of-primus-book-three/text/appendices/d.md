@@ -10,6 +10,6 @@ Hopefully what is contained within, the history of how the land became shattered
 
 For those seeking to play characters from Amles rules can be found in Evolution: Races.
 
-Additionally refer to the Almanac or forums for more information on clans that are run by PC’s, these are: Panama, Snake, Jade Dragon, Crane, Lion, Kumo and Phoenix.
+Additionally refer to the Guild Directory or forums for more information on clans that are run by PC’s, these are: [Panama](#guild-directory:panama-clan), Snake, Jade Dragon, Crane, Lion, Kumo and [Phoenix](#guild-directory:phoenix-clan).
 
 While it is possible to play characters from other clans individuals will not be able to rise to lead them, but they could achieve sufficient glory to be allowed to form their own clan.

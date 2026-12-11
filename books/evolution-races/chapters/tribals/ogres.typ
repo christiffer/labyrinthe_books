@@ -1,3 +1,5 @@
+#import "/books/lib/refs.typ": xref
+
 == Ogres
 
 Ogres have little personal recollection of their history, often while able to remember the names of their parents they are normally stumped by anything older than that. Banded together into tribes, Half Ogres are an unusual sort of adventurer, not being motivated to risk their lives for the usual aims like getting lots of money and mystical items, but simply to get lots (and lots) of food. Any items and money found on a raid would be best given to the tribe's Shaman or Witch Doctor as they are the only Ogres cunning enough to know what to do with it, without being totally ripped off by the local traders.
@@ -9,7 +11,7 @@ Ogres are big fat dense slobs, only interested in two things: finding food and e
 Ogres are subject to the following restrictions:
 #set enum(numbering: "a)")
 + They must appear to be over 15 stone in weight
-+ They may only be Warriors although they are tribal and can have a Shaman, Witch Doctor, and Druid as per the tribal rules.
++ They may only be Warriors although they are tribal and can have a Shaman, Witch Doctor, and Druid as per the #xref("evolution-races:tribals")[tribal rules].
 + They can only wear skins for armour, for which they gain the skill to make such armour at 3rd level, which last for one adventure before falling apart beyond conventional means of repair.
 + They are less intelligent than Humans, and even Orcs. They find complex ideas difficult to understand.
 

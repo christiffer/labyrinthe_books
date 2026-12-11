@@ -20,7 +20,7 @@ levels:
       Knowledge of the Arcane – x1/2 levels may receive an answer from the referee to a question regarding the details of a ritual, supernatural marking or event, or similar appropriately supernatural occurrences. This is knowledge remembered as a result of past studies, and sensible assumptions made, in the manner of a Lucky Idea. The answer can be up to 7 useful words in length, and is entirely at the ref’s discretion (40, 3)
   - level: 6
     description: |-
-      Gains Recognise Power at will, as per Pathed characters (combined Rec. Mana and Rec. Spirit). These are supernatural abilities and require the Scholar to be able to interact with the powerbase, as the Scholar senses the unnatural. Also gains Linguist skill, as detailed below.
+      Gains Recognise Power at will, as per Pathed characters (combined [Rec. Mana](#wizards-grimoire:recognise-mana-ability) and [Rec. Spirit](#words-from-above:recognise-spirit)). These are supernatural abilities and require the Scholar to be able to interact with the powerbase, as the Scholar senses the unnatural. Also gains Linguist skill, as detailed below.
 abilities:
   - name: Linguist
     description: |-

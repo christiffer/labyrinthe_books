@@ -29,15 +29,15 @@ Despite this common perception of the Labyrinthian guard, their sense of duty an
 
 - 1/day “Standing Ground”: May be activated like a War Cry i.e. within 2 seconds of an event occurring. This ability allows the Guard to increase his resistance levels for the next 5 minutes- This force of will costs 3 tblp for each level he chooses to increase it by. There is no maximum level. Once it has been increased it cannot be raised further using this same ability.
 - Guards may learn and buy any published “Distancing” style ability 1 table earlier e.g. Enhanced Distancing on Table 7 rather than 8.
-- 1/day “On Guard” After 5 minutes of being within the same general location; in a tavern, at a cave entrance etc, gains 6th Sense [as per the tables ability but no DAC requirement], Traitor Shield [as tables], and ‘Guards’ Danger Sense – similar to the Tomb Robber ability but will provide a sense of imminent danger with regards to things occurring in that location, lasts as long as they remain in that location (e.g. an attack is about to happen, a ritual strike is about to target the area). Is broken if they leave that area
+- 1/day “On Guard” After 5 minutes of being within the same general location; in a tavern, at a cave entrance etc, gains [6th Sense](#evolution-classes:sixth-sense) [as per the tables ability but no DAC requirement], [Traitor Shield](#evolution-classes:traitor-s-shield) [as tables], and ‘Guards’ Danger Sense – similar to the Tomb Robber ability but will provide a sense of imminent danger with regards to things occurring in that location, lasts as long as they remain in that location (e.g. an attack is about to happen, a ritual strike is about to target the area). Is broken if they leave that area
 
 ## Legionnaire
 
-A member of the Empire’s Legions dedicated to the cause. Unlike a common soldier, their first loyalty is to the Empire, rather than the grull. Legionnaires should select a legion to join. Details of legions can be found on the Laby Wiki, in the Almanac, or by asking on the forums. Some legions may have joining restrictions or other requirements.
+A member of the Empire’s Legions dedicated to the cause. Unlike a common soldier, their first loyalty is to the Empire, rather than the grull. Legionnaires should select a legion to join. Details of legions can be found on the Laby Wiki, in the Guild Directory (e.g. the [18th Imperial Legion](#guild-directory:18th-imperial-legion)), or by asking on the forums. Some legions may have joining restrictions or other requirements.
 
-- As long as a Legionnaire is not outlawed or ostracised they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five 6 point potions, regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
+- As long as a Legionnaire is not outlawed or ostracised they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five [6 point potions](#at-the-sharp-end:healing-potions), regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
 - Legionnaires also gain + 1 level of resistance vs. Domination effects not from a superior within their legion.
-- Finally, they gain an innate “For the Legion”. This acts as either a Discipline Innate (as per the post 8th ability), a War Cry, or grants immunity to repels for 5 minute.
+- Finally, they gain an innate “For the Legion”. This acts as either a [Discipline Innate](#disciplined) (as per the post 8th ability), a War Cry, or grants immunity to repels for 5 minute.
 
 ## Monastic
 
@@ -124,7 +124,7 @@ The Soldier has been trained in a military organisation; this may be one of the 
 
 Here are listed the adjustments to the traditions available according to your race.
 
-- Rovfugar as per Budoka
+- Rovfugr as per Budoka
 - Silver Folk Slayer as per Silver Warden
 - Vochstelen who have selected the Martial option gain Traditions as per a Warlock
 - Beggars (Kallah and Hanot) eligible for a Tradition learn Commoner as per a Ranger.

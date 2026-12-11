@@ -57,7 +57,7 @@
 
 #part(11)
 
-#prose(yaml("/books/en-garde/data/classes/rovfuger.yaml").background)
+#prose(yaml("/books/en-garde/data/classes/rovfugr.yaml").background)
 
 #part(12)
 

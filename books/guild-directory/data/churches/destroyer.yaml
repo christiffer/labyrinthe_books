@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Destroyer
+officers:
+  - High Priest Malakir
+sections:
+  - label: PRE-REQUISITES
+    description: Be a priest or ley-believer of the Destroyer. Hermit priests may join and become full members and may choose to retain their own miracle lists.
+  - label: ETHOS
+    description: |-
+      In the beginning was The Creator. The first word he spoke was the Word of Creation, forming The Goddess of Creation. She created the universe and created all of the angels. However, everything created by the Goddess is imperfect. The Creator saw that this was wrong, with only the force of Creation there could be no change, everything was in stasis so there could be no life. So, the Creator spoke the second word, the Word of Destruction, and The Destroyer was formed. Only through Destruction can impurity be cleansed. Destruction drives change and perfection. Many of the Angels decided to follow the force of Destruction, and they became Abashai. The forces of Creation and Destruction are forever locked in battle. We serve a higher purpose; we are not just mindless killers (well not all of the time) and there must be a balance. Many groups, such as the St Michael's Church, mercenaries, goodly faiths and the Knights of the Land have upset this balance. It has been pushed too far towards the forces of Creation and we need to strike back.
+  - label: RESTRICTIONS
+    description: The Guild is a full black guild (as per WFA rules).
+  - label: MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Halt, Lesser Wings of Darkness, Soul’s Hunger, Milly’s Detect Spirits"]
+        - [2nd, "Cause Wound, Spirit of Seeing and Hearing"]
+        - [3rd, "Cure Serious Wounds, Protection from Spirits, Spirit Shield, Writhe, Force of Will"]
+        - [4th, "Cause Disease, Spirit Bolt"]
+        - [5th, "Voice of Power, Cause Grievous Wounds, Spiritual Invisibility"]
+        - [6th, Spiritual Mastery]
+        - [7th, Suspend Life]
+        - [8th, Touch of Death]
+  - label: DENOMINATIONAL MIRACLE
+    description: This miracle may be learnt by priests of the Church post 8th.
+    powers:
+      - title: Fated Destruction
+        stats:
+          Level: 7th level (8sp)
+          Alignment: Evil
+          Duration: 1 minute
+          Range: Self
+          Gesture: Palms out and facing upwards
+          Verbal: Spirits of destruction cluster around my form to lay the souls of the weak to rest.
+        description: Grants the caster + 1 [destiny maker](#words-from-above:destiny-maker) for the next touch of death cast and discharged within the duration. This can stack to three destiny makers, however if used to gain a 3rd destiny maker the caster cannot reduce the level loss from the Touch of Death. The effects of the third destiny maker are that the minimum effect of the Touch of Death is a suspend life. Despite this miracle being published secondary resistance can be applied to this. Undecided Destiny still grants immunity.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Obliterate the spirit 1/day – Vs a non-animate spirit (so not an Undead, but could be an active miracle, line etc.) with 30 seconds clear prayer to the destroyer can destroy the spirit (in a similar manner to a dispel). This is a non-published dispelling effect for immunity purposes and costs the user 3 TBLP per spirit of the miracle destroyed (or 60 TBLP if it does not have a level). Range 10ft, and can only target one spirit (if a line has more than one spirit in it this destroys one of them).
+          - Word of Destruction 1/day – As per the published Unholy Word for causing, except does not affect Destroyer worshippers.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Prayer of Destruction 1/day – Takes 30 seconds prayer over a dead body that had a spirit. Acts as per a slayer, but if successful also heals the user 3/3 per level of resistance the victim had. 1/2 a spirit and similar does not increase the healing gained, instead it actually halves it. A dead person can only be affected by this once.
+          - Feed on Suffering 1/day – With 30 seconds prep can cast a causing miracle on self and instead be healed half the amount it would normally inflict (before resistances). Only works with damaging miracles.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed
+  - label: Guild Statuses
+  - label: DESTRUCTION ABSOLUTE - CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T8
+          - "**Death Caller — Stage One**"
+          - "- Eye for Suffering: With 10 seconds observation of a target within 20ft, can discern how many resistances to causing and Touch of Death the target has. Is a spiritual informational effect costing 1 TBLP per use."
+        - - +75 / T9
+          - "**Enemy of the Weak — Stage Two**"
+          - "- Weakness Exposed. Following a successful use of Eye for Suffering gains 1 spirit off the next causing miracle cast on that target, stacking with published 1 spirit off reductions if the miracle is 6 spirits or more base. Useable x1/15 mins max."
+        - - +75 / T10
+          - "**Force of Destruction — Stage Three**"
+          - |-
+            - Focussed Destruction x1/day. A single Word of Destruction innate may be focussed on one target inflicting a Touch of Death rather than a mass Cause Serious.
+            - Enhance Prayer of Destruction x1/day. May be used to regain 1 spirit back per resistance level a target has rather than 3/3 curing. 1/2 a spirit still reduces this.

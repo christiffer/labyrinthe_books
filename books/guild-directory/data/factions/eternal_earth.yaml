@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Eternal Earth
+retained: true
+sections:
+  - label: Membership and Benefits
+    description: |-
+      Members of the sect may be of any EP wielding class. They gain the evocation petrification added to their list without needing pre-requisites. It counts as part of their base list for buying innates only. They gain familiar – snakes & serpents as per tables. They may not be a member of any social guild.

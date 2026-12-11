@@ -14,7 +14,7 @@ It is said that those that travel beyond Ishma will eventually reach the contine
 
 The Xathrean Ocean is that stretch of water that exists eastwards of the continent on which is found the Empire. The Xathrean Ocean is said to touch upon many worlds and that if one can find the right currents one might sail away from the Empire, fix upon a certain current and even if you then sailed straight back the seeming way that you came you would find yourself upon far off shores. The city of Golden Scarlene was once a place where a great many currents that lead to a great many worlds all reached and made it a place of trade across The Exostance. The Isle of Port Miere, formerly known as the Isle of Dread is also to be found in the Xathrean Ocean and has the distinction of being the only Imperial city that does not lie on the mainland.
 
-Also, within the seemingly endless expanse of the Xathrean Ocean are to be found many islands, chains and archipelagos. Many of which were lost at some point but with the passing of the Second Age and birth of the Third Age have revealed themselves, or returned to Primus. East of the Empire's coast can be found the Gallowglass Isles. Even further to the east lies the Isle of the Watery Moon and then onto Amles.
+Also, within the seemingly endless expanse of the Xathrean Ocean are to be found many islands, chains and archipelagos. Many of which were lost at some point but with the passing of the Second Age and birth of the Third Age have revealed themselves, or returned to Primus. East of the Empire's coast can be found the [Gallowglass Isles](#the-gallowglass-isles). Even further to the east lies the Isle of the Watery Moon and then onto Amles.
 
 The Ocean stretches south into the Baronies along their coast line as well.
 

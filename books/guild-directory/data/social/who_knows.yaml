@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Who Knows?
+officers:
+  - Guild Sire Raziel - Knowledge
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Any who seek knowledge are welcome to join, but no-one who is outlawed for party killing may join or remain a member of Who Knows? without the direct permission of the guild master.
+  - label: ETHOS
+    description: |-
+      In the realm of the unknown, we thrive, Seekers of mysteries. We are the guild “Who Knows?”—a collective mind, in pursuit of the secrets, we’re destined to find. The guild encapsulates the spirit of exploration, the value of knowledge, the strength of unity, and respect for diversity, which are all key elements for a guild that prides itself on delving into the unknown and seeking answers. Our members vary from an ogre chef who wants to find the ultimate recipe, to scholars, librarians, puzzle masters and ritualists.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          Seeking Knowledge - Gains one of rec spirit, rec mana, rec neuronics or rec earthpower. Knowledge of the Masses - Gains 6 power of innates chosen at the start of the day. These can be standard silver spells or standard comms miracles. Gains Read Languages.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          Seeking Knowledge now grants a second choice. Knowledge of the masses now grants 12 power of innates, but to a max of 6th level. If already had read languages (not from this guild) then gains a lucky idea on each piece of text studied in another language that can actually read (with crib sheet is fine) after 5 minutes translating.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

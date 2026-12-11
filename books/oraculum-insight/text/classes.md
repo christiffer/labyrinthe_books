@@ -12,7 +12,7 @@ All Neuronic Classes may now automatically meditate in order to regain their 1st
 
 ## Post-8th Level Development
 
-They may select neuronic abilities from Table 6 immediately on reaching 8th level – these are listed later on.
+They may select neuronic abilities from [Table 6](#table-6-600pts) immediately on reaching 8th level – these are listed later on.
 
 Neuronic classes cannot buy from the normal Passive and Active trees, they instead have their own versions based on innates already owned.
 

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Tarneth — Political Guild Alternative
+retained: true
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - |-
+            People from the barony of Tarneth can give up their political guild slot & be well equipped with a dose of holy water OR fill up to 3 specialist slots with handbook green glyphs if a mana user. The Outhgill & Kirby clans ancestor worship takes the form of simple membership of independent priests (as Words from Above) – their ancestral spirits are not particularly potent.

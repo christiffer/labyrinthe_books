@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: In Purity
+officers:
+  - Guild Head Victor Somas
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Membership is open to those who believe Primus is for the living, not the Undead!! Those capable of summoning Undead and, of course, Undead themselves are unwelcome.
+  - label: ETHOS
+    description: |-
+      The Guild is here to gather a group of individuals that share a common interest and will work together to achieve their aim.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Members gain discern nature of Undead (as priestly discern). If this is already owned they gain a single use of a “know your foe” (as privileged ability) but only vs Undead.
+          - Blessing of purity 1/day – Takes a 30 second prayer and works on either a living goodly individual (including self) or a dead body (of any alignment) and grants a fortified spirit as tables except the individual cannot choose to be raised as Undead even if they wish. If used on the living this lasts until the end of the dungeon. If used on a dead body it lasts until they are restored to life. Immunity to slayer may be applied by an unwilling dead body.
+          - Gains a holy word “Purity” 1/day ~ Acts as a 60ft radius halt Undead (as the miracle).
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Lifes cry: 1/day (as life’s avenger).
+          - Infused with light: 1/day - covers one weapon in a dose of holy water vs Undead for the next blow, does not need to be the users weapon.
+          - Repel Undead: 1/day
+          - If the basic tier “Know your foe” has been used vs a single Undead then gains contra mastery vs that Undead for the first 5 minutes of combat.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Gains a second use of Infused with Light. May use both innates at the same time to turn a weapon +0 spirit (goodly) vs Undead for 5 minutes.
+          - Attract Undead: 1/day
+          - Gains a second use of the "Purity" Holy word.
+          - If has used the basic tier "Know your foe" ability vs a single specific Undead gains the benefits of a know foe vs them, this also grants immunity to any Undead touch effects they may have.
+  - label: Guild Statuses
+  - label: PUREST LIFE - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "50\\\nTable 4"
+          - "**Life Defender**\\\nStage One"
+          - |-
+            - If Discern Nature of Undead is already owned then the Discern Nature of Undead becomes mantic.
+            - Uses of Holy Word Purity now halts the Undead in a similar manner to stasis, so it lasts 20 seconds and only breaks when the Undead suffers damage (beginning a dismiss is also sufficient to break the stasis).
+        - - "+80\\\nTable 7"
+          - "**Undead Bane**\\\nStage Two"
+          - |-
+            - 1/day can cause a Holy word Purity to also act as a mass Dismiss 3 (in a similar manner to the Paladin Holy word) to all Undead within range.
+            - If uses a “Know your Foe” guild benefit and multiple Undead of the same type are present then it applies vs all of them.
+        - - "+125\\\nTable 9"
+          - "**Paragon of Life**\\\nStage Three"
+          - |-
+            - Gains a second use of Know your Foe vs Undead (as per the guild benefit including the upgrades).
+            - If uses both infused with light innates on a weapon already capable of inflicting spirit damage then the weapon counts as being covered in Holy water for Undead purposes for 5 minutes.

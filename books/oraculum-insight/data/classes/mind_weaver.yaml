@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Mind Weaver
-description: 'Mind Weavers must be Elysian and lawful in outlook. Elysians’ talent for mental powers has led some to specialise in this area. This class follows all the restrictions and benefits listed elsewhere in this supplement, including potion limitations, alignment, etc. They gain the following abilities by level:'
+description: 'Mind Weavers must be Elysian and lawful in outlook. Elysians’ talent for mental powers has led some to specialise in this area. This class follows all the [restrictions and benefits](#neuronic-class-restrictions) listed elsewhere in this supplement, including potion limitations, alignment, etc. They gain the following abilities by level:'
 tables:
   - title: Life Points
     columns: [Level, Total Body, Per Location]
@@ -26,7 +26,7 @@ tables:
       - [8, "", "Neuro-Synaptic Jump x1/4 levels\\\nImproved Telepathy x1/4 levels"]
 levels_note: Mind Weavers have a maximum AC of 6 and may wear only Light Armour, with many eschewing even this, finding the trappings of warfare upsetting. They have no weapon skills at all.
 post_8th: |-
-  - Mind Weavers may only buy abilities available to all and those neuronic abilities listed later in this book.
+  - Mind Weavers may only buy abilities available to all and those [neuronic abilities](#post-8th-abilities) listed later in this book.
 
   Mind Weavers may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Mind Weavers.
 post_8th_tables:

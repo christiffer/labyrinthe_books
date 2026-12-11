@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Dead Heroes
+officers:
+  - High Priest Andric
+sections:
+  - label: NOTE
+    description: |-
+      Any member of the Church of Dead Heroes laid to rest in the Hall of Heroes on the Isle of Dragons gains the benefits of a Crypt.
+  - label: PRE-REQUISITES
+    description: |-
+      Priests or Lay Believers of Dead Heroes may be any alignment. Outlaws may not join without the high priest’s permission, and members who are Outlawed may not remain without his permission. No member of the church may act against the Empire of Glass as it is the current belief of the Church that this Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the High Priest. People belonging to other churches or who worship other deities may not join.
+  - label: ETHOS
+    description: |-
+      In our past hundreds and thousands have died defending both the Empire and Primus from threats and conflict. Some have died willingly, many of the vitae infused heroes, and others less willingly, the soldiers of the armies of the Empire. As such these people, these Heroes, responsible for our existence today should be remembered and their names and stories passed from generation to generation. However we should remember that one man’s hero may be another’s villain. While we venerate Heroes and remember them, they are not our gods. It may be required for us to stand against them, and even kill them. The faith’s duty is in inspiring – remembering the deeds of a Hero and inspiring others with it, not bending knee to them. Kurten D’treal has spirit link to all dead guild members, and can choose to Word of Recall them to him. As such members are free to inform him OOC of their death and he can choose to rescue them, or leave them to ascend to being a Dead Hero as he wishes.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Personal Faith: Each Priest of the Dead Heroes has a Personal Faith, and may design their own miracle list following the rules for a Hermit Priest. The Priest uses the miracle list even if not battle-boarding the Church’s basic benefits.
+          - Lay Believer: Any character who is both Primal and Imperial in origin may purchase Lay Believer for 40pts Tb1.
+          - Call on Heroes Past [Beginning]: After 30 seconds appropriate prayer may cast any one handbook miracle of own alignment (Good / Neutral / Evil) of up to 4th level.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Note for the below abilities “Member” of the Church includes Priests and any who have purchased Lay Believer.
+          - Enlightened: Gains free 8th level miracle on Miracle list as per Hermit Priest.
+          - Call on Heroes Past [Middle]: After 60 seconds of appropriate prayer may cast any one handbook miracle of own alignment (Good / Neutral / Evil) of up to 6th level.
+          - The Strength of Heroes Past: At the start of the day one of the following 1/day innates may be selected:-
+            - Allied Hero: One Undead summoned by the Priest will be helpful and act in a friendly or respectful manner towards the Priest and their allies. (Sphere \~ Necromancy)
+            - Knowledgeable Guidance: One Comm I will yield 1 word answers, not just Yes / No answers. (Sphere \~ Communication)
+            - Reviving Strength: One Handbook healing tree miracle cast upon a Member of the Church grants \+25% effect. (System limit of 72 pts for an unprepared healing miracle applies). (Sphere \~ Healing)
+            - Stalwart Warding: May cast a Handbook Warding Miracle as to allow any member of the church to be able to cross freely. (Sphere \~ Warding)
+            - Aggressive Champion: If casting a Handbook Force Tree miracle within 30 seconds of a previous casting the spirit cost of the miracle is reduced by 1 (non-cumulative with itself or other spirit cost reductions). Minimum 1 spirit. (Sphere \~ Force)
+            - Willing spirits of Carnage: If a handbook Causing tree miracle is not discharged after being cast the priest regains 1⁄2 the spirits rounded down minimum of 1. This has no effect on miracles cast using innates, scrolls or items. (Sphere \~ Causing)
+            - Ancestral Aid: A Bless or Beneficial Curse may be cast on any Church Member and will benefit them regardless of their alignment so long as they adhere to the tenets of the faith. (Sphere \~ Benediction or Dominion)
+            - Peaceful Departure: One Undead dismissed leaves no taint on the body (as it had been purified). (Sphere \~ Dismissal)
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Aid of Heroes Past: The Intermediate Tier innate chosen above is now upgraded to ‘at will’, provided that the Priest has purchased Major Sphere in the relevant sphere as noted.
+          - Embody Milo 1/Day: Grants full Undead immunities for 5 minutes. However for the duration the Priest’s left arm ceases to exist for any purpose as if it had been cut off (no damage is taken for this and no other disadvantages associated with losing a limb, such as a dwarf dying, are suffered). This means that whilst embodied miracles / abilities that require both hands to be able to cast / activate cannot be used.
+          - Call on Heroes Past [End]: After 2 minutes appropriate prayer may cast any one handbook miracle of own alignment (Good / Neutral / Evil) of up to 8th level, if not on own miracle list then this costs tblp/spirits as normal.
+  - label: Guild Statuses
+  - label: CALLER OF HEROES - CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 90 / T1
+          - "**Faith Found — Stage One**"
+          - |-
+            - Speak with dead - 1/day talk to spirit - only useable on dead people or similar (20, 3).
+            - Heroes Insight 1/day – Can use a call on heroes past (1st to 4th level only) to instead of normal benefit add a 1st to 4th level miracle the priest could normally learn to their list for the day. Requires prep time for the innate as normal.
+            - Knowledge of heroes past - 1/day - a major prayer about a hero (dead or alive), or a major prayer that a dead hero would know the answer to (40, 1).
+        - - \+100 / T7
+          - "**Heroes Called — Stage Two**"
+          - |-
+            - The Converse with dead 1/day - upgrades speak with dead to a converse with dead (40, 1).
+            - When using Heroes insight if uses a Call on Heroes past (1st to 6th) then while it can still only add 1st to 4th level miracles they count as being part of the priests base list, so can now be any sphere.
+            - Embody Milo can now be ended early if desired.
+            - While under an Embody Milo is still effected by beneficial miracles from self as if not Undead (assuming the individual is not Undead themselves).
+        - - \+100 / T9
+          - "**Remembered Glory — Stage Three**"
+          - |-
+            - Awaken the dead 1/day - upgrades converse with dead to a mass converse with spirit (20ft) on all dead spirits.
+            - Embody Milo may now be used in response to an attack (CF War Cry), but must be declared within 2 seconds of the effect being suffered.
+            - Call on Heroes no longer costs spirits if the miracle is not known.

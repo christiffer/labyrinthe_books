@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Saena
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - Gains disguise skill. Charming Words - 1/day after talking to a target for 5 minutes, may use any domination effect at +1 level of casting Spiritual Deception 1/day

@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Empress Goddess
+officers:
+  - High Priest Rijkard Holsted (NPC)
+  - Custodians of the Faith Josiah Jackson, Tarquin Stoneheart
+description: As a note Tarquin Stoneheart (Lee Dale) has Spirit Link to all Guild members, so they may freely tell him if they have been killed. Referees should note this may result in Lee asking for the “Circumstances of the death” as per the ability in Words From Above.
+sections:
+  - label: PRE-REQUISITES
+    description: Open to any Goodly priest. Only Goodly individuals may join without the permission of the High Priest or 2 Custodians
+  - label: ETHOS
+    description: |-
+      Members of this Church worship Truic Amora-Badrass, the Grand Duchess of Halgar, Empress of Labyrinthia and Realm Spirit of Glass as a Goddess in her own right. They recognise the fact that the current Empress has become the first Master or Mistress of Primus to truly master the Nagrech. Furthermore, members of this faith venerate the choice that the Empress made in sacrificing her own humanity and mortality to ascend to the position of Realm Spirit of Glass in order to combat the rise of The Spiter in the Sunless Lands. This act is held up as an example of the devotion to the duty of protecting the Empire, its borders and the people who reside within it that all members of the church should aspire to. This church is a goodly faith and represents the Empresses’ moral outlook as a goodly, constructive and peace loving being – violence should genuinely not be the first option. However, it is clearly not pacifistic in that its members are free (and often encouraged) to resort to martial means if necessary in the protection of the Empire and its people or in order to uphold Imperial Law. This faith is currently most commonly followed by those outside the mercenary community, though its influence there is starting to grow. It is also particularly popular within some of the most fervent of the legions within the Bastion.
+  - label: MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, Halt (N) Dismiss Zombie (G)]
+        - [2nd, "Halt Undead (G), Cure Serious (G)"]
+        - [3rd, "Protection from Spirits (N), Spirit Shield (N) Talk to Spirit, (N) Bless, (G) Dismiss Ghoul, (G)"]
+        - [4th, Heal (G)]
+        - [5th, VoP (N) Spirit Invis (N) Dismiss Wraith (G)]
+        - [6th, Total Heal (G) Dismiss Vampire (G)]
+        - [7th, Pure Force (N)]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Fires of the Empress 1/day: May turn a standard offensive miracle mantic (red mana/flaming).
+          - Empresses Force: May choose to benefit from one of the following: 1. Pure Force is now considered a Universal Sphere miracles, but costs a level to cast. 2. Pure Force remains a Major force sphere miracle, but now only costs 6 spirits to cast. 3. Gains an innate pure force.
+          - Mistress of the Throne: At the start of each day may add up to 10 spirits of standard miracles to the priest’s miracle list. These may be changed dungeon to dungeon (or day to day on extended lengths). They CANNOT be used for making items/writing scrolls or similar.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Mistress of the Throne from basic tier may now be used to learn advanced miracles (WFA), but the priest must be able to learn them normally (e.g. relevant sphere, alignment etc.)
+          - Will of the Empress 1/day - Acts as a one word minor prayer but the answer is from the broad opinion of the Empress (religiously).
+          - Force of Glass 1/day - One use of a pure force grants immunity to the effect for 10 seconds.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Will of the Empress now acts as a full major prayer.
+          - Force of Glass now lasts for 30 seconds.
+          - Fires of the Empress may now be used to empower non-offensive standard miracles.
+          - Strength of the Realm – Members gain + 1 Spirit per member of the Church or Noble of the Blood on dungeon (a person can only count once), to a maximum of their table. Non-spirit using classes (EG spirit warriors) may battle board these spirits as innates of miracles on their list.
+  - label: Guild Statuses
+  - label: Servant of Glass - Church status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 110 / T5
+          - "**Squire of Glass — Stage One**"
+          - |-
+            - Will of the Empress now becomes all power bases.
+            - Gains an innate Pure Force 1/day.
+        - - +80 / T7
+          - "**Chosen of Glass — Stage Two**"
+          - |-
+            - Gains a second Will of the Empress innate.
+            - Empresses Fires – 1/day for 5 minutes. If casting offensive miracles can choose for them to be “Flaming”. They remain goodly spiritual, but if relevant count as fire (and as such resistances to fire apply).
+        - - +100 / T9
+          - "**Throne Defender — Stage Three**"
+          - |-
+            - Gains Injunction (as tables Ability) for Will of the Empress innates.
+            - Gains a second Force of Glass innate.

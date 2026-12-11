@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Shiret, the Shriel and the Nest
+description: |-
+  The Shriel first appeared on Primus close to IM1103, a small force of violently religious black-feathered bird people, known for their intense hatred of the undead and those who have been restored to life. All Shriel PCs have come from The Nest, a city of Shriel brought to Primus from the plane of Shiret, but they might well have had origins as wandering pilgrims, or from other cities.
+
+  ### Shriel
+
+  The Shriel are humanoid birds, slenderly built but strong. They commonly have features similar to Ravens, Crows, Swans or Jays, but could draw their features from almost any conceivable bird.
+
+  There are many castes that the Shriel adhere to, and it is often the case that one will strive to a path from an early age. Nest-Weavers are those who manipulate magic, but rarely for combative purposes preferring a candle-lit study and a focus on preventing violence with wards and walls. Azure Talons are those trained in destruction, making up a very small number of highly trained warlocks who strike hard and fast with lightning and blades. Lost Pilgrims are those who follow the path of the saints and develop spiritual powers as a result. They are commonly seen with a single colourful feather amongst their duller plumage and are known to channel power through it.
+
+  Since the turning of The Dawn, [vitae](#basic-handbook:vitae) is not unheard of within Shriel bloodlines, but is treated with suspicion and is under-studied. Of those who have been blessed with it, some might choose to view it as a curse or to simply refuse to be restored to life. Others take it as a burden, that they might strive for their beliefs for several lives, to better the world how they may and then take their punishment eternal in the after-life. It is notably very rare for a Shriel to have as much Vitae as a normal imperial mercenary, but it does happen occasionally.
+
+  #### System rules for Shriel
+
+  Shriel PC may be [Wizards](#wizards-grimoire:wizard), [Sorcerers](#wizards-grimoire:sorcerer), Blue Warlocks, [Warriors](#en-garde:warrior), Blade Masters, [Pure Priests](#words-from-above:pure-priest) or [Warrior Priests](#words-from-above:warrior-priest). Priests must be [hermit priests](#words-from-above:hermit-priests) of the Saints.
+
+  They have life as if a human of the same class, but one level lower (7th level at 8th) and may not buy extra levels of life (may buy stamina's normally). Sorcerers gain life as a Human [Warlock](#wizards-grimoire:warlock). They are fully flesh and blood creatures.
+
+  Shriel must have bird like make up, and due to being birds cannot wear above light armour, but gain 1 point of racial DAC at 4th and at 8th level.
+
+  A Shriel who has been restored to life (not rebirthed) may never, under any circumstances fly or be carried by someone flying. This applies to all variants, such as walk on light. Trying to lift them from the ground feels as if you are struggling against great, unbreakable chains.
+
+  All Shriel gain the benefits of [The Falcon Talisman](#druids-way:falcon-talisman) at level 4, but may not buy the enhancements to it. Each Shriel may choose one of the following statuses on table 1.
+
+  #### Path of the Nest Weaver
+
+  Requirements: Must be a mana user. Is a Noble Exhumanitus, and must buy the Status.
+
+  1/day when dispels a spell can spend 30 seconds to recover mana equal to half the level of the spell dispelled (40,2)
+
+  #### Path of the Azure Talon
+
+  Requirements: Must have B skill
+
+  Gains [Lightning Bolt](#wizards-grimoire:lightning-bolt) 1/day that can only be used through a two handed sword in place of a damage blow. (50,3)
+
+  May cast Lightning Bolt through a two handed sword instead of at range. Grants 1 mana off, stacks with [expertise](#wizards-grimoire:expertise).
+
+  #### Path of the Lost Pilgrim
+
+  Requirements: Must be a spirit user
+
+  Whenever the character is in any kind of Church or Shrine gains a major prayers worth of information about the faith. If remains in the area gains an additional major prayer every 15 minutes about the faith.
+
+  Immune to becoming "lost" (in the nacht or similar)
+
+  #### Path of Primal Acceptance
+
+  Requirements: None
+
+  Gains the [Eagle Talisman](#druids-way:eagle-talisman).
+
+  May buy the upgrades to the [Falcon Talisman](#druids-way:falcon-talisman).
+
+  May still fly and be carried by fliers after being restored to life.
+
+  ### Grinners
+
+  The goblins of Shiret, Grinners are small, yellow skinned tribals with mouths that seem to split their whole face open into great wide toothed smiles. They are conniving, but more interested in eating metal than actively pursuing much of any other goal. That said, the allure of rare materials is often enough to get them travelling to strange and wonderful places.
+
+  #### System rules
+
+  Grinners are as [Goblins](#goblin) except:
+
+  Grinners do not gain racial DAC, nor double DAC while fleeing (and cannot buy upgrades related around this). However, they do gain E skill and are able to wear metal armour (only) however they never gain the benefits of master crafted armour due to chewing on it regularly. They have not been accepted by Primus's Goblins and may not join goblin tribes without express permission of the guild head on dungeon.
+
+  **Bite in half:** ½ levels a Grinner may physically shatter an object with a single "snap" of their teeth with a range of touch (does not need to use their head, a hand touch is enough). If the object successfully breaks, this heals them 6tblp.
+
+  At 8th level they may shatter objects (without the healing) at will, but takes 2 minutes per object shattered.
+
+  **Strong Teeth:** Upgrades a single "Bite in Half" to be a Grand Weapon Blow instead, costing 30 points on table 9, max 2.

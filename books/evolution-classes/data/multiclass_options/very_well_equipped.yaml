@@ -58,7 +58,7 @@ versions:
           Starts each adventure with one dose of any of Deadening Elixir, Hyper Action, or Super Endurance potions per level of multiclass, as above (additional doses may be bought at 20 points each, to a maximum of four of each type).
       - level: 5
         description: |-
-          Starts each adventure with one dose of Assisted Climb potion which is a salve functioning as per a single use of the tables ability Assisted Climb per level of multiclass, as above. (20, ∞).
+          Starts each adventure with one dose of Assisted Climb potion which is a salve functioning as per a single use of the tables ability [Assisted Climb](#natural-climbing-skills) per level of multiclass, as above. (20, ∞).
       - level: 6
         description: Starts each adventure with one dose of Protection from Psionics potion (25, 3).
 notes:

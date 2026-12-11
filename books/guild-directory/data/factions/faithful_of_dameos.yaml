@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Dameos
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - Gains immunity to fear. Knockback 1/day. Spiritdart 1/day (full verbal)

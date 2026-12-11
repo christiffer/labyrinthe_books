@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Knights Errant
+officers:
+  - Guild Sire Albert (Under Threat)
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Open to any non-evil individual. Evil individuals must complete a guild special to the satisfaction of the guild master before being allowed to join.
+  - label: ETHOS
+    description: |-
+      Formed in Farrels Fall the Knights began their quest following in the footsteps of a ghostly wandering knight. He led them on a great quest that revealed the hidden secrets of an ancient order of knights attuned to the spirits of light and the elements. The Knight Errants have taken up the quest of ensuring the Demonic masters called the Dark remain imprisoned and that the deeds of the four champions are not forgotten.
+  - label: RESTRICTIONS
+    description: |-
+      Never Act without reason – All things should be done with purpose and intention. Everything has a value, but not always a price – All things hold value to someone, and this should be considered when acting. However just because something holds value does not mean it can be traded or have a price set to it. If there has been a wrong, there can be no peace – The core of the heroism for the order. Where they find wrongs have been done they will not rest until they have been righted, or those responsible dealt with.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Standing against the darks ~ Members gain either + 1 MAC vs Red/Blue/Green/Brown magic or + 1 SAC vs Evil.
+          - Ward against the darks 1/day ~ Grants the user 1/2 effect against one of: fire, Electricity, green mana, or brown mana for 5 minutes.
+          - Never act without reason – Acts as per a discipline innate, but only lasts for 30 seconds.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Standing against the darks can now grants MAC and SAC still as above.
+          - Empowered by the Forgotten knights ~ Allows the user to empower one weapon so it inflicts either magic (Red, Green, Blue, and brown at the same time) or spirit (Goodly) damage for 5 minutes. While active the weapon also inflicts Flaming, Electrical, Water, and Earth based damage (of the chosen power base). ~ 1/day
+          - Never act without reason now lasts the full 5 minutes.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Shield against the Enemy 1/day ~ Acts as a mantic Shield against the dark but only applies vs damage from Red, Blue, Green, Brown or evil spirit damage.
+          - Gains a second never act without reason.
+          - Gains a second ward against the darks.
+  - label: Guild Statuses
+  - label: BULWARK AGAINST THE DARK - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T7
+          - "**Radiant — Stage 1**"
+          - |-
+            - Protection of the darks: Ward against the darks now grants 1/2 effect all four power elements, and acts as Elemental Resistance for those four colours.
+        - - + 50 / T8
+          - "**Luminescent — Stage 2**"
+          - |-
+            - Empowered by the Forgotten Knight can now inflict magic (of the four colours) and spirit damage at the same time, chosen when the innate it used.
+            - **When using a Ward against the darks instead of normal benefit (and stage one enhancement) can instead**\
+              gain 1/2 effect damage from Demonkind for 5 minutes.
+        - - + 75 / T9
+          - "**Dazzling Defender — Stage 3**"
+          - |-
+            - Shield against the Enemy gains benefits as per last line (CF Spiritual warden).
+            - Gains a second innate of Empowered by the Forgotten Knight.

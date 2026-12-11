@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: Upper Leg Parry
+id: bright-path-upper-leg-parry
 stats:
   Cost: +225pts
   Available To: 1st Class Bright Path Monk
 description: |-
-  From and as Upper Arm Parry, but reduction is 33% not 50% and obviously applies to the upper leg.
+  From and as [Upper Arm Parry](#monk-upper-arm-parry), but reduction is 33% not 50% and obviously applies to the upper leg.

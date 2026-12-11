@@ -15,6 +15,8 @@
   ("blood_sacrificed", "The Blood Sacrificed"),
   ("protectors", "The Protectors"),
   ("imperial_nature", "Imperial Nature"),
+  // Not in the source: from the Guild Directory (#345).
+  ("unending_web", "The Unending Web"),
 ) [
   == #title
 

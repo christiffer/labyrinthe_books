@@ -1,8 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: '**Alignments:** NN'
-columns: [Lvl, Ability]
-rows:
-  - [1, "May Cast *[Detect Magic](#detect-magic)* 1 / Level"]
-  - [2, Body of Twilight 1 / Level]
-  - [3, "May cast *Twilight (Self)* 1 / 2 Levels ~ Verbal: *“By the power of the elements let twilight banish Light and Dark!”* This overrides all light or Darkness spell effects."]
-  - [6, "May cast *Silence* 1/Day\\\n*Affects target of up to elf’s level*"]

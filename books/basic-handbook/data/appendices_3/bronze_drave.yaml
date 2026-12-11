@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: "**Alignments:** CN, LE, NE & CE"
-columns: [Lvl, Ability]
-rows:
-  - [2, "Tell Strength 1 / Level"]
-  - [3, "Limb Thrall 1 / 4 Levels, affects a target of equal resistance level to the Drave’s experience level"]
-  - [6, "Shudder 1 / 4 Levels"]

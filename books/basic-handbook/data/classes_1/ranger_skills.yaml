@@ -1,8 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Ranger Specialist skills]
-rows:
-  - [Enhanced Reflexes]
-  - ["+6/2 Stamina"]
-  - [Weapon Mastery]
-  - [Unarmed Combat]
-  - [Shadowing]

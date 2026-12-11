@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: '**Alignments:** LG & NG'
-columns: [Lvl, Ability]
-rows:
-  - [2, Body of Light 1 / Level]
-  - [3, "May cast *[Light (Self)](#light-self)* 1 / 2 Levels"]
-  - [6, "+1 DAC ~ Dispel 6 removes for 5 minutes"]

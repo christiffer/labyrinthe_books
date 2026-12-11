@@ -53,5 +53,3 @@ You may only apply one numerical (-X), one fractional (1/X) and one percentile (
 ### Returners
 
 All Returners that do not specifically state otherwise in their definition may do nothing bar attempt to slay their killer. They may only attack others if they attempt to stop the Returner, or attack it. Once the slayer is dead the Returner vanishes or dies as appropriate.
-
-## Appendix VII: Draves

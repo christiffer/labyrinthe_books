@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Level, Ability]
-rows:
-  - [1, "+1 DAC, O and H skill"]
-  - [3, "+2 DAC . MP skill"]
-  - [4, Weapon mastery in a throwing or machine propelled weapon]

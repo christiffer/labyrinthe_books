@@ -33,19 +33,7 @@ Such abilities may not enhance maximum weapon damage however - so that a Mystic 
 Suffering the effects of a Level drain, however caused, always yields the following results:\
 The target’s resistance level to all effects is reduced by 1.
 
-Their level for calculating the **maximum** power they may have is reduced by 1 – e.g. in the case of an 8th level wizard, they would have a maximum of 56 mana rather than 72. However, if the target has already used power and thus has less remaining than their new maximum, they lose nothing.
-
-Their base life is reduced by one level – e.g. a 7th level warrior’s base life would drop (from 66/22) to 60/20. **However**, should the target have taken a multiclass or race which gives a fixed base life, this supersedes all others – e.g. a warrior has multiclassed to 6th level Spirit Warrior, and receives 4 level drains. Even though his base life would normally now be 48/16, he can instead use 6th level Spirit Warrior life of 53/18.
-
-Multiclasses and races are never affected by level drains, and their levels are not taken into account when calculating the effects of level drains.
-
-Character classes that get AC such as Dexterity by level drop to the appropriate amount for their temporary new level.
-
-Characters do **not** lose skills learnt at their previous level however. E.g. an 8th level warrior who chose weapon mastery bastard sword as their 8th level specialist skill does not lose it when level drained.
-
-Classes or races that get innates calculated according to their level, such as psionic characters, or Elves, lose innates from their maximum number as appropriate to their new level (cf. power calculation above).
-
-Levels lost in this way are generally regained at the rate of roughly one level per section of play, **simultaneous** to normal earning of points or levels; an 8th level character level drained to 5th at the beginning of the day would receive their normal points award at the end of the day for example, as well as regaining one level each section in normal circumstances.
+Losing a level will reduce your effective level for casting spells, miracles and other level-based powers. Lost levels normally return at a rate of one per hour.
 
 ### Life Capping
 

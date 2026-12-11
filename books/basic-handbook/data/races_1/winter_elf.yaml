@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: '**Alignments:** Any Goodly'
-columns: [Lvl, Ability]
-rows:
-  - [2, Body of Ice 1 / Level]
-  - [3, Complete Immunity all forms of cold (This cannot be dispelled)]
-  - [6, "Javelin of Ice 1/4 Levels exactly as per Blue Wizard spell Lightning bolt but is a White Mana cold-based effect. Verbal: *“Into my hand I call forth Ice… Javelin of Ice”*"]

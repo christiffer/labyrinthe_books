@@ -46,3 +46,12 @@ PostScript name and plain family name added.
   www.flatearth.com (the name table records no licence).
 - `Arcaad.ttf`: "Labyrinthe Arcaad", made from En'Dankai from
   www.flatearth.com (the name table records no licence).
+
+The covers' fonts:
+
+- `UncialAntiqua-Regular.ttf`: Uncial Antiqua by Brian J. Bonislawsky
+  (Astigmatic), under the SIL Open Font License 1.1 (`UncialAntiqua-OFL.txt`;
+  "Uncial Antiqua" is a Reserved Font Name). The Celtic display face of the
+  typeset cover of The Land of the Seven Winds
+  (`books/land-of-the-seven-winds/assets/cover.typ`), rendered to an SVG, so
+  the build itself doesn't need it.

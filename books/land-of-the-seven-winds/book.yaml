@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../lib/schemas/book.schema.json
 title: "The Land of the Seven Winds"
-cover: assets/cover.jpeg
+cover: assets/cover.svg
 source: Seven Winds/Seven Winds.pdf
 chapters:
   - intro

@@ -1,0 +1,26 @@
+# Order of the Level 1 buildings, as printed (Cities and Wilds pp. 68–71).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- farm_food
+- farm_textiles
+- farm_tamarisk
+- stone_masonry
+- lumber_mill
+- oilery
+- forge
+- wizard_tower
+- shrine_to_the_dragon
+- priestly_sanctuary
+- shrine_to_the_gods
+- apothecary
+- paper_mill
+- scriptorium
+- dock
+- shipyard
+- haberdashery
+- business_hospitality
+- business_retail
+- business_haulage
+- garrison
+- reconnaissance_outpost
+- maritime_outpost
+- barracks

@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Psychic Killer
+prerequisite: You are in the Neuronic bracket.
+description: |-
+  At the start of combat, deal three points of neuronic wear to the front of the enemy combat queue.

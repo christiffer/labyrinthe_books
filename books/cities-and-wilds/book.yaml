@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "Cities and Wilds"
+cover: assets/cover.jpeg
+cover_background: true
+source: Cities and Wilds/Cities and Wilds.pdf
+chapters:
+  - intro
+  - playing
+  - character
+  - city
+  - capitals
+  - wilderness
+  - combat
+  - ocean
+  - sea_combat
+  - siege
+  - miscellaneous
+  - buildings
+  - troops
+  - ships
+  - appendix_1
+  - appendix_2
+  - appendix_3
+  - index

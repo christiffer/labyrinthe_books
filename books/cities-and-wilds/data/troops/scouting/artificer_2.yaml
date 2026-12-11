@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Artificer (2)
+subtitle: "1/2"
+description: You always forage 1 Ore in addition to your other forages

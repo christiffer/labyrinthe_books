@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Shrine to the Gods
+note: Choose a faith on creation
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Worked Stone, 1 Spirit Gem
+  Special Output: +1 Deific Power in initial faith to the City this building is in
+  Upkeep: 10s, 1 Inspiration
+  Special Costs: 4 Spiritual Motes of initial faith
+  Toughness: 6
+  Repair Cost: 80s

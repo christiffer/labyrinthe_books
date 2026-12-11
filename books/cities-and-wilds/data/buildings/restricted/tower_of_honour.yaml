@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Honour (2)
+note: You have Ivory as a colour or are an Ivory magical creature
+stats:
+  Creation Cost: +100s, +1 Ivory Magical Ritual from Wizard Tower
+  Special Output: You gain the Troop Leader boon until the next Quarter. If you already have this boon, the bonuses stack
+  Upkeep: 40s, 1 Ivory Magical Mote
+  Special Costs: 40s, 1 Ivory Magical Ritual
+  Toughness: 4
+  Repair Cost: 80s

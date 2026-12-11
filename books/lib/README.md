@@ -3,7 +3,7 @@
 The template, components and helpers every book uses. Import them with root-relative paths, e.g. `#import "/books/lib/components.typ": class-entry`.
 
 - `book.typ`: the book template (page, cover, headings, table of contents), `book-pdf()` and `load-book()`, which read a book's `book.yaml`, and `book-index()`.
-- `components.typ`: renders data files: classes, races, statuses and the ability, level, cost and race tables.
+- `components.typ`: renders data files: classes, races, statuses, powers, features (e.g. archetypes), levelled entries (Capital Buildings), stat entries (buildings, ships, troops) and the ability, level, cost and race tables.
 - `data.typ`: `each-file()` and friends, for including every file in a data folder (via the book's generated `data/_files.yaml`).
 - `markdown.typ`: `prose()`, which renders the Markdown in `text/*.md` and in data files' prose fields. Pins the cmarker version.
 - `refs.typ`: references between sections and entries, in one book or across books: an anchor on every heading and table entry, and `xref()`, which Markdown links to `#<target>` use (#36).

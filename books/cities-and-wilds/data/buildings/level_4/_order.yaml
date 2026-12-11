@@ -1,0 +1,9 @@
+# Order of the Level 4 buildings, as printed (Cities and Wilds pp. 73–).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- bowyer_4
+- pike_garrison_4
+- banneret_garrison_4
+- military_stables_4
+- spell_garrison_4
+- holy_garrison_4
+- unholy_garrison_4

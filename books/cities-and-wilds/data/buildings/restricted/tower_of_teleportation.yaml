@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Teleportation (2)
+note: You have Blue as a colour or are a Blue magical creature
+stats:
+  Creation Cost: +100s, +1 Blue Magical Ritual from Wizard Tower
+  Special Output: Move up to 30 troops to another City or Siege instantly
+  Upkeep: 40s, 1 Blue Magical Mote
+  Special Costs: 40s, 1 Blue Magical Ritual
+  Toughness: 4
+  Repair Cost: 80s

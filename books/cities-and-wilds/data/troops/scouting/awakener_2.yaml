@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Awakener (2)
+subtitle: "1/1 - Neuronic"
+description: When you investigate for the first time in a turn, you may investigate a second location as part of that action for free

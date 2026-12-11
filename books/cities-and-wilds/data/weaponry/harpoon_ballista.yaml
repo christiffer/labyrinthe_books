@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Harpoon Ballista
+subtitle: "Wear: 5"
+description: |-
+  Once this weapon hits a target, it cannot be used again until the target is defeated.\
+  A target hit by this weapon cannot benefit from the …and Escape order.

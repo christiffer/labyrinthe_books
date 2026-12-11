@@ -4,12 +4,16 @@
 #
 #   scripts/new-book.sh o-insight "Oraculum Insight" "O-Insight/O-Insight 16.3.pdf"
 #   COVER_BOTTOM=640 scripts/new-book.sh …   # crop the cover from the page instead
+#   COVER_NO_TEXT=1 scripts/new-book.sh …    # the whole page 1, without its text
 #
 # The source path is relative to $LABY_SOURCES (see scripts/source.sh). The
 # cover is the art embedded in the source's first page (its strips stacked, the
 # logo left out). Look at it. If page 1 has no images, or the result is wrong,
 # the cover is page 1 rendered and cropped above its first line of text, or at
-# COVER_BOTTOM points from the top when that is set.
+# COVER_BOTTOM points from the top when that is set. With COVER_NO_TEXT set,
+# the cover is the whole of page 1 rendered without its text, for art drawn
+# around its title (Cities and Wilds' map): give the book `cover_background:
+# true` in book.yaml, so the title goes back over the middle of it.
 # Run `scripts/new-book.sh --cover <book>` to redo only the cover.
 set -euo pipefail
 
@@ -20,6 +24,7 @@ cover() {
   pdf="$("$root/scripts/source.sh" --path "$book")"
   dir="$root/books/$book/assets"
   mkdir -p "$dir"
+  [[ ! -v COVER_NO_TEXT ]] || { page-cover "$book" "$pdf"; return; }
   tmp="$(mktemp -d)"
   trap 'rm -rf "$tmp"' RETURN
   # The cover art is embedded in page 1 as horizontal strips of one width,
@@ -59,6 +64,20 @@ crop-cover() {
   magick "$dir/cover.jpg" -fuzz 8% -trim +repage -quality 90 "$dir/cover.jpeg"
   rm "$dir/cover.jpg"
   echo "Wrote books/$book/assets/cover.jpeg (page 1 cropped): look at it."
+}
+
+# COVER_NO_TEXT: page 1 rendered whole, in colour, with Ghostscript leaving
+# its text out (the page's own drawing keeps its tones, e.g. a texture faded
+# over white), at most 1600 pixels wide.
+page-cover() {
+  local book="$1" pdf="$2" dir="$root/books/$book/assets" dpi
+  dpi="$(pdfinfo "$pdf" | awk '/^Page size:/ {d = int(1600 * 72 / $3); print (d > 300 ? 300 : d)}')"
+  gs -q -dNOPAUSE -dBATCH -dSAFER -dFILTERTEXT -dTextAlphaBits=4 \
+    -dGraphicsAlphaBits=4 -sDEVICE=png16m -r"$dpi" -dFirstPage=1 -dLastPage=1 \
+    -o "$dir/cover.png" "$pdf"
+  magick "$dir/cover.png" -quality 90 "$dir/cover.jpeg"
+  rm "$dir/cover.png"
+  echo "Wrote books/$book/assets/cover.jpeg (page 1 without its text): look at it."
 }
 
 if [[ "${1:-}" == --cover ]]; then

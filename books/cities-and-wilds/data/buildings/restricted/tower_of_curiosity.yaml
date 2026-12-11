@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Curiosity (2)
+note: You have Silver as a colour or are a Silver magical creature
+stats:
+  Creation Cost: +100s, +1 Silver Magical Ritual from Wizard Tower
+  Output: Generates a rumour
+  Upkeep: 40s, 1 Silver Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

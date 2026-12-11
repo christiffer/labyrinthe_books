@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Unholy Champion (5)
+subtitle: "3/3 - Spiritual"
+description: If an Unholy Champion deals damage to a troop in combat, that troop is killed

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of the Seas (2)
+note: You have Green as a colour or are a Green magical creature
+description: If your ship sinks in the Ocean Zone while you have this building in your base, this building is destroyed and you retain your ship’s inventory
+stats:
+  Creation Cost: +100s, +1 Green Magical Ritual from Wizard Tower
+  Upkeep: 40s, 1 Green Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

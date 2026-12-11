@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Necromancer
+prerequisite: You have Major Sphere Necromancy.
+description: |-
+  You may spend an additional 1 Evil Spiritual Ritual when generating any troops through a building to have them become Zombie [troop]'s.

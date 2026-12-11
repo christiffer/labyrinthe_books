@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Ritual Striker
+prerequisite: You are in the Wizard bracket.
+description: |-
+  Whenever you perform a Ritual Strike, increase that Strike's power by 1.

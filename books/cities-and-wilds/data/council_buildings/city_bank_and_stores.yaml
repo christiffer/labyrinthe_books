@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: City Bank and Stores
+stats:
+  Council Member: Craftenguilder
+  Required Stat: Prosperity
+levels:
+  - level: 1
+    score: 0
+    description: The stores are empty, and the bank is on the brink of failure. People are in real danger of starving to death en masse in winter, and nobody trusts the bank enough to deposit there.
+    stats:
+      Effect: Food is placed onto the City’s want list in addition to normal wants at an inflated price. Players in other Cities cannot send goods or money to players in this City. This City does not produce a surplus.
+      Upgrade: 1000s
+  - level: 2
+    score: 10
+    description: A run on the bank would be catastrophic, and hunger is widespread. The weakest are in danger of death come winter.
+    stats:
+      Effect: Food is placed onto the City’s want list in addition to normal wants. This City produces only one material in surplus.
+      Upgrade: 1500s
+  - level: 3
+    score: 35
+    description: There is enough food for the population of the city, generally. The reserve in the bank is such that only the most paranoid of people avoid depositing there.
+    stats:
+      Effect: This City produces three materials in surplus.
+      Upgrade: 2500s
+  - level: 4
+    score: 60
+    description: Food is plentiful and the population eat well. The bank has a large reserve and safe investments.
+    stats:
+      Effect: This City produces three materials in surplus. Players in this City earn a 0.5% return on their inventory’s signets per quarter, measured at the end of the last Main turn of the quarter. This return is a minimum of 1s.
+      Upgrade: 3500s, Trade Seal.
+  - level: 5
+    score: 85
+    description: Food is always in abundance. The bank is noted throughout the land as being prestigious.
+    stats:
+      Effect: This City produces three materials in surplus and produces food in surplus at a reduced rate. Players in this City earn a 1% return on their inventory’s signets per quarter, measured at the end of the Main turn of the quarter. This return is a minimum of 1s.
+      Upgrade: 5000s, Trade Seal.
+  - level: 6
+    score: 100
+    description: Food flourishes and other Cities come to yours when they are struggling. The populace of this City are amongst the richest, on average, in the world.
+    stats:
+      Effect: This City produces five materials in surplus and produces food in surplus at a reduced rate. Players in this City earn a 5% return on their inventory’s signets per quarter, measured at the end of the Main turn of the quarter. This return is a minimum of 1s.

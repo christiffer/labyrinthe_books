@@ -1,11 +1,10 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Name, Level, Name, Level]
+# The Guild Directory's list, which replaces the source's (review on #370).
+columns: [Level, Evocations]
 rows:
-  - ["Control Animal", 1, "Invisibility to Plants", 3]
-  - ["Create Water", 1, "Quickening", 4]
-  - ["Life’s Memories", 2, "Cudgel", 4]
-  - ["Trip", 2, "Stout Branches", 5]
-  - ["Barkskin", 2, "Toughened Hide", 6]
-  - ["Neutrality to Plants", 4, "Greater Ensnare", 6]
-  - ["Neutrality to Animals", 4, "Stumbling Tread", 7]
-  - ["Invisibility to Animals", 3, "Animate Large Tree", 8]
+  - [1st, "Control Animals, Control Plants"]
+  - [2nd, "Barkskin, Entangle, Life’s memories, Slow Poison, Stoneskin (s)"]
+  - [3rd, Druidic Heal]
+  - [4th, "Cudgel, Owl’s Vision, Resist Cold, Resist Fire, Wall of Thorns"]
+  - [6th, "Neutralise Poison, Petrification, Toughen Hide"]
+  - [7th, Endurance of the Mountains]

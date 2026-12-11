@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Expertise Cat’s Grace"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Mountains"
+description: |-
+  Enhances a single casting of [Cat’s Grace](#cat-s-grace) so the recipient gains Dexterous Celerity and immunity to force majeure while it is active. This benefit lasts a maximum of 5 minutes. A second innate may be purchased on table 8 by first class druidic classes.

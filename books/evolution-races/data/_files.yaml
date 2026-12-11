@@ -113,6 +113,13 @@
   - "/books/evolution-races/data/races/ishmaic/ishmaic_humans.yaml"
   - "/books/evolution-races/data/races/ishmaic/samila.yaml"
 "races/regional":
+  - "/books/evolution-races/data/races/regional/barony_of_tarneth.yaml"
+  - "/books/evolution-races/data/races/regional/demon_touched.yaml"
+  - "/books/evolution-races/data/races/regional/forgotten_year.yaml"
+  - "/books/evolution-races/data/races/regional/magefold_mount.yaml"
+  - "/books/evolution-races/data/races/regional/mourat.yaml"
+  - "/books/evolution-races/data/races/regional/nightsoil.yaml"
+  - "/books/evolution-races/data/races/regional/phoenix_touched.yaml"
   - "/books/evolution-races/data/races/regional/wyrm_kin.yaml"
 "races/tribals":
   - "/books/evolution-races/data/races/tribals/goblin.yaml"

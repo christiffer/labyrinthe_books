@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Phoenix Touched
+description: |-
+  It is now possible to start Phoenix Touched individuals again.
+
+  If they are mana users with a colour (EG wizard, power master etc.) then they must be Red (So could not be a power warrior). They are unable (even if evil) to use evil spirits. They must have red/gold flaming marketing on their skin. In a change they can now join guilds freely.
+
+  The only multi-race available to them is [High Elf](#high-elf), and this is purchased at half elf cost. It should be noted they are not "Elves" it instead represents the embracing of the power of the Phoenix within them.
+
+  Immunity to freeze and cold cost 50% more to buy, and they cannot ever have better than ½ effect supernatural cold.

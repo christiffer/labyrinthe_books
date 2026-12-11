@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Peaceful Dreams"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Major (Healing / Benediction)"
+  Range: "Touch"
+  Duration: "24 hours/Special"
+  Verbal: "“May the spirits of light abide with you and ease your suffering.”"
+description: |-
+  This grants the recipient “Sleep off Perm” for all wounds they are currently suffering.
+
+  This miracle must be cast on time in, and within 15 minutes of the wounds being suffered to work.
+
+  If the recipient already has Sleep off Perm then any permanent wounds they have suffered in the last 15 minutes can be healed normally.
+
+  Goodly Witches can learn this as a Minor Benediction miracle and Hospitallers as a Minor Healing miracle.

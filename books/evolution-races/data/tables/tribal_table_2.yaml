@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 2
-prerequisite: 200pts
+prerequisite: 201pts
 entries:
   - title: Human Heritage
     stats:

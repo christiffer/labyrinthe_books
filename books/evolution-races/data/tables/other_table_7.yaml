@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 7
-prerequisite: 650pts
+prerequisite: 651pts
 entries:
   - title: Toughened Skin +1 P.A.C. (Dwarf)
     stats:

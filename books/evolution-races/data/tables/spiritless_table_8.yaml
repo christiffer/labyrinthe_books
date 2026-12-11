@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Spiritless Table 8
-prerequisite: 1000pts
+prerequisite: 1001pts
 entries:
   - title: Elven innates of race
     stats:

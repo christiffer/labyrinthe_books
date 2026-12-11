@@ -7,8 +7,8 @@ Guild benefits are gained on the relevant table:
 | Tier              | Available from                       |
 | ----------------- | ------------------------------------ |
 | Basic Tier        | 1st level                            |
-| Intermediate Tier | Upon reaching table 3 (250 points).  |
-| Advanced Tier     | Upon reaching table 8 (1000 points). |
+| Intermediate Tier | Upon reaching table 3 (251 points).  |
+| Advanced Tier     | Upon reaching table 8 (1001 points). |
 
 It is permissible for a character to choose to not battle board part of their guild benefits, but they should clearly mark this on their battle board. Characters are limited to benefits from one Political, one Social, and one Professional guild at a time.
 

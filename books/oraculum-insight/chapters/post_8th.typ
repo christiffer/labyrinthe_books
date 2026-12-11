@@ -12,13 +12,13 @@ A cost marked with an asterisk (e.g. 25pts\*) means the ability can be purchased
 #let files = yaml("../data/_files.yaml")
 #for (table, points) in (
   (1, "0pts"),
-  (5, "450pts"),
-  (6, "600pts"),
-  (7, "650pts"),
-  (8, "1000pts"),
-  (9, "1500pts"),
-  (10, "3000pts"),
-  (11, "5250pts"),
+  (5, "451pts"),
+  (6, "601pts"),
+  (7, "651pts"),
+  (8, "1001pts"),
+  (9, "1501pts"),
+  (10, "3001pts"),
+  (11, "5251pts"),
 ) [
   == Table #table (#points)
   #ability-table(

@@ -113,7 +113,7 @@ sections:
 
           May now add 180 points (total) worth of immunities from table 3 at the start of the day.
 
-          At table 11 (5250 points), gains +1 MAC and SAC from a Radiated source (so stacks with guild MAC/SAC.)
+          At table 11 (5251 points), gains +1 MAC and SAC from a Radiated source (so stacks with guild MAC/SAC.)
   - label: Guild Statuses
   - label: DEVOTEE OF THE RINGS - CHURCH STATUS
     table:

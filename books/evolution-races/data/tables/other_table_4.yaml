@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 4
-prerequisite: 275pts
+prerequisite: 276pts
 entries:
   - title: Utilise Earthpower Items
     stats:

@@ -6,18 +6,18 @@
   n,
 )
 
-== Table 2 (200pts)
+== Table 2 (201pts)
 
 #abilities(2)
 
-== Table 3 (250pts)
+== Table 3 (251pts)
 
 #abilities(3)
 
-== Table 4 (275pts)
+== Table 4 (276pts)
 
 #abilities(4)
 
-== Table 5 (450pts)
+== Table 5 (451pts)
 
 #abilities(5)

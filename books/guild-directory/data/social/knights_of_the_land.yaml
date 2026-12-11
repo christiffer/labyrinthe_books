@@ -64,7 +64,7 @@ sections:
           Full Blooded Knight: Gains + 1 DAC and +1 Strength (Max +2)
 
           Saladin's Gift: Gains immunity to emotional attacks. If already owned gains an innate discipline.\
-          At 3000 points (table 10) gains a stacking resistance to sever and location to zero.
+          At 3001 points (table 10) gains a stacking resistance to sever and location to zero.
   - label: Guild Statuses
   - label: KNIGHTS OF THE LAND STATUS
     description: |-

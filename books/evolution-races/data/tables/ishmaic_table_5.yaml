@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Ishmaic Table 5
-prerequisite: 450pts
+prerequisite: 451pts
 entries:
   - title: Watching the Wind Trail 1/day
     stats:

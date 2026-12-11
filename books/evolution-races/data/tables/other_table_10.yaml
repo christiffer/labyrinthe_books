@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 10
-prerequisite: 3000pts
+prerequisite: 3001pts
 entries:
   - title: Ward Pacts at 10th Level
     stats:

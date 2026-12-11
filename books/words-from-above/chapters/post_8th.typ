@@ -33,17 +33,17 @@
 // The other tables: their number and points, and their folder in
 // data/post_8th/ (one file per ability, in the order of its _order.yaml).
 #for (n, points) in (
-  (2, "200pts"),
-  (3, "250pts"),
-  (4, "275pts"),
-  (5, "450pts"),
-  (6, "600pts"),
-  (7, "650pts"),
-  (8, "1,000pts"),
-  (9, "1,500pts"),
-  (10, "3,000pts"),
-  (11, "5,250pts"),
-  (12, "7,500pts"),
+  (2, "201pts"),
+  (3, "251pts"),
+  (4, "276pts"),
+  (5, "451pts"),
+  (6, "601pts"),
+  (7, "651pts"),
+  (8, "1,001pts"),
+  (9, "1,501pts"),
+  (10, "3,001pts"),
+  (11, "5,251pts"),
+  (12, "7,501pts"),
 ) [
   == Table #n (#points)
   #abilities(n)

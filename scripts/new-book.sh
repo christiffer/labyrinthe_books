@@ -14,6 +14,7 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+magick() { "$root/scripts/magick.sh" "$@"; } # pinned in scripts/authoring/
 
 cover() {
   local book="$1" pdf dir tmp

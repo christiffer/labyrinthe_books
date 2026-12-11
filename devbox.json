@@ -5,7 +5,6 @@
     "pre-commit": "latest",
     "liberation_ttf": "latest",
     "poppler-utils": "latest",
-    "imagemagick": "latest",
     "yq-go": "latest",
     "typstyle": "latest",
     "yamlfmt": "latest",
@@ -37,6 +36,7 @@
       "site": "scripts/site.sh $@",
       "changes": "scripts/changes.sh $@",
       "new-book": "scripts/new-book.sh \"$@\"",
+      "magick": "scripts/magick.sh \"$@\"",
       "source": "scripts/source.sh $@",
       "proof": "scripts/proof.sh $@",
       "targets": "scripts/targets.sh $@"

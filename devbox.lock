@@ -55,68 +55,6 @@
       "last_modified": "2026-12-05T08:39:45Z",
       "resolved": "github:NixOS/nixpkgs/81aaf405385a4a2b475fa9983647adf5e057f87b?lastModified=1796459985&narHash=sha256-AZFmkgxVzf8pAhn1IBXYyU2NJbHI5o0zg%2B6ptEIfHbA%3D"
     },
-    "imagemagick@latest": {
-      "last_modified": "2026-12-08T14:15:20Z",
-      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#imagemagick",
-      "source": "devbox-search",
-      "version": "7.1.2-36",
-      "systems": {
-        "aarch64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/xdjiranrz52vvn98sjkb393jd8zgx8k4-imagemagick-7.1.2-36",
-              "default": true
-            },
-            {
-              "name": "dev",
-              "path": "/nix/store/j9i1qbhp2mifsw7j9lwpkml6gwpnfih6-imagemagick-7.1.2-36-dev"
-            },
-            {
-              "name": "doc",
-              "path": "/nix/store/6ba9cvllz85kirsrrr2bzdw4wylxld46-imagemagick-7.1.2-36-doc"
-            }
-          ],
-          "store_path": "/nix/store/xdjiranrz52vvn98sjkb393jd8zgx8k4-imagemagick-7.1.2-36"
-        },
-        "aarch64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/42kmjwwcv8cqnmicj7gr08d5wlahxrwq-imagemagick-7.1.2-36",
-              "default": true
-            },
-            {
-              "name": "dev",
-              "path": "/nix/store/5vf2i74ljvp4360agm3ydb1bh887y5qa-imagemagick-7.1.2-36-dev"
-            },
-            {
-              "name": "doc",
-              "path": "/nix/store/8zi85j27j17vx733w8xa4inc2xm774rz-imagemagick-7.1.2-36-doc"
-            }
-          ],
-          "store_path": "/nix/store/42kmjwwcv8cqnmicj7gr08d5wlahxrwq-imagemagick-7.1.2-36"
-        },
-        "x86_64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/hvx9lamh8w8k5p6a2vb9092bamgljlp2-imagemagick-7.1.2-36",
-              "default": true
-            },
-            {
-              "name": "dev",
-              "path": "/nix/store/isrmabqvvfp7fryaml6v8c3s02iyxmjq-imagemagick-7.1.2-36-dev"
-            },
-            {
-              "name": "doc",
-              "path": "/nix/store/70wpv2s9fc86232n9lfx7rzph5d44f9r-imagemagick-7.1.2-36-doc"
-            }
-          ],
-          "store_path": "/nix/store/hvx9lamh8w8k5p6a2vb9092bamgljlp2-imagemagick-7.1.2-36"
-        }
-      }
-    },
     "liberation_ttf@latest": {
       "last_modified": "2026-12-03T14:10:04Z",
       "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#liberation_ttf",

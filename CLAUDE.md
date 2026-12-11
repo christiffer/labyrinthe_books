@@ -8,7 +8,7 @@ This repository contains Typst source files for the Labyrinthe live role-playing
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, ImageMagick (for book covers), yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). Always build through it so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). ImageMagick, which only authoring needs (book covers), has a Devbox project of its own, `scripts/authoring/`, so that CI doesn't install it: `devbox run magick …` (`scripts/magick.sh`). Always build through Devbox so system fonts don't leak into the PDF:
 ```sh
 devbox run build                       # all books -> build/<book>.pdf
 devbox run build evolution-classes     # one book (the folder name under books/)
@@ -21,6 +21,7 @@ devbox run compare [ref]               # page-by-page diff of rendered PDFs vs r
 devbox run changes [ref] [book…]       # books with rules changes since ref highlighted -> build/changes/ (default: latest release tag)
 devbox run generate                    # regenerate books/*/data/_files.yaml after adding/removing/renaming data files
 devbox run new-book <book> "<Title>" "<Folder>/<File>.pdf"   # start a book from a source rulebook
+devbox run magick <args>               # ImageMagick, from scripts/authoring/ (not installed in CI)
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
 devbox run proof <book> first-last     # build, then print the words that differ from those source pages
 devbox run targets <book> [regex]      # the reference targets (slugs) of a book; shared ones marked (×n)

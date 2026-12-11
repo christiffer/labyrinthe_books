@@ -1,4 +1,4 @@
-Within the Empire there are numerous Nobles titles, below are the most common. They are listed in social order.
+Within the Empire there are numerous Noble titles, below are the most common. They are listed in social order.
 
 ## Knight Defender
 
@@ -22,7 +22,7 @@ An individual that has proved themselves a Noble of the Empire. It is not common
 
 ## Baron/Baroness
 
-Lord of a larger area. Covering several hamlets/farmstead, or a large village. The larger Baronies will have Squiredoms beneath them.
+Lord of a larger area. Covering several hamlets/farmsteads, or a large village. The larger Baronies will have Squiredoms beneath them.
 
 ## Count/Countess
 

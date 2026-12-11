@@ -74,13 +74,13 @@ The outer quarters have alleys that are a walk through the life of the Empire, a
 
 Perhaps the biggest pride of Halgar is the Halgar University, it managed to remain despite the Night of Levity an educational institution for all (who can afford it).
 
-The city also houses Drakkon Square, where the Towers of High Magery reside, controlling magic across the Empire. While all Dragons, except Onyx, have a physical tower here, some have moved their power base elsewhere, most notably the Brown Dragon to Eartholme, and the Black Dragon to Deci. The newest addition is the Tower of Sorcorial Magic, established in 1015 by Jacoby Stillwater.
+The city also houses Drakkon Square, where the Towers of High Magery reside, controlling magic across the Empire. While all Dragons, except Onyx, have a physical tower here, some have moved their power base elsewhere, most notably the Brown Dragon to Eartholme, and the Black Dragon to Deci. The newest addition is the Tower of Sorcerial Magic, established in 1015 by Jacoby Stillwater.
 
 ### Taverns of the City
 
 The city is home to a mix of cultures and styles. From the upper class of the nobility, to the functional of the traders and merchants. Even the learned and wise have their own places to visit, and of course the rough and ready establishments the mercenaries seem to frequent.
 
-#### The Magistorial Club
+#### The Magisterial Club
 
 Found within the Inner City this exclusive club is open to the elite of the Empire. Run by the Senior Mennihafts membership is difficult to obtain, simply being a Noble, or even the head of a House is not enough to gain entrance. Inside is a plush lounge, with servants waiting to serve at a moments notice.
 

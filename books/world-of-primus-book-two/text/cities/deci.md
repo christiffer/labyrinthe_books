@@ -22,7 +22,7 @@ To the west sits Cheapside. After the great fire set by Black Jack that killed l
 
 The south of the city is taken up by the Slurries. Home to the Foundries, and Mining Guilds, the quarter is dominated by the metal trade. While purchases are made in the eastern quarter it is here the work is done. A thick black smog hangs over the quarter for most of the year, and it is easy to confuse those within for half drowe because of the amount of soot in the air.
 
-The north of the city is where the people live. While walking through the streets it could be confused with any other city in the Empire that is until entering the alleys. Except for the Shadow of the Horned Serpent, the Cathedral to the Black Dragon.
+The north of the city is where the people live. While walking through the streets it could be confused with any other city in the Empire, that is until entering the alleys, or the Shadow of the Horned Serpent, the Cathedral to the Black Dragon.
 
 The centre of the city. The quarter sits upon a large hill that has been built upon so the quarter travels up rather than along. Home to the nobles and the seat of the city's council. The higher you travel the more important the people that reside there.
 
@@ -114,7 +114,7 @@ However, despite all of the troubles of the Third Age the Deci Kallah are still 
 
 ### Attitudes to Mercenaries
 
-The city is loved, and loathed by mercenaries. Either they flock here for the work, the easy grulls, and the moral free problems that can be solved for 3000 grulls. Or they travel to try and stop the injustices that are part of everyday life in the city of darkness.
+The city is loved, and loathed by mercenaries. Either they flock here for the work, the easy grulls, and the morally free problems that can be solved for 3000 grulls. Or they travel to try and stop the injustices that are part of everyday life in the city of darkness.
 
 The city itself welcomes mercenaries with open arms, the taverns gladly accept their grulls. Perhaps the only people that have a problem are those that come to the city seeking to purge evil from the city.
 
@@ -142,7 +142,7 @@ A small village, but with a large set of caverns beneath it. The village's main 
 
 #### Forgotten Pass
 
-Situated near a pass that enters the Forgotten Hills but abruptly ends. Local legend talks of the pass once leading into the mittlenacht with creatures attacking from it regularly. Then a group of heroes sealed the pass and the attacks stopped.
+Situated near a pass that enters the Forgotten Hills but abruptly ends. Local legend talks of the pass once leading into the Mittlenacht with creatures attacking from it regularly. Then a group of heroes sealed the pass and the attacks stopped.
 
 The sides of the pass are now littered with deposits of a strange black stone. The stone is particularly good at receiving ritual wardings to protect the buildings made with it.
 
@@ -176,7 +176,7 @@ And in the foothills of the Forgotten hills Deci has a dozen, or more, other min
 
 Deci has always had a rich and varied history. It is hard to relate everything that happens in the city, as events occur daily.
 
-#### Black Jack (1006)
+#### Black Jack (1006 to 1007)
 
 In 1006 the Gang Lord Black Jack rose to power. Seeking to claim control of the city he began to crack down on other gangs and groups. Any that didn't bow to him were crushed. It was late 1006 that to prove his power he set fire to Cheapside and burnt the quarter to the ground. Even today the scars of his actions can be seen. When the destruction of Cheapside failed to bring the city to heel he commenced the great slaughter of the heads of other gangs, guilds, and anyone that might stand against him.
 
@@ -204,9 +204,9 @@ What happened next remains unclear and confused. The Kallah Lord of the Drowe wi
 
 Some suggest that Tangle had struck a deal with the Drowe all along, others that he was simply in the right place at the right time. A more hushed suggestion is he acted to stop the Wolfhead Radah from taking control of the city.
 
-#### Abraxis (1017 to 1018)
+#### Abraxis (1016 to 1018)
 
-At the Dawn of 1016 Tangle was instrumental in attacks upon Abraxis, the City Spirit of Rodane. During the process Abraxis, who has no physical form, had the power of Rodane stripped from him by Tangle.
+At the Dawn of 1016 Tangle was instrumental in attacks upon Abraxis, the City Spirit of Rodanne. During the process Abraxis, who has no physical form, had the power of Rodanne stripped from him by Tangle.
 
 In response to these attacks Abraxis launched his own assault upon Tangle, and the City of Deci. The running skirmish resulted in regular sighting of mercenaries running through the streets being chased by beasts with crab arms, of bull like creatures with giant horns.
 

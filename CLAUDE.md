@@ -135,6 +135,8 @@ Writing references:
 
 Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its PDF in `source`, relative to `$LABY_SOURCES` (default `~/Nextcloud/Rulebooks/Labyrinthe`). They are © The Labyrinthe Club Ltd.: never commit them. Each rulebook to convert has an issue labelled `new book`, and the `convert-book` skill (`.claude/skills/convert-book/SKILL.md`) is the procedure: a plan of chunks on the issue, then one chunk per session, transcribed from `devbox run source` text (never by reading the PDF) and checked with `devbox run proof`. One branch (`book/<book>`) and draft PR per book.
 
+`GLOSSARY.md` lists setting terms and names that look like typos or inconsistencies but are right ("exostance", "held", "Commisant", "Weregild"). Check it before fixing a word or raising it as a rules question, and add to it when a question settles one.
+
 ## Task Tracking
 
 Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.

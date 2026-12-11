@@ -24,19 +24,19 @@ Early in the Third Age many of the Empire's cities, to consolidate their influen
 
 The foremost and most important of the craft guilds are the four Foundation Guilds, so named because they form the foundation for all that makes up the Empire's cities. They are the reason that the Empire, of all the nations on Primus, is able to build and maintain great Cities with such speed and the reason that it is able, even at all, to raise great monuments, such as the Cathedrals. In short the Foundation Guilds build and constantly maintain that which they have built.
 
-Unsurprisingly, given the nature of the Realm of Glass, the Craft Guilds have a mystical nature as well as beyond their concentration of craft skills. The more impressive, important and effective the Guilds become the more they develop their own rituals, both social and supernatural.
+Unsurprisingly, given the nature of the Realm of Glass, the Craft Guilds have a mystical nature beyond their concentration of craft skills. The more impressive, important and effective the Guilds become the more they develop their own rituals, both social and supernatural.
 
 It is these that facilitate both the Governor's influence over his city and the erecting of structures in such a short space of time. Put it this way, it may take Guilds of the highest rank to construct a Cathedral but they can do it in just a few months, whereas if simply built by hand a Cathedral might take a century to complete. The greater the structure the more mystical is its construction.
 
-Whilst the Traditions and Observances that aid such work bear something in common with ritualism they are not active once set in place. It is a common sight in the Imperial cities to see blocks of stone being smoothed by the motion of an empty hand of a Fundamentor or for an elevated Conveyor to then move such blocks, a ton at a time, with but a little effort on his part. A Master Conveyor can seemingly make great blocks of stone dance through the air that a mere Wizard would have great difficulty in achieving with spells and could never set down with the sort of precision needed to build.
+Whilst the Traditions and Observances that aid such work bear something in common with ritualism they are not active once set in place. It is a common sight in the Imperial cities to see blocks of stone being smoothed by the motion of an empty hand of a Fundamenter or for an elevated Conveyor to then move such blocks, a ton at a time, with but a little effort on his part. A Master Conveyor can seemingly make great blocks of stone dance through the air that a mere Wizard would have great difficulty in achieving with spells and could never set down with the sort of precision needed to build.
 
-Tools are still important, acting as ritual or sympathetic foci for Guild Tradition and Observance and it is not been unknown for a city's guilds to be hampered by lack of simple tools despite their supernatural skills.
+Tools are still important, acting as ritual or sympathetic foci for Guild Tradition and Observance and it is not unknown for a city's guilds to be hampered by lack of simple tools despite their supernatural skills.
 
 It is common knowledge that the Traditions are extremely specific. Just as the Wizard could not position stone after stone to safely build neither could the Conveyor hurl blocks of stone at an attacker, the difference in the action between that and positioning it in a building would be to him as separate as night and day.
 
 ### The Conveyors
 
-These are the labourers, those who move, fetch, carry and work the building sites. The Diviners might point and say "there such must go", the Shapers might work the wood and the Fundamentors might carve the stone but without the Labourers all would be so much grand ideas, piles of pretty timber and heaps of useless stone.
+These are the labourers, those who move, fetch, carry and work the building sites. The Diviners might point and say "there such must go", the Shapers might work the wood and the Fundamenters might carve the stone but without the Labourers all would be so much grand ideas, piles of pretty timber and heaps of useless stone.
 
 ### The Diviners
 
@@ -60,7 +60,7 @@ Centred in the city of Alguz the Bargees, or Barge Masters, oversee the running 
 
 Their influence has spread along the rivers of the Empire, growing in Deci and Bildteve and then further south, eventually into Sellaville and Thimon.
 
-Members of the Bargees guild are trained in simple arts to ensure the cargo of a barge is packed to take advantage of a barges ability to run deep in the water. They also learn simple incantations to invoke the River Spirits to provide a smoother, and faster journey. Most notable are their bargains with the Alg.
+Members of the Bargees guild are trained in simple arts to ensure the cargo of a barge is packed to take advantage of a barge's ability to run deep in the water. They also learn simple incantations to invoke the River Spirits to provide a smoother, and faster journey. Most notable are their bargains with the Alg.
 
 ### Voyagers
 
@@ -68,7 +68,7 @@ As the Bargees run the barges along the coasts and rivers the Voyagers are sailo
 
 Long apprenticeships, and months of scrubbing ship decks ensure members learn every aspect of a ship; how it works, what weather it can endure, what sort of bays it needs to dock in and the routes across the Oceans that find the fairest currents and fastest winds. Finally when a member becomes a Captain you can be assured they have the knowledge to act as they need to.
 
-The guild has little influence in Port Miere, due to their disdain for pirate, or even privateers. Within Scarlene they contend with the sailors hired by the Golden Princes for the prize routes.
+The guild has little influence in Port Miere, due to their disdain for pirates, or even privateers. Within Scarlene they contend with the sailors hired by the Golden Princes for the prize routes.
 
 ### Warsmiths
 

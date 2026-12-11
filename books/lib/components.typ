@@ -60,7 +60,8 @@
 }
 
 // A table of abilities to buy (a post-8th table): who may buy each, its
-// description and its cost. Each row is a post-8th ability (see power-row).
+// description and its cost. Each row is a post-8th ability (see power-row),
+// or the root-relative path of one's file (shared content, #161).
 // `t` is the table's name or number, for the index.
 #let ability-table(data, t) = {
   let col_widths = (17%, 70%, 13%)
@@ -73,7 +74,9 @@
       align(center + horizon)[*Description*],
       align(center + horizon)[*Cost*],
     ),
-    ..data.map(row => power-row(row, t)).flatten()
+    ..data
+      .map(row => power-row(if type(row) == str { yaml(row) } else { row }, t))
+      .flatten()
   )
 }
 

@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Torsland Dales
+id: torsland-dales-almanac
+description: |-
+  "The Heartlands are vast. They have more places than any one traveller could visit and more history than any one scholar could record."
+
+  The Torsland Dales lie in the lands between The Rest and [Halgar](#halgar). The area has been settled since long before the time of the Sallow Princedoms. Whether by chance or for some reason as yet unknown to scholars, the area has a high number of places of mystical power, where supernatural workings are easier to perform. Over the years this has drawn all manner of strange groups and individuals to the area – each wave of which has tended to drive out others then be displaced in turn. Some have survived in nooks and crannies and the many hidden places of these lands, but most are long gone, leaving only the ruins of their temples, towers or settlements.
+
+  The legacy of those leaves these as dangerous lands to live in. The easternmost valleys are the most settled and protected, with several villages apiece. Deeper into hills and away from the main trade routes, the lands quickly become unsafe for common folk to travel. Goblins, hobgoblins and ogres are common, but so too are magical beasts and other things left over from the days of the magiocracies and before.
+
+  ### The Local Nobility
+
+  House Gallen are straightforward types who see their primary duty as being to protect the people on their lands from supernatural threats. They take great relish in hunting some of the magical beasts to be found up in the wild hills – the Baron's manor house contains many stuffed creatures such as Owlbears, Manticores & Wyverns. The family relish their hobby and have started to travel throughout Primus in search of novel creatures to hunt. Occasional attempts to capture and domesticate such beasts have often gone badly. Given there are many undead within ruins in the area, some of the house have become quite adept at hunting them too – they like to be seen as the people to call on if you have a dangerous haunting or a tenacious undead that won't stay in the ground on your hands. The one group they have never had much luck dealing with are the Twilight Fae, which is a source of some frustration.
+
+  The household retainers have long grown used to bizarre duties such as rigging up huge cages and traps, attempting to lug siege weapons up into the hills, trying to ensnare flying creatures with grappling hooks, dragging around dead cattle to be used as bait and similar. The Baron maintains a particularly fearsome pack of hounds to help in hunts, some say they are close to wolves than hunting dogs.
+
+  ### The Ruins of Shendolave
+
+  The most famous of the ruined sites within the Dales. Shendolave was a large town during the period of the Magiocracies. It was turned mostly to rubble during the Chaos Wars and abandoned by any surviving inhabitants. As such it is a popular destination for both would be archaeologists and treasure hunters. The collapsed buildings and the tunnels beneath them spread over much of the valley. It is a dangerous place, with many of the wardings and bound guardian creatures of that era still present. Many of those go hunting for treasure there do not return and many more come back empty handed or with only some piece of rusty junk they would be lucky to exchange for a hot meal. But every so often some real treasure turns up, and that is enough to keep hopeful folk trying.
+
+  ### The Clans of the Dales
+
+  One the local traditions is that loose groups of families with distant blood or marriage ties still look on each other as relatives and allies. Each clan chief can call upon a good number of armed men and with the prevalence of mana and spiritual power in the region most have wizards or priests on hand too. They pay rent to the Baron and defer to his authority, but each has a lot of power on their own patch. Inter-clan feuds and the odd case of cattle or sheep rustling are common, but the Baron manages to keep a lid on anything more than the odd brawl.
+
+  #### Clan Kynnard
+
+  Descended from the former bodyguard of a sallow prince who retired here and taught his sons this skills, the members of Clan Kynnard have often made a living hiring themselves out as bodyguards. They make a point of staying out of political debates or passing judgement on those they guard. They are known also for being ready to turn up as an armed posse to help other clans being attacked by the local tribals – for this quite a few folks owe them a favour or two.
+
+  #### Weaver Mages
+
+  This being an area where sheep farming is a major industry, making this up into cloth and sewing it into clothing are also common. There is a tradition of wizardry among the clans that is skilled working magic into woollen goods and has a knack for scroll making due to the ready access to parchment. Magical items made from cloth are common – items of clothing, ritual mats, scarecrow like constructs.
+
+  #### Clan Cawsell
+
+  The Cawsells are one of the sheep farming clans to produce weaver mages. Of late they have been down on their luck a little after their flocks suffered from disease (and they claim raiding from the Gilfillans but they can't prove it). They spend a lot of time trying to guard their remaining flocks from the neighbouring goblins & ogres.
+
+  #### Clan Gilfillan
+
+  "Rich as a Gillfillan" is a common saying in the Dales. They grew rich by sheep farming & like the Cawsells have many weaver mages, but greatly increased their fortune by lending money to the less fortunate at steep rates. For this reason many of the locals dislike them and their flaunting of their wealth winds people up even more. (they are not an appropriate PC option at this time)
+
+  #### Clan Malloch
+
+  The Mallochs are builders. They claim to have lived in the area since the time of the Old Republic and to have built many of the structures throughout the Dales, even in the wilder lands. Ever friendly and frequently ready to help people fix things or put up a new structure – not just farmers' homes but wizards towers, little chapels and the like. The Mallochs have discovered that the clay in the area has supernatural properties and can be made into containers that trap spirits or elementals or figurines that are good for ritual foci. They sell these fairly freely and they are common throughout the area.
+
+  Their chief's home, called Stonehall, is ancient and was said to have been magically shaped from the hillside in a single night by the first members of the clan.
+
+  #### Clan Carnesir
+
+  Unusually for the local clans, these are mostly [fire elves](#evolution-races:fire-elf) and half fire elves. The clan is famed for its skill at cooking, especially fiery food. They own The Crackling Hearth Inn, to which people travel from miles around for its famed cooking. Their fiery natures infect all they do – they are quick tempered and often get into heated arguments that flare up quickly, but equally are quick to warm to new friends (or to fall passionately in love) Lovers of all things that explode, the clan have a sideline in the manufacture of fireworks and caches.
+
+  #### Clan Dalziel
+
+  A deeply religious clan, these are stern followers of [Lazar](#divine-guidance:lazar). Less friendly than most of that faith, they preach that happiness is a sin to be avoided. Pleasures of the flesh are to be scorned, including alcohol. They hate all forms of corruption and are deeply suspicious of all nobles.
+
+  *The rules for characters from the Torsland Dales are in* Evolution (Races).
+
+  ### Local Gods & Cults
+
+  *The local gods of the Dales are described in* Divine Guidance.
+
+  ### Other Groups and Places
+
+  #### The Halflings of Sweeteberry
+
+  Many [halflings](#evolution-races:halfling) live in the village of Sweeteberry and they are very popular with all around. They make and sell excellent food and high-quality beer, as well as tanis weed (and other herbal crops). They've also made a niche for themselves as problem-solvers locally. They've dug into all the tedious folk lore and are prepared to dress up as Morris dancers and prance around or whatever stupid thing is needed to drive off the hated twilight fae or protect the herds from scrote-bollock or willitbuggle and other such afflictions as plague the rural heartlands. They are quite adept at catching irritating thieving goblins and recovering stolen goods too.
+
+  #### The Twilight Fae
+
+  A perpetual bane upon the locals – some of the local faeries are masters of stealth and able to enter homes invisibly. Some unlucky people seem plagued by them and suffer no end of mischief, accidents and troubles at their hands. They can be quite vindictive creatures and have caused several deaths. The Baron's factor used to offer a bounty on them, but had to give up because no one could actually prove they'd killed one. They are not appropriate PCs at this time. The local peons have a great hatred of fae.
+
+  #### The Faeless Fair
+
+  Once per month, the village of Quarringheath holds a grand market day.
+
+  It is named in commemoration of the time the local clans grew especially tired of having the local faeries turn up on their doorstep wanting to play silly games and hired some mercenaries to seek out cold iron weapons and deal with them for good. Since then faeries have tended to stay out of sight.
+
+  The first market arose out of the mercenaries flogging off all the goods they looted from the dead fae, and since then the market has become known as the place to buy or sell unusual things.
+
+  While foodstuffs and mundane goods are sold, it specialises in the sale of more mystical goods. Alchemists and herbalists are common, Malloch pots and Weaver-mage parchments and cloths are sold. Often those who have been bold enough to venture into old ruins will sell whatever oddities they have dug up. Sometimes groups of would be archaeologists and tomb-robbers meet up here to plan an expedition into the wilder lands. It's known too as a place for adventurers to seek hire – the Baron's factor approves hires from local people under the authority of his hiring license. He assesses if those hired are competent for the job and not wanted by the law.
+
+  An unusual sport has grown up in that the local weaver mages often bring scarecrows to the fair and make them wrestle or fight, which is usually the subject of a lot of betting.
+
+  #### The Lekki Goblins
+
+  A cheerful tribe of [goblins](#evolution-races:goblins) that the followers of [Lazar](#divine-guidance:lazar) claimed to have redeemed and are trying to rehabilitate by getting them to do useful jobs. They came to the area from the groups of goblins around [Ickybiggle](#ickybiggle). They are grudgingly accepted in the area but often get blamed for anything going missing. Sometimes they forage the various old ruins and occasionally turn up something valuable to use or sell. Their skin colour is often blue or bluish green.
+
+  #### Ebonshade Goblins
+
+  More recent arrivals to the area, the Ebonshade goblins tend to pick on the Lekki goblins and push them about. The locals who can tell the difference view the Ebonshades as much more of a menace. The Ebonshades in turn get picked on by the hobgoblins.
+
+  #### Mages of Dunchcliffe Tower
+
+  The magus Taskel came to the Dales to pick through the ruins. He soon decided it was safer to delegate the dangerous activities and offered to train as apprentices any who were prepared to do the task of routing around in grubby and dangerous ruins for him. He's taught his students much about how to get some use out of old and drained artefacts and to distinguish treasure from trash. Of late the apprentices have had some success building golems out of old scrap and matching these against the weaver mages scarecrows at the Fair. Other wizards however tend to look down on them as grubby pikeys.
+
+  #### Gallowsmarsh
+
+  Many herbs growth thick in Gallowsmarsh, making it popular with potion makers, but travelling here is dangerous – the few humans who live here are skilled at hiding and ambushes and have little concern for the Baron's law or the wellbeing of travellers. If they were not enough, dangerous large insects infest the place and deeper in are said to be a tribe of man eating frog people.
+
+  #### The Eternal Earth
+
+  Rumoured to be based somewhere in the wild hills is a small druidic sect. They preach very odd beliefs concerning judging the dead – that the worthy should be preserved in stone in eternal commemoration of their glory and that they unworthy should rot away where they can feed the land. Some of the poorer locals accept their services as undertakers.
+
+  While many look on them as a bit weird, they are grudgingly tolerated for some recent helpful deeds – particularly their work in the spring of IM 1011 – there was a bad plague in the Dales and the members of the sect cleared away disease ridden bodies no one else wanted to risk touching & their assistance in IM 1013 in fighting off a hobgoblin raiding party that badly threatened the outlying village of Dwelme.
+
+  #### Harrowreve Field
+
+  The site of several major battles in the past, Harrowreve Field lies across the main route into the Dales from the Northwest (i.e. from the direction of Halgar). It covers a wide area, being the neck of the valley. The fords over the river here have been the scene of particularly fierce fighting many times. Not surprisingly the area is said to be haunted and travellers avoid it at night. A chapel to the local goddess [Sorcha](#divine-guidance:sorcha) is nearby and sometimes serves as a refuge for travellers who find themselves still in the area at nightfall.

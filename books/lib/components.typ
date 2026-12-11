@@ -577,6 +577,9 @@
     ))
   }
   prose(data.description, h1-level: heading-level - 1)
+  if "image" in data {
+    align(center, image(data.image, width: 70%))
+  }
 }
 
 // An entry built up in levels, each with its own requirement and effects (a

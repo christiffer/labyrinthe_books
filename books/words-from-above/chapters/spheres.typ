@@ -1,5 +1,6 @@
 #import "/books/lib/components.typ": titled-table
 #import "/books/lib/data.typ": each-file
+#import "/books/lib/markdown.typ": prose
 
 = Appendix II: Spheres
 
@@ -25,6 +26,14 @@
 )
 
 #for (folder, name) in spheres {
-  heading(level: 2)[#name]
+  if folder == "wayfinder" {
+    // Its own label: "wayfinder" is also the title of the sphere's table.
+    [#heading(level: 2)[#name]<wayfinder-sphere>]
+    prose(
+      "The Wayfinder sphere is only available to the [Wayfinder](#at-the-sharp-end:wayfinder) class from *At the Sharp End*.",
+    )
+  } else {
+    heading(level: 2)[#name]
+  }
   each-file(yaml("../data/_files.yaml"), "spheres/" + folder, titled-table)
 }

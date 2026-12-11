@@ -12,7 +12,7 @@ The city has long suffered attacks and endured assaults, but somehow always rema
 
 The city is dominated by two things, Religion and Trade (in that order), they might seem strange bedfellows but somehow it works.
 
-Unlike most cities, people are spread over it, living where they can find homes. This a reminder of the destruction caused by the Blade Wind, and the need for people to survive where they could.
+Unlike most cities, people are spread over it, living where they can find homes. This is a reminder of the destruction caused by the Blade Wind, and the need for people to survive where they could.
 
 The centre of the city is dominated by the Talthar Cathedral, constructed by Ignacious Mole at the end of the Second Age. Around it you will find the Citadel and the larger guilds within the city. The east of the city is home to the Bastion forces that set up here during the Myronese War, and their store houses. The entire area is geared for conflict and war. This has lessened in recent years, but the Barracks and support buildings remain in place if ever needed again.
 
@@ -30,7 +30,7 @@ Talthar dominates the city. Since the Cathedral was raised at the end of the Sec
 
 The Church flows through every aspect of the city's life, from the scribes to the courts, to trade.
 
-This is not to say other religions are not worshipped, there are shrines to St Michael, The Lady of the Stars, and Border, and other goodly faiths. Even the most faithful amongst the Talthar flock still recognising them as brothers or sisters in belief.
+This is not to say other religions are not worshipped, there are shrines to St Michael, The Lady of the Stars, and Border, and other goodly faiths. Even the most faithful amongst the Talthar flock still recognise them as brothers or sisters in belief.
 
 South of the river the city is different. There are no signs of religion, and speaking of it draws strong glares from people.
 
@@ -120,7 +120,7 @@ The lands of the city stretch 3 days south of the Alg, and to the west until the
 
 #### Gravely Village
 
-Set to the east of Alguz in the rocky ground that leads towards to the Braekens. The village was all but wiped out during the Myronese assault. With victory people are slowly returning and rebuilding their lives. By chance the goats the village bred and is famous for in local circles escaped into the hills and are slowly being recovered.
+Set to the east of Alguz in the rocky ground that leads towards the Braekens. The village was all but wiped out during the Myronese assault. With victory people are slowly returning and rebuilding their lives. By chance the goats the village bred and is famous for in local circles escaped into the hills and are slowly being recovered.
 
 #### Higher and Lower Dether
 
@@ -140,7 +140,7 @@ A place of old history and old magic, the Isle lies shrouded by a supernatural m
 
 Supposedly a ghostly place, a few of the older citizens recall that there had been an island of that name in the Alg, which once had been the site of ritual. Certainly there had been a scrap in the records that remained from the Night of Levity (and little indeed had survived that particular edict) that spoke of 'Master Gethaver's Tower' in connection with the Isle. One of the scribes recognised the name as having been one of the city's few Magriarchs.
 
-Under the current Centeriarch of Alguz the island has regained its power and if the rumours are true he is able to call upon the power of the island and the Great Alg from any of the rivers in the empire. Great magic can be cast there by the Centeriach and with the isle's aid he can bleed the entropy safely away on the tides of the Great Alg. It is also said that the island still holds what remains of the Oeldwych's forge from the First Age, this may even be where he worked his art on the Nagrech itself, but the truth has been lost in the mists of time.
+Under the current Centeriarch of Alguz the island has regained its power and if the rumours are true he is able to call upon the power of the island and the Great Alg from any of the rivers in the empire. Great magic can be cast there by the Centeriarch and with the isle's aid he can bleed the entropy safely away on the tides of the Great Alg. It is also said that the island still holds what remains of the Oeldwych's forge from the First Age, this may even be where he worked his art on the Nagrech itself, but the truth has been lost in the mists of time.
 
 #### Oller's Mill
 
@@ -152,17 +152,17 @@ Some wonder why the forest got its name. Some suggest it relates to the Troll Go
 
 #### Revelstone
 
-The populace of Revelstone is generally hard working and loyal, though not so much to Alguz, but to the group that have become the focus of their settlement. All bar a handful would be only too happy so sing their praises for the great deeds they've done. Of particular note is the trader Minray Wells, who heads up a consortium of traders from Revelstone and the surrounding area. He is great friends with all the council and is universally liked and well respected by the population. In times of need it is he and the council that they turn to for aid; so far doing such hasn't let them down. Most who know of such things would agree that were Revelstone to ever become a city, Minray would likely be the vessel of its spirit.
+The populace of Revelstone is generally hard working and loyal, though not so much to Alguz, but to the group that have become the focus of their settlement. All bar a handful would be only too happy to sing their praises for the great deeds they've done. Of particular note is the trader Minray Wells, who heads up a consortium of traders from Revelstone and the surrounding area. He is great friends with all the council and is universally liked and well respected by the population. In times of need it is he and the council that they turn to for aid; so far doing such hasn't let them down. Most who know of such things would agree that were Revelstone to ever become a city, Minray would likely be the vessel of its spirit.
 
 Famous also are the Revelstone Watch, a large proportion of whom are extremely large and bulky rock trolls, apparently rescued from elsewhere by the actions of the council. Whatever might be said of them, they're loyal, and like Roxton, the local troll who holds the bridge over the Alg that gave the town its original name, strong, dependable and tough.
 
-Events in recent years have seen the outlying villages and surrounding forest flung into the mittlenacht and then 'rescued', the integration of The Brazen Gnoll tribe into the community at large, after the death of their enslavers and the beating back of an alliance between the fanatical Valesial Reavers and the daemons of the Idrissi Wastes; both who seek to claim the city and whatever prizes might lie within and beneath it as their own. That most of the populous are unaware of the Idrissi is besides the point, that the council have saved them from dark and terrible beasts is well known.
+Events in recent years have seen the outlying villages and surrounding forest flung into the mittlenacht and then 'rescued', the integration of The Brazen Gnoll tribe into the community at large, after the death of their enslavers and the beating back of an alliance between the fanatical Valesial Reavers and the daemons of the Idrissi Wastes; both who seek to claim the city and whatever prizes might lie within and beneath it as their own. That most of the populace are unaware of the Idrissi is beside the point, that the council have saved them from dark and terrible beasts is well known.
 
 #### Telmens Slope
 
 The home of the Talthar Abbey. It was a small farming village until the Abbey was built. Now it has grown around the ever expanding Abbey. The old farm still remains, though it is now used by the Abbey to sustain itself.
 
-Beyond just being an abbey the village houses the Illuminators, gifted monks that write texts for the rich and powerful from Alguz and beyond. It is also home to the Abbey Dons, educated men of the faith that provide education the Senior Guildsmen's children, and the Nobility.
+Beyond just being an abbey the village houses the Illuminators, gifted monks that write texts for the rich and powerful from Alguz and beyond. It is also home to the Abbey Dons, educated men of the faith that provide education to the Senior Guildsmen's children, and the Nobility.
 
 Finally, unlike most cities, the Scribes of the City are situated here, producing the tallies and records using rites different to those found elsewhere.
 
@@ -174,7 +174,7 @@ At the end of Amora's reign the city was one of the weaker cities in the Empire.
 
 #### Talthar Manifests
 
-The Church of Talthar established itself within the city with the blessing of Houses Omacron and Saul. This lead to the construction of the Great Cathedral, and by the end of 1002 the faith the citizens had in Talthar and the hope he gave them caused his presence to be felt and he became the first Divinity to manifest his power on Primus in over a century.
+The Church of Talthar established itself within the city with the blessing of Houses Omacron and Saul. This led to the construction of the Great Cathedral, and by the end of 1002 the faith the citizens had in Talthar and the hope he gave them caused his presence to be felt and he became the first Divinity to manifest his power on Primus in over a century.
 
 #### The Blade Wind
 
@@ -200,9 +200,9 @@ At the end of 1008 the faith in Talthar had grown so much that during the Final 
 
 The people rejoiced, even though many of the Guilds' rituals ceased to function. The result was the guilds turned to the Artisans and began to use their techniques. While slower they proved sturdy and effective.
 
-However not all were happy. The Nobility complained they had not been spoken to, some even said it was theft. The Senate declared it to an Attack on the Empress.
+However not all were happy. The Nobility complained they had not been spoken to, some even said it was theft. The Senate declared it to be an Attack on the Empress.
 
-What followed was threat and discussion until the Dawn on 1009 when a ritual was enacted to return the City to the Realm of Glass. However, through the congruent actions of the Talthari at the same time, Heaven's touch remains and is felt by all.
+What followed was threat and discussion until the Dawn of 1009 when a ritual was enacted to return the City to the Realm of Glass. However, through the congruent actions of the Talthari at the same time, Heaven's touch remains and is felt by all.
 
 #### The Myron Attacks 1009 to 1015
 

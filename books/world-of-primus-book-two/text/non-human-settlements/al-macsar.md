@@ -1,4 +1,4 @@
-Across the Labyrinthian Empire as well as the recognised Imperial Cities there the settlements of the other races. While the Tribes live, for the most part, in the Untamed Lands the Dwarves, Elves, Ancient Folk, and even Haflings have found their own homes.
+Across the Labyrinthian Empire as well as the recognised Imperial Cities there are the settlements of the other races. While the Tribes live, for the most part, in the Untamed Lands the Dwarves, Elves, Ancient Folk, and even Halflings have found their own homes.
 
 Some of these form part of the Empire; others stand separate to it, nations in their own right.
 

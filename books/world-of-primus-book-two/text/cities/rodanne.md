@@ -74,7 +74,7 @@ The merchant quarters, like much of the city, have seen a regeneration over the 
 
 ### Craft Guilds of Note
 
-The city has had some time of being re-joined back to Primus; business and crafting has grown steadily, being situated within the heartlands central in the Empire has helped in attracting business from other cities such as Halgar including foreign investors. A collection of river villages spread over the rural lands hold milling communities using the grand river that flows in and out of the city to produce plenty of quality flour. The extensive mines running under the city is still active producing large volumes of iron & gold with which the crafters produce an abundance of exotic wares sold along the parade of markets or anything else that is demanded, the skills of crafters from the city currently mainly focus towards the supernatural including scrolls, artefacts and ritual paraphernalia, knowledge and skill passed down from the Magriarchal era.
+The city has had some time of being re-joined back to Primus; business and crafting has grown steadily, being situated within the heartlands central in the Empire has helped in attracting business from other cities such as Halgar including foreign investors. A collection of river villages spread over the rural lands hold milling communities using the grand river that flows in and out of the city to produce plenty of quality flour. The extensive mines running under the city are still active producing large volumes of iron & gold with which the crafters produce an abundance of exotic wares sold along the parade of markets or anything else that is demanded, the skills of crafters from the city currently mainly focus towards the supernatural including scrolls, artefacts and ritual paraphernalia, knowledge and skill passed down from the Magriarchal era.
 
 ### City Within the Empire
 
@@ -82,7 +82,7 @@ The city is getting used to being back in the Empire, just as much as the Empire
 
 ### Structures of Note
 
-Architecturally speaking Rodanne is a glimpse 50 year into the past – with designs and construction methods of that era in abundance - giving it a very magriarchal feel - almost everywhere the eye can see. In most cases this has been restored to some of its former glory where possible – although in some cases rebuilt, or heavily fortified. It is rumoured that the Trantelapemacon is still active and very much part of the city (ritually tied in place) – its location a carefully guarded secret known only to the governor and selected council members. The Sacred Heart Temple, as large as many Cathedrals across the Empire though the years gone from Primus have weakened the consecrations there.
+Architecturally speaking Rodanne is a glimpse 50 years into the past – with designs and construction methods of that era in abundance - giving it a very magriarchal feel - almost everywhere the eye can see. In most cases this has been restored to some of its former glory where possible – although in some cases rebuilt, or heavily fortified. It is rumoured that the Trantelapemacon is still active and very much part of the city (ritually tied in place) – its location a carefully guarded secret known only to the governor and selected council members. The Sacred Heart Temple, as large as many Cathedrals across the Empire though the years gone from Primus have weakened the consecrations there.
 
 Other places you may wish to visit include; mining fields, the amazing gardens, the gold mines, the palace, Old Town, North Square, grand river, River Parade, the new town, University Square, and Tower of Magic.
 
@@ -106,7 +106,7 @@ Now it stands as a simple tavern where people can get a drink and stew, and swap
 
 Perhaps the most prevalent noble family in Rodanne was House Kilgrave, themselves much like the city having since faded somewhat from memory.
 
-They had strong links to the city, with their main residence being an impressive manor house right in the centre of Old Town. – they also owned property in the merchant district as well as other interests in the Universities and along River Parade.
+They had strong links to the city, with their main residence being an impressive manor house right in the centre of Old Town – they also owned property in the merchant district as well as other interests in the Universities and along River Parade.
 
 According to records, they were champions of the common man before the city's corruption and often held parades, fetes and carnivals for the poor.
 

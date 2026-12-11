@@ -14,13 +14,13 @@ Deep in the south-eastern area of Sellaville is a vast and ancient burial ground
 
 ## Bromsgrove
 
-Sitting in the south on the Empire, close to the Kiresh Mar pass the Barony gained famed in the early part of the Age. Mercenaries uncovered a plot being spun by a Schtoy Baron, Fey Prince, and several local lords to overthrow and kill Duke Batholomew and blame the killing on the Baronies. The man at the centre of the plot, Baron Bromsgrove was unveiled and defeated. The Barony passed to Nathaniel, who became its Baron.
+Sitting in the south of the Empire, close to the Kiresh Mar pass the Barony gained fame in the early part of the Age. Mercenaries uncovered a plot being spun by a Schtoy Baron, Fey Prince, and several local lords to overthrow and kill Duke Batholomew and blame the killing on the Baronies. The man at the centre of the plot, Baron Bromsgrove was unveiled and defeated. The Barony passed to Nathaniel, who became its Baron.
 
-The Barony, close to the Brandins, still forms a point of strategic importance for the Empire. And mercenaries regular travel there to head into the Brandins and hunt great beasts said to reside there.
+The Barony, close to the Brandins, still forms a point of strategic importance for the Empire. And mercenaries regularly travel there to head into the Brandins and hunt great beasts said to reside there.
 
 ## Eldith
 
-The Barony of Eldith is found in the south west corner of the Empire. It shares its southern border with Schtoy of the Baronies, however running across the no-man's land between them are the tall and imposing Brandin Mountains with few passes through. Schtoy was known for raiding frequently cross the mountains in such of plunder. Two weeks walk to the east is the closest Imperial City of Sellaville. Walking north out of the Barony you will soon enter the barren misty lands of the Barrowdells.
+The Barony of Eldith is found in the south west corner of the Empire. It shares its southern border with Schtoy of the Baronies, however running across the no-man's land between them are the tall and imposing Brandin Mountains with few passes through. Schtoy was known for raiding frequently cross the mountains in search of plunder. Two weeks walk to the east is the closest Imperial City of Sellaville. Walking north out of the Barony you will soon enter the barren misty lands of the Barrowdells.
 
 Eldith itself is largely covered by forest that spreads from the Brandin Mountains, named the Evergreen Forest, it was a dark and beautiful place once. At the centre of the Forest is the Tree of Life, a huge oak that towers above all other trees, and some ten miles from it, still surrounded in forest, lies the village of Evergreen itself now a refuge for the Old Ways.
 

@@ -4,7 +4,7 @@
 **Traditional – None, it is a young city.**\
 **Modern – A star over a stylised city**
 
-The city was founded at the end of the Second Age by the Church of the Lady of the Stars, lead by Basil and Darig. Little more than a large village next to the great fort of the Templars of the Lady of the Stars, the church invested considerable time and effort to grow the city, drawing the faithful from across the Empire, and beyond, to the fledgling city.
+The city was founded at the end of the Second Age by the Church of the Lady of the Stars, led by Basil and Darig. Little more than a large village next to the great fort of the Templars of the Lady of the Stars, the church invested considerable time and effort to grow the city, drawing the faithful from across the Empire, and beyond, to the fledgling city.
 
 While nervous at first the Senate recognised the new City and it began to grow.
 
@@ -14,9 +14,9 @@ Today it stands as a beacon of the faithful, an almost idyllic setting with lush
 
 The city is a simple place. Still young it has the feel of something that is evolving and still growing. A centre square sits where the original hamlet was, the houses that formed the hamlet replaced with guild halls, and the City's Citadel. Sitting in this square can also be found the Cathedral to the Lady of the Stars. At the centre of this square is the original well of the hamlet of Gothiel.
 
-The city then expands like a star burst. It can be mapped by four grand temples to the Lady, built a couple of miles from the cathedral. One to the north, one south, and the others east and west. They city has long since passed them, changing from the out skirts to the suburbs, and now to almost the heart of the city.
+The city then expands like a star burst. It can be mapped by four grand temples to the Lady, built a couple of miles from the cathedral. One to the north, one south, and the others east and west. The city has long since passed them, changing from the out skirts to the suburbs, and now to almost the heart of the city.
 
-While planned to a degree the city evolved and Guilds built Halls close to their workers or attracted craftsmen to where they had established their halls, so unlike some cities there is a not a street for guilds, or a street where the merchants gather. Instead the winding paths lead to small markets in squares, and the occasional larger market.
+While planned to a degree the city evolved and Guilds built Halls close to their workers or attracted craftsmen to where they had established their halls, so unlike some cities there is not a street for guilds, or a street where the merchants gather. Instead the winding paths lead to small markets in squares, and the occasional larger market.
 
 The keen eye will see the signs of the city walls expanding, being torn down in some cases and rebuilt further out.
 
@@ -82,13 +82,13 @@ Ignatious famously arrived here and asked for a Gothiel Tea. Without looking he 
 
 #### The Bow and Sword
 
-The meeting place for the Far Rangers when they come to the city. Quiet and secluded, off the main streets. Rather than stables the tavern as space for restringing bows, and sharpening swords.
+The meeting place for the Far Rangers when they come to the city. Quiet and secluded, off the main streets. Rather than stables the tavern has space for restringing bows, and sharpening swords.
 
 ### The Nobility of the City
 
 For the most part high nobility have avoided the city, accepting it as a place of religion. Those that are present are mostly cousins with minor links to the major houses that worship the Lady of the Stars. However a few Houses have set up residence here.
 
-House Eldenhale live in the village of Ockley outside the city, and own large parts of the rural lands of the city. They have lived in the area from when the area was part of Bidlteve, and so Kessleharn.
+House Eldenhale live in the village of Ockley outside the city, and own large parts of the rural lands of the city. They have lived in the area from when the area was part of Bildteve, and so Kessleharn.
 
 House Silvertree arrived as the city was being formed, devoted followers of the Lady they have offered their support to the city from the very beginning.
 
@@ -102,9 +102,9 @@ Unlike a lot of cities the Kallah do not always follow the pattern of being simp
 
 The city has a clear view of mercenaries, driven by its faith. Those that serve the Lady of the Stars, or are heroes are welcomed. They will always be able to find a tavern willing to listen to their tales, or a place to lay their head between vanquishing the Lady's enemies.
 
-Those that follow a darker path tend to find themselves driven from the city, lucky if they escape with their 3000 grulls intact after their days work.
+Those that follow a darker path tend to find themselves driven from the city, lucky if they escape with their 3000 grulls intact after their day's work.
 
-Mercenaries of the city fall into a similar vein, either great Heroes that were bought up on tales of Basil, Darig, Triton, Sayreon, and Sunshine or people fleeing a city they have no love for and that has no love for them.
+Mercenaries of the city fall into a similar vein, either great Heroes that were brought up on tales of Basil, Darig, Triton, Sayreon, and Sunshine or people fleeing a city they have no love for and that has no love for them.
 
 ### The Rural Lands and Places of Note
 
@@ -112,11 +112,11 @@ Gothiel's strength is in the rural lands. It has a large number of settlements s
 
 Perhaps the key feature however is the Greenwood. A large forest that stretches for miles across the north of the city, down the west and looping south to almost form a full circle. While there are breaks in it, sometimes half a day's walk, the entire wood is one. It is home to several large settlements, and many small communities. In the northern reaches sits an Abbey to the Lady of the Stars. It is also said that the wood, for those that know where to look, is home to gates to an array of fey realms.
 
-Beyond these small settlements a reasonable number of larger villagers and towns have established themselves.
+Beyond these small settlements a reasonable number of larger villages and towns have established themselves.
 
 #### Flayder's Field
 
-A village near the Greenwood, to the west of the city, that specialises in lumber. It is also home to the often retired, but not always, Darig of the Lady. When not engaged in the city he can often to be found here.
+A village near the Greenwood, to the west of the city, that specialises in lumber. It is also home to the often retired, but not always, Darig of the Lady. When not engaged in the city he can often be found here.
 
 #### Ockley Village
 
@@ -140,7 +140,7 @@ Both are lumber towns to the south of the city. Home to temples to the Lady of t
 
 #### Welson
 
-The eastern most town is Welson. A trade hub almost, this is where the scores of farms around it bring their produce to send to the city markets. The town itself has its own farms, but alot of the industry is based on the movement of goods, and the taverns needed to let people discuss such important matters.
+The eastern most town is Welson. A trade hub almost, this is where the scores of farms around it bring their produce to send to the city markets. The town itself has its own farms, but a lot of the industry is based on the movement of goods, and the taverns needed to let people discuss such important matters.
 
 ### The City's Third Age History
 
@@ -152,7 +152,7 @@ This first challenge to face the city came in late 1007. A great force of silver
 
 #### Magefold Appears
 
-In was early summer in 1013 when Magefold mount re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
+It was early summer in 1013 when Magefold mount re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
 
 #### The Pine Attack
 

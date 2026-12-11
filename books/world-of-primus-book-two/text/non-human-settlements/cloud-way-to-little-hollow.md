@@ -2,7 +2,7 @@
 
 For many years, Shiwan Khan of the Ancient Folk laboured in the Cloud Way to make the pass in the Brandins between the Empire and the Baronies a safe trade route.
 
-He has tirelessly worked to rebuild the considerable fortifications in the pass, and has establishing a strong Mountain Guard (an organised troop of Rangers, Dwarven Warriors and trusted Ancient Folk that patrol the pass making it safe for travellers from both the Empire and the Baronies).
+He has tirelessly worked to rebuild the considerable fortifications in the pass, and has established a strong Mountain Guard (an organised troop of Rangers, Dwarven Warriors and trusted Ancient Folk that patrol the pass making it safe for travellers from both the Empire and the Baronies).
 
 Historically the fearsome Wyverns of the Brandins have caused havoc with travellers attempting to use the Cloud Way, but Shiwan Khan has spent time mastering their kind, working with them to ensure safe passage for all that mean no harm to them.
 
@@ -20,7 +20,7 @@ The only port on the Island, and the main settlement. It is home to maybe 300 pe
 
 #### Fort Fallen Claw
 
-Set watching over the sea approach the old fort was designed warn of incursions by sea, or air. While no longer manned as it once was there is still a small guard there
+Set watching over the sea approach the old fort was designed to warn of incursions by sea, or air. While no longer manned as it once was there is still a small guard there
 
 #### Pine Lake
 
@@ -32,7 +32,7 @@ A set of caves upon the island that lead deep into the earth. It is here that th
 
 ## Dem' Oristel
 
-Deep within the fens around Rothril lie entrances to a thousand miles of twisting interconnected caves, snaking their way through the damp rock of the area. Some are man-made, but most are the natural fissures that snake throughout the Empire. The surface lands crawls with ghouls, trolls, orcs and the giant insect-like creatures native to the area.
+Deep within the fens around Rothril lie entrances to a thousand miles of twisting interconnected caves, snaking their way through the damp rock of the area. Some are man-made, but most are the natural fissures that snake throughout the Empire. The surface lands crawl with ghouls, trolls, orcs and the giant insect-like creatures native to the area.
 
 A mile and more beneath the surface however, and the spider-webs start to appear along with a wide variety of interesting mushrooms and faintly luminescent plants, marking the beginnings of the Drowe city of Dem'Orristal.
 
@@ -70,14 +70,14 @@ Little Hollow is a halfling village located in rural Alguz. It can be found mid-
 
 Like most of the halfling folk, the inhabitants of Little Hollow are quite content with the quiet country living, and company of their own kind. Keeping themselves mostly to themselves – with the occasional trip to the big folk markets and tavern in Thannet (they sell beer in pints there you see).
 
-They also have intermittent visits from priests and mages of the Grand Abbey, all of whom seemed to have a liking for the "meditative" qualities of the Little Hollow pipe weed – which is all well and good, as long as the big folk keep out of things that don't concern them. It's not unknown for other fold like dwarves and even elves to visit during the Ale Festival.
+They also have intermittent visits from priests and mages of the Grand Abbey, all of whom seemed to have a liking for the "meditative" qualities of the Little Hollow pipe weed – which is all well and good, as long as the big folk keep out of things that don't concern them. It's not unknown for other folk like dwarves and even elves to visit during the Ale Festival.
 
 Little Hollow itself is the neat and domestic home to around 250 to 300 halflings, numbering all manner of professions from farmers to smiths, tinkers to toymakers, chandlers and tailors. Locals pride themselves on their pipe weed, although making home brew is another favourite past time.
 
-There is a town council who generally follow the "If it's not broken, then it don't need fixing" school of governance, and also the woman's circle, which although it doesn't hold any power as such is itself – has been described as "Nothin' short of a force o' nature" by more than one male resident (usually if they have any sense – very quietly). They are unofficially responsible for the bustling - and ever expanding Little Hollow social calendar.
+There is a town council who generally follow the "If it's not broken, then it don't need fixing" school of governance, and also the women's circle, which although it doesn't hold any power as such is itself – has been described as "Nothin' short of a force o' nature" by more than one male resident (usually if they have any sense – very quietly). They are unofficially responsible for the bustling - and ever expanding Little Hollow social calendar.
 
 There is also one Shire Reeve who works every other Tuesday and Thursdays, and a gaol – which is usually full to the brim (of home brewing equipment, or pipe weed drying racks).
 
-Following the manifestation of Talthar, and the Final Dawn's of IM 1008, where Governor Bogginson's ritualism took Alguz and its environs outside of the Realm of Glass, and IM 1009 with the completion of the Stairway to Heaven – things changed – and all could feel the presence of Talthar further as hope filled the already mostly cheery hearts . Since then, many in Little Hollow have found faith to some degree or another, and there is also a neatly tended way-shrine to the seven aspects of Talthar on the village green.
+Following the manifestation of Talthar, and the Final Dawns of IM 1008, where Governor Bogginson's ritualism took Alguz and its environs outside of the Realm of Glass, and IM 1009 with the completion of the Stairway to Heaven – things changed – and all could feel the presence of Talthar further as hope filled the already mostly cheery hearts . Since then, many in Little Hollow have found faith to some degree or another, and there is also a neatly tended way-shrine to the seven aspects of Talthar on the village green.
 
 Within Little Hollow there are several taverns, and eating establishments, The Green Carrot Tavern, The Ale 'n' Thistle Inn, The Baited Badger Public House and Hostelry, and the popular The Pie Hole.

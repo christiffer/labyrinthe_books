@@ -12,7 +12,7 @@ The city is a small one. The southern quarter dominates the city as it holds the
 
 ### Life in the City
 
-The people of the city have had a hard life, perhaps only second to Sellaville though they would dispute that. The continual presence of the ’Nacht makes it difficult to establish much beyond the city walls. Those that live here remain for three reasons. A loyalty to the city, they were often amongst the founders of the settlement and feel it is their duty to see it through. That they are Smugglers, Pirates, or Privateers, and the city allows them to continue their trade and grow rich. And the most common is that they are stuck here. They can't afford to leave, and so are forced to eek out their existence here.
+The people of the city have had a hard life, perhaps only second to Sellaville though they would dispute that. The continual presence of the ’Nacht makes it difficult to establish much beyond the city walls. Those that live here remain for three reasons. A loyalty to the city, they were often amongst the founders of the settlement and feel it is their duty to see it through. That they are Smugglers, Pirates, or Privateers, and the city allows them to continue their trade and grow rich. And the most common is that they are stuck here. They can't afford to leave, and so are forced to eke out their existence here.
 
 Even with these problems though people do survive. Fish from the ocean, root vegetables grown by the farms, and even herbs that manage to survive in the barren rural lands.
 
@@ -44,7 +44,7 @@ The city has never managed to develop significant Craft Guilds as it is very dif
 
 Despite the close ties of the previous governors to the Empire the city has never really been part of it. Perhaps because of the lawless nature of its people, or because of the distance. It accepts they rule over it, and expects their aid when needed.
 
-Perhaps only Deci is less Imperial that Miere.
+Perhaps only Deci is less Imperial than Miere.
 
 ### Structures of Note
 
@@ -76,7 +76,7 @@ Open to, and indeed encouraging of, mercenaries the place has a warm feel to it,
 
 The City has never had significant noble attention. Being so distant from the Capital, and having little real value people shunned it. Indeed the majority of the Island defaulted to the Baron of the Isle, because no one else wanted it.
 
-The few nobles that had a presence in the city left in 1016 to avoid the threat possessed by Salas the Deep. None have returned yet, and unless there is a significant change it is unlikely they will.
+The few nobles that had a presence in the city left in 1016 to avoid the threat posed by Salas the Deep. None have returned yet, and unless there is a significant change it is unlikely they will.
 
 ### The Kallah of the City
 

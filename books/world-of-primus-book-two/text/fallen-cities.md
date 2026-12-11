@@ -6,7 +6,7 @@ Built on what was the Armastas (which later emerged to be a holy site to the tri
 
 However a little over a decade later it would all end. Salas the Deep launched an attack upon Port Miere over the Dawn of 1016. As part of his plan he sought to drain the power of the Green Dragon with a crushing tidal wave.
 
-Fortunately the gathered mercenaries prevent the theft of power, but the City of Keys was still struck by the tidal wave. The people had been ritually taken to safety, but the City itself was left a ruin. Over the next year the power faded and at the Dawn of 1017 so did the City Spirit.
+Fortunately the gathered mercenaries prevented the theft of power, but the City of Keys was still struck by the tidal wave. The people had been ritually taken to safety, but the City itself was left a ruin. Over the next year the power faded and at the Dawn of 1017 so did the City Spirit.
 
 ## Gileenum
 
@@ -14,7 +14,7 @@ A powerful port, and until the birth of Port Miere the only one on the North Eas
 
 The city however suffered a terrible ritual backlash at the end of the Second Age. No one is certain what caused it but the city was laid to waste.
 
-Over the new few years the city became a hive of pirates, smugglers, and cutthroats.
+Over the next few years the city became a hive of pirates, smugglers, and cutthroats.
 
 That is until the end of 1014. As the year ended mercenaries gathered to fight against a threat posed by a demonic force called the Xiota. In defeating the demonic forces the City Spirit was slain. Over the next year competing forces sought to claim control of the city until in December a great ritual was done invoking the power of the angels to grant the new spirit strength. The City Spirit was reborn, but changed. With it the city has slowly changed. The pirates have begun to fade, and pilgrims travel here seeking the closeness of the Angels.
 

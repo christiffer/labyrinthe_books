@@ -6,7 +6,7 @@ Secundus hangs slightly out of phase with Primus, an alternate version of the wo
 
 Secundus is a shadowland, full of dark forests, rolling hills and hundreds if not thousands of isolated enclaves of all kinds of horrors possibly dreamed into being by the night terrors of peons or by misguided cults. The people of Secundus believe that they sit upon Primus, and the world they live on believes it too.
 
-Scholars, on both planes, have long debated why Secundus exists. The most common theory, which has little direct evidence to support it but plenty of conjecture, is that when the First Age ended an event occurred and caused a mirror of Primus to be created. Separate but linked. It is from there that the worlds took different paths. They same scholars also suggest that the Mittlenacht is the result of this ritual, but again proof is limited.
+Scholars, on both planes, have long debated why Secundus exists. The most common theory, which has little direct evidence to support it but plenty of conjecture, is that when the First Age ended an event occurred and caused a mirror of Primus to be created. Separate but linked. It is from there that the worlds took different paths. The same scholars also suggest that the Mittlenacht is the result of this ritual, but again proof is limited.
 
 ## Mittlenacht
 

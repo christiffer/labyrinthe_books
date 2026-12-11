@@ -26,7 +26,7 @@ The north of the city is where the people live. While walking through the street
 
 The centre of the city. The quarter sits upon a large hill that has been built upon so the quarter travels up rather than along. Home to the nobles and the seat of the city's council. The higher you travel the more important the people that reside there.
 
-And then finally across the city are tunnels that lead down, below (often through) the sewers. Some are long and reach down to the Undercity, most however stop in the lower quarter. A place where those driven from the surface hide; people that have turned on Deci or lost in a gang war. Those touched by entropy and twisted so they fear to show their faces in the city. The place is a near lawless sprawl of the strong surviving and the weak failing. Small hubs, or groups form only be driven away by the next group to arrive.
+And then finally across the city are tunnels that lead down, below (often through) the sewers. Some are long and reach down to the Undercity, most however stop in the lower quarter. A place where those driven from the surface hide; people that have turned on Deci or lost in a gang war. Those touched by entropy and twisted so they fear to show their faces in the city. The place is a near lawless sprawl of the strong surviving and the weak failing. Small hubs, or groups form only to be driven away by the next group to arrive.
 
 ### City and Religion
 
@@ -40,7 +40,7 @@ The greatest religion, if it can be called that, of the city is the Black Dragon
 
 ### Law and Order
 
-The Deci watch are a strange bunch. There more for show, and to make sure things don't go too far. Solving crimes, unless directly told to, isn't part of their daily activities. Indeed it is more common to see them taking their cut from the gangs to allow them to keep working.
+The Deci watch are a strange bunch. They're more for show, and to make sure things don't go too far. Solving crimes, unless directly told to, isn't part of their daily activities. Indeed it is more common to see them taking their cut from the gangs to allow them to keep working.
 
 However when someone goes too far they will hunt them, find them, and bring them to Deci Justice. As a result the magistrate's courts have little real work to do. Few are taken before them for trial, as Deci Justice is swift and final.
 
@@ -52,7 +52,7 @@ Aside from ores the city also produces some of the finest weapons and armour out
 
 ### Craft Guilds of Note
 
-The city is home to the One Hundred Guilds, while some doubt there are truly one hundred guilds now the term still remains. The most powerful of the guilds include those associated with Mining, and the Warsmiths. The Silver Smiths, skilled ritualist, have their centre within the city. Even the Glass Makers are represented.
+The city is home to the One Hundred Guilds, while some doubt there are truly one hundred guilds now the term still remains. The most powerful of the guilds include those associated with Mining, and the Warsmiths. The Silver Smiths, skilled ritualists, have their centre within the city. Even the Glass Makers are represented.
 
 Perhaps the most feared of the Hundred however is the Assassins Guild. Incredibly open about their presence in the city and their activities they have a large, grand, hall in the city. Those that have been in have said how much smaller on the inside it seems...
 
@@ -64,7 +64,7 @@ The city remains part of the Empire as much for it being too much effort to leav
 
 The city is home to the Grand Palace of the One Hundred Guilds, and the Guild Halls that come with it. An impressive set of buildings that dominated the Eastern Quarter.
 
-The Horned Serpent, Cathedral to the Black Dragon, sits in the Northern Quarter, and can only be entered at night, or in total darkness. During the day a faint shadow can be seen where the building would be. Atop the central quarter sits the Noble Spire, a powerful ritual building where the nobles of the city can meet in peace and safety to discuss matters of important. The most famous street in Deci is in Cheapside, Stab Street, a place where people can come and trade information in safety.
+The Horned Serpent, Cathedral to the Black Dragon, sits in the Northern Quarter, and can only be entered at night, or in total darkness. During the day a faint shadow can be seen where the building would be. Atop the central quarter sits the Noble Spire, a powerful ritual building where the nobles of the city can meet in peace and safety to discuss matters of importance. The most famous street in Deci is in Cheapside, Stab Street, a place where people can come and trade information in safety.
 
 ### Taverns
 
@@ -92,7 +92,7 @@ Favoured by those with business in, or related to, the Undercity or the Black Dr
 
 Whilst the city was under Drowe occupation Magus Valaine conducted his daily business out of this establishment.
 
-Since peace returned the tavern has returned to his previous use, a meeting spot where differing groups can meet to talk, away from the eyes of the Undercity.
+Since peace returned the tavern has returned to its previous use, a meeting spot where differing groups can meet to talk, away from the eyes of the Undercity.
 
 In mid-1017 a new owner took control of the establishment. A Drowe, of almost non-descript appearance. When he first entered the common room silence descended and everyone looked into their cups. His visits have become less frequent since then, and the regulars have become used to the chill he sends down their spines.
 
@@ -116,7 +116,7 @@ However, despite all of the troubles of the Third Age the Deci Kallah are still 
 
 The city is loved, and loathed by mercenaries. Either they flock here for the work, the easy grulls, and the moral free problems that can be solved for 3000 grulls. Or they travel to try and stop the injustices that are part of everyday life in the city of darkness.
 
-The city itself welcomes mercenaries with open arms, the taverns gladly accept their grulls. Perhaps the only people that have a problem are those that come to city seeking to purge evil from the city.
+The city itself welcomes mercenaries with open arms, the taverns gladly accept their grulls. Perhaps the only people that have a problem are those that come to the city seeking to purge evil from the city.
 
 ### The Rural Lands and Places of Note
 
@@ -178,7 +178,7 @@ Deci has always had a rich and varied history. It is hard to relate everything t
 
 #### Black Jack (1006)
 
-The 1006 the Gang Lord Black Jack rose to power. Seeking to claim control of the city he began to crack down on other gangs and groups. Any that didn't bow to him were crushed. It was late 1006 that to prove his power he set fire to Cheapside and burnt the quarter to the ground. Even today the scars of his actions can be seen. When the destruction of Cheapside failed to bring the city to heel he commenced the great slaughter of the heads of other gangs, guilds, and anyone that might stand against him.
+In 1006 the Gang Lord Black Jack rose to power. Seeking to claim control of the city he began to crack down on other gangs and groups. Any that didn't bow to him were crushed. It was late 1006 that to prove his power he set fire to Cheapside and burnt the quarter to the ground. Even today the scars of his actions can be seen. When the destruction of Cheapside failed to bring the city to heel he commenced the great slaughter of the heads of other gangs, guilds, and anyone that might stand against him.
 
 Claiming the title of King it was in late 1007 that the city of Deci, fronted by Jander and Troy, stood against him and attacked his forces. Late in the evening he was seen floating above the city dripping with entropy from ritual assaults only to be struck by lightning and killed.
 
@@ -198,7 +198,7 @@ Over the next four months as the nature of the city changed the City Spirit spli
 
 In mid-1015 Radah returned to the city. Deciding he would side against the Drowe he began taking actions to hunt down the Drowe city spirit, and even the Kallah Lord.
 
-After a year of work in April 1016 the final dice were thrown. Radah and his allies enacted a ritual to slay the Drowe's City Spirit, while others, lead by Tangle, sought to bring peace.
+After a year of work in April 1016 the final dice were thrown. Radah and his allies enacted a ritual to slay the Drowe's City Spirit, while others, led by Tangle, sought to bring peace.
 
 What happened next remains unclear and confused. The Kallah Lord of the Drowe withdrew from the conflict. The old City Spirit, referred to only as Jim was slain again. Then after the ritual to weaken the Drowe City Spirit was completed Tangle slew it claiming its power. Within weeks the Drowe returned to their own city, with only a few remaining.
 

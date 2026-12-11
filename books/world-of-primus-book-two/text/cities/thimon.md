@@ -16,7 +16,7 @@ The east of the city has been turned over to markets, trade, and store houses. I
 
 The north of the city is home to the slums. When the Rat Wars happened people lost much, and were forced to flee to the north of the city. They all found homes, even if just old shops, or converted store houses. Since then the poor of the city have been unable to rise out of the slums, excepting a fortunate few.
 
-The west of the city is virtually empty. Old homes lie unused and in decay, those that can afford to move here do and live in relative luxury. In recent years the City and it's Nobility has started repairing these homes so those that wish to can move out of the slums in the north, but it is a slow process and one that will take over a decade to complete.
+The west of the city is virtually empty. Old homes lie unused and in decay, those that can afford to move here do and live in relative luxury. In recent years the City and its Nobility has started repairing these homes so those that wish to can move out of the slums in the north, but it is a slow process and one that will take over a decade to complete.
 
 The south of the city lies in ruins. Craters cover many of the streets and while some live here it is not many. The explosion caused by the Rats in 1003 laid waste to the city, bringing down tunnels and causing most of the quarter to collapse or become unsafe.
 
@@ -28,7 +28,7 @@ The most notable thing about the city is the prevalence of Nightsoil. While none
 
 The city for many years had little concern for religion. It was not till early in the Third Age that faiths really came to the city. For the first 5 or 6 years the faith of Border held much sway in the City after Moonglum's efforts to aid the city against the Rats, and there is still a fondness for her amongst the people and the Long Hair Rats, true worship has however faded. The faith of Shaehan also found a place in peoples' hearts, and while few worship it many doff a hat in its direction as thanks for the efforts of Haruld in saving the city from the rats, and serving as Craftenguilder for so long.
 
-Slowly over time the city changed. Slavik's influence grew as the Rats increased in number. The Nightsoil bought the Dead Heroes faith with them, and it has slowly grown over the years. In the later part of the first decade the faiths of the Servants of Evil, and the Tryst began to increase in the city, though these have both reached a stable level and do not seem to be growing.
+Slowly over time the city changed. Slavik's influence grew as the Rats increased in number. The Nightsoil brought the Dead Heroes faith with them, and it has slowly grown over the years. In the later part of the first decade the faiths of the Servants of Evil, and the Tryst began to increase in the city, though these have both reached a stable level and do not seem to be growing.
 
 The city as a whole has little time for the Goodly faiths, aside from Border and Shaehan, seeing them as dangerous and a threat to their lives. They especially dislike Mortai as they fear they will sweep in and put the Nightsoil to the sword for being undead.
 
@@ -46,7 +46,7 @@ Outside of its trade with the Baronies Thimon is the largest producer of Brandin
 
 ### Craft Guilds of Note
 
-The size of the city means most of the powerful guilds have located themselves elsewhere. However the Nightsoil Resurectionists have grown and become very powerful, not surprising as they tend to the needs of the Nightsoil within the city.
+The size of the city means most of the powerful guilds have located themselves elsewhere. However the Nightsoil Resurrectionists have grown and become very powerful, not surprising as they tend to the needs of the Nightsoil within the city.
 
 ### City Within the Empire
 
@@ -54,7 +54,7 @@ The city sits as the southernmost city, and closest to the Brandins. It is howev
 
 ### Structures of Note
 
-The city itself has very little of note within it, mostly due to the effects of continuous assaults and warfare. The Nightsoil Resurectionists is perhaps the most prominent building, on the outside a dark foreboding building but inside a modern clean place with corridors and chambers off it where the Nightsoil can come to be treated for injuries, even death.
+The city itself has very little of note within it, mostly due to the effects of continuous assaults and warfare. The Nightsoil Resurrectionists is perhaps the most prominent building, on the outside a dark foreboding building but inside a modern clean place with corridors and chambers off it where the Nightsoil can come to be treated for injuries, even death.
 
 The other great work in the city is the Honey Rivers, a polite term for the sewers. They have been empowered so that they draw upon mystical power in the city and drain it away like rubbish.
 
@@ -78,7 +78,7 @@ A classic mercenary tavern. Sawdust on the floor to absorb the blood. The tables
 
 ### The Nobility of the City
 
-The city has three main Nobles House within it. The most influential is House Saldana, it moved here in the early part of the Third Age and has worked tirelessly to rebuild the city after the Rat Wars and to bring the people of the city together as a single force.
+The city has three main Noble Houses within it. The most influential is House Saldana, it moved here in the early part of the Third Age and has worked tirelessly to rebuild the city after the Rat Wars and to bring the people of the city together as a single force.
 
 House Edwige has had close ties to the city for centuries. Having aided the city in its revolution against Seval and even before this time, it has always kept a strong presence here.
 
@@ -118,7 +118,7 @@ A medium sized farm on its own, the main village however is home to numerous oth
 
 #### Ma'arwell
 
-Situation to the south of the city near the Brandins the small nameless village grew into a large town and took its name from the Governor, Ma'ar Saldana. It is the largest of the quarries that run along the Brandins, working all year round to break the mountain range's stone into manageable rocks to send to the city.
+Situated to the south of the city near the Brandins the small nameless village grew into a large town and took its name from the Governor, Ma'ar Saldana. It is the largest of the quarries that run along the Brandins, working all year round to break the mountain range's stone into manageable rocks to send to the city.
 
 #### Ungil's Hearth
 

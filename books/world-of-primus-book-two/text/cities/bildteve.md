@@ -20,7 +20,7 @@ When the undead began to range out from the Fens and Zombie Isle, awoken by some
 
 This is what it means to be from Bildteve, working together and protecting each other.
 
-This is always why Bildteve has little order or organisation in how it has grown. Outside of the central quarter (where the core guilds, Kilijan's Park, and the temples of the prominent faiths can be found) the city has grown based on need, so there will be streets of houses followed by a market or shops without any real sense of order, but the people seem to like it that way.
+This is also why Bildteve has little order or organisation in how it has grown. Outside of the central quarter (where the core guilds, Kilijan's Park, and the temples of the prominent faiths can be found) the city has grown based on need, so there will be streets of houses followed by a market or shops without any real sense of order, but the people seem to like it that way.
 
 ### City and Religion
 
@@ -54,7 +54,7 @@ The city also has a large Trade Enclave a short distance from the city. It allow
 
 The city's size hampered the rapid growth in Craft Guilds that other cities managed. However they did use their proximity to the sea to develop as one of the great ship building cities in the Empire, rivalled only by Scarlene. They also took advantage of the Needles and the Sailors Guild was expanded, and now sits as the largest, and most respected, in the Empire.
 
-Unlike a lot of cities the Council forged close ties with Guilds and in the early years gained significant support from them to build the city and expand it. This has lead to, as with many things in Bildteve, a close bond that puts the city first.
+Unlike a lot of cities the Council forged close ties with Guilds and in the early years gained significant support from them to build the city and expand it. This has led to, as with many things in Bildteve, a close bond that puts the city first.
 
 ### City Within the Empire
 
@@ -102,7 +102,7 @@ The City Spirit is a reclusive being, not seen since the city's power reformed a
 
 ### Attitudes to Mercenaries
 
-The city thrives on mercenaries. With great swathes of land inhabited by undead to fight, the Brokenlands and the tribal problems they bring, or the hidden treasures of the Rotheril Fens and the mittlenacht mists that plague it.
+The city thrives on mercenaries. With great swathes of land inhabited by undead to fight, the Brokenlands and the tribal problems they bring, or the hidden treasures of the Rorthril Fens and the mittlenacht mists that plague it.
 
 The city is often the first port of call for those travelling from Ishma, or from the Baronies, by ship.
 
@@ -118,7 +118,7 @@ Recently built by Duke Hadensford the village is a place free from undead. A ref
 
 The village of Ghulstone lies in the Rorthril Fens within the rural territory of Bildteve and is not actually much of a village but it does have an odd peculiarity. Ghouls are either repelled from or reticent to come near. Why this should be the case is really not known. The village is named after The Ghoul Stone, a large rock that protrudes from the fens in the centre of the village and seems to ward against the attention of Ghouls. Most fortunate as this part of the fens is heavily infested with all manner of the undead scavengers and other forms of undead which might compete with Ghouls are notably all but absent in the vicinity.
 
-Discovery of this fact lead to a small tavern growing up there that provided a safe haven for travellers and, as is the nature of things, where there was a tavern a small village grew around. The origins of the rock are unknown but rumour is that it is the tip of a great underground mountain that lies beneath that part of the fens.
+Discovery of this fact led to a small tavern growing up there that provided a safe haven for travellers and, as is the nature of things, where there was a tavern a small village grew around. The origins of the rock are unknown but rumour is that it is the tip of a great underground mountain that lies beneath that part of the fens.
 
 Interestingly all the buildings in Ghulston are built on stilts that keep them above the levels of the water. In any case talismans can be wrought from the stones that when suitably empowered by a Priest have been known to protect against the venoms of ghouls and their kin, as well as proving potent foci for any number of ghoul related rites.
 
@@ -166,7 +166,7 @@ As the year moved on the undead grew in number, and power. The City Spirit feari
 
 The skirmishes continued, building up to pitched battles, by 1006 villages and towns were evacuated and people moved to the city, stretching its already full walls, and causing refugee camps to be built around the city walls.
 
-The war, for that is what it had become, came to a head in late 1009 when the forces of the city, lead by Arcane the Commisant, managed to strike at the Liches' lair, killing them and destroying their phylacteries.
+The war, for that is what it had become, came to a head in late 1009 when the forces of the city, led by Arcane the Commisant, managed to strike at the Liches' lair, killing them and destroying their phylacteries.
 
 #### The Highlands
 

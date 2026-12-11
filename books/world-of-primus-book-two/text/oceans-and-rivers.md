@@ -1,6 +1,6 @@
 The Empire is bordered by two great Oceans, one to the East and the other West.
 
-While inland there are several lakes, and numerous long flowing rivers. The larger rivers hold mystical qualities allowing power to be moved between cities. They also carry Entropy out into the Oceans, where it is washes away.
+While inland there are several lakes, and numerous long flowing rivers. The larger rivers hold mystical qualities allowing power to be moved between cities. They also carry Entropy out into the Oceans, where it is washed away.
 
 ## The Tigrean Sea
 

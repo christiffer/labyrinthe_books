@@ -18,7 +18,7 @@ The north quarter has an internal wall and gate, keeping it separate from the re
 
 As well as an array of Markets the central quarter is home to the Guild Halls, the Citadel, and the City's University. While its reputation has fallen in recent years it still remains a fine institute for education that Merchants, and Guildsman, clamour for spaces in.
 
-Unsurprisingly the eastern quarter is dominated by the Docks, Warehouses and Taverns. There is a heavy Watch presence here, and the area is walled off leaving few ways in and out except by the main road or sea. This has lead to a massive reduction in smuggling and an added defence if the city is attacked from sea.
+Unsurprisingly the eastern quarter is dominated by the Docks, Warehouses and Taverns. There is a heavy Watch presence here, and the area is walled off leaving few ways in and out except by the main road or sea. This has led to a massive reduction in smuggling and an added defence if the city is attacked from sea.
 
 The southern quarter is where the city changes. While not squalid it is where the majority of the population lives. The further south a person goes the worse the housing gets, until it is little more than large rooms with curtains for walls. While few would expect different as this can be found in most cities, the nature of the transition, almost walking a road from the finery of the Northern Quarter and down to the Southern Quarter slums provides a stark message of how divided the people of the city are.
 
@@ -60,7 +60,7 @@ A Bastion of loyalty to the Empire this has been driven in over the last two dec
 
 ### Structures of Note
 
-The port is perhaps the most impressive of places within the city. Made of marble and stretching out into the ocean it can easily hold 20 ships in dock, with more space not far out to sea to moor safe from the tidal dangers. The Central Quarter is home to the city's university. A large building with many chambers. It can easily hold 500 students for lessons at any time. It also has a large collection of ancient texts and tablets that survived the Night of Levity. The Eastern Quarter has numerous temples within in but the largest remains the Hallowed Temple of Talthar that is set away from the evil faiths. Finally within the Northern Quarter sits the Palace of the Golden Princes, a large sprawling Estate, walled within the quarter's walls. The entrance has large golden gates always protected by some of the best trained guards in the city. The city if also home to the Guardians of the Cosmic Balance. Their large, bland, grey structure sits just outside the city sealed behind its own walls. Few travel to it, and they rarely travel out of it.
+The port is perhaps the most impressive of places within the city. Made of marble and stretching out into the ocean it can easily hold 20 ships in dock, with more space not far out to sea to moor safe from the tidal dangers. The Central Quarter is home to the city's university. A large building with many chambers. It can easily hold 500 students for lessons at any time. It also has a large collection of ancient texts and tablets that survived the Night of Levity. The Eastern Quarter has numerous temples within in but the largest remains the Hallowed Temple of Talthar that is set away from the evil faiths. Finally within the Northern Quarter sits the Palace of the Golden Princes, a large sprawling Estate, walled within the quarter's walls. The entrance has large golden gates always protected by some of the best trained guards in the city. The city is also home to the Guardians of the Cosmic Balance. Their large, bland, grey structure sits just outside the city sealed behind its own walls. Few travel to it, and they rarely travel out of it.
 
 ### Taverns of the City
 
@@ -86,7 +86,7 @@ Not a place for mercenaries to frequent, they are more than welcome to have a dr
 
 Before the creation of Keys the city was the summer time haunt for the nobility seeking to spend time by the sea. However with the arrival of Keys many decided to travel there. With the subsequent destruction of Keys however it remains to be seen how many return.
 
-No small number of Noble Houses still hold residence here though. Notable amongst them if House Duff, House Majius, and House Hylos.
+No small number of Noble Houses still hold residence here though. Notable amongst them is House Duff, House Majius, and House Hylos.
 
 A large amount of the estates around Scarlene are held by House Hylos, and given in Stewardship to loyal members of the 28th from during Amora's reign. House Majius holds some of the most noteworthy estates, in terms of title, and House Duff holds numerous carefully selected hamlets used by traders as way stations.
 
@@ -114,7 +114,7 @@ The land is home to numerous mittlenacht paths that make travel easy. These are 
 
 #### Ander's Mill
 
-A quaint, almost idyllic, village. It sits on a small river and is dominated by a bridge and the water mill next to it. The village runs along the banks rather than the more classic design. Around the village can be seen more than a dozen other windmills. The village is the centre of floor production for all of Scarlene.
+A quaint, almost idyllic, village. It sits on a small river and is dominated by a bridge and the water mill next to it. The village runs along the banks rather than the more classic design. Around the village can be seen more than a dozen other windmills. The village is the centre of flour production for all of Scarlene.
 
 #### County of Lochmere
 
@@ -130,7 +130,7 @@ Another large farm. This is based around a central village, with the fields spra
 
 #### Fish Stick
 
-One of the older villagers in Scarlene is sits down the southern coast and is a small fishing village. It has a secluded harbour and several caves suitable for storage. During the 800's it was a hub for pirate activity and used by numerous groups to hide their treasures.
+One of the older villages in Scarlene that sits down the southern coast and is a small fishing village. It has a secluded harbour and several caves suitable for storage. During the 800's it was a hub for pirate activity and used by numerous groups to hide their treasures.
 
 #### Mottley Cross
 
@@ -146,7 +146,7 @@ Two villages set to the west of the City. They are the closest main settlements 
 
 #### Sires Heaping
 
-On the main road to Scarlene it sits near the intersections with the roads that leads to the ’Rest, Thimon, and the Baronies. Little more than a way station at the turn of the Third Age the land was purchased by House Duff who have set up a thriving market town. The rules less strict than the city many individuals come to trade here rather than the city. While still small compared to the City Markets it is a hive of activity and a good place to find a bargain
+On the main road to Scarlene it sits near the intersections with the roads that leads to the ’Rest, Thimon, and the Baronies. Little more than a way station at the turn of the Third Age the land was purchased by House Duff who have set up a thriving market town. The rules are less strict than the city many individuals come to trade here rather than the city. While still small compared to the City Markets it is a hive of activity and a good place to find a bargain
 
 #### The Levelled Hill
 
@@ -176,15 +176,15 @@ A key moment of the War of the Void (IM1002). Maxinder Hylos, the High Priest of
 
 #### Attack by the Foe
 
-The first military threat of the Third Age to the city came in 1009. The great pirate ships of the Foe sailed from the Sunless with the garish Duidoin colours, or the horrific masts of the Ggrutuck. They found a city lacking sea based defence and easily breached the port, but the city had been prepared and when they entered their escape was prevent by sinking two great Galleons in the entrance to the port and the Foe trapped in the port were slowly defeated by the gathered forces of the Empire.
+The first military threat of the Third Age to the city came in 1009. The great pirate ships of the Foe sailed from the Sunless with the garish Duidoin colours, or the horrific masts of the Ggrutuck. They found a city lacking sea based defence and easily breached the port, but the city had been prepared and when they entered their escape was prevented by sinking two great Galleons in the entrance to the port and the Foe trapped in the port were slowly defeated by the gathered forces of the Empire.
 
 #### Rise of Certizal
 
 Over the Dawn of 1014 Mercenaries ensured that Certizal, Shadow of the First Evil, ascended to Godhood within Scarlene. Moving beyond a simple powerful and ancient Demon his manifestation in Scarlene changed the city. The Blessings of Gysmo crumbled and faded, the nature of the City Spirit shifted and fell into service.
 
-At every turn people's efforts to thwart Certizal were countered, or found wanting. It was an effort of small steps. A counter here, a shrine destroyed their, until eventually it became possible to strike at the heart of the problem.
+At every turn people's efforts to thwart Certizal were countered, or found wanting. It was an effort of small steps. A counter here, a shrine destroyed there, until eventually it became possible to strike at the heart of the problem.
 
-As the end of 1017 the Guardians of the Cosmic Balance interceded and ensured that Certizal's power was driven from the city, and cast beyond the borders of the Empire.
+At the end of 1017 the Guardians of the Cosmic Balance interceded and ensured that Certizal's power was driven from the city, and cast beyond the borders of the Empire.
 
 This weakening allowed the City Spirit to be slain in early 1018.
 

@@ -26,7 +26,7 @@ North is a cold area. Filled with squalor and slums. The darker part of the city
 
 The central quarter is the crown of the Empire. Split into two parts. The outer is home to the Nobility, powerful guilds, and churches. It has its own wall around it, with four entrances. Only one is of any true size, the southern gate, which is also the most fortified.
 
-The Inner City, entered through via the Plaza of the Empire Triumphant, is the true centre of the Empire. The Senate, Imperial Palace, and Nobility are housed here. Heavily warded to prevent supernatural power from working the Inner City is the greatest fortress on Primus. Within the walls are the Barracks of the Senatorial Guard and the 101st which stand as the last line of defence.
+The Inner City, entered via the Plaza of the Empire Triumphant, is the true centre of the Empire. The Senate, Imperial Palace, and Nobility are housed here. Heavily warded to prevent supernatural power from working the Inner City is the greatest fortress on Primus. Within the walls are the Barracks of the Senatorial Guard and the 101st which stand as the last line of defence.
 
 ### City and Religion
 
@@ -158,7 +158,7 @@ The farms survived the Demonic invasion better than most and have been easily re
 
 #### Pilin Field
 
-Used to house the demonic forces during the attempted invasion. This lead to the village itself remaining largely intact. The land around it however suffered. Fields trampled and used for more space. The area was once home to successful farms. Slowly the fields are returning. Indeed where crops are growing, they are flourishing. It is just taking time to clear all the fields and remove any taint that remains.
+Used to house the demonic forces during the attempted invasion. This led to the village itself remaining largely intact. The land around it however suffered. Fields trampled and used for more space. The area was once home to successful farms. Slowly the fields are returning. Indeed where crops are growing, they are flourishing. It is just taking time to clear all the fields and remove any taint that remains.
 
 #### Three Tines Winding
 

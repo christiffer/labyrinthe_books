@@ -28,7 +28,7 @@ Border is still regarded fondly by the City, with its ties to Sir Robin the foun
 
 The city's love for Border has been replaced with St Michael. The city is home to the great Cathedral of War and across the city and through the rural lands Chapter Houses of the Nebulous Knights remain. Temples that serve as forts in times of war. First Vayle, and later Vox Michael, bringing the words of St Michael to the hearts of the people.
 
-Of late the city has begun to embrace the teachings of Imrazil and the Virtues. The presence of Remstar, the Virtue of Unity, has drawn the city to them. Combined with the opportunity for the faithful to travel on a pilgrimage to Jayreks Stand in Legend to feel their presence. While small it is clear that amongst the young the faith of the virtues is growing faster than St Michael.
+Of late the city has begun to embrace the teachings of Imrazil and the Virtues. The presence of Remstar, the Virtue of Unity, has drawn the city to them. Combined with the opportunity for the faithful to travel on a pilgrimage to Jayrek's Stand in Legend to feel their presence. While small it is clear that amongst the young the faith of the virtues is growing faster than St Michael.
 
 ### Law and Order
 
@@ -36,7 +36,7 @@ The city has a very strict Watch, and effective court system. Crime is cracked d
 
 ### Trade Within the City
 
-The city of war finds most of its trade in weapons and armour. Skilled Smiths of all kinds, work for the city's guilds. The city produces enough food to meet its needs, and to store for winter, but little beyond that for trade. Its only really want is for metal to work. It has its own mine which meets its daily requirements, but when the Empire is preparing for war and the city's stores begin to deplete then more must be found, most commonly from Deci.
+The city of war finds most of its trade in weapons and armour. Skilled Smiths of all kinds, work for the city's guilds. The city produces enough food to meet its needs, and to store for winter, but little beyond that for trade. Its only real want is for metal to work. It has its own mine which meets its daily requirements, but when the Empire is preparing for war and the city's stores begin to deplete then more must be found, most commonly from Deci.
 
 The other source of trade for the City is with the Land of Legend through the strong ties of the Knights.
 
@@ -68,7 +68,7 @@ For a young city a remarkable number of taverns have sprung up over the past twe
 
 Established by Rufus, Tidas, and Faloren before they found fame it is now a popular establishment amongst the young of the city. The tavern only sells one drink, Snizzle. A mix of red wine (often bad red wine) and fizzy drinks. The establishment offers lemonade, sparkling orange, and the favourite dark fizz mix.
 
-The back of the establishment is home to the bottling facility where experiments are made. In mid-1015 the tavern was nearly destroyed when a snizzle experiment went wrong causing a massive explosion. Some have suggested this lead to a snizzle beast being released beneath the Rest, but no evidence of this exists.
+The back of the establishment is home to the bottling facility where experiments are made. In mid-1015 the tavern was nearly destroyed when a snizzle experiment went wrong causing a massive explosion. Some have suggested this led to a snizzle beast being released beneath the Rest, but no evidence of this exists.
 
 #### Vayles Mace
 
@@ -102,7 +102,7 @@ No city can rival the Rest's ties to mercenaries. Founded by, and around, the mo
 
 ### The Rural Lands and Places of Note
 
-Outside the ’Rest itself Mordred's Rest is much like the remainder of the Heartlands, open plains dotted with forests. It stretches as far south as the borders of Scarlene, across to the Dark Forest, and even to parts of the Eastern Cost. Scores of farmsteads and hamlets litter the countryside, some have grown to a reasonable size.
+Outside the ’Rest itself Mordred's Rest is much like the remainder of the Heartlands, open plains dotted with forests. It stretches as far south as the borders of Scarlene, across to the Dark Forest, and even to parts of the Eastern Coast. Scores of farmsteads and hamlets litter the countryside, some have grown to a reasonable size.
 
 #### Ander's Mill, Fellows Abbey, and Levelled Hill
 
@@ -110,7 +110,7 @@ A triangle of settlements can be found to the south of the city. At the northern
 
 #### Frathing Reach
 
-To the north of the Rest it is reasonable sized Market Town. It acts as a central point for many of the sprawling farms of the area. The village is controlled by Lord Havenard and he is building it into a thriving market, with traders from the ’Rest and others cities using it as a convenient stopping point.
+To the north of the Rest it is a reasonable sized Market Town. It acts as a central point for many of the sprawling farms of the area. The village is controlled by Lord Havenard and he is building it into a thriving market, with traders from the ’Rest and others cities using it as a convenient stopping point.
 
 #### Dalwick's Bridge
 
@@ -118,7 +118,7 @@ Barely inside the ’Rest's lands Dalwick is the home to House Quaymore, who hav
 
 #### Am Na Nog
 
-Originally a village in the Land of Legend coveted and controlled by Witches aligned to the Knights of Dark Renown. The Witches sort to enact a ritual to draw Am Na to Primus as a way of unleashing a great Dragon on the ’Rest. The Knights stopped this, but to save the villagers they needed to complete the ritual. Over the decade since this happened the villagers have become part of the city, often joining the militia. The village itself is a large source of amber that holds mystical properties, and bee farms (oddly). The locals say this is the result of a pact with the Lord of Bees centuries ago.
+Originally a village in the Land of Legend coveted and controlled by Witches aligned to the Knights of Dark Renown. The Witches sought to enact a ritual to draw Am Na to Primus as a way of unleashing a great Dragon on the ’Rest. The Knights stopped this, but to save the villagers they needed to complete the ritual. Over the decade since this happened the villagers have become part of the city, often joining the militia. The village itself is a large source of amber that holds mystical properties, and bee farms (oddly). The locals say this is the result of a pact with the Lord of Bees centuries ago.
 
 #### Highing Gap
 

@@ -80,7 +80,7 @@ It is common in other cities for some mercenary or another to lay claim to "the 
 
 #### The Happy Fox
 
-The Hanot and Kallah's favoured hang out. Those that need to find a way to contact Slider can leave a message for him here. Fiercely loyal to the City outsides are not welcome in the tavern, though residents or those that have proved themselves will always find a stool to sit on and people to talk to.
+The Hanot and Kallah's favoured hang out. Those that need to find a way to contact Slider can leave a message for him here. Fiercely loyal to the City outsiders are not welcome in the tavern, though residents or those that have proved themselves will always find a stool to sit on and people to talk to.
 
 #### Flaming Phoenix
 
@@ -92,7 +92,7 @@ The Kallah of Ember Street often spend time relaxing here when not out in the ci
 
 The heart and soul of the city. They have stood with the people, metaphorically and actually, through the trials and attacks on the city. The citizens take their duty to the Nobility very seriously and expect the same from the Nobility.
 
-When the city returned from the ’Nacht it was to the Nobility they turned for guidance and leadership, not the council. Now the two are virtually the same. The majority of the city council made up of the Nobles that reside within Sellaville.
+When the city returned from the ’Nacht it was to the Nobility they turned for guidance and leadership, not the council. Now the two are virtually the same. The majority of the city council is made up of the Nobles that reside within Sellaville.
 
 More than one power hungry House sought to buy land, and title, in the city only to find the people refuse to accept them as their Lord and move from their lands invoking the great freedom as their defence for doing so.
 

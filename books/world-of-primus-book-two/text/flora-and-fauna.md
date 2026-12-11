@@ -1,4 +1,4 @@
-The rural lands of the Empire are home to numerous strange beasts and animals. Some everyone has heard of, Dragons and Giants, but others would appear more mundane at first until you are attacked by them. The below is by no means a complete lists of the dangers that lurk beyond the city walls.
+The rural lands of the Empire are home to numerous strange beasts and animals. Some everyone has heard of, Dragons and Giants, but others would appear more mundane at first until you are attacked by them. The below is by no means a complete list of the dangers that lurk beyond the city walls.
 
 ### The Fauna
 
@@ -6,7 +6,7 @@ Not all animals are strange and savage, but enough are that a Mercenary should a
 
 #### Armazilas
 
-Denizens of the Brandins these strange creatures resemble Gorillas but rather than fur they have a thick lizards skin. Their hides are thicker than plate and their roar strikes fear into those that they face.
+Denizens of the Brandins these strange creatures resemble Gorillas but rather than fur they have a thick lizard's skin. Their hides are thicker than plate and their roar strikes fear into those that they face.
 
 #### Bears
 
@@ -24,7 +24,7 @@ These humanoid crabs have large shells on their back as you would expect. These 
 
 #### Giant Scorpions
 
-Much like the name suggests. Their tails produce a venom that can be deadly to the weak, and seriously harm the strong. Their chitinous hides cause weapons, especially blades, to skitter off with ease. They claws can snap weapons and shields in two.
+Much like the name suggests. Their tails produce a venom that can be deadly to the weak, and seriously harm the strong. Their chitinous hides cause weapons, especially blades, to skitter off with ease. Their claws can snap weapons and shields in two.
 
 #### Giant Snakes
 
@@ -38,11 +38,11 @@ Found in forests and caverns these creatures skitter around seeing even humanoid
 
 #### Scraggy Sheep
 
-Found in rural Bildteve these sheep appear to be normal sheep but they seem to fear nothing. Wandering the hillsides undead, and even more dangerous prey, give them a wide birth.
+Found in rural Bildteve these sheep appear to be normal sheep but they seem to fear nothing. Wandering the hillsides undead, and even more dangerous prey, give them a wide berth.
 
 #### Sharks
 
-In the deeper lakes, and oceans around the Empire sharks can be found. These creatures move with deadly speed and can bite a head of before you realise they have closed.
+In the deeper lakes, and oceans around the Empire sharks can be found. These creatures move with deadly speed and can bite a head off before you realise they have closed.
 
 Fortunately they all share a common weakness. If you stop them from moving they seem to die almost instantly.
 
@@ -52,7 +52,7 @@ Not a single creature, but a type. Formed when hundreds of flying insects (such 
 
 #### Wolves
 
-The bane of many a mercenary. Found across the land these creatures often hunt in packs. Their howls causing the feint hearted to quake in their boots. Able to leap with great agility, knocking their opponent to the ground as they land. They also have remarkable sharp claws, capable of cutting through chain and plate with ease.
+The bane of many a mercenary. Found across the land these creatures often hunt in packs. Their howls causing the faint hearted to quake in their boots. Able to leap with great agility, knocking their opponent to the ground as they land. They also have remarkable sharp claws, capable of cutting through chain and plate with ease.
 
 #### Yellow Lizards
 
@@ -74,7 +74,7 @@ A staple of many a Labyrinthian forest. Sometimes created by Druids, but often j
 
 #### Blood Oaks
 
-A large oak that has witnessed violent bloodshed over it roots. The blood has entered it and twisted its nature. Now when people approach the branches move and seek to drain the blood of its foes.
+A large oak that has witnessed violent bloodshed over its roots. The blood has entered it and twisted its nature. Now when people approach the branches move and seek to drain the blood of its foes.
 
 The most dangerous of these are capable of moving and sending their victims into a deep slumber so they are slowly drained to death.
 
@@ -92,7 +92,7 @@ Small, rapid, and vicious. These creatures dart with great speed feinting left a
 
 #### Screamers
 
-A deadly type of mushroom. They do not move, normally, but react to sound their vicinity. When awoken they emit a loud screech causing bleeding in the ears of those that hear it, and often stunning them. The danger comes in that most people's response to this is to scream in pain, causing yet more screeching and soon death.
+A deadly type of mushroom. They do not move, normally, but react to sound in their vicinity. When awoken they emit a loud screech causing bleeding in the ears of those that hear it, and often stunning them. The danger comes in that most people's response to this is to scream in pain, causing yet more screeching and soon death.
 
 #### Shambling Mound
 

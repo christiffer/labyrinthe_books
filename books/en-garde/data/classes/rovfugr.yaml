@@ -1,9 +1,13 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Rovfugr
-description: |-
-  Rovfugr glory in the rush of conflict and are always seeking to prove themselves. Their name in their native tongue now left behind on the old world meant 'Hawk of War', and it is this light springing step style of combat which exhilarates them so. Always seeking challenge in combat, a Rovfugr will never back down from a fight (they must be able to affect the opponent - otherwise it is not considered a fight) unless supernaturally forced to do so, and should they willingly admit that another is better than them in combat or refuse to fight an opponent they can harm, then they suffer a -2 to their dexterity armour class in shame (as a 'curse of conscience') until the end of the adventure.
+background: |-
+  Rovfugr glory in the rush of conflict and are always seeking to prove themselves. Their name in their native tongue now left behind on the old world meant 'Hawk of War', and it is this light springing step style of combat which exhilarates them so.
 
-  Rovfugr often live their lives as a shooting star, full of glory but ultimately leading to an early death. In game terms this means that if there is a fight in which a Rovfugr can usefully contribute, even if only blocking blows aimed at their colleagues, then they should always be involved. They should be amongst the last to leave a combat, and should always act as a rear guard if the party is fleeing an opponent or stand out on point if engaging a new enemy.
+  Rovfugr often live their lives as a shooting star, full of glory but ultimately leading to an early death.
+description: |-
+  Always seeking challenge in combat, a Rovfugr will never back down from a fight (they must be able to affect the opponent - otherwise it is not considered a fight) unless supernaturally forced to do so, and should they willingly admit that another is better than them in combat or refuse to fight an opponent they can harm, then they suffer a -2 to their dexterity armour class in shame (as a 'curse of conscience') until the end of the adventure.
+
+  In game terms this means that if there is a fight in which a Rovfugr can usefully contribute, even if only blocking blows aimed at their colleagues, then they should always be involved. They should be amongst the last to leave a combat, and should always act as a rear guard if the party is fleeing an opponent or stand out on point if engaging a new enemy.
 
   In case the above is not clear should a Rovfugr willingly leave any combat in which they can affect the opponent, they suffer a -2 DAC curse of conscience until the end of adventure.
 

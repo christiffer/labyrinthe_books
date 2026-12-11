@@ -41,6 +41,10 @@
       "description": "Points to spend on Pathing before the class can be started. Not rendered yet (#13).",
       "type": "integer"
     },
+    "background": {
+      "description": "Markdown: the background (setting, not rules), printed before the description. Kept apart so another book can print it on its own with prose(yaml(path).background) (shared content, #161).",
+      "type": "string"
+    },
     "description": {
       "description": "Markdown.",
       "type": "string"

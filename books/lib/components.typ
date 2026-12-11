@@ -219,6 +219,12 @@
 #let class-entry(data) = {
   heading(level: 2)[#data.title]
   anchor-id(data)
+  // Background before the rules, kept apart so another book can print it on
+  // its own (shared content, #161).
+  if "background" in data {
+    prose(data.background)
+    parbreak()
+  }
   if "description" in data {
     prose(data.description)
   }
@@ -361,6 +367,12 @@
   // A life given per column (e.g. per season) is a row of the level table instead.
   let life = data.at("life", default: none)
   let life-row = if type(life) == dictionary { life }
+  // Background before the rules, kept apart so another book can print it on
+  // its own (shared content, #161).
+  if "background" in data {
+    prose(data.background)
+    parbreak()
+  }
   if "alignment" in data [*Alignment:* #data.alignment \ ]
   if type(life) == str [*Life:* #life \ ]
   prose(data.at("description", default: none))

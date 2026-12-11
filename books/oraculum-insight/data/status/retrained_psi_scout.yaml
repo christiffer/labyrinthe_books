@@ -1,8 +1,9 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Retrained Psi-Scout
 description: |-
-  A crazed and dangerous individual captured by the Imperial Seers, or a free willed individual forced into a trained ideal. Whatever it was the individual was previously a Psi-Scout that has been trained as something else…\
-  It is the PLAYER’S responsibility to provide information on what Psi-Scout Neuronics are.
+  A crazed and dangerous individual captured by the Imperial Seers, or a free willed individual forced into a trained ideal. Whatever it was the individual was previously a Psi-Scout that has been trained as something else…
+
+  The Psi-Scout neuronics are [Auric Colour](#auric-colour), [Neuronic Penetration](#neuronic-penetration), [Neuro Balance](#neuro-balance), [Artefact Study](#artefact-study), [Neuro-Mastery](#neuro-mastery), [Neuronic Flare](#neuronic-flare), [Neuro-Synaptic Jump](#neuro-synaptic-jump) and [Neuro-Planar Vortex](#neuro-planar-vortex).
 stages:
   - stage: One
     cost: 100pts

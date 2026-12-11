@@ -74,7 +74,7 @@ dir="$root/books/$book"
 mkdir -p "$dir/chapters" "$dir/text" "$dir/data"
 cat >"$dir/book.yaml" <<EOF
 # yaml-language-server: \$schema=../lib/schemas/book.schema.json
-title: $title
+title: "${title//\"/\\\"}"
 cover: assets/cover.jpeg
 source: $src
 chapters:

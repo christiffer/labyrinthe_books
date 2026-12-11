@@ -9,4 +9,4 @@ stats:
   Duration: "Instant"
   Immunities: "Non-published dispelling effects"
 description: |-
-  All on going neuronics on the target are immediately ended. As a neuronic ability this cannot remove Mind-Bar/similar.
+  All on going neuronics on the target are immediately ended. As a neuronic ability this cannot remove [Mind-Bar](#mind-bar)/similar.

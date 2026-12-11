@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Months
+columns: [Sallow Term, Januar, Februar, Martius, Aiprus, Maii, Juon]
+rows:
+  - [Common Term, January, February, March, April, May, June]

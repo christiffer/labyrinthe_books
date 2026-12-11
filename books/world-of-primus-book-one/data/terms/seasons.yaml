@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Seasons
+columns: [Sallow Term, Fat, Sunner, Harvest, Deathly]
+rows:
+  - [Common Term, Spring, Summer, Autumn, Winter]

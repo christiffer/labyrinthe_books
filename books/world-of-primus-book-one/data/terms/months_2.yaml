@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Sallow Term, Jurrle, Orgus, Septus, Octuar, Novaus, Deeber]
+rows:
+  - [Common Term, July, August, September, October, November, December]

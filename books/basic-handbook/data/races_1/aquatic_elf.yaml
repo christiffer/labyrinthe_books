@@ -1,8 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: '**Alignments:** Any'
-columns: [Lvl, Ability]
-rows:
-  - [1, "Are unimpeded by water and can walk through it without detriment, cf *Walk Through Water*"]
-  - [2, "Body of Water 1 / Level\\\nMay cast *Detect Inanimate* 1 / Level but only works on fluids"]
-  - [3, "May cast *[Rust(range)](#rust-range)* 1 / 2 Levels"]
-  - [6, "May cast *Walk On Water* 1 / 2 Levels,\\\nMay cast Vanish x1/day"]

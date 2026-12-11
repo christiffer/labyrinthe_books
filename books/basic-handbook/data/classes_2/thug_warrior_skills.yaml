@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: ["*Thug Warrior Skills"]
-rows:
-  - [Enhanced Reflexes]
-  - [Weapon Mastery]
-  - ["Stamina Training (+6/2 Life)"]

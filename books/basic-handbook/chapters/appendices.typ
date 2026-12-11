@@ -2,6 +2,5 @@
 
 = Appendices
 
-#include "appendices/1.typ"
 #include "appendices/2.typ"
 #include "appendices/3.typ"

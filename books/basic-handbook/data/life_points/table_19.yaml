@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: ["Farfolk", 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th]
-rows:
-  - ["Farfolk Awakener", "23/7", "25/8", "27/9", "29/10", "31/11", "33/12", "35/13", "37/14"]
-  - ["Farfolk Scout", "24/8", "27/9", "29/10", "32/11", "34/12", "37/13", "39/14", "42/15"]
-  - ["Farfolk Warrior", "28/9", "33/11", "38/13", "43/14", "48/16", "53/18", "58/19", "63/21"]

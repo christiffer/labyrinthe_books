@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: ["Ggrutuck", 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th]
-rows:
-  - ["Ggrutuck Artificer", "26/9", "29/10", "32/11", "35/12", "38/13", "41/14", "44/15", "47/16"]
-  - ["Ggrutuck Warlock", "26/9", "29/10", "32/11", "35/12", "38/13", "41/14", "44/15", "47/16"]
-  - ["Ggrutuck Warrior", "33/1", "40/13", "47/16", "54/18", "61/20", "68/23", "75/25", "82/27"]

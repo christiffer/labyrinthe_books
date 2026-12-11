@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Archer Specialist Skills]
-rows:
-  - [Enhanced Reflexes]
-  - [Accuracy]
-  - [Weapon Mastery +3]

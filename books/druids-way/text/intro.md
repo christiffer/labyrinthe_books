@@ -31,7 +31,7 @@ This progression has resulted in many changes in the way Druids pass on their te
 
 #### Samila
 
-Details on the Samila can be found within the Evolution: Races supplement. Samila are a race of beings that are all very much in tune with the flow of Earthpower. They may be ‘Druids’ but cannot use weapons, armour or shields.
+Details on the [Samila](#evolution-races:ishmaic-samila) can be found within the Evolution: Races supplement. Samila are a race of beings that are all very much in tune with the flow of Earthpower. They may be ‘Druids’ but cannot use weapons, armour or shields.
 
 #### Leywalker
 

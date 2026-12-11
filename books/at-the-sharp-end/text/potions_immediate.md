@@ -1,6 +1,6 @@
 On acquiring the basic Making skill for a particular category, certain recipes are immediately available to the pathfinder. These are listed below:
 
-### Healing
+<h3 id="healing-potions">Healing</h3>
 
 **1pt tblp Cure – Difficulty Level 0 – Cost 10₲ per dose**\
 **4pt tblp Cure – Difficulty Level 2 – Cost 40₲ per dose**\

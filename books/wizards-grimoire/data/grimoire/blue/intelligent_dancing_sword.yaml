@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
 title: "Intelligent Dancing Sword"
+id: blue-intelligent-dancing-sword
 stats:
   Level: 13
   Colour: "Blue"

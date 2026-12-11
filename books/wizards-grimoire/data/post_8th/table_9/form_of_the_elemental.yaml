@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Form of the Elemental"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "75pts*"
+  Max: 3
+description: |-
+  1/day within 10 seconds of summoning a published elemental the wizard can choose to merge with its form. This allows the player to “play their own elemental”. This lasts a maximum of 5 minutes, but ends earlier if the elemental is destroyed.
+
+  When the elemental ends (Duration or being killed) the wizard re-appears where it expires and suffers an irresistible stasis.
+
+  If the elemental was killed due to contact with another elemental or being dispelled then the wizard re-appears dead.

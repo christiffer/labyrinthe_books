@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Dodge
+stats:
+  Cost: '60pts* (Max 2)'
+  T: 9
+  Available To: Any 1st class Scout subclass, including Wayfinder, Rogues, Ley-Walkers etc.
+description: |-
+  From [Trap Wary](#trap-wary) 1/day may use Trap Wary (not Enhanced Trap Wary) vs a targeted ranged effect (eg. Lightning Bolt) allowing the benefits of Trap Wary to be applied if the Jump takes the user out of range.

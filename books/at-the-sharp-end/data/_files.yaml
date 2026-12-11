@@ -124,6 +124,9 @@
   - "/books/at-the-sharp-end/data/post_8th/table_7/recovery.yaml"
   - "/books/at-the-sharp-end/data/post_8th/table_7/pre_prepared.yaml"
   - "/books/at-the-sharp-end/data/post_8th/table_7/two_isnt_as_good_as_one.yaml"
+  - "/books/at-the-sharp-end/data/post_8th/table_7/rapid_stealth.yaml"
+  - "/books/at-the-sharp-end/data/post_8th/table_7/giant_leap.yaml"
+  - "/books/at-the-sharp-end/data/post_8th/table_7/evade.yaml"
 "post_8th/table_8":
   - "/books/at-the-sharp-end/data/post_8th/table_8/well_equipped_with_healing.yaml"
   - "/books/at-the-sharp-end/data/post_8th/table_8/well_equipped_with_venom.yaml"
@@ -157,6 +160,8 @@
   - "/books/at-the-sharp-end/data/post_8th/table_9/enhanced_judge_strength.yaml"
   - "/books/at-the-sharp-end/data/post_8th/table_9/enhanced_judge_profession.yaml"
   - "/books/at-the-sharp-end/data/post_8th/table_9/an_eye_to_a_kill.yaml"
+  - "/books/at-the-sharp-end/data/post_8th/table_9/rapid_defense.yaml"
+  - "/books/at-the-sharp-end/data/post_8th/table_9/dodge.yaml"
 "recipes/average/general":
   - "/books/at-the-sharp-end/data/recipes/average/general/catalyst.yaml"
   - "/books/at-the-sharp-end/data/recipes/average/general/scent_neutraliser.yaml"
@@ -199,6 +204,8 @@
   - "/books/at-the-sharp-end/data/recipes/difficult/general/wild_frenzy.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/general/smelling_salts.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/general/sweet_dreams.yaml"
+  - "/books/at-the-sharp-end/data/recipes/difficult/general/lucid_dreams.yaml"
+  - "/books/at-the-sharp-end/data/recipes/difficult/general/mystical_power.yaml"
 "recipes/difficult/healing":
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/rejuvenation.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/regenerative_elixir.yaml"
@@ -208,6 +215,7 @@
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/36pt_tblp_cure.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/embalming_salve.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/healing/anti_venom_true.yaml"
+  - "/books/at-the-sharp-end/data/recipes/difficult/healing/lingering_anti_venom.yaml"
 "recipes/difficult/poison":
   - "/books/at-the-sharp-end/data/recipes/difficult/poison/blade_blindness.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/poison/blade_paralysis.yaml"
@@ -218,6 +226,7 @@
   - "/books/at-the-sharp-end/data/recipes/difficult/poison/venom_concealment.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/poison/virulent_poison.yaml"
   - "/books/at-the-sharp-end/data/recipes/difficult/poison/blade_nerve_venom.yaml"
+  - "/books/at-the-sharp-end/data/recipes/difficult/poison/traitors_breath.yaml"
 "recipes/simple/general":
   - "/books/at-the-sharp-end/data/recipes/simple/general/strength.yaml"
   - "/books/at-the-sharp-end/data/recipes/simple/general/endurance.yaml"

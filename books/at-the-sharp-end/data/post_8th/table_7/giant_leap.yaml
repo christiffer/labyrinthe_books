@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Giant Leap
+stats:
+  Cost: '25pts* (Max 2)'
+  T: 7
+  Available To: Any 1st class Scout subclass, including Wayfinder, Rogues, Ley-Walkers etc.
+description: |-
+  Requires 6 levels in [Athlete](#athlete) skill. 1/day can double the distance of a single [Salmon Leap](#en-garde:salmon-leap).

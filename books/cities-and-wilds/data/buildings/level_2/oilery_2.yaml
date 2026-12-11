@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Oilery 2
+stats:
+  Creation Cost: +250s from Oilery
+  Output: 2 Oil
+  Special Output: 10 Oil
+  Upkeep: 20s, 1 Wastage
+  Special Costs: 10 Wastage, 10s
+  Toughness: 4
+  Repair Cost: 100s

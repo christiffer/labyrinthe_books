@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stat entry",
+  "description": "An entry whose stats are printed one to a line: a building, a ship or a troop, rendered by stat-entry() in books/lib/components.typ.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "stats"
+      ]
+    },
+    {
+      "required": [
+        "subtitle"
+      ]
+    },
+    {
+      "required": [
+        "description"
+      ]
+    }
+  ],
+  "properties": {
+    "title": {
+      "description": "As printed, with any level or count, e.g. \"Farm – Textiles 2\" or \"Sloop (1)\".",
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+    },
+    "note": {
+      "description": "A condition printed in red italics under the title, e.g. \"Requires 2 squares\" or \"Choose a faith on creation\".",
+      "type": "string"
+    },
+    "subtitle": {
+      "description": "An unlabelled line printed under the title, before the stats, e.g. a troop's \"3/3 - Spiritual\".",
+      "type": "string"
+    },
+    "stats": {
+      "description": "The stats as printed, label to value, in the source's order (e.g. Creation Cost, Output, Special Output, Upkeep, Special Costs, Toughness, Repair Cost, or a ship's Crew, Starboard Flank, …). Values are Markdown.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": [
+          "string",
+          "integer"
+        ]
+      }
+    },
+    "description": {
+      "description": "Markdown, printed after the stats.",
+      "type": "string"
+    }
+  }
+}

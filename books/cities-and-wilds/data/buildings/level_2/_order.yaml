@@ -1,0 +1,10 @@
+# Order of the Level 2 buildings, as printed (Cities and Wilds pp. 71–).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- farm_food_2
+- farm_textiles_2
+- stone_masonry_2
+- lumber_mill_2
+- oilery_2
+- forge_2
+- paper_mill_2
+- business_retail_2

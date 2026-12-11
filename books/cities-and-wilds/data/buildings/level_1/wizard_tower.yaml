@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Wizard Tower
+note: Choose a colour of magic when creating
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Worked Stone, 1 Magical Gem
+  Output: 1 Magic Mote of initial colour
+  Special Output: 1 Magical Ritual
+  Upkeep: 20s, 1 Paper, 1 Inspiration
+  Special Costs: 20s, 10 Paper, 5 Wood
+  Toughness: 4
+  Repair Cost: 80s

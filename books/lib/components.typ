@@ -1,7 +1,7 @@
 #import "index.typ": index
 #import "markdown.typ": prose
 #import "refs.typ": anchor, anchor-id
-#import "theme.typ": header-fill
+#import "theme.typ": accent, header-fill
 
 // The cells of one power (`{title, stats, description}`, as power-entry()
 // takes) as an ability-table row: its Available To and Cost stats in their
@@ -566,4 +566,30 @@
       prose(data.description, h1-level: heading-level - 1),
     ),
   )
+}
+
+// An entry whose stats are printed one to a line (`{title, note?, subtitle?,
+// stats?, description?}`): a building, a ship or a troop, as printed: its
+// title, a note in red italics (a condition, e.g. "Requires 2 squares"), an
+// unlabelled line (a troop's "3/3 - Spiritual"), its stats (Creation Cost,
+// Output, Upkeep, …, or Crew, Starboard Flank, …, in the source's order), then
+// its description. Stat values are Markdown, so they can hold references.
+#let stat-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  anchor-id(data)
+  index(data.title)
+  let lines = data
+    .at("stats", default: (:))
+    .pairs()
+    .map(((label, value)) => "**" + label + ":** " + str(value))
+  if "subtitle" in data { lines.insert(0, data.subtitle) }
+  // The note and stats are one paragraph, kept together, a line each.
+  block(breakable: false, {
+    if "note" in data {
+      text(fill: accent, emph(data.note))
+      if lines.len() > 0 { linebreak() }
+    }
+    prose(lines.join("\\\n"))
+  })
+  prose(data.at("description", default: none), h1-level: heading-level - 1)
 }

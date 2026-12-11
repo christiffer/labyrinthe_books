@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Shrine to the Dragon
+note: Choose a colour of magic when creating
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Stone, 1 Magical Gem
+  Special Output: +1 Draconic Power of initial colour
+  Upkeep: 10s, 1 Inspiration
+  Special Costs: 4 Magical Motes of initial colour
+  Toughness: 6
+  Repair Cost: 80s

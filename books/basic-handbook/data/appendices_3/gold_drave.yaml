@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: "**Alignments:** LG, NG, CG & LN"
-columns: [Lvl, Ability]
-rows:
-  - [2, "+1 Dexterity Armour Class"]
-  - [3, "Shield (S) 1/ Level"]
-  - [6, "Strengthen (S) 1 / 2 Levels"]

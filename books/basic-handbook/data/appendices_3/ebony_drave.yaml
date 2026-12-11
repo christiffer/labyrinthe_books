@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-note: "**Alignments:** CG, CN & CE"
-columns: [Lvl, Ability]
-rows:
-  - [2, "Confusion 1 / Day, affects a target of equal resistance level to the Drave’s experience level\\\nPain 1 / 2 Levels"]
-  - [4, "Spell Shield Permanently in effect at all times"]
-  - [6, "Pass Unknown 1 / 4 Levels"]

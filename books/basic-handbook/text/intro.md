@@ -1,9 +1,3 @@
-This book is divided up into two parts:
-
-The first section deals with everything that you need to know to start to play in the Labyrinthe Live Role-playing environment and are all the basic rules that you are likely to need as you progress from a 1st Level novice up to an 8th Level seasoned mercenary. It tends to deal with the kind of thing that you are most likely to meet on your first few Adventures. The Classes and Races listed are those that we recommend that you familiarise yourself with and play before trying the more complex Classes. If once you have read through this and have quite a firm idea of what basic class you want to play we would thoroughly suggest that you get hold of the relevant publication with the more in depth details relating to that class.
-
-The second section is a reference for more experienced players who require information that may not be contained in other publications and also to give you a basic idea as to the beginnings of further character development and progression.
-
 ## Live Role-playing
 
 Live Role-playing is exactly what its name suggests - live. If you want to spot the monster hidden in the corner or sneak through a room in the dark you are going to have to keep your eyes open and watch where you are stepping. Your character will gain skills and abilities as he progresses, but these represent enhancements to the basic human person you are, and enhance, but don't replace your real-life ability to sneak, fight, climb walls and think your way through fiendish puzzles. It's important to remember that things are happening in real time, and you are constantly in-character. If you do or say something during Time In, then your character has said or done that and there is no way to take it back. So, be careful whom you hit in the dark.
@@ -20,19 +14,38 @@ It is even rumoured that a handful of the most powerful of the Heroes of The Emp
 
 ### Adventures
 
-Adventure length is defined by section. A standard adventure length is referred to as a Double Length as on a typical day’s adventuring two sections are run. These can be run as two separate adventures known as Single Lengths. Nowadays, single lengths are rare, and the norm is two connected sections following on one after the other. It is, however, possible to run Single Lengths by special arrangement, and in the summer months longer events at outdoor locations are also run, but these require special arrangement. It is not necessary to play all the sections of an Adventure but if you miss sections it will be far less enjoyable.
+Adventure length is defined by section. A standard adventure length is referred to as a Double Length as on a typical day’s adventuring two sections are run.
 
-### First Time Players
+In addition, we run Triple Lengths, which are longer events. Each year, a selection of extended-length adventures is also run at outdoor locations.
 
-On your first visit it’s essential to let your referee know that you are a new or inexperienced player. First time players are referred to as Basics. The referee will go over the most important rules with you before you begin and give a brief tutorial on such things as LRP combat. As a Basic player, you’ll find any number of people who are more than willing to help you both as a new player and as a new character. As a new character they’ll probably expect some sort of payback, eventually, but hey, in a fantasy world nothing is for free. As a new player they’ll want to ensure that you can get just as much fun out of their hobby as they do. The more the merrier. If you’re not the self-conscious type, try standing up, waving your hands in the air and asking if anyone can help out a new “X, Y or Z”, insert your choice of character and more often than not this will elicit a helpful response!
+If you are new to Labyrinthe, we recommend reading the New Player Handbook, which provides an introduction to the game, character creation and the basic rules. Please let your referee know that you are a new player before the adventure begins so that they can provide guidance and support throughout the day.
 
-### Young Players
+### Battle School
 
-Specially catered adventures are run on Saturdays for younger players (Young Player Dungeons). However, for young players the day starts a little later and ends a little earlier. This in general helps keep them separated from the adult players but does mean that only two sections are run a day. During holiday times extra adventures can be run for Young Players on a Thursday, when there is sufficient interest. Young Players range from age 11 to 14 – you cannot play at Labyrinthe until you are 11, and when you reach 15 you are expected to move to normal ‘adult’ adventures.
+#### Age range
+
+The age range for Battle School is 13 to 17, with players graduating to the adult system at 18. Exceptions will be made so that existing young players below the new minimum age can continue playing. If you are already a young player in the system, you will not be excluded. Existing players under 18 who are already playing in the adult system may choose to take part in Battle School, and we encourage them to do so.
+
+#### Thresholds and dungeons
+
+Young Player games were previously played to a maximum of 250 points, with occasional maximums of 500 or 750 points for campaigns or special occasions. Battle School runs games at varying levels, including higher-level events, to prepare players for the adult system, using both existing and newly written, suitable adult dungeons. We welcome referees with suitable dungeons for Battle School; the Battle School team will run them and would like as wide a selection as possible.
+
+#### Monstering
+
+Battle School prepares players for the adult system, so monstering works in the same way. You can play two dungeons for a whole day and will then be asked to monster one. As a monster, you will earn credits and monster points that can be spent on special items.
+
+#### Adult players at Battle School
+
+We are initially inviting a small number of adult players to take part in Battle School dungeons. Our young players are the future of the club; by helping with a Battle School dungeon and teaching them better roleplay and how the system works, you will be helping the club.
+
+The same restrictions apply to adult players interacting with young players on-dungeon as always:
+
+- All adults on a Battle School dungeon must have a current DBS check from the caves.
+- Adult players can take part in combat with young players, provided they play within the rules of the system: fight safely, pull your blows, do not aim for the face and do not hurt anyone. Our combat rules will be enforced rigorously when adults are fighting alongside young players.
 
 ### Club Membership
 
-On your first visit to Labyrinthe you’ll need to fill in a membership form. You will be issued with a Membership Card and Member Number. Your Member Number is important because if there is any internal club mail for you it will be filed by Member Number. Your Membership card is also used for keeping track of any Monster Points that you earn (see Error! Reference source not found. pg Error! Bookmark not defined.).
+On your first visit to Labyrinthe you’ll need to fill in a membership form. You will be issued with a Membership Card and Member Number. Your Member Number is important because if there is any internal club mail for you it will be filed by Member Number. Your Membership card is also used for keeping track of any Monster Points that you earn.
 
 ## Acceptable Behaviour at Labyrinthe
 
@@ -40,7 +53,7 @@ On your first visit to Labyrinthe you’ll need to fill in a membership form. Yo
 
 The Labyrinthe club would ask that all those participating try to keep in mind some simple rules of courtesy, both within the game, when dealing with other club members and dealing with the club itself.
 
-**Respect Other Participants:** Especially with regards to safety. We would ask that you follow the safety rules and instructions given to you at all times and take particular care with weapon blows (see [Safety](#safety)).
+**Respect Other Participants:** Especially with regards to safety. We would ask that you follow the safety rules and instructions given to you at all times and take particular care with weapon blows (see [Safety](#safe-combat)).
 
 **Respect Property:** Treat all kit, including your own, with respect. Check for wear and tear regularly as this can affect how safe it is to use. Ensure club kit is returned at the end of the adventure.
 

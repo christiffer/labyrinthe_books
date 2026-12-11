@@ -1,1 +1,0 @@
-This class is a cross between a Wizard and a Pathfinder, often seen as a Wizard that got bored with studying, or a scout with a natural talent for magic. You can find further details in the Pathfinder source book: [***At the Sharp End***](#at-the-sharp-end:rogue).

@@ -2,51 +2,67 @@
 title: Other Table 9
 prerequisite: 1500pts
 entries:
-  - available: Alfar
-    cost: 40
+  - title: Affinity with Nature
+    stats:
+      Available To: Alfar
+      Cost: 40
     description: |-
-      Affinity with Nature - If 10 seconds preparation to receive the earthpower is spent in natural surroundings of any sort, the next Druidic Heal cures 24/24 on self, from any source. This is non-stacking with any other increase in base effect
-  - available: Undead
-    cost: 30*
-    description: Resistance (1/2 effect) Light of Purity
-  - available: Undead
-    cost: 50
-    description: Immunity to Cage of Light
-  - available: All Primal humans
-    cost: "+75"
-    description: Pure Humanity 2 – See Table 1 ability for details.
-  - available: All Primal Non-humans
-    cost: "+75"
-    description: Scion of Primus 2 – See Table 1 ability for more details
-  - available: Angel of War, Angel of Mercy, or Servant of the Spirits.
-    cost: 50
-    description: |-
-      Spiritual Evolution: May multi-class to the race "Spiritual Vessel". Loses the ability to take a race to 8th level.
-  - available: Shadow or Fire Demon
-    cost: 50
-    description: |-
-      Immortality: May multi-class to the race Immortal. Loses the ability to take a race to 8th level.
-  - available: Angel of War
-    cost: 50
-    description: |-
-      Immortality: May multi-class to the race Immortal. Loses the ability to take a race to 8th level.
-  - available: Aligned Elf
-    cost: 50
-    description: |-
-      Draconic Binding: May Multi-class to the race Vessel of the Dragons. Loses the ability to take a race to 8th level.
-  - available: Full Elf
-    cost: 50
-    description: |-
-      Draconic Binding: May Multi-class to the race Vessel of the Dragons. Loses the ability to take a race to 8th level.
-  - available: Undead Wight or Undead Wraith
-    cost: 50
-    description: |-
-      Spiritual Evolution: May multi-class to the race "Spiritual Vessel". Loses the ability to take a race to 8th level.
-  - available: Child of the Pines
-    cost: 50
-    description: |-
-      Fey Like Nature: May multi-class to the race "Elder Fey". Loses the ability to take a race to 8th level.
-  - available: Frost Giant, Greater Ogre, Uruk-Hai or Rock Troll
-    cost: 50
-    description: |-
-      Titanic: May multi-class to the race "Titan". Loses the ability to take a race to 8th level.
+      If 10 seconds preparation to receive the earthpower is spent in natural surroundings of any sort, the next Druidic Heal cures 24/24 on self, from any source. This is non-stacking with any other increase in base effect
+  - title: Resistance (1/2 effect) Light of Purity
+    stats:
+      Available To: Undead
+      Cost: 30*
+  - title: Immunity to Cage of Light
+    stats:
+      Available To: Undead
+      Cost: 50
+  - title: Pure Humanity 2
+    stats:
+      Available To: All Primal humans
+      Cost: "+75"
+    description: See Table 1 ability for details.
+  - title: Scion of Primus 2
+    stats:
+      Available To: All Primal Non-humans
+      Cost: "+75"
+    description: See Table 1 ability for more details
+  - title: Spiritual Evolution
+    stats:
+      Available To: Angel of War, Angel of Mercy, or Servant of the Spirits.
+      Cost: 50
+    description: May multi-class to the race "Spiritual Vessel". Loses the ability to take a race to 8th level.
+  - title: Immortality
+    stats:
+      Available To: Shadow or Fire Demon
+      Cost: 50
+    description: May multi-class to the race Immortal. Loses the ability to take a race to 8th level.
+  - title: Immortality
+    stats:
+      Available To: Angel of War
+      Cost: 50
+    description: May multi-class to the race Immortal. Loses the ability to take a race to 8th level.
+  - title: Draconic Binding
+    stats:
+      Available To: Aligned Elf
+      Cost: 50
+    description: May Multi-class to the race Vessel of the Dragons. Loses the ability to take a race to 8th level.
+  - title: Draconic Binding
+    stats:
+      Available To: Full Elf
+      Cost: 50
+    description: May Multi-class to the race Vessel of the Dragons. Loses the ability to take a race to 8th level.
+  - title: Spiritual Evolution
+    stats:
+      Available To: Undead Wight or Undead Wraith
+      Cost: 50
+    description: May multi-class to the race "Spiritual Vessel". Loses the ability to take a race to 8th level.
+  - title: Fey Like Nature
+    stats:
+      Available To: Child of the Pines
+      Cost: 50
+    description: May multi-class to the race "Elder Fey". Loses the ability to take a race to 8th level.
+  - title: Titanic
+    stats:
+      Available To: Frost Giant, Greater Ogre, Uruk-Hai or Rock Troll
+      Cost: 50
+    description: May multi-class to the race "Titan". Loses the ability to take a race to 8th level.

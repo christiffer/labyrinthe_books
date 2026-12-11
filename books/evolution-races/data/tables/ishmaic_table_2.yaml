@@ -2,9 +2,13 @@
 title: Ishmaic Table 2
 prerequisite: 200pts
 entries:
-  - available: All Ishmaics
-    cost: "+80"
-    description: The Sixth Wind (From the Seventh Wind) – Gains + 2 (Total) MAC
-  - available: Galabhad Clan member
-    cost: 30
-    description: Improved Laminar – Laminar armour worn now grants an additional point of PAC
+  - title: The Sixth Wind
+    stats:
+      Available To: All Ishmaics
+      Cost: "+80"
+    description: (From the Seventh Wind) Gains + 2 (Total) MAC
+  - title: Improved Laminar
+    stats:
+      Available To: Galabhad Clan member
+      Cost: 30
+    description: Laminar armour worn now grants an additional point of PAC

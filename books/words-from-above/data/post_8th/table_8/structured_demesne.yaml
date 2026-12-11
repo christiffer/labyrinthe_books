@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Structured Demesne"
 stats:
   Available To: "Major Sphere Warding (May not acquire Spiritual Resilience)"

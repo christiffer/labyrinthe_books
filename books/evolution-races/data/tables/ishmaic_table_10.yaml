@@ -2,15 +2,21 @@
 title: Ishmaic Table 10
 prerequisite: 3000pts
 entries:
-  - available: All Ishmaics
-    cost: "+180"
+  - title: The Second Wind
+    stats:
+      Available To: All Ishmaics
+      Cost: "+180"
     description: |-
-      The Second Wind (From the Third Wind) – Is now deemed to have as many levels of resistances as required to resist any magical level based effect. Mana users may not benefit from this.
-  - available: Calabrim
-    cost: 100
+      (From the Third Wind) Is now deemed to have as many levels of resistances as required to resist any magical level based effect. Mana users may not benefit from this.
+  - title: The Rending Touch
+    stats:
+      Available To: Calabrim
+      Cost: 100
     description: |-
-      The Rending Touch – One use of The Touch also prevents the target from using magical abilities or mana points for 5 minutes. This does not affect on-going spells already active or the animance of an elf/similar. Immunity to non-published dispelling effects grants immunity to this.
-  - available: Rain Clan Member
-    cost: 40*
+      One use of The Touch also prevents the target from using magical abilities or mana points for 5 minutes. This does not affect on-going spells already active or the animance of an elf/similar. Immunity to non-published dispelling effects grants immunity to this.
+  - title: Ending the Power 1/day
+    stats:
+      Available To: Rain Clan Member
+      Cost: 40*
     description: |-
-      Ending the Power 1/day - By touching an ongoing spell, including elementals and elves, and speaking 'I End this power' the spell is dispelled. If the spell has only a mana level then the user suffers 6 TBLP damage for each level of the spell which has been dispelled. In the case of a magical creature harmed or negated by dispels, the user of the ability suffers 30 TBLP of damage and the victim of the ability suffers 30 TBLP (10 hits) of damage. Resistance to dispels applies vs. the damage, immunity to non-published dispelling effects grants complete immunity.
+      By touching an ongoing spell, including elementals and elves, and speaking 'I End this power' the spell is dispelled. If the spell has only a mana level then the user suffers 6 TBLP damage for each level of the spell which has been dispelled. In the case of a magical creature harmed or negated by dispels, the user of the ability suffers 30 TBLP of damage and the victim of the ability suffers 30 TBLP (10 hits) of damage. Resistance to dispels applies vs. the damage, immunity to non-published dispelling effects grants complete immunity.

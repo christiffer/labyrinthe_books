@@ -35,9 +35,7 @@
       "type": "string"
     },
     "id": {
-      "type": "string",
-      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+      "$ref": "common.schema.json#/$defs/id"
     },
     "path_cost": {
       "description": "Points to spend on Pathing before the class can be started. Not rendered yet (#13).",

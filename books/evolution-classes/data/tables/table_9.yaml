@@ -1,24 +1,31 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: Answer 'Clear' to Auric Colour
-  available: ALL
-  cost: 50
-  description: Answer 'Clear' to Auric Colour - must be able to 'cast' Auric Colour
-- index: Monk Locational Curing (TBLP)
-  available: ALL
-  cost: 125
-  description: |-
-    Monk Locational Curing, if already possessed, now also heals a like amount of tblp damage
-- index: Immunity!Blast Effects!All
-  available: ALL
-  cost: 100
-  description: |-
-    Immunity to Blast Effects which ignore MAC, such as Super Missile or similar spell, not Sabre Blasts.
-- index: Immunity!Blast Effects!Good/Evil
-  available: ALL Good/Evil
-  cost: "+50"
-  description: |-
-    Immunity to Blast Effects which ignore MAC, such as Super Missile or similar spell, from Immunity to Sabre Blasts.
-- index: Priestly Discerns
-  available: Devout Believer or Mancer
-  cost: 50
+- title: Answer 'Clear' to Auric Colour
+  index: Answer 'Clear' to Auric Colour
+  stats:
+    Available To: ALL
+    Cost: 50
+  description: Must be able to 'cast' Auric Colour
+- title: Monk Locational Curing (TBLP)
+  index: Monk Locational Curing (TBLP)
+  stats:
+    Available To: ALL
+    Cost: 125
+  description: Monk Locational Curing, if already possessed, now also heals a like amount of tblp damage
+- title: Immunity to Blast Effects
+  index: Immunity!Blast Effects!All
+  stats:
+    Available To: ALL
+    Cost: 100
+  description: Which ignore MAC, such as Super Missile or similar spell, not Sabre Blasts.
+- title: Immunity to Blast Effects
+  index: Immunity!Blast Effects!Good/Evil
+  stats:
+    Available To: ALL Good/Evil
+    Cost: "+50"
+  description: Which ignore MAC, such as Super Missile or similar spell, from Immunity to Sabre Blasts.
+- title: Priestly Discerns
+  index: Priestly Discerns
+  stats:
+    Available To: Devout Believer or Mancer
+    Cost: 50
   description: Now gains standard priestly discerns as a priest.

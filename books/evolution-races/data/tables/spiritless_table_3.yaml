@@ -2,87 +2,118 @@
 title: Spiritless Table 3
 prerequisite: 250pts
 entries:
-  - available: Elf/Faerie
-    cost: 55*
+  - title: ½ Effect Dispel Magic
+    stats:
+      Available To: Elf/Faerie
+      Cost: 55*
     description: ½ (previous) effect Dispel Magic on Elf's body
-  - available: Faerie
-    cost: 40
-    description: Discern own remaining magical innates
-  - available: Fire Elf
-    cost: 50
-    description: Immunity to double-damage effect from Snowball
-  - available: Fire Elf
-    cost: 60
-    description: Complete Immunity to all forms of Fire (From Triple Elven Innates)
-  - available: ALL Spiritless
-    cost: 65
-    description: 9th Level resistance to magic only
-  - available: ALL Spiritless
-    cost: 30
-    description: Resistance to TOD and Suspend Life
-  - available: ALL Spiritless
-    cost: 30
-    description: Resistance to Cause miracles
-  - available: ALL Spiritless
-    cost: 20
-    description: Resistance to Spirit-Bolt
-  - available: ALL Spiritless
-    cost: 20*
-    description: ½ Effect Halt and Stasis
-  - available: ALL Spiritless
-    cost: 80
-    description: Immunity to Informational Miracles
-  - available: ALL Spiritless
-    cost: 40
-    description: Immunity to Protection from Spirits
-  - available: ALL Spiritless
-    cost: "+20"
-    description: Immunity to Strongholds from Protections
-  - available: ALL Spiritless
-    cost: 80
-    description: Immunity to Level Drain
-  - available: ALL Spiritless
-    cost: 60
-    description: Immunity to Voice of Power
-  - available: ALL Spiritless
-    cost: "+40"
-    description: Immunity to Voice of Retribution from above
-  - available: ALL Spiritless
-    cost: 60
-    description: Immunity to Rune of Power
-  - available: ALL Spiritless
-    cost: 75
-    description: Immunity to Degeneration miracle
-  - available: ALL Spiritless
-    cost: 100
-    description: Immunity to Incarna Mortis miracle
-  - available: ALL Spiritless
-    cost: 75
-    description: Resistance to Destruction miracle
-  - available: ALL Spiritless
-    cost: 60
-    description: Immunity to Bless / Curse
-  - available: ALL Spiritless
-    cost: 75
-    description: Immunity to Diminish Spirit miracle
-  - available: ALL Spiritless
-    cost: 60
-    description: Immunity to Freeze
-  - available: ALL Spiritless
-    cost: 90
-    description: Immunity to Paralysis
-  - available: ALL Spiritless
-    cost: 60
-    description: Immunity to Petrification
-  - available: ALL Spiritless
-    cost: 75
-    description: Immunity to Beguile, Befriend, Spiritual Mastery
-  - available: ALL Spiritless
-    cost: 40*
-    description: Resistance (1/2 effect) Soul Lance
-  - available: ALL Spiritless
-    cost: 40
-    description: Immunity to Foul Touch
-  - available: ALL Spiritless
-    cost: 60
-    description: Immunity to Disease
+  - title: Discern own remaining magical innates
+    stats:
+      Available To: Faerie
+      Cost: 40
+  - title: Immunity to double-damage effect from Snowball
+    stats:
+      Available To: Fire Elf
+      Cost: 50
+  - title: Complete Immunity to all forms of Fire
+    stats:
+      Available To: Fire Elf
+      Cost: 60
+    description: From Triple Elven Innates
+  - title: 9th Level resistance to magic only
+    stats:
+      Available To: ALL Spiritless
+      Cost: 65
+  - title: Resistance to TOD and Suspend Life
+    stats:
+      Available To: ALL Spiritless
+      Cost: 30
+  - title: Resistance to Cause miracles
+    stats:
+      Available To: ALL Spiritless
+      Cost: 30
+  - title: Resistance to Spirit-Bolt
+    stats:
+      Available To: ALL Spiritless
+      Cost: 20
+  - title: ½ Effect Halt and Stasis
+    stats:
+      Available To: ALL Spiritless
+      Cost: 20*
+  - title: Immunity to Informational Miracles
+    stats:
+      Available To: ALL Spiritless
+      Cost: 80
+  - title: Immunity to Protection from Spirits
+    stats:
+      Available To: ALL Spiritless
+      Cost: 40
+  - title: Immunity to Strongholds from Protections
+    stats:
+      Available To: ALL Spiritless
+      Cost: "+20"
+  - title: Immunity to Level Drain
+    stats:
+      Available To: ALL Spiritless
+      Cost: 80
+  - title: Immunity to Voice of Power
+    stats:
+      Available To: ALL Spiritless
+      Cost: 60
+  - title: Immunity to Voice of Retribution
+    stats:
+      Available To: ALL Spiritless
+      Cost: "+40"
+    description: From above
+  - title: Immunity to Rune of Power
+    stats:
+      Available To: ALL Spiritless
+      Cost: 60
+  - title: Immunity to Degeneration miracle
+    stats:
+      Available To: ALL Spiritless
+      Cost: 75
+  - title: Immunity to Incarna Mortis miracle
+    stats:
+      Available To: ALL Spiritless
+      Cost: 100
+  - title: Resistance to Destruction miracle
+    stats:
+      Available To: ALL Spiritless
+      Cost: 75
+  - title: Immunity to Bless / Curse
+    stats:
+      Available To: ALL Spiritless
+      Cost: 60
+  - title: Immunity to Diminish Spirit miracle
+    stats:
+      Available To: ALL Spiritless
+      Cost: 75
+  - title: Immunity to Freeze
+    stats:
+      Available To: ALL Spiritless
+      Cost: 60
+  - title: Immunity to Paralysis
+    stats:
+      Available To: ALL Spiritless
+      Cost: 90
+  - title: Immunity to Petrification
+    stats:
+      Available To: ALL Spiritless
+      Cost: 60
+  - title: Immunity to Beguile, Befriend, Spiritual Mastery
+    stats:
+      Available To: ALL Spiritless
+      Cost: 75
+  - title: Resistance (1/2 effect) Soul Lance
+    stats:
+      Available To: ALL Spiritless
+      Cost: 40*
+  - title: Immunity to Foul Touch
+    stats:
+      Available To: ALL Spiritless
+      Cost: 40
+  - title: Immunity to Disease
+    stats:
+      Available To: ALL Spiritless
+      Cost: 60

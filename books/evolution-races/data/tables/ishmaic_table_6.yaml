@@ -2,6 +2,8 @@
 title: Ishmaic Table 6
 prerequisite: 600pts
 entries:
-  - available: All Ishmaics
-    cost: "+100"
-    description: The Fourth Wind (From the Fifth wind) – Now gains + 4 MAC (Total)
+  - title: The Fourth Wind
+    stats:
+      Available To: All Ishmaics
+      Cost: "+100"
+    description: (From the Fifth wind) Now gains + 4 MAC (Total)

@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Sense Berserker Spirit 20' radius (Y/N only)"
 stats:
   Cost: "40pts"

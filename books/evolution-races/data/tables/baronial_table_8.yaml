@@ -2,11 +2,15 @@
 title: Baronial Table 8
 prerequisite: 1000pts
 entries:
-  - available: Duidoin
-    cost: 30*
+  - title: Snatched Vitae
+    stats:
+      Available To: Duidoin
+      Cost: 30*
     description: |-
-      Snatched Vitae - A single Consume Primal Vitae may now be used with a single non-damaging blow, rather than with 30 seconds contact.
-  - available: Baronial Human
-    cost: 60
+      A single Consume Primal Vitae may now be used with a single non-damaging blow, rather than with 30 seconds contact.
+  - title: Wider Blood Ties
+    stats:
+      Available To: Baronial Human
+      Cost: 60
     description: |-
-      Wider Blood Ties - Those with enough power may find themselves eventually able to exploit even tenuous and distant links to their ancestors, Purchase of this ability must name a single ancestor of the four which are available as a choice to Barony Humans, and gives the buyer recognised kinship with that ancestor also, granting one use of their ability. The character also becomes capable of buying more innate ability uses as per strengthening the Blood-Ties as above, although they may never have more uses of their secondary ancestor's abilities than their primary ancestor's. This ability may only be bought once, granting a secondary ancestral relationship
+      Those with enough power may find themselves eventually able to exploit even tenuous and distant links to their ancestors, Purchase of this ability must name a single ancestor of the four which are available as a choice to Barony Humans, and gives the buyer recognised kinship with that ancestor also, granting one use of their ability. The character also becomes capable of buying more innate ability uses as per strengthening the Blood-Ties as above, although they may never have more uses of their secondary ancestor's abilities than their primary ancestor's. This ability may only be bought once, granting a secondary ancestral relationship

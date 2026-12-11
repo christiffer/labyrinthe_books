@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Focused Aggression"
 stats:
   Available To: "Major Sphere Force (May not acquire Stunning Power)"

@@ -2,9 +2,13 @@
 title: Other Table 7
 prerequisite: 650pts
 entries:
-  - available: Dwarf
-    cost: 30
-    description: Toughened Skin, gives Dwarf +1 P.A.C. innate
-  - available: Dwarf
-    cost: "+65"
-    description: Toughened Skin, gives Dwarf +2 (total) P.A.C. innate from +1
+  - title: Toughened Skin +1 P.A.C. (Dwarf)
+    stats:
+      Available To: Dwarf
+      Cost: 30
+    description: Gives Dwarf +1 P.A.C. innate
+  - title: Toughened Skin +2 P.A.C. (Dwarf)
+    stats:
+      Available To: Dwarf
+      Cost: "+65"
+    description: Gives Dwarf +2 (total) P.A.C. innate from +1

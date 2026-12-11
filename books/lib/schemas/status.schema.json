@@ -54,9 +54,7 @@
       "type": "string"
     },
     "id": {
-      "type": "string",
-      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+      "$ref": "common.schema.json#/$defs/id"
     },
     "description": {
       "description": "Markdown: the text printed before the rank table.",
@@ -64,33 +62,7 @@
     },
     "costs": {
       "description": "The cost table, printed last: the cost of each rank by class (or by type).",
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "class",
-          "costs"
-        ],
-        "properties": {
-          "class": {
-            "description": "The row label as printed.",
-            "type": "string"
-          },
-          "costs": {
-            "description": "The cost of ranks 1, 2, … in order.",
-            "type": "array",
-            "minItems": 1,
-            "items": {
-              "type": [
-                "integer",
-                "string"
-              ]
-            }
-          }
-        }
-      }
+      "$ref": "common.schema.json#/$defs/cost-rows"
     },
     "ranks": {
       "$ref": "#/$defs/ranks"

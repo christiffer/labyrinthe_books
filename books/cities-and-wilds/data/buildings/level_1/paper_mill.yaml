@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Paper Mill
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Worked Stone
+  Output: 1 Paper
+  Special Output: '[X] Paper, [Y] Vellum'
+  Upkeep: 20s, 1 Timber
+  Special Costs: '[X] Timber, [4Y] Wastage'
+  Toughness: 5
+  Repair Cost: 80s

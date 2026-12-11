@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Farm – Tamarisk
+note: Requires 2 squares
+stats:
+  Creation Cost: 300s, 5 Timber, 5 Worked Stone, 6 Tamarisk
+  Output: 1 Tamarisk, 1 Wastage
+  Upkeep: 50s
+  Toughness: 4
+  Repair Cost: 140s

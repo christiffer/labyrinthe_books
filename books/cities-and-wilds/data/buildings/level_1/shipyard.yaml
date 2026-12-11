@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Shipyard
+note: Must be in a coastal city
+stats:
+  Creation Cost: 200s, 10 Timber, 5 Worked Stone
+  Special Output: Sloop
+  Upkeep: 10s, 1 Timber
+  Special Costs: 100s, 10 Timber, 5 Textiles
+  Toughness: 8
+  Repair Cost: 180s, 5 Timber

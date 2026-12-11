@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Garrison
+note: Billets up to 30
+stats:
+  Creation Cost: 100s, 5 Steel, 5 Timber, 10 Worked Stone
+  Special Output: 30 Soldiers
+  Upkeep: 30s, 1 Steel, 5 Wood, 1 Clothing, 1 Oil
+  Special Costs: 100s, 30 Steel, 30 Clothing
+  Toughness: 8
+  Repair Cost: 100s, 5 Steel

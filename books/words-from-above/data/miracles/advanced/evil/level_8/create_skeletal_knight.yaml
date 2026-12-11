@@ -13,6 +13,6 @@ description: |-
 
   - The Skeletal Knight is not bound to a point of animation.
   - The Skeletal Knight suffers damage only from blunt or spiritual sources.
-  - The Skeletal Knight delivers damage by weapon type or unarmed combat with +1 strength.
+  - The Skeletal Knight delivers damage by weapon type with +1 strength.
   - A Skeletal Knight has a dismiss level of 7 for control or dismissal purposes.
   - A Skeletal Knight has triple the Hits that a Skeleton would have – e.g. 42 for a normal 8th level caster.

@@ -30,7 +30,7 @@ A ghoul will only venture from its place of creation if it is:
 - Feeding
 - If its place of creation is outdoors
 
-A ghoul can paralyse its victims by merely striking them, the results in them being unable to move for 5 minutes. In addition its unarmed blows do Single. The paralysis is a spiritual effect.
+A ghoul can paralyse its victims by merely striking them, the results in them being unable to move for 5 minutes. In addition its blows, with O or E class weapons, do Single. The paralysis is a spiritual effect.
 
 If a ghoul is able to feed regularly its body remains in relatively good repair, and they maintain their physical eyesight indefinitely. Ghouls have a dismiss level of 3.
 
@@ -58,7 +58,7 @@ A wraith can also walk through walls and cause fear by touch, at will. When leav
 
 ## Wight
 
-A wight is also an intelligent purely spiritual creature, except that its presence chills the spirit. Its touch freezes victims still for 5 minutes, alternatively it may inflict purely spiritual single by unarmed combat. It can "plane shift" between locations. When reappearing it suffers a two second disorientation period during which it cannot move and cannot suffer damage (but could be affected by spiritual effects that do not damage it).
+A wight is also an intelligent purely spiritual creature, except that its presence chills the spirit. Its touch freezes victims still for 5 minutes, alternatively it may inflict purely spiritual single with O or E class weapons. It can "plane shift" between locations. When reappearing it suffers a two second disorientation period during which it cannot move and cannot suffer damage (but could be affected by spiritual effects that do not damage it).
 
 Once summoned a wight will not return to its own plane unless:
 
@@ -75,7 +75,7 @@ A vampire is an undead of almost genius intelligence. Their statistics can vary,
 
 25 Hits, and considered to have 8th level resistances.
 
-Inflicting damage by unarmed combat or with weapons with +1 strength.
+Inflicting damage with weapons with +1 strength.
 
 Their touch or bite inflicts a double level drain, draining two levels from the victim. Once a Summoned vampire has drained 8 levels, it is sated and will depart. Other vampires may behave differently, however.
 

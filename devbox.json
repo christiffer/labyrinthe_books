@@ -1,18 +1,21 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.22.0/.schema/devbox.schema.json",
-  "packages": [
-    "typst@0.15.0",
-    "pre-commit@latest",
-    "liberation_ttf@latest",
-    "poppler-utils@latest",
-    "imagemagick@latest",
-    "yq-go@latest",
-    "typstyle@latest",
-    "yamlfmt@latest",
-    "check-jsonschema@latest",
-    "pagefind@1.6.0",
-    "python@3.12"
-  ],
+  "packages": {
+    "typst": "0.15.0",
+    "pre-commit": "latest",
+    "liberation_ttf": "latest",
+    "poppler-utils": "latest",
+    "imagemagick": "latest",
+    "yq-go": "latest",
+    "typstyle": "latest",
+    "yamlfmt": "latest",
+    "check-jsonschema": "latest",
+    "pagefind": "1.6.0",
+    "python": {
+      "version": "3.14",
+      "patch": "never"
+    }
+  },
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"
   },

@@ -108,6 +108,12 @@ main {
 /* The current chapter's sections, under its title. */
 .sidebar .sections { margin: 0.2rem 0 0.1rem; font-size: 0.875rem; font-weight: 400; }
 .sidebar .chapters .sections li { padding: 0.15rem 0 0.15rem 0.6rem; }
+/* A section's sub-sections open and close; its name stays a link. */
+.sections summary { cursor: pointer; }
+.sections summary::marker { color: var(--muted); }
+.sections details ul { margin: 0.15rem 0 0.1rem 0.5rem; padding: 0; list-style: none; border-left: 1px solid var(--line); }
+/* The chapter's contents at the top of the page, on narrow screens only. */
+.contents { display: none; }
 .sidebar .edition { margin-top: 1.5rem; color: var(--muted); font-size: 0.875rem; text-align: center; }
 #search {
   margin-bottom: 1rem;
@@ -125,6 +131,10 @@ main {
 .topbar { display: none; }
 
 @media (max-width: 52rem) {
+  .contents { display: block; margin: 0 0 1.5rem; padding: 0.5rem 0.75rem; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
+  .contents > summary { cursor: pointer; font-weight: 700; }
+  .contents .sections { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+  .contents .sections li { padding: 0.15rem 0; }
   .topbar {
     display: flex;
     align-items: center;

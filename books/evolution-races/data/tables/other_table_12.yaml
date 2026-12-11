@@ -6,9 +6,9 @@ entries:
     stats:
       Available To: All Primal Humans
       Cost: "+75"
-    description: See Table 1 for description
+    description: See [Table 1](#pure-humanity-1) for description
   - title: Scion of Primus 3
     stats:
       Available To: All Primal Non-Humans
       Cost: "+75"
-    description: See Table 1 for description
+    description: See [Table 1](#scion-of-primus-1) for description

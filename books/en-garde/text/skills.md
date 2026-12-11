@@ -66,7 +66,7 @@ This skill allows the Monk to fall up to 25’ and take no damage. Should the fa
 
 ## Utilise Goodly Spirit Item
 
-This skill allows the character to make full use of a goodly spirit item, as per the priest skill.
+This skill allows the character to make full use of a goodly spirit item, as per the [priest skill](#words-from-above:priests-innate-spiritual-abilities).
 
 ## Make Healing Balm
 
@@ -78,7 +78,7 @@ This skill allows the Paladin to read spiritual runes with the proficiency of a 
 
 ## Utilise Evil Spirit Item
 
-This skill allows the Unholy Champion to make full use of an evil spiritual item; as per the priest skill.
+This skill allows the Unholy Champion to make full use of an evil spiritual item; as per the [priest skill](#words-from-above:priests-innate-spiritual-abilities).
 
 ## Make Poison
 
@@ -90,7 +90,7 @@ This skill allows the Unholy Champion to read spiritual runes with the proficien
 
 ## Utilise Neutral Spirit Item
 
-This skill allows the character to make full use of a neutral spirit item, as per the priest skill.
+This skill allows the character to make full use of a neutral spirit item, as per the [priest skill](#words-from-above:priests-innate-spiritual-abilities).
 
 ## Read Spiritual Runes and Utilise Neutral Scrolls
 

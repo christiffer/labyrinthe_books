@@ -46,7 +46,7 @@ ranks:
       Cleanse the Elements now effects up to 14th level spells, and the cost in life points is reduced to 3 TBLP per mana level so dispelled.
   - rank: 9
     effects: |-
-      Gains Magical Perception, as the Ranger ability Perception, but against magical effects only. May now buy resistances to mana colours from the tables at half the standard cost, for example buying "Immunity to Fire" for 50 points. In this case, these immunities apply only to magical forms of attack, not to physical or other power-bases.
+      Gains Magical Perception, as the Ranger ability [Perception](#en-garde:perception), but against magical effects only. May now buy resistances to mana colours from the tables at half the standard cost, for example buying "Immunity to Fire" for 50 points. In this case, these immunities apply only to magical forms of attack, not to physical or other power-bases.
   - rank: 10
     effects: |-
       Deny Power, as the Grey glyph once per day, costing 18 TBLP.

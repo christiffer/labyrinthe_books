@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Power Returned"
+stats:
+  Available To: "No Weapon using priest only (only available to 1st class priests)"
+  Cost: "40pts* Max: 3"
+description: |-
+  If the priests cast an offensive miracle from their Major sphere and it fails for any reason (including the target being immune) they may trigger this innate within 2 seconds and regain half the spirits used. This can only be used if the miracle was cast with spirits.

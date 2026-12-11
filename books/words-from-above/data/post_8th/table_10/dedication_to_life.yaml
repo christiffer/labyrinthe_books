@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Dedication to life"
+stats:
+  Available To: "Post 6th spiritual healer and Devotion to the healing tree (only available to 1st class priests)"
+  Cost: "130pts"
+description: |-
+  Once a character has purchased the healing tree four times including [restore life](#restore-life) restore life is considered an asterixed miracle and can be skipped if desired.
+  However the character may not have better than ½ level loss [restore life](#restore-life).

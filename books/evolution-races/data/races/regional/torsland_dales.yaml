@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Torsland Dales
+description: |-
+  ### House Gallen
+
+  House Gallen are playable as human nobles of the blood – contact the campaign referees to have them signed on as a noble house or buy retainer.
+
+  ### Clan Kynnard
+
+  Clan Kynnard are Labyrinthian humans but may be Valdstyn, counting as hedge for abilities and progression (obviously, they aren’t baronial, and do not progress/suffer limitations as baronial). They may not join a political or social guild but gain the following benefits. Take killing blow 1/day for anyone within 20 feet (they take damage based on the attacked person’s defences/resistances OR their own defence/resistances, whichever is the worse), knockback 1/day, 1/day for 5 minutes they may grant any one ally the benefits of any distancing abilities they possess so long as they are within 10 feet (the ally does not need to wielding weapons for this, only the clan Kynnard member)
+
+  ### Clan Cawsell and the Weaver Mages
+
+  Clan Cawsell are available as PCs. They are as per Labyrinthian human. If someone wishes to be a weaver mage, they are as human wizard of a handbook colour but gain the following benefits – a 25% discount on the cost of making magical scrolls, MAC1 if wearing robes or clothing embroidered with mystical runes (MAC non-stacking with item MAC) and may cast animate scarecrow as a 3 mana grey glyph. They may increase the protection provided by their robes to MAC2 (total) for 50pts on table 3, and to MAC3 (total) for 75pts on table 8. They may not join a political guild or a wizardly professional guild
+
+  ### Clan Gilfillan
+
+  Clan Gilfillan are not an appropriate PC option at this time.
+
+  ### Clan Malloch
+
+  A PC member of Clan Malloch gains a Malloch Pot that holds a Fetch Spirit, Elemental or Nature Spirit, acting as a power store (stacking limitations as per other published items) that grants either 8 Mana, 6 Earthpower or 6 Spirits – they must have the ability to use the relevant power point to gain any benefit from it. They may buy a second pot for 50 pts on table 3 and a third for 75 pts on table 8. Pots must be phys-repped with a ceramic or pottery container with mystical symbols on it. If the phys-rep breaks any power left in that pot is lost for the remainder of adventure. They may not join a political or social guild, lose one level of resistance and may only attack in self-defence (not purest)
+
+  ### Clan Carnesir
+
+  Must be fire elf or half fire elf. They are well equipped with 8 lembas per day and this lembas is so fine it cures half elves 3/1 each and fire elves 3/3 each. Such lembas is adventure temporary, and no cards are issued. Such increase does not apply to standard fire elf lembas made. They gain well equipped with 1\*cache and 1\*blinding cache. The clan replaces their political guild slot
+
+  ### The Halflings of Sweeteberry
+
+  As standard Halflings, including normal height restrictions. They gain the benefits of local lad tendency for free even if not a scout – and such is for the village of Sweeteberry and its immediate surrounding areas. They suffer -1 level of resistance to all effects due to over-indulgence in recreational substances, and are limited to basic tier of political guilds due to their commitments to the village.
+
+  ### The Twilight Fae
+
+  The Twilight Fae are not appropriate PCs at this time.
+
+  ### The Lekki Goblins
+
+  As standard goblins, may be goodly, may not be evil. If desired my claim the following benefits as their social guild. If so gains 20 ISP of adventure temp items (as per standard item rules, maximum of 12 ISP in any one item). These must be decided at the start of the day but can be spent on an item to be personalised by another
+
+  ### Ebonshade Goblins
+
+  They are playable but are standard goblins as per the published rules. They may not be goodly.
+
+  ### Students of Taskel (Mages of Dunchcliffe Tower)
+
+  Students of Taskel can be any labyrinthean race whose class is in the wizard bracket. They may not join a professional guild and lose one casting level. They may never acquire ‘apprentice bonding’. They gain evaluate & enhanced evaluate as per tomb robber. They may buy rec spirit, ep & neuronics as per scout at +25% cost. 2/day they may recharge a handbook magical innate in an item - this takes 1 minute and costs half the mana it would take to cast the relevant spell.
+
+  ### The Eternal Earth
+
+  Members of the sect may be of any EP wielding class. They gain the evocation petrification added to their list without needing pre-requisites. It counts as part of their base list for buying innates only. They gain familiar – snakes & serpents as per tables. They may not be a member of any social guild.

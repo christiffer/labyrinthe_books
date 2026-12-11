@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade of the Dragon"
+stats:
+  Level: 5
+  Colour: "Own Colour"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Verbal: "“Into this blade I call forth the power of (B). Let the physical fade and the magical prevail.”"
+description: |-
+  **Description:** Turns a weapon that is already magical, and of the same colour of this spell, pure for the duration. This does not work on weapons with a spiritual component.
+
+  The caster must touch the weapon for the entire duration of the verbal for the spell to work.

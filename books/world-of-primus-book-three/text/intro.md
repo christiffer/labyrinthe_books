@@ -1,0 +1,5 @@
+# Amles, the Land of Dragons
+
+As will become apparent as you read the history and tales of this mystical land it has suffered much and is an anomaly within Primus. Early in its life the land suffered a conflict as to who would rule it and, due to the distance from the Throne of Glass, it was consumed by the Mittlenacht, becoming a Secundal realm. However, due to the presence of the Sire Blood, it did not depart as a single realm but rather images of it were created, and rather than resulting in one land several came into being. The result is that each land has it own history and heroes. These Lands range from Lataraman, the first of the Amlesian Echoes to return to Primus for a time, to Higashi, the land closest to the Shadowlands and perhaps most touched by them, and more.
+
+However all of these lands seem to share several key points of history, strange in some way that different lands had the same history but perhaps this was all part of the Fates’ plan when they guided people from the mainland.

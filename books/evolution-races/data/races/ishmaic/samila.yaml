@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Samila
+id: ishmaic-samila
 description: |-
   The power of the Seven Winds is not the only force at work within the Great Sink. Much as it does elsewhere, the Primal Spirit feels a need to assist its children. Samila are more closely related to the City Spirits of the Empire than its human population, born of the desire for Primus to express itself, the Samila are the spirits of the wide and empty places of the desert and the labyrinthine caverns beneath.
 

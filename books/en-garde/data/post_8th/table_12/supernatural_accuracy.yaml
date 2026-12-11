@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Supernatural Accuracy"
+stats:
+  Cost: "200"
+  Available To: "1st Class Warrior, 1st Class Kensai, 1st Class Monk, Post 6th Battlemaster"
+description: 'From Perm Accuracy. Now gains Accuracy vs MAC and SAC with supernatural weapons. This does not extend to effects delivered by blow, just the damage grade itself.'

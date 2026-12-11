@@ -5,13 +5,11 @@
     "pre-commit": "latest",
     "liberation_ttf": "latest",
     "poppler-utils": "latest",
-    "imagemagick": "latest",
     "yq-go": "latest",
     "typstyle": "latest",
     "yamlfmt": "latest",
     "check-jsonschema": "latest",
     "pagefind": "1.6.0",
-    "ghostscript": "latest",
     "python": {
       "version": "3.14",
       "patch": "never"
@@ -38,6 +36,7 @@
       "site": "scripts/site.sh $@",
       "changes": "scripts/changes.sh $@",
       "new-book": "scripts/new-book.sh \"$@\"",
+      "magick": "scripts/authoring.sh magick \"$@\"",
       "source": "scripts/source.sh $@",
       "proof": "scripts/proof.sh $@",
       "targets": "scripts/targets.sh $@"

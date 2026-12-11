@@ -11,7 +11,7 @@ repos:
         name: Format JSON files
         args: [--autofix, --indent, "2", --no-sort-keys, --no-ensure-ascii]
         # devbox writes these itself; .claude/ holds per-user settings.
-        exclude: ^(devbox\.(json|lock)|\.claude/.*)$
+        exclude: ^((scripts/authoring/)?devbox\.(json|lock)|\.claude/.*)$
       - id: end-of-file-fixer
         name: Fix end of file
       - id: trailing-whitespace

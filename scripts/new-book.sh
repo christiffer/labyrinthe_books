@@ -18,6 +18,9 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# Pinned in scripts/authoring/, not in devbox.json.
+magick() { "$root/scripts/authoring.sh" magick "$@"; }
+gs() { "$root/scripts/authoring.sh" gs "$@"; }
 
 cover() {
   local book="$1" pdf dir tmp

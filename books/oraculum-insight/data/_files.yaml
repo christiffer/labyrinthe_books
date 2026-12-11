@@ -142,6 +142,8 @@
   - "/books/oraculum-insight/data/post_8th/table_10/greater_mastery_2_slayer.yaml"
   - "/books/oraculum-insight/data/post_8th/table_10/psychic_revenge.yaml"
   - "/books/oraculum-insight/data/post_8th/table_10/mental_snapback.yaml"
+  - "/books/oraculum-insight/data/post_8th/table_10/offensive_neural_purge.yaml"
+  - "/books/oraculum-insight/data/post_8th/table_10/neuronic_imbalance.yaml"
 "post_8th/table_11":
   - "/books/oraculum-insight/data/post_8th/table_11/vortex_control.yaml"
   - "/books/oraculum-insight/data/post_8th/table_11/greater_mastery_3_psi_master.yaml"
@@ -185,6 +187,9 @@
   - "/books/oraculum-insight/data/post_8th/table_9/greater_forced_offence_psycher.yaml"
   - "/books/oraculum-insight/data/post_8th/table_9/rushed_thoughts_seer.yaml"
   - "/books/oraculum-insight/data/post_8th/table_9/rushed_thoughts_mind_weaver.yaml"
+  - "/books/oraculum-insight/data/post_8th/table_9/mental_surge.yaml"
+  - "/books/oraculum-insight/data/post_8th/table_9/harden_the_mind.yaml"
+  - "/books/oraculum-insight/data/post_8th/table_9/mental_fortitude.yaml"
 "status":
   - "/books/oraculum-insight/data/status/imperial_seer.yaml"
   - "/books/oraculum-insight/data/status/retrained_psi_scout.yaml"

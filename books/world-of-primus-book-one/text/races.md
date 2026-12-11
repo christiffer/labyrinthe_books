@@ -48,7 +48,7 @@ A variety of races fall into this bracket, Orcs and Goblins, Ogres and trolls, e
 
 ## Halflings
 
-These rarely seen creatures once lived in the rolling farmland of the heartlands and south of the Empire. However during the great Magiocrial wars their homes were largely destroyed and they were left scattered in human settlements. Many hide their identities and pass themselves off as humans.
+These rarely seen creatures once lived in the rolling farmland of the heartlands and south of the Empire. However during the great Magiocracial wars their homes were largely destroyed and they were left scattered in human settlements. Many hide their identities and pass themselves off as humans.
 
 ## Elysians
 
@@ -60,6 +60,6 @@ Born from the Dark Rituals of Ashgaroth, John Shannon, and the Temple of the Ros
 
 When the war was over many of the undead remained and the power from the rituals, and Amora's Doom itself, had changed them. They retained their memories, and were more than a common undead.
 
-Over the next few years they struggled to come to grips with their lives, finding homes in Bildteve and Thimon. It was at the end of 1009 that Truic took pity on them and used her power to infuse them with life. The undead taint was washed away and their souls instead bound to the Throne.
+Over the next few years they struggled to come to grips with their lives, finding homes in Bildteve and Thimon. It was at the end of IM 1009 that Truic took pity on them and used her power to infuse them with life. The undead taint was washed away and their souls instead bound to the Throne.
 
 Now they live sitting between life and death, returning at each Dawn if slain by the grace of the Throne.

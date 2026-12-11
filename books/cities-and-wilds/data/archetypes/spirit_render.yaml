@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Spirit Render
+prerequisite: You have Major Sphere Causing or Major Sphere Force.
+description: |-
+  At the start of combat, deal three points of spiritual wear to the front of the enemy combat queue.

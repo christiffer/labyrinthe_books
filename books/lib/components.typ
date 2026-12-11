@@ -1,7 +1,7 @@
 #import "index.typ": index
 #import "markdown.typ": prose
 #import "refs.typ": anchor, anchor-id
-#import "theme.typ": header-fill
+#import "theme.typ": accent, header-fill
 
 // The cells of one power (`{title, stats, description}`, as power-entry()
 // takes) as an ability-table row: its Available To and Cost stats in their
@@ -566,4 +566,95 @@
       prose(data.description, h1-level: heading-level - 1),
     ),
   )
+}
+
+// A feature (`{title, prerequisite?, description}`): a titled entry with a
+// prerequisite line under its title, e.g. a Cities and Wilds archetype. The
+// prerequisite is in red italics, kept with the title and the description.
+#let feature-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  anchor-id(data)
+  index(data.title)
+  if "prerequisite" in data {
+    block(sticky: true, below: 0.65em, text(
+      fill: accent,
+      emph(prose(data.prerequisite)),
+    ))
+  }
+  prose(data.description, h1-level: heading-level - 1)
+}
+
+// An entry built up in levels, each with its own requirement and effects (a
+// Capital Building): `{title, stats?, description?, levels}`. The `stats`
+// ("Council Member: Governor") are italic lines under the title. Each level
+// (`{level, score?, score_note?, description?, stats?}`) is headed "Level n -
+// score", with any note in small type after it, then its description and its
+// stats ("Effect", "Upgrade") as labels beside their values, indented.
+#let levelled-entry(data, heading-level: 3) = {
+  heading(level: heading-level)[#data.title]
+  anchor-id(data)
+  index(data.title)
+  let prose = prose.with(h1-level: heading-level - 1)
+  let stats = data.at("stats", default: (:))
+  if stats.len() > 0 {
+    block(below: 0.65em, text(fill: accent, emph(
+      stats.pairs().map(((label, value)) => [#label: #value]).join(linebreak()),
+    )))
+  }
+  prose(data.at("description", default: none))
+  // The levels are indented in a PDF; HTML can't pad, and needn't.
+  let indent(body) = context if target() == "html" { body } else {
+    pad(left: 1.5em, body)
+  }
+  for l in data.levels {
+    indent({
+      block(above: 1.2em, below: 0.5em, sticky: true, text(
+        fill: accent,
+        smallcaps({
+          [Level #l.level]
+          if "score" in l { " - " + str(l.score) }
+          if "score_note" in l { [ #text(0.7em)[(#l.score_note)]] }
+        }),
+      ))
+      prose(l.at("description", default: none))
+      let rows = l.at("stats", default: (:))
+      if rows.len() > 0 {
+        grid(
+          columns: (auto, 1fr),
+          column-gutter: 1.5em,
+          row-gutter: 0.65em,
+          ..rows
+            .pairs()
+            .map(((label, value)) => (smallcaps[#label:], prose(str(value))))
+            .flatten(),
+        )
+      }
+    })
+  }
+}
+
+// An entry whose stats are printed one to a line (`{title, note?, subtitle?,
+// stats?, description?}`): a building, a ship or a troop, as printed: its
+// title, a note in red italics (a condition, e.g. "Requires 2 squares"), an
+// unlabelled line (a troop's "3/3 - Spiritual"), its stats (Creation Cost,
+// Output, Upkeep, …, or Crew, Starboard Flank, …, in the source's order), then
+// its description. Stat values are Markdown, so they can hold references.
+#let stat-entry(data, heading-level: 2) = {
+  heading(level: heading-level)[#data.title]
+  anchor-id(data)
+  index(data.title)
+  let lines = data
+    .at("stats", default: (:))
+    .pairs()
+    .map(((label, value)) => "**" + label + ":** " + str(value))
+  if "subtitle" in data { lines.insert(0, data.subtitle) }
+  // The note and stats are one paragraph, kept together, a line each.
+  block(breakable: false, {
+    if "note" in data {
+      text(fill: accent, emph(data.note))
+      if lines.len() > 0 { linebreak() }
+    }
+    prose(lines.join("\\\n"))
+  })
+  prose(data.at("description", default: none), h1-level: heading-level - 1)
 }

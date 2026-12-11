@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Spell Garrison 4
+note: Billets up to 90
+stats:
+  Creation Cost: '+250s, +1 Magic Ritual from Garrison 2'
+  Special Output: 30 Spellblades
+  Upkeep: 80s, 5 Wood, 1 Magical Mote (any)
+  Special Costs: 200s, 1 Magical Ritual, 5 Wood
+  Toughness: 6
+  Repair Cost: 120s, 1 Magical Ritual

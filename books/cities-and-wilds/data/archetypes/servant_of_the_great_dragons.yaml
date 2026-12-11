@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Servant of the Great Dragons
+prerequisite: You have Jade or Onyx as a colour or you are a Jade or Onyx magical creature.
+description: |-
+  Living creatures will never be Mysteries on the Wilderness map.

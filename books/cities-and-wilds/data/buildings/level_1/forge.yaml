@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Forge
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Worked Stone
+  Output: 1 Steel
+  Special Output: '[X] Steel'
+  Upkeep: 50s, 1 Ore
+  Special Costs: '[X] Ore, 50s'
+  Toughness: 7
+  Repair Cost: 80s

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Business – Retail 2
+stats:
+  Creation Cost: '+500s from Business - Retail'
+  Output: 80s
+  Upkeep: 15 of initial chosen object
+  Toughness: 6
+  Repair Cost: 100s

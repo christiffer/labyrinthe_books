@@ -6,6 +6,7 @@
 //   <book>/index.html           a book's cover, edition and chapters
 //   <book>/<chapter>.html       one chapter
 //   style.css, <book>/cover.*   assets
+//   labyrinthe.jpeg             the logo (sidebar, landing page, favicon)
 //   theme.css, fonts/*          the theme's fonts and colours (theme.typ)
 //
 // Inputs (--input): `books` (comma-separated folder names under books/, as
@@ -14,7 +15,7 @@
 // <book>/<book>-<version>.pdf). The book's "index" chapter is left out: the
 // site has full-text search (Pagefind) instead.
 #import "/books/lib/book.typ": load-book
-#import "/books/lib/theme.typ": theme-css, web-fonts
+#import "/books/lib/theme.typ": accent, theme-css, web-fonts
 
 #let site-title = "Labyrinthe Rulebooks"
 
@@ -114,13 +115,21 @@
 #let el(tag, ..args, body) = html.elem(tag, attrs: attrs-of(args), body)
 #let void(tag, ..args) = html.elem(tag, attrs: attrs-of(args))
 
+// The brand, as the PDF covers print it: the logo, then "Labyrinthe" in the
+// display face and "Rulebooks" in red capitals (site.css styles them).
+#let brand(root) = [
+  #void("img", src: root + "labyrinthe.jpeg", alt: "", class: "logo")
+  #el("span", class: "wordmark")[Labyrinthe]
+  #el("span", class: "subtitle")[Rulebooks]
+]
+
 // The sidebar: every book, the current one's chapters, search and the edition.
 #let sidebar(current-book, current-chapter, root) = el(
   "nav",
   class: "sidebar",
   aria-label: "Books",
 )[
-  #el("p", class: "site-title", link(home-label, site-title))
+  #el("p", class: "site-title", link(home-label, brand(root)))
   #el("div", id: "search")[]
   #el(
     "ul",
@@ -180,6 +189,8 @@
         content: "width=device-width, initial-scale=1",
       )
       #el("title", if title == none { site-title } else [#title · #site-title])
+      #void("meta", name: "theme-color", content: accent.to-hex())
+      #void("link", rel: "icon", href: root + "labyrinthe.jpeg")
       #void("link", rel: "stylesheet", href: root + "theme.css")
       #void("link", rel: "stylesheet", href: root + "style.css")
       #void("link", rel: "stylesheet", href: root + "pagefind/pagefind-ui.css")
@@ -193,7 +204,7 @@
       #void("input", type: "checkbox", id: "menu", class: "menu-toggle")
       #el("header", class: "topbar")[
         #html.elem("label", attrs: ("for": "menu", class: "menu-button"))[Menu]
-        #el("span", class: "topbar-title", link(home-label, site-title))
+        #el("span", class: "topbar-title", link(home-label, brand(root)))
       ]
       #sidebar(book, chapter, root)
       #el("main", data-pagefind-body: "")[#site-rules(body)]
@@ -201,16 +212,30 @@
   ]
 ]
 
-// The landing page.
+#let cover-path(b) = b.name + "/cover." + b.cover.split(".").last()
+
+// The landing page: the brand, as on a book's cover, then every book's cover.
 #site-page("index.html", root: "")[
-  = #site-title
-  The Labyrinthe rulebooks, edition #version (#date).
-  #list(..books.map(b => link(book-label(b), b.title)))
+  #el("div", class: "hero")[
+    #void("img", src: "labyrinthe.jpeg", alt: "", class: "logo")
+    = Labyrinthe
+    #el("p", class: "subtitle")[Rulebooks]
+    #el("p", class: "edition")[Edition #version · #date]
+  ]
+  #el(
+    "ul",
+    class: "covers",
+    books
+      .map(b => el("li", link(book-label(b), {
+        void("img", src: cover-path(b), alt: "", loading: "lazy")
+        el("span", b.title)
+      })))
+      .join(),
+  )
 ] #home-label
 
 #for b in books {
-  let ext = b.cover.split(".").last()
-  asset(b.name + "/cover." + ext, read(b.cover, encoding: none))
+  asset(cover-path(b), read(b.cover, encoding: none))
   let cs = b.pages
 
   // The book's front page.
@@ -225,7 +250,7 @@
       #if pdfs { el("a", href: pdf-path(b), class: "pdf")[Download the PDF] }
       #void(
         "img",
-        src: "cover." + ext,
+        src: cover-path(b).split("/").last(),
         alt: "Cover of " + b.title,
         class: "cover",
       )
@@ -263,6 +288,10 @@
 
 #asset("style.css", read("/books/lib/site.css"))
 #asset("theme.css", theme-css)
+#asset("labyrinthe.jpeg", read(
+  "/books/lib/assets/labyrinthe.jpeg",
+  encoding: none,
+))
 #for (_, file, ..) in web-fonts {
   asset("fonts/" + file, read("/books/lib/fonts/" + file, encoding: none))
 }

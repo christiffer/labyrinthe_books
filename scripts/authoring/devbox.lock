@@ -66,6 +66,83 @@
           "store_path": "/nix/store/hvx9lamh8w8k5p6a2vb9092bamgljlp2-imagemagick-7.1.2-36"
         }
       }
+    },
+    "ghostscript@latest": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#ghostscript",
+      "source": "devbox-search",
+      "version": "10.08.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ydf5p3y5nq382g51yhrxzrn5j3j126g1-ghostscript-10.08.0",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/50qrgqlp7lkgp59vpg58ynnc34jpnzw0-ghostscript-10.08.0-man",
+              "default": true
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/m7h2dnlgvqq87qq71pyfl1hzcsr40sgy-ghostscript-10.08.0-doc"
+            },
+            {
+              "name": "fonts",
+              "path": "/nix/store/25q3psh2w49g18wp98vl7khlmm8vdinj-ghostscript-10.08.0-fonts"
+            }
+          ],
+          "store_path": "/nix/store/ydf5p3y5nq382g51yhrxzrn5j3j126g1-ghostscript-10.08.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/fq7x61n6j5snawab2jqa7mfnwjda98y0-ghostscript-with-X-10.08.0",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/85viacxrbg5drfs502hpadhzdyl02iw5-ghostscript-with-X-10.08.0-man",
+              "default": true
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/zfqcvfl06q8q2bxshak05swzj8zgw1v4-ghostscript-with-X-10.08.0-doc"
+            },
+            {
+              "name": "fonts",
+              "path": "/nix/store/604vaw3yp9x7q1128rf67bpxjm8qql1s-ghostscript-with-X-10.08.0-fonts"
+            }
+          ],
+          "store_path": "/nix/store/fq7x61n6j5snawab2jqa7mfnwjda98y0-ghostscript-with-X-10.08.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/z54f2vc81y7m6bmqr3bkh0swlmqdsjfv-ghostscript-with-X-10.08.0",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/mg6hsn9x3481853bkbg08p31azs5wwgw-ghostscript-with-X-10.08.0-man",
+              "default": true
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/vhmr04882si0p1l2gmb4g8kfd6q5m0rn-ghostscript-with-X-10.08.0-doc"
+            },
+            {
+              "name": "fonts",
+              "path": "/nix/store/s0l9501n6kxns3fss37rqwrzl3q7i5zv-ghostscript-with-X-10.08.0-fonts"
+            }
+          ],
+          "store_path": "/nix/store/z54f2vc81y7m6bmqr3bkh0swlmqdsjfv-ghostscript-with-X-10.08.0"
+        }
+      }
     }
   }
 }

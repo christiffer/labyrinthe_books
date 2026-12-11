@@ -8,7 +8,7 @@ It is also, oddly, the simplest of departments in its structure.
 
 ## Inquisition
 
-The Inquisition is the body tasked with safeguarding the Empire from threats of a supernatural nature. This includes threats from churches, cults, ritual assaults, planar convergence, the mittlenacht, primal weakness and more; originating both internally and external to the Empire.
+The Inquisition is the body tasked with safeguarding the Empire from threats of a supernatural nature. This includes threats from churches, cults, ritual assaults, planar convergence, the Mittlenacht, primal weakness and more; originating both internally and external to the Empire.
 
 Supernatural threats tend to come to a head around the Final Dawn and as such it is traditionally the Inquisition that organises the gathering and employment of Mercenaries at that time.
 
@@ -73,7 +73,7 @@ The Imperial Seers are a body charged with watching over the Empire at all level
 
 The full extent of the powers granted them by their Amoran Charter is kept quiet by those who have read it and, as their name suggests, they have strong psychic powers which function within the Inner City. It is quite likely that one of their primary uses is to supplement the Inner City Wards and secure the Inner City. It is rumoured that in the past they served, quite literally as the eyes and ears of the Empress allowing her to see what they saw and hear what they can hear.
 
-The management of the seers has changed over time. During Amora's reign it was led by the Mentatus. The Lord Inquisitor changed this and appointed a dedicated Head who report to him, giving the Mentatus the freedom to focus on psychic threats without also having to administer the Seers. At the start of 1018 the Empress has split them into two branches. The Mercenary Seers who form part of the Inquisition and report to the Lord Inquisitor, and the Other Seers. These report to the Head of the Seers, directly appointed by the Empress. In theory this head can issue orders to the Mercenary seers as well, but has not done so yet.
+The management of the seers has changed over time. During Amora's reign it was led by the Mentatus. The Lord Inquisitor changed this and appointed a dedicated Head who reports to him, giving the Mentatus the freedom to focus on psychic threats without also having to administer the Seers. At the start of IM 1018 the Empress has split them into two branches. The Mercenary Seers who form part of the Inquisition and report to the Lord Inquisitor, and the Other Seers. These report to the Head of the Seers, directly appointed by the Empress. In theory this head can issue orders to the Mercenary seers as well, but has not done so yet.
 
 ## Covenant
 
@@ -81,13 +81,13 @@ The Covenant's office is responsible for administering Imperial Law. The Magistr
 
 Served by the Magistrate General who oversees the City and Journeyman Magistrates and who reports to the Covenant themselves.
 
-All matters of Imperial Law that related to Mercenaries are referred through the higher authorities of the department.
+All matters of Imperial Law that relate to Mercenaries are referred through the higher authorities of the department.
 
 ## Bastion
 
-In charge of the military might of the Empire. This is the only department that has managed to effect a change in its structure in recent years. With the wars of the late Second, and early Third Age the number of legions diminished rapidly and were not replaced. This lead to a need to slim line the command structure of the Bastion's forces.
+In charge of the military might of the Empire. This is the only department that has managed to effect a change in its structure in recent years. With the wars of the late Second, and early Third Age the number of legions diminished rapidly and were not replaced. This led to a need to slim down the command structure of the Bastion's forces.
 
-Headed by the Warlord, the ultimate commander of the Empires armies there are six key roles within the Bastion.
+Headed by the Warlord, the ultimate commander of the Empire's armies there are five key roles within the Bastion.
 
 ### The Wardens
 
@@ -133,7 +133,7 @@ It seeks, primarily, to deal with threats and relationships by diplomatic means.
 
 As the Third Age grows the Department becomes more important in ensuring the Empire remains strong, and the centre of Primal politics.
 
-The Department is split into two functioning bodies. The Diplomats, often members of the Nobility that have a talent for such, that work with other Nations to represent the Empires interests and ensure problems can be resolved before they begin. They are often the frontline in learning about problems brewing in other Nations for the Empire, not least political movements or forces amassing.
+The Department is split into two functioning bodies. The Diplomats, often members of the Nobility that have a talent for such, that work with other Nations to represent the Empire's interests and ensure problems can be resolved before they begin. They are often the frontline in learning about problems brewing in other Nations for the Empire, not least political movements or forces amassing.
 
 The second is responsible for trade. They arrange trade routes, advise Merchant Houses on what might be suitable. They have close ties with people in foreign ports, as they may need to move goods at short notice.
 
@@ -163,7 +163,7 @@ Appointed by the City's Governor, but ratified by the Covenant, the Magistrate i
 
 ### Craftenguilder
 
-Charged with ensuring the populous have the goods they need to survive, enough food, places to live, and their general wellbeing. This role leads them to a close relationship with the Merchant Houses and Traders. More than one craftenguilder has established their own Holdings and become wealthy in their own right.
+Charged with ensuring the populace have the goods they need to survive, enough food, places to live, and their general wellbeing. This role leads them to a close relationship with the Merchant Houses and Traders. More than one craftenguilder has established their own Holdings and become wealthy in their own right.
 
 ### Stadtus
 

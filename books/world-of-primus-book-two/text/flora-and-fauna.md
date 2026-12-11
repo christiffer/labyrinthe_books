@@ -16,7 +16,7 @@ Even more dangerous if found after a huntsman has tried to kill one, and failed,
 
 #### Fen Crawler
 
-Found in the Rothril fens these long lizard like creatures have an almost mystical tie to the land. Capable of spitting mystical acid at their opponents they can also draw on the power of the fens to allow them to harm supernatural beings with their claws and tail.
+Found in the Rorthril fens these long lizard like creatures have an almost mystical tie to the land. Capable of spitting mystical acid at their opponents they can also draw on the power of the fens to allow them to harm supernatural beings with their claws and tail.
 
 #### Giant Crabs
 
@@ -60,7 +60,7 @@ Amongst the most feared creatures. These giant yellow skinned lizards are capabl
 
 ### The Flora
 
-Sometimes a tree is just a tree, or a bush just a bush, until it strikes and the venom is setting in before it is too late.
+Sometimes a tree is just a tree, or a bush just a bush, until it strikes, and the venom is setting in before it is too late to react.
 
 #### Ambushes
 
@@ -84,7 +84,7 @@ Found in caves and the deeper parts of forests. These vines move slowly toward t
 
 #### Giant Mushrooms
 
-Found in the dark tunnels of Primus these giant creatures often hop to attack their foes. Normally responsive to light they spew spores into the air around them as struck. The spores vary based on the type, but include ones that strike you blind, or dumb, and the most dangerous that cause a numbness over the body that does not fade with time.
+Found in the dark tunnels of Primus these giant creatures often hop to attack their foes. Normally responsive to light they spew spores into the air around them when struck. The spores vary based on the type, but include ones that strike you blind, or dumb, and the most dangerous that cause a numbness over the body that does not fade with time.
 
 #### Savage Bushes
 

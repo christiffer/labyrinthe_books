@@ -8,7 +8,7 @@ This repository contains Typst source files for the Labyrinthe live role-playing
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). ImageMagick, which only authoring needs (book covers), has a Devbox project of its own, `scripts/authoring/`, so that CI doesn't install it: `devbox run magick …` (`scripts/magick.sh`). Always build through Devbox so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). ImageMagick and Ghostscript, which only authoring needs (book covers), have a Devbox project of their own, `scripts/authoring/`, so that CI doesn't install them: `scripts/authoring.sh <command> …` runs one (`devbox run magick …` for ImageMagick). Always build through Devbox so system fonts don't leak into the PDF:
 ```sh
 devbox run build                       # all books -> build/<book>.pdf
 devbox run build evolution-classes     # one book (the folder name under books/)
@@ -48,7 +48,7 @@ books/
     theme.typ              the Labyrinthe look (#93): colours, fonts, display(); the site's theme.css
     schemas/*.schema.json  JSON Schema per data type (class, ability/cost/level table) and book.yaml
     site.css               the web site's stylesheet
-    assets/labyrinthe.jpeg
+    assets/labyrinthe.jpeg   the logo (labyrinthe.png: without its white ground, over cover art)
   site.typ                 the web site: every book as HTML (Typst bundle export)
   <book>/
     book.yaml              title, cover, chapter order (read by the PDF and the site)
@@ -65,7 +65,7 @@ books/
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
 - Inside a book, use relative paths: `yaml("../data/costs/any.yaml")`, `image("assets/cover.jpeg")`.
-- In `book.yaml`, `cover` is relative to the book's folder, and `chapters` names files in `chapters/` (without `.typ`), plus `index` for the index chapter.
+- In `book.yaml`, `cover` is relative to the book's folder (`cover_background: true` makes it the cover page's full-page background, the logo and title over its middle), and `chapters` names files in `chapters/` (without `.typ`), plus `index` for the index chapter.
 
 ### Auto-included data folders
 Typst can't list directories, so `scripts/generate.sh` writes `books/<book>/data/_files.yaml`. It maps every data folder (`"costs"`, `"races/elves"`, …) to its files as root-relative paths, in natural-sort order (`table_2` before `table_10`) or in the order of the folder's `_order.yaml`. Chapters read it with `yaml("../data/_files.yaml")` and the helpers in `books/lib/data.typ`:
@@ -92,6 +92,9 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
   - `power-entry(data)`: a neuronic ability, spell, miracle or evocation (`{title, stats, description}`): its stats (Range, TBLP, Duration, …) two to a row above the description.
+  - `feature-entry(data)`: a titled entry with an optional prerequisite line under its title, in red italics, and a description (`{title, prerequisite?, description}`, `feature.schema.json`), e.g. a Cities and Wilds archetype.
+  - `levelled-entry(data)`: an entry built up in levels, e.g. a Capital Building (`{title, stats?, description?, levels: [{level, score?, score_note?, description?, stats?}]}`): its stats (Council Member, Required Stat) in italics under the title, then each level headed "Level n - score", with its description and its stats (Effect, Upgrade) as labels beside their values.
+  - `stat-entry(data)`: a building, ship or troop (`{title, note?, subtitle?, stats?, description?}`): a note in red italics ("Requires 2 squares"), an unlabelled line (a troop's "3/3 - Spiritual"), its stats (Creation Cost, Upkeep, …; Crew, Starboard Flank, …) one to a line, then its description. Stat values are Markdown.
 
 ### References (#36)
 `books/lib/refs.typ`. Every heading, and every power or indexed ability in a table, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`).
@@ -132,6 +135,8 @@ Writing references:
 ## Converting a rulebook
 
 Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its PDF in `source`, relative to `$LABY_SOURCES` (default `~/Nextcloud/Rulebooks/Labyrinthe`). They are © The Labyrinthe Club Ltd.: never commit them. Each rulebook to convert has an issue labelled `new book`, and the `convert-book` skill (`.claude/skills/convert-book/SKILL.md`) is the procedure: a plan of chunks on the issue, then one chunk per session, transcribed from `devbox run source` text (never by reading the PDF) and checked with `devbox run proof`. One branch (`book/<book>`) and draft PR per book.
+
+`GLOSSARY.md` lists setting terms and names that look like typos or inconsistencies but are right ("exostance", "held", "Commisant", "Weregild"). Check it before fixing a word or raising it as a rules question, and add to it when a question settles one.
 
 ## Task Tracking
 

@@ -4,7 +4,7 @@ One folder per rulebook, plus `lib/` (shared by every book) and `site.typ` (the 
 
 A book folder holds:
 
-- `book.yaml`: the title, the cover, the source rulebook and the chapter order. `index` in the chapter list places the index.
+- `book.yaml`: the title, the cover (above the title, or with `cover_background: true` behind it), the source rulebook and the chapter order. `index` in the chapter list places the index.
 - `main.typ`: renders `book.yaml` as the PDF (`#book-pdf("<book>")`).
 - `chapters/`: one `.typ` file per chapter in `book.yaml`. Chapters mostly arrange content: they pull prose from `text/` and data from `data/`.
 - `text/`: the chapters' prose, as Markdown, read with `prose(read("../text/<name>.md"))`.

@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Dominator
+prerequisite: You have Bronze as a colour, you are a Bronze magical creature, or you have Major Sphere Dominion.
+description: |-
+  As an action, you can dominate a monster within your vision range with a level equal to the highest level of troop you could hire from the Hiring Hall. That monster joins your party, does not require billeting, and has no upkeep costs. You can only dominate one monster at a time this way; each subsequent domination releases the previous one.

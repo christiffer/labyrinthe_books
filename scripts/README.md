@@ -9,8 +9,8 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `check-schemas.sh`: validates data files against their schemas (pre-commit and CI).
 - `compare.sh`: compares rendered pages with another git ref (`devbox run compare`).
 - `changes.sh` and `changes.py`: build PDFs with the rules changes since a release highlighted (`devbox run changes`).
-- `new-book.sh`: starts a book from a source rulebook PDF: the folder, `book.yaml`, `main.typ` and the cover (`devbox run new-book`).
-- `magick.sh`: runs ImageMagick (`devbox run magick`), for book covers. It is pinned in `authoring/`, a Devbox project of its own, rather than in `devbox.json`, so that CI doesn't install and cache it (#99). Update it there: `devbox update --config scripts/authoring`.
+- `new-book.sh`: starts a book from a source rulebook PDF: the folder, `book.yaml`, `main.typ` and the cover (`devbox run new-book`; `COVER_NO_TEXT=1` renders page 1 without its text, for art drawn around the title).
+- `authoring.sh`: runs a tool that only authoring needs, ImageMagick (`magick`, also `devbox run magick`) or Ghostscript (`gs`), for book covers. They are pinned in `authoring/`, a Devbox project of their own, rather than in `devbox.json`, so that CI doesn't install and cache them (#99). Update them there: `devbox update --config scripts/authoring`.
 - `source.sh`: prints a book's source PDF as compact text, page by page, or a map of its pages (`devbox run source`).
 - `proof.sh` and `proof.py`: build a book and print the words that differ from the source pages it was transcribed from (`devbox run proof`).
 - `targets.sh`: list the reference targets (slugs) of a book, for writing references (`devbox run targets`; see `books/lib/refs.typ`).

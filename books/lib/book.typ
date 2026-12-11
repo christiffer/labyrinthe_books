@@ -18,6 +18,9 @@
   // Cover art, as content (e.g. `image("assets/cover.jpeg")`), so its path
   // resolves relative to the book rather than this file.
   cover: none,
+  // The cover art as the first page's full-page background, under the logo
+  // and title (as Cities and Wilds prints its map), rather than above them.
+  cover-background: false,
   version: sys.inputs.at("version", default: "0.0.1"),
   date: sys.inputs.at("date", default: "Jan 0000"),
   // The version a changes PDF compares with (scripts/changes.sh), or none.
@@ -28,6 +31,12 @@
 
   set page(
     paper: "a4",
+    background: if cover != none and cover-background {
+      context if counter(page).get().first() == 1 {
+        set image(width: 100%, height: 100%, fit: "cover")
+        cover
+      }
+    },
     header: context {
       if counter(page).get().first() > 1 {
         set text(10pt, fill: theme.muted)
@@ -61,12 +70,20 @@
 
   // Cover page: the art fills the page above the logo and title, at most 90%
   // of its width, in its own proportions. Under it "Labyrinthe" and the title
-  // in red, as Cities and Wilds prints them, then the edition.
-  if cover != none {
+  // in red, as Cities and Wilds prints them, then the edition. With
+  // `cover-background`, the art is the page's background instead (above), and
+  // the logo (without its white ground) and the title sit in its middle.
+  if cover != none and not cover-background {
     set image(width: 100%, height: 100%, fit: "contain")
     align(center, block(width: 90%, height: 1fr, cover))
   }
-  align(center, image("assets/labyrinthe.jpeg", width: 15%))
+  if cover-background { v(1fr) }
+  align(center, image(
+    if cover-background { "assets/labyrinthe.png" } else {
+      "assets/labyrinthe.jpeg"
+    },
+    width: 15%,
+  ))
   align(center, par(leading: 0.5em, [
     #text(36pt, theme.display[Labyrinthe])
     #linebreak()
@@ -78,6 +95,7 @@
     #linebreak()
     © The Labyrinthe Club Ltd.
   ]))
+  if cover-background { v(1fr) }
   if changes != none {
     pagebreak()
     changes-summary(changes)
@@ -163,8 +181,8 @@
 ]
 
 // A book's metadata and chapters, from books/<name>/book.yaml:
-// `(name, title, cover, chapters: ((name, body), ..))`. `cover` is the image's
-// root-relative path. A chapter's body is its chapters/<name>.typ, and the
+// `(name, title, cover, cover-background, chapters: ((name, body), ..))`.
+// `cover` is the image's root-relative path. A chapter's body is its chapters/<name>.typ, and the
 // chapter "index" is book-index(). Each chapter's headings are reference
 // targets (refs.typ).
 #let load-book(name) = {
@@ -174,6 +192,7 @@
     name: name,
     title: meta.title,
     cover: dir + meta.cover,
+    cover-background: meta.at("cover_background", default: false),
     chapters: meta.chapters.map(chapter => (
       name: chapter,
       body: book-chapter(name, if chapter == "index" { book-index() } else {
@@ -187,6 +206,10 @@
 // starting on a new page.
 #let book-pdf(name) = {
   let b = load-book(name)
-  show: book.with(title: b.title, cover: image(b.cover))
+  show: book.with(
+    title: b.title,
+    cover: image(b.cover),
+    cover-background: b.cover-background,
+  )
   b.chapters.map(chapter => chapter.body).join(pagebreak())
 }

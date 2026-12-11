@@ -6,7 +6,7 @@ While inland there are several lakes, and numerous long flowing rivers. The larg
 
 The Tigrean Sea stretches to the West, eventually reaching Ishma but continuing even further. Within the sea there are scores of small islands used by pirates, smugglers, and legitimate traders as stopping points on their way.
 
-The sea has long been touched by the ’nacht and the islands come and go unless stabilised somehow.
+The sea has long been touched by the ’Nacht and the islands come and go unless stabilised somehow.
 
 It is said that those that travel beyond Ishma will eventually reach the continent of Borthek.
 
@@ -72,11 +72,11 @@ The River Restive Rend flows northwards from Mordred's Rest out to the Xathrean 
 
 #### Rorthril
 
-The River Rorthril flows due south of Gothiel, starting at the juncture between the River Spur, from the North and the River Windrush from the Heartlands. It ultimately flows into the north of the Rorthril Fens and Lake and it carries the evil of the Empire to trap it upon the Zombie Isle, for centuries the dead of the many murdered in Deci were tossed into the River Spittle and are carried down to the Spur and onwards into the River Rorthril supplying the masters of the Zombie Isle with all the corpses they could ever want for their decayed necromantic arts.
+The River Rorthril flows due south of Gothiel, starting at the juncture between the River Spur, from the North and the River Windrush from the Heartlands. It ultimately flows into the north of the Rorthril Fens and Lake and it carries the evil of the Empire to trap it upon the Zombie Isle. For centuries the dead of the many murdered in Deci were tossed into the River Spittle and are carried down to the Spur and onwards into the River Rorthril supplying the masters of the Zombie Isle with all the corpses they could ever want for their decayed necromantic arts.
 
 #### Spittle
 
-The River Spittle flows roughly along the western curve of the Forgotten Hills and east of and then through the cities of Deci and Eartholme before flowing westwards to meet the River Gremlin where it joins to form the River Spur.
+The River Spittle flows roughly along the western curve of the Forgotten Hills, east of and then through the cities of Deci and Eartholme before flowing westwards to meet the River Gremlin where it joins to form the River Spur.
 
 #### Spur
 
@@ -92,7 +92,7 @@ The River Tor starts where the Lord's Flow ends and flows across the northern mo
 
 #### Vrospres
 
-During Amora's reign it was called the River Despair it runs from the Tor Marsh and south into the Baronies.
+During Amora's reign it was called the River Despair. It runs from the Tor Marsh and south into the Baronies.
 
 #### Windrush
 

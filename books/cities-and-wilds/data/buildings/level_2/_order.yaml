@@ -1,0 +1,30 @@
+# Order of the Level 2 buildings, as printed (Cities and Wilds pp. 71–).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- farm_food_2
+- farm_textiles_2
+- stone_masonry_2
+- lumber_mill_2
+- oilery_2
+- forge_2
+- paper_mill_2
+- business_retail
+- house_of_healing_2
+- necropolis_2
+- scriptorium_2
+- research_library
+- shipyard_2
+- haberdashery_2
+- business_hospitality_2
+- business_retail_2
+- business_haulage_2
+- garrison_2
+- maritime_outpost_2
+- reconnaissance_outpost_2
+- assassin_guild
+- ordinary_building_2
+- pathfinder_guild_2
+- draconic_outpost_2
+- outpost_of_faith_2
+- awakened_outpost_2
+- wilderness_outpost_2
+- forging_outpost_2

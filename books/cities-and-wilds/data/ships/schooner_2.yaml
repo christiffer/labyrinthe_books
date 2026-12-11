@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Schooner (2)
+stats:
+  Crew: 12
+  Starboard Flank: 4; Ballista
+  Port Flank: 4; Ballista
+  Starboard Aft: 2
+  Port Aft: 2
+  Deck Capacity: 1
+  Repair Cost: 15 Timber, 250s

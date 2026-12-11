@@ -1,0 +1,5 @@
+There are Capital Buildings in cities that are not controlled by the City Council (though they may, of course, influence them indirectly). Some of them are tied to WPs, but there are some that could theoretically exist that are not.
+
+Any player may pay the costs to upgrade a non-governmental Capital Building; in the event that multiple players pay the cost on the same turn, it will be divided between them and the surplus returned. Material costs gathered in this way will instead pay for future upkeeps.
+
+Upkeep costs for non-governmental Capital Buildings are calculated in the same way as Capital Buildings, but the material costs must be paid by a player. As an action, any player with the appropriate material can cover the material cost. If multiple players pay the cost on the same turn, it will be offset against future upkeeps. Players can continue to take actions to pay the appropriate cost of future turns, but if a Capital Building drops down a level, these stored materials are lost.

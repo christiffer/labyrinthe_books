@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Lightning Cannon
+subtitle: "Wear: 2*"
+description: This weapon’s wear is 1 if fired against the wind, or 4 if fired with the wind.

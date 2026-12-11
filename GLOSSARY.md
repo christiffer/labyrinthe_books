@@ -1,0 +1,44 @@
+# Glossary of setting terms
+
+Words and names from the Labyrinthe setting that look like typos, inconsistencies or unknown words but are what the rulebooks mean. Check here before "fixing" one or raising it as a question, and add a term when a rules question settles it (with the issue that did).
+
+## Terms
+
+| Term | Meaning | Not |
+| --- | --- | --- |
+| Campaign Points (CP) | Points spent to call a Tithe. Write it out, not "CP's". (#118) | |
+| Cerus Marque | An object, which merchants often hold. (#118) | |
+| Commisant | A title. (#118) | "Commissioner" |
+| Covenant | A job title: the head of the Covenant's office, the department of Imperial Law. "The Covenant's offices" is right. (#118) | "Convention" |
+| Earl | Gender neutral: "Earl/Earl" in the noble titles is right. (#118) | "Countess" |
+| Exostance | The wider reality beyond Primus that raiders and armies travel through. (#118) | "existence" |
+| Held | A military force (plural "helds"): "a held", "a Held's worth of yeomen". (#118) | |
+| Halls of Nobility | Another name for the Convention of Nobility. Both are right. (#118) | |
+| Knight Defender, Knight Reliant | Two different titles. (#118) | |
+| Magiocracial | The adjective of Magiocracy ("the great Magiocracial wars", "the Magiocracial states"). The source's "Magiocrial" and "Magiocracal" were normalised to it. (#118) | "Magiocratic" |
+| Mittlenacht, ’Nacht | A place (cities can fade to it). A proper noun: capitalised. (#118) | |
+| Night of Levity | An event and ritual of IM 979 (Amora's burning of knowledge). | |
+| Soothspaaken | A setting term (used of the Final Dawn). (#118) | |
+| The Rest | Short for Mordred's Rest, a city. (#118) | |
+| The Spiter | The title of Baldaraz Spite. Both names are right. (#118) | |
+| Unificative Years | The last stage of the Chaos Wars (IM 975–977). (#118) | "Unifacative" |
+| Weregild | Payment a Noble may make for their Parvus. (#118) | "Weregeld" |
+| Wolfshead | A sentence of Imperial Law: the person is wanted across Primus. Use it for "Outlaw" in the law text. (#118) | "Outlaw" |
+
+## Names
+
+| Name | Note |
+| --- | --- |
+| Alguz, Bildteve, Rorthril, Bylgiel, Halgar | The surviving Principalities. Halgar is the city and capital of the Magiocracy of Glorianave. (#118) |
+| Athanyn, Arnherne, Dawnbringer, De Fontaine, Edwige | Noble houses, spelt so. (#118) |
+| Boursos the Red | Leader of Seval. (#118) |
+| Duff, Natal | Two separate houses. (#118) |
+| Earl Edwige, Marquis Ruben Edwige | Different people of the same house. (#118) |
+| Baron Be'Akris, Duke Vestina Be'Akris | Both right. (#118) |
+| Duke Isenbaad Laght, Isembard Daerk | Both right. (#118) |
+| Geman John, Hans Gernan | Different Masters of Primus. (#118) |
+| Troy Majius, "King Troy the Faceless" | Majius is the family name; "the Faceless" a personal title. (#118) |
+| Dalron, Rutgeth | Dalron is a person ("Dalron's"); Rutgeth a house, which may also mean its head. (#118) |
+| Count Synovious | Head of House Halgar. (#118) |
+| Sunner, Deeber | Sallow month and season names, as printed. (#118) |
+| Laiu | A glossary term in script in Book One's appendix. (#118) |

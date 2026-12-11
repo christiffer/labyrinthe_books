@@ -68,7 +68,7 @@ The Empire in turn does not trust the city, seeing it as a place seeking to leav
 
 The City is dominated by the Talthar Cathedral. A huge building that was completed in the early part of the Third Age, the first structure of its kind to be finished. Since then the Church, supported by the rich and wealthy in the city, have continued to work on it. Those entering it can hear the songs of the Angels, and feel the presence of Talthar himself. Atop its spires sit a series of bells designed to ritually ward the city against assault.
 
-The Bargee Guild is the largest guild in Alguz, by a long way, and sits on the north bank of the Alg. A sprawling structure it is home to the grand chambers of the guild masters, great ritual pools where people are trained to understand currents and how they flow. Lecturing halls with maps of Primus' rivers on the walls and the floor. A hive of activity, where traders, merchants and guildsmen mingle and seek out work or favour.
+The Bargees Guild is the largest guild in Alguz, by a long way, and sits on the north bank of the Alg. A sprawling structure it is home to the grand chambers of the guild masters, great ritual pools where people are trained to understand currents and how they flow. Lecturing halls with maps of Primus' rivers on the walls and the floor. A hive of activity, where traders, merchants and guildsmen mingle and seek out work or favour.
 
 The Barge Yards. On the edge of the City, but still on the north bank, the Barge Yards work all year round, producing and repairing the Barges the city has grown famous for. From large wallowing, slow, trade barges, to sleeker faster barges designed to move troops up and down the Empire's rivers.
 
@@ -138,9 +138,9 @@ To the west is the town of Lockley. Situated on a bay that is part of the Alg it
 
 A place of old history and old magic, the Isle lies shrouded by a supernatural mist upon the Great Alg. The mist is so thick that a boat might sail directly through it and never find the Isle at all. Here was once wrought great magic, and may yet again. The island itself was bigger than it had looked from the approach. Flat topped and made of rock covered in more of the tough grasses it was dreadfully still. This mystical isle was the home of the great First Age Smith 'Oeldwych' in his day and it is now in the hands of the Centeriarch of Alguz. It is shrouded in mist and almost impossible to find on the Great Alg unless you know where to go.
 
-Supposedly a ghostly place, a few of the older citizens recall that there had been an island of that name in the Alg, which once had been the site of ritual. Certainly there had been a scrap in the records that remained from the Night of Levity (and little indeed had survived that particular edict) that spoke of 'Master Gethaver's Tower' in connection with the Isle. One of the scribes recognised the name as having been one of the city's few Magriarchs.
+Supposedly a ghostly place, a few of the older citizens recall that there had been an island of that name in the Alg, which once had been the site of ritual. Certainly there had been a scrap in the records that remained from the Night of Levity (and little indeed had survived that particular edict) that spoke of 'Master Gethaver's Tower' in connection with the Isle. One of the scribes recognised the name as having been one of the city's few Magiarchs.
 
-Under the current Centeriarch of Alguz the island has regained its power and if the rumours are true he is able to call upon the power of the island and the Great Alg from any of the rivers in the empire. Great magic can be cast there by the Centeriarch and with the isle's aid he can bleed the entropy safely away on the tides of the Great Alg. It is also said that the island still holds what remains of the Oeldwych's forge from the First Age, this may even be where he worked his art on the Nagrech itself, but the truth has been lost in the mists of time.
+Under the current Centeriarch of Alguz the island has regained its power and if the rumours are true he is able to call upon the power of the island and the Great Alg from any of the rivers in the empire. Great magic can be cast there by the Centeriarch and with the isle's aid he can bleed the entropy safely away on the tides of the Great Alg. It is also said that the island still holds what remains of Oeldwych's forge from the First Age, this may even be where he worked his art on the Nagrech itself, but the truth has been lost in the mists of time.
 
 #### Oller's Mill
 
@@ -156,7 +156,7 @@ The populace of Revelstone is generally hard working and loyal, though not so mu
 
 Famous also are the Revelstone Watch, a large proportion of whom are extremely large and bulky rock trolls, apparently rescued from elsewhere by the actions of the council. Whatever might be said of them, they're loyal, and like Roxton, the local troll who holds the bridge over the Alg that gave the town its original name, strong, dependable and tough.
 
-Events in recent years have seen the outlying villages and surrounding forest flung into the mittlenacht and then 'rescued', the integration of The Brazen Gnoll tribe into the community at large, after the death of their enslavers and the beating back of an alliance between the fanatical Valesial Reavers and the daemons of the Idrissi Wastes; both who seek to claim the city and whatever prizes might lie within and beneath it as their own. That most of the populace are unaware of the Idrissi is beside the point, that the council have saved them from dark and terrible beasts is well known.
+Events in recent years have seen the outlying villages and surrounding forest flung into the Mittlenacht and then 'rescued', the integration of The Brazen Gnoll tribe into the community at large, after the death of their enslavers and the beating back of an alliance between the fanatical Valesial Reavers and the daemons of the Idrissi Wastes; both who seek to claim the city and whatever prizes might lie within and beneath it as their own. That most of the populace are unaware of the Idrissi is beside the point, that the council have saved them from dark and terrible beasts is well known.
 
 #### Telmens Slope
 
@@ -166,7 +166,7 @@ Beyond just being an abbey the village houses the Illuminators, gifted monks tha
 
 Finally, unlike most cities, the Scribes of the City are situated here, producing the tallies and records using rites different to those found elsewhere.
 
-The village managed to endure during the Myronese War thanks to the presence of Harpel's forces.
+The village managed to endure during the Myronese War thanks to the presence of Harpell's forces.
 
 ### The City's Third Age History
 

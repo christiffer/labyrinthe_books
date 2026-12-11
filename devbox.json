@@ -36,7 +36,7 @@
       "site": "scripts/site.sh $@",
       "changes": "scripts/changes.sh $@",
       "new-book": "scripts/new-book.sh \"$@\"",
-      "magick": "scripts/magick.sh \"$@\"",
+      "magick": "scripts/authoring.sh magick \"$@\"",
       "source": "scripts/source.sh $@",
       "proof": "scripts/proof.sh $@",
       "targets": "scripts/targets.sh $@"

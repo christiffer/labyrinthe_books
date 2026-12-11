@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Obedience (2)
+note: You have Bronze as a colour or are a Bronze magical creature
+stats:
+  Creation Cost: +100s, +1 Bronze Magical Ritual from Wizard Tower
+  Special Output: You enlist the services of a sellsword available to you from the Hiring Hall for free for the next quarter
+  Output: 40s, 1 Bronze Magical Mote
+  Special Costs: 40s 1 Bronze Magical Ritual
+  Upkeep: 40s, 1 Silver Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

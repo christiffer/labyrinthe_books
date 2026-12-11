@@ -1,4 +1,4 @@
-The backbone of the Empires armies. Each suited to their own specialities and drawn together to form great fighting forces when required.
+The backbone of the Empire's armies. Each suited to their own specialities and drawn together to form great fighting forces when required.
 
 ## 1st Imperial Legion – White Templars
 
@@ -16,11 +16,11 @@ Under the guidance of Duke Stoneheart and Lord Ashgaroth the 11th Imperial Legio
 
 Members of the legion are fiercely loyal to the concept of the Empire regardless of who or what may be sitting on the Throne of Glass; championing the traditions of strong leadership and a powerful military pedigree.
 
-## 13rd Imperial Legion – Blood Hawks
+## 13th Imperial Legion – Blood Hawks
 
 **Head:** Milly
 
-Skilled Skirmishers they were formed and found fame under Gustav Thorensten to deal with enemies in the Chilling Fields. They became famous for their tactics around ambush and launching assaults on enemy camps. Their brutal methods and refusal to take prisoners lead them to being feared by their enemies.
+Skilled Skirmishers they were formed and found fame under Gustav Thorensten to deal with enemies in the Chilling Fields. They became famous for their tactics around ambush and launching assaults on enemy camps. Their brutal methods and refusal to take prisoners led them to being feared by their enemies.
 
 More recently they were at the fore of the operations around claiming the Water Tower, and Myron itself, under their ritualist, Milly.
 
@@ -48,7 +48,7 @@ Formed on the back of a skilled group of blue warlocks. While they may not be as
 
 Often used as a flanking force or in reserve they do not fare well in a stand up fight with a heavily armed enemy, but prove more than a match for Skirmishers or Cavalry.
 
-Virtually wiped out in the battles that lead to the Battle of Amora's Doom it has taken them over a decade to recover to be an effective fighting force again.
+Virtually wiped out in the battles that led to the Battle of Amora's Doom it has taken them over a decade to recover to be an effective fighting force again.
 
 ## 68th – The Penal Legion
 
@@ -68,7 +68,7 @@ The Irregulars bridge Legion and Logistics – the majority of their recruits co
 
 Symbol – A white oak tree surrounded by a ring of swords. Most members wear this on an armband rather than a full tabard.
 
-## 101st – Empresses Own
+## 101st – Empress' Own
 
 **Head:** Major Medwin
 
@@ -76,7 +76,7 @@ One of the most recognised legions in the Empire. Dressed in Black and silver, a
 
 Barracked in the Inner City they have the privilege of being allowed to bear arms there, and are charged with defence of the Imperial Palace within.
 
-Under the guidance of Parmonian they lead the assault on the Water Tower and Myron itself.
+Under the guidance of Parmonian they led the assault on the Water Tower and Myron itself.
 
 ## The Senatorial Guard
 
@@ -128,8 +128,8 @@ An old term that broadly means leader. They are given control of a stick, or per
 
 ### Warder
 
-An individual with experience of command, and battle. They are charged with leading a Helds worth of yeoman.
+An individual with experience of command, and battle. They are charged with leading a Held's worth of yeomen.
 
 ### Head of Lodge
 
-An individual in charge of a lodge. Those they reside in /visit the lodge are expected to treat the Head of the Lodge with respect. Equally the Head is expected to offer aid to those that arrive at his lodge in need.
+An individual in charge of a lodge. Those that reside in or visit the Lodge are expected to treat the Head of the Lodge with respect. Equally the Head is expected to offer aid to those that arrive at his lodge in need.

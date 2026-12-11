@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Pathfinder (2)
+subtitle: "1/1"
+description: Counts as two scouts for vision purposes

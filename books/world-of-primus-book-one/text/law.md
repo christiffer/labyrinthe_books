@@ -38,7 +38,7 @@ Crimes are broken into four categories, the more serious crimes carrying the mos
 - Impersonating an Imperial Official, member of the Covenant or member of the Nobility
 - Owning Land within the Empire when not a titled Noble (Land will be confiscated)
 - Misappropriation of Imperial Funds
-- Restoring an Outlaw to Life (in any way)
+- Restoring a Wolfshead to Life (in any way)
 - Assault upon a Mercenary currently employed on the same licensed mission.
 - Theft or Destruction of Imperial Property
 - Murder of an Imperial Citizen
@@ -58,7 +58,7 @@ Magistrates within the Covenant's office also hold the power to conduct trials a
 
 ### Trials
 
-Trials are conducted by a Magistrate, sometimes even the Covenant themselves. The exceptions to this are Crimes of Great Import which require panel of 3 Magistrates; alternatively Nobles can call for Trial by their peers.
+Trials are conducted by a Magistrate, sometimes even the Covenant themselves. The exceptions to this are Crimes of Great Import which require a panel of 3 Magistrates; alternatively Nobles can call for Trial by their peers.
 
 Finally Nobles may try those that reside, or travel within, their estates for Minor Crimes.
 
@@ -84,7 +84,7 @@ An individual is stripped of legal protections while within the Empire. They are
 
 #### Death and Destruction
 
-The usual punishment for outlaws who are captured rather than turning themselves in. The criminal is slain, and their soul passed beyond so that they may not be restored to life.
+The usual punishment for Wolfsheads who are captured rather than turning themselves in. The criminal is slain, and their soul passed beyond so that they may not be restored to life.
 
 #### Death
 

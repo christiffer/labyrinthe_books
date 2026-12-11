@@ -1,31 +1,3 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: The Church of Cenric
-officers:
-  - "High Priest: Letholdas of Rodanne"
-sections:
-  - label: ETHOS
-    description: |-
-      The Guardian, also known as the watchful one, the unsleeping, or the towering guard. Most often depicted in a suit of plate armour with a closed helm, with a shield on his left arm and then either a hammer or a book in his right. Sometimes he is depicted holding his shield flat before him with the book and the hammer upon it. Cenric is a god of law, and of pacts and treaties, priests are expected to be consistent and just in their verdicts as well as fair in their negotiations.
-  - label: MEMBERSHIP
-    description: |-
-      Priests may be of any neutral alignment. While the churches base list is neutral members may align to either the spirits of Light, or Darkness, as any other neutral priest. Once chosen the person cannot change this.
-
-      There are four orders within the church, priests of the shield tend to cast goodly miracles and specialise in warding miracles. Priests of the book are a diverse group and tend to specialise in communication. Priests of the hammer tend to choose evil miracles and their path varies.
-
-      The fourth order – that of the sentinels is there to keep the three main orders in check, and to ensure that no order comes to dominate the others. They are mainly comprised of grey knights, however; rarely priests may join the sentinels and would use the below miracle list choosing goodly or evil miracles, their major sphere and major ward of power or greater communication as their free 8th level miracle.
-  - label: MIRACLE LIST
-  - label: Miracle List
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Halt, Detect Spirits Nature, Spirit of Seeing, Remove rune of power"]
-        - [2nd, "Stasis, Spirit of Seeing and Hearing, Halt Undead"]
-        - [3rd, "Protection from Spirits, Talk to Spirit, Enhanced Stasis, Detect Lie"]
-        - [4th, "Spirit Bolt, Communication, Spirit Shift, Rune of Power, Control Ghoul"]
-        - [5th, "Minor Ward of Power, Spiritual Invisibility, Voice of Power"]
-        - [8th, Greater Communication]
-  - label: DENOMINATIONAL MIRACLE
-    description: |-
-      This miracle may be learnt by priests of the church post 8th. Deliberate abuse and breaking of it could be considered an excommunicable offence.
-    powers:
-      - /books/words-from-above/data/miracles/denomination/cenric/pact_of_the_guardian.yaml
+faith: /books/divine-guidance/text/churches/the_church_of_cenric.md

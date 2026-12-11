@@ -4,4 +4,4 @@ stats:
   Cost: "150pts"
   Available To: "Paladin/Grey Knight/Unholy Champion"
 description: |-
-  As [Priest ability](#words-from-above:divine-guidance) – see Words From Above sourcebook.
+  <!-- include: /books/words-from-above/data/post_8th/table_8/divine_guidance.yaml#description -->

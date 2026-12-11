@@ -9,6 +9,10 @@ stats:
   Gesture: "Touch Undead"
   Verbal: "“Undead spirit feel now the touch of (Priest’s Deity)... Hand of Purity.”"
 description: |-
-  This miracle functions in all manners as per the [Tables ability Hand of Purity](#en-garde:hand-of-purity) i.e. This miracle destroys 1 undead by touch with the Caster suffering 10 tblp per level of the undead. If the caster dies, he dies perm. This Damage may not be reduced by use of “No Damage Casting” abilities but the normal casting damage for spirits expended may be resisted as normal. Once the verbal is incanted the caster has 30 seconds to touch an undead.
+  This miracle functions in all manners as per the [Tables ability Hand of Purity](#en-garde:hand-of-purity):
+
+  <!-- include: /books/en-garde/data/post_8th/table_8/hand_of_purity.yaml#description -->
+
+  The normal casting damage for spirits expended may be resisted as normal. Once the verbal is incanted the caster has 30 seconds to touch an undead.
 
   In order to acquire this miracle, the priest must first possess Dismiss Level 10.

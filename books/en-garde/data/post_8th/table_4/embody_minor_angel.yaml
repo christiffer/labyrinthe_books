@@ -4,4 +4,4 @@ stats:
   Cost: "225pts"
   Available To: "Paladin"
 description: |-
-  This allows the Paladin to call a minor angel directly into him, transfiguring his form to become that of the angel. For 5 minutes, the user gains use of the angel’s 12 goodly spirits (useable on any goodly miracle on the summoner’s miracle list, or should they not belong to a priest guild, on any ‘standard’ goodly miracle). They shed spiritual light in a 10’ radius around them, fear evil of up to 3rd level, and may walk through non-spiritual walls at will for the duration – with a 2 second disorientation period. They are incapable of performing anything the ref considers an evil act. They become purely spiritual, suffering from only spiritual damage and effects for this duration, and see with spirit sight. While so embodied, they are vulnerable to effects that specifically affect Angelkind, such as Hand of Putrefaction. This can be used 1/day for five minutes.
+  <!-- include: /books/words-from-above/data/post_8th/table_4/embody_minor_angel.yaml#description -->

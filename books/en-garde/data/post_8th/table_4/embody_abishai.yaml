@@ -4,4 +4,4 @@ stats:
   Cost: "225pts"
   Available To: "Unholy Champion"
 description: |-
-  This allows the Unholy Champion to call an Abishai directly into him, transfiguring his form to become that of the creature. Abishai are dark, demonic angels of evil faiths, shadowy figures with bat-wings. For 5 minutes, the user gains use of the Abishai’s 12 evil spirits (useable on any evil miracle on the summoner’s miracle list, or should they not belong to a priest guild, on any ‘standard’ evil miracle), fear goodly spirits of up to 3rd level, and may walk through non-spiritual walls at will for the duration – with a 2 second disorientation period. They may shadow shift once. They become purely spiritual, suffering from only spiritual damage and effects for this duration, and see with spirit sight. While so embodied, they are vulnerable to effects that would specifically affect demons. Usable 1/day for five minutes
+  <!-- include: /books/words-from-above/data/post_8th/table_4/embody_abishai.yaml#description -->

@@ -1,11 +1,13 @@
 # yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
 title: Baronies Humans
-description: |-
+background: |-
   Human characters have a different set of options to conventional Labyrinthian heroes. This is a cultural thing some of which can be overcome later in their career, but does limit the initial choice in characters they can play, and some of those characters have additional benefits and restrictions.
 
+  There are four significant figures in baronial history, and most human inhabitants of the Baronies are descended from at least one of them, although often indirectly.
+description: |-
   On the character card of such a character the race 'Baronies Human' should be written at 1st level. It is not generally possible to retroactively declare a character to be from the Baronies. Baronies Humans have close ties with their ancestors; this prevents them ever becoming immune to neuronics. Additionally unless they begin as a class with neuronics they must pay 50% extra for their neuronic abilities. However these close links allow them to call upon their ancestors. **All Baronies humans can use the power ‘Invoke Ancestor’ once per day from 6th level.** The exact effects of this depend on which ancestor they claim.
 
-  There are four significant figures in baronial history, and most human inhabitants of the Baronies are descended from at least one of them, although often indirectly. Any blood-kin link is sufficient to form the invocation, so anyone with training, sufficient force of will and a Baronies bloodline is capable. At 1st level, a Baronial Human may choose one of the four ancestors listed below as the ancestor with whom they have formed a bond, and this cannot be later changed. It is possible to choose to be unrelated to any of the four, but this also cannot later be changed, but they may (via points apps) develop a replacement ancestor.
+  Any blood-kin link is sufficient to form the invocation, so anyone with training, sufficient force of will and a Baronies bloodline is capable. At 1st level, a Baronial Human may choose one of the four ancestors listed below as the ancestor with whom they have formed a bond, and this cannot be later changed. It is possible to choose to be unrelated to any of the four, but this also cannot later be changed, but they may (via points apps) develop a replacement ancestor.
 
   To invoke any of the below ancestors' powers require 10 seconds prayer or invocation to the ancestor in question, spoken aloud. Any one of the following historical figures may be selected as an ancestor:
 

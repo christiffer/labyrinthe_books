@@ -81,8 +81,11 @@
   - "/books/evolution-races/data/races/baronial/baronies_humans.yaml"
   - "/books/evolution-races/data/races/baronial/blauz.yaml"
   - "/books/evolution-races/data/races/baronial/circle_and_hedge.yaml"
+  - "/books/evolution-races/data/races/baronial/circle_membership.yaml"
   - "/books/evolution-races/data/races/baronial/duidoin.yaml"
   - "/books/evolution-races/data/races/baronial/ggrutuck.yaml"
+  - "/books/evolution-races/data/races/baronial/hedge_wizardry.yaml"
+  - "/books/evolution-races/data/races/baronial/talthar.yaml"
 "races/draves":
   - "/books/evolution-races/data/races/draves/silver_drave.yaml"
   - "/books/evolution-races/data/races/draves/bronze_drave.yaml"

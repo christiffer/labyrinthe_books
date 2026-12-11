@@ -1,0 +1,1 @@
+They may look like daemons but they are natives to this world, second or later generation immigrants and as such the world of Primus does not rule them to be other worldly servants in any fashion, no more than an Orc, a Dwarf or a Human is.

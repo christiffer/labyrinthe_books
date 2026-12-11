@@ -33,7 +33,7 @@ Despite this common perception of the Labyrinthian guard, their sense of duty an
 
 ## Legionnaire
 
-A member of the Empire’s Legions dedicated to the cause. Unlike a common soldier, their first loyalty is to the Empire, rather than the grull. Legionnaires should select a legion to join. Details of legions can be found on the Laby Wiki, in the Almanac, or by asking on the forums. Some legions may have joining restrictions or other requirements.
+A member of the Empire’s Legions dedicated to the cause. Unlike a common soldier, their first loyalty is to the Empire, rather than the grull. Legionnaires should select a legion to join. Details of legions can be found on the Laby Wiki, in the Guild Directory (e.g. the [18th Imperial Legion](#guild-directory:18th-imperial-legion)), or by asking on the forums. Some legions may have joining restrictions or other requirements.
 
 - As long as a Legionnaire is not outlawed or ostracised they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five [6 point potions](#at-the-sharp-end:healing-potions), regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
 - Legionnaires also gain + 1 level of resistance vs. Domination effects not from a superior within their legion.
@@ -124,7 +124,7 @@ The Soldier has been trained in a military organisation; this may be one of the 
 
 Here are listed the adjustments to the traditions available according to your race.
 
-- Rovfugar as per Budoka
+- Rovfugr as per Budoka
 - Silver Folk Slayer as per Silver Warden
 - Vochstelen who have selected the Martial option gain Traditions as per a Warlock
 - Beggars (Kallah and Hanot) eligible for a Tradition learn Commoner as per a Ranger.

@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
-title: Kaniahbhad Archaeologist & Cartographers Association
+title: Khaniabhad Archaeologist & Cartographers Association
 officers:
   - Guild Head Unknown(!)
 sections:
@@ -25,12 +25,12 @@ sections:
         benefits: |-
           - We’re in this together can instead be used as a Discipline.
           - There’s a short cut in this ward 1/day – Acts as a mantic evasion vs one warding. If already has similar (EG Ghost and the relevant immunities) then can use this innate on a fellow guild member at touch range.
-          - Is aware of where Khanibad is, but this information is immune to all informational effects. It can be used as a known “teleport” location, though the person arrives in caves nearby not in the city. If leaves the guild this information is mystically lost even if immune to forget.
+          - Is aware of where Khaniabhad is, but this information is immune to all informational effects. It can be used as a known “teleport” location, though the person arrives in caves nearby not in the city. If leaves the guild this information is mystically lost even if immune to forget.
       - tier: Advanced
         requirement: 1,000 points
         benefits: |-
           - We’re in this together now effects all guild members within 20ft of the user, but not self.
-          - Knowledge of the Cults – If in Khannibad gains a major prayers worth of broad info if meets a new Cult, Sect, or group. This is public knowledge about their aims, and it might be nothing, and it is likely all guild members will gain the same information.
+          - Knowledge of the Cults – If in Khaniabhad gains a major prayers worth of broad info if meets a new Cult, Sect, or group. This is public knowledge about their aims, and it might be nothing, and it is likely all guild members will gain the same information.
           - Look Reast Trusts Me 1/day – For 5 minutes counts as being Neutral rather than evil for effects that target the guild member based on alignment (EG immune to repel evil, answers neutral to auric colour, is effected by soul lance).
           - I’m on my own!!!! If on dungeon without any other guild members can use we’re in this together and What did we bring to the party on self/use the item.
   - label: Guild Statuses

@@ -1,4 +1,4 @@
-Priest are often closely tied to Gods and will join one the many religions of Primus. Details on the existing ones can be found in [Divine Guidance](#divine-guidance:churches) and the Labyrinthe Almanac. This is not the only option for priests however.
+Priest are often closely tied to Gods and will join one the many religions of Primus. Details on the existing ones can be found in [Divine Guidance](#divine-guidance:churches) and the [Guild Directory](#guild-directory:churches). This is not the only option for priests however.
 
 It is also important to note there are some changes with regards to how a priest’s alignment and their ability to cast miracles works.
 

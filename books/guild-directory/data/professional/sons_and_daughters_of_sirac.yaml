@@ -19,13 +19,13 @@ sections:
 
           - Gains + 3 Gold mana and + 1 Level of Casting for Gold spells.
           - At the start of the day can add a standard Gold spell to list without taking a specialist slot. If has Gold as a colour can choose to add a published gold spell up to 10th level to list for the day.
-          - 1/day can cast a published Ivory spell that can normally be cast as a gold spell not ivory.
+          - 1/day can cast a published Ivory spell that they could normally cast as a Gold spell.
 
           Purpose:
 
           - Purpose – Gains + 3 Ivory mana and + 1 Level of Casting for Ivory spells.
           - At the start of the day can add a standard Ivory spell to list without taking a specialist slot. If has Ivory as a colour can choose to add a published Ivory spell up to 10th level to list for the day.
-          - 1/day can cast a published Gold spell that can normally be cast as an Ivory spell not Gold.
+          - 1/day can cast a published Gold spell that they could normally cast as an Ivory spell.
       - tier: Intermediate
         requirement: 250 points
         benefits: |-

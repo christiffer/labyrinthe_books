@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Stormvale
+description: |-
+  ### Stormvale Human – Playable Race
+
+  It is now possible to play a native of Stormvale. They have a full spirit and are otherwise as a human. They may select either [Air](#air-elf) or [Aquatic Elf](#aquatic-elf) innates and start with these innate at first level (as an elf). They may not buy double or triple innates but may buy the set of innates which they did not start with for 80 points post 8th on table 5. Due to the Island's insular nature they may not join Political Guilds.

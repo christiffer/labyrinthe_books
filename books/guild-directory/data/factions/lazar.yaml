@@ -24,10 +24,5 @@ sections:
         - [8, Restore Life]
   - label: Denominational Miracle
     powers:
-      - title: Rite of Renewal
-        stats:
-          Verbal: “20+ appropriate words”
-          Sphere: Universal
-          Cost: 6 spirits
-        description: Must be cast with at least 5 minutes ritual preparation in the manner of a restore life. It can only be cast on a dead being, and may only be cast on dungeon and within one hour of the targets death. It may be cast to achieve one of two effects and the caster must choose which they desire at time of casting. They may alter the verbal slightly to indicate which. Caster chooses one of – If willing, the target’s alignment changes to neutral or good. Immunity to alignment change prevents this. If willing they may then also change their resurrection name. Alternatively, the subject gains rebirth, even if not previously owned or a peon. If the target already owns standard rebirth, then such is upgraded to ‘enhanced rebirth’.
+      - /books/words-from-above/data/miracles/denomination/lazar/rite_of_renewal.yaml
   - description: Currently a priest of Lazar must battle-board the Faith as their professional guild to use the miracle list. They may purchase/learn their denominational miracle as normal.

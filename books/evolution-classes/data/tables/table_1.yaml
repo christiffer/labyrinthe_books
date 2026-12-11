@@ -37,7 +37,7 @@
     Available To: ALL
     Cost: 20
   description: |-
-    Character gains Psionic Sensitivity, as the Monk skill, but takes double effect from the first incoming neuronic attack of each five minutes, and may not apply defences against it.
+    Character gains [Psionic Sensitivity](#oraculum-insight:detect-possible-neuronic-activity), as the Monk skill, but takes double effect from the first incoming neuronic attack of each five minutes, and may not apply defences against it.
 - title: Disease Resistance
   index: Disease Resistance
   stats:

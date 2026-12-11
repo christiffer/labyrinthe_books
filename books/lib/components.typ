@@ -708,6 +708,7 @@
   "miracle list",
   "denominational miracle",
   "ethos",
+  "membership",
 )
 
 // A church's essentials from its Divine Guidance file: the lines under its
@@ -726,8 +727,9 @@
       prose-with-powers(body.join("\n"), heading-level: heading-level, ..args)
     }
   }
+  let kind = if path.contains("/churches/") { "church" } else { "faith" }
   par(emph[See #xref("divine-guidance:" + slug(title), title) in Divine
-    Guidance for the whole church.])
+    Guidance for the whole #kind.])
 }
 
 #let guild-entry(data, heading-level: 2) = {

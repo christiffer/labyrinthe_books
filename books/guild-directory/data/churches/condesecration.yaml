@@ -9,7 +9,11 @@ sections:
         benefits: |-
           Drain Soul: Gains Slayer (as tables). If already owned, then 1/day can use a slayer to gain one of the following:
 
-          12/12 evil spiritual cure gain 2 spirits back regain a level lost for casting an evil miracle Deny Healing - Gains a 6th level miracle that acts as deny power, but only functions vs healing miracles.
+          - 12/12 evil spiritual cure
+          - Gain 2 spirits back
+          - Regain a level lost for casting an evil miracle
+
+          Deny Healing - Gains a 6th level miracle that acts as deny power, but only functions vs healing miracles.
 
           Verbal is "Waste denies thy gift!"
       - tier: Intermediate
@@ -24,5 +28,5 @@ sections:
         requirement: 1,000 points
         benefits: |-
           - Gains a second 'Take this, elf' and can use both innates to enhance a published causing miracle to be 'mantic.
-          - 'Armour of Waste' 1/day - Grants immunity to baneful causing (anything resistance to causing would apply to or is a miracle in the causing sphere) - lasts 5 minutes.
+          - 'Armour of Waste' 1/day - Grants immunity to baneful causing (anything that resistance to causing would apply to, or that is a miracle in the causing sphere) - lasts 5 minutes.
           - Deny Healing miracle from basic tier is now 4 spirits to cast.

@@ -9,6 +9,7 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Campaign Points (CP) | Points spent to call a Tithe. Write it out, not "CP's". (#118) | |
 | Cerus Marque | An object, which merchants often hold. (#118) | |
 | Commisant | A title. (#118) | "Commissioner" |
+| Condesecration | The church of Lord Waste's former priests (Divine Guidance, Words From Above, the Guild Directory). (#340) | "Consecration", "Desecration" |
 | Covenant | A job title: the head of the Covenant's office, the department of Imperial Law. "The Covenant's offices" is right. (#118) | "Convention" |
 | Earl | Gender neutral: "Earl/Earl" in the noble titles is right. (#118) | "Countess" |
 | Exostance | The wider reality beyond Primus that raiders and armies travel through. (#118) | "existence" |

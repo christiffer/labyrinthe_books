@@ -91,6 +91,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
   - `power-entry(data)`: a neuronic ability, spell, miracle or evocation (`{title, stats, description}`): its stats (Range, TBLP, Duration, …) two to a row above the description.
+  - `levelled-entry(data)`: an entry built up in levels, e.g. a Capital Building (`{title, stats?, description?, levels: [{level, score?, score_note?, description?, stats?}]}`): its stats (Council Member, Required Stat) in italics under the title, then each level headed "Level n - score", with its description and its stats (Effect, Upgrade) as labels beside their values.
 
 ### References (#36)
 `books/lib/refs.typ`. Every heading, and every power or indexed ability in a table, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`).

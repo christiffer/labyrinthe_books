@@ -2,6 +2,14 @@
 
 A JSON Schema for each kind of data file and for `book.yaml`. Each schema's `description` says what it is for and which component renders it.
 
+- `book`: a book's `book.yaml`.
+- `class`, `cost-table`, `level-table`: classes and their multi-class costs and levels.
+- `race`, `race-table`, `ability-table`: races and the post-8th ability tables.
+- `power`: a neuronic ability, spell, miracle or evocation.
+- `status`, `status-costs`: social statuses and their shared cost tables.
+- `titled-table`: a table as printed.
+- `levelled-entry`: an entry built up in levels, each with a score, a description and effects (a Capital Building).
+
 A data file names its schema on its first line:
 
 ```yaml

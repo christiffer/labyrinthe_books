@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: Watchhouse and Jail
+stats:
+  Council Member: Watch Captain
+  Required Stat: Order
+levels:
+  - level: 1
+    score: 0
+    description: The Watchhouse is staffed by soldiers missing several months’ wages; the Jail is unfit for purpose and about as secure as the average house’s closed door.
+    stats:
+      Effect: Ten crime-related occurrences are added to the City’s Chance table. Soldiers are placed onto the City’s want list in addition to normal wants at an inflated price.
+      Upgrade: 1000s
+  - level: 2
+    score: 10
+    description: Wages are low amongst the Jail and Watchhouse staff. Bribery from criminals is rife and an effective way of dodging arrest and apprehension.
+    stats:
+      Effect: Five crime-related occurrences are added to the City’s Chance table. Soldiers are placed onto the City’s want list in addition to normal wants.
+      Upgrade: 1500s
+  - level: 3
+    score: 35
+    description: It is hard to have soldiers turn a blind eye to most crimes in the street. There is still corruption and bribery, but only involving sums of money beyond the purse of most criminals.
+    stats:
+      Effect: No Effect.
+      Upgrade: 2500s
+  - level: 4
+    score: 60
+    description: The soldiers patrol the streets as a visible deterrent to most petty crimes. The Jail keeps prisoners secure.
+    stats:
+      Effect: Crime-related occurrences on the City’s Chance table are replaced with beneficial occurrences, usually as a result of soldiers catching criminals in the act.
+      Upgrade: 3500s, Skeleton Key.
+  - level: 5
+    score: 85
+    description: Corruption amongst the soldiers is unheard of, and the Jail is suffused with such ritual protections that even the greatest of spellcasters would struggle to break anyone out.
+    stats:
+      Effect: All buildings in bases in this City have their upkeep costs reduced by 10s (minimum 0), as security costs are greatly lessened.
+      Upgrade: 5000s, Skeleton Key.
+  - level: 6
+    score: 100
+    description: Crime is a distant memory on the streets of the city. The Jail is empty, though ready to be put to use should a criminal be foolish enough to raise their heads.
+    stats:
+      Effect: All buildings in bases in this City have their upkeep costs reduced by 30s (minimum 0), as security costs are largely irrelevant now.

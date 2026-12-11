@@ -1,0 +1,6 @@
+# The City Council Capital Buildings, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- governors_office
+- city_bank_and_stores
+- watchhouse_and_jail
+- courthouse

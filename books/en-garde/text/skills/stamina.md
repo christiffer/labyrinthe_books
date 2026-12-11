@@ -1,0 +1,1 @@
+By means of rigorous exercise and training the character may become extremely fit. This fitness has the effect of giving them an extra 6 total body life points, and an extra 2 life points per location. It does not however increase their level for resisting magic or spirits. This skill may only be taken once by a character.

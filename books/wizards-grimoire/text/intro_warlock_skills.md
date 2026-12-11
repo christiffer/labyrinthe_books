@@ -1,6 +1,6 @@
 ### Weapon Mastery
 
-By means of training and practice the warlock may become more skilled with any one specific weapon, e.g. Broadsword, Handmace, Battleaxe, Bastard Sword, Spear, etc. This mastery means that one grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the warrior may be chosen, including 'B' class weapons.
+<!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 
 ### Unarmed Combat
 
@@ -8,7 +8,7 @@ This skill allows the Warlock to do damage per blow with their hands as if they 
 
 ### +6/2 Stamina
 
-By means of rigorous exercise and training the warlock may become "super fit", giving him an extra 6 total body life points, and an extra 2 life points per location. It does not however increase his level for resisting magic or spirits. This skill may only be taken once by a character.
+<!-- include: /books/en-garde/text/skills/stamina.md -->
 
 ### Proficiency
 

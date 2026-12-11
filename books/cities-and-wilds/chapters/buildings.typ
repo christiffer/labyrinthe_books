@@ -1,3 +1,4 @@
+#import "/books/lib/markdown.typ": prose
 #import "/books/lib/components.typ": stat-entry
 #import "/books/lib/data.typ": each-file
 
@@ -15,3 +16,9 @@
 Level 2+ Buildings require Plans before they can be built.
 
 #each-file(files, "buildings/level_2", building)
+
+== Restricted Buildings
+
+#prose(read("../text/restricted_buildings.md"))
+
+#each-file(files, "buildings/restricted", building)

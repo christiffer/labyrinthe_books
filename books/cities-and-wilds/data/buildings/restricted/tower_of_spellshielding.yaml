@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Spellshielding (2)
+note: You have Ebony as a colour or are an Ebony magical creature
+stats:
+  Creation Cost: +100s, +1 Ebony Magical Ritual from Wizard Tower
+  Special Output: Your troops gain a Spellshield
+  Upkeep: 40s, 1 Ebony Magical Mote
+  Special Costs: 40s, 1 Ebony Magical Ritual
+  Toughness: 4
+  Repair Cost: 80s

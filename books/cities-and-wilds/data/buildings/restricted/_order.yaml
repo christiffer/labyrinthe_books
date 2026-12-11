@@ -1,0 +1,15 @@
+# Order of the Restricted Buildings, in column order (Cities and Wilds pp. 79–81).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- tower_of_farsight
+- tower_of_conflagration
+- tower_of_teleportation
+- tower_of_stoneskin
+- tower_of_twilight
+- tower_of_seas
+- tower_of_honour
+- tower_of_curiosity
+- tower_of_spellshielding
+- tower_of_hope
+- tower_of_obedience
+- tower_of_renewing_life
+- tower_of_crumbling_bones

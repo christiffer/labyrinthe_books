@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Crumbling Bones (2)
+note: You have Onyx as a colour or are an Onyx magical creature
+stats:
+  Creation Cost: +100s, +1 Onyx Magical Ritual from Wizard Tower
+  Output: Troops in the enemy Combat Queue are at -1/-0 until the next Main Turn upkeep. This only applies to Combat Queues you are in.
+  Upkeep: 40s, 1 Onyx Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

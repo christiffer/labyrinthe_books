@@ -3,7 +3,7 @@
 >
 > (General Astolay of the House Amora)
 
-The Banished arrived in the natural bay that is still the only operating port on the continent - Ghalabhad. Finding themselves in such a savage land, the Banished immediately set about finding shelter - the river estuary that formed the small natural harbour supplied their need for water, but they were ill prepared for the heat and the lack of natural resources.
+The Banished arrived in the natural bay that is still the only operating port on the continent - Galahbhad. Finding themselves in such a savage land, the Banished immediately set about finding shelter - the river estuary that formed the small natural harbour supplied their need for water, but they were ill prepared for the heat and the lack of natural resources.
 
 What they did have in abundance however was rock. It was from this that the earthen mages were able to fashion dwellings, reshaping the stone to form hollows and unnatural caverns.
 
@@ -11,7 +11,7 @@ The strength of the elemental power in this land was their first ally, and indee
 
 They had water, they had shelter and they had food in the form of fish and wild grains. They were unaware however that they were not alone in their new world.
 
-Five months after their arrival, they were visited by a powerful Salamander. Attracted by the slight draining of its element, the elemental materialised from amongst the many communal fires of Ghalabhad, towering above the assembled exiles, leaping flames dancing up high into the summer dusk sky, occluding the pale stars set therein.
+Five months after their arrival, they were visited by a powerful Salamander. Attracted by the slight draining of its element, the elemental materialised from amongst the many communal fires of Galahbhad, towering above the assembled exiles, leaping flames dancing up high into the summer dusk sky, occluding the pale stars set therein.
 
 According to its nature it first demanded the prostration of the exiles. It waxed surprised for a few moments whilst it came to terms with the idea that its will was being opposed, then attacked with flame when that abeyance was finally not forthcoming.
 
@@ -23,20 +23,20 @@ Ragravagh Amora, the most adventurous of the leaders, formed a group from amongs
 
 The strength of the elements made it relatively easy for one of their number, a Twilight Warlock called Nayve, to find the trail and they began to walk towards the interior. It was felt unwise to announce their journey through transportational magics.
 
-## In Ghalabhad
+## In Galahbhad
 
 > No, this is not home. It cannot be that, for here I feel content.\
 > (Anonymous)
 
 Three months went by without word from Ragravagh, Nayve or any of the others who had journeyed out. Riders had been seen in the distance - occasional sightings of long legged bird like creatures surmounted by riders, but at no time did they approach. Many spoke of returning to the mainland once again.
 
-The spartan lifestyle and threat of further attack was splitting the Banished into groups. Old rivalries, (forcefully but lightly buried) re-emerged and the various camps fell behind two banners - those of the two remaining brothers Colombine and Astolay Amora. Colombine, a wizard of both air and water, wanted to take the people away from Ghalabhad, suggesting that they were too easy to locate and attack where they were. After all, were they not being observed by the mysterious riders - surely scouts for some larger force?
+The spartan lifestyle and threat of further attack was splitting the Banished into groups. Old rivalries, (forcefully but lightly buried) re-emerged and the various camps fell behind two banners - those of the two remaining brothers Colombine and Astolay Amora. Colombine, a wizard of both air and water, wanted to take the people away from Galahbhad, suggesting that they were too easy to locate and attack where they were. After all, were they not being observed by the mysterious riders - surely scouts for some larger force?
 
 Astolay however believed that only through unity could they prevail. Since he was famous as a warrior, a General of several successful campaigns, his camp was the largest and the secessionists kept their opinions to muttered complaints.
 
 *It was only a matter of days before they received their first visitors.*
 
-Across the sands, avoiding the river itself, the figures slowly rode towards the stone dwellings of Ghalabhad. At their head, seated in a high saddle that was lashed to the leathery back of an ugly bird, their leader was swathed from hair to toes in pale robes and leggings that matched the colour of the mount.
+Across the sands, avoiding the river itself, the figures slowly rode towards the stone dwellings of Galahbhad. At their head, seated in a high saddle that was lashed to the leathery back of an ugly bird, their leader was swathed from hair to toes in pale robes and leggings that matched the colour of the mount.
 
 Escorting the dignitary five larger beasts carried their riders in a defensive, open fronted ring around the white raptor. Dressed in identical baggy clothing they seemed to be armed with thin lances.
 
@@ -62,7 +62,7 @@ There followed several weeks of attacks, mainly by elementals. The Banished were
 
 It was plain that a number of factions within the Banished were intent on departing the settlement, and Astolay no longer had the numbers, or the confidence to prevent their leaving.
 
-Indeed, it was likely that the groups would draw off the attention of the attackers. So it was that nine months after arriving, the Banished split into many small groups. The largest remained in Ghalabhad with Astolay.
+Indeed, it was likely that the groups would draw off the attention of the attackers. So it was that nine months after arriving, the Banished split into many small groups. The largest remained in Galahbhad with Astolay.
 
 Mostly warriors, they begged the departing wizards to shape the outer buildings into a wall. Astolay and his followers began to organise themselves along military lines, though were forced to make many changes from the conventional due to the local conditions and their current status.
 
@@ -115,7 +115,7 @@ Cutting Ragravagh down, he heaved the laughing rogue over his shoulder and retre
 
 Nayve took Ragravagh back south, tying him firmly with strips of hide. His bastard sword was discarded when he took an arrow to his arm and the Warlock brought them both back to the sands using only his heavy tipped shortsword.
 
-Twice Ragravagh escaped and Nayve had to track him down once again and drag him away from the carnage the former Noble had wrought. It was more than a year before they made it back to Ghalabhad, by which time the Clanning of the Banished had taken place in their absence.
+Twice Ragravagh escaped and Nayve had to track him down once again and drag him away from the carnage the former Noble had wrought. It was more than a year before they made it back to Galahbhad, by which time the Clanning of the Banished had taken place in their absence.
 
 Ragravagh never recovered. He had absorbed a number of powerful elemental forces but they had not been bound by the incomplete tattoos the Athfanal had placed upon him. Driven insane by his power he vowed to eliminate the Athfash Ban Mir or take it for his own. Nayve had learnt a great deal about the enemy and put out a call for a Clan to carry the conflict to the north.
 

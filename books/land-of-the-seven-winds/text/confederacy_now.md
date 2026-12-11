@@ -28,7 +28,7 @@ The goats of the Confederacy are far larger than the kind found in the Empire - 
 
 The people travel in their Hetyans from place to place, moving on routes established years ago, between patches of the tough dog grass upon which the goats feed then moving on in order to allow that patch to re-grow.
 
-Trading is performed primarily at Ghalabhad and in times of extreme shortage a Hetyan group will trade its children for what it needs with other Hetyans, where they will be brought up as their own. The original Hetyan survives and the children grow up in their new family.
+Trading is performed primarily at Galahbhad and in times of extreme shortage a Hetyan group will trade its children for what it needs with other Hetyans, where they will be brought up as their own. The original Hetyan survives and the children grow up in their new family.
 
 Everyone in the Hetyan group is expected to be able to fight - only wizards and pregnant women are exempted from the continual guarding and hunting parties. The extreme scarcity of metal has made armour of such material extinct and the commonest weapon is the Glaive – a short, heavy bladed sword that is used as both tool and weapon by all but the purest wizards.
 
@@ -36,7 +36,7 @@ It should be noted that no natural deposits of metal have been found on the cont
 
 Labyrinthian merchants arriving with a cargo of metal swords would find such a bounty untouched by the arrogant Clans, for metal is won or fairly traded with merchants of their own nation – not bartered with outsiders.
 
-The richer Hetyan, those pre-eminent in their clan, have more metal and have more elaborate weaponry. Swords such as those seen in the Empire are common amongst the Ghalabhad, who have stronger links with the outside world and the Salahman who are gifted with metal by the other Clans for their continual conflict with the Athfanal. Cooking pots and skillets are valued highly and amongst the Hetyan the tinker smiths are extremely important, their work has often been a good, tradable resource.
+The richer Hetyan, those pre-eminent in their clan, have more metal and have more elaborate weaponry. Swords such as those seen in the Empire are common amongst the Galahbhad, who have stronger links with the outside world and the Salahman who are gifted with metal by the other Clans for their continual conflict with the Athfanal. Cooking pots and skillets are valued highly and amongst the Hetyan the tinker smiths are extremely important, their work has often been a good, tradable resource.
 
 Metal armour is a sign of weakness and one which the Ishmaics sneer at when they see the chainmail of the Empire.
 
@@ -44,7 +44,7 @@ Within the first five years of the founding of the Confederacy alternatives were
 
 Many of the Ishmaic people own weapons carved from bone that is treated by the pathfinders for resilience and flexibility.
 
-Goat and lizard leather provides light, strong armour and the Ghalabhad Clan are taught to care for the special laminates that they use for protection.
+Goat and lizard leather provides light, strong armour and the Galahbhad Clan are taught to care for the special laminates that they use for protection.
 
 These laminates are the finest armour in the Confederacy, and arguably the best known armour on Primus that does not involve metal in its construction.
 
@@ -85,7 +85,7 @@ The majority of the Ishmaics are descended from the Empire, and recently links h
 
 When the Rudtreth escaped the Confederacy to come to the Empire, members of the Confederacy came to the green lands and worked with Imperial mercenaries to hunt them down.
 
-A slow trade exists between Ghalabhad and Bildteve, but it is still a wary affair and only time will tell if it will flourish or pass into history.
+A slow trade exists between Galahbhad and Bildteve, but it is still a wary affair and only time will tell if it will flourish or pass into history.
 
 ### The Baronies
 

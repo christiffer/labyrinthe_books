@@ -53,3 +53,4 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Sasanat | The Ggrutuck's war tigers ("Sasanat Wartiger", "Sasanat War Tiger Essence"). Dominion of the Circle's one "Sasnat" was normalised to it. (#167) |
 | Ishma, Ishmaic, Ishmaics | Ishma is the land; Ishmaic the adjective ("the Ishmaic Confederacy") and Ishmaics its people. The source's Ishamics and Ishmiacs were normalised to Ishmaics, and its one "Ishmaic Confederation" to Confederacy. (#165) |
 | Athfash Ban Mir, Athfanal | The forested land and its people, spelt so. The source's one "Afthash Ban Mir" was normalised to it. (#165) |
+| Galahbhad | The Ishmaic Clan, and its settlement and port ('Gala-bad'). The source's Ghalabhad, used about as often, was normalised to it. (#162) |

@@ -1,4 +1,4 @@
-The first meeting of the Confederacy agreed upon a number of simple laws to guide their society. They were purposely kept direct, allowing no manoeuvre to a cunning advocate and no excuse of ignorance. Laws are, literally, set in stone in Ghalabhad.
+The first meeting of the Confederacy agreed upon a number of simple laws to guide their society. They were purposely kept direct, allowing no manoeuvre to a cunning advocate and no excuse of ignorance. Laws are, literally, set in stone in Galahbhad.
 
 ## ‘To steal is to kill’
 

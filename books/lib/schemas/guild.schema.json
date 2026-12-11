@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Guild",
+  "description": "A guild, church or faction (the Guild Directory), rendered by guild-entry() in books/lib/components.typ: its title, the officer lines under it, an optional description, then its sections in the source's order (Pre-requisites, Ethos, Restrictions, Guild Benefits, a miracle list, Guild Statuses, a denominational miracle, …).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "officers": {
+      "description": "The lines under the title, as printed, one per line: \"Guild Head Jesiah Blackheart\", \"High Priest: Sol\". Markdown.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "description": {
+      "description": "Markdown printed before the first section (an entry that is only text, e.g. \"The Light has won… For now…\").",
+      "type": "string"
+    },
+    "retained": {
+      "$ref": "#/$defs/retained"
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    }
+  },
+  "$defs": {
+    "retained": {
+      "description": "true when the source prints this in blue: an addition or alternative retained from an older source (the Directory's \"Using this Directory\").",
+      "type": "boolean"
+    },
+    "section": {
+      "description": "A labelled part of the entry. Its parts are printed in this order: label, description, table, benefits, powers. Text printed after a table or benefits is a section of its own without a label.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "description": "The section's label as printed, e.g. \"PRE-REQUISITES\", \"ETHOS\", \"Guild Benefits\", \"DEFENDER OF HEAVEN - GUILD STATUS\". Not a heading or reference target: every guild has the same ones.",
+          "type": "string"
+        },
+        "description": {
+          "description": "Markdown.",
+          "type": "string"
+        },
+        "table": {
+          "description": "A table as printed (a miracle list, a guild status table), without a title: the section's label is its title.",
+          "$ref": "class.schema.json#/$defs/table"
+        },
+        "benefits": {
+          "description": "The Guild Benefits table: a row per tier.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tier",
+              "benefits"
+            ],
+            "properties": {
+              "tier": {
+                "description": "As printed: \"Basic\", \"Intermediate\", \"Advanced\".",
+                "type": "string"
+              },
+              "requirement": {
+                "description": "The line under the tier, as printed: \"1st level\", \"250 points\", \"1,000 points\".",
+                "type": "string"
+              },
+              "benefits": {
+                "description": "Markdown: the benefits, a list item per bullet (sub-bullets indented). \"Not listed\" where the source says so.",
+                "type": "string"
+              },
+              "retained": {
+                "$ref": "#/$defs/retained"
+              }
+            }
+          }
+        },
+        "powers": {
+          "description": "Powers printed with stats (a denominational miracle, a talisman), each a reference target under its title: the power itself, or the root-relative path of a power file another book owns (shared content, #161), e.g. \"/books/words-from-above/data/miracles/denomination/lazar/rite_of_renewal.yaml\".",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "power.schema.json"
+              },
+              {
+                "type": "string",
+                "pattern": "^/books/.+\\.yaml$"
+              }
+            ]
+          }
+        },
+        "retained": {
+          "$ref": "#/$defs/retained"
+        }
+      }
+    }
+  }
+}

@@ -46,10 +46,10 @@ ranks:
       Cleanse the Elements now effects up to 14th level spells, and the cost in life points is reduced to 3 TBLP per mana level so dispelled.
   - rank: 9
     effects: |-
-      Gains Magical Perception, as the Ranger ability Perception, but against magical effects only. May now buy resistances to mana colours from the tables at half the standard cost, for example buying "Immunity to Fire" for 50 points. In this case, these immunities apply only to magical forms of attack, not to physical or other power-bases.
+      Gains Magical Perception, as the Ranger ability [Perception](#en-garde:perception), but against magical effects only. May now buy resistances to mana colours from the tables at half the standard cost, for example buying "Immunity to Fire" for 50 points. In this case, these immunities apply only to magical forms of attack, not to physical or other power-bases.
   - rank: 10
     effects: |-
-      Deny Power, as the Grey glyph once per day, costing 18 TBLP.
+      [Deny Power](#evolution-classes:disenchanter), as the Grey glyph once per day, costing 18 TBLP.
   - rank: 11
     effects: |-
       The Ritter can choose to delay the effects of a spell with a duration which targets them rather than their possessions or an area effect. The spell takes effect five minutes later, and could be dispelled in the meantime. The spell’s duration is not otherwise affected, with the countdown for its effect beginning when it actually starts working rather than when it was cast.

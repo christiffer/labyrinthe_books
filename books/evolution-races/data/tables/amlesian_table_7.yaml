@@ -23,10 +23,10 @@ entries:
     stats:
       Available To: ALL
       Cost: 50
-    description: Take Killing Blow (above only) may now be used for effects as well as blows.
+    description: '[Take Killing Blow](#take-killing-blow) (above only) may now be used for effects as well as blows.'
   - title: Twins Protection
     stats:
       Available To: ALL
       Cost: 50
     description: |-
-      If a user would die from use of Take Killing Blow (above only) then instead falls unconscious for 5 minutes.
+      If a user would die from use of [Take Killing Blow](#take-killing-blow) (above only) then instead falls unconscious for 5 minutes.

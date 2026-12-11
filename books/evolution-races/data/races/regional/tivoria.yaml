@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Tivoria
+description: |-
+  ### Tivorian Humans
+
+  It is now possible to start variant humans from Tivoria. These are the people who were given new life by the actions of the Wordspeaker Darren O'Neil, reborn through the power of his voice. Many of them remember nothing of who they were, and are simply trying to make a new life. Others remember something of who they were, and are conflicted about those memories - fewer remember everything, but there are those who do.
+
+  Tivorian Humans are as per standard humans in all ways, then additionally gain one set of the following powers. These represent which city you come from, and the Patron Deity of your city.
+
+  However, they cannot join Professional or Social guilds, nor can they ever be immune to holy or unholy words.
+
+  Gains Word of Creation 1/day – Acts as a published Holy word (Good, Neutral or Evil based on their alignment, chosen when used). Can buy a second on table 9 and a third on table 12 for 100 points each.
+
+  ### Uychaira
+
+  Gains Minor Prayer 1/2 tables and a Major prayer 1/3 tables, as [Wayfinder](#at-the-sharp-end:wayfinder). On table 9 these become mantic (Neutral and Silver mana).
+
+  Can buy extra's as [Wayfinder](#at-the-sharp-end:wayfinder), but the extras remain spiritual.
+
+  ### Qadena
+
+  Gains 3 mana of magical innates per table. These may be any standard elemental spell (except cantrips). Does not suffer casting damage for these innates.
+
+  At 1st level gains an Elemental cantrip that costs 1 TBLP to cast. May buy an additional Elemental Cantrip 1/2 tables for 50 points each costing 1 TBLP per casting.
+
+  Innates/Cantrips cannot be opposite to any colours owned.
+
+  ### Bresa
+
+  Gains Mantic (neutral spirit/Ebony mana) Conceal Lie 1/4 levels, can upgrade this to permanent for 75 points on table 9.
+
+  Gains [Psi scan](#oraculum-insight:psi-scan) and [Probe](#oraculum-insight:probe) at will, costing life as normal.
+
+  ### Mivala
+
+  Gains +10% or 2 skill levels for standard makes. For advanced makes gains + 4%.
+
+  ### Pheka
+
+  Touch of the Cycle, usable 1/15 minutes – Acts as Body Rot vs a flesh and blood target, additionally disintegrates the bones (meaning they require a reform before the regeneration works). Each use of this adds 1 EP to a pool of EP. The pool can be used to cast standard “Mother Nature” field evocations, and advanced Mother nature evocations equal of a level equal to the characters table (Counts as having the relevant field for these purposes). The pool can hold 3 EP plus 1 per table post 8th.
+
+  On table 10 can upgrade this to 1/5 minutes for 200 points.
+
+  ### Ganta
+
+  Gains [Kin](#evolution-classes:kin) and [True Kin](#evolution-classes:kin-true) to all Ganta on dungeon. Gains [Take killing blow](#take-killing-blow) 1/3 tables for other Ganta. On Table 7 can upgrade the take killing blows to be used for all Tivorians for 50 points.
+
+  ### Nadena
+
+  When a Faith/Dragon has a Holy Day (as per Divine Guidance) within 2 days (Before or after the current date) gains an innate [True Believer](#en-garde:true-believer) of that faith. For Churches/Religions the character must be the of the same alignment as the church (EG on A St Michael day must be Goodly, for [Tryst](#words-from-above:the-tryst) must be Evil). For Dragon Holy days the true believer allows the character to cast a standard spell of the relevant colour.
+
+  If multiple holy days fall in the same window gains multiple innates.

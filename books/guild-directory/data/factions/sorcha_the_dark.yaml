@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Sorcha the Dark
+retained: true
+description: |-
+  Sorcha the Dark, Lady of War, Patron of Adventurers, Huntress of Beasts
+
+  A temple to Sorcha stands upon Harrowreve Field, the site of a great battle in the Chaos Wars. It is said to have been founded in some of the victorious soldiers in gratitude for their patron’s blessing.
+
+  Sorcha is a chaotic deity, a fickle goddess said to favour the brave and the bold. She teaches her followers to stand up for themselves, not to be overly bound by rules. She gives her followers access to dark powers but encourages them only to use them with good reason, not from spite or vindictiveness.
+
+  There’s a lot of debate among her followers as to how she should be portrayed in religious imagery – as to whether she would have scars and heavy armour or be shown as the more alluring figure of some followers’ imaginations. She is often pictured as having dark hair with a lighter streak.
+
+  Pre-requisites – must not have a self-defence restriction.
+
+  Ethos - Sorcha grants strength to those in need, but they need to stand up and use it. She has no time for bullies and little for rules.
+
+  Followers of Sorcha rarely marry – they say that anyone who expects them to turn down a better offer on the grounds of some words said in a temple ages ago clearly doesn’t know them.
+
+  Sayings - “No one can tell you what to do.”, “Violence is always an option”, “Fight your own battles”, “Learn from conflict, struggle and grow”, “Lift people up, don’t drag them down.”, “Be neither oppressor nor oppressed”
+sections:
+  - label: Miracle List (Chaotic Neutral)
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1, "Spirit Dart, Detect Spirit’s Nature, Remove Rune of Power, Halt"]
+        - [2, Spirit of Seeing & Hearing]
+        - [3, "Spirit Shield, Protection from Spirits, Talk to Spirit"]
+        - [4, "Spiritbolt, Create Ghoul, Communication, Control Ghoul"]
+        - [5, "Spiritual Invisibility, Cause Grievous, Remove Voice of Power"]
+        - [6, Control Wraith]
+        - [7, Pure Force]
+  - label: Denominational Miracle
+    powers:
+      - title: Slayer’s Inquiry
+        stats:
+          Verbal: “Lady of struggle, How do I defeat that?”
+          Sphere: Universal
+          Cost: 3 spirits
+        description: Must be cast after at least 30 seconds fighting a target (or assisting in fighting e.g. healing other combatants etc) Gains a major prayer about the target – how to harm/slay or otherwise defeat the target, and/or the impact and consequences of doing so. This is an informational miracle.
+  - description: Currently a priest of Sorcha must battle-board the Faith as their professional guild to use the miracle list. They may purchase/learn their denominational miracle as normal.

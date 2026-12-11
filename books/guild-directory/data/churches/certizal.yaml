@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Certizal, Shadow of the First Evil
+officers:
+  - High Priest Lomo Bandar Log
+sections:
+  - label: ETHOS
+    description: |-
+      The guild follows the Shadow of the First Evil, a powerful Demon of Corruption ascended to Divine Power by the actions of his chosen one Lomo, and others. The duty of the church is to foster Evil in the hearts of men. It is more powerful to cause another to carry out an act of evil than do it yourself. Working from the shadows until a place is claimed the Church seek to spread across the Empire and beyond.
+  - label: RESTRICTIONS
+    description: |-
+      The Guild is a full black guild (as per WFA rules). If a member ever ceases to be Evil they are instantly Excommunicated. Note - If slain a member of the church, or a character with Pact to Certizal, claiming Kallah benefits linked to Certizal or if they are Demon Touched by Certizal, can choose to Word of Recall to Lomo who can cast a Mantic (Ebony/Evil Spirit) Command Life on the individual. This costs 20% (10% if fated hero is owned). For reference: Command Life is as animate life except the individual does not become Undead. Instead they discern as spiritually mastered, and if removed they die. It does not function on those immune to spiritual mastery. This should be written on the individuals card.
+  - label: CHAOTIC EVIL MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Halt, Lesser Wings of Darkness"]
+        - [2nd, "Cause Wound, Animate Zombie"]
+        - [3rd, "Cause Serious Wounds, Curse, Protection from Spirits, Writhe"]
+        - [4th, "Cause Disease, Conceal Lie, Create Ghoul, Beguile, Control Ghoul"]
+        - [5th, "Voice of Power, Cause Grievous Wounds."]
+        - [6th, "Walk Through Walls, Spiritual Mastery."]
+        - [7th, "Suspend Life"]
+  - label: DENOMINATIONAL MIRACLE
+    description: This miracle may be learnt as normal by priests of Certizal post 8th.
+    powers:
+      - title: The Evil Within
+        stats:
+          Level: 6sp
+          Alignment: Evil
+          Verbal: “Let the touch of the Shadow be upon thee.”
+          Duration: 5 minutes
+          Range: 20ft
+        description: The target counts as evil for the duration. Immunity to alignment change applies. Willingly accepting this miracle is an Evil act and causes the person to gain a black mark.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Embraced by Evil 1/day – Grants immunity to one effect that contains an evil spiritual component. Must be used within 2 seconds of the effect. For 5 minutes afterwards cannot benefit from goodly spirits, or effects that contain goodly spirits.
+          - Shroud of Evil 1/day – Grants immunity to goodly spirits for 30 seconds. This is not retroactive.
+          - Words of Certizal 1/day – Upgrades a conceal lie so it grants spiritual Deception at will for 5 minutes vs all spiritual effects.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Embraced by Evil now lasts for 30 seconds granting immunity to any effect with an evil spiritual component.
+          - Shroud of Evil may now be used in response to an attack (CF. War Cry) but only applies vs that attack.
+          - Feed on Evil – Gains +1 spirit per evil individual with a spirit in the party (it takes a while to feed on the evil), includes self.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Shroud of Evil now lasts 5 minutes (does not work if intermediate enhancement is used).
+          - Instead of normal benefits from Embraced by Evil can instead gain immunity to evil spirits for 5 minutes. While active cannot benefit from goodly spirits.
+          - Can either add the miracle “Strength of Evil” (as per Pact with Certizal status) to list, or gain an innate of it.
+          - Gains a second Embraced by Evil.

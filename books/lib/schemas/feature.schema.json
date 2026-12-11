@@ -24,6 +24,11 @@
     "description": {
       "description": "Markdown.",
       "type": "string"
+    },
+    "image": {
+      "description": "A root-relative path to a picture shown after the description, e.g. a hand-drawn map.",
+      "type": "string",
+      "pattern": "^/"
     }
   }
 }

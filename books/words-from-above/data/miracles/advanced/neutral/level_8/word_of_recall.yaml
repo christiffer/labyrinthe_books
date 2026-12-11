@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
 title: "Word of Recall"
+id: word-of-recall-miracle
 stats:
   Level: "8th (10sp)"
   Alignment: "Neutral"

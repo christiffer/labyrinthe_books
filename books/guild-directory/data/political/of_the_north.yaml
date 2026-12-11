@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Of the North
+officers:
+  - Guild Head Nyx Frostborne
+sections:
+  - label: ETHOS
+    description: |-
+      Aim: To remain free of the bonds of Empire or of any other that may seek to tame the wilds of the Far North and its people.
+  - label: BACKGROUND
+    description: |-
+      Men, dwarves, their friends and allies gather around hearth and home in the Breakan mountains to the north of the Empire of Glass. The mountains are both a harsh and unforgiving place that borders on the edge of the world between the lands beyond the rainbow bridge to the far north and Empire to the south. It breeds its people strong and tough. Weathered to most kinds of adversity and able to adapt to anything that is unknown. Almost tribal in nature are the bonds that draw the hearths and homes together. An enemy here is one not to be ignored. Deal with it yourself, draw your friends and allies to your side and wait not for betrayal and poison in your ale, your gold to be stolen or a knife in your back! We may ally with the Empire and others as a need arises but we will not be beholden to anyone.
+  - label: RESTRICTIONS
+    description: |-
+      No kind of non violence pact between the ‘men’ of the North will ever be put in place. The place is wild and so are its people, sometimes they will disagree!
+  - label: PRE-REQUISITES
+    description: |-
+      Anyone with a position of power within the Empire (e.g. a Title) or anyone seeking to bring the North under the Empire’s control may not join.
+  - label: NOTE
+    description: |-
+      Following extensive work in establishing a grand guild hall – a focal place for those hardy folk of the north to gather, meet, feast and remember those who have fallen, telling tales of their exploits and “quaffing” – guild members now gain the benefits of a Crypt.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Hardened upbringing – Gains live to minus 6 first time each day it is needed.
+          - Touched by the Cor Sam Gain – 1/2 effect natural cold.
+          - The Tales of the North 1/day – Acts as a seven word lucky idea about beasts/mystical foes, be they giants, dragons, giant snakes etc.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Touched by the Cor Sam – Now Gains Immunity to Cold (as tables)
+          - Hardened up bringing now grants live to minus 6 at all times, and the first time it is needed each day all live to minus owned is doubled.
+          - The Wild lands – Can see through Blizzards and similar snow based visual impairments.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Cor Sam in the heart – gains completed immunity to all forms of cold.
+          - Brutal Childhood – 1st time a day it is needed all live to minus also applies to locations, increasing the amount of damage they need to suffer to be severed.
+          - The Brutal North – Gains +6/2 life.
+  - label: Guild Statuses
+  - label: The Stories of Tomorrow – Guild Status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "75\\\nTable 1"
+          - "**Tundra Walker**\\\nStage One"
+          - |-
+            - Tales of the North can provide more general information about heroic tales of the north, its history and similar.
+            - Gains Immunity to Tracking/Sniff/Acute hearing while in the Far North/the Chilling fields and similar terrain (in a similar manner to Alfar).
+            - \+ 1 Level of Resistance vs Domination effects.
+        - - "+ 75\\\nTable 5"
+          - "**Tale Weaver**\\\nStage Two"
+          - |-
+            - Gains an Innate Discipline 1/day
+            - When using a Tales of the North about a specific foe that is present it acts as per the Privileged tradition ability Know your Foe.
+            - Gains an additional level of resistance vs those individuals that hold an Imperial position or title.
+        - - "+100\\\nTable 7"
+          - "**Elder Speaker**\\\nStage Three"
+          - |-
+            - Gains an extra innate of Tales of the North.
+            - Brutal North guild life is increased from 6/2 to 9/3.
+            - **Can use stage two discipline innates on another member of the guild within 10ft.**

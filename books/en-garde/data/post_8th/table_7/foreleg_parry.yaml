@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Foreleg Parry"
+id: monk-foreleg-parry
 stats:
   Cost: "120pts"
   Available To: "1st Class Monk"

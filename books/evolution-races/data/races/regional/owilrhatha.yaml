@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: The Owil’Rha’Tha
+description: |-
+  Owil’Rha’Tha must be human (initially) and may not be goodly. They may be warriors, rangers, archers, unholy champions, fighters, duellists or blade-masters, any scout class bar beggar (they are wanderers not tied enough to any city), wizard, warlock, any priest class bar shaman, grey warden or guardian of the balance. Priest classes may not join another church, their ancestral faith counts as their church – it is not possible to leave this “church” without being excommunicated (they are very vengeful).
+
+  Priest classes gain the following miracle list based on their faith in their dark totemic spirits. The number of evil spirits means they are ostracised for it (but not outlawed, this is not a black guild) – to use it however they must take the clan benefits in place of their professional or political guild.
+
+  ### Lawful Evil Miracle List
+
+  - 1st: [Halt](#words-from-above:halt), [Taint Spirit](#words-from-above:taint-spirit)
+  - 2nd: [Cause Wound](#words-from-above:cause-wound)
+  - 3rd: [Curse](#words-from-above:curse), [Talk to Spirit](#words-from-above:talk-to-spirit), [Protection From Spirits](#words-from-above:protection-from-spirits), [Cause Serious Wounds](#words-from-above:cause-serious-wounds)
+  - 4th: [Create Ghoul](#words-from-above:create-ghoul), Communication, [Cause Disease](#words-from-above:cause-disease)
+  - 5th: [Spiritual Invisibility](#words-from-above:spiritual-invisibility), [Cause Grievous Wounds](#words-from-above:cause-grievous-wounds)
+  - 6th: [Control Wraith](#words-from-above:control-wraith)
+  - 7th: [Animate Corpse](#words-from-above:animate-corpse), [Suspend Life](#words-from-above:suspend-life)
+  - 8th: [Touch of Death](#words-from-above:touch-of-death)
+
+  Note that although their origins were tribal, they have become sufficiently civilised that they do not count as barbarians or tribal now.

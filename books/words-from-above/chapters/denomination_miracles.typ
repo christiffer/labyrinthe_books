@@ -30,6 +30,8 @@
   ("talthar", "Talthar"),
   ("tsu_ling", "Tsu-Ling"),
   ("the_forge", "The Forge"),
+  // Not in the source: shared with the Guild Directory's Lazar (#346).
+  ("lazar", "Lazar"),
 )
 
 #for (folder, name) in faiths {

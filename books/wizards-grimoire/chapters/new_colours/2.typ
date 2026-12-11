@@ -3,7 +3,7 @@
 #import "/books/lib/markdown.typ": prose
 #let files = yaml("../../data/_files.yaml")
 
-== Ivory Magic
+== Ivory Magic <ivory-wizards>
 
 #prose(read("../../text/new_colours_2_ivory.md"))
 

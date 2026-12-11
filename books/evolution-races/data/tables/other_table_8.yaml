@@ -11,7 +11,7 @@ entries:
     stats:
       Available To: Elder Fey
       Cost: 60
-    description: As per Faerie ability. Non-stacking with original racial ability to make lembas, if possessed
+    description: As per [Faerie ability](#magical-nature). Non-stacking with original racial ability to make lembas, if possessed
   - title: Immunity to Ageing
     stats:
       Available To: Angel of War, Angel of Mercy, or Servant of the Spirits.

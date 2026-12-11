@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Royal Society of Explorers and Cartographers
+retained: true
+description: |-
+  Nominally responsible for map mapping, embassies to foreign lands and the conducting of censuses, they act as spies when abroad and secret police at home. Restrictions – cannot have restricted intelligence. May not learn to make traps or buy cache related abilities Benefits – Gains tracking. This upgrades to enhanced tracking if tracking already possessed.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Gains a physical psi-scan 1/day (as per emotion sensitive). Gains solitaire 1/day for 5 minutes

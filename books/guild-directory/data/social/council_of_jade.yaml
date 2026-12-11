@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Council of Jade
+officers:
+  - Voice of the Council Yogo Rikki Mind of the Council Ningyou Dansu Body of the Council Vacant
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be an Amlesian race/class. Upon entry the character must decide upon their clan (Dragon, Crane, or other clan that is a member). This must be written on card upon entry. Members cannot belong to a Clan that is not part of the council (e.g. Panama or Snake)
+  - label: ETHOS
+    description: |-
+      Having tired of the almost lawless squabbling of the Clans, both Great and Low, the Dragon, Crane and Snake Clans came together with joint effort to form the Council of Jade, a coalition that is now a force for Law and Order in the Jade Empire. The Council acts as a place for the clans meet and train together and share techniques for the betterment of all. The Council works for the betterment of life in the Jade Empire for all that live there and fights tirelessly to keep the lands safe for its inhabitants. After recent events the Ox and Lion clans have joined and the Snake Clan has departed the council.
+  - label: RESTRICTIONS
+    description: |-
+      Modern Laws - No member of the Council of Jade may be outlawed, if they become so they no longer gain any benefits until the crime is resolved at which time they may appeal to the Council for full membership again (only by the Guild Sire’s approval). Unified Council - No member may attack or bring purposeful harm to another member, should this come to be they lose all benefits until the incident is resolved at which time they may appeal to the Council for full membership again (only by the Guild Sire’s approval). Any disagreements will be civilly dealt with by the Leaders of the Council; their decision is final in every case. The only exception in this rule will be cases of Seppuku. All cases of this restriction can be judged and dealt with by the Council Leaders in the same fashion as the outlaw restriction Once Clan always Clan - Once you have joined the Council you may never leave unless expelled by a unified vote of the council (rebirthing releases you also).
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - The Councils Honour – Members cannot be supernatural forced to attack each other. Additionally while raging/similar they can identify fellow Council members and do not need to attack them.
+          - The families provide – Members are well equipped with either a suit of armour (this may be master crafted) of their choosing or a single apprentice crafted weapon. If lost a new one can be regained for the next dungeon.
+          - The Ways of the Families - Member may choose one ability from below. These are chosen at the start of each dungeon, though it may be that on extended lengths it is possible to select new benefits at the start of a new day.
+            - The Teachings of the Crane – Members may call upon the family craftsmen and start with one of the following items: \+6/2 item life, MAC 1, SAC 1. These require a phys rep and act as normal dungeon temp items. When higher tiers are gained an individual may choose this benefit multiple times for different items.
+            - The Heart of the Dragon – Gains Immunity to fear.
+            - The Honour of Jade – The member cannot be supernaturally forced to break the laws and codes of the Jade Empire or the council.
+            - The Ox’s Strength – Gains an innate Disciple.
+            - The Lions Roar – Acts as per the Wolfs Howl evocation, but is physical not in EP in source.
+          - Blessing of the Fates – The first time a day it is needed the members gain a kick in live to minus 12 that stacks with other live to minus.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - The Ways of the Families - Members may now choose three (total) of the options from the basic tier.
+          - The Family Honours (from the family provides) – The member may now choose to be well equipped with armour and an apprentice crafted weapon as the basic tier, or a suit of apprentice crafted armour, or a journeyman crafted weapon.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - The Ways of the Families - Members may now choose five (total) of the options from the basic tier.
+          - The Family gifts (from the family Honours) – The member may now choose to be well equipped with apprentice crafted armour and a Journeyman crafted weapon as the basic tier, or a suit of journeyman crafted armour, or a journeyman crafted weapon.
+          - Dishonoured reveal themselves – Acts as a Mantic discern that reveals individuals that are Ostracised/ enemies of the Jade Empire. Members of the Guild cannot be immune to this discern.

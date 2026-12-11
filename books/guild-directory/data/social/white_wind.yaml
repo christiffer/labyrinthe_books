@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The White Wind
+officers:
+  - Guild Head Radiant
+sections:
+  - label: GUILD MOTTO
+    description: “Into the light the good are welcomed, and with the light the evil are banished”
+  - label: PRE-REQUISITES
+    description: |-
+      Be goodly aligned and not an Undead or Demonkind. Guild membership must be signed on by the guild head. May not be an existing member of an imperial organisation/guild such as the Department of Collections & Recoveries or an Imperial Legion, nor join one without the express permission of the guild head.
+  - label: ETHOS
+    description: |-
+      The White Wind is a small and select group of mercenaries dedicated to the furtherment of good as and where they are needed. Willing to go bravely into the darkness and seek to triumph for the forces of light. Many members possess faith or wield powers of light but not being dedicated to a power or wielding such does not preclude one from joining their ranks. Members of The White Wind are expected to support each other and work together to vanquish evil and strengthen to power of the Heavens.
+  - label: RESTRICTIONS
+    description: |-
+      All members are expected to carry their guild marker with them on all mercenary missions. No guild member may return or aid in the return of an evil being to life, the only exception being those who are redeemed at the point of their resurrection (OOC definition: No to anyone who remains evilly aligned). A member of The White Wind that knowingly leaves behind another member be they unconscious or dead where they or their body was retrievable receives no points for the adventure. No guild member is able to deceive or interfere with communications by guild members although being protected from communications is not an issue. Any member that is “Black Marked” by their own actions has their membership immediately suspended and cannot claim guild benefits until the Guild Sire has reviewed the situation and countersigned their membership once more. The Guild Sire may de-list any member he believes has not acted or does not act in the true spirit of The White Wind and need not be on adventure to do so.
+
+      Guild Stores - During guild specials, all guild members potion allowance are paid for.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Ward against Sin 1/day – Declared as per a war cry and lasts for 5 minutes gains + 1 MAC, + 1 SAC, and + 1 Level of Resistance vs effects from someone evil, or that by their nature are evil (i.e. evil miracles).
+          - The White Ribbon – Requires a white ribbon with the guild motto on it in red spirit runes to use. 1/day with 30 seconds prep acts as either a mantic slayer or a mantic fire blade.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Gains a second ward against sin, and can use both at the same time.
+          - Gains a second White Ribbon innate.
+          - Can use a white ribbon innate to turn a protection vs evil Mantic at the point it is cast.
+          - Can use 2 white ribbon innates (taking one minute prep total) to act as a mantic (white/red/good spirit) heal.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Gains a 3rd innate ward against sin; can use all 3 at the same time if desired.
+          - Gains a 3rd White Ribbon innate
+          - If uses a White Ribbon to slayer an evil person on dungeon then they (the target) can choose to have their alignment changed to goodly (they must then see the GSM for appropriate respending) instead of being slayered. A person redeemed in this way will perm die if they ever cease to be goodly.
+          - If a person has a White Ribbon innate left and is slain they can choose to unleash one (max) as a mantic (goodly spirit, red mana) disruption dying effect. This uses the innate.
+  - label: Guild Statuses
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75pts / T5
+          - "**Gentle Breeze**"
+          - |-
+            Gains immunity to alignment change, if owned can grant this to another goodly person on dungeon.
+
+            If using a ribbon innate to turn a protection 'mantic, also turns it to a stronghold of goodness if desired.
+        - - 80pts / T8
+          - "**Roaring Wind**"
+          - |-
+            Using the advanced tier dying effect no longer uses or requires a ribbon innate.
+
+            Can use a ribbon 'slayer' innate on a dead goodly person to remove a slayer and act as a 'mantic purification.
+
+            If uses ribbons to cast a 'mantic heal it can now cure permanent/unhealable wounds suffer on the current dungeon on a goodly person. Gains an additional white ribbon innate.
+        - - 100pts / T9
+          - "**Raging Hurricane**"
+          - |-
+            **Advance tier dying effects can now act as a 'mantic (white/red/goodly) avenging spirit (still not using a ribbon innate).**
+
+            Can use two ward against the sin innates to act as a 'mantic pure force vs an effect from someone evil or effect that is evil in nature.
+
+            Gains an additional ward against sin innate.

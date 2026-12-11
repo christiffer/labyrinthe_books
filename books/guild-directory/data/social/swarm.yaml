@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Swarm
+officers:
+  - Guild Head (Chieftain) Wyntermourne
+  - Spiritual Advisor Lark Arcane Advisor Okkram Sedeth
+sections:
+  - label: PRE-REQUISITES
+    description: Be a Ratfolk.
+  - label: ETHOS
+    description: |-
+      The Swarm is a group of rats from all clans and breeds who for one reason or another have gathered together under the banner of Slavik, treating its nine tails and teachings as a totem to be respected and worshipped in their many rat ways - trying to make their mark in the world of humankind. The tribe (for that’s what it undoubtedly is) is made up of rural nomadic rats, a mix of those pro-Thimon, and also those who do not find or accept the sewers of Thimon as the fitting "city" that they were promised. They roam Labyrinthia gathering strength and numbers from pockets of isolated rats. Offering them protection and the feeling of the swarm - for every child of Slavik knows safety is best found in numbers. It is through this understanding, and network of contacts, rather than gathering in the open under a large banner, or other such shows of force that these few become the many, the powerless the powerful - this is the strength and power of the Swarm.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Scurry 1/day – Acts as per a physical lightstep.
+          - Sneaky rat 1/day – Acts in a similar manner to Evasion, but works regardless of the wards power base.
+          - Feed on the Plague 1/day – If struck by a disease then can feed on it acting as a 12/12 cure of the same power base as the disease.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Can now use Scurry and Sneaky Rat at the same time.
+          - Gains a second 'Feed on the Plague', and may instead use it to cure a disease on another target rather than basic tier benefits.
+          - Rat King's Enrunement - requires a visible rune drawn on skin. 1/day can be used to gain either: +2 MAC, +2 SAC or 3pts off weapons for 5 minutes.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Gains a third 'Feed on the Plague'
+          - Gains a second 'Scurry'
+          - Gains Trap Wary (as scout) for the purposes of guild Scurry innates. If owns, this becomes Enhanced Trap Wary for guild Scurry innates.
+          - Rat King's Enrunement now grants +2 MAC, +2 SAC and 3pts of weapons for 5 minutes when triggered.

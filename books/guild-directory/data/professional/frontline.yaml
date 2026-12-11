@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Frontline
+officers:
+  - Guild Sire Tarek
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a first class Warrior Subclass. Second class Warrior Subclasses may join with the guild master’s permission
+  - label: ETHOS
+    description: |-
+      The Frontline is intended to be just that. A band of warriors who stand foremost in battle, unyielding and unafraid so that fellow mercenaries can have faith in their sword arms. The guild was formed by Jessiah Blackheart and Kaldon to face the threats of the day with the best training that money and time could buy. However, when they lost interest as their status rose above such things, Azriel Panama took on the mantle and revived the Frontline. We welcome fighters from all walks of life, from those that enjoy the thrill of battle to the quiet yet stalwart defenders. The finesse of the duellist to the brutality of the berserker. If you fight, join us. Find your home.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Nimble: +1 DAC
+          - Combat Hardened: +3/1 Life
+          - Additional Training: +1 warrior specialist at 8th level.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Combat Hardened: Grants +9/3 Life (total)
+          - Roll With It: 1/day may roll with a weapon blow such that only takes rockskin style damage of 1pt per damage grade, must be fully aware of and able to see blow coming.
+          - Bulking Up 1/day ~ Gains +12/4 temp life for the next 5 minutes, does not stack with supernaturally generated temp life.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Combat Hardened: Now gains +12/4 life (total)
+          - Gains a second innate Roll With It.
+          - The Battle Line 1/day ~ Gains Immunity to Repels, Involuntary Mystical Transportation, Disarm and Supernatural Fumble effects. Lasts 5 minutes and may be used in response to an effect (CF War Cry within 2 seconds of the effect).
+          - Bulking Up now grants +24/8 (from 12/4) temp life for the next 5 minutes.
+  - label: Guild Statuses
+  - label: HOLD THE LINE – GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T5
+          - "**Glorious Battle** — Stage One"
+          - |-
+            - Enhances Roll With It innates so that the character no longer needs to be aware of the blow.
+            - Can use a Battle Line innate on a fellow guild member within 10ft.
+        - - +75 / T7
+          - "**I am the Frontline** — Stage Two"
+          - |-
+            - Gains a second Battle Line innate
+            - Bulking up now grants +36/12 temp life
+        - - +100 / T8
+          - "**Battle Titan** — Stage Three"
+          - |-
+            - One use of a Roll With It will last for 5 seconds.
+            - Strength in Numbers – Gains +3/1 status life per member of the Front line on dungeon (including self) to a max of 12/4.

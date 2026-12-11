@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Vahauka
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - Gains acute hearing.Cause Grievous 1/day (full verbal)

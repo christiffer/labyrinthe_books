@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Without Banners
+officers:
+  - Guild Head Derfel Brunel
+  - Deputy Leader Mirin Guild Champion Tristain Brunel
+sections:
+  - label: GUILD MOTTO
+    description: “For the needs of all”
+  - label: PRE-REQUISITES
+    description: The guild is open to all, but see restrictions below.
+  - label: ETHOS
+    description: |-
+      We are mercenaries bound together through shared experience, not a creed or crown just the belief that we can make a difference.
+
+      We hold no debts between us, for what one of us has, all of us may call upon. Strength freely given returns in its own time.
+
+      Our permitted beliefs are wide and sometimes they may clash, but loyalty outweighs doctrine. Not every one of us needs every other, yet each of us is needed by someone in this family, and that need alone grants the right to belong.
+
+      While not unknown, we are not commonly linked with the aristocracy and find most of our allies / members among the common people (smiths, priests, farmers, shop keepers, tavern owners, labors, etc.) that the guild itself champions
+  - label: RESTRICTIONS
+    description: |-
+      No demon-kind or undead may join without the guild head or deputy's permission (must be signed onto card). May not willingly attack another member except in self defence. Should always aim to help each other as if family and not try and further one’s own religious or political agenda to another’s detriment. A guild member should always do what is reasonably within their power to prevent the death of fellow members. If they do die, they should do what is reasonably within their power to resurrect them. Guild members should never lend money to each other at a profit. If a guild member can craft items, they should not charge guild mates more than the cost to make them. Guild members will be ready to lend aid and assistance to their fellow members. Any disagreements should be resolved as peaceably as possible and never with bloodshed. The killing of another guild member will result in banishment from the guild.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Unlock the Stores: Can battleboard 600 grulls of scrolls of standard spells, miracles or immediately available potions (at perm costs). If multiple guild members are on event, the grulls can be totalled before assigning.
+          - Draw on the Banner: Can choose 2 of the following: - Strength of the Banner - Grants either 1st stamina or 6/2 guild life. Requires at least one guild member on dungeon to be in the warrior bracket. - Heart of the Banner - Grants a 'True Believer' innate usable to cast a handbook 1st to 4th Miracle of own alignment (G/ N/E). Requires at least one guild member on dungeon to be in the priest bracket. - Fires of the Banner - Grants +2 MAC vs one colour of magic (chosen at start of day, must be the same for all members taking this benefit). Requires at least one guild member on dungeon to be in the wizard bracket. - The Banner's Wood - Gains a Barkskin for the dungeon. Requires at least one guild member on dungeon to be in the druid bracket. - One Banner, One Mind - Gains mindblock (as monk). Requires at least one guild member on dungeon to be in the neuronic bracket. - Banner, what Banner? - Gains combat wary at 3 levels, if already owned, gains +2 skill levels in it. Requires at least one guild member on dungeon to be in the scout bracket.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Unlock the Stores is now 900 Grulls
+          - Gains a third choice from Draw on the Banner
+          - Fires of the Banner colour may now be chosen by each individual taking that choice.
+          - The Banner Stands - 1/day declared as a war cry, whilst active the user can't be repelled, knocked back or shifted more than 5ft from a fellow guild member. Must be declared within 5ft of a fellow guild member.
+          - Gains LTM 1 per guild member on dungeon (including self) to a maximum of 6.
+      - tier: Advanced
+        requirement: 1,000 points
+        retained: true
+        benefits: |-
+          - Unlock the Stores is now 1200 Grulls
+          - Gains a fourth choice from Draw on the Banner
+          - If three members declare The Banner Stands at the same time, all guild members in 20ft gain the benefits.
+          - LTM from intermediate tier now also applies to crit locations.
+          - Fires of the banner may be taken multiple times, to a max of the number of wizards on dungeon.

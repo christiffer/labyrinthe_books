@@ -4,7 +4,7 @@ note: Requires 2 squares
 stats:
   Creation Cost: 300s, 5 Timber, 5 Worked Stone
   Output: 40s
-  Special Output: Generate a fast shipping number for one trade
+  Special Output: Generate a [fast shipping number](#sending-and-collecting-objects) for one trade
   Upkeep: 1 Oil
   Special Costs: 40s
   Toughness: 5

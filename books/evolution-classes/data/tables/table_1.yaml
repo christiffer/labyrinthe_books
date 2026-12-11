@@ -37,7 +37,7 @@
     Available To: ALL
     Cost: 20
   description: |-
-    Character gains Psionic Sensitivity, as the Monk skill, but takes double effect from the first incoming neuronic attack of each five minutes, and may not apply defences against it.
+    Character gains [Psionic Sensitivity](#oraculum-insight:detect-possible-neuronic-activity), as the Monk skill, but takes double effect from the first incoming neuronic attack of each five minutes, and may not apply defences against it.
 - title: Disease Resistance
   index: Disease Resistance
   stats:
@@ -167,7 +167,7 @@
     Available To: ALL
     Cost: 60
   description: |-
-    Character gains Resistance to Sever/Location to Zero as per Table 3, but dies if any location is severed due to damage. Dwarves with this quirk are knocked unconscious by any location being reduced to 0 LOC or below.
+    Character gains [Resistance to Sever/Location to Zero](#resistance-sever-loc-to-zero) as per Table 3, but dies if any location is severed due to damage. Dwarves with this quirk are knocked unconscious by any location being reduced to 0 LOC or below.
 - title: Bound to the City
   index: Bound to the City
   stats:

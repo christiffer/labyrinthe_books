@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
 title: "Noble Warrior Stamina"
+id: warrior-noble-warrior-stamina
 stats:
   Cost: "25pts*"
   Available To: "(1st-class only) Warrior, Samurai"

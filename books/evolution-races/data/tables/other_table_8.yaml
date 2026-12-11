@@ -43,3 +43,15 @@ entries:
       Available To: Elves/Draves/Fairies/Similar
       Cost: 25* (max 3)
     description: 1/day with 30 seconds preparation may, at the point of casting, absorb the power of an Affirm to instead heal the character. Rather than the normal benefit the affirm provides 6/6 magical curing. If the character has the ability to stack affirms then they can use additional affirms to increase the healing gained (EG 3 affirms = 18/18 healing). This healing cannot heal damage from dispels.
+  - title: Weaver Mage Robes MAC3
+    stats:
+      Available To: Clan Cawsell weaver mages
+      Cost: 75
+    description: |-
+      Increases the protection provided by their embroidered robes to MAC3 (total), as described for [Clan Cawsell](#clan-cawsell-and-the-weaver-mages). MAC non-stacking with item MAC.
+  - title: Third Malloch Pot
+    stats:
+      Available To: Clan Malloch
+      Cost: 75
+    description: |-
+      A third Malloch Pot, as described for [Clan Malloch](#clan-malloch). Each pot must be phys-repped with a ceramic or pottery container with mystical symbols on it.

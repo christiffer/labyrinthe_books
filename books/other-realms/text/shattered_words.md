@@ -58,7 +58,7 @@ The ‘drawing’ for those who know not is a cyclic rhythm of creation and dest
 
 To look back on further history, and incidents regarding the drawing, there is more to be said. The priesthood, every drawing performed rites to re-shatter the fragments and influence the forces of creation and destruction surrounding them for the years to come. These they performed without necessarily having the fragments, believing that the rites themselves would scatter the fragments once more and keep them from ever re-joining. They were wrong.
 
-At the end of the age just gone, we almost failed. The Shattered God baring a single sole fragment was reforged and almost became manifest. Cataclysmic events occurred, which, thankfully due to the Elder I now forget, though the feeling of horror still lingers in the back of my mind, never far away. Because of our failure all of existence as we know it was almost lost. Because of our failure we attempted something more drastic but we hope more permanent.
+At the end of the age just gone, we almost failed. The Shattered God bearing a single sole fragment was reforged and almost became manifest. Cataclysmic events occurred, which, thankfully due to the Elder I now forget, though the feeling of horror still lingers in the back of my mind, never far away. Because of our failure all of existence as we know it was almost lost. Because of our failure we attempted something more drastic but we hope more permanent.
 
 At great cost we took the fragments and undertook a rite, whereby we deliberately reforged the statue from the twelve fragments, by adding the final missing piece, and within the beating of a heart shattered it once again; accepting that as we did so the land we were within would shatter also, but believing that with suitable precautions such a shattering would ripple only over Kharkas, rather than Primus as a whole.
 
@@ -138,4 +138,4 @@ A small ruined hut bereft of anything valuable is all that remains of the collec
 
 ### Brell
 
-A place where demockary still rules and which will require some considerably and forceful reorganisation if anything is ever to be done there. I believe the monks of Eruldine have stepped in to stop the ritual stonings that were commonplace, but the people will need some long-term help to recover from hundreds of years of the fragments influence.
+A place where democracy still rules and which will require some considerably and forceful reorganisation if anything is ever to be done there. I believe the monks of Eruldine have stepped in to stop the ritual stonings that were commonplace, but the people will need some long-term help to recover from hundreds of years of the fragments influence.

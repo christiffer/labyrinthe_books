@@ -13,6 +13,6 @@ The template, components and helpers every book uses. Import them with root-rela
 - `site.css`: the web site's stylesheet. Its fonts and red come from `theme.css`, which `books/site.typ` generates from `theme.typ`.
 - `schemas/`: a JSON Schema for each kind of data file.
 - `fonts/`: fonts the books ship themselves: the theme's text and display fonts, and the cipher fonts.
-- `assets/`: shared images (the default cover).
+- `assets/`: shared images: the logo (the PDF covers, and the site's sidebar, landing page and favicon).
 
 Styling belongs here, not in the books' chapters.

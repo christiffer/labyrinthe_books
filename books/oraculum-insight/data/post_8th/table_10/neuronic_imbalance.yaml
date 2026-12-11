@@ -9,6 +9,6 @@ stats:
   Duration: "30 seconds"
   Immunities: "See below"
 description: |-
-  The target becomes unable to use neuronics for 30 seconds. Any that are already active remain in effect, but if they require concentration or ongoing casting damage (EG neuronic wall) they end.
+  The target becomes unable to use neuronics for 30 seconds. Any that are already active remain in effect, but if they require concentration or ongoing casting damage (EG [neuronic wall](#neuronic-wall)) they end.
 
-  Mental Fortitude (or similar) means the character can continue to use Neuronics but cannot use Foci for the duration.
+  [Mental Fortitude](#mental-fortitude) (or similar) means the character can continue to use Neuronics but cannot use [Foci](#neural-foci) for the duration.

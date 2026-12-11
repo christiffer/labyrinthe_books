@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal ~ Neutral
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Neutral", "Power Meld"]

@@ -608,6 +608,7 @@
 "spheres/shamanic":
   - "/books/words-from-above/data/spheres/shamanic/shamanic.yaml"
 "spheres/universal":
+  - "/books/words-from-above/data/spheres/universal/standard_neutral.yaml"
   - "/books/words-from-above/data/spheres/universal/good.yaml"
   - "/books/words-from-above/data/spheres/universal/neutral.yaml"
   - "/books/words-from-above/data/spheres/universal/evil.yaml"

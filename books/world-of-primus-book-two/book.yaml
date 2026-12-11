@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "The World of Primus: Book Two"
+cover: assets/cover.jpeg
+source: World of Primus/World of Primus Vol 2 - Realm of Glass Part 2.pdf
+chapters:
+  - intro
+  - regions
+  - settlements
+  - cities
+  - fallen_cities
+  - non_human_settlements
+  - other_places
+  - hills_and_mountains
+  - oceans_and_rivers
+  - mittlenacht_and_secundus
+  - flora_and_fauna
+  - index
+  - acknowledgements

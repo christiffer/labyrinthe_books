@@ -1,7 +1,7 @@
 #import "index.typ": index
 #import "markdown.typ": prose
 #import "refs.typ": anchor, anchor-id
-#import "theme.typ": accent, header-fill
+#import "theme.typ": accent, header-fill, retained-colour
 
 // The cells of one post-8th ability (`{title, index?, stats, description?}`,
 // post-8th-ability.schema.json) as an ability-table row: its Available To and
@@ -652,4 +652,75 @@
     prose(lines.join("\\\n"))
   })
   prose(data.at("description", default: none), h1-level: heading-level - 1)
+}
+
+// Text the source prints in blue: retained from an older source.
+#let retained-text(retained, body) = if retained {
+  set text(fill: retained-colour)
+  body
+} else { body }
+
+// A guild, church or faction (`{title, officers?, description?, retained?,
+// sections?}`, guild.schema.json), as the Guild Directory prints it: its
+// title, the officer lines under it ("Guild Head …"), then its sections in
+// order. A section's label ("PRE-REQUISITES", "Guild Benefits") is a red bold
+// line, not a heading, since every guild has the same ones; then its
+// description, its table (a miracle list, a status table), its benefits (a
+// Tier | Benefits table) and its powers (a denominational miracle), which are
+// headings and reference targets a level below the entry. Anything marked
+// `retained` is in the source's blue.
+#let guild-entry(data, heading-level: 2) = {
+  heading(level: heading-level, retained-text(
+    data.at("retained", default: false),
+    text(data.title),
+  ))
+  anchor-id(data)
+  index(data.title)
+  let prose = prose.with(h1-level: heading-level - 1)
+  retained-text(data.at("retained", default: false), {
+    for line in data.at("officers", default: ()) { prose(line) }
+    prose(data.at("description", default: none))
+    for s in data.at("sections", default: ()) {
+      retained-text(s.at("retained", default: false), {
+        if "label" in s {
+          block(above: 1.2em, below: 0.65em, sticky: true, text(
+            fill: accent,
+            weight: "bold",
+            s.label,
+          ))
+        }
+        prose(s.at("description", default: none))
+        if "table" in s { titled-table(s.table) }
+        if "benefits" in s {
+          table(
+            columns: (25%, 75%),
+            fill: header-fill,
+            table.header(
+              repeat: true,
+              strong[Tier], strong[Benefits],
+            ),
+            ..s
+              .benefits
+              .map(row => {
+                let r = row.at("retained", default: false)
+                (
+                  retained-text(r, {
+                    strong(row.tier)
+                    if "requirement" in row {
+                      linebreak()
+                      row.requirement
+                    }
+                  }),
+                  retained-text(r, prose(row.benefits)),
+                )
+              })
+              .flatten(),
+          )
+        }
+        for p in s.at("powers", default: ()) {
+          power-entry(p, heading-level: heading-level + 1)
+        }
+      })
+    }
+  })
 }

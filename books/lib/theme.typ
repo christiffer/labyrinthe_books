@@ -15,6 +15,9 @@
 #let head-fill = accent.lighten(88%) // table header rows
 // Marked text in a changes PDF (changes.typ). Not red, which is the headings'.
 #let change-colour = rgb("#0b5cad")
+// Text a source prints in blue to mark it as retained from an older source
+// (the Guild Directory's factions), as the source prints it.
+#let retained-colour = rgb("#1f5aa6")
 
 // Fonts. Liberation Serif fills in characters Alegreya lacks.
 #let body-font = ("Alegreya", "Liberation Serif")

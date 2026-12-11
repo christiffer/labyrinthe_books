@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "Guild Directory"
+cover: assets/cover.jpeg
+source: Guild Directory/Labyrinthe_Guild_Directory_17.0_Dec2026.pdf
+chapters:
+  - intro
+  - maintaining
+  - demon_touched
+  - fey_touched
+  - political
+  - professional
+  - churches
+  - social
+  - factions
+  - index

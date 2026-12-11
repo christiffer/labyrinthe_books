@@ -94,7 +94,7 @@
     Available To: ALL bar Wizard
     Cost: "+125"
   description: |-
-    Damage from creatures that cannot wield weapons reduced from -6 pts to -9 pts. O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
+    Damage from creatures that cannot wield weapons (Elementals not under an Arm Elemental, animals, trees, ghouls, etc.) reduced from -6 pts to -9 pts. O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
 - title: Enhanced Discern Outlaw
   index: Discern Outlaw!Enhanced
   stats:

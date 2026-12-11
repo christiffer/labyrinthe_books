@@ -50,7 +50,7 @@ Send your party to attack an enemy. Taking the Attack option means you are attac
 
 Monsters on the map have a vision range displayed. Entering that vision range will cause them to attack you during the next ***hostile action phase,*** assuming they are still alive. This is true even if you end your turn outside of their vision range. Camps of monsters do not have a vision range.
 
-Details of combat are found in the Troops and Combat section of the rules.
+Details of combat are found in the [Troops and Combat](#troops-and-combat) section of the rules.
 
 ### Follow
 

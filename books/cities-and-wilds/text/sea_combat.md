@@ -22,7 +22,7 @@ While in Sea Combat, actors in the combat manoeuvre around each other relatively
 
 If you took the Raid action on an enemy ship in the top right quadrant facing the same direction as you, you would enter Sea Combat with them in your quadrant 2 while you would be in their quadrant 3. If you issued the Move order, you would move to their quadrant 1, and they would be in your quadrant 4. If they also issued the Move order, you would both stay relative to one another.
 
-If you defeat an enemy ship, you can take the Board action on your turn to send your party aboard the vessel. Your party will then enter combat against the crew of the injured ship, using the rules for Troops and Combat as though you were in the Wilderness Zone, but if your party is defeated you are not dealt wear.
+If you defeat an enemy ship, you can take the Board action on your turn to send your party aboard the vessel. Your party will then enter combat against the crew of the injured ship, using the rules for [Troops and Combat](#troops-and-combat) as though you were in the Wilderness Zone, but if your party is defeated you are not dealt wear.
 
 Taking the Board action and winning the combat will yield high rewards. Alternatively, you can allow the ship to sink, letting it become a shipwreck that can be scavenged using the Dredge action.
 

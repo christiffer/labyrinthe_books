@@ -18,6 +18,6 @@ Additionally, the following positions are entitled to a salary, which can be cla
 
 **The Senate:** 200s\
 **The Bastion:** 150s\
-**Legion Heads:** 75s.
+**Legion Heads:** 75s
 
-Similar power structure are in place across Primus in the Baronies, Ishma, and Amlas. They will follow a similar pattern as above.
+Similar power structures are in place across Primus in the Baronies, Ishma, and Amlas. They will follow a similar pattern as above.

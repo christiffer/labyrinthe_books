@@ -39,11 +39,11 @@ If your troops have a ‘when enters combat’ ability, it will trigger whenever
 
 Should a City lose a siege, different things may occur depending on what the invading force’s motives and goals were. Catastrophic damage to City infrastructure, massive damage to Bases in that City, and even occupation are amongst the potential outcomes.
 
-If a non-primal invasion siege is lost in the Wilderness, the invading forces will grown in number and may end up as powerful encounters in Labyrinthe adventures; they may even go on to siege a City.
+If a non-primal invasion siege is lost in the Wilderness, the invading forces will grow in number and may end up as powerful encounters in Labyrinthe adventures; they may even go on to siege a City.
 
 ## Winning a Siege
 
-Winning a siege in a City generates a reward from the ruler of whichever nation the City was in, usually in the form of signets as renumeration for lost troops. Additionally, anyone that took part in the siege is rewarded with influence points proportionate to the danger of the siege and how many troops took part.
+Winning a siege in a City generates a reward from the ruler of whichever nation the City was in, usually in the form of signets as remuneration for lost troops. Additionally, anyone that took part in the siege is rewarded with influence points proportionate to the danger of the siege and how many troops took part.
 
 Wilderness sieges yield different rewards. If the allied force was fighting against non-primal invaders and repels them, the materials used to open inter-planar portals are left behind. These are usually high-level and rare materials. If the enemy was an NPC base or force that was attacked, that NPC often has a large amount of treasure in one form or another that they were bankrolling their army with; this is up for grabs for the victors.
 

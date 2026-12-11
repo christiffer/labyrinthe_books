@@ -25,7 +25,7 @@ Herbal Curatives are special objects that exist in your inventory but can also b
 When in your inventory, whenever your wear would reach your toughness, you automatically consume a Herbal Curative and remove one point of wear instead. This only triggers if doing so would reduce your wear below your toughness. Multiple Herbal Curatives can be triggered at once in this way.
 
 **Example**\
-If Grog (toughness 3) were adventuring in the wilderness and had a Herbal Curative in their inventory but was attacked by a Orc Slayer 3/3. Without a party, Grog is dealt 3 wear and would normally have to immediately return to base, but the third point of wear is healed by a Herbal Curative, and Grog can carry on.
+If Grog (toughness 3) were adventuring in the wilderness and had a Herbal Curative in their inventory but was attacked by an Orc Slayer 3/3. Without a party, Grog is dealt 3 wear and would normally have to immediately return to base, but the third point of wear is healed by a Herbal Curative, and Grog can carry on.
 
 When assigned to your party, whenever the first eligible troop’s wear would reach its toughness, it automatically consumes a Herbal Curative and removes one point of wear instead. Again, this only triggers if doing so would reduce that troop’s wear below its toughness, and multiple Herbal Curatives can be triggered at once this way if needed. Some troops cannot consume Herbal Curatives – the most notable being Undead.
 

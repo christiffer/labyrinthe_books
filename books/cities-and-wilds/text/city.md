@@ -19,7 +19,7 @@ Additionally, some buildings can generate special outputs. Special outputs requi
 
 ## Expanding your Base
 
-You can take the expand action on your turn to grow the size of your base. This will generate a new square of your choice (either on a new column or a new row) and costs 1 influence point and 150s for each additional square you have gained in total. For instance, your first new square would cost 1 influence point and 150s, but your fifth would costs 5 influence points and 750s.
+You can take the expand action on your turn to grow the size of your base. This will generate a new square of your choice (either on a new column or a new row) and costs 1 influence point and 150s for each additional square you have gained in total. For instance, your first new square would cost 1 influence point and 150s, but your fifth would cost 5 influence points and 750s.
 
 It is possible to use the expand action to generate a new square in a different city to your base or a different Community. This effectively becomes a secondary base for you in that city or Community. There is a one-off charge of 5 influence points and 1000s to expand a base into a new city; in addition, you must have permission from that city’s Governor (who is within their right to request an additional surcharge for the maintenance of their city).
 

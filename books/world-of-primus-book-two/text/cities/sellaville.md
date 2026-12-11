@@ -50,7 +50,7 @@ Perhaps its crowning glory in trade are the Scavengers. They pick through the ru
 
 ### Craft Guilds of Note
 
-None, not a single guild has reached any significant size. Prior to the departure to the 'Nacht it was looking like the City would become a centre for wizards, especially those of the Red Dragon, but this faded in the years since.
+None, not a single guild has reached any significant size. Prior to the departure to the ’Nacht it was looking like the City would become a centre for wizards, especially those of the Red Dragon, but this faded in the years since.
 
 Now the city has become distrusting of the formal nature of the guilds, the ties they place on members to be loyal to people outside the city.
 
@@ -92,7 +92,7 @@ The Kallah of Ember Street often spend time relaxing here when not out in the ci
 
 The heart and soul of the city. They have stood with the people, metaphorically and actually, through the trials and attacks on the city. The citizens take their duty to the Nobility very seriously and expect the same from the Nobility.
 
-When the city returned from the 'Nacht it was to the Nobility they turned for guidance and leadership, not the council. Now the two are virtually the same. The majority of the city council made up of the Nobles that reside within Sellaville.
+When the city returned from the ’Nacht it was to the Nobility they turned for guidance and leadership, not the council. Now the two are virtually the same. The majority of the city council made up of the Nobles that reside within Sellaville.
 
 More than one power hungry House sought to buy land, and title, in the city only to find the people refuse to accept them as their Lord and move from their lands invoking the great freedom as their defence for doing so.
 
@@ -170,7 +170,7 @@ The city of Sellaville has had a rich Third Age. Recovering from one set back af
 
 Perhaps the greatest challenge to face the people of Sellaville ever came when the city was ritual transported into the Mittlenacht, and then replaced by a Secundal version of Seval. The then governor, Nesphos, decided to embrace the return of Seval. Indeed some believed him responsible. Within the city fire pits returned and people were burnt alive for sport.
 
-However in the 'nacht worse occurred. The city was plagued by the mist of the mittlenacht. This slowly consumed the people, claiming more as each day passed. Creatures from the Mittlenacht launched attack, after attack, on the city. The Kallah were driven insane by the loss of their City Spirit. The once glorious city was slowly turned to ruins.
+However in the ’nacht worse occurred. The city was plagued by the mist of the mittlenacht. This slowly consumed the people, claiming more as each day passed. Creatures from the Mittlenacht launched attack, after attack, on the city. The Kallah were driven insane by the loss of their City Spirit. The once glorious city was slowly turned to ruins.
 
 With every month mercenaries, and aid, from the Empire arrived to try and keep people safe, but it was never enough to stem the losses.
 

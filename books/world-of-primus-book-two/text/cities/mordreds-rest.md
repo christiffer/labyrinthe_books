@@ -102,7 +102,7 @@ No city can rival the Rest's ties to mercenaries. Founded by, and around, the mo
 
 ### The Rural Lands and Places of Note
 
-Outside the 'Rest itself Mordred's Rest is much like the remainder of the Heartlands, open plains dotted with forests. It stretches as far south as the borders of Scarlene, across to the Dark Forest, and even to parts of the Eastern Cost. Scores of farmsteads and hamlets litter the countryside, some have grown to a reasonable size.
+Outside the ’Rest itself Mordred's Rest is much like the remainder of the Heartlands, open plains dotted with forests. It stretches as far south as the borders of Scarlene, across to the Dark Forest, and even to parts of the Eastern Cost. Scores of farmsteads and hamlets litter the countryside, some have grown to a reasonable size.
 
 #### Ander's Mill, Fellows Abbey, and Levelled Hill
 
@@ -110,19 +110,19 @@ A triangle of settlements can be found to the south of the city. At the northern
 
 #### Frathing Reach
 
-To the north of the Rest it is reasonable sized Market Town. It acts as a central point for many of the sprawling farms of the area. The village is controlled by Lord Havenard and he is building it into a thriving market, with traders from the 'Rest and others cities using it as a convenient stopping point.
+To the north of the Rest it is reasonable sized Market Town. It acts as a central point for many of the sprawling farms of the area. The village is controlled by Lord Havenard and he is building it into a thriving market, with traders from the ’Rest and others cities using it as a convenient stopping point.
 
 #### Dalwick's Bridge
 
-Barely inside the 'Rest's lands Dalwick is the home to House Quaymore, who have been the Lords for the last five generations and have done a good job of it. The area suffers from raids by the occasional bandit group, or roving tribe, but they are infrequent and easily dealt with by the Baron. Historically the name of the area comes from a bridge to the hells opened by the demonologist Delwick in the 500's. It has long been sealed, but it is said, in hushed circles, that if the right chants are known it could still be opened.
+Barely inside the ’Rest's lands Dalwick is the home to House Quaymore, who have been the Lords for the last five generations and have done a good job of it. The area suffers from raids by the occasional bandit group, or roving tribe, but they are infrequent and easily dealt with by the Baron. Historically the name of the area comes from a bridge to the hells opened by the demonologist Delwick in the 500's. It has long been sealed, but it is said, in hushed circles, that if the right chants are known it could still be opened.
 
 #### Am Na Nog
 
-Originally a village in the Land of Legend coveted and controlled by Witches aligned to the Knights of Dark Renown. The Witches sort to enact a ritual to draw Am Na to Primus as a way of unleashing a great Dragon on the 'Rest. The Knights stopped this, but to save the villagers they needed to complete the ritual. Over the decade since this happened the villagers have become part of the city, often joining the militia. The village itself is a large source of amber that holds mystical properties, and bee farms (oddly). The locals say this is the result of a pact with the Lord of Bees centuries ago.
+Originally a village in the Land of Legend coveted and controlled by Witches aligned to the Knights of Dark Renown. The Witches sort to enact a ritual to draw Am Na to Primus as a way of unleashing a great Dragon on the ’Rest. The Knights stopped this, but to save the villagers they needed to complete the ritual. Over the decade since this happened the villagers have become part of the city, often joining the militia. The village itself is a large source of amber that holds mystical properties, and bee farms (oddly). The locals say this is the result of a pact with the Lord of Bees centuries ago.
 
 #### Highing Gap
 
-To the east close to the coast you can find the only quarry that has been established in the 'Rest. It produces a reasonable amount of granite, used to maintain the walls of the Rest.
+To the east close to the coast you can find the only quarry that has been established in the ’Rest. It produces a reasonable amount of granite, used to maintain the walls of the Rest.
 
 It is perhaps two days from the city and is an isolated village.
 
@@ -136,7 +136,7 @@ Mordred's Rest has survived the Third Age better than most cities. Perhaps the d
 
 #### The Knights of Dark Renown and Legend (1004-1009)
 
-A rip appeared in the heart of the 'Rest, a portal to Legend. A squire from the Knights within Legend, a man called the Keeper of the Ways, arrived seeking aid. It seems that in the years since the Knights had last travelled there Imrazil had been attacked and the land was falling into the hands of the Knights of Renown. While the battle was mostly fought in Legend Mordred's Rest felt its presence. Over the five years of conflict the city sent weapons, and food, to Jayrek's Stand in Legend to aid in the battle.
+A rip appeared in the heart of the ’Rest, a portal to Legend. A squire from the Knights within Legend, a man called the Keeper of the Ways, arrived seeking aid. It seems that in the years since the Knights had last travelled there Imrazil had been attacked and the land was falling into the hands of the Knights of Renown. While the battle was mostly fought in Legend Mordred's Rest felt its presence. Over the five years of conflict the city sent weapons, and food, to Jayrek's Stand in Legend to aid in the battle.
 
 The village of Am Na Nog was also saved from the Witches of Legend in 1006 and now forms a key part of the city's rural lands.
 

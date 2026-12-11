@@ -162,7 +162,7 @@ Used to house the demonic forces during the attempted invasion. This lead to the
 
 #### Three Tines Winding
 
-Secured early during the War so it survived the worst of the damage. Before the invasion, the village lived in peace with the fey that resided in the 'Nacht nearby. However when securing the village the mercenaries sent in killed several of the fey leading them to withdraw any offer of help. The village itself has been rebuilt, and the cattle farms restored. The crops are slowly beginning to return, but are not as lush as they once were. A short distance from the village, near a stream, is a large tree. This is where gifts were once left for the fey, now any that approach it find the water becomes angry and they flee before anything worse happens.
+Secured early during the War so it survived the worst of the damage. Before the invasion, the village lived in peace with the fey that resided in the ’Nacht nearby. However when securing the village the mercenaries sent in killed several of the fey leading them to withdraw any offer of help. The village itself has been rebuilt, and the cattle farms restored. The crops are slowly beginning to return, but are not as lush as they once were. A short distance from the village, near a stream, is a large tree. This is where gifts were once left for the fey, now any that approach it find the water becomes angry and they flee before anything worse happens.
 
 #### Barren Mill
 

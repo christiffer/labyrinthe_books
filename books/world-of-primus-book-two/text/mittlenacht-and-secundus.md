@@ -14,10 +14,10 @@ Those who enter the Mittlenacht describe it as being like a thick grey fog, with
 
 There has been very little discovered about the creation of the Mittlenacht, many have theories about what it is and why it comes to be. The most common is that it is when a place on Primus ceases to be tied to a place spirit.
 
-It is possible to use great rituals to move places into the 'Nacht for a time. While there unless warded these will be subjected to the horrors within.
+It is possible to use great rituals to move places into the ’Nacht for a time. While there unless warded these will be subjected to the horrors within.
 
-The mittlenacht is inhabited by creatures presumed to be the souls of those lost there, and they are drawn to the position of living beings travelling through. Many of these 'nacht creatures have the ability to drain the strength and energy of travellers away from them by touch, and are often creatures of supernatural energy, impervious to normal blades. Fortunately they are almost always physically and mentally weak, so that many can be destroyed by any form of supernatural assault.
+The mittlenacht is inhabited by creatures presumed to be the souls of those lost there, and they are drawn to the position of living beings travelling through. Many of these ’nacht creatures have the ability to drain the strength and energy of travellers away from them by touch, and are often creatures of supernatural energy, impervious to normal blades. Fortunately they are almost always physically and mentally weak, so that many can be destroyed by any form of supernatural assault.
 
-Within the 'Nacht it is possible to find some of the places that have come to be there, places do not survive for long unless they have some way to ward themselves against the incursions of the mists.
+Within the ’Nacht it is possible to find some of the places that have come to be there, places do not survive for long unless they have some way to ward themselves against the incursions of the mists.
 
 As more people study the Mittlenacht it is becoming more common for Mercenaries to use it as a means of travel to move rapidly around Primus.

@@ -209,3 +209,5 @@ What followed was threat and discussion until the Dawn on 1009 when a ritual was
 In March 1009 the Empire detected the gathering of Myronese forces at the top of the Icewater pass. It seemed the City had finally decided to move against the Empire.
 
 As the closest city, despite, or perhaps because of, the issues with the Realm of Glass, the Empire moved the majority of its Legions into Alguz, taking almost all of the Western Quarter over.
+
+What followed was a brutal six year war. To secure Alguz, and then steadily march up the Icewater. Alguz gained in terms of security and trade, but suffered as its rural lands were attacked by Myronese skirmishers, and the people of the city were recruited to the Legions to aid in the push.

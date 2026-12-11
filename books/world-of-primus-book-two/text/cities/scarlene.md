@@ -118,7 +118,7 @@ A quaint, almost idyllic, village. It sits on a small river and is dominated by 
 
 #### County of Lochmere
 
-A Barony drawn to Scarlene from the mittlenacht in 1012 by Petulia Hylos. The people had spent a hundred years in the 'nacht so are hardy folk. The land is now expanding, and has been recognised as a County. It is rapidly turning into a thriving farming estate and the village within is growing.
+A Barony drawn to Scarlene from the mittlenacht in 1012 by Petulia Hylos. The people had spent a hundred years in the ’nacht so are hardy folk. The land is now expanding, and has been recognised as a County. It is rapidly turning into a thriving farming estate and the village within is growing.
 
 #### Farthing Reach
 
@@ -146,7 +146,7 @@ Two villages set to the west of the City. They are the closest main settlements 
 
 #### Sires Heaping
 
-On the main road to Scarlene it sits near the intersections with the roads that leads to the 'Rest, Thimon, and the Baronies. Little more than a way station at the turn of the Third Age the land was purchased by House Duff who have set up a thriving market town. The rules less strict than the city many individuals come to trade here rather than the city. While still small compared to the City Markets it is a hive of activity and a good place to find a bargain
+On the main road to Scarlene it sits near the intersections with the roads that leads to the ’Rest, Thimon, and the Baronies. Little more than a way station at the turn of the Third Age the land was purchased by House Duff who have set up a thriving market town. The rules less strict than the city many individuals come to trade here rather than the city. While still small compared to the City Markets it is a hive of activity and a good place to find a bargain
 
 #### The Levelled Hill
 
@@ -160,7 +160,7 @@ Some suggest that whatever happened to the Tor Marsh is the reason the area has 
 
 ### Scarlene in the Third Age
 
-The city has been a hive of mercenary activity over the Third Age, exploring the Tor Marsh, investigating the Dark Forest, even the hidden coves that touch on the 'nacht.
+The city has been a hive of mercenary activity over the Third Age, exploring the Tor Marsh, investigating the Dark Forest, even the hidden coves that touch on the ’nacht.
 
 #### The Scarlene Accords
 

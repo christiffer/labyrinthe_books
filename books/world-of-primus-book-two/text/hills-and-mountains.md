@@ -20,7 +20,7 @@ The Forgotten hills are in the North of the Empire, west of the Shedeff Forest. 
 
 For reasons best known to Primus virtually all metal produced by the Empire comes from within this circle and the cities of Deci and Eartholme derive much of their wealth from their production and export of metals to the rest of the Empire and even to worlds beyond Primus.
 
-The hills are, and perhaps this is where their name comes from, home to places that will appear for a few nights and then vanish. Some slipping into the 'Nacht, others Secundal Realms that touch upon the world. Scholars are at a loss to explain why this happens over such a large area, though they managed to find that the area was once part of a Duchy. No records beyond this can be found, indeed the only account is of a local Baron being asked who the Duke was and he simply said "I've forgotten".
+The hills are, and perhaps this is where their name comes from, home to places that will appear for a few nights and then vanish. Some slipping into the ’Nacht, others Secundal Realms that touch upon the world. Scholars are at a loss to explain why this happens over such a large area, though they managed to find that the area was once part of a Duchy. No records beyond this can be found, indeed the only account is of a local Baron being asked who the Duke was and he simply said "I've forgotten".
 
 ## Gilmedian Hills
 

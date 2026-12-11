@@ -12,7 +12,7 @@ The city is a small one. The southern quarter dominates the city as it holds the
 
 ### Life in the City
 
-The people of the city have had a hard life, perhaps only second to Sellaville though they would dispute that. The continual presence of the 'Nacht makes it difficult to establish much beyond the city walls. Those that live here remain for three reasons. A loyalty to the city, they were often amongst the founders of the settlement and feel it is their duty to see it through. That they are Smugglers, Pirates, or Privateers, and the city allows them to continue their trade and grow rich. And the most common is that they are stuck here. They can't afford to leave, and so are forced to eek out their existence here.
+The people of the city have had a hard life, perhaps only second to Sellaville though they would dispute that. The continual presence of the ’Nacht makes it difficult to establish much beyond the city walls. Those that live here remain for three reasons. A loyalty to the city, they were often amongst the founders of the settlement and feel it is their duty to see it through. That they are Smugglers, Pirates, or Privateers, and the city allows them to continue their trade and grow rich. And the most common is that they are stuck here. They can't afford to leave, and so are forced to eek out their existence here.
 
 Even with these problems though people do survive. Fish from the ocean, root vegetables grown by the farms, and even herbs that manage to survive in the barren rural lands.
 
@@ -48,9 +48,9 @@ Perhaps only Deci is less Imperial that Miere.
 
 ### Structures of Note
 
-When the city emerged from the 'Nacht in late 1017 the majority of its larger buildings were in ruins. The Citadel remained intact, as did the Salt Miners guild in the east of the city.
+When the city emerged from the ’Nacht in late 1017 the majority of its larger buildings were in ruins. The Citadel remained intact, as did the Salt Miners guild in the east of the city.
 
-The Port, while damaged, survived the time in the 'nacht remarkably well and is already fully repaired. Within the Southern Quarter the large boatyards of the Shipwrights exist. While not as large as those in Bildteve or Scarlene, they produce faster, if slightly smaller, ocean going vessels.
+The Port, while damaged, survived the time in the ’nacht remarkably well and is already fully repaired. Within the Southern Quarter the large boatyards of the Shipwrights exist. While not as large as those in Bildteve or Scarlene, they produce faster, if slightly smaller, ocean going vessels.
 
 ### Taverns
 
@@ -128,7 +128,7 @@ In August of the same year mercenaries gathered to assault the city. The gates w
 
 In August of 1016 Asa Volki and his Reavers arrived in the city. It was a normal event and they were welcomed in the port. Once docked they set upon claiming the Docks and controlling the city. Two days later a dark vessel emerged from the ocean and Salas the Deep entered the city.
 
-Over the autumn the city was secured and great rituals prepared. That Dawn Salas enacted a great ritual to cause a tidal wave to wash out destroying the City of Keys, and dragging Port Miere beneath the Ocean. As the waves closed on the city, and Island, the ritual defences of the city triggered and the city was dragged to the 'Nacht.
+Over the autumn the city was secured and great rituals prepared. That Dawn Salas enacted a great ritual to cause a tidal wave to wash out destroying the City of Keys, and dragging Port Miere beneath the Ocean. As the waves closed on the city, and Island, the ritual defences of the city triggered and the city was dragged to the ’Nacht.
 
 #### Surviving the Mittlenacht. IM 1017
 

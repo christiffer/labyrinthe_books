@@ -2,7 +2,7 @@
 
 **City Symbol**\
 **Traditional – A Golden Dragon, wings spread, clutching a scarlet, heart shaped, gem.**\
-**Modern – The city was lost in the 'Nacht so hasn't changed its symbol.**
+**Modern – The city was lost in the ’Nacht so hasn't changed its symbol.**
 
 It is important to know the history of Rodanne to truly appreciate its existence.
 
@@ -10,7 +10,7 @@ During the city's peak in population wealth and power, Rodanne was a city not fo
 
 One such resident of Rodanne was Cyrus Blake. Cyrus was a Hospitaller of the Sacred Heart. He tended to the sick and injured and sought to protect the people of this City. Cyrus gradually accumulated power in order to help more people. As one Magiocracy left (or was forced to) he would do his best to "collect" any artefacts left behind and used this to bolster his own power to better assist those he cared for. Over time he became a skilled power user akin to a Magiarch as he learnt more about rituals and the arts of healing.
 
-After the 7th Invasion of Rodanne, Cyrus decided that enough was enough. He enacted a ritual that spread a 'mantic Haven over the entire city. This stopped all violence within the City borders. He was at first fearful, as he was convinced that the other Magiarchs would turn on him after he did this and strip his ritual of its power, but they didn't. People began to use the City of Rodanne as a "neutral zone" in the Chaos Wars. Any discussions between the factions could be held here without fear of attack or assassination. Hence it became known as the Golden City of Rodanne. Its heraldry changed to reflect the beneficent influence of the Sacred Heart, and the power of the Gold Drake.
+After the 7th Invasion of Rodanne, Cyrus decided that enough was enough. He enacted a ritual that spread a ’mantic Haven over the entire city. This stopped all violence within the City borders. He was at first fearful, as he was convinced that the other Magiarchs would turn on him after he did this and strip his ritual of its power, but they didn't. People began to use the City of Rodanne as a "neutral zone" in the Chaos Wars. Any discussions between the factions could be held here without fear of attack or assassination. Hence it became known as the Golden City of Rodanne. Its heraldry changed to reflect the beneficent influence of the Sacred Heart, and the power of the Gold Drake.
 
 Cyrus was incredibly popular with the people of the city and became Governor due to popular demand. It became a bustling hub of trade and industry and also a focus for exotic delicacies and pleasure. People used to come to Rodanne for a respite from war and as such it brought in all forms of delights that Primus had to offer.
 

@@ -6,7 +6,7 @@ While inland there are several lakes, and numerous long flowing rivers. The larg
 
 The Tigrean Sea stretches to the West, eventually reaching Ishma but continuing even further. Within the sea there are scores of small islands used by pirates, smugglers, and legitimate traders as stopping points on their way.
 
-The sea has long been touched by the 'nacht and the islands come and go unless stabilised somehow.
+The sea has long been touched by the ’nacht and the islands come and go unless stabilised somehow.
 
 It is said that those that travel beyond Ishma will eventually reach the continent of Borthek.
 

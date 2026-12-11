@@ -42,3 +42,4 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Count Synovious | Head of House Halgar. (#118) |
 | Sunner, Deeber | Sallow month and season names, as printed. (#118) |
 | Laiu | A glossary term in script in Book One's appendix. (#118) |
+| Sasanat | The Ggrutuck's war tigers ("Sasanat Wartiger", "Sasanat War Tiger Essence"). Dominion of the Circle's one "Sasnat" was normalised to it. (#167) |

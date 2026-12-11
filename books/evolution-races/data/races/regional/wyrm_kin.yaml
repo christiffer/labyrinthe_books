@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Wyrm Kin
+description: |-
+  There are six distinct types of Wyrm Kin: White, Red, Blue, Brown, Green and Black.
+
+  It is possible to play Wyrm Kin from the last hatching. These can be started like any other character. They are as humans except for the following:
+
+  1) Must have draconic/scale like makeup. The colour should be appropriate to their colour.
+
+  2) They are limited in the classes they can be, which are: Wizard (Of the same colour as their Draconic nature), Warlock (again the same colour), Warrior, Cavalier, Power Warrior of the Jewel, Spirit Warrior (of the virtues faith only at this time), Paladin (again only of the Virtues at this time).
+
+  3) They may only be goodly in alignment at this time. However Black Wyrm Kin can still be wizards, but they lose access to all black spells relating to poison.
+
+  4) May buy Elven innates as a half elf of their draconic colour, +50% cost (they gain no other half elven buy as).
+
+  5) Must pay double cost for all armour as it must be specifically made for them.
+
+  6) Intermediate and advance guild tiers count as being 1 table higher (EG 4 for intermediated and 9 for advance) and cost 75pts for intermediate and 100pts for advanced.
+
+  7) They are not from Primus, their home plane is Legend, should this be relevant ever.

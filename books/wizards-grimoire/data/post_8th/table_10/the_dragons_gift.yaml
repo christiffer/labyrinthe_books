@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "The Dragon’s Gift"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "75pts"
+description: |-
+  1/day May perform a 2 minute ritual drawing upon power from the dragons. At completion the wizard may sacrifice (lose for the rest of the day) as many casting levels as they wish. For every casting level lost in this way they regain 3 mana. If facility (or similar no damage casting abilities) is owned and the wizards casting level drops lower than the point the spell would cost 1 life without them then casting damage is suffered without the benefits of facility.

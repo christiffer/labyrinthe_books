@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Lucid Dreams
+stats:
+  Difficulty Level: 10
+description: |-
+  The potion must be drunk within 30 seconds of being brewed as it does not store well. Once drunk the recipient enters a semi-lucid state. This grant them Greater Aware Meditation for one hour or until the med is broken. However for 3 hours (from the point of drinking) they are at -2 levels of resistance.
+
+  Prerequisites/Notes: To learn this the [Sweet Dreams](#sweet-dreams) recipe must be known.

@@ -20,12 +20,12 @@ entries:
     stats:
       Available To: All Primal humans
       Cost: "+75"
-    description: See Table 1 ability for details.
+    description: See [Table 1 ability](#pure-humanity-1) for details.
   - title: Scion of Primus 2
     stats:
       Available To: All Primal Non-humans
       Cost: "+75"
-    description: See Table 1 ability for more details
+    description: See [Table 1 ability](#scion-of-primus-1) for more details
   - title: Spiritual Evolution
     stats:
       Available To: Angel of War, Angel of Mercy, or Servant of the Spirits.

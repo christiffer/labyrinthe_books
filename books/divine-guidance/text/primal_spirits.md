@@ -1,0 +1,25 @@
+*The Wormwood Letters Suspected to have been an Imperial Scribe until the reforms of Chancellery, Inquisition and Bastion, Wormwood is reputed to be a scribe-for-hire. Imperial records show no person by such a name having ever served in the Imperial Bureaucracy and scholars suspect 'Wormwood' to be a name used by scribes whenever the unexpected happens, or someone is to blame when no one wants to take the buck.*
+
+*Nonetheless, the Wormwood Letters appear from time to time amongst the Scribes Reaches, Inky Inns or Bicker Halls of the Empire. Wormwood here talks about the Primal Spirits as he or she understands them.*
+
+"Brothers!
+
+Much as the Whiteocracy would have us silenced through his henchman and executioner Trundle still we speak of matters of merit and weight within our Empire. I write this day of the Primal Spirits. We are all of us aware that the primary force is that named for being just such – Primus. Both the world in which we live, and a conscious force in and of itself Primus is the defining power for our Land.
+
+As we all know, with the ending of the year all that we believe, perceive and love is unmade. The stars expand or fall and for the merest of moments all that is ceases to be. It is at that time that Primus views the world and then through his perception restores himself once again. This death of the year sees turmoil and cold through the season that follows it as the land settles and sheds what was, for what now is.
+
+But it is not simply through his own perceptions that this is made. It is through the eyes and beliefs of the people, those many minds and souls that are not made independent of Primus by the curse of Vitae. Not even the Primal Spirit can see all and so it is not he or she alone that visits all the lives of this land. Rather it does so through a number of lesser Spirits, both geographical and otherwise.
+
+Of these the most famous and least hidden are the City Spirits. Tied to a beacon of civilisation they reflect the people and their perception of their city. The Spirits vary in power, most notably when the flesh they inhabit is in dominance to the Spirit itself, the time of such assumption and the power of the city itself. Certainly there is a hierarchy of power amongst the city spirits and I suspect even allegiances and conflict amongst them. Further, these Spirits talk to one another and unite and plot together more through worldly character than the city itself. This duality makes them unpredictable, their alliances seemingly based on mortal likes and dislikes as much as the more material political considerations.
+
+But above these, I am told, lie the Realm Spirits. What form they take and what power they wield I can only speculate about in the purity of the Bicker Halls.
+
+It is perhaps others that draw my concern more. For as most of us know there are mortals that travel this land, each of them possessed of some fragment of Primus. Such powers are said to carry a small part of the Primal whole within them, some representation. Most of such study was destroyed in the evil of the Night of Levity but still today we hear of them. Of a Spirit that is of the common warrior, of a Spirit that is a thing of the Tranquil Wave, of a Spirit that concerns itself with victory through trickery, Of a Spirit that is said to be concerned with dominion, even lies and deceit. It is true, as we know, that those aspects of the populace as we perceive them in our observations and traditions are derived from our understanding of Primus. Therefore might it not be logical to assume that there is a Spirit of murder? Of malcontention? Our simple rites suggest this to be so. After all if this is how the Primal whole is identified to us, is it not likely that each is a Primal power in its own right?
+
+Two things are of more concern to your concerned Wormwood.
+
+Firstly, that there have been Spirits before. Can it rightly be said that the trickster or the tranquil Spirit are the first of their kind? There are likely differences assuredly, in name and focus but are these predecessors truly different? I think it unlikely. There is a history to each of them, and though many now lie dead might they not rise again? It is true that even these predominate on our eastern coast but thus is not ultimately surprising as our civilisation spread from the west. This becomes more clear in the light of my second concern.
+
+For secondly, despite the seeming reliance on city, are these Spirits now a remnant of the older land? The Night of Levity might have removed any vestige of knowledge of the First Age and much of the work of the Sallow Princes but a little remains. In particular we should compare the Spirits exemplified by the tribes. Whilst the terminology might vary and the names be different there are obvious parallels between our own geographical Spirits and those proclaimed to be of leaf, wood and hill. More damning perhaps is the evidence of their 'Walking Gods'. Comparisons with the forces previously spoken of are acutely similar..."
+
+*Wormwood*

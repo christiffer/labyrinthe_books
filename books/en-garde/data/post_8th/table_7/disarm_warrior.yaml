@@ -4,4 +4,4 @@ stats:
   Cost: "30pts*"
   Available To: "Warrior, Cavalier"
 description: |-
-  1/day As per the Monk skill.
+  1/day As per the [Monk skill](#monk-disarm).

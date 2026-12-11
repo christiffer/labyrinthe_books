@@ -15,7 +15,7 @@ levels:
       Base Earthpower per level of original class changes to 3 for Forest Guardians i.e. 8th level Forest Guardian now has 24 EP or to 5 for Druids, i.e. an 8th level Druid now has 40EP
   - level: 4
     life: 48/16
-    description: Gains Draw Earthpower 1/day as per the Alfar ability [80,2]
+    description: Gains Draw Earthpower 1/day as per the [Alfar ability](#evolution-races:alfar) [80,2]
   - level: 5
     life: 54/18
   - level: 6

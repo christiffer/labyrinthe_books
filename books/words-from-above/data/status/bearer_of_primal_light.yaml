@@ -21,6 +21,6 @@ stages:
     table: 7
     effects: |-
       Gains 1 spirit off the first goodly miracle cast per 5 minutes (not stacking with other spirit reductions).\
-      Empowered Protection – 1/day can enhance a protection from evil so that anyone crossing it also suffers damage as per a Holy Ward.
+      Empowered Protection – 1/day can enhance a protection from evil so that anyone crossing it also suffers damage as per a [Holy Ward](#un-holy-warding).
 notes: |-
   May buy extra Light Withins at 80 points each, max 3 and Prayer of Lights at 80 points each max 2.

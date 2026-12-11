@@ -35,9 +35,9 @@ tables:
 
       ### Irremovable Paladinic Bless
 
-      - Unless the Paladin falls from grace he is always blessed no matter what, as per the Priest miracle.
+      - Unless the Paladin falls from grace he is always blessed no matter what, as per the [Priest miracle](#words-from-above:bless).
       - This Bless is irremovable for as long as the Paladin is a Paladin.
-      - If the Paladin becomes immune to Blesses (as per table 3 post 8th ability) then they remain blessed and retain the A/C benefit.
+      - If the Paladin becomes [immune to Blesses](#evolution-classes:immunity-bless-and-curse) (as per table 3 post 8th ability) then they remain blessed and retain the A/C benefit.
 
       ### Lay on Hands
 
@@ -64,7 +64,7 @@ tables:
 
       - This ability is useable at will.
       - It will reveal if a previously heard statement was a lie in the eyes of the speaker.
-      - This must either be used straight after the statement has been heard or the statement needs repeating – as per the Priestly miracle.
+      - This must either be used straight after the statement has been heard or the statement needs repeating – as per the [Priestly miracle](#words-from-above:detect-lie).
       - This is a spiritual informational effect.
 
       ### Cure Disease
@@ -74,7 +74,7 @@ tables:
 
       - This ability works as the priestly miracle – i.e.: It will spiritually remove one disease on a target.
 
-      ### Discern Spiritual Aura
+      <h3 id="paladin-discern-spiritual-aura">Discern Spiritual Aura</h3>
 
       **Range**: 1”\
       **Gesture**: Indicate Target Spirit

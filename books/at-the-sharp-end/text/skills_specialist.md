@@ -32,7 +32,7 @@ This ability grants the Wayfinder +2 DAC, in a similar manner to a Bless. As suc
 
 ## Detect Possible Neuronic Activity
 
-This neuronic skill allows the pathfinder to sense whether there is any creature with psionic or neuronic abilities within a 60-foot radius. This will not tell him in which direction the creatures are or their number. The referee will only answer yes or no; they will not indicate a direction or distance. If this skill is taken, it may be skipped when buying the Passive Neuronics Tree (see Oraculum Insight for details).
+This neuronic skill allows the pathfinder to sense whether there is any creature with psionic or neuronic abilities within a 60-foot radius. This will not tell him in which direction the creatures are or their number. The referee will only answer yes or no; they will not indicate a direction or distance. If this skill is taken, it may be skipped when buying the [Passive Neuronics Tree](#oraculum-insight:active-passive-neuronic-trees) (see Oraculum Insight for details).
 
 ## Enhanced Reflexes
 
@@ -92,11 +92,11 @@ As per the neuronic ability; this has a 1” range and allows the user to identi
 
 ## Shadowing
 
-Allows the user to follow the tracks of creatures in urban, built-up environments or in tunnels or buildings. It is assumed that the owner of this skill will be able to recognise most common tracks automatically – unique and rare creatures will be identified at the ref’s discretion. This works as per the Ranger ability, although it can only be used in urban or indoor environments.
+Allows the user to follow the tracks of creatures in urban, built-up environments or in tunnels or buildings. It is assumed that the owner of this skill will be able to recognise most common tracks automatically – unique and rare creatures will be identified at the ref’s discretion. This works as per the [Ranger ability](#en-garde:tracking), although it can only be used in urban or indoor environments.
 
 ## Tracking
 
-Allows the user to follow the tracks of creatures in outdoors, non-city environments. It is assumed that the owner of this skill will be able to recognise most common tracks automatically – unique and rare creatures will be identified at the ref’s discretion. This works as per the ranger ability, although it can only be used in rural, outdoor environments.
+Allows the user to follow the tracks of creatures in outdoors, non-city environments. It is assumed that the owner of this skill will be able to recognise most common tracks automatically – unique and rare creatures will be identified at the ref’s discretion. This works as per the [ranger ability](#en-garde:tracking), although it can only be used in rural, outdoor environments.
 
 ## Weapon Mastery
 

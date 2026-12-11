@@ -1,3 +1,3 @@
 Not all standard and specialist skills are available to each class; the below tables list which skills can be learnt by each class. An X indicates that a skill is not available to that class as a standard or specialist 1st-8th skill. If there is no X, the skill may be chosen.
 
-Note that simply because a skill is not available 1st-8th for a particular class does not necessarily mean that it cannot be acquired post-8th level – see the post-8th abilities list above for details. Additionally, any Ishmaic scout may learn User of Avalorash as part of their 1st to 8th skills; other scouts may learn it post 8th.
+Note that simply because a skill is not available 1st-8th for a particular class does not necessarily mean that it cannot be acquired post-8th level – see the [post-8th abilities list](#post-8th-abilities) above for details. Additionally, any Ishmaic scout may learn User of Avalorash as part of their 1st to 8th skills; other scouts may learn it post 8th.

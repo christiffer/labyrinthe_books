@@ -166,7 +166,7 @@ Beyond just being an abbey the village houses the Illuminators, gifted monks tha
 
 Finally, unlike most cities, the Scribes of the City are situated here, producing the tallies and records using rites different to those found elsewhere.
 
-The village managed to endure during the Myronese War thanks to the presence of Harpel's forces.
+The village managed to endure during the Myronese War thanks to the presence of Harpell's forces.
 
 ### The City's Third Age History
 

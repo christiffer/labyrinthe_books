@@ -204,7 +204,7 @@ What happened next remains unclear and confused. The Kallah Lord of the Drowe wi
 
 Some suggest that Tangle had struck a deal with the Drowe all along, others that he was simply in the right place at the right time. A more hushed suggestion is he acted to stop the Wolfhead Radah from taking control of the city.
 
-#### Abraxis (1017 to 1018)
+#### Abraxis (1016 to 1018)
 
 At the Dawn of 1016 Tangle was instrumental in attacks upon Abraxis, the City Spirit of Rodanne. During the process Abraxis, who has no physical form, had the power of Rodanne stripped from him by Tangle.
 

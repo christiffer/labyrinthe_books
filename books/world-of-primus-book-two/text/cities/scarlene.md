@@ -26,7 +26,7 @@ The Western Quarter is perhaps what makes Scarlene unique. The majority of the T
 
 ### Religion
 
-Under the Governorship of Gysmo in the early years of the Third Age the city made an effort to set aside the normal bickering of faiths and instituted the Scarlene Accords. Any faith wishing a temple within the city had to sign up to these accords. The Accords were a broad pledge to deal with issues with words and not violence. Until the Void War of 1004 this led to the strange sight of the Morgoth Cathedral sitting across the street from the Shaehan Temple. Despite his retirement the Accords have remained in place and continue to provide a degree of stability in the city with the people viewing them as a welcome barrier against the overbearing effects of religion across the Empire. The result is people tend to follow more than one religion in the city.
+Under the Governorship of Gysmo in the early years of the Third Age the city made an effort to set aside the normal bickering of faiths and instituted the Scarlene Accords. Any faith wishing a temple within the city had to sign up to these accords. The Accords were a broad pledge to deal with issues with words and not violence. Until the Void War of 1002 this led to the strange sight of the Morgoth Cathedral sitting across the street from the Shaehan Temple. Despite his retirement the Accords have remained in place and continue to provide a degree of stability in the city with the people viewing them as a welcome barrier against the overbearing effects of religion across the Empire. The result is people tend to follow more than one religion in the city.
 
 ### Law and Order
 

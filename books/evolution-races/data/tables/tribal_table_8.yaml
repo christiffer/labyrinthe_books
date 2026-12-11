@@ -2,18 +2,24 @@
 title: Tribal Table 8
 prerequisite: 1000pts
 entries:
-  - available: Ogre
-    cost: 190
-    description: ½ Effect from Blunt weapons after AC. effect calculated due to obesity
-  - available: Rock Troll
-    cost: 50*
+  - title: ½ Effect from Blunt weapons after AC
+    stats:
+      Available To: Ogre
+      Cost: 190
+    description: Effect calculated due to obesity
+  - title: Non-magical Chameleon(s) in rocky surroundings
+    stats:
+      Available To: Rock Troll
+      Cost: 50*
+    description: 1/Day after 10 seconds of standing motionless troll blends into landscape as Chameleon(s).
+  - title: Spirit Trance
+    stats:
+      Available To: Shaman
+      Cost: 50
     description: |-
-      Non-magical Chameleon(s) in rocky surroundings. 1/day after 10 seconds of standing motionless troll blends into landscape as Chameleon(s).
-  - available: Shaman
-    cost: 50
-    description: |-
-      Spirit Trance - with 15 minutes meditation with target acts as innate of any one miracle on Shaman's original miracle list. Usable 1/day
-  - available: Shaman, Witch Doctor
-    cost: 60
-    description: |-
-      Neutrality to other tribal creatures of own race, or which are partly of own tribal race (e.g. Orc is neutral to Orc, but not Human)
+      With 15 minutes meditation with target acts as innate of any one miracle on Shaman's original miracle list. Usable 1/day
+  - title: Neutrality to other tribal creatures of own race
+    stats:
+      Available To: Shaman, Witch Doctor
+      Cost: 60
+    description: Or which are partly of own tribal race (e.g. Orc is neutral to Orc, but not Human)

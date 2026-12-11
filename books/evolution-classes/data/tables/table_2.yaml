@@ -1,18 +1,26 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: 'Casting Stamina!1: 6 TBLP'
-  available: ALL
-  cost: 35
+- title: Casting Stamina 1
+  index: "Casting Stamina!1: 6 TBLP"
+  stats:
+    Available To: ALL
+    Cost: 35
   description: |-
-    Casting Stamina 1. +6 tblp for damage due to casting only. This can be applied to any self-inflicted “casting” damage (e.g. Determination etc.)
-- index: Resistance Level!9th Level!Spirits and Magic
-  available: ALL
-  cost: 100
+    +6 tblp for damage due to casting only. This can be applied to any self-inflicted “casting” damage (e.g. Determination etc.)
+- title: 9th Level Resistance to Spirits and Magic
+  index: Resistance Level!9th Level!Spirits and Magic
+  stats:
+    Available To: ALL
+    Cost: 100
   description: 9th Level Resistance to Spirits and Magic
-- index: See Through Supernatural Darkness
-  available: ALL
-  cost: 120
+- title: See Through Supernatural Darkness
+  index: See Through Supernatural Darkness
+  stats:
+    Available To: ALL
+    Cost: 120
   description: See through all forms of supernatural darkness
-- index: Extra TBLP/LOC!2nd Level
-  available: ALL bar Warrior Subclass
-  cost: "+45"
-  description: 2nd extra level of tblp/loc., takeable only once on this table (max +5/2)
+- title: 2nd extra level of tblp/loc
+  index: Extra TBLP/LOC!2nd Level
+  stats:
+    Available To: ALL bar Warrior Subclass
+    Cost: "+45"
+  description: Takeable only once on this table (max +5/2)

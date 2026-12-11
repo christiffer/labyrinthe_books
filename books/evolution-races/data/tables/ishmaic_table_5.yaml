@@ -2,7 +2,9 @@
 title: Ishmaic Table 5
 prerequisite: 450pts
 entries:
-  - available: Harazaen Clan member
-    cost: 40*
+  - title: Watching the Wind Trail 1/day
+    stats:
+      Available To: Harazaen Clan member
+      Cost: 40*
     description: |-
-      Watching the Wind Trail 1/day - Through the use of a brief ritual of casting stones, tracing lines in blood or the similar, lasting no less than 1 minute, the user can ask three yes or no questions to be answered by the referee. This is a magical informational ability but it does not interfere with the users spiritual powers.
+      Through the use of a brief ritual of casting stones, tracing lines in blood or the similar, lasting no less than 1 minute, the user can ask three yes or no questions to be answered by the referee. This is a magical informational ability but it does not interfere with the users spiritual powers.

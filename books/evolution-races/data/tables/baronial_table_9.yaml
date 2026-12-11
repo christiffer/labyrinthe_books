@@ -2,7 +2,9 @@
 title: Baronial Table 9
 prerequisite: 1500pts
 entries:
-  - available: Duidoin
-    cost: 60
+  - title: Richness of Vitae
+    stats:
+      Available To: Duidoin
+      Cost: 60
     description: |-
-      Richness of Vitae – Consume Primal Vitae can now cure the user from any amount of disease or poison they are suffering, or it may cure 6/2 per level of resistance of the target. This may not be used in conjunction with Snatched Vitae.
+      Consume Primal Vitae can now cure the user from any amount of disease or poison they are suffering, or it may cure 6/2 per level of resistance of the target. This may not be used in conjunction with Snatched Vitae.

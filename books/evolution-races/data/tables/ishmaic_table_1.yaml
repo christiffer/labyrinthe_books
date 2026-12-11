@@ -2,78 +2,117 @@
 title: Ishmaic Table 1
 prerequisite: 0pts
 entries:
-  - available: Calabrim
-    cost: 20*
+  - title: Facility with the Touch
+    stats:
+      Available To: Calabrim
+      Cost: 20*
     description: |-
-      Facility with the Touch – Gains an additional innate of the racial ability The Touch. This may be purchased once per table post 8th.
-  - available: Yashtar Crol
-    cost: 50
+      Gains an additional innate of the racial ability The Touch. This may be purchased once per table post 8th.
+  - title: Freedom
+    stats:
+      Available To: Yashtar Crol
+      Cost: 50
     description: |-
-      Freedom- This means that they do not need to adventure with an Athfanal master. They can still be dominated by an Athfanal in the normal means but by the next adventure is considered to be free again.
-  - available: All Ishmaics
-    cost: 70
-    description: The Seventh Wind – Grants + 1 MAC
-  - available: Buladajn Clan member
-    cost: 30*
+      This means that they do not need to adventure with an Athfanal master. They can still be dominated by an Athfanal in the normal means but by the next adventure is considered to be free again.
+  - title: The Seventh Wind
+    stats:
+      Available To: All Ishmaics
+      Cost: 70
+    description: Grants + 1 MAC
+  - title: Conceal lie 1/day
+    stats:
+      Available To: Buladajn Clan member
+      Cost: 30*
     description: |-
-      Conceal lie 1/day - as per the evil miracle but is physical in nature and applies to all power bases of detect lie (not reveal truth)
-  - available: Benhai Clan members
-    cost: 40
+      As per the evil miracle but is physical in nature and applies to all power bases of detect lie (not reveal truth)
+  - title: Discern Nature of Undead
+    stats:
+      Available To: Benhai Clan members
+      Cost: 40
+    description: As the priest ability but is physical in nature so does not function vs. etheric undead.
+  - title: Loot Smith
+    stats:
+      Available To: Benhai Clan member in the Scout bracket
+      Cost: 50
+    description: Any treasure gained from adventure is increased in value by 25%
+  - title: Loot Smith
+    stats:
+      Available To: Benhai Clan member
+      Cost: 100
+    description: As above ability.
+  - title: Life's Waters 1/day
+    stats:
+      Available To: Rainfinder
+      Cost: 20*
     description: |-
-      Discern Nature of Undead - as the priest ability but is physical in nature so does not function vs. etheric undead.
-  - available: Benhai Clan member in the Scout bracket
-    cost: 50
-    description: Loot Smith – Any treasure gained from adventure is increased in value by 25%
-  - available: Benhai Clan member
-    cost: 100
-    description: Loot Smith – As above ability.
-  - available: Rainfinder
-    cost: 20*
+      By Magically reading the "Water" in a target within 20ft the persons Alignment, Level of Resistance to magic, and surface thoughts (as per Psi-Scan) are revealed. This is a magical informational effect.
+  - title: Life's Earth 1/day
+    stats:
+      Available To: Rainfinder
+      Cost: 20*
     description: |-
-      Life's Waters 1/day – By Magically reading the "Water" in a target within 20ft the persons Alignment, Level of Resistance to magic, and surface thoughts (as per Psi-Scan) are revealed. This is a magical informational effect.
-  - available: Rainfinder
-    cost: 20*
+      By magically reading the "Earth" in a target within 20ft the targets number of physical or magical hits is revealed. This is a magical informational effect.
+  - title: Chosen Glaive
+    stats:
+      Available To: Any Ishmaic
+      Cost: 20
     description: |-
-      Life's Earth 1/day – By magically reading the "Earth" in a target within 20ft the targets number of physical or magical hits is revealed. This is a magical informational effect.
-  - available: Any Ishmaic
-    cost: 20
+      One glaive owned by the Ishmaic is immune to Shatter, Warp, Melt, and all other weapon destroying effects, even those that would function on supernatural objects. If the Glaive is lost then the character gains no achievement points for the dungeon, but a new one is gained for the next dungeon.
+  - title: Glaive Mastery
+    stats:
+      Available To: Any Ishmaic
+      Cost: 40
     description: |-
-      Chosen Glaive – One glaive owned by the Ishmaic is immune to Shatter, Warp, Melt, and all other weapon destroying effects, even those that would function on supernatural objects. If the Glaive is lost then the character gains no achievement points for the dungeon, but a new one is gained for the next dungeon.
-  - available: Any Ishmaic
-    cost: 40
+      Provides the 1st Weapon mastery in Glaive. If this is already owned then the characters base damage with a glaive is increased by 3 points.
+  - title: Call the Stone Golem
+    stats:
+      Available To: Samila
+      Cost: 50
     description: |-
-      Glaive Mastery – Provides the 1st Weapon mastery in Glaive. If this is already owned then the characters base damage with a glaive is increased by 3 points.
-  - available: Samila
-    cost: 50
+      Rather than animating trees the Samila instead awakens bare earth turning it into a Golem. This requires bare un-worked earth/stone/rock to function. Any "Enhance Tree" evocation owned will function on Stone Golems instead.
+  - title: Additional Innate Earth Shift
+    stats:
+      Available To: Samila
+      Cost: 75*
+    description: "As 1st to 8th abilities. 1/day, Max: 2"
+  - title: Additional Innate Meld with Stone
+    stats:
+      Available To: Samila
+      Cost: 75*
+    description: "As 1st to 8th abilities. 1/day, Max: 2"
+  - title: Casyak Proficiency
+    stats:
+      Available To: Any Ishmaic
+      Cost: 40
     description: |-
-      Call the Stone Golem – Rather than animating trees the Samila instead awakens bare earth turning it into a Golem. This requires bare un-worked earth/stone/rock to function. Any "Enhance Tree" evocation owned will function on Stone Golems instead.
-  - available: Samila
-    cost: 75*
-    description: 'Additional Innate Earth Shift as 1st to 8th abilities. 1/day, Max: 2'
-  - available: Samila
-    cost: 75*
-    description: 'Additional Innate Meld with Stone as 1st to 8th abilities. 1/day, Max: 2'
-  - available: Any Ishmaic
-    cost: 40
-    description: |-
-      Casyak Proficiency – Grants + 1 Innate PAC to the head, and grants Immunity to Sand Storms and similar effects. Must obviously be wearing a full Casyak.
-  - available: Athfanal with the Pasha Status
-    cost: 100*
+      Grants + 1 Innate PAC to the head, and grants Immunity to Sand Storms and similar effects. Must obviously be wearing a full Casyak.
+  - title: Elemental Resistance
+    stats:
+      Available To: Athfanal with the Pasha Status
+      Cost: 100*
     description: |-
       Gains Elemental Resistance (as power master) vs. their own element. May be purchased once per Pasha Status owned.
-  - available: Ishmaic Human
-    cost: 20
+  - title: Emir
+    stats:
+      Available To: Ishmaic Human
+      Cost: 20
     description: |-
-      Emir - Has acquired the status of Emir within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.
-  - available: Ishmaic Human
-    cost: 40
+      Has acquired the status of Emir within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.
+  - title: Pasha
+    stats:
+      Available To: Ishmaic Human
+      Cost: 40
     description: |-
-      Pasha – Is considered a Pasha within the Confederacy and should be treated with such respect. If an individual is already an Emir then the cost of this ability is reduced by 20 points. This status must be acquired through CC contracts.
-  - available: Ishmaic Human
-    cost: +30
+      Is considered a Pasha within the Confederacy and should be treated with such respect. If an individual is already an Emir then the cost of this ability is reduced by 20 points. This status must be acquired through CC contracts.
+  - title: BayPasha
+    stats:
+      Available To: Ishmaic Human
+      Cost: 30
     description: |-
-      BayPasha (from Pasha) - Has acquired the status of BayPasha within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.
-  - available: Ishmaic human
-    cost: "+30"
+      (From Pasha) Has acquired the status of BayPasha within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.
+  - title: Bashaw
+    stats:
+      Available To: Ishmaic human
+      Cost: "+30"
     description: |-
-      Bashaw (from BayPasha) - Has acquired the status of Bashaw within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.
+      (From BayPasha) Has acquired the status of Bashaw within the Confederacy and should be treated with such respect. This status must be acquired through CC contracts.

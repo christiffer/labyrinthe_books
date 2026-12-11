@@ -2,27 +2,40 @@
 title: Spiritless Table 1
 prerequisite: 0pts
 entries:
-  - available: Drowe Elf
-    cost: 80
-    description: Double number of Drowe abilities (not returner)
-  - available: Drowe, Dark Elf
-    cost: 80
-    description: See through all forms of Supernatural Darkness at all times
-  - available: Elf
-    cost: 25
+  - title: Double number of Drowe abilities
+    stats:
+      Available To: Drowe Elf
+      Cost: 80
+    description: Not returner
+  - title: See through all forms of Supernatural Darkness
+    stats:
+      Available To: Drowe, Dark Elf
+      Cost: 80
+    description: At all times
+  - title: Make Lembas +1
+    stats:
+      Available To: Elf
+      Cost: 25
     description: Skill level in Make Lembas increased by +1 (total)
-  - available: Elf
-    cost: "+30"
+  - title: Make Lembas +2
+    stats:
+      Available To: Elf
+      Cost: "+30"
     description: Skill level in Make Lembas increased by +2 (total) from +1
-  - available: Elf/Faerie except Drowe
-    cost: 60
+  - title: Double Elven Abilities
+    stats:
+      Available To: Elf/Faerie except Drowe
+      Cost: 60
     description: |-
       Double number of times Elf may use handbook Elven abilities. Also doubles racial bonuses, e.g. Light Elves gain an additional point of DAC
-  - available: Elf/Faerie
-    cost: 100
+  - title: Magical Form
+    stats:
+      Available To: Elf/Faerie
+      Cost: 100
+    description: Is now fully immune to flesh and blood effects (this includes potions, pain etc.) except Lembas
+  - title: Mortal Body
+    stats:
+      Available To: Elf/Faerie
+      Cost: 40
     description: |-
-      Magical Form - Is now fully immune to flesh and blood effects (this includes potions, pain etc.) except Lembas
-  - available: Elf/Faerie
-    cost: 40
-    description: |-
-      Mortal Body – Is now fully affected by flesh and blood effects, including druidic healing. This means the Elf now needs to breathe.
+      Is now fully affected by flesh and blood effects, including druidic healing. This means the Elf now needs to breathe.

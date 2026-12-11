@@ -2,39 +2,57 @@
 title: Tribal Table 5
 prerequisite: 450pts
 entries:
-  - available: Orc
-    cost: 15*
+  - title: Vandalism
+    stats:
+      Available To: Orc
+      Cost: 15*
+    description: As Warp (t) 1/day but it takes the Orc 30 seconds of extreme weaponless violence to warp the object.
+  - title: Insensitive Brain
+    stats:
+      Available To: Orc, Ogre, Troll, Goblin
+      Cost: 60
+    description: Permanent Mind Bar, as the Monk specialist. Character at -1 D.A.C. and -1 Max. AC.
+  - title: Talk to Orc/Goblin
+    stats:
+      Available To: Orc, Goblin
+      Cost: 40
     description: |-
-      Vandalism- as Warp (t) 1/day but it takes the Orc 30 seconds of extreme weaponless violence to warp the object.
-  - available: Orc, Ogre, Troll, Goblin
-    cost: 60
-    description: |-
-      Insensitive Brain - permanent Mind Bar, as the Monk specialist. Character at -1 D.A.C. and -1 Max. AC.
-  - available: Orc, Goblin
-    cost: 40
-    description: |-
-      Talk to Orc/Goblin - may talk to the appropriate species for 30 seconds. At the end of this time they may tell whether or not it is another species in a disguise - this is a physical informational ability
-  - available: Troll
-    cost: "+100"
+      May talk to the appropriate species for 30 seconds. At the end of this time they may tell whether or not it is another species in a disguise - this is a physical informational ability
+  - title: Triple Regeneration rate
+    stats:
+      Available To: Troll
+      Cost: "+100"
     description: "[2] Triple Regeneration rate, from double"
-  - available: 1st Race Troll
-    cost: "+100"
+  - title: Regeneration to Each Location
+    stats:
+      Available To: 1st Race Troll
+      Cost: "+100"
     description: |-
       [3] Regeneration is now increased to each location, this does not increase the amount of TBLP regained, only locations, from Triple Regeneration rate.
-  - available: Troll Shaman
-    cost: "+50"
+  - title: Cast Miracles of Any Level
+    stats:
+      Available To: Troll Shaman
+      Cost: "+50"
     description: May now cast miracles of any level, from may cast up to 6th level
-  - available: Troll Witch Doctor
-    cost: "+50"
+  - title: Cast Spells of Any Level
+    stats:
+      Available To: Troll Witch Doctor
+      Cost: "+50"
     description: May now cast spells of any level, from may cast up to ¾ of casting level
-  - available: 1st Race Tribal Creature
-    cost: 125
+  - title: Additional Tribe Member for Shaman
+    stats:
+      Available To: 1st Race Tribal Creature
+      Cost: 125
     description: |-
       Count as an additional tribe member for calculation of the Shaman's spirit point Allowance, the character does not contribute to the Witch Doctors allowance
-  - available: 1st Race Tribal Creature
-    cost: 125
+  - title: Additional Tribe Member for Witch Doctor
+    stats:
+      Available To: 1st Race Tribal Creature
+      Cost: 125
     description: |-
       Count as an additional tribe member for calculation of the Witch Doctor's mana point allowance, the character does not contribute to the Shamans allowance
-  - available: Goblin
-    cost: 50*
+  - title: Chameleon in Woodland Surroundings
+    stats:
+      Available To: Goblin
+      Cost: 50*
     description: May Chameleon (self) in woodland surroundings 1/day

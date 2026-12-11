@@ -2,24 +2,34 @@
 title: Baronial Table 1
 prerequisite: 0pts
 entries:
-  - available: Baronial Priests
-    cost: 30*
+  - title: Light of Glass
+    stats:
+      Available To: Baronial Priests
+      Cost: 30*
     description: |-
-      Light of Glass - The Priest's alignment becomes Neutral from Evil. In addition the previous miracle list is discarded and a new one is created which complies with a neutral alignment as per the rules for Labyrinthian humans.\
+      The Priest's alignment becomes Neutral from Evil. In addition the previous miracle list is discarded and a new one is created which complies with a neutral alignment as per the rules for Labyrinthian humans.\
       Any innates of miracles bought before this ability was acquired are retained even if they are no longer on the characters miracle list or if the miracle was of evil alignment.\
       If an evil miracle innate is used, then the character cannot use any goodly aligned miracles for the rest of the day, as the spirits of light turn their face from this troubled priest,\
       \*however the cost of this ability is multiplied by the highest table from which the Priest can buy abilities E.g. if the Priest can buy from table four, this ability costs 120pts.
-  - available: Blauz
-    cost: 50*
+  - title: Additional racial Beguile innates
+    stats:
+      Available To: Blauz
+      Cost: 50*
     description: Additional racial Beguile innates.
-  - available: Blauz
-    cost: 80*
+  - title: Additional racial Terror Scream innates
+    stats:
+      Available To: Blauz
+      Cost: 80*
     description: Additional racial Terror Scream innates
-  - available: Baronial Character
-    cost: 20
+  - title: Baron
+    stats:
+      Available To: Baronial Character
+      Cost: 20
     description: |-
-      Baron – The individual is a Baron within the Baronies with the rights it bestows. The status must be acquired via CC contract.
-  - available: Baronial Character
-    cost: "+30"
+      The individual is a Baron within the Baronies with the rights it bestows. The status must be acquired via CC contract.
+  - title: Graf
+    stats:
+      Available To: Baronial Character
+      Cost: "+30"
     description: |-
-      Graf (From Baron) – The individual is a Graf within the Baronies with the rights it bestows. The status must be acquired via CC contract.
+      (From Baron) The individual is a Graf within the Baronies with the rights it bestows. The status must be acquired via CC contract.

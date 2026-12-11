@@ -2,6 +2,8 @@
 title: Other Table 4
 prerequisite: 275pts
 entries:
-  - available: Alfar
-    cost: 40
+  - title: Utilise Earthpower Items
+    stats:
+      Available To: Alfar
+      Cost: 40
     description: May utilise Earthpower items

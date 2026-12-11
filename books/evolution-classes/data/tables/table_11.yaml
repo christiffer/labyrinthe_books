@@ -1,35 +1,48 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: 'Survival!2: Hero'
-  available: ALL
-  cost: "+50"
+- title: Survival of a Hero
+  index: "Survival!2: Hero"
+  stats:
+    Available To: ALL
+    Cost: "+50"
   description: |-
-    Survival of a Hero: from Survival of a Mercenary, may now choose to rebirth at 20% of points as current class and race (inc. non-standard rebirths). Must be used within 4 weeks of death. If the person already has a non-standard rebirth then they may choose to keep it upon re-birthing though this will be counted against the ISP limit of the new rebirth.
-- index: Determination!Focussed
-  available: ALL
-  cost: "+50"
+    From Survival of a Mercenary, may now choose to rebirth at 20% of points as current class and race (inc. non-standard rebirths). Must be used within 4 weeks of death. If the person already has a non-standard rebirth then they may choose to keep it upon re-birthing though this will be counted against the ISP limit of the new rebirth.
+- title: Focussed Determination
+  index: Determination!Focussed
+  stats:
+    Available To: ALL
+    Cost: "+50"
   description: |-
-    Focussed Determination – From Determination. Determination no longer triggers if immune to a stopping effect due to its level of effect. e.g. if 9th level resistance is possessed a ‘Sleep 8 levels’ causes no damage.
-- index: Traitor's Shield!Enhanced
-  available: ALL
-  cost: "+100"
+    From Determination. Determination no longer triggers if immune to a stopping effect due to its level of effect. e.g. if 9th level resistance is possessed a ‘Sleep 8 levels’ causes no damage.
+- title: Enhanced Traitor's Shield
+  index: Traitor's Shield!Enhanced
+  stats:
+    Available To: ALL
+    Cost: "+100"
   description: |-
-    Enhanced Traitor's Shield – From Traitor's Shield now gains 12 points off the first two blows from behind and 6 points off all blows from behind. The conditions for this to apply are as Traitor’s Shield.
-- index: Spiritually Cloaked
-  available: ALL
-  cost: "+80"
+    From Traitor's Shield now gains 12 points off the first two blows from behind and 6 points off all blows from behind. The conditions for this to apply are as Traitor’s Shield.
+- title: Spiritually Cloaked
+  index: Spiritually Cloaked
+  stats:
+    Available To: ALL
+    Cost: "+80"
   description: |-
-    Spiritually Cloaked – From Immunity to informational Miracles gains immunity to Spiritual informational effects except rec. spirit.
-- index: Magically Cloaked
-  available: ALL
-  cost: "+80"
+    From Immunity to informational Miracles gains immunity to Spiritual informational effects except rec. spirit.
+- title: Magically Cloaked
+  index: Magically Cloaked
+  stats:
+    Available To: ALL
+    Cost: "+80"
   description: |-
-    Magically Cloaked – From Immunity to information spells gains immunity to Magical informational effects except rec. mana, which only reveals Yes/No.
-- index: Undecided Destiny
-  available: ALL
-  cost: "+100"
-  description: |-
-    Undecided Destiny – From Fated Hero. Gains Immunity to Destiny Maker and similar abilities.
-- index: Max Damage Quin in B
-  available: ALL
-  cost: 175
+    From Immunity to information spells gains immunity to Magical informational effects except rec. mana, which only reveals Yes/No.
+- title: Undecided Destiny
+  index: Undecided Destiny
+  stats:
+    Available To: ALL
+    Cost: "+100"
+  description: From Fated Hero. Gains Immunity to Destiny Maker and similar abilities.
+- title: Max Damage Quin in B
+  index: Max Damage Quin in B
+  stats:
+    Available To: ALL
+    Cost: 175
   description: Max Damage Quin in B.

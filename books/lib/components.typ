@@ -3,13 +3,15 @@
 #import "refs.typ": anchor, anchor-id
 #import "theme.typ": header-fill
 
-// The cells of one power (`{title, stats, description}`, as power-entry()
-// takes) as an ability-table row: its Available To and Cost stats in their
-// columns, and its title in bold above the description, with any other stat
-// after it (e.g. Max), except T: the table number, which the heading gives.
-// A stat printed on several rows (a list, e.g. one Available To and Cost per
-// class) gives a row per item beside the one description.
-#let power-row(data) = {
+// The cells of one post-8th ability (`{title, index?, stats, description}`,
+// post-8th-ability.schema.json) as an ability-table row: its Available To and
+// Cost stats in their columns, and its title in bold above the description,
+// with any other stat after it (e.g. Max), except T: the table number, which
+// the heading gives. A stat printed on several rows (a list, e.g. one Available
+// To and Cost per class) gives a row per item beside the one description. It
+// is indexed and a reference target under its title, or under its `index`
+// term with its table `t` and cost.
+#let power-row(data, t) = {
   let as-list(v) = if type(v) == array { v } else { (v,) }
   let available = as-list(data.stats.at("Available To"))
   let cost = as-list(data.stats.at("Cost"))
@@ -20,9 +22,14 @@
     .filter(((label, _)) => label not in ("Available To", "Cost", "T"))
   // A description longer than about half a page may break across pages.
   let description = block(breakable: data.description.len() > 1500, {
-    anchor(data.title)
+    if "index" in data {
+      anchor(data.index)
+      index[#data.index;; (*Table*: #t;; *Cost*: #cost.first())]
+    } else {
+      anchor(data.title)
+      index(data.title)
+    }
     anchor-id(data)
-    index(data.title)
     strong(data.title)
     linebreak()
     prose(data.description)
@@ -49,10 +56,8 @@
 }
 
 // A table of abilities to buy (a post-8th table): who may buy each, its
-// description and its cost. A row is either `{index?, available, cost,
-// description}` (ability-table.schema.json), its name at the start of the
-// description, or a power (`{title, stats, description}`, see power-row). `t`
-// is the table's name or number, for the index.
+// description and its cost. Each row is a post-8th ability (see power-row).
+// `t` is the table's name or number, for the index.
 #let ability-table(data, t) = {
   let col_widths = (17%, 70%, 13%)
   table(
@@ -64,21 +69,7 @@
       align(center + horizon)[*Description*],
       align(center + horizon)[*Cost*],
     ),
-    ..data
-      .map(row => if "title" in row { power-row(row) } else {
-        (
-          align(center)[#block(breakable: false, [
-            #if "index" in row [
-              #anchor(row.index)
-              #anchor-id(row)
-              #index[#row.index;; (*Table*: #t;; *Cost*: #row.cost)]
-            ]
-            #row.available])],
-          block(breakable: false, prose(row.description)),
-          align(center)[#block(breakable: false)[#row.cost]],
-        )
-      })
-      .flatten()
+    ..data.map(row => power-row(row, t)).flatten()
   )
 }
 

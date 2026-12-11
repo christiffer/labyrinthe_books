@@ -1,79 +1,112 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: Rebirth!Enhance (8th Level)
-  available: ALL
-  cost: "+20"
+- title: Enhanced Rebirth
+  index: Rebirth!Enhance (8th Level)
+  stats:
+    Available To: ALL
+    Cost: "+20"
   description: Enhance Rebirth to rebirth at 8th level.
-- index: Immunity!Hand of Purity/Putrefaction
-  available: ALL
-  cost: 45
+- title: Immunity to destruction by Hand of Purity/Putrefaction
+  index: Immunity!Hand of Purity/Putrefaction
+  stats:
+    Available To: ALL
+    Cost: 45
   description: Immunity to destruction by Hand of Purity/Putrefaction
-- index: Resistance!Avenging Spirit
-  available: ALL
-  cost: 50
-  description: |-
-    Resistance to Avenging Spirit - instead of being slain you are only knocked unconscious for 5 minutes
-- index: Resistance!Wrath of the Lord
-  available: ALL
-  cost: 100
-  description: Resistance (½ effect) to "Wrath of the Lord" miracle
-- index: Elemental Effect!¼
-  available: ALL
-  cost: 160
-  description: ¼ Effect from one element, from ½ effect
-- index: NAC!3
-  available: ALL
-  cost: "+120"
-  description: +3 NAC (From + 2)
-- index: NAC!4
-  available: ALL
-  cost: "+120"
-  description: +4 NAC (from + 3)
-- index: Immunity!Bruising (Magic)
-  available: ALL bar Priest
-  cost: 50
+- title: Resistance to Avenging Spirit
+  index: Resistance!Avenging Spirit
+  stats:
+    Available To: ALL
+    Cost: 50
+  description: Instead of being slain you are only knocked unconscious for 5 minutes
+- title: Resistance to "Wrath of the Lord" miracle
+  index: Resistance!Wrath of the Lord
+  stats:
+    Available To: ALL
+    Cost: 100
+  description: ½ effect
+- title: ¼ Effect from one element
+  index: Elemental Effect!¼
+  stats:
+    Available To: ALL
+    Cost: 160
+  description: From ½ effect
+- title: +3 NAC
+  index: NAC!3
+  stats:
+    Available To: ALL
+    Cost: "+120"
+  description: From + 2
+- title: +4 NAC
+  index: NAC!4
+  stats:
+    Available To: ALL
+    Cost: "+120"
+  description: From + 3
+- title: Immunity to Bruising using MAC and DAC vs. Pure Magic blows
+  index: Immunity!Bruising (Magic)
+  stats:
+    Available To: ALL bar Priest
+    Cost: 50
   description: Immunity to Bruising using MAC and DAC vs. Pure Magic blows
-- index: MAC!3
-  available: ALL bar Priest
-  cost: 175
-  description: +3 MAC from +2 MAC
-- index: MAC!4
-  available: ALL bar Priest
-  cost: 175
-  description: +4 MAC from +3 MAC
-- index: Immunity!Bruising (SAC & DAC)
-  available: ALL bar Wizard
-  cost: 50
+- title: +3 MAC
+  index: MAC!3
+  stats:
+    Available To: ALL bar Priest
+    Cost: 175
+  description: From +2 MAC
+- title: +4 MAC
+  index: MAC!4
+  stats:
+    Available To: ALL bar Priest
+    Cost: 175
+  description: From +3 MAC
+- title: Immunity to Bruising using SAC and DAC vs. Pure Spirit blows
+  index: Immunity!Bruising (SAC & DAC)
+  stats:
+    Available To: ALL bar Wizard
+    Cost: 50
   description: Immunity to Bruising using SAC and DAC vs. Pure Spirit blows
-- index: SAC!3
-  available: ALL bar Wizard
-  cost: 120
-  description: +3 SAC from +2 SAC
-- index: SAC!4
-  available: ALL bar Wizard
-  cost: 120
-  description: +4 SAC from +3 SAC
-- index: Strike to Stun
-  available: All bar Wizard
-  cost: 40*
+- title: +3 SAC
+  index: SAC!3
+  stats:
+    Available To: ALL bar Wizard
+    Cost: 120
+  description: From +2 SAC
+- title: +4 SAC
+  index: SAC!4
+  stats:
+    Available To: ALL bar Wizard
+    Cost: 120
+  description: From +3 SAC
+- title: Strike to Stun
+  index: Strike to Stun
+  stats:
+    Available To: All bar Wizard
+    Cost: 40*
   description: |-
-    Strike to Stun, as Halt miracle, but it is physical in origin, it will "Halt" a target of 9 levels or lower for ten seconds or until struck.\
+    As Halt miracle, but it is physical in origin, it will "Halt" a target of 9 levels or lower for ten seconds or until struck.\
     Requires a non damaging blow to inflict, immunity to halt applies.
-- index: Strike to Stun!Enhanced
-  available: All bar Wizard
-  cost: "+100"
+- title: Enhanced Strike to Stun
+  index: Strike to Stun!Enhanced
+  stats:
+    Available To: All bar Wizard
+    Cost: "+100"
+  description: Enhance all of characters Strike to Stun abilities, if bought from above to no level/hit limit
+- title: Enhanced Distancing Combat
+  index: Distancing Combat!Enhanced
+  stats:
+    Available To: ALL bar Wizard
+    Cost: "+125"
   description: |-
-    Enhance all of characters Strike to Stun abilities, if bought from above to no level/hit limit
-- index: Distancing Combat!Enhanced
-  available: ALL bar Wizard
-  cost: "+125"
-  description: |-
-    Enhanced Distancing Combat. Unarmed attacks reduced from -6 pts damage to -9pts damage. O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
-- index: Discern Outlaw!Enhanced
-  available: Bounty-Hunter
-  cost: 50
-  description: Enhanced Discern Outlaw - as Assassin
-- index: Read Spiritual Scrolls
-  available: Devout Believer
-  cost: 80
-  description: |-
-    May now read spiritual scrolls of own alignment (Good/Evil/Neutral) of up to 4th level.
+    Unarmed attacks reduced from -6 pts damage to -9pts damage. O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
+- title: Enhanced Discern Outlaw
+  index: Discern Outlaw!Enhanced
+  stats:
+    Available To: Bounty-Hunter
+    Cost: 50
+  description: As Assassin
+- title: Read Spiritual Scrolls
+  index: Read Spiritual Scrolls
+  stats:
+    Available To: Devout Believer
+    Cost: 80
+  description: May now read spiritual scrolls of own alignment (Good/Evil/Neutral) of up to 4th level.

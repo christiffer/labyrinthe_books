@@ -2,11 +2,14 @@
 title: Amlesian Table 3
 prerequisite: 250pts
 entries:
-  - available: Samurai/ anyone with Honoured One Status
-    cost: 60* Max 3
+  - title: Word of Honour
+    stats:
+      Available To: Samurai/ anyone with Honoured One Status
+      Cost: 60* Max 3
+    description: Acts as a 3 word physical voice of power vs. someone from Amles of lower social standing. 1/day
+  - title: Do Not Fear While I Stand With You
+    stats:
+      Available To: Samurai/ anyone with Honoured One Status
+      Cost: 50*, Max 3
     description: |-
-      Word of Honour – Acts as a 3 word physical voice of power vs. someone from Amles of lower social standing. 1/day
-  - available: Samurai/ anyone with Honoured One Status
-    cost: 50*, Max 3
-    description: |-
-      Do Not Fear While I Stand With You – Acts as per a Discipline innate, but can only be used on someone from Amles of lower social standing that is within 20ft. 1/day
+      Acts as per a Discipline innate, but can only be used on someone from Amles of lower social standing that is within 20ft. 1/day

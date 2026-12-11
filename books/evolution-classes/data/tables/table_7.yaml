@@ -1,83 +1,121 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: Discern Innate Abilities
-  available: ALL
-  cost: 40
+- title: Discern Innate Abilities
+  index: Discern Innate Abilities
+  stats:
+    Available To: ALL
+    Cost: 40
   description: Discern remaining daily innate abilities
-- index: Kin
-  available: ALL
-  cost: 50 each
+- title: Kin
+  index: Kin
+  stats:
+    Available To: ALL
+    Cost: 50 each
   description: |-
-    “Kin”, Two characters must purchase this ability simultaneously. It enables each character to use touch range discerns on each other up to line of sight, both characters know of each other’s approximate location, and if they are alive or dead.
-- index: Kin!True
-  available: ALL
-  cost: +25 each
+    Two characters must purchase this ability simultaneously. It enables each character to use touch range discerns on each other up to line of sight, both characters know of each other’s approximate location, and if they are alive or dead.
+- title: True Kin
+  index: Kin!True
+  stats:
+    Available To: ALL
+    Cost: +25 each
   description: |-
-    “True Kin” from “Kin” the two characters may send messages (as per [improved message](#oraculum-insight:improved-message) the neuronic skill, but it is not neuronic in nature) between each other at the cost of 3 tblp per use.
-- index: 'Casting Stamina!4: 24 TBLP'
-  available: ALL
-  cost: "+50"
-  description: Casting Stamina 4 +24 tblp (from +18) for casting damage only
-- index: 'Live to Minus!1: 6 TBLP'
-  available: ALL
-  cost: 50
+    From “Kin” the two characters may send messages (as per [improved message](#oraculum-insight:improved-message) the neuronic skill, but it is not neuronic in nature) between each other at the cost of 3 tblp per use.
+- title: Casting Stamina 4
+  index: "Casting Stamina!4: 24 TBLP"
+  stats:
+    Available To: ALL
+    Cost: "+50"
+  description: +24 tblp (from +18) for casting damage only
+- title: Live to -6 tblp
+  index: "Live to Minus!1: 6 TBLP"
+  stats:
+    Available To: ALL
+    Cost: 50
   description: Live to -6 tblp
-- index: Resistance!Ward of Power
-  available: ALL
-  cost: 60
+- title: ½ Damage from Minor and Major Ward of Power
+  index: Resistance!Ward of Power
+  stats:
+    Available To: ALL
+    Cost: 60
   description: ½ Damage from Minor and Major Ward of Power
-- index: Sixth Sense
-  available: ALL
-  cost: 100
+- title: Sixth Sense
+  index: Sixth Sense
+  stats:
+    Available To: ALL
+    Cost: 100
   description: |-
-    Sixth Sense – Prohibits the need for the character to role-play something that appears in the character's rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6).
-- index: Resistance!Magic/Spirits!10th Level
-  available: ALL
-  cost: "+120"
-  description: 10th Level Resistance to Magic and Spirits, from 9th level
-- index: Resistance!Magic!11th Level
-  available: ALL
-  cost: "+100"
-  description: 11th level Resistance to Magic only, from 10th level
-- index: War Cry
-  available: ALL bar Wizard
-  cost: 50
+    Prohibits the need for the character to role-play something that appears in the character's rear arc. This allows the player to O.O.C. keep an eye on people moving around behind them with their hands in the air. It does not let them tell others, it is an odd feeling moments before danger happens. (Note this no longer requires DAC 6).
+- title: 10th Level Resistance to Magic and Spirits
+  index: Resistance!Magic/Spirits!10th Level
+  stats:
+    Available To: ALL
+    Cost: "+120"
+  description: From 9th level
+- title: 11th level Resistance to Magic only
+  index: Resistance!Magic!11th Level
+  stats:
+    Available To: ALL
+    Cost: "+100"
+  description: From 10th level
+- title: War Cry
+  index: War Cry
+  stats:
+    Available To: ALL bar Wizard
+    Cost: 50
   description: |-
-    “War Cry” negates one listed stopping effect and grants immunity to that effect for the following five minutes x1/day (NB this ability can no longer be purchased multiple times)
-- index: Extra TBLP/LOC!4th Level
-  available: ALL bar Warrior Subclass
-  cost: "+50"
-  description: 4th Extra Level of tblp/loc., takeable only once on this table (max +5/2)
-- index: Extra TBLP/LOC!5th Level
-  available: ALL bar Warrior Subclass
-  cost: "+60"
-  description: 5th Extra Level of tblp/loc., takeable only once on this table (max +5/2)
-- index: 'Live to Minus!2: 12 TBLP'
-  available: ALL bar Wizard
-  cost: "+50"
-  description: Live to -12 tblp. (from -6)
-- index: Enhanced Reflexes!3rd
-  available: ALL bar Wizard
-  cost: "+45"
-  description: Enhanced Reflexes +3 (total) from +2
-- index: Enhanced Reflexes!4th
-  available: ALL bar Wizard
-  cost: "+50"
-  description: Enhanced Reflexes +4 (total) from +3
-- index: Max AC!2
-  available: ALL bar Wizard
-  cost: "+70"
+    Negates one listed stopping effect and grants immunity to that effect for the following five minutes x1/day (NB this ability can no longer be purchased multiple times)
+- title: 4th Extra Level of tblp/loc
+  index: Extra TBLP/LOC!4th Level
+  stats:
+    Available To: ALL bar Warrior Subclass
+    Cost: "+50"
+  description: Takeable only once on this table (max +5/2)
+- title: 5th Extra Level of tblp/loc
+  index: Extra TBLP/LOC!5th Level
+  stats:
+    Available To: ALL bar Warrior Subclass
+    Cost: "+60"
+  description: Takeable only once on this table (max +5/2)
+- title: Live to -12 tblp
+  index: "Live to Minus!2: 12 TBLP"
+  stats:
+    Available To: ALL bar Wizard
+    Cost: "+50"
+  description: From -6
+- title: Enhanced Reflexes +3
+  index: Enhanced Reflexes!3rd
+  stats:
+    Available To: ALL bar Wizard
+    Cost: "+45"
+  description: Total, from +2
+- title: Enhanced Reflexes +4
+  index: Enhanced Reflexes!4th
+  stats:
+    Available To: ALL bar Wizard
+    Cost: "+50"
+  description: Total, from +3
+- title: +2 Max AC
+  index: Max AC!2
+  stats:
+    Available To: ALL bar Wizard
+    Cost: "+70"
   description: Max. AC. increased to +2 (total) from +1
-- index: Strength!1st
-  available: ALL bar Orc Scout, Wizard, Halfling,
-  cost: 100
-  description: +1 (total) Strength
-- index: Magical Scholar
-  available: Scholar
-  cost: 60
+- title: +1 Strength
+  index: Strength!1st
+  stats:
+    Available To: ALL bar Orc Scout, Wizard, Halfling,
+    Cost: 100
+  description: Total
+- title: Magical Scholar
+  index: Magical Scholar
+  stats:
+    Available To: Scholar
+    Cost: 60
   description: |-
-    Magical Scholar: May now read and utilise magical scrolls with skill level based on the Scholar multiclass. Not available to those in the Priest bracket. User must be able to utilise magic etc.
-- index: Spiritual Scholar
-  available: Scholar
-  cost: 100
+    May now read and utilise magical scrolls with skill level based on the Scholar multiclass. Not available to those in the Priest bracket. User must be able to utilise magic etc.
+- title: Spiritual Scholar
+  index: Spiritual Scholar
+  stats:
+    Available To: Scholar
+    Cost: 100
   description: |-
-    Spiritual Scholar: May now read and utilise spiritual scrolls up to 4th level of own alignment. Not available to those in the Wizard bracket. User must possess a spirit etc.
+    May now read and utilise spiritual scrolls up to 4th level of own alignment. Not available to those in the Wizard bracket. User must possess a spirit etc.

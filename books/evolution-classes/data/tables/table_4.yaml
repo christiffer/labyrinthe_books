@@ -1,63 +1,92 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: Well Equipped!Armour
-  available: ALL
-  cost: 20*
-  description: |-
-    Character is well equipped with a single suit of standard (may be master crafted) armour.
-- index: Well Equipped!Potions
-  available: ALL
-  cost: 20
+- title: Well Equipped with Armour
+  index: Well Equipped!Armour
+  stats:
+    Available To: ALL
+    Cost: 20*
+  description: Character is well equipped with a single suit of standard (may be master crafted) armour.
+- title: Well Equipped with Potions
+  index: Well Equipped!Potions
+  stats:
+    Available To: ALL
+    Cost: 20
   description: |-
     Character is well equipped (no cards issued) with the basic (not enhanced for being spiritless etc.) potion allowance.
-- index: 'Casting Stamina!2: 12 TBLP'
-  available: ALL
-  cost: "+40"
-  description: Casting Stamina 2 +12 tblp. (from +6) for damage due to casting only
-- index: 'Casting Stamina!3: 18 TBLP'
-  available: ALL
-  cost: "+45"
-  description: Casting Stamina 3 +18 tblp. (from +12) for damage due to casting only
-- index: Repel Life
-  available: ALL
-  cost: 50*
+- title: Casting Stamina 2
+  index: "Casting Stamina!2: 12 TBLP"
+  stats:
+    Available To: ALL
+    Cost: "+40"
+  description: +12 tblp. (from +6) for damage due to casting only
+- title: Casting Stamina 3
+  index: "Casting Stamina!3: 18 TBLP"
+  stats:
+    Available To: ALL
+    Cost: "+45"
+  description: +18 tblp. (from +12) for damage due to casting only
+- title: Repel Life 1/day
+  index: Repel Life
+  stats:
+    Available To: ALL
+    Cost: 50*
   description: Repel Life 1/day
-- index: NAC!1
-  available: ALL
-  cost: 80
+- title: + 1 NAC
+  index: NAC!1
+  stats:
+    Available To: ALL
+    Cost: 80
   description: \+ 1 NAC
-- index: NAC!2
-  available: ALL
-  cost: "+80"
-  description: \+ 2 NAC (from + 1)
-- index: Spiritual AC!1
-  available: ALL bar Wizard, Warlock
-  cost: 120
-  description: +1 Spiritual AC. (innate)
-- index: Spiritual AC!2
-  available: ALL bar Wizard, Warlock
-  cost: "+120"
-  description: +2 Spiritual AC. (innate) from +1
-- index: Bastard Mastery
-  available: ALL bar Wizard
-  cost: 30
-  description: Bastard Mastery - takes bastard weapon to full damage
-- index: Repel Evil
-  available: ALL Good
-  cost: 50*
+- title: + 2 NAC
+  index: NAC!2
+  stats:
+    Available To: ALL
+    Cost: "+80"
+  description: From + 1
+- title: +1 Spiritual AC
+  index: Spiritual AC!1
+  stats:
+    Available To: ALL bar Wizard, Warlock
+    Cost: 120
+  description: Innate
+- title: +2 Spiritual AC
+  index: Spiritual AC!2
+  stats:
+    Available To: ALL bar Wizard, Warlock
+    Cost: "+120"
+  description: Innate, from +1
+- title: Bastard Mastery
+  index: Bastard Mastery
+  stats:
+    Available To: ALL bar Wizard
+    Cost: 30
+  description: Takes bastard weapon to full damage
+- title: Repel Evil 1/day
+  index: Repel Evil
+  stats:
+    Available To: ALL Good
+    Cost: 50*
   description: Repel Evil 1/day
-- index: Repel Good
-  available: ALL Evil
-  cost: 40*
+- title: Repel Good 1/day
+  index: Repel Good
+  stats:
+    Available To: ALL Evil
+    Cost: 40*
   description: Repel Good 1/day
-- index: Extra TBLP/LOC!3rd Level
-  available: ALL bar Warrior Subclass
-  cost: "+50"
-  description: 3rd Extra Level of tblp/loc, takeable only once on this table (max +5/2).
-- index: Magical AC!1
-  available: ALL bar Priest
-  cost: 150
-  description: +1 Magical AC. (innate)
-- index: Magical AC!2
-  available: ALL bar Priest
-  cost: "+150"
-  description: +2 Magical AC. (innate) from +1
+- title: 3rd Extra Level of tblp/loc
+  index: Extra TBLP/LOC!3rd Level
+  stats:
+    Available To: ALL bar Warrior Subclass
+    Cost: "+50"
+  description: Takeable only once on this table (max +5/2).
+- title: +1 Magical AC
+  index: Magical AC!1
+  stats:
+    Available To: ALL bar Priest
+    Cost: 150
+  description: Innate
+- title: +2 Magical AC
+  index: Magical AC!2
+  stats:
+    Available To: ALL bar Priest
+    Cost: "+150"
+  description: Innate, from +1

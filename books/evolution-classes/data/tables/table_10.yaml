@@ -1,62 +1,85 @@
 # yaml-language-server: $schema=../../../lib/schemas/ability-table.schema.json
-- index: Resistance!Spirit Bolt!2nd
-  available: ALL
-  cost: 30
+- title: 2nd Resistance to Spirit Bolt miracles
+  index: Resistance!Spirit Bolt!2nd
+  stats:
+    Available To: ALL
+    Cost: 30
   description: 2nd Resistance to Spirit Bolt miracles
-- index: Vitae Perception
-  available: ALL
-  cost: 40
+- title: Vitae Perception
+  index: Vitae Perception
+  stats:
+    Available To: ALL
+    Cost: 40
   description: |-
-    Vitae Perception – 10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. Costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.
-- index: Resistance!Causing!2nd
-  available: ALL
-  cost: 50
+    10 second Y/N discern used on the corpse or, in the case of magical creatures which leave no bodies the place where they died. Costs 1 tblp casting damage. This damage can be taken against casting stamina. If the target has vitae remaining the answer is Yes. If the target has no vitae remaining or never had any the answer is No.
+- title: 2nd Resistance to Causing miracles
+  index: Resistance!Causing!2nd
+  stats:
+    Available To: ALL
+    Cost: 50
   description: 2nd Resistance to Causing miracles
-- index: Resistance!Touch of Death!2nd
-  available: ALL
-  cost: 50
-  description: |-
-    2nd Resistance to Touch of Death and Suspend Life. Touch of Death now goes to Cause Grievous, and Suspend Life to Cause Serious.
-- index: 'Survival!1: Mercenary'
-  available: ALL
-  cost: 50
-  description: |-
-    Survival of a Mercenary – From Enhanced Rebirth upon rebirthing may now choose to retain 10% of their points.
-- index: Utilise!Neuronic Items
-  available: ALL
-  cost: 50
+- title: 2nd Resistance to Touch of Death and Suspend Life
+  index: Resistance!Touch of Death!2nd
+  stats:
+    Available To: ALL
+    Cost: 50
+  description: Touch of Death now goes to Cause Grievous, and Suspend Life to Cause Serious.
+- title: Survival of a Mercenary
+  index: "Survival!1: Mercenary"
+  stats:
+    Available To: ALL
+    Cost: 50
+  description: From Enhanced Rebirth upon rebirthing may now choose to retain 10% of their points.
+- title: Utilise Neuronic Items
+  index: Utilise!Neuronic Items
+  stats:
+    Available To: ALL
+    Cost: 50
   description: |-
     From Active (including 10 innate neuronic penetrations) and Passive Neuronic Trees gains Utilise Neuronic Items.
-- index: Immunity!Dying Effects
-  available: ALL
-  cost: 90
+- title: Immunity to all Dying Effects
+  index: Immunity!Dying Effects
+  stats:
+    Available To: ALL
+    Cost: 90
   description: |-
-    Immunity to all Dying Effects. Must have Immunity to Bless/Curse and Resistance to Avenging Spirit. This means that upon taking a dying effect and becoming aware of what it is they may, instead of taking the dying effect, choose to be unconscious for 5 minutes. It should be noted the choice must be made at the point of taking the dying effect, not after working out how much damage it might do.
-- index: Strength!1st
-  available: ALL
-  cost: 100
-  description: +1 (total) Strength
-- index: Traitor's Shield
-  available: ALL
-  cost: 150
+    Must have Immunity to Bless/Curse and Resistance to Avenging Spirit. This means that upon taking a dying effect and becoming aware of what it is they may, instead of taking the dying effect, choose to be unconscious for 5 minutes. It should be noted the choice must be made at the point of taking the dying effect, not after working out how much damage it might do.
+- title: +1 Strength
+  index: Strength!1st
+  stats:
+    Available To: ALL
+    Cost: 100
+  description: Total
+- title: Traitor's Shield
+  index: Traitor's Shield
+  stats:
+    Available To: ALL
+    Cost: 150
   description: |-
-    Traitor's Shield, 6pt non cumulative damage reduction to first three blows to the back in each combat, only works if the character was genuinely unaware of the existence of the assailant.
-- index: Determination
-  available: ALL
-  cost: 300
+    6pt non cumulative damage reduction to first three blows to the back in each combat, only works if the character was genuinely unaware of the existence of the assailant.
+- title: Determination
+  index: Determination
+  stats:
+    Available To: ALL
+    Cost: 300
   description: |-
-    Determination, instead of suffering a listed stopping effect, character takes 6 tblp, even if immune to the stopping effect
-- index: Determination!Enhanced
-  available: ALL
-  cost: "+40"
+    Instead of suffering a listed stopping effect, character takes 6 tblp, even if immune to the stopping effect
+- title: Enhanced Determination
+  index: Determination!Enhanced
+  stats:
+    Available To: ALL
+    Cost: "+40"
   description: |-
-    Enhanced Determination. When using Determination, should a character receive the same listed stopping effect simultaneously then only one use of determination is required.
-- index: Utilise Mantic Items (Spiritual)
-  available: Mancer
-  cost: 50
+    When using Determination, should a character receive the same listed stopping effect simultaneously then only one use of determination is required.
+- title: Utilise Mantic Items (Spiritual)
+  index: Utilise Mantic Items (Spiritual)
+  stats:
+    Available To: Mancer
+    Cost: 50
   description: Fully utilise spiritual side of mantic items of own alignment /colour
-- index: Utilise Spiritual Items
-  available: Mancer
-  cost: "+50"
-  description: |-
-    Utilise solely spiritual items of own alignment [from spiritual side of mantic items].
+- title: Utilise Spiritual Items
+  index: Utilise Spiritual Items
+  stats:
+    Available To: Mancer
+    Cost: "+50"
+  description: Utilise solely spiritual items of own alignment [from spiritual side of mantic items].

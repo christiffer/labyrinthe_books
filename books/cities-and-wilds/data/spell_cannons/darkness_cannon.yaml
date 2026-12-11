@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Darkness Cannon
+subtitle: "Damage: 1"
+description: Ships dealt wear by this weapon cannot turn in the direction worn this turn

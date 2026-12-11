@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Psi Soldier (3)
+subtitle: "0/2 - Neuronic"
+description: This troop’s power becomes the power of the troop it is fighting when enters combat

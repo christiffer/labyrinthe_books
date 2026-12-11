@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Leywalker (2)
+subtitle: "1/1"
+description: You always forage 1 Wood in addition to your other forages

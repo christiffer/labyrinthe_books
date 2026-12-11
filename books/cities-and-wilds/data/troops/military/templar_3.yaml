@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Templar (3)
+subtitle: "2/2 - Spiritual"
+description: Remove 1 wear from each party member at the end of combat

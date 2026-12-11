@@ -7,4 +7,4 @@ The warrior rulebook (The Warrior Handbook): the warrior classes, specialist ski
 - `data/traditions/`: the Tradition Costs and Availability by Class table (`titled-table`). The traditions are prose, in `text/traditions*.md`.
 - `data/post_8th/table_<n>/`: the abilities of each post-8th table (`power-entry`), in the order of each `_order.yaml`. The source has no Table 6. `chapters/post_8th/<n>.typ` give each table's heading and points.
 - `data/status/`: the warrior statuses (`status-entry`).
-- `data/life_scales/`, `data/life_caps/`: the appendices' tables (`titled-table`).
+- `data/life_scales/`: Appendix One's tables (`titled-table`). Appendix Two (Life Caps) includes the Basic Handbook's Life Capping text and table (#161).

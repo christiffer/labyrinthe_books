@@ -17,8 +17,6 @@
   - "/books/en-garde/data/classes/valdstayn.yaml"
   - "/books/en-garde/data/classes/warrior.yaml"
   - "/books/en-garde/data/classes/wind_dancer.yaml"
-"life_caps":
-  - "/books/en-garde/data/life_caps/maximum_tblp.yaml"
 "life_scales":
   - "/books/en-garde/data/life_scales/human.yaml"
   - "/books/en-garde/data/life_scales/elven.yaml"

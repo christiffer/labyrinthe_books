@@ -18,7 +18,7 @@ sections:
         requirement: 1st level
         benefits: |-
           - Standing against the darks ~ Members gain either + 1 MAC vs Red/Blue/Green/Brown magic or + 1 SAC vs Evil.
-          - Ward against the darks 1/day ~ Grants the user 1/2 effect one of: fire, Electricity, green mana, or brown mana for 5 minutes.
+          - Ward against the darks 1/day ~ Grants the user 1/2 effect against one of: fire, Electricity, green mana, or brown mana for 5 minutes.
           - Never act without reason – Acts as per a discipline innate, but only lasts for 30 seconds.
       - tier: Intermediate
         requirement: 250 points
@@ -29,7 +29,7 @@ sections:
       - tier: Advanced
         requirement: 1,000 points
         benefits: |-
-          - Shield against the Enemy 1/day ~ Acts as a mantic Shield against the dark but only applies vs damage from Red, Blue, Green, Brown or evil spirit damage. ~
+          - Shield against the Enemy 1/day ~ Acts as a mantic Shield against the dark but only applies vs damage from Red, Blue, Green, Brown or evil spirit damage.
           - Gains a second never act without reason.
           - Gains a second ward against the darks.
   - label: Guild Statuses

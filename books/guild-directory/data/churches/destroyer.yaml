@@ -14,7 +14,7 @@ sections:
     table:
       columns: [Level, Miracles]
       rows:
-        - [1st, "Halt, Lesser Wings of Darkness, Soul’s Hunger, Millie’s Detect Spirits"]
+        - [1st, "Halt, Lesser Wings of Darkness, Soul’s Hunger, Milly’s Detect Spirits"]
         - [2nd, "Cause Wound, Spirit of Seeing and Hearing"]
         - [3rd, "Cure Serious Wounds, Protection from Spirits, Spirit Shield, Writhe, Force of Will"]
         - [4th, "Cause Disease, Spirit Bolt"]

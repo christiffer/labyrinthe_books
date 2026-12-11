@@ -2,11 +2,11 @@
 
 ### Class-granted Dexterity
 
-Dexterity AC granted by any class, such as Pathfinder, Kensai or Rogue, will not ‘stack’ with granted from another such class; for example, if a Pathfinder multiclasses Thug he will not gain any additional Dexterity AC. Only the highest DAC from a class is used, in a similar manner to life calculations.
+Dexterity AC granted by any class, such as Pathfinder, Kensai or Rogue, will not ‘stack’ with that granted from another such class; for example, if a Pathfinder multiclasses Thug he will not gain any additional Dexterity AC. Only the highest DAC from a class is used, in a similar manner to life calculations.
 
 ### Casting Languages
 
-All verbals are generally spoken in the common tongue, and anyone listening is likely to be able to understand them it is worth noting that as well as (or in the case of neuronics, instead of) the spoken verbal, there is also the requirement for the out-of-character declaration of the effect cast, where you say "Total Heal" or whatever to let people know what just happened. Any character who can speak and listen could theoretically know spell verbals and so on, but in most cases you wouldn't expect someone who can't cast them to be word-perfect - use common sense as to what your character background would suggest you know.
+All verbals are generally spoken in the common tongue, and anyone listening is likely to be able to understand them. It is worth noting that as well as (or in the case of neuronics, instead of) the spoken verbal, there is also the requirement for the out-of-character declaration of the effect cast, where you say "Total Heal" or whatever to let people know what just happened. Any character who can speak and listen could theoretically know spell verbals and so on, but in most cases you wouldn't expect someone who can't cast them to be word-perfect - use common sense as to what your character background would suggest you know.
 
 ### Combat System
 

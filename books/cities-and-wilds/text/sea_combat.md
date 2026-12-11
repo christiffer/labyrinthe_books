@@ -14,11 +14,11 @@ You must provide six orders whenever you are required to give them. These can be
 
 *Turn to Port/Starboard:* Turn 90 degrees to Port or to Starboard.
 
-The enemy will also issue six orders (bear in mind that some monsters may have access to other orders not listed here…). During the next hostile action phase, these orders are carried out simultaneously. If, at the end of the six orders, all opposing actors have been defeated, the other actor is the victor and sea combat ends; if not, new orders are issued and the combat will continue next turn.
+The enemy will also issue six orders (bear in mind that some monsters may have access to other orders not listed here…). During the next ***hostile action phase***, these orders are carried out simultaneously. If, at the end of the six orders, all opposing actors have been defeated, the other actor is the victor and sea combat ends; if not, new orders are issued and the combat will continue next turn.
 
 While in Sea Combat, actors in the combat manoeuvre around each other relatively, with one of your combat quadrants always overlapping with one of theirs. When combat begins, you will be shown your ship in relation to any enemies. You cannot leave an enemy’s combat quadrant without successfully escaping, and so any Move orders that would do so simply have no effect.
 
-### Example
+<u>Example</u>
 
 If you took the Raid action on an enemy ship in the top right quadrant facing the same direction as you, you would enter Sea Combat with them in your quadrant 2 while you would be in their quadrant 3. If you issued the Move order, you would move to their quadrant 1, and they would be in your quadrant 4. If they also issued the Move order, you would both stay relative to one another.
 

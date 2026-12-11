@@ -16,7 +16,8 @@ description: |-
   The three runes are:
 
   | Fear | Paralysis | Insanity |
-  | --- | --- | --- |
+  | :-: | :-: | :-: |
+  | <glyph font="Spirit Runes" shape="triangle">F</glyph> | <glyph font="Spirit Runes" shape="triangle">P</glyph> | <glyph font="Spirit Runes" shape="triangle">I</glyph> |
 
   The classes of Runes of Power are Runes of Transgression and Runes of Disturbance, these are classified according to their location and the conditions required to trigger them.
 

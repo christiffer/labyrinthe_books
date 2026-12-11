@@ -12,6 +12,8 @@
   - "/books/words-from-above/data/classes/basic/battle_priest.yaml"
   - "/books/words-from-above/data/classes/basic/crusading_priest.yaml"
   - "/books/words-from-above/data/classes/basic/spiritual_warrior.yaml"
+"faiths":
+  - "/books/words-from-above/data/faiths/torsland_dales_local_gods.yaml"
 "innates":
   - "/books/words-from-above/data/innates/innate_abilities.yaml"
 "life_scales":

@@ -89,6 +89,10 @@
   - "/books/en-garde/data/post_8th/table_10/contra_mastery_vs_weapons.yaml"
   - "/books/en-garde/data/post_8th/table_10/armoured_defence.yaml"
   - "/books/en-garde/data/post_8th/table_10/darkbanes_body_building_classes.yaml"
+  - "/books/en-garde/data/post_8th/table_10/contra_mastery_weapons.yaml"
+  - "/books/en-garde/data/post_8th/table_10/parry_more.yaml"
+  - "/books/en-garde/data/post_8th/table_10/predictable_foe.yaml"
+  - "/books/en-garde/data/post_8th/table_10/telling_blow.yaml"
 "post_8th/table_11":
   - "/books/en-garde/data/post_8th/table_11/true_armour_mastery.yaml"
   - "/books/en-garde/data/post_8th/table_11/really_knowing_the_enemy.yaml"
@@ -112,6 +116,7 @@
   - "/books/en-garde/data/post_8th/table_12/warhaft_of_the_host.yaml"
   - "/books/en-garde/data/post_8th/table_12/greater_shield_mastery.yaml"
   - "/books/en-garde/data/post_8th/table_12/champions_armour.yaml"
+  - "/books/en-garde/data/post_8th/table_12/supernatural_accuracy.yaml"
 "post_8th/table_2":
   - "/books/en-garde/data/post_8th/table_2/third_weapon_mastery_bow.yaml"
   - "/books/en-garde/data/post_8th/table_2/fourth_weapon_mastery_bow.yaml"
@@ -288,6 +293,7 @@
   - "/books/en-garde/data/post_8th/table_9/tempo_of_battle.yaml"
   - "/books/en-garde/data/post_8th/table_9/mystical_rages.yaml"
   - "/books/en-garde/data/post_8th/table_9/knights_armour.yaml"
+  - "/books/en-garde/data/post_8th/table_9/defensive_stance.yaml"
 "skills":
   - "/books/en-garde/data/skills/availabilities.yaml"
 "status":

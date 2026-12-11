@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Predictable Foe"
+stats:
+  Cost: "50* (Max 3)"
+  Available To: "1st Class Warrior, 1st Class Kensai, 1st Class Monk, 1st Class Duellist, Post 6th Battlemaster"
+description: '1/day vs one target gains [Target Prediction](#target-prediction) (as Archer ability) for 5 minutes.'

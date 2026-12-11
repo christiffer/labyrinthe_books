@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Pass without Trace
+stats:
+  Level: 3
+  Range: Touch
+  Duration: 15 minutes
+  Pre Requisites: None
+  Fields: Any Terrain, chosen when purchased
+  Verbal: “May I/you pass through this place without a trace”
+description: |-
+  **Notes:** This may be cast on self, or anyone under a [joining](#joining) evocation. For the duration the recipient gains immunity to acute hearing and sniff.

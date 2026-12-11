@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Armour of the Dragons"
+stats:
+  Level: 2
+  Colour: "Own Colour"
+  Range: "Self"
+  Duration: "5 minutes"
+  Verbal: "“Let the Dragon of (B) enfold me in his/her armour.”"
+description: |-
+  **Description:** Grants the caster +2 MAC vs the opposite colour of magic (EG A red wizard gains MAC vs Green). This spell does not stack with itself.

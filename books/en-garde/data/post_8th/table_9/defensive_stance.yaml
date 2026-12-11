@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Defensive Stance"
+stats:
+  Cost: "75* (Max 2)"
+  Available To: "1st Class Warrior Subclass"
+description: '1/day Grants 12 points off all weapon blows while able to move for 5 minutes. During this time max damage is reduced to zero, and is reduced to triple for 15 minutes after the innate ends.'

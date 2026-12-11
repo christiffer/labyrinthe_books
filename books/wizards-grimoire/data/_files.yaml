@@ -16,6 +16,9 @@
   - "/books/wizards-grimoire/data/classes/warlock_specialists.yaml"
   - "/books/wizards-grimoire/data/classes/stackable_glyphs.yaml"
   - "/books/wizards-grimoire/data/classes/opposites.yaml"
+"grimoire/any_colour":
+  - "/books/wizards-grimoire/data/grimoire/any_colour/armour_of_the_dragons.yaml"
+  - "/books/wizards-grimoire/data/grimoire/any_colour/blade_of_the_dragon.yaml"
 "grimoire/black":
   - "/books/wizards-grimoire/data/grimoire/black/mortality.yaml"
   - "/books/wizards-grimoire/data/grimoire/black/blindness.yaml"
@@ -415,6 +418,9 @@
   - "/books/wizards-grimoire/data/post_8th/table_10/twilights_disenchantment.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_10/sword_of_furious_flames.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_10/bright_blade.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_10/drain_the_power.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_10/the_dragons_gift.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_10/targeted_for_destruction.yaml"
 "post_8th/table_11":
   - "/books/wizards-grimoire/data/post_8th/table_11/invoke_dragon.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_11/strike_the_elements.yaml"
@@ -562,6 +568,9 @@
   - "/books/wizards-grimoire/data/post_8th/table_9/enhanced_metal_resistance.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_9/elemental_warlord.yaml"
   - "/books/wizards-grimoire/data/post_8th/table_9/elemental_master.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_9/mana_returned.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_9/form_of_the_elemental.yaml"
+  - "/books/wizards-grimoire/data/post_8th/table_9/reclaim_the_power.yaml"
 "spells/black":
   - "/books/wizards-grimoire/data/spells/black/extinguish_touch.yaml"
   - "/books/wizards-grimoire/data/spells/black/extinguish_range.yaml"

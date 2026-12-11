@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Light within"
+stats:
+  Available To: "Post 6th Spiritual Celebrant (only available to 1st class priests)"
+  Cost: "75pts* Max: 2"
+description: |-
+  The priest may cast a [rite of the bright god](#rite-of-the-bright-god) using themselves as the focus. The benefits will only extend 30ft around them, rather than the normal mile. Additionally the duration is reduced to one hour, usable 1/day.

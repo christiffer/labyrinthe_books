@@ -288,51 +288,41 @@
         }
       }
     },
-    "typst@0.15.0": {
-      "last_modified": "2026-07-08T21:13:06Z",
-      "resolved": "github:NixOS/nixpkgs/389ed85304b281ca7f306cf8a1eb4378651ca44e#typst",
+    "typst@0.15.1": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#typst",
       "source": "devbox-search",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/696g01wqck7cl8g46x01vwwlp44yv7js-typst-0.15.0",
+              "path": "/nix/store/2bykywf7vxc8a570g1k6jr0vip29nb79-typst-0.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/696g01wqck7cl8g46x01vwwlp44yv7js-typst-0.15.0"
+          "store_path": "/nix/store/2bykywf7vxc8a570g1k6jr0vip29nb79-typst-0.15.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cs51yy3n6gf7vn4fgcriga17w48793h0-typst-0.15.0",
+              "path": "/nix/store/qqz2wwx5j0k7ak3399nj6h1h52qafkcr-typst-0.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cs51yy3n6gf7vn4fgcriga17w48793h0-typst-0.15.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/6pm5z01y3flsxch1p1vcrkmisqgiax2b-typst-0.15.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/6pm5z01y3flsxch1p1vcrkmisqgiax2b-typst-0.15.0"
+          "store_path": "/nix/store/qqz2wwx5j0k7ak3399nj6h1h52qafkcr-typst-0.15.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8k45s27wdvynygn8vdkbqv8mjchqz8xk-typst-0.15.0",
+              "path": "/nix/store/rpjxn318l71vbv20c6m06ia97s7hxfyz-typst-0.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8k45s27wdvynygn8vdkbqv8mjchqz8xk-typst-0.15.0"
+          "store_path": "/nix/store/rpjxn318l71vbv20c6m06ia97s7hxfyz-typst-0.15.1"
         }
       }
     },

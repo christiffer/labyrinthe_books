@@ -8,7 +8,7 @@ This repository contains Typst source files for the Labyrinthe live role-playing
 
 ## Build Commands
 
-The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind, python for scripts/changes.py) is managed by Devbox (`devbox.json`). ImageMagick and Ghostscript, which only authoring needs (book covers), have a Devbox project of their own, `scripts/authoring/`, so that CI doesn't install them: `scripts/authoring.sh <command> …` runs one (`devbox run magick …` for ImageMagick). Always build through Devbox so system fonts don't leak into the PDF:
+The toolchain (pinned typst, pre-commit, Liberation fonts, poppler, yq, typstyle, yamlfmt, check-jsonschema, pagefind, libwebp and woff2 for the site's covers and fonts, python for scripts/changes.py) is managed by Devbox (`devbox.json`). ImageMagick and Ghostscript, which only authoring needs (book covers), have a Devbox project of their own, `scripts/authoring/`, so that CI doesn't install them: `scripts/authoring.sh <command> …` runs one (`devbox run magick …` for ImageMagick). Always build through Devbox so system fonts don't leak into the PDF:
 ```sh
 devbox run build                       # all books -> build/<book>.pdf
 devbox run build evolution-classes     # one book (the folder name under books/)
@@ -127,6 +127,8 @@ When two books print the same text, one file holds it and the other books includ
 
 ### Web site (#20)
 `books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books. It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks and turn `grid` into a CSS grid; anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.
+
+Page weight (#172): Typst writes the covers and the theme's fonts at full size, and `scripts/site.sh` replaces them with WebP copies of each raster cover (`cover-300/600/900.webp`, which the pages offer as a `srcset`) and WOFF2 fonts. `site.typ` names those only when `site.sh` passes `--input cover-widths=…` and `woff2=1`; `--watch` serves the originals. The search script loads with `defer`, so it doesn't hold up the page.
 
 ### Dependencies
 `@preview/in-dexter:0.7.2` for the index. Import it only through `books/lib/index.typ`.

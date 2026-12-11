@@ -2,7 +2,7 @@
 title: Universal Healing
 columns: [Level, Alignment, Miracle]
 rows:
-  - ["1sp", "Good", "Cure Light Wound"]
+  - ["1sp", "Good", "Cure Wound"]
   - ["2sp", "Good", "Cure Serious Wounds"]
   - ["3sp", "Good", "Cure Disease"]
   - ["4sp", "Good", "Heal"]

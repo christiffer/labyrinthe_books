@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
+title: Other Table 3
+prerequisite: 250pts
+entries:
+  - title: Weaver Mage Robes MAC2
+    stats:
+      Available To: Clan Cawsell weaver mages
+      Cost: 50
+    description: |-
+      Increases the protection provided by their embroidered robes to MAC2 (total), as described for [Clan Cawsell](#clan-cawsell-and-the-weaver-mages). MAC non-stacking with item MAC.

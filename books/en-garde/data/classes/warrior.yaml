@@ -29,10 +29,10 @@ tables:
   - title: Warrior Specialist Skills
     columns: ["", ""]
     rows:
-      - [1st Weapon Mastery, Unarmed Combat]
-      - [Smithing, Enhanced Reflexes]
-      - [+6/2 Stamina, Cold Rage]
-      - [War Cry, Athletic Training]
+      - [1st Weapon Mastery, Smithing]
+      - [Enhanced Reflexes, +6/2 Stamina]
+      - [Cold Rage, War Cry]
+      - [Athletic Training, ""]
 post_8th: |-
   Warriors may buy abilities as per Warrior.\
   Warriors may buy abilities as per Warrior Subclass.

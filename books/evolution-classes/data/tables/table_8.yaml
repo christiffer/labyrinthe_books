@@ -94,7 +94,7 @@
     Available To: ALL bar Wizard
     Cost: "+125"
   description: |-
-    Unarmed attacks reduced from -6 pts damage to -9pts damage. O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
+    O-class weapon attack reduced by -3 pts damage. Must have Distancing Combat and use a B-class weapon
 - title: Enhanced Discern Outlaw
   index: Discern Outlaw!Enhanced
   stats:

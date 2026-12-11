@@ -18,6 +18,10 @@
       "description": "The cover image, relative to the book's folder.",
       "type": "string"
     },
+    "cover_background": {
+      "description": "true: the PDF's cover page has the cover image as its full-page background, with the logo and title over its middle (for art drawn around a space for the title, like Cities and Wilds' map). Default false: the art above the logo and title.",
+      "type": "boolean"
+    },
     "chapters": {
       "description": "The chapters in book order: the names of files in chapters/ without .typ. \"index\" is the book's index (PDF only; the site has search instead).",
       "type": "array",

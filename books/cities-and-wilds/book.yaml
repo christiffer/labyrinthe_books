@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../lib/schemas/book.schema.json
 title: "Cities and Wilds"
 cover: assets/cover.jpeg
+cover_background: true
 source: Cities and Wilds/Cities and Wilds.pdf
 chapters:
   - intro

@@ -10,4 +10,4 @@ The prose chapters are `text/<chapter>.md`. The data, each folder in the source'
 - `data/troops/military/`, `data/troops/scouting/`, `data/troops/naval/`: the troops (`stat-entry`).
 - `data/ships/`, `data/weaponry/`, `data/spell_cannons/`: the ships and their weapons (`stat-entry`).
 
-The cover is page 1's map without its title text: the page's paper texture with the map (an image and its mask) composited over it, rather than the output of `scripts/new-book.sh`.
+The cover (`cover_background: true`: the whole cover page, with the logo and title over the middle of the map, as the source prints it) is page 1's map without its title text: the page's paper texture with the map (an image and its mask) composited over it, rather than the output of `scripts/new-book.sh`.

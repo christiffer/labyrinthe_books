@@ -47,7 +47,7 @@ books/
     theme.typ              the Labyrinthe look (#93): colours, fonts, display(); the site's theme.css
     schemas/*.schema.json  JSON Schema per data type (class, ability/cost/level table) and book.yaml
     site.css               the web site's stylesheet
-    assets/labyrinthe.jpeg
+    assets/labyrinthe.jpeg   the logo (labyrinthe.png: without its white ground, over cover art)
   site.typ                 the web site: every book as HTML (Typst bundle export)
   <book>/
     book.yaml              title, cover, chapter order (read by the PDF and the site)
@@ -64,7 +64,7 @@ books/
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
 - Inside a book, use relative paths: `yaml("../data/costs/any.yaml")`, `image("assets/cover.jpeg")`.
-- In `book.yaml`, `cover` is relative to the book's folder, and `chapters` names files in `chapters/` (without `.typ`), plus `index` for the index chapter.
+- In `book.yaml`, `cover` is relative to the book's folder (`cover_background: true` makes it the cover page's full-page background, the logo and title over its middle), and `chapters` names files in `chapters/` (without `.typ`), plus `index` for the index chapter.
 
 ### Auto-included data folders
 Typst can't list directories, so `scripts/generate.sh` writes `books/<book>/data/_files.yaml`. It maps every data folder (`"costs"`, `"races/elves"`, …) to its files as root-relative paths, in natural-sort order (`table_2` before `table_10`) or in the order of the folder's `_order.yaml`. Chapters read it with `yaml("../data/_files.yaml")` and the helpers in `books/lib/data.typ`:

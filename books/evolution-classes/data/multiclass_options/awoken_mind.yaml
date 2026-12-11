@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: The Awoken Mind
+description: |-
+  This class is available to: Any neuronic first class
+levels:
+  - level: 1
+    description: |-
+      Can no longer meditate/regain neuronics except through this class and supreme sacrifice.\
+      Gains an empty pool of 2 "Neuronic Reserves" per level. This regens at a rate of 1 per hour. The pool can be used to regain innates of a characters base class neuronics. This takes 30 seconds concentration per innate being regains and costs 1 NR per 3 TBLP (base cost) of the Neuronic.
+  - level: 2
+    description: Pool now regenerates at 1 per 30 minutes
+  - level: 3
+    description: |-
+      The pool can now be used to regain innates of any published neuronic owned.\
+      The time taken to regain an innate is reduced to 15 seconds
+  - level: 4
+    description: Pool now regenerates at 1 per 15 minutes
+  - level: 5
+    description: |-
+      Pool now regenerates at 1 per 10 minutes\
+      The time taken to regain an innate is reduced to 10 seconds
+  - level: 6
+    description: Pool now regenerates at 1 per 5 minutes

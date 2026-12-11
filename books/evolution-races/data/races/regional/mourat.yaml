@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Mourat
+description: |-
+  Players may freely start characters from the Realm of Mourat, an island of jungle in the archipelago between Bildteve and Ishma. They may be Mouratian human, or any of the specific races listed below.
+
+  ### Mouratian Humans
+
+  The human population consists of three tribes named after the spirits that they worship: the Jaguar, the Python and the Eagle. They have the following benefits and restrictions:
+
+  - They must have appropriate Aztec-style costume and roleplay.
+  - All characters lose the ability to utilise any form of magical item unless noted.
+  - Mouratian humans gain the ability to utilise one spiritual item appropriate to their alignment per 4 levels (Priest-classes gain utilise spiritual items as normal).
+  - Characters may not join open guilds (other than those specifically restricted to Mourat) until they reach T:8 where they may gain Basic tier benefits. They gain Intermediate tier on T:10 and Advanced tier on T:11.
+  - Priests of Mourat may construct their own miracle lists as per [hermit](#words-from-above:hermit-priests), but they must be of any lawful alignment.
+
+  ### Wizards of Mourat
+
+  Players may play wizards of fire, air, earth or water from the Realm of Mourat. They do not gain utilise spiritual item, having turned their backs on their patrons, but can use magical items.
+
+  ### Minions of the Decadence
+
+  Players may start minions of the Decadence. They discern as a Servant of Decadence, (level 1 undead) initially, rising to their resistance level to spirits -3. They are immune to flesh and blood fx and are fully affected by miracles that affect the undead, including dismissal. Despite this, they are otherwise as (Mouratian) human in all ways and gain no further benefits or disadvantages.
+
+  ### The Verdant Heart
+
+  Players may start members of the Verdant Heart. They gain the following benefits and restrictions:
+
+  - Life scales and abilities are as [Alfar](#alfar) but have no spirit and gain +1 PAC at 6th, rather than +1 DAC
+  - They may wear no more than stiff leather armour
+  - They should have make-up of heavy browns and greens and aim for a generally plant-like appearance.
+  - They may be Warriors, Rangers, Thugs, Pathfinders, Leywalkers, Forest Guardians or Druids (Thugs have life-scale as per alfar forest guardian (47/16 at 8th)
+  - As noted above, they cannot use magical items, but being spiritless beings they do not gain the ability to utilise spirit items

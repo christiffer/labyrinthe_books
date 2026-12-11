@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Evade
+stats:
+  Cost: '30pts* (Max 3)'
+  T: 7
+  Available To: Any 1st class Scout subclass, including Wayfinder, Rogues, Ley-Walkers etc.
+description: |-
+  Requires 6 levels in [Combat Wary](#combat-wary) skill. 1/day allows the user to apply Combat Wary to a single blow even if it has been used in the last 5 minutes. Must be declared within 2 seconds of the blow.

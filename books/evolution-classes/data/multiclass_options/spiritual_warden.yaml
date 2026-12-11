@@ -8,7 +8,7 @@ levels:
       Gains +3 spirits /level solely for the use of Warding Tree and Sphere miracles, these spirits are not cumulative with any other multi-class, **OR** gains 4 spirits /level of innates chosen at the start of the day from any Warding Tree or Sphere miracle possessed.
   - level: 2
     description: |-
-      Expertise: Spirit Shield; Spirit Shield [3 spirit handbook miracle] when cast now lasts 60 minutes rather than 15 minutes.
+      Expertise: Spirit Shield; [Spirit Shield](#words-from-above:spirit-shield) [3 spirit handbook miracle] when cast now lasts 60 minutes rather than 15 minutes.
   - level: 3
     description: |-
       -1 Spirit cost casting handbook Warding Tree miracles, non cumulative with any other reduction in spirit cost. Minimum 1 spirit. This reduction may be used by spirit warriors and wayfinders when assigning innates using spirits in this class or similar.

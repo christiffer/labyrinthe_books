@@ -12,7 +12,9 @@ file that differs from OLD_BOOKS with its changes marked word by word:
                    ("/books/...", shared content or an image) is never
                    marked; one added or removed in a list is replaced by its
                    file's data, marked
-  text/*.md        Markdown prose
+  text/*.md        Markdown prose. An include line (<!-- include: … -->, here
+                   or in a data string) added or removed is replaced by the
+                   text it includes, marked
   chapters/*.typ   the prose lines of chapters (code lines are left alone)
 
 A deletion is wrapped in U+E001 … U+E002 and an insertion in U+E003 … U+E004.
@@ -41,7 +43,9 @@ CHANGED = INS[0] + INS[1]
 
 # `_` is markup, not part of a word. A Markdown link's destination, "](#target)"
 # (a reference, books/lib/refs.typ) or "](url)", is one token, and markup.
-TOKEN = re.compile(r"\\.|\]\([^()\s]*\)|[^\W_]+|\s+|.", re.S)
+# An include line (shared content, books/lib/markdown.typ) is one token too.
+INCLUDE = re.compile(r"<!-- include: (/books/\S+?)(?:#([\w-]+))? -->")
+TOKEN = re.compile(r"<!-- include: /books/\S+? -->|\\.|\]\([^()\s]*\)|[^\W_]+|\s+|.", re.S)
 
 # Characters that are markup, not text, when not escaped. A marked run never
 # contains them: they stay outside the markers (insertions) or are dropped
@@ -106,8 +110,24 @@ def wrap_line(text, op, kind):
     return "".join(out)
 
 
+def expand_includes(text, op):
+    """An include line added or removed: the text it includes, from the new or
+    the old tree, so that it shows as inserted or deleted. (A marked include
+    line would no longer name its file.)"""
+    def text_of(m):
+        src = ROOTS[op] / Path(m.group(1)).relative_to("/books")
+        if not src.is_file():
+            return m.group(0)
+        if m.group(2) is None:
+            return src.read_text(encoding="utf-8").rstrip()
+        return str((load_yaml(src) or {}).get(m.group(2), ""))
+    return INCLUDE.sub(text_of, text) if op in ROOTS else text
+
+
 def wrap(text, op, kind, at_line_start):
     """Mark changed text that may span lines; newlines stay unmarked."""
+    if kind == "md":
+        text = expand_includes(text, op)
     out = []
     for i, line in enumerate(text.split("\n")):
         if i > 0:

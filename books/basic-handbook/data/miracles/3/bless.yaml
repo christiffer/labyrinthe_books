@@ -9,15 +9,15 @@ stats:
   Duration: "24 hours"
   Verbal: "“Spirits of light, I call upon thee to bless this person / item here. ”"
 description: |-
-  **Description:** The effects of this miracle are as in the Temporary Bless miracle with the following changes.
+  **Description:** The effects of this miracle are as in the [Temporary Bless](#temporary-bless) miracle with the following changes.
 
   1\) The duration is 24 hours, except when a Hospitaller of 6th level or higher casts this miracle. When this happens the miracle's effects can be permanent - the bless must be countersigned by the game system management.
 
   2\) If the recipient performs an evil act or has an evil spirit then the Bless is reversed.
 
-  3\) This miracle overrides a Temporary Curse i. e. the Temporary Curse on the recipient is cancelled. Also a Temporary Curse will have no effect on a blessed character.
+  3\) This miracle overrides a [Temporary Curse](#temporary-curse) i. e. the Temporary Curse on the recipient is cancelled. Also a Temporary Curse will have no effect on a blessed character.
 
-  4\) This miracle cancels the effects of a Curse miracle. However since some Blesses and Curses are more potent than others then the procedure is slightly complicated as shown below.
+  4\) This miracle cancels the effects of a [Curse](#curse) miracle. However since some Blesses and Curses are more potent than others then the procedure is slightly complicated as shown below.
 
   a) When a Hospitaller (of any level) casts a Bless on a cursed character then the curse is cancelled. This is the rule for a Hospitaller cancelling even permanent Curses.
 

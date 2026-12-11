@@ -9,4 +9,4 @@ stats:
   Duration: "30 minutes"
   Verbal: "“Spirits, reveal to me the truth!”"
 description: |-
-  **Description:** The effects of this miracle are as in the Detect Lie miracle, except that a Conceal Lie miracle does not work against it. For the duration of the miracle the priest recognises any and all lies spoken by someone with a spirit.
+  **Description:** The effects of this miracle are as in the [Detect Lie](#detect-lie) miracle, except that a [Conceal Lie](#conceal-lie) miracle does not work against it. For the duration of the miracle the priest recognises any and all lies spoken by someone with a spirit.

@@ -16,7 +16,7 @@ Intelligent undead, E.G. Wraiths and Wights, that are under the influence of a C
 
 ### Undead Communication
 
-Zombies, Skeletons, Ghouls, Wraiths and Wights cannot speak normally. Zombies often groan or moan continuously, while ghouls hiss and slaver and wraiths and Wights typically make a faint hissing sound, but these are not true communication. The miracle Talk to Spirit however enables the priest to obtain one-word answers. This can be invaluable in obtaining the undead's summoning name or if it is a non-standard variety the name that needs to be used to control or dismiss it. For further information on the specific undead type the reader should consult the relevant undead creation miracle.
+Zombies, Skeletons, Ghouls, Wraiths and Wights cannot speak normally. Zombies often groan or moan continuously, while ghouls hiss and slaver and wraiths and Wights typically make a faint hissing sound, but these are not true communication. The miracle [Talk to Spirit](#talk-to-spirit) however enables the priest to obtain one-word answers. This can be invaluable in obtaining the undead's summoning name or if it is a non-standard variety the name that needs to be used to control or dismiss it. For further information on the specific undead type the reader should consult the relevant undead creation miracle.
 
 ### Undead Resistance Levels
 

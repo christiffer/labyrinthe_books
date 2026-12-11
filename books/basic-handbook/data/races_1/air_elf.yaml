@@ -3,5 +3,5 @@ note: '**Alignments:** LG, LN & LE'
 columns: [Lvl, Ability]
 rows:
   - [2, Body of Air 1 / Level]
-  - [3, May cast *Jump (Self)* 1 / 2 Levels]
+  - [3, "May cast *[Jump (Self)](#jump-self)* 1 / 2 Levels"]
   - [6, May cast *Walk On Air (Self)* 1 / 2 Levels]

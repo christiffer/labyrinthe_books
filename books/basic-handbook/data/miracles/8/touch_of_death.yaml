@@ -9,7 +9,7 @@ stats:
   Duration: ""
   Verbal: "“Spirits of darkness, come hither at mine call, for here is death and a haven for you all. Spirits of evil and powers of night, I demand of thee by my power and my might, a death I require, a killing as of old, a slaying most swift, a body stiff and cold, by my powers and the powers of evil, I command that you shall die!”"
 description: |-
-  **Description:** The effects of this miracle are as in the Suspend Life miracle except that if used successfully the victim is instantly killed. A character (or monster) killed by this miracle cannot benefit from a Restore Life miracle, or be restored to life in any way. This applies even should the victim have had resistances acquired post-8th to the Touch, so that they only suffer damage rather than dying outright – if this damage slays them the death is permanent. The priest must be standing in a Protection from Spirits (good) miracle whilst casting the miracle. After shouting the incantation the priest has 30 seconds to touch his victim with both hands, if he fails to do so, the miracle fails.
+  **Description:** The effects of this miracle are as in the [Suspend Life](#suspend-life) miracle except that if used successfully the victim is instantly killed. A character (or monster) killed by this miracle cannot benefit from a [Restore Life](#restore-life) miracle, or be restored to life in any way. This applies even should the victim have had resistances acquired post-8th to the Touch, so that they only suffer damage rather than dying outright – if this damage slays them the death is permanent. The priest must be standing in a [Protection from Spirits](#protection-from-spirits) (good) miracle whilst casting the miracle. After shouting the incantation the priest has 30 seconds to touch his victim with both hands, if he fails to do so, the miracle fails.
 
   If the victim has no resistance to the miracle, the priest has a 70% chance of this miracle working and an additional 10% chance for every time the victim has previously been killed. If the miracle works then the casting priest loses a level. If for any reason the miracle fails, then the priest still loses the standard 10 spirit and 10 life points, but not a level.
 
@@ -17,4 +17,4 @@ description: |-
 
   This miracle does not affect the undead.
 
-  Items of ***Touch of Death*** require a full verbal to use (cf. ***Restore Life*** above).
+  Items of ***Touch of Death*** require a full verbal to use (cf. [***Restore Life***](#restore-life) above).

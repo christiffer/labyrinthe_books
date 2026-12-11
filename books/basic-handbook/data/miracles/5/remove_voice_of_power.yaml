@@ -9,4 +9,4 @@ stats:
   Duration: "Instant"
   Verbal: "“Spirit! I command thee be free!”"
 description: |-
-  **Description:** This miracle cancels any one Voice of Power miracle that is currently affecting the target. It also removes all forms of Halt and Stasis miracles and similar.
+  **Description:** This miracle cancels any one [Voice of Power](#voice-of-power) miracle that is currently affecting the target. It also removes all forms of [Halt](#halt) and [Stasis](#stasis) miracles and similar.

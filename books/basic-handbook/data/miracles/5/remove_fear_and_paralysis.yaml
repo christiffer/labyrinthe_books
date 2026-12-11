@@ -9,4 +9,4 @@ stats:
   Duration: "Instant"
   Verbal: "“Spirits of light banish away all fear and paralysis!”"
 description: |-
-  **Description:** This miracle stops effect of a Cause Fear miracle. It will also negate the effects of any other spiritually or physically caused fear or paralysis, E.G. Paralysis caused by ghouls or similar.
+  **Description:** This miracle stops effect of a [Cause Fear](#cause-fear) miracle. It will also negate the effects of any other spiritually or physically caused fear or paralysis, E.G. Paralysis caused by ghouls or similar.

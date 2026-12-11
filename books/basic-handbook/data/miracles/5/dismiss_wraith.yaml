@@ -9,7 +9,7 @@ stats:
   Duration: "Until completed"
   Verbal: "“Spirit of wraith, I dismiss thee hence…!”"
 description: |-
-  **Description:** The effects of this miracle are as in the Dismiss Zombie miracle except that:\
+  **Description:** The effects of this miracle are as in the [Dismiss Zombie](#dismiss-zombie) miracle except that:\
   1\) One dismiss level 5 or below undead is affected.\
   2\) Once the priest has finished the "I dismiss thee hence!" part of the verbal then the undead cannot walk through walls.\
   3\) Once the priest has backed the undead up against a solid object he must approach within 9' (3 paces) of the undead and then incant - "Spirit of Evil begone" and the spirit of the undead will be forced back to the spirit realm from which it came.\

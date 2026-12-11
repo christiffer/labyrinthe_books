@@ -77,7 +77,7 @@ Smaller Communities are at risk from attacks by monsters and might suffer if a l
 
 It is possible to increase your Community’s strength and capacity by entering a CC contract. This will usually require multiple players to be in your Community, and will require some upkeep costs as it grows in comparison to a city. The scope for expansion is up to the players: you may wish to see your hamlet grow to an enormous size, or you may wish to keep your goblin camp small and efficient.
 
-Because these Communities are not necessarily within the bounds of a government, there are many potential benefits that could be applied for. These benefits will have a minimum required number of players that are active[^1] in the Community, and may include upkeep costs or initial costs that can be paid by the applying player. The costs will depend on the nature of the Community, as well as its location. For example, one desired benefit may be Outlaws can take actions that they couldn’t normally take due to their outlawhood in this Community would be cheap (or even free) in a tribal camp, but would be harder to justify in a frontier outpost for an Imperial Legion. If the number of active players in a community drops below its required level for that particular benefit, the benefit is inactive until the number of active players reaches the requirement again. None of the benefit’s upkeep costs are paid during this time and any initial set-up costs remain covered.
+Because these Communities are not necessarily within the bounds of a government, there are many potential benefits that could be applied for. These benefits will have a minimum required number of players that are active¹ in the Community, and may include upkeep costs or initial costs that can be paid by the applying player. The costs will depend on the nature of the Community, as well as its location. For example, one desired benefit may be Outlaws can take actions that they couldn’t normally take due to their outlawhood in this Community would be cheap (or even free) in a tribal camp, but would be harder to justify in a frontier outpost for an Imperial Legion. If the number of active players in a community drops below its required level for that particular benefit, the benefit is inactive until the number of active players reaches the requirement again. None of the benefit’s upkeep costs are paid during this time and any initial set-up costs remain covered.
 
 When applying for a Community, you can include a list of positions of power within the Community, and you must include a cost for other players expanding their base into your Community (this may be a nominal cost or even free, but it will likely have a cost added by the GWM to maintain game balance). You must also nominate at least one member of the Community that must give permission for bases to expand into your Community.
 
@@ -85,7 +85,7 @@ If a Community ability has a required number of players, it will only be in effe
 
 Communities cannot have any of the eight published Capital Buildings until they have a WP score (again, via CC), but they can apply for non-published ones.
 
-[^1]: Players are active if they submitted a turn on the last Main Turn.
+¹ Players are active if they submitted a turn on the last Main Turn.
 
 Existing “Communities” that already exist via the CC system will be incorporated into Boosts and will likely have a few innate abilities as part of your Boost.
 

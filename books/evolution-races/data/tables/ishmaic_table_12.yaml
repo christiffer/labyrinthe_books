@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Ishmaic Table 12
-prerequisite: 7500pts
+prerequisite: 7501pts
 entries:
   - title: The First Wind
     stats:

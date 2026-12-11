@@ -6,10 +6,10 @@
   n,
 )
 
-== Table 9 (1500pts)
+== Table 9 (1501pts)
 
 #abilities(9)
 
-== Table 10 (3000pts)
+== Table 10 (3001pts)
 
 #abilities(10)

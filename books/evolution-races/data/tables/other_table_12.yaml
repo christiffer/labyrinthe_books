@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 12
-prerequisite: 7500pts
+prerequisite: 7501pts
 entries:
   - title: Pure Humanity 3
     stats:

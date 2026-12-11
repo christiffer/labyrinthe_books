@@ -6,6 +6,6 @@
   n,
 )
 
-== Table 8 (1000pts)
+== Table 8 (1001pts)
 
 #abilities(8)

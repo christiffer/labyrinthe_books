@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Amlesian Table 3
-prerequisite: 250pts
+prerequisite: 251pts
 entries:
   - title: Word of Honour
     stats:

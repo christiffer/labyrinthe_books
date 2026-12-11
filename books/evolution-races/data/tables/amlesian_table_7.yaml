@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Amlesian Table 7
-prerequisite: 650pts
+prerequisite: 651pts
 entries:
   - title: Speak to Ancestral Spirit
     stats:

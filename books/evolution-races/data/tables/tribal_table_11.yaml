@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 11
-prerequisite: 5250pts
+prerequisite: 5251pts
 entries:
   - title: Tribal (Anti) Hero
     stats:

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 9
-prerequisite: 1500pts
+prerequisite: 1501pts
 entries:
   - title: Affinity with Nature
     stats:

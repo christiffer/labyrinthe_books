@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Spiritless Table 5
-prerequisite: 450pts
+prerequisite: 451pts
 entries:
   - title: 1st Level Innate in Both Colours
     stats:

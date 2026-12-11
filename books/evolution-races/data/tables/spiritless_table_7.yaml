@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Spiritless Table 7
-prerequisite: 650pts
+prerequisite: 651pts
 entries:
   - title: Full benefit from eating lembas of own colour
     stats:

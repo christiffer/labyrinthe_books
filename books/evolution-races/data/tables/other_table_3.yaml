@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Other Table 3
-prerequisite: 250pts
+prerequisite: 251pts
 entries:
   - title: Weaver Mage Robes MAC2
     stats:

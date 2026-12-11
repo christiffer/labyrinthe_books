@@ -5,11 +5,11 @@
 #let paths(n) = data-files(files, "post_8th/table_" + str(n))
 #let abilities(n) = ability-table(paths(n).map(load-data), n)
 
-== Table 9 (1,500pts)
+== Table 9 (1,501pts)
 
 #abilities(9)
 
-== Table 10 (3,000pts)
+== Table 10 (3,001pts)
 
 // The note printed before Shadow Play applies to it and the abilities after
 // it, so it splits the table there.
@@ -19,10 +19,10 @@
 #prose(read("../../text/post_8th_3_table_10.md"))
 #ability-table(table-10.slice(split).map(load-data), 10)
 
-== Table 11 (5,250pts)
+== Table 11 (5,251pts)
 
 #abilities(11)
 
-== Table 12 (7,500pts)
+== Table 12 (7,501pts)
 
 #abilities(12)

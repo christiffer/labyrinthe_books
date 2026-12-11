@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Spiritless Table 4
-prerequisite: 275pts
+prerequisite: 276pts
 entries:
   - title: Triple Drowe Innates
     stats:

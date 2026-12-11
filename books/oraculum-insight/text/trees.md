@@ -1,4 +1,4 @@
-Characters that are not barred from learning neuronics as a result of either their class or race may purchase the active and/or passive neuronic trees. These are on [Table 6](#table-6-600pts) post 8th and so the character must be at least 600 points to purchase them.
+Characters that are not barred from learning neuronics as a result of either their class or race may purchase the active and/or passive neuronic trees. These are on [Table 6](#table-6-601pts) post 8th and so the character must be at least 600 points to purchase them.
 
 These abilities must be learnt in order- you cannot skip any on the way, unless noted.
 

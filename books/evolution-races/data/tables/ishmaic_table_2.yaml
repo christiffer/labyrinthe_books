@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Ishmaic Table 2
-prerequisite: 200pts
+prerequisite: 201pts
 entries:
   - title: The Sixth Wind
     stats:

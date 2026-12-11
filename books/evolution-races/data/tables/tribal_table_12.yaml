@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../lib/schemas/race-table.schema.json
 title: Tribal Table 12
-prerequisite: 7500pts
+prerequisite: 7501pts
 entries:
   # Shared with En-Garde (#161).
   - /books/en-garde/data/post_8th/table_12/warhaft_of_the_host.yaml

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Master at Arms
 description: |-
-  Some Warriors have learnt to draw on their inner strength to infuse weapons with power, becoming a Master at Arms and dedicated to their chosen weapon. As they infuse their weapons with their own power the weapon becomes more and more one with the warrior, allowing them to perform greater feats with their weapon of choice. This class is open to any Monks, Kensai, Budoka, Fighters and Blade Masters who have acquired the ‘Weapon Master’ ability. Other Warrior classes may only acquire it once they have also completed the Battlemaster multi-class. This class is solely within the ‘Warrior’ bracket, it is not possible to acquire this class and be able to buy outside of the Warrior bracket. The character must be table 10 (3000pts) in order to buy this class.
+  Some Warriors have learnt to draw on their inner strength to infuse weapons with power, becoming a Master at Arms and dedicated to their chosen weapon. As they infuse their weapons with their own power the weapon becomes more and more one with the warrior, allowing them to perform greater feats with their weapon of choice. This class is open to any Monks, Kensai, Budoka, Fighters and Blade Masters who have acquired the ‘Weapon Master’ ability. Other Warrior classes may only acquire it once they have also completed the Battlemaster multi-class. This class is solely within the ‘Warrior’ bracket, it is not possible to acquire this class and be able to buy outside of the Warrior bracket. The character must be table 10 (3001pts) in order to buy this class.
 levels:
   - level: 1
     description: |-

@@ -81,3 +81,21 @@
     Available To: Mancer
     Cost: "+50"
   description: Utilise solely spiritual items of own alignment [from spiritual side of mantic items].
+- title: Immunity to Power Drain
+  index: Immunity!Power Drain
+  stats:
+    Available To: All
+    Cost: 60
+  description: From immunity non-published dispelling effects.
+- title: Immunity to Halt
+  index: Immunity!Halt
+  stats:
+    Available To: All
+    Cost: 120
+  description: Complete immunity to [Halt](#words-from-above:halt), from 3 resistances to Halt
+- title: Tempo of Power
+  index: Tempo of Power
+  stats:
+    Available To: All Power Users
+    Cost: 60* (max 2)
+  description: 1/day gains the benefits of [Tempo of Battle](#en-garde:tempo-of-battle) (warrior ability) but it applies to all supernatural power ups that are active when used.

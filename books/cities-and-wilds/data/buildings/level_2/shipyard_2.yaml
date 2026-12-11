@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Shipyard 2
+note: Must be in a coastal city
+stats:
+  Creation Cost: '+250s from Shipyard'
+  Special Output: Schooner
+  Upkeep: 10s, 1 Timber
+  Special Costs: 250s, 15 Timber, 10 Textiles
+  Toughness: 8
+  Repair Cost: 180s, 5 Timber

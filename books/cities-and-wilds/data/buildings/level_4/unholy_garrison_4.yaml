@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Unholy Garrison 4
+note: Billets up to 90
+stats:
+  Creation Cost: '+250s, +1 Spiritual Ritual (evil) from Garrison 2'
+  Special Output: 30 Unholy Templars
+  Upkeep: 80s, 5 Wood, 1 Spiritual Mote (evil)
+  Special Costs: 200s, 1 Spiritual Ritual (evil), 10 Wood
+  Toughness: 7
+  Repair Cost: 120s, 1 Spiritual Ritual (evil)

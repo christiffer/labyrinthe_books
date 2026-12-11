@@ -8,7 +8,7 @@ This of course could simply mean that their power is so entrenched that they hav
 
 Perhaps each Dragon is but a pantheon in itself, similar in ways to The Rings of Talthar, the pantheon of Hope.
 
-Some of the Dragons powers are unusual combinations to say the least. Although we accept without question when examined seem a little counterintuitive. The most obvious example would be the case of such is the White Mana Dragon. Even now it would seem to be two Dragons. One of Light and One of Cold. It is followed by two distinct sets of Elves, Light Elves and Winter Elves. Perhaps it is the combination of two Dragons that gives it its unusual ties.
+Some of the Dragons powers are unusual combinations to say the least. Although we accept without question when examined seem a little counterintuitive. The most obvious example of such is the White Mana Dragon. Even now it would seem to be two Dragons. One of Light and One of Cold. It is followed by two distinct sets of Elves, Light Elves and Winter Elves. Perhaps it is the combination of two Dragons that gives it its unusual ties.
 
 Why should Light and Cold be allied? They would seem to be enemies, for, as any dweller of the wilds will tell you, the light of the Sun brings warmth and who would regard the numbing cold of the Deathly Season as a good thing? Should not Light and Fire be of one Dragon and Darkness and Cold be one Dragon?
 

@@ -18,7 +18,7 @@ Only with the renewed contact with the Banished has the truth about the neighbou
 
 > I'd come in with the Salahman (may their deeds be manifold) and with the exception of Kalab Bin Kalib I think that I'm alone now. The Athfash can take the sands right now - I don't care. I just want to live. Now that I've got the roots of the plant I'm going home - even Kalib agrees and you'd be hard put to find a more crazed member of his Clan. Losing an arm will do that for most people.
 >
-> I don't have such confidence in my archery to believe that I can save us from any real attack - Kalib keeps passing in and out of wakefulness so I can't rely on what ability he has left. His sword broke in the last attack (which leaves us with but a glaive each and my little bow. What little I could brew I've forced down him but it's not enough.
+> I don't have such confidence in my archery to believe that I can save us from any real attack - Kalib keeps passing in and out of wakefulness so I can't rely on what ability he has left. His sword broke in the last attack (which leaves us with but a glaive each and my little bow). What little I could brew I've forced down him but it's not enough.
 >
 > I could leave what I've found here - but I can't quite bring myself to accept a loss on the trip. This is the third time I've ventured near the Athfash Ban Mir. This is the worst attack I've ever faced. Elementals all over us and where they go their conjurers are sure to be also.
 >
@@ -26,7 +26,7 @@ Only with the renewed contact with the Banished has the truth about the neighbou
 
 The source of the power felt by the Magiocracies and indeed of the woes visited upon the groups who journeyed here, the Athfash Ban Mir (*The Great Sink* in the old tongue) is located in the centre of the landmass. Deep beneath the low mountains, the Athfash Ban Mir is said to descend to the very depths of Primus and it is said that it is from this that the loose elemental power used by the world's mages pours.
 
-Certainly an enormous quantity of elemental power howls from it's depths and it is the seven prime 'colours' of magic that provide the winds that gave the land it's name.
+Certainly an enormous quantity of elemental power howls from its depths and it is the seven prime 'colours' of magic that provide the winds that gave the land its name.
 
 The Rainfinders of Ishma have come to believe that the Athfash Ban Mir is a remnant of the shadowy first age. It is an established fact that the Nagrech Stone is the linking point to power both Elemental and Deific on Primus. However in many ways the Great Sink seems to form a source of pure elemental power in its own right.
 
@@ -49,7 +49,7 @@ The central area of the continent that boasts the Athfash Ban Mir is not part of
 > as will the men in good health.\
 > All others will form an orderly line."
 >
-> (First words spoken by the Athfanal to the Ishmaic's)
+> (First words spoken by the Athfanal to the Ishmaics)
 
 The only seemingly indigenous, intelligent people who live in the area of the Athfash Ban Mir, the Athfanal feed upon the power that streams from the Sink. Brutal and by the Empire's standards primitive, the Athfanal are creatures of the elements. Seemingly closely related to the elves of the Empire, these Wild Elves live purely upon the mana that flows all around them. Those few that have been captured and taken out of the area of the Sink - those that did not wither and die, slowly adapted to their new surroundings by latching onto one element. These surviving captives became in appearance and power similar to the conventional elves of the Labyrinthine Empire.
 
@@ -83,7 +83,7 @@ Like the races throughout Primus, there are many individuals that gain a great d
 
 So refined does their contact become with the Seven Winds that they literally become part of one of the winds of magic. The Athfanal gleefully enslaved the First-Comers, those sent by the Magiocracies to investigate and claim the continent for their own. This took place a hundred or more years ago however, and the descendants of these slaves now share a part in the Athfanal hierarchy.
 
-No full bloods remain from the First-Comers, the years have mixed the races together so that now only Athfanal and Half-Athfanal are present in the Hetyan of the Athfash Ban Mir. It is important not to confuse this statement with those who live upon the coasts as the Ishmaic Confederacy, they are a very different people.
+No full bloods remain from the First-Comers, the years have mixed the races together so that now only Athfanal and Half-Athfanal are present in the Hetyan of the Athfash Ban Mir. It is important not to confuse this statement with those who live upon the coasts of the Ishmaic Confederacy, they are a very different people.
 
 The Hetyan fight one another for slaves (taken from amongst the Ishmaics) and valuable sites within the Athfash Ban Mir where the magic flows freely. Athfanal delight in conflict and often two Hetyan will war against one another for seemingly no good reason save for the delight of the turmoil itself. This seemingly insatiable desire for conflict, for testing each other and seeking ones place in the hierarchy of control is only made worse by the calming words of pacifists. To strive to be ones best, even at the expense of common sense, has occasionally caused the Athfanal to be compared to the Duidoin of the Southern Baronies.
 

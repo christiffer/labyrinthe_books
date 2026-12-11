@@ -104,7 +104,7 @@ When the souls of dead family members are closest to the earth. Places are set f
 **15th Aiprus ~ Breezeday [Dragon of Air Holy Day]**\
 It was upon this day an alliance was formed between the Imps of Slumber and the Dragon of Air.
 
-**1st Day of Mai ~ Festival of Natural Life [Druidic True Holy Day]**\
+**1st Day of Maii ~ Festival of Natural Life [Druidic True Holy Day]**\
 Often just referred to as the Festival of Life this date celebrates the re-establishment of Life within the natural world. Mostly celebrated in rural areas, there is a feast on the green, followed by games and the crowning in a floral garland of the queen and king of the year. It is rumoured that druids must perform a secret rite to ensure a good harvest for the coming year on this date. This day is blessed with fertility.
 
 **28th Maii ~ The Dusk of Deception [Ebony Holy Day]**\
@@ -152,5 +152,5 @@ The anniversary of the awakening of the Ivory Drake, after 'The Night Of Cloakin
 The longest night of the year grants more time in the moons grace for those creatures, which would stalk the land, feeding from the citizens of the Empire. On this day the lay folk lie low, and mercenaries cannot move without demands for their services in fighting the undead and servants of black magic. It was also on this day that The Labyrinthian Emperor Michael I was crowned in the 2nd Age IM999. Perhaps not the most auspicious start, and may well have had something to do with the rumours that a dead man was ruling the Empire!
 
 **23rd Deeber ~ Whiteivories Morn [Ebony Faithful Shadow Day]**\
-Dazzling truths send the ebony drakes followers into retreat, as the ivory drake shows her followers the true path .....\
-.......It is whispered that this day is entirely the fault of a dragon known as 'Bluebottle'
+Dazzling truths send the ebony drakes followers into retreat, as the ivory drake shows her followers the true path …\
+It is whispered that this day is entirely the fault of a dragon known as 'Bluebottle'

@@ -1,6 +1,6 @@
 The tale of Cerus Amora's rise to power in the wake of the Chaos Wars is covered fully in the Realm of Glass sourcebook. When his House spoke out against the ritual destruction being caused on Primus by the warring Magiocracies he and his family were forced into exile in the then free city of Deci. It was there that they researched and manoeuvred the methods whereby the Empire could rise from the ashes of the fallen Republic and the Magiocratic States.
 
-House Amora was only tentatively headed by Cerus himself however and only through keeping his three brothers at each others throats did he maintain his position as head of the fallen Noble House.
+House Amora was only tentatively headed by Cerus himself however and only through keeping his three brothers at each other's throats did he maintain his position as head of the fallen Noble House.
 
 Only during the short lived reign of Michael I did it become clear that his siblings not only survived the purge Cerus brought about within his Household but it was in fact they who led the Banished across the seas to the distant and bitter land beyond.
 
@@ -18,7 +18,7 @@ They similarly maintained a distance from the deity-rich Empire and the Magiocra
 
 Amora's siblings knew that they had little future in the new Empire. Cerus had already tried to have them killed and when he ascended to his full power it was unlikely that he would cease in such a plan. They were not alone in this opinion and many disparate groups and factions came to fear for their future safety under the new regime.
 
-Those Magiarch's who had survived the overthrow of the Magiocracies, the 'free' warrior bands who had preyed upon the ashes, the more notorious criminal leaders and the power groups who had been arranged against the Houses who now elevated Amora all sought to escape his vision. They were not alone, for there were people (and indeed creatures) who had been used by the Magiocracies that now feared for their continued existence and these too looked desperately for somewhere to flee to.
+Those Magiarchs who had survived the overthrow of the Magiocracies, the 'free' warrior bands who had preyed upon the ashes, the more notorious criminal leaders and the power groups who had been arranged against the Houses who now elevated Amora all sought to escape his vision. They were not alone, for there were people (and indeed creatures) who had been used by the Magiocracies that now feared for their continued existence and these too looked desperately for somewhere to flee to.
 
 It was the remnants of House Amora who briefly took control of the devastated city of Bildteve amongst the debris of Kessleharn who offered a viable option. Using their power to seize the ships of the western coast and their wealth to have yet more built, they raised a banner of selfish freedom against the embryonic Empire and by the time they were ready to leave their numbers had been swollen by those people who feared the nature of Imperial Dictatorship.
 

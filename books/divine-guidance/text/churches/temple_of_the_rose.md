@@ -43,13 +43,13 @@ To Rosarians the notion that to serve the Empire well, and overcoming adversity 
 *This day is very special to the Rosarians. It commemorates the day when they first took up arms. Traditionally Rosarians will give gifts of sticks to their friends to their friends and comrades, although in later years this has become more symbolic, with people giving confectionary or bread sticks instead.*
 
 **28th Maii ~ Spring Vigil [Shadow Day]**\
-*On this day Rosarians stand a symbolic vigil over their weapons. This is a required "day of rest" for Rosarians who will only travel with the Father-Superiors permission.*
+*On this day Rosarians stand a symbolic vigil over their weapons. This is a required "day of rest" for Rosarians who will only travel with the Abbot-Marshall's permission.*
 
 **7th Orgus ~ Remembrance Secundus [Holy Day]**\
 *This is one of the Rosarian faith's veneration festivals. The priests give thanks to past "heroes" whose example inspires them.*
 
 **27th Orgus ~ Summer Vigil [Shadow Day]**\
-*On this day Rosarians stand a symbolic vigil over their weapons. This is a required 'day of rest' for Rosarians who will only travel with the Father-Superiors permission.*
+*On this day Rosarians stand a symbolic vigil over their weapons. This is a required 'day of rest' for Rosarians who will only travel with the Abbot-Marshall's permission.*
 
 **21st Septus ~ Taunest Serie [Holy Day]**\
 *The Festival of Enlightenment - a day on which Rosarians seek knowledge in a hope to achieve "Vorder" or enlightenment. Traditionally Rosarians engage each other in tests of wits, such as puzzles or logic problems.*

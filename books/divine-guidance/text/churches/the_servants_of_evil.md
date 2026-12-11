@@ -72,7 +72,7 @@ Dedicated to the arts of wound weaving and blood sacrifice. They are perhaps the
 
 ### Holy days
 
-**31st October: ~ The joining of worlds.**
+**31st Octuar: ~ The joining of worlds.**
 
 Celebrated by the faith as the day when the walls between the Netherworld, where many draw their power from, and the Primal planes are at the thinnest. Spirits find it easier to cross over, and more power can often be drawn on this day.
 

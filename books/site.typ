@@ -29,6 +29,24 @@
 #let home-label = label("page:home")
 #let book-label(b) = label("page:" + b.name)
 #let chapter-label(b, c) = label("page:" + b.name + ":" + c.name)
+// Markers around a chapter's body, for the sidebar to find its sections.
+#let chapter-start(b, c) = label("start:" + b.name + ":" + c.name)
+#let chapter-end(b, c) = label("end:" + b.name + ":" + c.name)
+
+// The current chapter's sections in the sidebar (#172): its level-2 headings,
+// each a link to the heading.
+#let sections(b, c) = context {
+  let found = query(
+    selector(heading).after(chapter-start(b, c)).before(chapter-end(b, c)),
+  ).filter(h => h.level == 2)
+  if found.len() > 0 {
+    html.elem(
+      "ul",
+      attrs: (class: "sections"),
+      found.map(h => html.elem("li", link(h.location(), h.body))).join(),
+    )
+  }
+}
 
 // A chapter's title: its first level-1 heading.
 #let chapter-title(body) = {
@@ -138,7 +156,8 @@
   #el("span", class: "subtitle")[Rulebooks]
 ]
 
-// The sidebar: every book, the current one's chapters, search and the edition.
+// The sidebar: every book, the current one's chapters, the current chapter's
+// sections, search and the edition.
 #let sidebar(current-book, current-chapter, root) = el(
   "nav",
   class: "sidebar",
@@ -167,11 +186,12 @@
               class: "chapters",
               b
                 .pages
-                .map(c => el(
-                  "li",
-                  class: if c.name == current-chapter { "here" } else { none },
-                  link(chapter-label(b, c), c.title),
-                ))
+                .map(c => if c.name == current-chapter {
+                  el("li", class: "here", {
+                    link(chapter-label(b, c), c.title)
+                    sections(b, c)
+                  })
+                } else { el("li", link(chapter-label(b, c), c.title)) })
                 .join(),
             )
           }
@@ -308,7 +328,9 @@
         book: b.name,
         chapter: c.name,
       )[
+        #metadata(none)#chapter-start(b, c)
         #c.body
+        #metadata(none)#chapter-end(b, c)
         #el(
           "nav",
           class: "pager",

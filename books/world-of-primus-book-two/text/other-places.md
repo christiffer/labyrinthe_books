@@ -26,7 +26,7 @@ Eldith itself is largely covered by forest that spreads from the Brandin Mountai
 
 The main town of the Barony is called Cengarn, a large stone walled market town that covers five hills and The Wine river that runs through it. At the centre of the town upon one of the hills is the Castle of the Tewdric family, the barons of Eldith since the Treaty of Tarroc Bridge in IM980 a reward for their loyal service to the Empire.
 
-The population of the barony is mainly human. Those that do not live in Cengarn inhabit numerous villages and farmsteads that cover the rolling hills and forested barony. Many are followers of Michael converting from the Old Ways due to the preaching of Gwydion, a half fire elf Spirit Warrior of the Faith. The Church of Michael is held in much awe by the populace for their ceaseless work against the perils that beset them some years ago. The result of which was the destruction of a ritual that had lasted 20 years and killed countless people.
+The population of the barony is mainly human. Those that do not live in Cengarn inhabit numerous villages and farmsteads that cover the rolling hills and forested barony. Many are followers of Michael converting from the Old Ways due to the preaching of Gwydion, a half fire elf [Spirit Warrior](#words-from-above:spiritual-warrior) of the Faith. The Church of Michael is held in much awe by the populace for their ceaseless work against the perils that beset them some years ago. The result of which was the destruction of a ritual that had lasted 20 years and killed countless people.
 
 ## Myron
 

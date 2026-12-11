@@ -1,6 +1,6 @@
 ### Angels
 
-What is an Angel? For this discussion let us leave aside the issue of the morality of an Angel. It is a term that could theoretically be equally applied to servants of non-goodly deities. For example of Redaip, a less than goodly deity, has been known to make use of Angels, just as goodly a goodly deity might.
+What is an Angel? For this discussion let us leave aside the issue of the morality of an Angel. It is a term that could theoretically be equally applied to servants of non-goodly deities. For example Redaip, a less than goodly deity, has been known to make use of Angels, just as a goodly deity might.
 
 An Angel, it would seem, is a fragment of the will of a deity. A more real expression of the power and force of a god.
 
@@ -14,7 +14,7 @@ It is my belief that those followers of a deity powerful enough to evoke change 
 
 Those faithful who become Angels will insist that they have accepted the path laid before them, that they have been rewarded for their devotion and faithfulness and that they have willingly embraced this change in themselves. But those who knew the individuals before they became so transformed will often note that they have become intense, single minded beings. Lacking in the striking adaptability that marks men and mortals.
 
-Whatever their purpose and whatever the reason for their creation, each Angel reflects a portion of the deity they serve, like facets on a diamond with differing Angels responsible for differing aspects of the deity. And it is from the observation of many such reflections that can learn a great deal about the nature of a deity, though perhaps not as much as by understanding its Avatar.
+Whatever their purpose and whatever the reason for their creation, each Angel reflects a portion of the deity they serve, like facets on a diamond with differing Angels responsible for differing aspects of the deity. And it is from the observation of many such reflections that one can learn a great deal about the nature of a deity, though perhaps not as much as by understanding its Avatar.
 
 ### Avatars
 

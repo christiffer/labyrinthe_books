@@ -1,1 +1,0 @@
-The Labyrinthe Almanacs have reported on many more places of the Realm over the years, as mercenaries travelled to them. Their accounts are gathered here. Where they speak of "recent" events, these were recent when the Almanac that reported them was written.

@@ -76,7 +76,7 @@ The city never really bothered rebuilding its taverns to the same extent other c
 
 #### Jasaiah's Head
 
-It is common in other cities for some mercenary or another to lay claim to "the largest/smartest/most expensive" tavern in the Empire, and truth be told some of them are truly impressive taverns which you will thoroughly enjoy visiting. The Jasaiah's are different, not just one place, it is many small taverns across the city, but all known as Jasaiah's. They may appear run-down or spit and sawdust establishments, but they welcome one and all. Although each place may be different, specialising in a different form of gambling, each share a common and hardy welcome, hearty simple food and plenty of strong and cheap ale. Even with all of these smaller establishments, it seems that Jasiah couldn't quite resist the temptation to build just one huge tavern in the centre of the Refugee Quarter. Despite being (probably) one of the largest taverns in the Empire, it has managed to maintain the simple approach of the other establishments, and clearly caters to locals over and above visitors – not to say that the welcome isn't pleasant enough, but it was clear that the staff there are focussed on serving the needs of the Sellaville citizens.
+It is common in other cities for some mercenary or another to lay claim to "the largest/smartest/most expensive" tavern in the Empire, and truth be told some of them are truly impressive taverns which you will thoroughly enjoy visiting. The Jasaiah's are different, not just one place, it is many small taverns across the city, but all known as Jasaiah's. They may appear run-down or spit and sawdust establishments, but they welcome one and all. Although each place may be different, specialising in a different form of gambling, each share a common and hardy welcome, hearty simple food and plenty of strong and cheap ale. Even with all of these smaller establishments, it seems that Jasaiah couldn't quite resist the temptation to build just one huge tavern in the centre of the Refugee Quarter. Despite being (probably) one of the largest taverns in the Empire, it has managed to maintain the simple approach of the other establishments, and clearly caters to locals over and above visitors – not to say that the welcome isn't pleasant enough, but it was clear that the staff there are focussed on serving the needs of the Sellaville citizens.
 
 #### The Happy Fox
 
@@ -170,7 +170,7 @@ The city of Sellaville has had a rich Third Age. Recovering from one set back af
 
 Perhaps the greatest challenge to face the people of Sellaville ever came when the city was ritual transported into the Mittlenacht, and then replaced by a Secundal version of Seval. The then governor, Nesphos, decided to embrace the return of Seval. Indeed some believed him responsible. Within the city fire pits returned and people were burnt alive for sport.
 
-However in the ’nacht worse occurred. The city was plagued by the mist of the mittlenacht. This slowly consumed the people, claiming more as each day passed. Creatures from the Mittlenacht launched attack, after attack, on the city. The Kallah were driven insane by the loss of their City Spirit. The once glorious city was slowly turned to ruins.
+However in the ’Nacht worse occurred. The city was plagued by the mist of the Mittlenacht. This slowly consumed the people, claiming more as each day passed. Creatures from the Mittlenacht launched attack, after attack, on the city. The Kallah were driven insane by the loss of their City Spirit. The once glorious city was slowly turned to ruins.
 
 With every month mercenaries, and aid, from the Empire arrived to try and keep people safe, but it was never enough to stem the losses.
 
@@ -180,7 +180,7 @@ Over half the population had been killed, and three quarters of the city lay in 
 
 It was this event that birthed modern Sellaville, enduring and strong. Loyal to each other and tenacious. It was also the events that caused the city to form the bonds it has this day, with Houses Stoneheart and Winterhaven, with Shaehan, Mortai, Talthar and St Michael. Those that stood with them to aid in returning the city to its feet, and setting on the path it now follows.
 
-#### Sellaville Snow (IM1005)
+#### Sellaville Snow (1005)
 
 It was in late 1005 when an undead army was being formed in the Barrowdells. Led by the King of Dusted Bone and Broken Truths, an ancient skeletal being, it was intent on slaughtering all within the city of Sellaville. Acting for vengeance for an ancient slight by Seval he cared little for peace and only wished bloodshed.
 
@@ -206,6 +206,6 @@ There, armed with a mystical weapon forged in the trials of Sellaville and wield
 
 As 1014 was coming to an end the Comet that fell to Primus and landed in the Brandins was barely noticed as everyone was busy with other things. A few months later a second meteor crashed into the Shadowdells, an area that had been plagued by demonic activity for the past year.
 
-It emerged that the comets were prisons for Magiarchs Evelyun and Agostain. Both cast from Primus due to the death rituals that they had enacted. When they returned they began to build their own power bases and gain allies before falling against each other in battle once again. The reasons behind this have never been truly revealed, but it dates back to times of Seval where Evelyn betrayed Agostain.
+It emerged that the comets were prisons for Magiarchs Evelyn and Agostain. Both cast from Primus due to the death rituals that they had enacted. When they returned they began to build their own power bases and gain allies before falling against each other in battle once again. The reasons behind this have never been truly revealed, but it dates back to times of Seval where Evelyn betrayed Agostain.
 
 In late 1017 the forces gathered by Sellaville faced off with Evelyn and defeated him before he could slay Agostain or unleash his demonic army on the city.

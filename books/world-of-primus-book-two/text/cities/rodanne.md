@@ -74,7 +74,7 @@ The merchant quarters, like much of the city, have seen a regeneration over the 
 
 ### Craft Guilds of Note
 
-The city has had some time of being re-joined back to Primus; business and crafting has grown steadily, being situated within the heartlands central in the Empire has helped in attracting business from other cities such as Halgar including foreign investors. A collection of river villages spread over the rural lands hold milling communities using the grand river that flows in and out of the city to produce plenty of quality flour. The extensive mines running under the city are still active producing large volumes of iron & gold with which the crafters produce an abundance of exotic wares sold along the parade of markets or anything else that is demanded, the skills of crafters from the city currently mainly focus towards the supernatural including scrolls, artefacts and ritual paraphernalia, knowledge and skill passed down from the Magriarchal era.
+The city has had some time of being re-joined back to Primus; business and crafting has grown steadily, being situated within the heartlands central in the Empire has helped in attracting business from other cities such as Halgar including foreign investors. A collection of river villages spread over the rural lands hold milling communities using the grand river that flows in and out of the city to produce plenty of quality flour. The extensive mines running under the city are still active producing large volumes of iron & gold with which the crafters produce an abundance of exotic wares sold along the parade of markets or anything else that is demanded, the skills of crafters from the city currently mainly focus towards the supernatural including scrolls, artefacts and ritual paraphernalia, knowledge and skill passed down from the Magiarchal era.
 
 ### City Within the Empire
 
@@ -120,7 +120,7 @@ Currently without a Kallah Lord – they are somewhat bewildered, and still very
 
 ### Attitudes to Mercenaries
 
-The populace within the city are still recovering from being freed from the Dark Euphoria inflicted upon them. Some have taken this badly (pleasure addicts) though the majority have sprung back to normality as such is humanoid nature, the city is heavily split between different factions that include the criminal, the poor and the rich and powerful who are mostly made up of past blooded Magriarchal families.
+The populace within the city are still recovering from being freed from the Dark Euphoria inflicted upon them. Some have taken this badly (pleasure addicts) though the majority have sprung back to normality as such is humanoid nature, the city is heavily split between different factions that include the criminal, the poor and the rich and powerful who are mostly made up of past blooded Magiarchal families.
 
 The new governor has established a good relationship with most of the populace after demonstrating law & order, resolve and stability within the city and as such attitudes to mercenaries differ somewhat ranging from unwanted to tolerable, the majority being welcoming within the city, like most cities there is always room for improvement, attitudes will always swing between positive and negative.
 

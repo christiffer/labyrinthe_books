@@ -94,7 +94,7 @@ The distance from Halgar means few houses have estates in Bildteve, and the issu
 
 The largest houses in the city are Hadensford and Duff, both built on the trade links of the city. Between them they own over half the city, and a similar amount of the rural lands.
 
-The next biggest are two houses formed by Mercenaries, House Feldraken headed by Ashgaroth. Based on the Zombie Isle he holds title to the entire Island, as well as land within the fens. The other Thor, who has several merchant holdings in the city, and the rural lands.
+The next biggest are two houses formed by Mercenaries, House Feldraken headed by Ashgaroth. Based on the Zombie Isle he holds title to the entire Island, as well as land within the fens. The other, House Thor, has several merchant holdings in the city and the rural lands.
 
 ### The Kallah of the City
 
@@ -102,7 +102,7 @@ The City Spirit is a reclusive being, not seen since the city's power reformed a
 
 ### Attitudes to Mercenaries
 
-The city thrives on mercenaries. With great swathes of land inhabited by undead to fight, the Brokenlands and the tribal problems they bring, or the hidden treasures of the Rorthril Fens and the mittlenacht mists that plague it.
+The city thrives on mercenaries. With great swathes of land inhabited by undead to fight, the Brokenlands and the tribal problems they bring, or the hidden treasures of the Rorthril Fens and the Mittlenacht mists that plague it.
 
 The city is often the first port of call for those travelling from Ishma, or from the Baronies, by ship.
 
@@ -116,7 +116,7 @@ Recently built by Duke Hadensford the village is a place free from undead. A ref
 
 #### Ghulston Village
 
-The village of Ghulstone lies in the Rorthril Fens within the rural territory of Bildteve and is not actually much of a village but it does have an odd peculiarity. Ghouls are either repelled from or reticent to come near. Why this should be the case is really not known. The village is named after The Ghoul Stone, a large rock that protrudes from the fens in the centre of the village and seems to ward against the attention of Ghouls. Most fortunate as this part of the fens is heavily infested with all manner of the undead scavengers and other forms of undead which might compete with Ghouls are notably all but absent in the vicinity.
+The village of Ghulston lies in the Rorthril Fens within the rural territory of Bildteve and is not actually much of a village but it does have an odd peculiarity. Ghouls are either repelled from or reticent to come near. Why this should be the case is really not known. The village is named after The Ghoul Stone, a large rock that protrudes from the fens in the centre of the village and seems to ward against the attention of Ghouls. Most fortunate as this part of the fens is heavily infested with all manner of the undead scavengers and other forms of undead which might compete with Ghouls are notably all but absent in the vicinity.
 
 Discovery of this fact led to a small tavern growing up there that provided a safe haven for travellers and, as is the nature of things, where there was a tavern a small village grew around. The origins of the rock are unknown but rumour is that it is the tip of a great underground mountain that lies beneath that part of the fens.
 
@@ -138,7 +138,7 @@ Home to the Talthar Abbey. A heavily fortified village, with a small farmstead b
 
 The entrance to the Rorthril Fens. The village is home to a large number of nightsoil that have formed a successful Fen Mining community, heading into the fens to dig for its hidden treasures.
 
-The fens themselves are a dangerous place with twisted waterways, lost mittlenacht paths, and hidden realms. It is not uncommon for the mittlenacht mist to rapidly descend on the fens and claim those within.
+The fens themselves are a dangerous place with twisted waterways, lost Mittlenacht paths, and hidden realms. It is not uncommon for the Mittlenacht mist to rapidly descend on the fens and claim those within.
 
 #### Turlin's Standing and Besen Source
 

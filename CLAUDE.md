@@ -27,7 +27,7 @@ devbox run proof <book> first-last     # build, then print the words that differ
 devbox run targets <book> [regex]      # the reference targets (slugs) of a book; shared ones marked (×n)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once).
+`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once). The books come in the order of `books/_order.yaml`, which must name every book: a missing or unknown one fails every build.
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up. With `HEAD_DIR` it compares PDFs already built (as CI does with those of `check`) instead of building the working tree again; see its header.
 
@@ -50,6 +50,7 @@ books/
     site.css               the web site's stylesheet
     assets/labyrinthe.jpeg   the logo (labyrinthe.png: without its white ground, over cover art)
   site.typ                 the web site: every book as HTML (Typst bundle export)
+  _order.yaml              the books in order (site, full build); must list every book
   <book>/
     book.yaml              title, cover, chapter order (read by the PDF and the site)
     main.typ               `#book-pdf("<book>")`: renders book.yaml as the PDF

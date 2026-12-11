@@ -7,7 +7,7 @@ stages:
     table: 1
     cost: 100
     effects: |-
-      Gains Stability (as per table 3).\
+      Gains [Stability](#evolution-classes:stability) (as per table 3).\
       Gain Tell Direction if able to see the Sky.\
       Gains Large Lung Capacity (as table 1), if already owned then gains Immunity to Drown/similar effects.
   - stage: Two – Seaman

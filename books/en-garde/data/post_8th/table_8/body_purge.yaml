@@ -4,4 +4,4 @@ stats:
   Cost: "20pts*"
   Available To: "Monk, Budoka"
 description: |-
-  May drink 1 additional 6pt potion, but not more than 8 in one hour.
+  May drink 1 additional [6pt potion](#at-the-sharp-end:healing-potions), but not more than 8 in one hour.

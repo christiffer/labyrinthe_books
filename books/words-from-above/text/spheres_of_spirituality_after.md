@@ -4,4 +4,4 @@ Universal: Miracles in this Sphere are universally castable and do not fall into
 
 Some miracles may be appropriate to more than one Sphere and will be marked as such.
 
-The ‘standard’ 1st-8th miracles listed earlier in this book are considered Universal because although many of them are clearly fitting to one Sphere it is possible for anyone of the appropriate alignment to acquire the ability to cast them.
+The [‘standard’ 1st-8th miracles](#standard-miracles) listed earlier in this book are considered Universal because although many of them are clearly fitting to one Sphere it is possible for anyone of the appropriate alignment to acquire the ability to cast them.

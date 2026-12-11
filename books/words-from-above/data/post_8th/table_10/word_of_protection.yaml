@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Word of Protection"
+stats:
+  Available To: "Post 6th Spiritual Warden (only available to 1st class priests)"
+  Cost: "60pts* Max: 2"
+description: |-
+  1/day May enact a [protection from spirits](#protection-from-spirits) miracle without the need to mark the line. The Protection must be in a circle and it forms in a 6ft radius with the user at its centre.
+  Protections enacted in this way only last 5 minutes.

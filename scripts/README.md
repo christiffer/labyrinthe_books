@@ -16,6 +16,6 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `proof.sh` and `proof.py`: build a book and print the words that differ from the source pages it was transcribed from (`devbox run proof`).
 - `targets.sh`: list the reference targets (slugs) of a book, for writing references (`devbox run targets`; see `books/lib/refs.typ`).
 - `next-version.sh`: prints the next release tag (used by the release workflow).
-- `pr-labels.sh`: prints the labels for a change, `book: <book>` per book it touches and `framework` for anything else (used by the Label workflow).
+- `pr-labels.sh`: prints the labels for a change, `book: <book>` per book it touches (or whose chapters include a file it changes, #161) and `framework` for anything else (used by the Label workflow).
 - `release-notes.sh`: prints a release's notes, its pull requests grouped by book and framework (used by the release workflow).
 - `tool.sh`: runs a devbox-pinned tool from the git hooks.

@@ -28,7 +28,7 @@ levels:
   - level: 6
     life: 60/20
     description: |-
-      Warrior Specialist Skill (as Handbook).
+      [Warrior Specialist Skill](#en-garde:warrior-specialist-skills-chapter) (as Handbook).
 post_6th:
   - description: |-
       Defenders of the Faith may buy ‘**Warrior of the Faith**’ for **60 points**. This allows them to buy Warrior-subclass abilities of up to three tables below their own while they are not in any class bracket bar Priest. However if this ability is bought by a Spirit Warrior, they may buy as Warrior up to three tables below their own, and as Warrior sub-class up to their own table, while they are not in any class bracket bar Priest.

@@ -22,7 +22,7 @@ levels:
   - level: 6
     life: 60/20
     description: |-
-      Warrior Specialist Skill (as Handbook).
+      [Warrior Specialist Skill](#en-garde:warrior-specialist-skills-chapter) (as Handbook).
 notes:
   - |-
     *The above life scale is for Humans – other races use their own Warrior life scales.*

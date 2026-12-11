@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: The Broken Lands
+description: |-
+  Some new tribal options are now available but each of them with the restriction that they cannot join imperially aligned guilds.
+
+  Tribal creatures from these tribes can only be Warriors or Pathfinders unless otherwise noted below (No Shamen or Witchdoctors to be started as they are all currently NPC's).
+
+  ### Orcs
+
+  Orcs may be started from the following tribes with the following changes from normal:
+
+  #### The Lost
+
+  More civilised than orcs have any right to be and in touch with using their minds.
+
+  New Starting Class Option: Orcs of the Lost can only be [Psi Masters](#oraculum-insight:psi-master) or [Spies](#at-the-sharp-end:spy). Life scales are as the human equivalent.
+
+  #### The Broken Crown
+
+  Orcs of the Broken crown are loyal to the church of the [Tryst](#words-from-above:the-tryst).
+
+  New Starting Class Option: Orcs of the Broken Crown can only be [Wayfinders](#at-the-sharp-end:wayfinder) or Spirit Warriors and must be members of the Church of the Tryst.
+
+  Members of the Broken Crown are unable to read spiritual runes (despite normal way finder requirements), which means they cannot use scriptures of the faith.
+
+  #### The Thrice
+
+  New Starting Class Option: Orcs of the Thrice can only be [Warlocks](#wizards-grimoire:warlock) or [Rogues](#at-the-sharp-end:rogue). They can only cast Elemental (Black, White, Red, Green, Blue, or Brown) spells, and not grey mana. Life scales are as the human equivalent.
+
+  Members of the Thrice are unable to read mana glyphs (despite normal rogue restrictions). This means they cannot use Teaching scrolls.
+
+  #### The Bloodcrushers
+
+  A brutal and combat related tribe. Members must be within the warrior bracket and may only Multi-race [Uruk-Hai](#uruk-hai).
+
+  ### Goblins
+
+  Goblins may be started from the following tribes with the following changes from normal:
+
+  #### Cave Fangs
+
+  Warriors can replace a warrior specialist skill with the scout skill [Well Equipped (Poison)](#at-the-sharp-end:well-equipped-with-venom).
+
+  Members of this tribe may buy [Touched by Venom](#touched-by-venom) as is they were members of the Buladajin.
+
+  #### The Hollow Bone
+
+  Goblins of the Hollow Bone are spiritless.
+
+  New Starting Class Option: Goblins of the Hollow Bone can only be [Forest Guardians](#druids-way:forest-guardian) (life as Goblin pathfinder) or [Leywalkers](#at-the-sharp-end:leywalker) (life as Silverfolk Spy).
+
+  #### Children of Bragyl
+
+  Goblins that are Children of Bragyl gain the ability to call upon their Ancestral Knowledge. They may buy Minor and Major prayers as a Wayfinder, but a max of 1 of each per 3 tables (round up).
+
+  ### Ogres
+
+  #### The Blackened Kow or Og's Fallen
+
+  Ogres from either tribe may re-enact the Great Feast 1/Day (must eat real food continuously for 5 minutes). After doing so they gain the benefit of a Regen Elixir for the following hour (damage to the abdomen always counts as 'worst location' unless completely healed). However, they are at -1 level of resistance while the Regen Elixir is running due to feeling overfed.
+
+  ### Trolls
+
+  The Trolls of the Broken Lands do not belong to a tribe and instead are either solitary creatures or live in small family units. However, the trolls of the Broken Lands all harken back to earlier days and have awareness and understanding of mystical bridges beyond normal troll intelligence.
+
+  They may purchase the below on table 7 for 100 points, and can buy a maximum of 3.
+
+  **Walk the Worlds bridges** - 1/Day they may perform a ritual that must either use an existing bridge or recreate one during the rite. This bridge can be used as a portal from one place to another but everyone crossing the bridge must pay a toll to the troll that is consumed and destroyed in the ritual.
+
+  This bridge in essence shortens the distance between two points rather than transportation but otherwise works exactly as the evocation '[Travelling the World Tree](#druids-way:travelling-the-world-tree)'
+
+  Each Troll can choose their own 'toll' dependant on their nature but some suggestions are:
+
+  - **Toll Troll** - 500 Grulls per head
+  - **Blood Troll** - 12 TBLP of blood per head
+  - **Power for the road** - A single point of mana, spirits, or Earthpower must be given. This can be paid by someone other than the traveller.
+
+  (Anyone can choose another toll but these must be agreed by the GSM and signed onto the card).

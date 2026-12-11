@@ -60,7 +60,7 @@ The legion is predominately made up of those criminals sentenced to time in the 
 
 **Head:** Aaron Riebald
 
-Lead by Mayor Aaron Riebald they are skilled in logistics and ensuring other helds have food and places to stay, however they can turn their hand to skirmishing if called upon.
+Led by Mayor Aaron Riebald they are skilled in logistics and ensuring other helds have food and places to stay, however they can turn their hand to skirmishing if called upon.
 
 During the battle of Sellaville Snow the village of White-Tree was in the path of the conflict. The people there were stubborn and refused to leave their homes when they were warned of the oncoming horde. They took up what arms they had and formed a stand around the village's common and the white oak that was its namesake. When all was done the village was no more – houses burned and torn down and the fields swamped in the blood and detritus of both sides. Yet some of the inhabitants remained and alongside them stood men and women whose helds and warbands had suffered heavy losses. The survivors knew that the village would never be recreated. Instead they formed the White-Tree Irregulars.
 
@@ -72,7 +72,7 @@ Symbol – A white oak tree surrounded by a ring of swords. Most members wear th
 
 **Head:** Major Medwin
 
-One of the most recognised legions in the Empire. Dressed in Black and silver, and always in heavy armour, they are the beacon of the Bastion. Lead by Major Medwin they are the largest of the Imperial Legions, with helds commanded by Parmonian Darkseed and Joey Vascane among others.
+One of the most recognised legions in the Empire. Dressed in Black and silver, and always in heavy armour, they are the beacon of the Bastion. Led by Major Medwin they are the largest of the Imperial Legions, with helds commanded by Parmonian Darkseed and Joey Vascane among others.
 
 Barracked in the Inner City they have the privilege of being allowed to bear arms there, and are charged with defence of the Imperial Palace within.
 
@@ -88,7 +88,7 @@ Never deployed outside of Halgar they have rarely been called upon, but in the f
 
 **Head:** William Chance
 
-Lead by William Chance the Pathfinders are the Imperial scouts. They investigate areas before the main force arrives, be it more conventional scouting out places to camp, possible ambush sites and places to gain food, or infiltrating enemy cities and engaging in acts of sedition.
+Led by William Chance the Pathfinders are the Imperial scouts. They investigate areas before the main force arrives, be it more conventional scouting out places to camp, possible ambush sites and places to gain food, or infiltrating enemy cities and engaging in acts of sedition.
 
 ## Legion Ranks
 

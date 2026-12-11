@@ -112,7 +112,7 @@ Both Dragons now flourish on the Primus.
 
 The actions of the Rising Star however lead to other Dragons and Drakes being weakened, with the Silver Dragon returning to Drakedom and the black Dragon becoming a Drake until re-empowered later. Even the Grey Dragon found danger, and in the last moments the Shadow of Deci, a potent black wizard, chose to empower it over his own dragon to ensure its power remained.
 
-Using these issues as a distraction a group of renegade Tryst priests lead by a man called Tobias enacted a potent ritual to open a portal and allow the Imbaiu Lord Eldanoth the Bloodless Scion to enter Primus. The Demon Master sought to bring slaughter to Halgar, and claim the power of the primal force of Murder as his own. In a great battle in Halgar's streets he was eventually slain by Malory and the Shadow of Deci. However as the body fell it vanished away, along with his divine spark. His arrival however causes tears and rips across Primus allowing other Demonic entities to enter the world, and touch the souls of the world's inhabitants.
+Using these issues as a distraction a group of renegade Tryst priests led by a man called Tobias enacted a potent ritual to open a portal and allow the Imbaiu Lord Eldanoth the Bloodless Scion to enter Primus. The Demon Master sought to bring slaughter to Halgar, and claim the power of the primal force of Murder as his own. In a great battle in Halgar's streets he was eventually slain by Malory and the Shadow of Deci. However as the body fell it vanished away, along with his divine spark. His arrival however causes tears and rips across Primus allowing other Demonic entities to enter the world, and touch the souls of the world's inhabitants.
 
 ## 1013 – The 138th Treason
 

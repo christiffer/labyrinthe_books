@@ -23,7 +23,7 @@ The tools are on the PATH inside devbox. If a plain `scripts/…` call can't fin
 ## Start a book (once per book)
 
 1. `gh issue view <n>`. Read the source's cover: `pdftotext -f 1 -l 1 "$HOME/Nextcloud/Rulebooks/Labyrinthe/<Folder>/<File>.pdf" -`. The book's title is the cover's title. Its folder name is that title in kebab-case.
-2. `git switch -c book/<book> origin/main`, then `scripts/new-book.sh <book> "<Title>" "<Folder>/<File>.pdf"`.
+2. `git switch -c book/<book> origin/main`, then `scripts/new-book.sh <book> "<Title>" "<Folder>/<File>.pdf"`. It adds the book at the end of `books/_order.yaml`: move it if it belongs earlier (a series in reading order).
 3. Check the cover. Make a thumbnail (`magick books/<book>/assets/cover.jpeg -resize 150x <scratchpad>/cover.jpg`) and Read it. It should be the art alone, with its title banner but no page border, logo or text. If it isn't (page 1 has no embedded art, or the strips are wrong), crop it from the page instead: `COVER_BOTTOM=<points> scripts/new-book.sh --cover <book>`, where `<points>` is how far down the page to cut. If the title is printed over the art (art drawn around it, like Cities and Wilds' map), render page 1 without its text instead: `COVER_NO_TEXT=1 scripts/new-book.sh --cover <book>`, and add `cover_background: true` to `book.yaml`, so the logo and title go back over the middle of the art.
 4. Plan the chunks. Use `scripts/source.sh <book>` (the page map: each PDF page's printed number and first line) and the contents pages (`scripts/source.sh <book> 2-3`). Chunks are about 5–10 PDF pages: a chapter, or part of a long one. Each item gives the PDF pages and where the content goes:
    ```

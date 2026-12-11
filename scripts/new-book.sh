@@ -119,6 +119,8 @@ cat >"$dir/README.md" <<EOF
 
 Transcribed from \`$src\`. The book's layout is described in [\`books/README.md\`](../README.md).
 EOF
+# Last in the books' order; move it in books/_order.yaml if it belongs earlier.
+grep -qx -- "- $book" "$root/books/_order.yaml" || echo "- $book" >>"$root/books/_order.yaml"
 cover "$book"
 "$root/scripts/generate.sh" >/dev/null
 echo "Created books/$book. Next: scripts/source.sh $book (the page map)."

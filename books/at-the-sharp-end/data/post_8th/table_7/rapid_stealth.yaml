@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Rapid Stealth
+stats:
+  Cost: '40pts* (Max 2)'
+  T: 7
+  Available To: Any 1st class Scout subclass, including Wayfinder, Rogues, Ley-Walkers etc.
+description: |-
+  Requires 6 levels in [Stealth](#stealth) skill. 1/day this allows the scout to re-enter a stealth they left in the last 30 seconds. This cannot be used in conjunction with any ability that increases the stealth’s duration beyond the normal 5 minutes but does function with [Greater Stealth](#greater-stealth).

@@ -27,6 +27,7 @@
 "miracles/advanced/evil/level_2":
   - "/books/words-from-above/data/miracles/advanced/evil/level_2/repel_good_spirits.yaml"
   - "/books/words-from-above/data/miracles/advanced/evil/level_2/wings_of_darkness.yaml"
+  - "/books/words-from-above/data/miracles/advanced/evil/level_2/wings_of_the_netherworld.yaml"
 "miracles/advanced/evil/level_3":
   - "/books/words-from-above/data/miracles/advanced/evil/level_3/repel_life.yaml"
   - "/books/words-from-above/data/miracles/advanced/evil/level_3/force_of_will.yaml"
@@ -107,6 +108,7 @@
   - "/books/words-from-above/data/miracles/advanced/good/level_4/wound_staunch.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_4/renewal.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_4/shield_blessing.yaml"
+  - "/books/words-from-above/data/miracles/advanced/good/level_4/peaceful_dreams.yaml"
 "miracles/advanced/good/level_5":
   - "/books/words-from-above/data/miracles/advanced/good/level_5/angelic_shift.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_5/calming_trance_self.yaml"
@@ -140,6 +142,7 @@
   - "/books/words-from-above/data/miracles/advanced/good/level_8/purification.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_8/rite_of_the_bright_god.yaml"
   - "/books/words-from-above/data/miracles/advanced/good/level_8/dismiss_level_10_undead.yaml"
+  - "/books/words-from-above/data/miracles/advanced/good/level_8/touch_of_light.yaml"
 "miracles/advanced/good_or_evil":
   - "/books/words-from-above/data/miracles/advanced/good_or_evil/spiritual_candles.yaml"
   - "/books/words-from-above/data/miracles/advanced/good_or_evil/voice_of_retribution.yaml"
@@ -392,6 +395,9 @@
   - "/books/words-from-above/data/post_8th/table_10/power_mastered_stage_three.yaml"
   - "/books/words-from-above/data/post_8th/table_10/power_grows.yaml"
   - "/books/words-from-above/data/post_8th/table_10/power_of_faith.yaml"
+  - "/books/words-from-above/data/post_8th/table_10/dedication_to_life.yaml"
+  - "/books/words-from-above/data/post_8th/table_10/words_of_power.yaml"
+  - "/books/words-from-above/data/post_8th/table_10/word_of_protection.yaml"
 "post_8th/table_11":
   - "/books/words-from-above/data/post_8th/table_11/immunity_to_non_standard_undead_touch_effects.yaml"
   - "/books/words-from-above/data/post_8th/table_11/invoke_deity.yaml"
@@ -517,6 +523,8 @@
   - "/books/words-from-above/data/post_8th/table_8/summoned_weapon_division.yaml"
   - "/books/words-from-above/data/post_8th/table_8/pure_meditation.yaml"
   - "/books/words-from-above/data/post_8th/table_8/walk_through_floors.yaml"
+  - "/books/words-from-above/data/post_8th/table_8/life_drawn_close.yaml"
+  - "/books/words-from-above/data/post_8th/table_8/power_returned.yaml"
 "post_8th/table_9":
   - "/books/words-from-above/data/post_8th/table_9/spiritual_empower_armour.yaml"
   - "/books/words-from-above/data/post_8th/table_9/spiritual_empower_shield.yaml"
@@ -535,6 +543,8 @@
   - "/books/words-from-above/data/post_8th/table_9/true_force.yaml"
   - "/books/words-from-above/data/post_8th/table_9/true_dominion.yaml"
   - "/books/words-from-above/data/post_8th/table_9/power_mastered_stage_two.yaml"
+  - "/books/words-from-above/data/post_8th/table_9/light_within.yaml"
+  - "/books/words-from-above/data/post_8th/table_9/darkness_within.yaml"
 "sphere_types":
   - "/books/words-from-above/data/sphere_types/sphere_types.yaml"
 "spheres/balance":

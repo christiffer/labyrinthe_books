@@ -32,7 +32,7 @@ The population of the barony is mainly human. Those that do not live in Cengarn 
 
 Wise Myron, the home of the learned. The most peaceful of the Magiocracies, Myron was created by the scholars who wanted to remove themselves from the political bickering and power seeking of Glorianave. Sadly the city was conquered by the Eth'Aderacht and used as a base for their intended assault on the Spiter far to the south.
 
-The story of what happened and the Empire's war with Myron is told in the histories in Book One. At the end of the war Myron was destroyed. Its buildings and towers levelled and its populace either fled or put to the sword. There was no mercy, an example set of what happened to those who threatened the Empire. The only remaining structure is the last of the five great towers. This houses the Summonation Gate that had given Myron its power, it stands under Imperial Guard although it is not known who now claims mastery of it.
+The story of what happened and the Empire's war with Myron is told in the [histories in Book One](#world-of-primus-book-one:the-battle-for-myron). At the end of the war Myron was destroyed. Its buildings and towers levelled and its populace either fled or put to the sword. There was no mercy, an example set of what happened to those who threatened the Empire. The only remaining structure is the last of the five great towers. This houses the Summonation Gate that had given Myron its power, it stands under Imperial Guard although it is not known who now claims mastery of it.
 
 That said the ruins of Myron still contain the remains of great tombs and ritual chambers and who knows what may be found beneath them by determined mercenaries.
 

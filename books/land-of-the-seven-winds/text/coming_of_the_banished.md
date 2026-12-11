@@ -11,13 +11,13 @@ The strength of the elemental power in this land was their first ally, and indee
 
 They had water, they had shelter and they had food in the form of fish and wild grains. They were unaware however that they were not alone in their new world.
 
-Five months after their arrival, they were visited by a powerful Salamander. Attracted by the slight draining of it's element, the elemental materialised from amongst the many communal fires of Ghalabhad, towering above the assembled exiles, leaping flames dancing up high into the summer dusk sky, occluding the pale stars set therein.
+Five months after their arrival, they were visited by a powerful Salamander. Attracted by the slight draining of its element, the elemental materialised from amongst the many communal fires of Ghalabhad, towering above the assembled exiles, leaping flames dancing up high into the summer dusk sky, occluding the pale stars set therein.
 
-According to it's nature it first demanded the prostration of the exiles. It waxed surprised for a few moments whilst it came to terms with the idea that it's will was being opposed, then attacked with flame when that abeyance was finally not forthcoming.
+According to its nature it first demanded the prostration of the exiles. It waxed surprised for a few moments whilst it came to terms with the idea that its will was being opposed, then attacked with flame when that abeyance was finally not forthcoming.
 
 Despite a number of sudden deaths, the Banished were able to deal with the creature, but the attack was enough to prompt a panic.
 
-The creature had obviously been used to subservience, which was the exiles’ first clue that there were other residents of this far land, and it had certainly not been surprised by the Banisheds appearance. This bespoke of previous knowledge, or at least contact.
+The creature had obviously been used to subservience, which was the exiles’ first clue that there were other residents of this far land, and it had certainly not been surprised by the Banished's appearance. This bespoke of previous knowledge, or at least contact.
 
 Ragravagh Amora, the most adventurous of the leaders, formed a group from amongst the Banished and together they took it upon themselves to track down the source of the Salamander.
 
@@ -99,17 +99,17 @@ Banishment was his saving however; in Ishma he flourished. With no stimulants or
 
 Still he craved excitement though and with the contact with the Athfanal he formed the group to head north to investigate. The burly Warlock Nayve was sent to provide a more practical outlook, a more military perspective.
 
-The walls were soft to the touch, and Nayve had grinned as the trail lead into the caverns beneath the mountains. He was used to tunnel fighting - the Magiocracies were riddled with such caves and he had dealt with the three-man patrol with ease.
+The walls were soft to the touch, and Nayve had grinned as the trail led into the caverns beneath the mountains. He was used to tunnel fighting - the Magiocracies were riddled with such caves and he had dealt with the three-man patrol with ease.
 
 They had looked like elves - and dissolved the same way.
 
 Following the screams, the Warlock eventually emerged into the larger cave. Ragravagh was stretched out across a rude stone cross - his blood was seeping slowly into the stone.
 
-A collection of the Athfanal were gathered around him, and urged the elementals that entered through the captives mouth and eyes, or so it appeared to Nayve, for the nature of ritual magic had always eluded him.
+A collection of the Athfanal were gathered around him, and urged the elementals that entered through the captive's mouth and eyes, or so it appeared to Nayve, for the nature of ritual magic had always eluded him.
 
 Nayve jumped forward and his senses were acutely aware of the enemy. Tall and lean, covered in blue markings, littered with tatters of fur and bone, pieces of bronze were laced about them and their weapons were crudely fashioned.
 
-Nayve took the first three in four blows, kicked the last, dispelling with a shout the magics that reached for him. The fourth enemy jumped to his feet and made for another entrance but was tripped to Nayve's magic then burnt as the disruptive fire lashed over him.
+Nayve took the first three in four blows, kicked the last, dispelling with a shout the magics that reached for him. The fourth enemy jumped to his feet and made for another entrance but was tripped by Nayve's magic then burnt as the disruptive fire lashed over him.
 
 Cutting Ragravagh down, he heaved the laughing rogue over his shoulder and retreated back the way he had come.
 

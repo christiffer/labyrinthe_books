@@ -18,18 +18,18 @@ A Clan title. The Baypasha presides over a number of Emir in the Clan and speaks
 
 ## Bashaw - (Count)
 
-An exalted Baypasha. Often one who is well into mature years, whose wisdom is sought by the Clan. This is often a title bestowed for long service to the Clan - a Bashaw is respected in all Clan's for his long service to the Confederacy.
+An exalted Baypasha. Often one who is well into mature years, whose wisdom is sought by the Clan. This is often a title bestowed for long service to the Clan - a Bashaw is respected in all Clans for his long service to the Confederacy.
 
 A Bashaw might also be a military strategist, his experience being in the organisation of fighting men and women - similar to an Imperial Colonel, but not assigned to a specific body of men.
 
-It is the Bashaw who appoint the Pasha.
+It is the Bashaw who appoints the Pasha.
 
 ## Bey - (Earl)
 
-Second only to the Caliph of the Clan, The Bey sit in direct council of the Confederacy and often represent the Clan. The Bey are the mighty heroes and leaders of the Clan - either powerful wizards, experienced and glorified warleaders or people of immense knowledge and wisdom.
+Second only to the Caliph of the Clan, The Bey sits in direct council of the Confederacy and often represent the Clan. The Bey are the mighty heroes and leaders of the Clan - either powerful wizards, experienced and glorified warleaders or people of immense knowledge and wisdom.
 
 ## Caliph - (Duke)
 
-The head of the Clan. The Caliph commands all the Hetyan within the Clan and all within those Hetyan. There is only one Caliph per Clan and no Caliph without a Clan. The highest rank that can be achieved, all the Caliph are ranked within the Confederacy though even the highest of the Caliph's (He-Who-Is-Ishmael) cannot act if opposed by the others.
+The head of the Clan. The Caliph commands all the Hetyan within the Clan and all within those Hetyan. There is only one Caliph per Clan and no Caliph without a Clan. The highest rank that can be achieved, all the Caliph are ranked within the Confederacy though even the highest of the Caliphs (He-Who-Is-Ishmael) cannot act if opposed by the others.
 
-There are no absolute monarch's in the Confederacy.
+There are no absolute monarchs in the Confederacy.

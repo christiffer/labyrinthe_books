@@ -51,3 +51,5 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Benefatum, Statafactum, Mittlesmith | Inquisition departments and the Mittlesmith, spelt so. The source's Benefactum and Statfactum were normalised to them. (#332) |
 | Laiu | A glossary term in script in Book One's appendix. (#118) |
 | Sasanat | The Ggrutuck's war tigers ("Sasanat Wartiger", "Sasanat War Tiger Essence"). Dominion of the Circle's one "Sasnat" was normalised to it. (#167) |
+| Ishma, Ishmaic, Ishmaics | Ishma is the land; Ishmaic the adjective ("the Ishmaic Confederacy") and Ishmaics its people. The source's Ishamics and Ishmiacs were normalised to Ishmaics, and its one "Ishmaic Confederation" to Confederacy. (#165) |
+| Athfash Ban Mir, Athfanal | The forested land and its people, spelt so. The source's one "Afthash Ban Mir" was normalised to it. (#165) |

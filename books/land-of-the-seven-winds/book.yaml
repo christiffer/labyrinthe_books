@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "The Land of the Seven Winds"
+cover: assets/cover.jpeg
+source: Seven Winds/Seven Winds.pdf
+chapters:
+  - intro
+  - in_the_beginning
+  - seven_winds
+  - coming_of_the_banished
+  - confederacy_now
+  - law_and_tradition
+  - titles_and_rank
+  - religion
+  - clans
+  - gazetteer
+  - mancala
+  - index
+  - acknowledgement

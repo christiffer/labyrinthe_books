@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Expertise Soothe Wounds"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Mother Nature"
+description: |-
+  Enhances a single casting of [Soothe Wounds](#soothe-wounds) so all permanent wounds on the target become healable. A second innate may be purchased on table 8 by first class druidic classes.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Mental Fortitude
+stats:
+  Cost: "80pts"
+  T: 9
+  Available To: "1st Class Any"
+description: |-
+  From immunity to fear, Emotion attacks and Insanity.
+
+  The neuronicist can now use their neuronics regardless of their location.

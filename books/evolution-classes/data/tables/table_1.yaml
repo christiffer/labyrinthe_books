@@ -85,7 +85,7 @@
     Available To: ALL
     Cost: 30
   description: |-
-    Character gains Discern Outlaw at will and a 25% rage 1/day vs. outlaws only. Discern Outlaw will reveal the degree of outlawing (e.g. outlaw, ostracised, wolfshead.) If the character finds an outlaw, they must attempt to bring them in alive (or dead; but only if the outlaw attacks the character or his party) to the local legal authority to meet justice for their crimes. If they do not, they suffer a permanent irremovable curse of conscience (as curse in the handbook, but physical in origin which fades only when the character successfully brings in his next outlaw) and gain zero points for the mission.
+    Character gains Discern Outlaw at will and a 25% rage 1/day vs. outlaws only. Discern Outlaw will reveal the degree of outlawing (e.g. outlaw, ostracised, wolfshead.) If the character finds an outlaw, they must attempt to bring them in alive (or dead; but only if the outlaw attacks the character or his party) to the local legal authority to meet justice for their crimes. If they do not, they suffer a permanent irremovable curse of conscience (as [curse](#words-from-above:curse) in the handbook, but physical in origin which fades only when the character successfully brings in his next outlaw) and gain zero points for the mission.
 - title: Enhanced Reflexes
   index: Enhanced Reflexes!1st
   stats:

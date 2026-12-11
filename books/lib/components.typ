@@ -583,3 +583,52 @@
   }
   prose(data.description, h1-level: heading-level - 1)
 }
+
+// An entry built up in levels, each with its own requirement and effects (a
+// Capital Building): `{title, stats?, description?, levels}`. The `stats`
+// ("Council Member: Governor") are italic lines under the title. Each level
+// (`{level, score?, score_note?, description?, stats?}`) is headed "Level n -
+// score", with any note in small type after it, then its description and its
+// stats ("Effect", "Upgrade") as labels beside their values, indented.
+#let levelled-entry(data, heading-level: 3) = {
+  heading(level: heading-level)[#data.title]
+  anchor-id(data)
+  index(data.title)
+  let prose = prose.with(h1-level: heading-level - 1)
+  let stats = data.at("stats", default: (:))
+  if stats.len() > 0 {
+    block(below: 0.65em, text(fill: accent, emph(
+      stats.pairs().map(((label, value)) => [#label: #value]).join(linebreak()),
+    )))
+  }
+  prose(data.at("description", default: none))
+  // The levels are indented in a PDF; HTML can't pad, and needn't.
+  let indent(body) = context if target() == "html" { body } else {
+    pad(left: 1.5em, body)
+  }
+  for l in data.levels {
+    indent({
+      block(above: 1.2em, below: 0.5em, sticky: true, text(
+        fill: accent,
+        smallcaps({
+          [Level #l.level]
+          if "score" in l { " - " + str(l.score) }
+          if "score_note" in l { [ #text(0.7em)[(#l.score_note)]] }
+        }),
+      ))
+      prose(l.at("description", default: none))
+      let rows = l.at("stats", default: (:))
+      if rows.len() > 0 {
+        grid(
+          columns: (auto, 1fr),
+          column-gutter: 1.5em,
+          row-gutter: 0.65em,
+          ..rows
+            .pairs()
+            .map(((label, value)) => (smallcaps[#label:], prose(str(value))))
+            .flatten(),
+        )
+      }
+    })
+  }
+}

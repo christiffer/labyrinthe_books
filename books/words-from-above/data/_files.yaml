@@ -246,6 +246,8 @@
   - "/books/words-from-above/data/miracles/denomination/glass/power_of_the_throne.yaml"
 "miracles/denomination/lady_of_the_stars":
   - "/books/words-from-above/data/miracles/denomination/lady_of_the_stars/soul_sharing.yaml"
+"miracles/denomination/lazar":
+  - "/books/words-from-above/data/miracles/denomination/lazar/rite_of_renewal.yaml"
 "miracles/denomination/mortai":
   - "/books/words-from-above/data/miracles/denomination/mortai/righteous_aura.yaml"
 "miracles/denomination/sacred_heart":

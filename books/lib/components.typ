@@ -718,7 +718,10 @@
               .flatten(),
           )
         }
+        // A power is inline, or the root-relative path of another book's
+        // power file (shared content).
         for p in s.at("powers", default: ()) {
+          if type(p) == str { p = yaml(p) }
           power-entry(p, heading-level: heading-level + 1)
         }
       })

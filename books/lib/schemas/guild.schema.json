@@ -90,11 +90,19 @@
           }
         },
         "powers": {
-          "description": "Powers printed with stats (a denominational miracle, a talisman), each a reference target under its title.",
+          "description": "Powers printed with stats (a denominational miracle, a talisman), each a reference target under its title: the power itself, or the root-relative path of a power file another book owns (shared content, #161), e.g. \"/books/words-from-above/data/miracles/denomination/lazar/rite_of_renewal.yaml\".",
           "type": "array",
           "minItems": 1,
           "items": {
-            "$ref": "power.schema.json"
+            "anyOf": [
+              {
+                "$ref": "power.schema.json"
+              },
+              {
+                "type": "string",
+                "pattern": "^/books/.+\\.yaml$"
+              }
+            ]
           }
         },
         "retained": {

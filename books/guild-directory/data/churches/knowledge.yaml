@@ -35,7 +35,7 @@ sections:
       - tier: Advanced
         requirement: 1,000 points
         benefits: |-
-          Study of the Book - Scriptures can be any faith but that faith must be chosen at the start of the day. Gains a Third I Seek Knowledge and Understanding With 30 seconds prep, Rec spirit and Milly's Detect Spirits now reveal the alignment of spirits present. If Gauge Spirit is owned with 30 seconds prep (cumulative with above) can be used with Milly's Detect Spirits When casting a Comm sphere miracle that asks the spirits of Knowledge (eg Comm 2, Major Prayer etc) can choose to seek guidance from a specific patron (eg St Michael) and the answer should be shaped by this.
+          Study of the Book - Scriptures can be any faith but that faith must be chosen at the start of the day. Gains a Third I Seek Knowledge and Understanding With 30 seconds prep, [Rec spirit](#words-from-above:recognise-spirit) and Milly's Detect Spirits now reveal the alignment of spirits present. If Gauge Spirit is owned with 30 seconds prep (cumulative with above) can be used with Milly's Detect Spirits When casting a Comm sphere miracle that asks the spirits of Knowledge (eg Comm 2, Major Prayer etc) can choose to seek guidance from a specific patron (eg St Michael) and the answer should be shaped by this.
   - label: Guild Statuses
     table:
       columns: [Cost / Table, Status / Stage, Description]

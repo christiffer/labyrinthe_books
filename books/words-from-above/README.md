@@ -8,6 +8,7 @@ The priest rulebook: the priestly classes, their miracles, post-8th tables and s
 - `data/miracles/advanced/<section>/`: the advanced miracles that aren't listed by level (`good_or_evil`, `balance`, `shamanic`, `witchcraft_evil`, `witchcraft_goodly`).
 - `data/miracles/denomination/<faith>/`: the miracles of each faith (`power-entry`); `chapters/denomination_miracles.typ` lists the faiths.
 - `data/wayfinders/`: the Wayfinder innates table (`titled-table`) and the Wayfinder miracles (`miracles/`, `power-entry`).
+- `data/faiths/`: the Local Faiths chapter, one faith per file (`feature-entry`, from the Almanacs: #182), in file-name order.
 - `data/sphere_types/`: the table of sphere types (`titled-table`).
 - `data/post_8th/`: the innate miracles and the miracle trees, then `table_<n>/`, the abilities of each post-8th table (`power-entry`). `chapters/post_8th.typ` lists the tables and their points.
 - `data/status/`: the priestly statuses (`status-entry`).

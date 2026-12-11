@@ -24,7 +24,7 @@ This ability grants the warlock +2 Dexterity Armour Class (DAC), in a similar ma
 
 ### Post 8th Development
 
-Once 8th level the Warlock can buy / learn magical abilities as per Warlock, and Warrior abilities as per 2nd Class Warrior. They may learn Warrior Subclass abilities. Warlocks are in both the Wizard bracket and the Warrior bracket.
+Once 8th level the Warlock can buy / learn magical abilities as per Warlock, and Warrior abilities as per 2nd Class Warrior. They may learn abilities as per 1st Class Warrior Subclass. Warlocks are in both the Wizard bracket and the Warrior bracket.
 
 ## General Magical Rules
 

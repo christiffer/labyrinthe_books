@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Briar’s Cross
+description: |-
+  Briar’s Cross is a Talthar Abbey situated on the southern side of the borders between the Empire and the Baronies, dedicated to training men, and women, that seek to fight against the Spiter and drive back the Sunless.
+
+  Characters trained in Briars Cross are as normal Labyrintheans with the following changes: They must be goodly or neutral. They gain a discipline innate as per monastic. They gain lay believer to the church of Talthar from 1st level, however Lay believer must be purchased as the 1st ability post 8th at a reduced cost of 20pts (unless they are a priest of Talthar, in which case they do not have to buy lay believer). They may not join a church other than Talthar. They may not join a social guild.

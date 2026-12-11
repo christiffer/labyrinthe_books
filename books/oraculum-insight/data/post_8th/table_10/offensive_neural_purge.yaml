@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: Offensive Neural Purge
+stats:
+  Cost: "150pts* (max 2)"
+  T: 10
+  Available To: "1st Class Mystic, Psycher or Psi Drowe"
+  Range: "Touch"
+  TBLP: 48
+  Duration: "Instant"
+  Immunities: "Non-published dispelling effects"
+description: |-
+  All on going neuronics on the target are immediately ended. As a neuronic ability this cannot remove Mind-Bar/similar.

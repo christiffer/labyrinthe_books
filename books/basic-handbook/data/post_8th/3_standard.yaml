@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Current Points, "% of current points returned at"]
+rows:
+  - ["Below 1000 points", "10%"]
+  - ["1001-2999", "30%"]
+  - ["3000-5249", "40%"]
+  - ["5250-7499", "50%"]
+  - ["7500+", "60%"]

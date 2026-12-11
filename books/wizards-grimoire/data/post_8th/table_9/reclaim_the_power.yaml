@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Reclaim the Power"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "40pts*"
+  Max: 3
+description: |-
+  1/day If spends 30 seconds prep before casting a normal dispel (dispel 1-20, not [Disenchant](#disenchant), Zeniths Magical Destruction etc.) regains ½ the mana of the spell being dispelled (EG if dispels a 10 mana spell regains 5 mana).
+
+  Those that have multi-classed to 6th level disenchanter can buy two additional innates.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Traitors Breath
+stats:
+  Difficulty Level: 10
+description: |-
+  When made the kick in time of the potion can be anything from 30 seconds to 8 hours. During this time the person still discerns as poisoned, but there are no visible effects. Once the potion kicks in the person suffers a dose of IV6 and a further dose kicks in every 10 seconds for one minute (so seven doses in total). While the poison is kicking in the victim is unable to cast/use abilities that require concentration.
+
+  Prerequisites/Notes: To learn this the [IV 8](#ingestive-venom-8) recipe must be known.

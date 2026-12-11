@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Draconians
+alignment: Evil (LE, NE and CE)
+description: |-
+  Draconians are not a true race, but are infact perversions of true dragon eggs. They originate from the world of Sildêyuir, and as such are non-primal beings. Five standard types exist: Rokeen - the Rock-kin, Gloozin - the Shadow-kin, Acriden - the Acid-kin, Eldricen - the Aura-kin and Myriak - the Nature-kin.
+
+  Many of the types can use both magic and spirits and when they are killed each Draconian has a death vengeance that is carried out at the end of their life. Draconians are immune to all diseases.
+
+  Each character must choose which type of Draconian they are when first started, gaining benefits and restrictions as below.
+
+  - Draconians cannot wear armour of any sort, their unique frame and scaley hide does not allow for comfortable wearing of armour. Draconians gain innate PAC as per [Troll](#troll) and may buy more Post 8th as per [Troll](#troll).
+  - As well as armour, Draconians feet are clawed and mishapen, thus do not wear shoes. However they gain toughened feet (as halfling).
+  - The Draconian nature of their mind will not allow for use of Neuronics.
+  - Their natural distrust of non-Draconians means they cannot join guilds other than professional guilds; they distance themselves from politics and social meetings.
+  - Their bodies reject foreign mutations, thus Draconians are immune to disease.
+  - All Draconians hands are Clawed, thus gaining Unarmed combat that inflicts sharp damage naturally. Classes unable to use weapons still cannot use Unarmed Combat, however classes restricted in sharp weapon use (EG Warrior Priests) can use this.
+  - Currently all Draconians have any alignment that is Evil (LE, NE and CE).
+  - They must wear makeup appropriate to their mutations.
+  - All priest classes must be hermit priests.
+
+  ### Rokeen - The Rock-kin
+
+  The Rokeen variant of draconians is the most martial of all the draconian sub-species. They tend to be slow witted, suffering with tunnel vision and an addiction to intoxicating substances. Rarely found with training in anything other than a warrior, their limited mental capacity is not suited for the Arcane or Spiritual and lacking the dexterity to be scout trained. They make excellent Shock Troops.
+
+  The Rokeen are, like all Draconians, able to expel a breath weapon, this variant is a viscous liquid that clings to the victim and reduces their capability to move.
+
+  They have brass skin which fades to a greenish colour as they age. They have an extreme hatred of Orcs. Rokeen turn to stone upon death.
+
+  Can only be Warriors. Life as Ggrutuck.
+
+  **Gained at 1st level**
+
+  **Tunnel Vision:** once in combat they will only focus on the target they have chosen and will exclude all else until the target is dead or they have been ordered to do something else by a senior Draconian (any mutation other than another Rokeen)
+
+  **Brute:** As per Tables
+
+  **Stone Form:** Upon death turns to stone requiring 2 grades of strength to move. Additionally, if killed by a bladed weapon it suffers a Grand Weapon Break.
+
+  **Gained on table 3**
+
+  **Clinging Breath:** 1/day may cause a Magical Slow 8 levels on one target within 20ft. May buy extras at 50 points each, max 1/table. Additionally on table 9 may enhance all Clinging Breaths owned to be non-level based for 75 points.
+
+  **Gained on table 7**
+
+  **Frenzy:** 1/day enters a 50% Berserk Rage. Does not have to attack other Rokeen unless they attack him, however the primary target for the Rokeen is always Orcs. May buy extra innates at 80 points each, max 3.
+
+  ### Gloozin - The Shadow-kin
+
+  Gloozin draconians are the most adaptable and cunning of the Draconians under Rey'Lathians sway. They are cruel minded and are often used in missions of assassination. Born with a dark blue hew that begins to darken to an ebony sheen over time. They are suited to many roles and excel in the path they have taken.
+
+  The Gloozin's breath weapon is a stinging vapour that when aimed at the eyes, blinds the victim.
+
+  They are smaller than the Rokeen mutation, and have venom glands, as well as also having healing saliva. Gloozin's are comfortable with members of their own race but rarely others. When Gloozins die, their bones often explode outwards towards their killer.
+
+  Can only be Assassins, Thugs, Warlocks, Spirit Warriors and Warrior Priests, gaining Life as Orc.
+
+  **Gained at 1st level: Poison Spit:** 1/day may "spit" CV2 at a target within 20ft.
+
+  May purchase extra innates at 20 points each with a maximum of 2 per table. On table 5 may purchase "Spray" which causes all targets within a "Neuronic Flare Cone" to be affected by a poison split if desired for 75 points. On Table 7 may purchased "Concentrated Poisoned Spit" which allows multiple poison spits to be used at the same time enhancing the poison so two uses causes the poison to be CV 4, three CV 6, etc. This functions with Spray.
+
+  **Healing Saliva:** 1/day May "lick" a wound on self or other Gloozin to heal it 12/12. May buy extra innates at 20 points each to a max of one per table.
+
+  **Gained on Table 3: Bone Storm:** Upon death, their bones explode outwards dealing a spiritual/physical Oaken Spear to the killers chest. Can enhance this on table 10 to act as a physical/Spirit Oaken spear to every location of their slayer.
+
+  **Gained on Table 7: Blinding Breath:** 1/day one target is magically blinded unlimited levels for 1 min. May buy extras at 60 points each, max 1/2 tables.
+
+  ### Acriden - The Acid-kin
+
+  Acriden draconians have Grey scales. Able to make use of both spirits and magic in battle. They are cunning and determined in their ways, with arcane magical ability. Taught by the Eldricen their magical craft, however being physically stronger they can turn their talents to a Warlocks path.
+
+  The Acriden's breath weapon is spat out on a glob of Acid, which while burning the target, also begins to dissolve an item struck.
+
+  They are inherently skilled at leading other draconians. When a Acriden dies, they explode into acid towards the killer.
+
+  Can only be Sorcerers, Warlocks or Necromancers. Life as Ancient Folk.
+
+  Necromancers are as Vivomancers, gaining life as Elysians but may use summoned weapons. They may only use evil spirits, and must be Black, Bronze, or Onyx in colour.
+
+  **Gained at 1st level: Acid Breath:** 2/day Breaths at an object within 20ft, this causes the object suffer the effects of an acid potion, additionally the splash deals 12/2 magical acid damage to a person who may be holding it.
+
+  **Gained on Table 3: Acid Splash:** Upon death explodes with acid harming the killer as per an Acid Bolt
+
+  **Gained on Table 7:** Acid breath will now destroy any objects that are not made of Glass and do not contain a spiritual component. May buy extra Acid Breaths at 80 points each, max 1/2 tables.
+
+  ### Eldricen - The Aura-kin
+
+  Eldricens are mighty draconians who prefer to use Magical or Spiritual power and their innate abilities over physical fighting. They are tall and slim, and are gold coloured, their scales dimming with time. They prefer to be clad in robes.
+
+  The Eldricen's breath weapon, is a cloud of negatively charged metallic dust, reducing the Arcane or Spiritual defence of the victim, as well as causing the target to be held in place for a short time.
+
+  They are often found among their fellow draconians, where they are respected for their power and are protected by the more physically strong of their kind. When an Eldricen dies, it will often turn into a large powerful burst of energy which degenerates the killers physical form.
+
+  May only be High or normal Wizards or Pure Priest. Life as Ancient Folk.
+
+  **Gained at 1st Level: Shadow Breath:** 1/day one target within 20ft has MAC and SAC reduced by 2 for 5 minutes, immunity to shadow plate applies. This stacks with itself but no other reductions in MAC/SAC. Post 8th can buy extra innates at 40 points each, max 1/table.
+
+  **Gained on Table 3: Eldritch Surge:** Upon death casts an Onyx degeneration upon the killer. A dispel 4 will remove this.
+
+  May purchase "Lingering Death" on table 7 so the degeneration effect lasts for 5 minutes for 40 points. The dying effect is now a 8 mana spell to dispel.
+
+  On table 8 may purchase "Heart of power" for 40 points which causes the Eldritch surge to be mantic (evil spirit). The dying effect is now mantic, and stacks with other enhancements listed.
+
+  Finally on Table 10 can buy "Eternal Death" from Lingering Death which enhanced the Eldritch Surge so it lasts until the killer is dead, or the Draconian has been restored to life. The dying effect is now a 16 mana spell for being dispelled.
+
+  **Gained on Table 7: Natural resistance:** Grants 1 MAC and SAC. Can enhance this to grant MAC 2 and SAC 2 so 150 points on table 9.
+
+  ### Myriak - The Nature-kin
+
+  Myriaks are Bark scaled draconians. They are a sub-species of shape changing Draconians. They are the smallest of the draconians and possess the qualities of their chosen animal type.
+
+  They have sacrificed their innate breath weapon to assume a "swarm form", which makes them immune to anything but area damage, for 30 secs, as their swarm quickly reform from singular attacks. When a Myriak dies it erupts into a spout of poisonous liquid aimed at the killer.
+
+  Can only be High Druid, Druid, Forest Guardian or Ley walkers. Life as Ratfolk.
+
+  **Gained at 1st level**
+
+  **Venom Blossom:** Upon death strikes the killer with a torrent of poison causing them to suffer a CV4 and a CV paralysis, with normal 30 second kick in.
+
+  On table 1 can buy "Rapid Blossom" meaning the poisons from Venom Blossom kick in instantly for 40 points. Can buy Poisonous Blossom on table 9 so the CV 4 retriggers every 30 seconds for 5 minutes, or until the person receives a cure poison.
+
+  On table 11 can buy Deadly Venom meaning the initial poison is a CV Death.
+
+  **Gained on table 3**
+
+  **Swarm Form:** 1/day as per warcry can assume a form of a swarm of insects for 30 secs. During this time they cannot be damaged by weapon blows. While active they cannot move from the point it was triggered. Can buy extra innates at 60 points each, a max of 1/3 tables post 8th.
+
+  **Gained on Table 7**
+
+  **Shape Shift:** 1/day may assume one of the following forms for the next 5 mins. While in a form the Draconian takes on their vague features and can only use unarmed combat as a weapon.
+
+  - **Wolf** - 1st two blows of unarmed combat are now Thru PAC and 1 x Jump.
+  - **Bear** - Thick Hide - grants 25% of physical weapon Blows.
+  - **Rat** - Scurry - 1 x Physical Light Step, and 1x Illness (as per the potion by touch)
+  - **Beetle** - Heavy Carapace - Immune to Backstab and 1/2 damage from behind
+  - **Fly** - Walk on air @ Will for the duration.
+
+  Can buy extra shapeshifting innates at 60 points each, a max of 1/4 tables.

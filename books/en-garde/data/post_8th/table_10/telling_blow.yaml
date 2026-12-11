@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Telling Blow"
+stats:
+  Cost: "80* (Max 2)"
+  Available To: "1st Class Warrior, 1st Class Kensai, 1st Class Monk, 1st Class Duellist, Post 6th Battlemaster"
+description: '1/day for 5 minutes grants +2 Max Damage vs one opponent. While active cannot use any damage reductions except AC (this includes supernaturally generated defences such as Rockskin).'

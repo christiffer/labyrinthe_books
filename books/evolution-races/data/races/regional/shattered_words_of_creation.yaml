@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Shattered Words of Creation
+description: |-
+  The Isle of Eruldine, off the coast of Bildteve between that city and the Confederacy, was once part of an archipelago of shattered isles. Characters may come from the following regions of the Isle.
+
+  ### Eruldine
+
+  Goodly Creator Priests (any type of priest, spirit warrior, friar or way finder; all are human) but can make their own hermit list based on the particular faith of Eruldine which evolved away from the main body of the church. Cannot join a political guild, having been separated from the politics of the mainland for so long, and generally being disinterested in such. Are part of the Monestary of Eruldine which takes up their social guild slot (cannot have another; though could buy hanger on). Through this they gain the following:
+
+  "Meal Blessing" - may call on Eruldine or the Creator bless a meal to grant all participating greater aware med and +×1 med rate while eating; max 1hr duration.
+
+  "Warding Candles" - Gains the [spiritual candles](#words-from-above:spiritual-candles) miracle added to list. They may call on the sacred candles which protected the Isle of Eruldine 1/day. This requires a lit candle(s) to use (which may be kept alight by spiritual candles once lit) but must stay lit for the ability to function.
+
+  The candle radiates a protection from evil spirits around it, at +1 level of effect and additionaly works against all mittlenacht creatures regardless of alignment. When lighting the candel, the priest may choose to carry it. If the candle is carried the protection will move with the caster, but cannot actively push things back, should they block it's path. The duration in this case is reduced to 5 mins.
+
+  ### Noclo
+
+  A portion of the Isle bathed in permanent darkness, home to a group known as the First Night who believe in the "darkness of creation".
+
+  Any wizard subclass/warlocks/power masters/power warriors/rogues or warrior subclasses/assassins all of which must be LE. All are human, calculating their base life at one level lower, but gaining full [dark elf](#dark-elf) innates and they may extend these innates as a dark elf at +50% cost. All gain 1/2 fx Light (as Tables; Power Masters get 1/4 fx, from 1⁄2), and all are immune to beneficial white mana. None of the Noclo may ever gain or use any non-black spells (although they are not specifically immune to them, so a brown wizard could cast a Plate (o) on them, but they couldn't utilise an item of plate (s), nor learn to cast the glyph.) Magical classes must be 1st colour black and cannot ever gain access to any non-black spells. In the case of Rogues and Power Masters gain black mana instead of the usual and all basic spells associated with such. Power Master self heals are in darkness suitable for a shadow shift/walk on darkness. Cannot join guilds, since their sole loyalty is to the First Night (though could still buy hanger on).
+
+  ### Gielgood
+
+  A region inhabited by the monks of the Sacrosanct, who believe in the sanctity of life and of peace.
+
+  Human, non-evil, non weapon-using priests or wizards. Have [Elysian](#elysians) restrictions with respect to inflicting damage. Wizards may be white, gold or bronze as their 1st colour, but gain no damaging spells (and cannot ever buy any such), and may be Bronze despite normal alignment restrictions. Priests gain a hermit list, but may never learn damaging miracles. Are outgoing and seek to spread the word of the Sacrosanct and thus may join guilds normally. Gielgood may not use teaching scrolls or scriptures of faith.
+
+  ### Rasha
+
+  The region closest to the west of the main Eruldine meeting hut, and the location of Gieldan's Feast, a tavern owned by the fey blooded Gieldan, son of Osric Rasha, the founder.
+
+  Any G or N alignment. All are 'fey blooded humans'; as human but gain a single [Elder Fey](#elder-fey) Minor power (if power has innates, calculated as if L6 of that M/R.) May only M/R published Elder Fey. Cannot join a political or professional guild, but may join social guilds freely. 1/day may call on the Blessing of Gieldan's Feast when raising a toast during a meal; this grants everyone participating in the toast a single innate of a 1st - 4th basic handbook spell or 1st - 3rd handbook miracle, which fades at the end of the day.
+
+  ### Caspavi
+
+  Home to a trio of Liches, the brothers "Al'Rashan".
+
+  Are apprentices to the Liches of Al'Rashan and in that respect may be any kind of wizard subclass, seer, priest subclass or wayfinder. If a priest they gain a hermit list but must take all the basic comms sphere miracles they can and their first major/minor sphere (if taken) must include comms (but it could be the minor). Wizards must be 1st class Silver.
+
+  Wayfinders must take at least one prayer for guidance in their base scout skills. Due to their vast reservoirs of knowledge, contacts in high places throughout the Empire and beyond, and interaction with outside society for many years they may join guilds freely.

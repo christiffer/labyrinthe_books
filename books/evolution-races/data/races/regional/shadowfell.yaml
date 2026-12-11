@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Shadowfell
+description: |-
+  ### Character options: The folk of Shadowfell
+
+  People may begin [Peons](#peon) from Shadowfell. These may not be evil, and unlike normal peons cannot buy res chance on the tables. Instead due to Clouds blessing all gain rebirth (as tables) and may buy enhancements as a normal mercenary. They must rebirth as a peon of Shadowfell however. Additionally, if they do rebirth and do not gain any ISP benefit then the rebirth only takes 4 weeks to happen, unlike normal.
+
+  Finally, they gain Ward Pact undead, due to the ancient secrets of the power of Shadowfell.
+
+  However, they may claim more than basic tier of any social guilds as interaction with others is never easy.

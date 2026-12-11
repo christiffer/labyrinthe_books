@@ -2,10 +2,5 @@
 title: Tribal Table 12
 prerequisite: 7500pts
 entries:
-  - title: Warhaft of the Host
-    stats:
-      Available To: Tribal Warrior
-      Cost: 300
-    description: |-
-      All tribal warriors on the adventure who acknowledge this character's leadership gain +12/4 life and a Cold Rage x1/day. The Warhaft may command those who acknowledge his leadership as though they were Spiritually Mastered by him though no alignment modifications are imposed, and Immunity to Domination or Spiritual Mastery does not apply as they have willingly accepted his leadership. A Warhaft may accept their own leadership to gain the above benefits.\
-      If two Warhaft meet, they must fight to see which has mastery over the other, for the duration of that adventure. The first to surrender accepts the leadership of the victor, as do all the members of his host (albeit probably unwillingly!)
+  # Shared with En-Garde (#161).
+  - /books/en-garde/data/post_8th/table_12/warhaft_of_the_host.yaml

@@ -27,13 +27,24 @@
 // Data files are plain text plus Markdown: no raw Typst, no smart quotes (the
 // text keeps the quotes it was written with), no headings that retitle the PDF.
 // `none` renders as nothing. A link to "#<target>" is a reference (refs.typ).
-// `<glyph>` is a glyph in a book font (above).
+// `<glyph>` is a glyph in a book font (above), and `<!-- include: … -->` another
+// file's text (below).
 // `h1-level` is the heading level a Markdown `#` becomes (cmarker's option): an
 // entry rendered at heading level n passes n - 1, so its `###` sub-headings
 // sit one level below it.
+// Shared content (#161) in a prose field: a line
+// `<!-- include: /books/<book>/text/….md -->` is replaced by that file's text,
+// and `<!-- include: /books/<book>/data/….yaml#<field> -->` by that field of a
+// data file (e.g. another book's post-8th ability's description).
+#let include-marker = regex("<!-- include: (/books/\S+?)(?:#([\w-]+))? -->")
+#let expand-includes(text) = text.replace(include-marker, m => {
+  let (path, field) = m.captures
+  if field == none { read(path).trim(at: end) } else { yaml(path).at(field) }
+})
+
 #let prose(text, h1-level: 1) = if text == none { none } else {
   cmarker.render(
-    text,
+    expand-includes(text),
     h1-level: h1-level,
     smart-punctuation: false,
     raw-typst: false,

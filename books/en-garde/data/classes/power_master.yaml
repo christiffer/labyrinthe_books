@@ -43,7 +43,7 @@ tables:
     rows:
       - [+6/2 Stamina, Weapon Mastery]
       - [+2 Weapon Mastery, Enhanced Reflexes]
-      - [Unarmed Combat, Empower Chosen Weapon]
+      - [Empower Chosen Weapon, ""]
     after: |-
       The second Weapon Mastery may only be taken in the Chosen Weapon recorded on their character card.
 post_8th: |-

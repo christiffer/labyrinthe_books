@@ -6,7 +6,7 @@ levels:
   - level: 1
     life: 30/10
     description: |-
-      May only ever use weapons made from wood, bone or stone and Unarmed Combat. Druid max AC increases to 8. Forest Guardian max AC increases to 9.
+      May only ever use weapons made from wood, bone or stone. Druid max AC increases to 8. Forest Guardian max AC increases to 9.
   - level: 2
     life: 36/12
   - level: 3

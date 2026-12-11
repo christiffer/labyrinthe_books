@@ -4,8 +4,9 @@
 # the web site, scripts, CI, the docs).
 #
 # A book that includes another book's file (shared content, #161) is touched
-# too when that file changes: a .typ file under books/<book>/ that names the
-# file's root-relative path ("/books/<other>/text/x.md"), or, for a data file,
+# too when that file changes: a file under books/<book>/ that names the file's
+# root-relative path ("/books/<other>/text/x.md": a chapter, an include line in
+# Markdown, a path in a data file), or a .typ file that names, for a data file,
 # the other book's "/books/<other>/data/_files.yaml".
 #
 #   scripts/pr-labels.sh <base> [head]   # what head changed since it left base
@@ -31,15 +32,21 @@ mapfile -t changed < <(git diff --name-only "$1...$head")
     END { if (framework) print "framework" }'
 
   # The books that include a changed file from another book.
-  patterns=()
+  patterns=() files=()
   for f in "${changed[@]}"; do
     [[ "$f" == books/*/* && "$f" != books/lib/* ]] || continue
     patterns+=(-e "/$f")
     book="${f#books/}" book="${book%%/*}"
-    [[ "$f" == "books/$book/data/"* ]] && patterns+=(-e "/books/$book/data/_files.yaml")
+    [[ "$f" == "books/$book/data/"* ]] && files+=(-e "/books/$book/data/_files.yaml")
   done
-  if ((${#patterns[@]})); then
-    git grep -l -F "${patterns[@]}" "$head" -- ':(glob)books/*/**/*.typ' |
-      awk -F/ '{ sub(/^[^:]*:/, ""); if ($2 != "lib") print "book: " $2 }' || true
-  fi
+  # A book's own _files.yaml names its own files; it labels only that book.
+  {
+    if ((${#patterns[@]})); then
+      git grep -l -F "${patterns[@]}" "$head" -- \
+        ':(glob)books/*/**/*.typ' ':(glob)books/*/**/*.md' ':(glob)books/*/**/*.yaml' || true
+    fi
+    if ((${#files[@]})); then
+      git grep -l -F "${files[@]}" "$head" -- ':(glob)books/*/**/*.typ' || true
+    fi
+  } | awk -F/ '{ sub(/^[^:]*:/, ""); if ($2 != "lib") print "book: " $2 }'
 } | sort -u

@@ -1,0 +1,1 @@
+By means of training and practice the character may become more skilled with any one specific weapon, e.g. Dagger, Broadsword, Hand Mace, Battle Axe, Bastard Sword, Spear, etc. This mastery means that one extra grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the character may be chosen, including ‘B’ class weapons.

@@ -37,9 +37,8 @@ tables:
   - title: Ranger Specialist Skills
     columns: ["", ""]
     rows:
-      - [1st Weapon Mastery, Unarmed Combat]
-      - [+6/2 Stamina, Enhanced Reflexes]
-      - [Shadowing, ""]
+      - [1st Weapon Mastery, +6/2 Stamina]
+      - [Enhanced Reflexes, Shadowing]
 post_8th: |-
   Rangers may buy abilities as per Ranger.\
   Rangers may buy abilities as per Warrior Subclass.

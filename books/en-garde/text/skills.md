@@ -2,11 +2,7 @@ Not all specialist skills are available to all warrior classes, check the indivi
 
 ## Weapon Mastery
 
-By means of training and practice the Warrior may become more skilled with one specific weapon e.g. Dagger, Broadsword, Hand Mace, Battle Axe, Bastard Sword, Spear etc. This Mastery means that one extra grade of damage is added to the normal base damage done by a weapon of this type. Any weapon usable by the Warrior may be chosen, including ‘B’ class weapons.
-
-## Unarmed Combat
-
-This skill allows the Warrior to do damage with their hands (and not any other part of their body), as if they were O class weapons. It should be remembered that a blow from any weapon must be a minimum of 12” long to be effective. Martial art skills must NOT be used. It is only necessary to gently touch the opponent; anything stronger is unsafe and must be avoided. NOTE: Anyone abusing this skill will lose it.
+<!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 
 ## Smithing
 
@@ -14,11 +10,11 @@ This skill allows the Warrior to manufacture weapons and armour. Unlike other sp
 
 ## Enhanced Reflexes
 
-By means of rigorous training, the warrior may learn greater agility in combat, thus giving him a bonus of +1 Dexterity Armour Class. This replaces the first point of dexterity armour class available post eighth on table one and may only be taken once. Note: If you are a class which naturally gains innate DAC this extra DAC will stack with the DAC that you already have. This skill is sometimes referred to as Dexterity Training.
+<!-- include: /books/en-garde/text/skills/enhanced_reflexes.md -->
 
 ## +6/2 Stamina
 
-By means of rigorous exercise and training the warrior may become extremely fit. This fitness has the effect of giving him an extra 6 total body life points, and an extra 2 life points per location, it does not however increase his level for resisting magic or spirits. This skill may only be taken once by a character.
+<!-- include: /books/en-garde/text/skills/stamina.md -->
 
 <h2 id="cold-rage-skill">Cold Rage</h2>
 

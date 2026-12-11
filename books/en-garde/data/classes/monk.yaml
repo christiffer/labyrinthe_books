@@ -18,7 +18,7 @@ tables:
       - [2, 33, 11, 1, H, Psionic Sensitivity]
       - [3, 36, 12, 1, B, Immunity to Disease]
       - [4, 40, 13, 2, "MP\\\nWeapon Mastery in one O class", ""]
-      - [5, 44, 16, 3, Unarmed Combat, ""]
+      - [5, 44, 16, 3, "", ""]
       - [6, 49, 20, 4, Weapon Mastery in one H class, "Immunity to Beguile, Befriend and Spiritual Mastery"]
       - [7, 54, 24, 5, "Weapon Mastery in one B class\\\nSpecialist Skill", Immunity to Fear]
       - [8, 60, 28, 6, "Weapon Mastery +2 in one O class (from +1)\\\nSpecialist Skill", "Immunity to Poison\\\nAll forms Bless & Curse"]

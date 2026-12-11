@@ -18,7 +18,7 @@ levels:
       Mantic Fire Blast x1/3 levels, inflicts both magical and evil spirit damage (40, 6).
   - level: 4
     description: |-
-      May invoke the fires of evil to surround their body such that all non-supernatural weapons striking them are burnt or melted entirely as per an aura of melt. Unarmed damage is reduced by one grade unless the user is immune to normal fire. This lasts five minutes, and is usable once per day (80, 2).
+      May invoke the fires of evil to surround their body such that all non-supernatural weapons striking them are burnt or melted entirely as per an aura of melt. This lasts five minutes, and is usable once per day (80, 2).
   - level: 5
     description: |-
       Mantic Fire Bolt x1/day, inflicts both magical and evil spirit damage (70, 4). Mantic Sword of Power x1/3 levels (90, 2).

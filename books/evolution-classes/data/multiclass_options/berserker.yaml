@@ -26,10 +26,10 @@ levels:
   - level: 6
     life: 60/20
     description: |-
-      Berserker Specialist: Stamina / Unarmed Combat / Enhanced Berserker Spirit
+      Berserker Specialist: Stamina / Enhanced Berserker Spirit
 notes:
   - |-
-    *The above life scale is for Human Berserkers – other races follow the life scale of Warriors of their race. Stamina and Unarmed Combat are as per the [Warrior Specialist Skills](#en-garde:warrior-specialist-skills-chapter).*
+    *The above life scale is for Human Berserkers – other races follow the life scale of Warriors of their race. Stamina is as per the [Warrior Specialist Skills](#en-garde:warrior-specialist-skills-chapter).*
   - |-
     [Strength](#strength) is as per the tables ability – this grade applies at all times, still max 2.
   - |-

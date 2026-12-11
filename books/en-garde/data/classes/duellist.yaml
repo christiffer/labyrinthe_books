@@ -22,10 +22,9 @@ tables:
     columns: ["", ""]
     rows:
       - [+6/2 Stamina, Weapon Mastery]
-      - [Unarmed Combat, Enhanced Reflexes]
-      - [Forearm Parry, Relaxed Fall]
-      - [Athletic Training, +2 Weapon Mastery]
-      - [War Cry, ""]
+      - [Enhanced Reflexes, Forearm Parry]
+      - [Relaxed Fall, Athletic Training]
+      - [+2 Weapon Mastery, War Cry]
     after: |-
       The +2 Weapon Mastery must be taken in the weapon chosen at 5th level.
 post_8th: |-

@@ -36,8 +36,8 @@ tables:
     columns: ["", ""]
     rows:
       - [+6/2 Stamina, Weapon Mastery]
-      - [Unarmed Combat, Enhanced Reflexes]
-      - [War Cry, Cold Rage]
+      - [Enhanced Reflexes, War Cry]
+      - [Cold Rage, ""]
 post_8th: |-
   Cavaliers may buy abilities as per Cavalier.\
   Cavaliers may buy abilities as per Warrior Subclass

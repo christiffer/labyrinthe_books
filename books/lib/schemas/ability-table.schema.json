@@ -5,6 +5,15 @@
   "type": "array",
   "minItems": 1,
   "items": {
-    "$ref": "post-8th-ability.schema.json"
+    "oneOf": [
+      {
+        "$ref": "post-8th-ability.schema.json"
+      },
+      {
+        "description": "The root-relative path of a post-8th ability's file, e.g. another book's (shared content).",
+        "type": "string",
+        "pattern": "^/books/.+\\.yaml$"
+      }
+    ]
   }
 }

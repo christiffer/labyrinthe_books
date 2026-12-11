@@ -29,7 +29,7 @@ tables:
     rows:
       - [+6/2 Stamina, Weapon Mastery]
       - [Athletic Training, Enhanced Reflexes]
-      - [+2 Weapon Mastery, Unarmed Combat]
+      - [+2 Weapon Mastery, ""]
 post_8th: |-
   **Wind Dancers** buy as 1st Class Warrior.\
   **Wind Dancers** may also buy Jump related abilities as a monk.

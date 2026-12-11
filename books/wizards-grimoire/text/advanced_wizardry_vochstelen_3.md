@@ -9,4 +9,4 @@
 
 Vochstelen buy as 1st Class Grey Wizards, except they cannot acquire mana points.
 
-Vochstelen may choose to be Martial Vochstelen when the character is created. This means they are also within the Warrior bracket (and can gain a Tradition as such) and may additionally buy as 2nd Class Warrior Subclass.
+Vochstelen may choose to be Martial Vochstelen when the character is created. This means they are also within the Warrior bracket (and can gain a Tradition as such) and may additionally buy as 1st Class Warrior Subclass.

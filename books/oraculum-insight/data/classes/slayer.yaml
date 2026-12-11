@@ -31,7 +31,7 @@ tables:
       - [8, Warrior Specialist, Neuro-Mastery x1/4 levels]
 levels_note: A Slayer’s maximum armour class is 8. A Slayer may only ever wear Light Armour. All their neuronics are in addition to those possessed by all Silver Folk. They may use any shield.
 post_8th: |-
-  Slayers may buy abilities available to 2nd class Warrior subclasses. They are considered to be in both the Neuronic and the Warrior bracket. They may buy neuronic abilities as listed in this rule-book.
+  Slayers may buy abilities available to 1st class Warrior subclasses. They are considered to be in both the Neuronic and the Warrior bracket. They may buy neuronic abilities as listed in this rule-book.
 
   Slayers may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Slayers.
 post_8th_tables:

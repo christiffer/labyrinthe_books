@@ -29,7 +29,7 @@ tables:
       - [8, Warrior Specialist, Neuro-Mastery x1/4 levels]
 levels_note: Maximum Armour Class is 8. May only wear Light Armour and may use any shield [U skill].
 post_8th: |-
-  - Psi-Masters buy as 2nd Class Warrior Subclass
+  - Psi-Masters buy as 1st Class Warrior Subclass
   - Psi-Masters buy as Neuronic Subclass.
   - They are considered to be in both the Neuronic and the Warrior bracket
 

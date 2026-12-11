@@ -10,7 +10,7 @@ levels:
   - level: 1
     life: 30/10
     description: |-
-      May only ever use Staff or Unarmed as weapons.\
+      May only ever use Staff as a weapon.\
       Gains 'O' and 'B' skill with Staff.
   - level: 2
     life: 36/12

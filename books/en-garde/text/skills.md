@@ -4,10 +4,6 @@ Not all specialist skills are available to all warrior classes, check the indivi
 
 <!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 
-## Unarmed Combat
-
-This skill allows the Warrior to do damage with their hands (and not any other part of their body), as if they were O class weapons. It should be remembered that a blow from any weapon must be a minimum of 12” long to be effective. Martial art skills must NOT be used. It is only necessary to gently touch the opponent; anything stronger is unsafe and must be avoided. NOTE: Anyone abusing this skill will lose it.
-
 ## Smithing
 
 This skill allows the Warrior to manufacture weapons and armour. Unlike other specialist skills this one costs 1000 grulls to learn. The cost of armour made by the character is then only 10 grulls per point of AC per location (e.g. a suit of AC 1 all over is 70 grulls, a suit of AC 3, or a suit of AC 1+2, is 210 grulls). The cost of the skill mostly consists of the cost of wasted materials in getting used to the equipment and preparing the forge. Thus another individual could not benefit from the forge without similar expenditure. The amount of equipment the character with this skill may manufacture is limited to 700 grulls per weekly visit to Labyrinthe. All handbook manufacturing takes place at the Desk. It is assumed that a Smith will adjust and make running repairs to their own armour, preventing wear, and as such someone with this skill does not lose adventure ‘uses’ on their own armour. Standardly weapons in Labyrinthe are assumed to be free, but in cases where it may matter a Smith can manufacture a weapon at 1/3 of the ‘bought price’. Advanced rules that build on the Smithing skill can be found in the “Manufacturers Guide” (Downloadable on the forums).

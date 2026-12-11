@@ -23,7 +23,7 @@ tables:
       - [2, MP skill, One standard skill]
       - [3, E skill, '\-']
       - [4, H skill, '\-']
-      - [5, B skill, Unarmed combat]
+      - [5, B skill, ""]
       - [6, "", One Warrior skill\*]
       - [7, "", One standard skill]
       - [8, 1st mastery O-class weapon, One specialist skill]

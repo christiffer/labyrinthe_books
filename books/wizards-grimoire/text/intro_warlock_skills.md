@@ -2,10 +2,6 @@
 
 <!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 
-### Unarmed Combat
-
-This skill allows the Warlock to do damage per blow with their hands as if they were O-class weapons (and not any other part of his body). It is only necessary to gently touch the opponent. Anything stronger is unsafe and must be avoided.
-
 ### +6/2 Stamina
 
 <!-- include: /books/en-garde/text/skills/stamina.md -->

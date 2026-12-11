@@ -41,6 +41,6 @@ tables:
     rows:
       - [+6/2 Stamina, 1st Weapon Mastery]
       - [Athletic Training, Enhanced Reflexes]
-      - [Unarmed Combat, War Cry]
+      - [War Cry, ""]
 post_8th: |-
   Valdstayn may buy abilities as per Warrior Subclass.

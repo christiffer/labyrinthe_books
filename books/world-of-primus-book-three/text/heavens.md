@@ -28,7 +28,7 @@ Beneath the Emperor the Kami serve and hold domain over aspects of the world and
 
 There are dozens of Kami in the heavens, of varying powers and influence. All are respected and honoured within the heavens though.
 
-In other religions they might be considered Angels. but in truth not all serve the spirits of light they instead serve the Heavens and the Emperor.
+In other religions they might be considered Angels, but in truth not all serve the spirits of light they instead serve the Heavens and the Emperor.
 
 ## Fortunes
 
@@ -48,7 +48,7 @@ Within the Shadowlands several have risen to power.
 
 ## Khuldach
 
-The Chieftain of the Oryx tribe that travel with Damen Yeo on the first journey. His tale is well told, only offering his tribe’s support in exchange for promises of Dark Power and souls of traitors, as the old ways demanded. Upon death a Shadow Realm was created for him, one to mirror the Heavens above that the Twins resided in.
+The Chieftain of the Oryx tribe that travelled with Damen Yeo on the first journey. His tale is well told, only offering his tribe’s support in exchange for promises of Dark Power and souls of traitors, as the old ways demanded. Upon death a Shadow Realm was created for him, one to mirror the Heavens above that the Twins resided in.
 
 Few know who gave him this gift, though many have their own theories.
 
@@ -64,13 +64,13 @@ The only times he has been confirmed within the mortal world has been to engage 
 
 ## Beng-Yu
 
-Beng-Yu is believed to have passed into the Shadow lands in the late 90’s. Her ruthless streak in life meant she regularly clashed with her Lord, and viewed his treatment of those that opposed him as weak.
+Beng-Yu is believed to have passed into the Shadowlands in the late 90’s. Her ruthless streak in life meant she regularly clashed with her Lord, and viewed his treatment of those that opposed him as weak.
 
 She has never spoken of awaking in the Shadowlands, but she carries a single scar on her left cheek that glows with a sickly green light at times.
 
 The most outspoken of Oni when it comes to weakening the Jade Empire and destroying it. Indeed her actions in slaying Kelar and Methu ensured the Shadow Bridge remained open allowing the assaults that followed.
 
-Her power has reached the point that she is openly beginning to question Khuldach, and his willingness to see through the aspirations of the Oni. Using his acceptance of the Treaty of Xenkiru that he is old, weak and lacking the will to truly lead.
+Her power has reached the point that she is openly beginning to question Khuldach, and his willingness to see through the aspirations of the Oni. Using his acceptance of the Treaty of Xenkiru as proof that he is old, weak and lacking the will to truly lead.
 
 ## Cheyla Lei, The Emperor’s Death
 
@@ -82,7 +82,7 @@ It is rumoured this act created a weapon, a force, finally capable of slaying th
 
 ## Khiru-Lu
 
-The last Daimyo of the Bison Clan. His failed attempt to kill the Child Emperor resulted in his soul being dragged to the Shadowlands. He resisted the pain, and torture for over a decade before he finally gave in. He quickly began to gain his own powerbase when he accepted his fate. Perhaps his crowning glory was his involvement in the forming of the Shadowbridge and the invasion that followed. While he was slain close to a dozen times he returned with fresh vigour and a willingness to claim souls.
+The last Daimyo of the Bison Clan. His failed attempt to kill the Child Emperor resulted in his soul being dragged to the Shadowlands. He resisted the pain, and torture for over a decade before he finally gave in. He quickly began to gain his own powerbase when he accepted his fate. Perhaps his crowning glory was his involvement in the forming of the Shadow Bridge and the invasion that followed. While he was slain close to a dozen times he returned with fresh vigour and a willingness to claim souls.
 
 The tales of how he would grab two men and promise one of them survival if they turned on the other, only to slay the traitor to ensure his soul was claimed by the darkness spread and he soon gained his own followers.
 
@@ -92,7 +92,7 @@ Now he stands strong with a legion of Oni supporting him, more powerful than he 
 
 A legend, a ghost story, some in the Shadowlands consider him a horror tale. The rumours are he was an honoured and respected member of the Panda Clan, that is until the Lion Clan’s accusations of their treachery. The tale, if it is to be believed, says they captured him with Oni and killed them. They then tortured him for seven days and seven nights until he admitted aiding them. The torture continued, but he never revealed any more. Eventually he died one night and passed into the Shadowlands in dishonour.
 
-However his tale did not end there, for the story suggests he managed to avoid the normal torture and suffering of those that arrive in the Shadowlands. Instead he passed into shadows, becoming an unseen figure. Moving and trying to rescue those souls he believes were unfairly condemned to the Hells to rescue them.
+However his tale did not end there, for the story suggests he managed to avoid the normal torture and suffering of those that arrive in the Shadowlands. Instead he passed into shadows, becoming an unseen figure. Moving and trying to rescue those souls he believes were unfairly condemned to the Hells.
 
 The Oni fear him because he retains his humanity and has refused to join the darkness, the Kami despise him as he risks breaking down the rule of society because of his refusal to accept what death in dishonour means.
 
@@ -104,7 +104,7 @@ A young, yet remarkably powerful Oni. Takagaki was a member of the Hare clan. He
 
 Beside him his Lord told him that his treachery had been to bar the Tiger Spirit from the world, so all those that committed Seppuku would be consigned to the Shadowlands anyway.
 
-Takagaki soon found others that were in this situation and he rallied them to his banner, and they waited. Expecting the Heavens to come and lend them aid, but nothing. The truth of the matter was they had been abandoned. Soon Takagaki realised this and embraced the darkness, along with those that followed him. Now he stands, a new generation of Oni, already more powerful than most. What path he will take is unclear, but his followers speak of forging their own path to Heaven, a path denied them by the unwillingness of the Celestial Emperor and the Fates to rescue them
+Takagaki soon found others that were in this situation and he rallied them to his banner, and they waited. Expecting the Heavens to come and lend them aid, but nothing. The truth of the matter was they had been abandoned. Soon Takagaki realised this and embraced the darkness, along with those that followed him. Now he stands, a new generation of Oni, already more powerful than most. What path he will take is unclear, but his followers speak of forging their own path to Heaven, a path denied them by the unwillingness of the Celestial Emperor and the Fates to rescue them.
 
 There are others, and more will come and go, but only time will tell who truly has the power.
 
@@ -136,7 +136,7 @@ The creatures swoop across the mountain peaks, hunting animals and lone travelle
 
 ## Ni Neg She
 
-Found mostly in the Kabe province. These small, almost worm like, snakes crawl into a sleeping individual though any orifice they can find. Once in they quickly burrow through into the blood stream and are carried to the heart where they dig in. From there they can take control the victim and direct it to do as they wish.
+Found mostly in the Kabe province. These small, almost worm like, snakes crawl into a sleeping individual through any orifice they can find. Once in they quickly burrow through into the blood stream and are carried to the heart where they dig in. From there they can take control of the victim and direct it to do as they wish.
 
 It is believed they were originally used as a tool by the Snake Clan, but escaped and became wild animals.
 

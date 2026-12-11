@@ -1,4 +1,8 @@
 #import "/books/lib/markdown.typ": prose
 
-// The chapter's headings are in its Markdown: a grey banner heading in the source is #.
+// The map is a drawing: the heading, then the map, then its key.
+= Map of the Jade Empire
+
+#image("../assets/map.jpeg", width: 100%)
+
 #prose(read("../text/map.md"))

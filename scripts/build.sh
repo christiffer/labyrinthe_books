@@ -11,6 +11,9 @@
 #   OUT_DIR  where the PDFs go (default: build/)
 #   STRICT=1 treat Typst warnings (e.g. a missing font) as errors
 #
+# Books compile several at once (one per processor). Each book's messages are
+# printed under its name, in order, once they have all finished.
+#
 # Typst runs with the repository as its root, so `/books/lib/...` imports work
 # from any file. Run it through devbox (`devbox run build`). That gives you the
 # pinned typst and the bundled fonts, and keeps fonts installed on your machine
@@ -39,32 +42,20 @@ if [[ "$mode" == watch && ${#books[@]} -ne 1 ]]; then
   exit 2
 fi
 
-args=(--root "$root" --input version="$version" --input date="$date")
+typst_args=(--root "$root" --input version="$version" --input date="$date")
 
-mkdir -p "$out"
 for book in "${books[@]}"; do
-  main="$root/books/$book/main.typ"
-  if [[ ! -f "$main" ]]; then
+  if [[ ! -f "$root/books/$book/main.typ" ]]; then
     echo "No such book: $book (one of: $(list_books | tr '\n' ' '))" >&2
     exit 1
   fi
-  echo "==> $book ($version, $date)"
-
-  if [[ "$mode" == watch ]]; then
-    exec typst watch "${args[@]}" "$main" "$out/$book.pdf"
-  fi
-
-  log="$(mktemp)"
-  if ! typst compile "${args[@]}" "$main" "$out/$book.pdf" 2>"$log"; then
-    cat "$log" >&2
-    rm -f "$log"
-    exit 1
-  fi
-  cat "$log" >&2
-  if [[ "${STRICT:-}" == 1 ]] && grep -q '^warning' "$log"; then
-    rm -f "$log"
-    echo "error: $book compiled with warnings (STRICT=1)" >&2
-    exit 1
-  fi
-  rm -f "$log"
 done
+
+mkdir -p "$out"
+if [[ "$mode" == watch ]]; then
+  echo "==> ${books[0]} ($version, $date)"
+  exec typst watch "${typst_args[@]}" "$root/books/${books[0]}/main.typ" "$out/${books[0]}.pdf"
+fi
+
+# Several books at once (compile_books in env.sh).
+compile_books "$root" "$out" "($version, $date)" "${books[@]}"

@@ -71,7 +71,7 @@
 | 31st Octuar | The Joining of Worlds | [Servants of Evil](#the-servants-of-evil) Holy Day |
 | 1st Novaus | The Day of Ocean’s Renewal | [Tsu Ling](#tsu-ling) Holy Day |
 | 5th Novaus | Day of Shadows | [St Michael](#saint-michael) Shadow Day |
-| 5th Novaus | Raseens Birthday | [Azrai](#azrai) Holy Day |
+| 5th Novaus | Raseen's Birthday | [Azrai](#azrai) Holy Day |
 | 7th Novaus | Storm’s Fall | Dragon of Air High holy Day |
 | 9th Novaus | The Dreaming Day | Shamanic Shadow Day |
 | 19th Novaus | Turning of the Stars | [Elbereth](#elbereth) Holy Day |
@@ -116,7 +116,7 @@ This day celebrates the hatching of the Brown Dragon of Magic
 **31st Maii ~ Preceptus Imperium [Imperial Holiday]**\
 This day, following the end of the Chaos war, Emperor Cerus Amora left his protective wardings and declared the area of lands now known as Labyrinthia as to be his Empire. The development to completion of the Feudal Republic took a few more years to conclude.
 
-**1st Weekend of Summer Season ~ Coming Together [Talthari Unity Holy Day]**
+**1st Weekend of Sunner Season ~ Coming Together [Talthari Unity Holy Day]**
 
 **17th Juon ~ Day of Gifting [The Dragon of Air Shadow Day]**\
 This is the day when Dragons gift power to the Grey Dragon, and the Blue Dragon is proud to make a small offering to its cousin in return for access to its spells for his followers.

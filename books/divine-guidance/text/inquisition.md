@@ -30,7 +30,7 @@ The strength, and indeed very character, of the Empire owes a great deal to the 
 
 The department of the Majitus is responsible for monitoring the effect of Magic on the empire. For ascertaining the risks it can pose and for addressing the problems of rites. This eventually came to include threats from the Secundal realms, mainly through the leadership of Lord Inquisitor Anacrites, who was Majitus during my term of office.
 
-During his tenure as Majitus Senator Anacrites was very much a hands on man. He lead Inquisitional mercenary teams, performed a vast bulk of the Inquisition's investigations into the Mittlenacht and probably remains the Empire's foremost expert on the Mittlenacht, developing the now famous "Rite of Paths" that allow "safe" travel through the Mittlenacht. I was quite comfortably able to delegate the Throne of Wood threat and the problems posed by the Mittlesmith Vexathaccor in the hands of Majitus Anacrities.
+During his tenure as Majitus Senator Anacrites was very much a hands on man. He lead Inquisitional mercenary teams, performed a vast bulk of the Inquisition's investigations into the Mittlenacht and probably remains the Empire's foremost expert on the Mittlenacht, developing the now famous "Rite of Paths" that allow "safe" travel through the Mittlenacht. I was quite comfortably able to delegate the Throne of Wood threat and the problems posed by the Mittlesmith Vexathaccor in the hands of Majitus Anacrites.
 
 ### Gaius
 
@@ -52,13 +52,13 @@ The forces of Light, ever watchful, ever militant, ever ready to act to purge th
 
 To quote the Realm Spirit Primus: *"Goodly spiritual people! That's all we need wandering about the place. I tell you, I get more trouble resulting from goodly spirits than anything else. They get together, roam about and force their own twisted moral code on anybody else who even vaguely looks at them. I tell you, it'll be goodly people who'll try and capture me, or influence the Throne. Oh yes, they're 'right' so everything they do can't be 'wrong'. Children!"*
 
-The Benefactum is responsible for overseeing the forces of Light, namely the highly organised goodly churches, especially those of a militaristic bent. It is not an easy job, the goodly Churches strongly believe in their god given right to cleanse the world around them.
+The Benefatum is responsible for overseeing the forces of Light, namely the highly organised goodly churches, especially those of a militaristic bent. It is not an easy job, the goodly Churches strongly believe in their god given right to cleanse the world around them.
 
 There are problems with this though, not least the strong held belief in the Decree of Night and Day, that decree imposed by a past Master of Primus that declared that Primus should never be a haven of light, a bastion against the dark or a cruel darkened realm but rather to swing between the
 
 ### Malefactum
 
-Direct counterpart to the Benefactum the Malefactum must keep an ever-present eye on the sly creeping darkness, that evil that hides out, quietly waiting and biding its time to grab for power. Where the goodly faiths are straight-forward and obvious the darker powers are slow, sly, subtle and patient. Harder to spot until ready to take action they present a very different threat to Primus and the Empire.
+Direct counterpart to the Benefatum the Malefactum must keep an ever-present eye on the sly creeping darkness, that evil that hides out, quietly waiting and biding its time to grab for power. Where the goodly faiths are straight-forward and obvious the darker powers are slow, sly, subtle and patient. Harder to spot until ready to take action they present a very different threat to Primus and the Empire.
 
 Ironically one of their greatest threats is their provoking of the goodly faiths. Their existence within the Empire is seen by many of the goodly faiths as a sin, an abomination and often it is their provocation, by deliberately flouting the protection offered them by Imperial Law that causes problems. Rarely so crass as to deliberately and directly cause trouble they can act as an insidious force within the structure of the Empire.
 
@@ -66,7 +66,7 @@ An astute Malefactum is able to tell when a force of darkness truly seeks peacef
 
 ### Statafactum
 
-One of the smaller of the Departments. The Statafactum is responsible for maintaining a watch over the Empire's interests in Mystic Law. Traditionally the Lord Inquisitor is replaced by the Statfactum. A tradition that was broken with by my promotion from Spiratus to Lord Inquisitor and further discarded by the appointment of my Majitus, Anacrites, as my successor in the post of Lord Inquisitor.
+One of the smaller of the Departments. The Statafactum is responsible for maintaining a watch over the Empire's interests in Mystic Law. Traditionally the Lord Inquisitor is replaced by the Statafactum. A tradition that was broken with by my promotion from Spiratus to Lord Inquisitor and further discarded by the appointment of my Majitus, Anacrites, as my successor in the post of Lord Inquisitor.
 
 ### Entropofactum
 
@@ -92,7 +92,7 @@ With Empress Truic coming fully into her power she has thrown aside the Amoran T
 
 Under Inquisitor Anacrites the resources of the Inquisition have expanded greatly, ancient libraries, *Ritual Chambers*, the *Bloodsworn Guard* and the *Black Library* where collected works and tomes whose secrets are deemed too dangerous to be left in the hands of all but a select few.
 
-Often forgotten is that the Lord Inquisitor, is a highly skilled Mittlesmith, one of the reasons for my employing him as Majitus. He is often ensconced in the Inquisition Orrery Chambers poring over the maps contained within. These maps are rumoured to display and represent the very flow of power, faith and, most importantly combine with his skills as a Mittlenacht to show any changes in the nature of primus and the Empire especially changes caused by Mittlenacht Convergence or Secundal Slippage.
+Often forgotten is that the Lord Inquisitor, is a highly skilled Mittlesmith, one of the reasons for my employing him as Majitus. He is often ensconced in the Inquisition Orrery Chambers poring over the maps contained within. These maps are rumoured to display and represent the very flow of power, faith and, most importantly combine with his skills as a Mittlesmith to show any changes in the nature of primus and the Empire especially changes caused by Mittlenacht Convergence or Secundal Slippage.
 
 ## The Final Dawn
 
@@ -106,6 +106,6 @@ Bar two notable failings it seems that my guidance of the countless mercenaries 
 
 For the record my two failings were that Primus lost a race of beings, known as The Navigators, and the Empire lost the City of Ickybiggle. A third disaster was averted, not through anything I achieved but rather, by the placation of the Outer and Elder gods by the Church of Lost Salvation. There, it seemed, a possible fourth disaster, the death of the Grey Mana Dragon, was averted by the childlike mage Bluebottle, Elemental Lord of Twilight. The Mana Dragons themselves cast a spell to heal Primus of the rift known as Amora's Doom and for this it seemed they used the essence of the Grey Mana Dragon to cast the spell. In some fashion the acts of the Elemental Lord saved the Dragon. Even to this day I am not sure quite what Bluebottle did but he is a creature who, with a modesty not often seen in the mercenary caste has saved a great many people, worlds and times by his skills.
 
-Later events tended to indicate that at least something went "wrong" with the Final Dawn, as typified by the machinations of the Mittlesmith Vexacathaccor, but that is of small import in the great scheme of things, for Primus survived, the Empire survived and the people survived.
+Later events tended to indicate that at least something went "wrong" with the Final Dawn, as typified by the machinations of the Mittlesmith Vexathaccor, but that is of small import in the great scheme of things, for Primus survived, the Empire survived and the people survived.
 
 *Watching-Owl*

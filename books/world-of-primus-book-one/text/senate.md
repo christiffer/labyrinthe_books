@@ -4,11 +4,11 @@ The Imperial Senate is charged with the running of the Imperial Bureaucracy, a g
 
 The Head of the Senate. Their role is twofold, and normally held by a ritualist of Glass. Supernaturally they are responsible for the ritual defence of the Empire. While it might seem more logical for this to fall within the Inquisition the role enables them to enact powerful rites using the Throne itself to dampen external ritual strikes, and stop weaker ones. A weak Chancellor finds this difficult, which often leads to more assaults on the Empire.
 
-Their other duty is the finances of the Empire. In modern years the needs for this has diminished as cities have become more established and the Empire has devolved power to them. As part of this they retain responsibility for the appointment of City Governors.
+Their other duty is the finances of the Empire. In modern years the need for this has diminished as cities have become more established and the Empire has devolved power to them. As part of this they retain responsibility for the appointment of City Governors.
 
 ## Lord Inquisitor
 
-The Head of the Inquisition. The Lord Inquisitor is responsible for maintaining a balance of supernatural power within the Empire, and Primus. Their role including monitoring the activities of Churches and Religions on Primus, other worldly incursions, and any other mystically powered group that seeks to establish themselves.
+The Head of the Inquisition. The Lord Inquisitor is responsible for maintaining a balance of supernatural power within the Empire, and Primus. Their role includes monitoring the activities of Churches and Religions on Primus, other worldly incursions, and any other mystically powered group that seeks to establish themselves.
 
 ## Covenant
 

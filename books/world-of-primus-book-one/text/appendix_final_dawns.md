@@ -6,7 +6,7 @@ With the Age ending numerous forces, both from Primus and beyond, sought to take
 
 The Ratfolk, created by Kith Kaharn, sought to claim Thimon as their home and the Primal Spirit intervened to infuse the citizens with the power to stand up to them, and so began the long bloody war.
 
-However most relevant was the passing of torches. The Triune of the Second Age departed the world and passed their mantel, in secret, to those that would serve in the Third Age.
+However most relevant was the passing of torches. The Triune of the Second Age departed the world and passed their mantle, in secret, to those that would serve in the Third Age.
 
 The Spirit of Primus found his life coming to an end. To ensure a smooth transition he was killed by Argoth who became the Murder, and a new spirit was born to the world.
 
@@ -14,7 +14,7 @@ The stains of the Second Age were washed away. Ritual began to crack and break, 
 
 ## 1000 – The Thrones of Wood
 
-As the dawn approached Vexathacor's plans to draw the Thrones of Wood from Secundus came to a head. He was, at the very least, in league with the then mortal Baldaraz Spite (see The Spiter) and their forces were united in the attempt to destroy the Realm of Glass. Exactly what their relationship was remains unclear but it seem unlikely that a man of Vexathacor's ambition would play second fiddle to any other, even a god.
+As the dawn approached Vexathacor's plans to draw the Thrones of Wood from Secundus came to a head. He was, at the very least, in league with the then mortal Baldaraz Spite (see The Spiter) and their forces were united in the attempt to destroy the Realm of Glass. Exactly what their relationship was remains unclear but it seems unlikely that a man of Vexathacor's ambition would play second fiddle to any other, even a god.
 
 Whilst not hugely powerful in personal combat, Vexathacor's might as a ritualist made him proof against virtually any attack. His body was covered in runes and glyphs of power which shielded him from harm and on the several occasions upon which he fought with Mercenaries, even the most potent, no-one ever succeeded in harming him even in the slightest regard.
 
@@ -38,7 +38,7 @@ After arguments, and debates, amongst the gathered mercenaries, most notably the
 
 ## 1003 – The City of Orith
 
-In late 1003 the power of the Sanguine Nagrech was felt in primus. Drawn from the Secundal city of Orith it began to touch the lives of people and twist the nature of the Throne of Glass. After unweaving the complex rituals that prevented entry to the City mercenaries entered the ’Nacht, and Orith. There the ritual linking the Throne to Primus was broken, and the souls trapped in Orith were laid to rest.
+In late 1003 the power of the Sanguine Nagrech was felt in Primus. Drawn from the Secundal city of Orith it began to touch the lives of people and twist the nature of the Throne of Glass. After unweaving the complex rituals that prevented entry to the City mercenaries entered the ’Nacht, and Orith. There the ritual linking the Throne to Primus was broken, and the souls trapped in Orith were laid to rest.
 
 ## 1004 – Mastery of the Spirits
 
@@ -58,7 +58,7 @@ Gathering at the behest of Sebastian, the elder of Wakely, the mercenaries enact
 
 ## 1006 – A Heroes Insanity
 
-Discovered by the Priory the tragic tale of a hero of the Spirits of Light came to light. The poor soul, his name forgotten and stolen by the demons that plagued him, was driven insane by the torture of several demonic forces from the pits of the hells. Their work led him to believe that that only way to keep the innocent people of Primus safe was to remove the desire of other worldly beings to come here, and that desire was the power that allowed the mercenaries to achieve greatness. So enacting a series of great rituals he hoped to counter Amora's decree that founded the Mercenary Caste and leave them little more than skilled peons.
+Discovered by the Priory the tragic tale of a hero of the Spirits of Light came to light. The poor soul, his name forgotten and stolen by the demons that plagued him, was driven insane by the torture of several demonic forces from the pits of the hells. Their work led him to believe that the only way to keep the innocent people of Primus safe was to remove the desire of other worldly beings to come here, and that desire was the power that allowed the mercenaries to achieve greatness. So enacting a series of great rituals he hoped to counter Amora's decree that founded the Mercenary Caste and leave them little more than skilled peons.
 
 Fortunately the mercenaries found the true reason behind the plan and managed to unravel the rituals and grant the poor soul peace.
 
@@ -106,25 +106,25 @@ It seems that white and black magic and wizards are treated like the priesthood 
 
 ## 1012 – The Dragons Breath / Eldanoth the Bloodless Scion Unleashed
 
-The culmination of a plan formed by the Rising Star Trading Company. Members of the group decided that with the recent attacks on the Empire's Tamarisk crops they would attempt to devise a way to use magic to heal. Their first attempts involved drawing the "Plant Dragon" from the Hatchery. An attempt that failed, killed the Dragon, and resulted in the destruction of the Towers of High Magery. As the year moved on they changed their goal and sought to bring the Dragon of Total heal to Primus. Their efforts however instead resulted in hatching the Twins of Life and Death, Jade and Onyx. Through the efforts of Dave Stone the Jade Dragon was given power to survive the dawn and arrive on Primus. And unknown parties assisted the Onyx Dragon by stealing power from the Black and Ebony Dragons.
+The culmination of a plan formed by the Rising Star Trading Company. Members of the group decided that with the recent attacks on the Empire's Tamarisk crops they would attempt to devise a way to use magic to heal. Their first attempts involved drawing the "Plant Dragon" from the Hatchery. An attempt that failed, killed the Dragon, and resulted in the destruction of the Towers of High Magery. As the year moved on they changed their goal and sought to bring the Dragon of Total Heal to Primus. Their efforts however instead resulted in hatching the Twins of Life and Death, Jade and Onyx. Through the efforts of Dave Stone the Jade Dragon was given power to survive the dawn and arrive on Primus. And unknown parties assisted the Onyx Dragon by stealing power from the Black and Ebony Dragons.
 
-Both Dragons now flourish on the Primus.
+Both Dragons now flourish on Primus.
 
-The actions of the Rising Star however lead to other Dragons and Drakes being weakened, with the Silver Dragon returning to Drakedom and the black Dragon becoming a Drake until re-empowered later. Even the Grey Dragon found danger, and in the last moments the Shadow of Deci, a potent black wizard, chose to empower it over his own dragon to ensure its power remained.
+The actions of the Rising Star however led to other Dragons and Drakes being weakened, with the Silver Dragon returning to Drakedom and the black Dragon becoming a Drake until re-empowered later. Even the Grey Dragon found danger, and in the last moments the Shadow of Deci, a potent black wizard, chose to empower it over his own dragon to ensure its power remained.
 
-Using these issues as a distraction a group of renegade Tryst priests led by a man called Tobias enacted a potent ritual to open a portal and allow the Imbaiu Lord Eldanoth the Bloodless Scion to enter Primus. The Demon Master sought to bring slaughter to Halgar, and claim the power of the primal force of Murder as his own. In a great battle in Halgar's streets he was eventually slain by Malory and the Shadow of Deci. However as the body fell it vanished away, along with his divine spark. His arrival however causes tears and rips across Primus allowing other Demonic entities to enter the world, and touch the souls of the world's inhabitants.
+Using these issues as a distraction a group of renegade Tryst priests led by a man called Tobias enacted a potent ritual to open a portal and allow the Imbaiu Lord Eldanoth the Bloodless Scion to enter Primus. The Demon Master sought to bring slaughter to Halgar, and claim the power of the primal force of Murder as his own. In a great battle in Halgar's streets he was eventually slain by Malory and the Shadow of Deci. However as the body fell it vanished away, along with his divine spark. His arrival however caused tears and rips across Primus allowing other Demonic entities to enter the world, and touch the souls of the world's inhabitants.
 
 ## 1013 – The 138th Treason
 
-In the year 1013 a highly decorated Imperial Legion designated the 138th led a coup within the Empire itself to over throw its Nobility and the Senate. The Legion was led by Alexander Ross who had become disillusioned with wars on various fronts and perceived inaction by both the Senate and the Nobility. He believed the Empire was better served under the Empress as a figure head and a Military Leader to take charge of all decisions without need for a vote – it is believed both William Chance and Parmonian were offered the position Ross not believing he could be taken seriously as a voice for change if he intended himself for the role.
+In the year 1013 a highly decorated Imperial Legion designated the 138th led a coup within the Empire itself to overthrow its Nobility and the Senate. The Legion was led by Alexander Ross who had become disillusioned with wars on various fronts and perceived inaction by both the Senate and the Nobility. He believed the Empire was better served under the Empress as a figure head and a Military Leader to take charge of all decisions without need for a vote – it is believed both William Chance and Parmonian were offered the position Ross not believing he could be taken seriously as a voice for change if he intended himself for the role.
 
-The 138th had caused chaos all over the Empire in months leading up to the Dawn but most notably they enacted various rites to attack the Nobility, Stole the Imperial Colours from the Bastion, Stole a Vitae Chest used to empower troops who fought in Myron with Vitae and wrestled control of Thimon. The plans for the Dawn were simple and a stepping stone in a greater ploy – hold the Thimon Nagrech Sink over the Dawn to subvert supernatural power to the Legion from the Throne directly, use the Sink and Chest to steal the Vitae of the gathered mercenaries and Empower the Legion, use the Memorial of the Night Soil to write themselves into the Rite and be reborn each year from here they could mount an offensive against other cities and bring their full ritual might to bear to detach the Nobility's hold on Primus through their blood. Ross gained control in Thimon relatively easily as the 28th who are the usual military presence were in Halgar celebrating the Myron victory and the Watch / Militia were trivially possessed into doing the work of the 138th – with the City in martial law the rest was easy.
+The 138th had caused chaos all over the Empire in months leading up to the Dawn but most notably they enacted various rites to attack the Nobility, stole the Imperial Colours from the Bastion, stole a Vitae Chest used to empower troops who fought in Myron with Vitae and wrestled control of Thimon. The plans for the Dawn were simple and a stepping stone in a greater ploy – hold the Thimon Nagrech Sink over the Dawn to subvert supernatural power to the Legion from the Throne directly, use the Sink and Chest to steal the Vitae of the gathered mercenaries and Empower the Legion, use the Memorial of the Night Soil to write themselves into the Rite and be reborn each year. From here they could mount an offensive against other cities and bring their full ritual might to bear to detach the Nobility's hold on Primus through their blood. Ross gained control in Thimon relatively easily as the 28th who are the usual military presence were in Halgar celebrating the Myron victory and the Watch / Militia were trivially possessed into doing the work of the 138th – with the City in martial law the rest was easy.
 
 Mercenaries gathered in Thimon in secret in the days leading up to the Dawn and using a Ritually empowered Model of the City were able to assess the level of control the Legion had as well as slowly break that hold and take back the Nagrech Sink. It became apparent that the Ratfolk had amplified the feeling of pain over the City to suppress civil unrest which was a priority if the Mercenaries wished to mount an offensive as well as destroying a Rite attacking the nobility all over Primus. They then freed the Watch and Militia to make movements in the City easier and to ease Ross' choke hold.
 
 At the close of the first day Ross managed to drive the mercenaries underground and enact the rite to steal a portion of vitae from everyone present due for the most part to fuel empowerments to make himself unkillable leaving the mercenaries to lick their wounds and then consider their next strategy with the City for the most part free.
 
-The final day of IM1013 saw a number of struggles but through decisive action they succeeded in removing the 138th from the Night Soil Rite, Gaining access to the Nagrech Sink, securing their own vitae and taking back the Bastion Colours (Thanks to that action it empowers Legions and Yeoman wherever they may be within the Empire to this day). By killing Sallos and Holstead the protections on Ross were overcome and a final decisive victory won in the Nagrech Sink below the City…
+The final day of IM1013 saw a number of struggles but through decisive action they succeeded in removing the 138th from the Night Soil Rite, gaining access to the Nagrech Sink, securing their own vitae and taking back the Bastion Colours (Thanks to that action it empowers Legions and Yeomen wherever they may be within the Empire to this day). By killing Sallos and Holstead the protections on Ross were overcome and a final decisive victory won in the Nagrech Sink below the City…
 
 It could be argued the plight of Ross and the 138th was not completely in vain as after this final dawn many Imperial positions (especially within the Senate) were reallocated and reformed.
 
@@ -142,17 +142,17 @@ It was the beginning of the end. The Bladebreaker General, Ian Misserloe, the Ma
 
 In a last desperate act, Aria Daerk, most potent of the noble children of IM 799, and Mistress of Primus over the dawn of that year, draws on the power of the throne of 799, converging with that of the present, and stops time. In doing so she gives a small group of mercenaries twelve hours to save the world.
 
-Gathered they assault the fortress of Illambator, the Rainbow Spire, the bastion of Stynmort and Misserloe's power. They divert the terrible ritual strikes to hit off the coast of Scarlene and Keys, safely discharging them into the waters, unravel the power of the ancient battlefields that fuel Misserloe's power and eventually confront them in a final climatic showdown. Misserloe is defeated and returned to the grave once more. Stynmort flees, only to be slain in a word by the Destroyer for his failure.
+Gathered they assault the fortress of Illambator, the Rainbow Spire, the bastion of Stynmort and Misserloe's power. They divert the terrible ritual strikes to hit off the coast of Scarlene and Keys, safely discharging them into the waters, unravel the power of the ancient battlefields that fuel Misserloe's power and eventually confront them in a final climactic showdown. Misserloe is defeated and returned to the grave once more. Stynmort flees, only to be slain with a word by the Destroyer for his failure.
 
 In the Throne Room the Dawn passes, time unwinds, and most forget the dawn that could have been. Most that is, except those few, those brave few who stood at the cusp of destruction and changed the world.
 
 ## 1016 – The Rise of Salas and a Word Never Spoken
 
-The year ended with the Empire facing threats on all side.
+The year ended with the Empire facing threats on all sides.
 
 A group within the Unbound World was enacting rituals to try and return the city of Skylove to Primus, replacing parts of the Baronies. The seals on the prison of an ancient Gathen were breaking and it was in danger of being released.
 
-However they were almost distractions compared to the main threats. A man called Tyler Wrath was seeking to enact a powerful ritual. It was unclear what it was at first but the Inquisition revealed the danger and so sought to stop it. As his inner chambers were broken into the ritual was found and it was revealed it was attempting to speak the word that was used to turn the Gods and Dragons gaze from Bourthek. His aim was to speak it within the Empire to bring the Churches of the Empire to their Knees.
+However they were almost distractions compared to the main threats. A man called Tyler Wrath was seeking to enact a powerful ritual. It was unclear what it was at first but the Inquisition revealed the danger and so sought to stop it. As his inner chambers were broken into the ritual was found and it was revealed it was attempting to speak the word that was used to turn the Gods' and Dragons' gaze from Bourthek. His aim was to speak it within the Empire to bring the Churches of the Empire to their Knees.
 
 While this threat was being dealt with the issue of Salas the Deep having claimed Port Miere with the aid of Asa had to be resolved. Salas was aiming to send tidal waves across the Ocean to strike the City of Keys so he can steal the power of the Green Dragon. Fortunately the gathered mercenaries thwarted him. They deconsecrated the Cathedral to the Green Dragon before the Tidal Wave arrived. Unfortunately in the process they were unable to save Keys, and Miere was taken by its rituals into the ’Nacht.
 

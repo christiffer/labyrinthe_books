@@ -1,4 +1,4 @@
-The most enduring body of power in the Empire. While their nature has been changed and how they function altered based on the whim of the correct Master, or Mistress, or Primus they have remained.
+The most enduring body of power in the Empire. While their nature has been changed and how they function altered based on the whim of the current Master, or Mistress, or Primus they have remained.
 
 At the core they are here to represent the will of the Nobles of the Empire. The older, more powerful, Blooded Houses tend to have more sway, but all Nobles are free to speak in the Halls on any matter that concerns them. Of course having the right to do so is sometimes different from being able to do so and that is where the politics begins.
 
@@ -45,7 +45,7 @@ In turn they gain certain rights for this:
 - They have the power to vote in Tithes called before the Convention.
 - When charged with a crime, and having surrendered into custody, they can call to be tried by their peers rather than the Covenant's offices. A quorum of 3 other Nobles, not of the same house, is formed and they hear the case rather than a Magistrate.
 - The right of Secession. A Noble can choose to withdraw their lands from the Empire, and no longer form part of it. They will no longer be bound by, or protected by the Empire's laws. If a Noble uses this when they are facing trial for a crime then they are instantly Ostracised by the Empire should they return.
-- A Noble has the right to pay Weregeld for their Parvus. This would include the Head of a House paying for their Juniors. A plea for Weregild can be made at any point before the sentence is announced and the Magistrate should set a fair price based on the crime at hand. The Noble then has seven days to pay the Weregeld or the trial will continue. A plea can only be made once for each trial.
+- A Noble has the right to pay Weregild for their Parvus. This would include the Head of a House paying for their Juniors. A plea for Weregild can be made at any point before the sentence is announced and the Magistrate should set a fair price based on the crime at hand. The Noble then has seven days to pay the Weregild or the trial will continue. A plea can only be made once for each trial.
 
 Nobles found to be abusing their position may find themselves called before the Convention, and even face the possibility of Tithes being called against them.
 
@@ -123,7 +123,7 @@ Parval-Regnant: The Regnant of a Parvus who is also Parvus in a connected matter
 Judicare Nobilis: Criticizing the Nobility\
 Diem Dicere: The judgment of a Noble on a civil matter
 
-At the Final Dawn of 1017 the Great Freedom was changed again. The rituals of the Amber Duke had caused Primus to believe it was once more the First Age. To change this an act of significance was settled upon, approved by Chancellor Theodore Be'Akris, and written by Earl Benkasifa Rapendour, Marquis Ruben Edwidge, and Baron Tarquin Stoneheart it now reads:
+At the Final Dawn of 1017 the Great Freedom was changed again. The rituals of the Amber Duke had caused Primus to believe it was once more the First Age. To change this an act of significance was settled upon, approved by Chancellor Theodore Be'Akris, and written by Earl Benkasifa Rapendour, Marquis Ruben Edwige, and Baron Tarquin Stoneheart it now reads:
 
 *Those that enter the Realm of Glass shall be welcome but be expected to follow the Great Freedom;*\
 *To your Younger be Supportive*\

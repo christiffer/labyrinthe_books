@@ -14,7 +14,7 @@ Mana, or Magic, at its purest revolves around the manipulation of the elements t
 
 Spirits seek to directly interact with another's spirit, and have miraculous effects, thus their name. They rarely affect the physical world, and if they do so this is through a secondary effect, such as raising undead or the like.
 
-Earthpower is a strange force, almost natural in his existence. It does not create but rather changes what is already there. It can't create the impossible, but can push the limits of what is possible, and in a realm of walking trees and talking animals this is a long way removed from natural.
+Earthpower is a strange force, almost natural in its existence. It does not create but rather changes what is already there. It can't create the impossible, but can push the limits of what is possible, and in a realm of walking trees and talking animals this is a long way removed from natural.
 
 Neuronics, or the powers of the mind, is where an individual exerts their will over the world and changes its nature. This can be to inflict harm on another, to bend them to their will, or to cause objects to move as they would wish. It even allows for walls of pure thought to be created. How it works is a mystery, some have a talent for it, others do not, and some are even impervious to it.
 

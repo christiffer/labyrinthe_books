@@ -9,7 +9,7 @@ A period of time, specifically one thousand years.
 A skilled tradesman that is not part of a Guild.
 
 **Centeriarch**\
-A powerful ritualist tied to a given city. They are capable performing powerful rituals that influence the nature of the city, or even ward it from attack. A city can only have a single Centeriarch.
+A powerful ritualist tied to a given city. They are capable of performing powerful rituals that influence the nature of the city, or even ward it from attack. A city can only have a single Centeriarch.
 
 **Convergence**\
 An event where one possible existence overlays the current one. This can lead to a change in the nature of reality.
@@ -41,7 +41,7 @@ The end of a year when power in Primus fades and is reborn. The High Final Dawn 
 Ancient Giants of the Far North, they are immortal beings and capable of great feats. The most powerful of them are a match for Primal Deities and even Gods.
 
 **The Hatchery**\
-Another plane of existing where new, young, dragons are born before gaining power to enter Primus and beyond.
+Another plane of existence where new, young, dragons are born before gaining power to enter Primus and beyond.
 
 **Held**\
 A military force of approximately 100 soldiers.
@@ -89,7 +89,7 @@ A working of supernatural power more than a simple spell or miracle. Rituals can
 Rituals are split into various trees. These are either tied to concepts or Elemental forces.
 
 **Soothspakken**\
-A prophecy infused with supernatural power. The ritual nature seeks to change Primus so that the events within come to pass. It always ends with a choice in some form, be it a battle, or actually a choice. Difficult to create they are rarely used because of the unknown consequences of they have.
+A prophecy infused with supernatural power. The ritual nature seeks to change Primus so that the events within come to pass. It always ends with a choice in some form, be it a battle, or actually a choice. Difficult to create they are rarely used because of the unknown consequences they have.
 
 **Stick**\
 A group of 10, or so, individuals in a held.
@@ -103,4 +103,4 @@ Many rumours exist about the power of the Throne, that it can deny the flow of d
 A group of three individuals, chosen by the previous Triune. They serve as Guardians of the fate of Primus. Interpreting and leaving prophecies and even Soothspakken to help guide the people of the world. They are always skilled diviners, and capable of seeing the future, even if only a vague image.
 
 **Volkstraad**\
-An organisation that is supported by the Department for Mercenary Affairs. It lends support to guilds that offer to support to the Empire.
+An organisation that is supported by the Department for Mercenary Affairs. It lends support to guilds that offer support to the Empire.

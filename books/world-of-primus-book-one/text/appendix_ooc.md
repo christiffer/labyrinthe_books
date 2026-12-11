@@ -12,7 +12,7 @@ Characters can freely start as a member of the following NPC houses, however it 
 
 Characters can start as a member of an existing PC house. To do so they require the permission of the current head of the house. These can be contacted via the forums.
 
-*Amorphus, Arnherne, Athanyan, Belephebe, Blunt, Dawn-Bringer, De fontaine, De'Ville, Flashblade, Halgar, Majius, Omacron, Rapendour, Somas, Stoneheart, Valorn, Vascane, Von Drakken, Winterhaven, Wyvernspur*
+*Amorphus, Arnherne, Athanyn, Belephebe, Blunt, Dawnbringer, De Fontaine, De'Ville, Flashblade, Halgar, Majius, Omacron, Rapendour, Somas, Stoneheart, Valorn, Vascane, Von Drakken, Winterhaven, Wyvernspur*
 
 Additionally a character can choose to create their own house. Details should be sent to the CC for approval, and the House will hold no land and be a minor house.
 
@@ -50,10 +50,10 @@ Characters can buy retainer to the following houses freely, though they should c
 
 It is possible for Characters to become retainers of the following houses via CC contracts, though they must be a suitable character to even attempt it:
 
-*Duff, Natal, Rutgeth, Edwidge, Sarandel*
+*Duff, Natal, Rutgeth, Edwige, Sarandel*
 
 And finally Characters may buy retainer to any of the PC houses listed above with the Head's permission. Additionally they may buy retainer to the below houses with the Head's permission.
 
 *House Feldraken, House Thor, House Hylos*
 
-It is important to also remember that this book is not a complete list of Houses within the Convention, just those that hold sway now. The likes of House Saldana, White, Daerk and others still exist but have less influence than they may of in the past.
+It is important to also remember that this book is not a complete list of Houses within the Convention, just those that hold sway now. The likes of House Saldana, White, Daerk and others still exist but have less influence than they may have in the past.

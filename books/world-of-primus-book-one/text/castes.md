@@ -18,7 +18,7 @@ Those Nobles that are of the Blood tend to be skilled ritualists, and are respon
 
 Since the time of the Sallow Princedoms there have been those whose loyalty has been unwaveringly tied to those who govern the lands upon which the Empire now resides. Good solid families, both Noble and Peon, who seek nothing more than a strong nation in which to raise their families. The Yeomanry hold their first duty to the protection of the Throne and stable governance of the land it sits within.
 
-While Yeoman companies and bands were common in the past their numbers diminished with the Decree formulating the mercenary caste. It is suggested by some that, despite the Yeomen's aid in claiming the Throne, Amora feared them and did not want such a powerful organised force in the Empire and so reduced the need for them with Mercenaries. What is certain is that with Amora's fall their numbers have steadily increased as they return to the fore in the Empire.
+While Yeoman companies and bands were common in the past their numbers diminished with the Decree formalising the mercenary caste. It is suggested by some that, despite the Yeomen's aid in claiming the Throne, Amora feared them and did not want such a powerful organised force in the Empire and so reduced the need for them with Mercenaries. What is certain is that with Amora's fall their numbers have steadily increased as they return to the fore in the Empire.
 
 ## Mercenaries
 

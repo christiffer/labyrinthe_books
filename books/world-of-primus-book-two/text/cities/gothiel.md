@@ -152,7 +152,7 @@ This first challenge to face the city came in late 1007. A great force of silver
 
 #### Magefold Appears
 
-It was early summer in 1013 when Magefold mount re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the Mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
+It was early summer in 1013 when [Magefold mount](#magefold-mount-history) re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the Mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
 
 #### The Pine Attack
 

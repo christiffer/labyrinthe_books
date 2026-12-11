@@ -7,7 +7,7 @@ description: |-
 
   A warrior of the Jewel seeks the destruction of all darkness and evil, while Gem followers seek the destruction of all that is light and good. Power Warriors will normally attack and fight to the death anything to which they are opposed; failure to fulfil this condition will strip the warrior of all magical abilities. However as a lawful character class they will never attack a fellow adventurer except in self-defence, they will either ignore an opposed adventurer, or leave the adventure.
 
-  For information on their magical skills and spells in general please consult ’The Wizard’s Grimoire’ or the Basic Handbook.
+  For information on their magical skills and spells in general please consult ’The Wizard’s Grimoire’ or the [Basic Handbook](#basic-handbook:wizards-spells-and-mana).
 tables:
   - title: Skills and Life Points
     columns: [Level, Total Body, Per Location, Weapon Skills, Gem Power, Jewel Power]

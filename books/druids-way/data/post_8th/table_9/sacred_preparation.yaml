@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
+title: "Sacred Preparation"
+stats:
+  Cost: "50pts"
+  T: 9
+  Available To: "Druid, High Druid, Forest Guardian"
+description: |-
+  Increases the chance of successfully crafting Talismans to 100%.

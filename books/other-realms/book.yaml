@@ -4,11 +4,11 @@ cover: assets/cover.png
 source: Almanacs Collated 2019/Labyrinthe Almanacs Collated 2019.pdf
 chapters:
   - intro
-  - caeruin
-  - teblor
-  - tivoria
-  - shattered_words
-  - mourat
-  - bruadar
   - land_of_legend
+  - mourat
+  - caeruin
+  - shattered_words
+  - bruadar
+  - tivoria
+  - teblor
   - index

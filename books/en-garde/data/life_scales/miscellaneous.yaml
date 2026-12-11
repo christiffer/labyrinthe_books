@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
 columns: ["Miscellaneous", 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th]
 rows:
+  - ["Alfar Archer", "23/7", "25/8", "27/9", "29/10", "31/10", "33/11", "35/12", "37/13"]
   - ["Alfar Ranger", "28/9", "32/11", "36/12", "40/14", "44/15", "48/16", "52/17", "56/18"]
   - ["Alfar Warrior", "28/9", "32/11", "36/12", "40/14", "44/15", "48/16", "52/17", "56/18"]
   - ["Ancient Folk Warrior", "30/10", "33/11", "36/12", "39/13", "42/14", "45/15", "48/16", "51/17"]

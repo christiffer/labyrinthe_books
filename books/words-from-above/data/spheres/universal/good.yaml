@@ -4,6 +4,7 @@ columns: [Level, Alignment, Miracle]
 rows:
   - ["1sp", "Good", "Spiritual Candles"]
   - ["4sp", "Good", "Enhance Spirit"]
+  - ["5sp", "Good", "Angelic Shift"]
   - ["6sp", "Good", "Armour of the Spirit World"]
   - ["7th (8sp)", "Good", "Voice Of Retribution"]
   - ["8th (10sp)", "Good", "Spirit Strike"]

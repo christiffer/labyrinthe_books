@@ -2,10 +2,11 @@
 title: Major Necromancy
 columns: [Level, Alignment, Miracle]
 rows:
-  - ["4sp", "Evil", "Wraiths Touch"]
+  - ["4sp", "Evil", "Wraith’s Touch (Level Drain)"]
   - ["5sp", "Evil", "Undead Alacrity"]
   - ["6sp", "Evil", "Command Undead"]
-  - ["6sp", "Evil", "Serins Bound Spirit of Death"]
+  - ["6sp", "Evil", "Foul Touch"]
+  - ["6sp", "Evil", "Serin’s Bound Spirit of Undeath"]
   - ["6sp", "Evil", "Touched By Evil"]
   - ["6sp", "Evil", "Walk Through Walls"]
   - ["7th (8sp)", "Evil", "Animate Corpse"]

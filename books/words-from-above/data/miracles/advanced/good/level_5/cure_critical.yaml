@@ -9,4 +9,4 @@ stats:
   Gesture: "Palms on target head"
   Verbal: "“I call upon the spirits of light to staunch these mortal wounds and reforge this shattered body... Cure Critical Wounds!”"
 description: |-
-  This miracle heals 60 tblp damage and 60 pts of locational damage, in a similar manner to Heal. Under no circumstances can this miracle heal more than 72 points of damage, ever. This miracle does not affect the undead.
+  This miracle heals 60 tblp damage and 60 pts of locational damage, in a similar manner to Heal. It cures no more than 72 tblp and 72 points of locational damage, unless both priest and recipient spend 30 seconds in calm preparation before the invocation, as for [Total Heal](#total-heal), in which case there is no limit. This miracle does not affect the undead.

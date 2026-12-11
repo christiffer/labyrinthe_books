@@ -17,7 +17,7 @@ tables:
       - [7, 48, 16, Specialist Skill, 3]
       - [8, 51, 17, Specialist Skill, 4]
     after: |-
-      A Budoka’s maximum armour class is 8. They may wear any sort of armour and use any shields. All Budoka are Human but may be of any alignment.
+      A Budoka’s maximum armour class is 8. They may not wear armour or use shields. All Budoka are Human but may be of any alignment.
 
       They have the same potion and money / wealth restrictions as Monks.
 

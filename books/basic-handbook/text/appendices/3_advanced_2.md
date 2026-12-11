@@ -1,5 +1,3 @@
-Characters who are above Table 12 can exceed the fixed limit by 6 TBLP per 1000pts above 7500 if their 1st class is a Warrior class, by 4 if a 1st-class Priest, Scout, Druid or Warlock, and by 3 if a 1st-class neuronicist or Wizard. For these purposes Sorcerors are considered a Wizard class, since Melnibanions have difficulty acquiring physical toughness. Power-Mongers and other warrior multi-classes that give no increase in base life are considered for capping to have 41 TBLP at sixth (or 47 at eighth) – as if their TBLP followed the Battle-Priest life-scale.
-
 ### Meditation: Active
 
 Meditation may not exceed Triple Rate whilst active and able to travel

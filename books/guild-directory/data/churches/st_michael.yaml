@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: St Michael
+officers:
+  - High Priest Castiel
+sections:
+  - label: PREREQUISITES
+    description: Be a goodly aligned priest
+  - label: ETHOS
+    description: Priests of Saint Michael follow the Creator of all things and on the whole try to reason with most problems; a guild for reasonable characters. However, many of the longer-standing members of the Church tend to interpret St Michael’s teachings in more ‘extreme’ ways, and this has led to some discussion about the possible division of the guild. The High Priest is at pains to point out, however, that the scriptures can be read in more than one way. Robert - It is worth noting that Robert, Cardinal of Saint Michael (Forum name - Mart07), has a Spirit Link, as per the tables ability, with all Guild members.
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Cure Wound, Detect Spirit’s Nature, Halt, Power Meld, Spirit of Seeing"]
+        - [2nd, "Cure Serious Wounds"]
+        - [3rd, "Cure Disease, Talk to Spirit, Dismiss Ghoul, Protection from Spirits, Spirit Shield, Bless"]
+        - [4th, "Heal, Spirit Bolt"]
+        - [5th, "Dismiss Wraith, Voice of Power, Spiritual Invisibility"]
+        - [6th, "Total Heal, Dismiss Vampire"]
+        - [8th, "Restore Life"]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: 'St Michael’s Blessing: All members gain +3/1 Life points and +1 DAC. These abilities do not stack with spells or miracles that grant extra life, AC or a bless unless the ability is from a St Michael member. This effect can be discerned by the use of the Priestly Discern Bless ability.'
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: 'Enhanced Blessing: Blessing above now also includes +1 MAC and +1 SAC. Now stacks with Chosen of the Faithful.'
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: 'True Blessing: Blessing above now grants +2 MAC, +2 SAC, +1 DAC and +6/2 life total'
+  - label: Guild Statuses
+  - label: RIGHTEOUS ONE - CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Holy Squire — Stage One**"
+          - |-
+            - Michaels Blessing now grants + 2 (from +1) DAC.
+            - Gains Discern Destroyer Worshipper at will (20ft range, Y/N, is a spiritual discern)
+            - If ever excommunicated from St Michael the benefits of “Michaels blessing” are permanently suffered in reverse (this includes enhancements from this status).
+        - - +125 / T5
+          - "**Righteous Champion — Stage Two**"
+          - |-
+            - Michaels Blessing now grants +9/3 life total (from 6/2).
+            - Prayer to the Creator – Acts as per True Believer in St Michael 1/day
+            - Discern Destroyer Worshipper provides a simple description of the type of worshipper they are (Priest, Demon in service, Zealot, forced into it etc.).
+        - - +75 / T8
+          - "**Light’s Fury — Stage Three**"
+          - |-
+            - Michaels Blessing now grants +12/4 life total (from 9/3).
+            - Prayer to the Creator can now cast any miracle on the St Michael base list, alternatively it can be used to add a handbook goodly miracle to the characters miracle list for the rest of the day.

@@ -678,7 +678,8 @@
   index(data.title)
   let prose = prose.with(h1-level: heading-level - 1)
   retained-text(data.at("retained", default: false), {
-    for line in data.at("officers", default: ()) { prose(line) }
+    // One paragraph per line, as printed.
+    prose(data.at("officers", default: ()).join("\n\n", default: none))
     prose(data.at("description", default: none))
     for s in data.at("sections", default: ()) {
       retained-text(s.at("retained", default: false), {

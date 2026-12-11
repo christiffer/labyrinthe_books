@@ -1,0 +1,159 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Rings of Talthar
+officers:
+  - High Priest Aven
+sections:
+  - label: PRE-REQUISITES
+    description: Be a goodly aligned priest or Paladin
+  - label: ETHOS
+    description: |-
+      Talthar is the Lord of Hope, a burning beacon of inspiration to his followers. Whilst the vast majority of Talthar's priests spend their time ministering to their congregations within the Church of Talthar works a dedicated core of worshipers; these are known as The Rings of Talthar. The Rings of Talthar are some of the most fervent worshipers of the Lord of Hope, those of the faith imbued with Vitae.
+  - label: THE RINGS OF TALTHAR
+    description: |-
+      In some ways Talthar is a pantheon to itself in that it has seven aspects, represented by the seven interwoven rings that is its symbol. Whilst the most actively represented aspect in the mercenary community is that of Elbrime, Hope in adversity, there are others.
+  - label: RESTRICTIONS
+    description: |-
+      Guild Members must choose to align themselves to one of the seven aspects of Talthar, which must be recorded on their character card. They may only battleboard the guild benefits of that ring.
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Cure Wound, Halt"]
+        - [2nd, Cure Serious Wounds]
+        - [3rd, "Cure Disease, Protection from Spirits, Talk to Spirits, Spirit Shield, Bless"]
+        - [4th, "Spirit Bolt, Heal"]
+        - [5th, "Voice of Power, Remove Voice of Power, Spiritual Invisibility"]
+        - [6th, "Total Heal, Dismiss Vampire, Regeneration"]
+        - [8th, Restore Life]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Paladinic Oath: Any Paladin may join and benefit from this guild as full members.
+          - Blesséd of Talthar: Grants a Paladinic Bless. If a Paladin able to enter the Priest Bracket then their Paladinic Bless increases by 1pt of DAC.
+          - Extra Miracle: If battle boarding the Church as a Professional Guild gains the miracle Dismiss Ghoul.
+          - Hope Eternal: Grants complete immunity to any emotional effect or attack that would cause the guild member to despair or lose hope in any fashion.
+          - Ring Benefit: Gains the appropriate benefit for the ring they follow;
+
+          **Subtlety**
+
+          Hidden From Sight: 1/day, Acts in all ways as the White Spell Invisibility but only hides the user from Spirit Sight (Active & Passive) and goes down under the same conditions.
+
+          **Renewal**
+
+          Constant Renewal: When “at rest” (i.e. seated/in repose/meditating – not whilst walking/casting/in combat) is replenished by Talthar’s Hope; now regenerates as a 1/2 Troll.
+
+          **Unity**
+
+          Unified Hope: All those touching the Priest become immune to any emotional effect or attack that would cause them to despair or lose hope.
+
+          **Serenity**
+
+          Meditation Focus: Grants +x1 Meditation Rate but does not stack with Triple Meditation Rate from the tables. If used to grant Triple Meditation Rate then it may be used for those abilities for which Triple Med Rate is a pre requisite.
+
+          **Diplomacy**
+
+          Calming Voice: 1/day, Requires the user to speak in a peaceful and calming manner for 30 seconds. Acts in a manner similar to the miracle Befriend Spirit, except that all those present when used, who hear the casting, are affected. Targets remain befriended for 5 minutes or until any violence occurs, whichever comes first. This will only affect targets with 8th level resistance to spirits or lower, and even then Immunity to Befriend applies.
+
+          **Justice**
+
+          Holy Word “Castigatio”: 1/Day, 20ft range. May be used upon anyone who has just cast an evil miracle {within the last 30 seconds}. Target suffers 3 TBLP (1 HTK) for each spirit point of the evil miracle (e.g. someone who has just cast a Touch of Death would suffer 30 TBLP). Imm. to Holy Words applies. SAC applies to this damage at 1 for 1.
+
+          **Adversity**
+
+          The Last Hope: Gains +3/1 temp life every time an ally flees (i.e. leaves the dungeon) or is incapacitated in combat. Once an ally has fled from combat the character cannot then gain any additional life from them through use of this ability, for the remainder of the day. This life lasts until end of combat.
+
+          May add 60 points of immunities from table 3 at the start of the day.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          Ring Benefit: Gains the appropriate benefit for the ring they follow
+
+          **Subtlety**
+
+          Hidden From Spirits: Immunity Informational Miracles now grants Immunity to Info Spirits / spiritual discerns that do not originate from a Worshipper of Talthar (Priest / Paladin / Devout Believer).
+
+          **Renewal**
+
+          Life’s Renewal: 1/day, EITHER if Restored to life instead of coming back on last 7/1 will come back totally healed of all wounds. OR if casting a Restore to life using their own power, e.g. own spirits or own innates, not from scrolls or items (unless made by self) target will come back Totally Healed.
+
+          **Unity** United Stand: 1/day. Requires 30 seconds audible and appropriate prayer (must be heard by all allies who are to be affected). For every 3 allies within 20’, all allies within 20’ gain +3/1 (max +9/3) life for the duration of the next combat that occurs. This ability counts & benefits only those allies who spend the entire 30 seconds of casting time within the 20’ radius.
+
+          **Serenity**
+
+          Serene Touch: At will for 1 TBLP, touch acts to calm a ravaged spirit for as long as the priest remains in contact with the target: Reduces the severity of a Spasm (or similar effect) to the stage where a victim may lay still or prevents the effects of an insanity which would cause disruptive behaviour, e.g. not a cataleptic state.
+
+          **Diplomacy**
+
+          Holy Word “Pax”: 1/day, as the gold glyph Pacification, but is Spiritual in nature and effects all within 20’ of the caster.
+
+          **Justice**
+
+          Holy Word “Justice!”: 1/day. Touch range. May be used upon a goodly target, who is suffering from a published evil spiritual effect, provided the caster of that effect is within 20’ of their victim. The effect is removed from the target and instead affects the person who cast it. If the caster of the evil effect is immune to it, or immune to Holy words, this ability has no effect and the original victim still suffers from the effect.
+
+          **Adversity**
+
+          Elbrime’s Rage: 2/day, 33% rage versus evil.
+
+          May now add 120 points (total) worth of table 3 immunities at the start of the day.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          Ring Benefit: Gains the appropriate benefit for the ring they follow
+
+          **Subtlety**
+
+          Hidden From Dragons: Immunity to Informational Spells now grants Immunity to info Magic that does not originate from a Worshipper of Talthar (Priest / Paladin / Devout Believer). Gains an additional Hidden From Sight innate.
+
+          **Renewal**
+
+          Renewed Form: 1 in every 6pts of spiritual healing received from a Talthar Priest / Paladin will heal damage that is otherwise incurable or permanent. (But only damage suffered on that event).
+
+          **Unity**
+
+          Harmony: 1/day. Anyone meditating within 20’ of the point of casting does so at +1 additional meditation rate. This ability lasts as long as the caster meditates and remains within the area of effect.
+
+          **Serenity**
+
+          Active Meditation: Regains 1 spirit every 15 minutes the character remains “serene” regardless of meditation rate. This is broken if the character suffers harm, casts, attacks, moves faster than a slow walk, or uses any other ability that requires concentration.
+
+          **Diplomacy** Strengthened voice: Gains an additional Calming Voice innate and Calming Voice innates now affect an additional 1 level, cumulative for every 10 seconds spent speaking beyond the first 30 seconds.
+
+          **Justice**
+
+          Authority: When using a Justice holy word, the victim is now freed of the evil spiritual effect even if the caster is immune to it but not if the caster is immune to Holy Words. Gains an additional Holy Word “Justice!” innate.
+
+          **Adversity**
+
+          Desperate Fury: 1/Day, When fighting an opponent who is inflicting a greater damage grade than the Talthar worshiper, they gain +1 Damage Grade and +1 Max Damage versus that opponent.
+
+          May now add 180 points (total) worth of immunities from table 3 at the start of the day.
+
+          At table 11 (5250 points), gains +1 MAC and SAC from a Radiated source (so stacks with guild MAC/SAC.)
+  - label: Guild Statuses
+  - label: DEVOTEE OF THE RINGS - CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 100 / T5
+          - "**Caller of Hope — Stage One**"
+          - |-
+            - Word of Hope 1/day – Is a holy word that can trigger any one of the effects in this status, chosen when used. A single effect can be used no more than once in a given day. The word used must be shouted and has a range of 20ft unless stated otherwise.
+            - “Adversity” – Grants the chosen goodly individual +24/8 temp life (as per an enhanced spirit) for 5 minutes.
+            - “Renewal” – As per the Paladin Healing holy word.
+        - - "+100 / T7"
+          - "**Champion of Hope — Stage Two**"
+          - |-
+            - Gains a 2nd Word of Hope innate.
+            - “Diplomacy” - Pax, as per the intermediate diplomacy benefit
+            - “Serenity” - Grants one chosen Talthar priest (not self) that is about to start meditation for spirits the benefits (and restrictions) of a Flow of the Divine (as per WFA)
+            - “Unity” - Acts in a similar manner to Mark of the Totems, but only benefits a goodly individual and goodly individuals focussing count for numbers.
+        - - "+100 / T9"
+          - "**Bringer of Hope — Stage Three**"
+          - |-
+            - Gains a 3rd Word of Hope innate.
+            - “Justice” – As the Guild Ability.
+            - “Subtlety”- Grants the target, who must be goodly, the benefits of hidden from sight (as guild benefit)
+            - “Hope” - Grants the target, who must be goodly and have a spirit, immunity to fear, emotion attacks and insanity for 5 minutes.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Shadewrights
+retained: true
+description: |-
+  The Shadewrights are group who seek to learn and share in the powers of black mana. Mages give some of their time to teach and research, being given access to laboratories and libraries funded by the money or service on the non-wizard members. The killing of a white mana user of course is a source of much bragging rights in the society. Restrictions – may never use a white mana spell, glyph or item
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - Benefits – See Through Magical Darkness 1/day Darkness Self 1/day.Mortality 1/day

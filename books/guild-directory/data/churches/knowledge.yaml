@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Knowledge
+sections:
+  - label: ETHOS
+    description: |-
+      The Church of Knowledge places a high value on the pursuit of knowledge and understanding. It believes that knowledge is the key to personal growth, societal progress, and a deeper connection to the universe. The Church of Knowledge does not require its worshippers to follow blind faith or dogma. Instead joining the church is an invitation to embark on a lifelong journey of learning, exploration, and self-discovery. It is a path to enlightenment through the power of knowledge and understanding. The Church also encourages the study of a wide range of subjects, including history, philosophy, and art. It promotes the use of reason and logic in making decisions. Worshippers of the Church should be open to new discoveries and theories, even if they contradict existing beliefs. Believers should encourage people to think for themselves and come to their own conclusions.
+  - label: CORE PRINCIPLES
+    description: |-
+      Embrace the Pursuit of Knowledge: Never stop seeking knowledge and understanding. Question everything, explore diverse perspectives, and engage with new ideas.
+
+      Value Critical Thinking: Approach all knowledge with a critical eye. Evaluate evidence, consider different interpretations, and challenge assumptions.
+
+      Share Knowledge Freely: Share most knowledge with others, fostering collaboration and collective enlightenment.
+
+      Forbidden Knowledge: Some knowledge is too dangerous to be shared freely. This should not be destroyed but instead should be kept safely and securely in case it is needed. No knowledge should be destroyed.
+  - label: MIRACLE LIST
+    description: |-
+      Millie's Detect Spirits, Detect Spirit’s Nature, Halt, Spirit of Seeing. Spirit of Seeing and Hearing. Talk to Spirit, Protection from Spirits, Spirit Shield, Detect Lie. Major Prayer, Rune of Power, Spirit Bolt, Communication Identity Spirit, Spiritual Invisibility, Voice of Power, Remove Voice of Power. Control Wight
+
+      Greater Communication
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          Study of the Book: At the start of the day gains an adventure temp Scripture of the Faith tied to the faith of Knowledge. Before the dungeon these can be read by any member of the faith on dungeon.
+
+          I give you my Knowledge: 1/day with 30 seconds prep time, can grant another priest (of any faith), knowledge of a miracle on the user's list. Must be of an alignment the user can cast, but can break sphere restrictions (not devotion, however). Lasts 5 minutes and during this time, the user loses knowledge of the miracle.
+
+          I seek Knowledge and Understanding: 1/day acts as a knowledge of the arcane and then a single yes/no question around the initial answer.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          I give you my knowledge can now last up to 15 minutes if user decies. Gains a second I Seek Knowledge and Understanding. With 30 seconds prep, Spirit of Seeing and Spirit of Seeing and Hearing now reveal the alignment of spirits present. Rec Spirit reveals if a spirit is living, undead, or inanimate (item, ward, scroll etc, doesn't reveal which of these it is) After casting Identify Spirit successfully on something, gains a follow up major prayer.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          Study of the Book - Scriptures can be any faith but that faith must be chosen at the start of the day. Gains a Third I Seek Knowledge of Understanding With 30 seconds prep, Rec spirit and Milly's Detect Spirits now reveal the alignment of spirits present. If Gauge Spirit is owned with 30 seconds prper (cumulative with above) can be used with Milly's Detect Spirits When casting a Comm sphere miracle that asks the spirits of Knowledge (eg Comm 2, Major Prayer etc) can choose to seek guidance from a specific patron (eg St Michael) and the answer should be shaped by this.
+  - label: Guild Statuses
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50pts / T8
+          - "**Stage 1**"
+          - |-
+            Gains a second Study the Book Scripture (as base benefits)
+
+            Continued Study 1/day - If casts an identify spirit (miracle) on something gains a scholarly interest (spiritual in nature) for the next 5 minutes
+        - - "+100pts / T9"
+          - "**Stage 2**"
+          - Study of the Book Scriptures do not need to be read before time in, but a suitable phys rep is required. Minor Prayer follow ups for 'I seek knowledge and understanding' are now 1 word (not yes/no).
+        - - "+75pts / T10"
+          - "**Stage 3**"
+          - Gains an additional 'I give you Knowledge' innate and can use two of the same time so the knowledge is retained as well as gifted. Study of the Book Scriptures of Faith can be decided when read.

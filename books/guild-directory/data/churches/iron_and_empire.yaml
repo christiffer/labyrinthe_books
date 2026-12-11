@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Iron and Empire
+officers:
+  - High Priest Felix
+  - Lord of Feldraken Isle Ashgaroth
+sections:
+  - label: SYMBOL
+    description: Clear Glass Skull on a purple background.
+  - label: PRE-REQUISITES
+    description: Pro Empire un-outlawed Evil Priest or unholy champions.
+  - label: ETHOS
+    description: |-
+      In no way conventionally deific, this is an Imperial Church that typifies the dark, unyielding side of the Empire (but certainly does not see itself as being opposite or contrary to any other Imperial and Empress cults). It is an uncompromising faith that is preached here but offers simple answers to complex questions. Unlike most churches Iron and Empire understands that the influence of the gods is bad for mortals, fanatic followers of goodly gods driven into battle by their lords and the bitter and twisted evil worshippers of the dark gods performing their foul tasks. The church does not follow a Deity, although sometimes outsiders may view the church as worshipers of the Empress. The Church draws power from the dark hearts of the people, the belief in the nature of The Empire and from the Primal power of the Felldraken Isle.
+  - label: RESTRICTIONS
+    description: |-
+      Should a member become Outlawed or Ostracised by the Empire they are automatically excommunicated until the matter is resolved. In game terms they cannot cast any miracle from the Church list, nor miracles learnt whilst a member. However this does not trigger Dedicated Power restrictions unless the individual refuses to hand themselves in for trial.
+
+      Note: The Lord of Feldraken Isle can remove the High Priest from their role if they are not acting in the best interest of the Church, or simply fails to fulfil their duties.
+  - label: MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Souls Hunger, Halt, Lesser Wings Of Darkness"]
+        - [2nd, "Cause Wound, Animate Zombie, Halt Undead"]
+        - [3rd, "Cause Serious Wounds, Curse, Protection From Spirits, Spirit Shield, Talk To Spirits, Animate skeleton"]
+        - [4th, "Cause Disease, Create Ghoul, Cause Fear, Control Ghoul"]
+        - [5th, "Cause Grievous Wounds"]
+        - [6th, "Summon Wraith, Cause Critical wounds"]
+        - [7th (8sp), Suspend Life]
+  - label: DENOMINATIONAL MIRACLE
+    description: This miracle may be learnt by priests of the Church post 8th.
+    powers:
+      - title: Heart of Iron
+        stats:
+          Level: 4sp
+          Alignment: Evil
+          Gesture: Point at Target
+          Duration: Instant/10secs
+          Range: 20’
+          Verbal: “The willing dark spirits of the Empire strike thee…Heart of Iron”
+        description: One nominated target within 20’ range suffers a Cause Serious Miracle targeted to their chest. Should the target also be an Outlaw, Ostracised by the Empire, or a clear enemy of the Empire then they also suffer a non-level based Halt.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Gains Spiritual Discern Outlaw (20ft range) at will. This also reveals individuals Ostracised by the Empire.
+          - Power of the Zombie: Counts as one level higher (stacks with published increases) for the purposes of Raising/Controlling Undead.
+          - Soul of Death: Gains a Fortified Spirit, and if raised as Undead by a member of the Iron and Empire the members body is not tainted, so can still be returned to life (or animated again).
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Strength of the Isle: 1/day. When raising a published Undead they gain Depraved Cunning, Darkened Potence, Utilise strength with pure and Undead Alacrity. If the priest already has Depraved Cunning or Darkened Potence then the Undead instead gains an extra 5 Hits. The Undead summoned in this way is also controlled by the caster until they (the Undead) are slain (this included Vampires).
+          - Loyalist’s Feast: If using a Souls Hunger on an Outlaw, Wolfshead or individual ostracised by the Empire then the healing gained is doubled.
+          - Mastery of the Dead: When using Talk to Spirit on intelligent Undead the Undead cannot lie to it.
+          - Dark Feast Claimed: 1/day Can cast a Souls Hunger onto a causing miracle that is cast with Lesser Wings of darkness.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Gain a Second Strength of the Isle innate.
+          - Gain a second Dark Feast Claimed innate.
+          - Purity in Death ~ If raised as Undead then gains Depraved Cunning and retains own personality.
+          - Threat to the Empire 1/day ~ For 5 minutes vs one Target that is an Outlaw/Ostracised by the Empire all causing used by the priest inflicts permanent damage. Alternatively, the priest gains + 1 max damage (max quin) vs them. Chosen when used.
+  - label: Guild Statuses
+  - label: STRENGTH OF IRON - CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 30 / T1
+          - "**Bound by Iron — Stage One**"
+          - |-
+            - Basic tier discern outlaw is upgraded so that it is now also a physical discern.
+            - If being raised as an Undead by a member of the church then can choose to use a Strength of the Isle innate on self (if one is owned), gaining all the benefits. However rather than being controlled by the summoner is instead free to act and is immune to all other controls based on being an Undead.
+        - - +75 / T5
+          - "**Forged in Iron — Stage Two**"
+          - |-
+            - The Dead will speak! 1/day can enhance a talk to spirit used on an Undead to act as a converse with spirit.
+            - Death within us all: 1/day grants the user full Undead immunities for 5 minutes. While active discerns as a level six “Conduit to the Isle” and if dismissed the innate ends. This can be released with release own miracle if the user wishes.
+        - - +100 / T8
+          - "**Heart of Iron — Stage Three**"
+          - |-
+            - Heart of the Empire: 1/day can enhance a casting of Heart of Iron so that it acts as a causing based loc to zero vs an outlaw/individual ostracised by the Empire/Enemy of the Empire.
+            - Righteous Bounty – Loyalist’s Feast is enhanced so that the curing gained from the souls hunger is not reduced by the targets resistances to causing/similar.
+  - table:
+      columns: [Additional Purchasable Abilities]
+      rows:
+        - ["May buy extra: - The Dead will speak for 50 points, max 2 Death within us all for 100 points, max 1 Heart of the Empire for 60 points, max 1"]

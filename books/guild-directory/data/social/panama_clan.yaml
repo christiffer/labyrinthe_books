@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Panama Clan
+officers:
+  - Acting Daimyo Woodrow Panama, the Emperor's Honour Note The Panama Grand Guild Hall is slightly different, a classic Amlesian palace right in the centre of Lu Chang, home to the Panama family. This counts as a Haven (as per CP benefit) for all Panama clan members, and a Blinkered Eye in specific strategic chambers for planning, and for the Gardeners, for all Panama clan members (again as per CP benefit).
+sections:
+  - label: PRE-REQUISITES
+    description: Must be a Lawful Amlesian character class, or character with Amlesian background. Non-humans may join if intelligent (able to follow law). May not belong to another Amlesian Clan. Oni are not permitted to join, or be associated with this clan, and must leave if somehow a member.
+  - label: RESTRICTIONS
+    description: |-
+      - Must always be Lawful of alignment.
+      - No insult which the offending person refuses to apologise for will ever go unavenged.
+      - Anyone who breaks one of these codes must report to the clan head for execution.
+      - No member may refuse to report to the clan head, by any means whatsoever.
+      - Must follow the code of the family's honour. If on adventure with guild Master failing to do so to their satisfaction means they may require execution as above. If not on adventure, character may refuse to report for execution on these grounds, in which case they are cast from the Clan as a Ronin, and may never use Forearm Parry, nor more than one mastery in a weapon. All members of Panama immediately recognise such a Ronin on sight unless the Ronin is immune to physical, magical and spiritual informational effects, and disguised.
+      - No contracts may be sought by any member of the clan without the authorisation of the guildmaster.
+      - May not become immune to the guilds disbenefits (as is true for any guild disbenefits – if you choose to join a guild you accept their disadvantages).
+      - In order to leave the guild in ANY fashion must have guild leaders permission to do so which must be signed on character card. If this is not done then becomes a Ronin as above. Note Woodrow Panama has Spirit Link to all Panama members, and others loyal to the Jade Empire. If you die you are free to contact him and inform him.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Talk To Ancestors: 1/day. When at least one other member is present on adventure, gains an innate Speak with Ancestors, as per a Communication II of whatever power-base (including physical) the character has. If the character is not with another family-member, this is reduced to two Major Prayers of the same power-base as above. In either case the prayer requires 30 seconds calm contemplation.
+
+          **OR**
+
+          - Forearm Parry: Attained at 8th level, and only if the character is a Warrior Subclass. May be learnt pre 8th level if the teaching of Forearm Parry is done on adventure with Khyrhym personally (and signed onto the character by Khyrym and countersigned by the desk)
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Spiritual Defence: Gains + 1 SAC
+          - Awareness: 6th Sense, as per tables BUT no DAC requirement.
+          - Mind Block: As per Monk ability.
+          - Coldrage: 1/day as per published tables ability.
+          - Minor Prayer: 1/day asking the Panama Ancestors, same powerbase as ability above.
+          - Panama: 1/day as per Warcry
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Magical Defence: Gains + 1MAC
+          - Minor Prayer: Extra innate as above (2/day in total)
+          - Major Prayer: 1/Day asking the Panama Ancestors, same powerbase as ability above.
+          - Potion Tolerance: If has a potion restriction may now drink 10 extra potions per day.
+  - label: Guild Statuses
+  - label: CALL OF THE ANCESTORS - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T5
+          - "**Sight Beyond all Sight — Stage one**"
+          - |-
+            - If spends 30 seconds in calm perpetration before using a Panama related Talk to Ancestor ability (Guild benefit, or from this status) gains the benefits of injunction (as priest ability) and visionary.
+        - - +150 / T7
+          - "**Clear Thoughts Bring a Focused Mind — Stage two**"
+          - |-
+            - Enlightened by the Ancestors; 1/day - Acts as per a Commune with the Gods, but the powerbase is as per the guild Talk to Ancestors. However cannot vocalise the answers to questions nor may they relay answers received until the comm is ended.
+            - Panthers Surge 1/day - When using the Panama War Cry benefit can choose to gain immunity to a second listed stopping effect at the time of use.
+        - - +150 / T9
+          - "**Family gives Strength — Stage Three**"
+          - |-
+            - When on dungeon with another member of the Panama Family, Spiritual and Magical defence is now increased to grant + 2 MAC and + 2 SAC. These are still considered guild benefit AC.

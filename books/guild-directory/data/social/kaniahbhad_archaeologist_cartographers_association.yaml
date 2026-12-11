@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Kaniahbhad Archaeologist & Cartographers Association
+officers:
+  - Guild Head Unknown(!)
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Have some skeletons in your closet! No fascist goodly types except Reast. We know your type and you’ll be turned away. If in doubt, turn up, be judged. Goodly people must be signed in to join.
+  - label: ETHOS
+    description: |-
+      The charismatic face of a bunch of lowdown, scum of the earth types with a penchant for robbing tombs, breaking skulls and casual murder. Whereas more upstanding guilds are in it for clan or country, or “defending the land”, or similar weak, easily subverted ideals, there’s none of that nonsense in the Society. People are in the Society because they want power or riches or a place to hide from whatever dirt is in their past. And frankly it’s much easier to be the one giving out the beats if you have a bunch of other nasty pieces of work at your back. Sometimes the Society works for other people but mostly it works for itself, capitalising on opportunities members might find.
+  - label: RESTRICTIONS
+    description: |-
+      Only available to people interested in the myth of Khaniabhad, sharing tales of the city if they have briefly managed to see it, hopeful of meeting a Khazak or just wanting to emulate a notorious Denizen! No middlers. Contribute or get kicked out. Being part of this Society is a criminal offence in the eyes of the Confederecy. This doesn’t result in outlawhood or ostracism, but it does come up on relevant criminal discerns.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Are you sure this is a good idea? 1/day – Gains a ref triggered lucky idea if a fellow guild member is about to do something that could have bad consequences.
+          - We’re in this together 1/day – Acts as per war cry but can be used on other guild members at 20ft range.
+          - What did we all bring to the party – At the start of the day gains an item of a 1st to 3rd level handbook miracle, or 1st to 4th level standard spell. These are chosen by the ref and should be useful on the dungeon. The items can only be used by a member of the guild, who requires the relevant utilise skill. Additionally the item cannot be used by the person that arrives on dungeon with it.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - We’re in this together can instead be used as a Discipline.
+          - There’s a short cut in this ward 1/day – Acts as a mantic evasion vs one warding. If already has similar (EG Ghost and the relevant immunities) then can use this innate on a fellow guild member at touch range.
+          - Is aware of where Khanibad is, but this information is immune to all informational effects. It can be used as a known “teleport” location, though the person arrives in caves nearby not in the city. If leaves the guild this information is mystically lost even if immune to forget.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - We’re in this together now effects all guild members within 20ft of the user, but not self.
+          - Knowledge of the Cults – If in Khannibad gains a major prayers worth of broad info if meets a new Cult, Sect, or group. This is public knowledge about their aims, and it might be nothing, and it is likely all guild members will gain the same information.
+          - Look Reast Trusts Me 1/day – For 5 minutes counts as being Neutral rather than evil for effects that target the guild member based on alignment (EG immune to repel evil, answers neutral to auric colour, is effected by soul lance).
+          - I’m on my own!!!! If on dungeon without any other guild members can use we’re in this together and What did we bring to the party on self/use the item.
+  - label: Guild Statuses
+  - label: CARTOGRAPHIC - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T5
+          - "**You Can Count On Me! — Stage One**"
+          - |-
+            - Gains a second “What did we all bring to the party” innate
+            - Ties to the cults of the city – Gains 6 ISP of dungeon temp ISP, chosen at start of day personalised to self. Items cannot be goodly spirit or Jade.
+        - - "+100 / T8"
+          - "**Team Player — Stage Two**"
+          - |-
+            - Gain a second “Look Reast trusts me” innate. If uses both innates at same time can count as goodly (not usable when dead).
+            - Ties to the cults of the city is increased to 12ISP.
+        - - "+120 / T9"
+          - "**Totally Legit — Stage Three**"
+          - |-
+            - There’s a short cut! 1/day can either be used to allow crossing wards without triggering any effects for 30 seconds or it can be used to apply vs a single ward for the day.
+            - Knowledge of cults can, at refs discretion, apply to cults outside of Khaniabhad.
+            - Ties to the cults of the city is increased to 20ISP.

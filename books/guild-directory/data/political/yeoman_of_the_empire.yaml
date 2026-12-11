@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Yeoman of the Empire
+officers:
+  - Guild Sire Benkasifer Winterhaven
+  - Guild Symbol A Green banner with a golden arrow pointing upwards.
+sections:
+  - label: PRE-REQUISITES
+    description: To be a Yeoman as listed in Realm of Glass and to have purchased at least 1 rank of abilities. Pre 8th level Yeomen may join but do not gain benefits until the first status has been purchased.
+  - label: ETHOS
+    description: The Yeomen of the Empire are the defenders and protectors of Primus. They fight for the greater good of peace within the land, and many a time a lone Yeoman has stood as the last line of defence, falling so that others may live. They are the protectors of the Nobility and will fight for their causes as well as protecting the Land that those Nobles own. This order rose with the Republic, only to fall away at the hands of the Magiarchs. They then rallied to Amora’s call, only to again melt away with the emergence of the Mercenary Caste. Now their Land needs them again... Who will answer the call?
+  - label: RESTRICTIONS
+    description: Any Member who is outlawed ceases to be a member of this guild from the moment they are outlawed. They may re enter upon being cleared of any charges with the permission of the Guild Head or his deputy. A Yeoman must always think of Primus first. Peons are to be helped, not looked on as an inconvenience and members have purest self-defence restrictions against Peons. The Nobility should be respected and protected as well as the common folk of the Land. It is, after all, those Nobles whose blood is linked to the Land. Referees should be MOST harsh on any member of this guild who openly encourages attacks on, or is dismissive of, the folk of Primus.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Gains Kin to all other Yeoman on dungeon.
+          - Strength of the yeoman – Gain + 3/1 life per yeoman on dungeon, to a max of +6/2.
+          - Memories of the Yeoman – 1/day with 30 seconds concentration acts as a major prayer about matters previous Yeoman may have known. This includes rituals, ancient foes, lost treasures etc. It should be a broad interpretation of what can be covered, but it could be slightly cryptic or incomplete.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: Not listed
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

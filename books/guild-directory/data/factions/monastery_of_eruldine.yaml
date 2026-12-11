@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Monastery of Eruldine
+retained: true
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - |-
+            Eruldine - Goodly Creator Priests (any type of priest, spirit warrior, friar or way finder; all are human) but can make their own hermit list based on the particular faith of Eruldine which evolved away from the main body of the church. Cannot join a political guild, having been separated from the politics of the mainland for so long, and generally being disinterested in such. Are part of the Monastery of Eruldine which takes up their social guild slot (cannot have another; though could buy hanger on). Through this they gain the following:
+
+            "Meal Blessing" - may call on Eruldine or the Creator bless a meal to grant all participating greater aware med and +×1 med rate while eating; max 1hr duration. "Warding Candles" - Gains the spiritual candles miracle added to list. They may call on the sacred candles which protected the Isle of Eruldine 1/day. This requires a lit candle(s) to use (which may be kept alight by spiritual candles once lit) but must stay lit for the ability to function.
+
+            The candle radiates a protection from evil spirits around it, at +1 level of effect and additionally works against all mittlenacht creatures regardless of alignment. When lighting the candle, the priest may choose to carry it. If the candle is carried the protection will move with the caster, but cannot actively push things back should they block it's path The duration in this case is reduced to 5 mins

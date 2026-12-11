@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Mordanis
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - +1 Level of Resistance to Spirits for 5 mins the first time required per day. Voice of Power 1/day (affecting up to but not including 8th level)

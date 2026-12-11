@@ -83,10 +83,12 @@ jobs:
           DATE: ${{ steps.version.outputs.date }}
         run: |
           STRICT=1 devbox run build
+          # The site copies the PDFs just built rather than building them again,
+          # so it goes before they are renamed.
+          STRICT=1 PDF_DIR="$PWD/build" devbox run site
           for f in build/*.pdf; do
             mv "$f" "build/$(basename "$f" .pdf)-$VERSION.pdf"
           done
-          STRICT=1 devbox run site
           (cd build && zip -qr "site-$VERSION.zip" site)
           ls -l build/
 

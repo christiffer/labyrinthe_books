@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Base TBLP, Pre Tb 8, Pre Tb 10, Pre Tb 11, Pre Tb 12]
+columns: [Base TBLP, Below Table 8, Below Table 10, Below Table 11, Below Table 12]
 rows:
   - ["82", "123", "136", "164", "191"]
   - ["72", "108", "120", "144", "168"]

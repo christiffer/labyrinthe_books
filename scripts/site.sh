@@ -11,6 +11,9 @@
 # Environment:
 #   VERSION, DATE  the edition, as for build.sh
 #   OUT_DIR        where the site goes (default: build/site/)
+#   PDF_DIR        take the books' PDFs from <PDF_DIR>/<book>.pdf instead of
+#                  building them. They must be built from the same tree with
+#                  the same VERSION and DATE (`devbox run check` does this).
 #   STRICT=1       fail on Typst warnings, except the "export is experimental"
 #                  ones. A "was ignored during HTML export" warning means a
 #                  page lost content.
@@ -60,13 +63,19 @@ if [[ "${STRICT:-}" == 1 ]] && grep '^warning' "$log" | grep -qv 'export is expe
 fi
 rm -f "$log"
 
-# Each book's PDF, where the site links it.
-pdfs="$(mktemp -d)"
-OUT_DIR="$pdfs" VERSION="$version" DATE="$date" "$root/scripts/build.sh" >/dev/null
-for book in "${books[@]}"; do
-  mv "$pdfs/$book.pdf" "$out/$book/$book-$version.pdf"
-done
-rmdir "$pdfs"
+# Each book's PDF, where the site links it: from $PDF_DIR, or built here.
+if [[ -n "${PDF_DIR:-}" ]]; then
+  for book in "${books[@]}"; do
+    cp "$PDF_DIR/$book.pdf" "$out/$book/$book-$version.pdf"
+  done
+else
+  pdfs="$(mktemp -d)"
+  OUT_DIR="$pdfs" VERSION="$version" DATE="$date" "$root/scripts/build.sh" >/dev/null
+  for book in "${books[@]}"; do
+    mv "$pdfs/$book.pdf" "$out/$book/$book-$version.pdf"
+  done
+  rmdir "$pdfs"
+fi
 
 if [[ $mode == serve ]]; then
   exec pagefind --site "$out" --serve

@@ -28,21 +28,49 @@ jobs:
         with:
           enable-cache: true
 
+      # Every step builds with the same edition, date and PDF creation time, so
+      # the site and the comparison can reuse the PDFs the check builds.
+      - name: Fix the edition, date and creation time
+        run: |
+          root="$PWD"
+          source scripts/env.sh
+          {
+            echo "VERSION=$version"
+            echo "DATE=$date"
+            echo "SOURCE_DATE_EPOCH=$(date +%s)"
+          } >>"$GITHUB_ENV"
+
       - name: Lint and build all books and the web site
         run: devbox run check
 
       - name: Compare PDFs with the base branch
         if: github.event_name == 'pull_request'
-        run: devbox run compare "origin/${{ github.base_ref }}"
+        run: HEAD_DIR="$PWD/build" devbox run compare "origin/${{ github.base_ref }}"
 
       - name: List the books with rendered changes
         id: changed
         if: github.event_name == 'pull_request'
         run: echo "books=$(jq -Rnc '[inputs | select(length > 0)]' build/compare/changed.txt)" >>"$GITHUB_OUTPUT"
 
+      # Only the changed books' changes PDFs are linked from the PR comment. A
+      # change to the code that marks changes (scripts/changes.*, books/lib/,
+      # the toolchain) can break them without changing the books, so then
+      # every book.
       - name: Highlight the rules changes against the base branch
         if: github.event_name == 'pull_request'
-        run: STRICT=1 devbox run changes "origin/${{ github.base_ref }}"
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: |
+          if git diff --quiet "$BASE" HEAD -- scripts/changes.sh scripts/changes.py scripts/env.sh books/lib devbox.json devbox.lock; then
+            mapfile -t books <build/compare/changed.txt
+            if [[ ${#books[@]} -eq 0 ]]; then
+              echo "No changed books."
+              exit 0
+            fi
+          else
+            books=() # every book
+          fi
+          STRICT=1 devbox run changes "$BASE" "${books[@]}"
 
       - name: Upload PDFs
         if: always()
@@ -94,7 +122,9 @@ jobs:
           name: rulebooks
           path: rulebooks
 
+      # Missing when every changed book is new: a new book has no changes PDF.
       - uses: actions/download-artifact@v8
+        continue-on-error: true
         with:
           name: changes
           path: changes
@@ -177,10 +207,15 @@ jobs:
                 echo "$line"
               done
             fi
+            # The changes PDFs are only built for the changed books (usually), so
+            # there may be none.
+            zipped="$(link rulebooks "every PDF"), $(link pdf-compare "the changed-page images")"
+            if [[ -n "$(artifact_id changes)" ]]; then
+              zipped+=", $(link changes "the books with their rules changes highlighted")"
+            fi
             echo
             echo "<sub>Commit ${HEAD_SHA::7}. Everything from the [Check run]($RUN_URL), zipped:" \
-              "$(link rulebooks "every PDF"), $(link pdf-compare "the changed-page images")," \
-              "$(link changes "every book with its rules changes highlighted") and $(link site "the web site").</sub>"
+              "$zipped and $(link site "the web site").</sub>"
           } >"$body"
           id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
             --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | tail -n1)

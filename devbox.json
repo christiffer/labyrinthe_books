@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.22.0/.schema/devbox.schema.json",
   "packages": {
-    "typst": "0.15.0",
+    "typst": "0.15.1",
     "pre-commit": "latest",
     "liberation_ttf": "latest",
     "poppler-utils": "latest",
@@ -29,7 +29,7 @@
       "check": [
         "pre-commit run --all-files --show-diff-on-failure",
         "STRICT=1 scripts/build.sh",
-        "STRICT=1 scripts/site.sh"
+        "STRICT=1 PDF_DIR=\"$PWD/build\" scripts/site.sh"
       ],
       "compare": "scripts/compare.sh $@",
       "generate": "scripts/generate.sh $@",

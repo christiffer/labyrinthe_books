@@ -114,6 +114,8 @@
   - "/books/evolution-races/data/races/ishmaic/samila.yaml"
 "races/regional":
   - "/books/evolution-races/data/races/regional/demon_touched.yaml"
+  - "/books/evolution-races/data/races/regional/mourat.yaml"
+  - "/books/evolution-races/data/races/regional/phoenix_touched.yaml"
 "races/tribals":
   - "/books/evolution-races/data/races/tribals/goblin.yaml"
   - "/books/evolution-races/data/races/tribals/orc.yaml"

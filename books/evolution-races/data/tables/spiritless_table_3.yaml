@@ -11,12 +11,10 @@ entries:
     stats:
       Available To: Faerie
       Cost: 40
-    description: Discern own remaining magical innates
   - title: Immunity to double-damage effect from Snowball
     stats:
       Available To: Fire Elf
       Cost: 50
-    description: Immunity to double-damage effect from Snowball
   - title: Complete Immunity to all forms of Fire
     stats:
       Available To: Fire Elf
@@ -26,52 +24,42 @@ entries:
     stats:
       Available To: ALL Spiritless
       Cost: 65
-    description: 9th Level resistance to magic only
   - title: Resistance to TOD and Suspend Life
     stats:
       Available To: ALL Spiritless
       Cost: 30
-    description: Resistance to TOD and Suspend Life
   - title: Resistance to Cause miracles
     stats:
       Available To: ALL Spiritless
       Cost: 30
-    description: Resistance to Cause miracles
   - title: Resistance to Spirit-Bolt
     stats:
       Available To: ALL Spiritless
       Cost: 20
-    description: Resistance to Spirit-Bolt
   - title: ½ Effect Halt and Stasis
     stats:
       Available To: ALL Spiritless
       Cost: 20*
-    description: ½ Effect Halt and Stasis
   - title: Immunity to Informational Miracles
     stats:
       Available To: ALL Spiritless
       Cost: 80
-    description: Immunity to Informational Miracles
   - title: Immunity to Protection from Spirits
     stats:
       Available To: ALL Spiritless
       Cost: 40
-    description: Immunity to Protection from Spirits
   - title: Immunity to Strongholds from Protections
     stats:
       Available To: ALL Spiritless
       Cost: "+20"
-    description: Immunity to Strongholds from Protections
   - title: Immunity to Level Drain
     stats:
       Available To: ALL Spiritless
       Cost: 80
-    description: Immunity to Level Drain
   - title: Immunity to Voice of Power
     stats:
       Available To: ALL Spiritless
       Cost: 60
-    description: Immunity to Voice of Power
   - title: Immunity to Voice of Retribution
     stats:
       Available To: ALL Spiritless
@@ -81,64 +69,51 @@ entries:
     stats:
       Available To: ALL Spiritless
       Cost: 60
-    description: Immunity to Rune of Power
   - title: Immunity to Degeneration miracle
     stats:
       Available To: ALL Spiritless
       Cost: 75
-    description: Immunity to Degeneration miracle
   - title: Immunity to Incarna Mortis miracle
     stats:
       Available To: ALL Spiritless
       Cost: 100
-    description: Immunity to Incarna Mortis miracle
   - title: Resistance to Destruction miracle
     stats:
       Available To: ALL Spiritless
       Cost: 75
-    description: Resistance to Destruction miracle
   - title: Immunity to Bless / Curse
     stats:
       Available To: ALL Spiritless
       Cost: 60
-    description: Immunity to Bless / Curse
   - title: Immunity to Diminish Spirit miracle
     stats:
       Available To: ALL Spiritless
       Cost: 75
-    description: Immunity to Diminish Spirit miracle
   - title: Immunity to Freeze
     stats:
       Available To: ALL Spiritless
       Cost: 60
-    description: Immunity to Freeze
   - title: Immunity to Paralysis
     stats:
       Available To: ALL Spiritless
       Cost: 90
-    description: Immunity to Paralysis
   - title: Immunity to Petrification
     stats:
       Available To: ALL Spiritless
       Cost: 60
-    description: Immunity to Petrification
   - title: Immunity to Beguile, Befriend, Spiritual Mastery
     stats:
       Available To: ALL Spiritless
       Cost: 75
-    description: Immunity to Beguile, Befriend, Spiritual Mastery
   - title: Resistance (1/2 effect) Soul Lance
     stats:
       Available To: ALL Spiritless
       Cost: 40*
-    description: Resistance (1/2 effect) Soul Lance
   - title: Immunity to Foul Touch
     stats:
       Available To: ALL Spiritless
       Cost: 40
-    description: Immunity to Foul Touch
   - title: Immunity to Disease
     stats:
       Available To: ALL Spiritless
       Cost: 60
-    description: Immunity to Disease

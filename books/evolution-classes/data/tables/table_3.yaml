@@ -11,7 +11,6 @@
   stats:
     Available To: ALL
     Cost: 20*
-  description: +1 additional Resistance Level to Thrall spells
 - title: Discern Guild Membership
   index: Discern Guild Membership
   stats:
@@ -29,7 +28,6 @@
   stats:
     Available To: ALL
     Cost: 40*
-  description: \+ 1 Level of Resistance to Power-words
 - title: Resistance to Pain
   index: Resistance!Pain
   stats:
@@ -65,7 +63,6 @@
   stats:
     Available To: ALL
     Cost: 40
-  description: Immunity to Supernatural Deafness
 - title: Use Strength with Non-Physical Melee
   index: Use Strength with Non-Physical Melee
   stats:
@@ -130,13 +127,11 @@
   stats:
     Available To: ALL
     Cost: 50
-  description: Immunity to Foul Touch
 - title: Immunity to Supernatural Fumble/Disarm effects
   index: Immunity!Supernatural Fumble/Disarm
   stats:
     Available To: ALL
     Cost: 60
-  description: Immunity to Supernatural Fumble/Disarm effects
 - title: Immunity to Information spells
   index: Immunity!Information Spells
   stats:
@@ -148,13 +143,12 @@
   stats:
     Available To: ALL
     Cost: 60
-  description: Immunity to Spiritual Freedom (!)
+  description: (!)
 - title: Immunity to Protection from Spirits
   index: Immunity!Protection from Spirits
   stats:
     Available To: ALL
     Cost: 60
-  description: Immunity to Protection from Spirits
 - title: Immunity to Stronghold of Good/Hatred
   index: Immunity!Stronghold/Hatred
   stats:
@@ -172,7 +166,6 @@
   stats:
     Available To: ALL
     Cost: 60
-  description: 9th level resistance to Neuronics
 - title: Immunity to Subdue Damage
   index: Immunity!Subdue Damage
   stats:
@@ -208,7 +201,6 @@
   stats:
     Available To: ALL
     Cost: 75
-  description: Immunity to Backstab
 - title: Immunity to Forget
   index: Immunity!Forget
   stats:
@@ -286,13 +278,11 @@
   stats:
     Available To: ALL
     Cost: 80
-  description: Immunity to Wither
 - title: Immunity to Bless and Curse
   index: Immunity!Bless and Curse
   stats:
     Available To: ALL
     Cost: 80
-  description: Immunity to Bless and Curse
 - title: Immunity to Shadow Plate
   index: Immunity!Shadow Plate
   stats:
@@ -304,13 +294,11 @@
   stats:
     Available To: ALL
     Cost: 80
-  description: Immunity to Linear Accelerator
 - title: Immunity to Rune of Power
   index: Immunity!Rune of Power
   stats:
     Available To: ALL
     Cost: 80
-  description: Immunity to Rune of Power
 - title: Immunity to Insanity
   index: Immunity!Insanity
   stats:
@@ -322,37 +310,31 @@
   stats:
     Available To: ALL
     Cost: 80
-  description: Immunity to Trip and Slip
 - title: Immunity to Induce Spasm
   index: Immunity!Induce Spasm
   stats:
     Available To: ALL
     Cost: 80
-  description: Immunity to Induce Spasm
 - title: ½ Effect Silver Mana
   index: Mana Effect!Silver!½
   stats:
     Available To: ALL
     Cost: 80
-  description: ½ Effect Silver Mana
 - title: ½ Effect Jade Mana
   index: Mana Effect!Jade!½
   stats:
     Available To: ALL
     Cost: 80
-  description: ½ Effect Jade Mana
 - title: ½ Effect Gold Mana
   index: Mana Effect!Gold!½
   stats:
     Available To: ALL
     Cost: 80
-  description: ½ Effect Gold Mana
 - title: Immunity to Voice of Power
   index: Immunity!Voice of Power
   stats:
     Available To: ALL
     Cost: 90
-  description: Immunity to Voice of Power
 - title: Immunity to Natural Fire
   index: Immunity!Natural Fire
   stats:
@@ -364,7 +346,6 @@
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Involuntary Shape Shifting
 - title: Immunity to Natural Light
   index: Immunity!Natural Light
   stats:
@@ -394,7 +375,6 @@
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Beguile, Befriend and Spiritual Mastery
 - title: Immunity to Baneful Holy and Unholy Word
   index: Immunity!Baneful Holy/Unholy Word
   stats:
@@ -412,37 +392,31 @@
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Opponents "Aura of Defence" Spell
 - title: Immunity to Diminish Spirit miracle
   index: Immunity!Diminish Spirit
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Diminish Spirit miracle
 - title: Immunity to Slayer Ability
   index: Immunity!Slayer Ability
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Slayer Ability
 - title: Immunity to Earthpower informational effects
   index: Immunity!Earthpower Informational
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Earthpower informational effects
 - title: Immunity to Physical informational effects
   index: Immunity!Physical Informational
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Physical informational effects
 - title: Immunity to Degeneration Miracle
   index: Immunity!Degeneration Miracle
   stats:
     Available To: ALL
     Cost: 100
-  description: Immunity to Degeneration Miracle
 - title: Resistance to "Destruction" Miracle
   index: Resistance!Destruction Miracle
   stats:
@@ -460,7 +434,6 @@
   stats:
     Available To: ALL
     Cost: 100
-  description: ½ Effect Onyx Mana
 - title: Immunity to Sleep and Catalepsy
   index: Immunity!Sleep and Catalepsy
   stats:
@@ -484,7 +457,6 @@
   stats:
     Available To: ALL
     Cost: 120
-  description: ½ Effect Ivory Mana
 - title: ½ Effect from Black Mana
   index: Mana Effect!Black!½
   stats:
@@ -514,7 +486,6 @@
   stats:
     Available To: ALL
     Cost: 125
-  description: Immunity to "Incarna Mortis" Miracle
 - title: Immunity to Silence/Dumbness and Slow
   index: Immunity!Silence/Dumbness/Slow
   stats:
@@ -539,7 +510,6 @@
   stats:
     Available To: ALL
     Cost: 150
-  description: ½ Effect Grey Mana
 - title: Immunity to Repels
   index: Immunity!Repels
   stats:

@@ -11,16 +11,13 @@
   stats:
     Available To: ALL
     Cost: 100
-  description: ½ Damage from Words of Pain spell
 - title: Immunity to Repel Evil ability
   index: Immunity!Repel Evil
   stats:
     Available To: ALL Evil
     Cost: 100
-  description: Immunity to Repel Evil ability
 - title: Immunity to Repel Good ability
   index: Immunity!Repel Good
   stats:
     Available To: ALL Good
     Cost: 100
-  description: Immunity to Repel Good ability

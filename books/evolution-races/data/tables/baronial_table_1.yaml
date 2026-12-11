@@ -15,12 +15,10 @@ entries:
     stats:
       Available To: Blauz
       Cost: 50*
-    description: Additional racial Beguile innates.
   - title: Additional racial Terror Scream innates
     stats:
       Available To: Blauz
       Cost: 80*
-    description: Additional racial Terror Scream innates
   - title: Baron
     stats:
       Available To: Baronial Character

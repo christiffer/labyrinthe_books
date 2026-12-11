@@ -16,12 +16,10 @@ entries:
     stats:
       Available To: Angel of War, Angel of Mercy, or Servant of the Spirits.
       Cost: 60
-    description: Immunity to Ageing.
   - title: Max damage Quin with H class weapon
     stats:
       Available To: Halfling
       Cost: 75
-    description: Max damage Quin with H class weapon
   - title: Pure Soul
     stats:
       Available To: Any with Pure Humanity

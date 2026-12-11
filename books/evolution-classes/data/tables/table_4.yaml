@@ -29,13 +29,11 @@
   stats:
     Available To: ALL
     Cost: 50*
-  description: Repel Life 1/day
 - title: + 1 NAC
   index: NAC!1
   stats:
     Available To: ALL
     Cost: 80
-  description: \+ 1 NAC
 - title: + 2 NAC
   index: NAC!2
   stats:
@@ -65,13 +63,11 @@
   stats:
     Available To: ALL Good
     Cost: 50*
-  description: Repel Evil 1/day
 - title: Repel Good 1/day
   index: Repel Good
   stats:
     Available To: ALL Evil
     Cost: 40*
-  description: Repel Good 1/day
 - title: 3rd Extra Level of tblp/loc
   index: Extra TBLP/LOC!3rd Level
   stats:

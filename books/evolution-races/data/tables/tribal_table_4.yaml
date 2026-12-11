@@ -6,9 +6,7 @@ entries:
     stats:
       Available To: Troll
       Cost: 50*
-    description: Attract Flesh 1/day
   - title: Repel Inedible 1/day
     stats:
       Available To: Ogre
       Cost: 50*
-    description: Repel Inedible 1/day

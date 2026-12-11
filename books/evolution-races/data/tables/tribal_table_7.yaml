@@ -16,7 +16,6 @@ entries:
     stats:
       Available To: Ogre
       Cost: 20
-    description: +2 locational hits to abdomen
   - title: +4 locational hits to abdomen
     stats:
       Available To: Ogre
@@ -46,4 +45,3 @@ entries:
     stats:
       Available To: Goblin
       Cost: 125
-    description: Immunity to Bruising using only DAC

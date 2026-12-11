@@ -6,7 +6,6 @@ entries:
     stats:
       Available To: ½ Elf
       Cost: 60
-    description: Full benefit from eating lembas of own colour
   - title: Magical Empower Weapon
     stats:
       Available To: 1st Race Elf
@@ -48,12 +47,10 @@ entries:
     stats:
       Available To: ALL Spiritless
       Cost: 40
-    description: ½ Damage Wards of Power
   - title: 10th Level Resistance to Magic only
     stats:
       Available To: ALL Spiritless
       Cost: "+75"
-    description: 10th Level Resistance to Magic only
   - title: Armour of "XXX"
     stats:
       Available To: Elf

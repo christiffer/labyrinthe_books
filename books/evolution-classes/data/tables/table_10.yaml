@@ -4,7 +4,6 @@
   stats:
     Available To: ALL
     Cost: 30
-  description: 2nd Resistance to Spirit Bolt miracles
 - title: Vitae Perception
   index: Vitae Perception
   stats:
@@ -17,7 +16,6 @@
   stats:
     Available To: ALL
     Cost: 50
-  description: 2nd Resistance to Causing miracles
 - title: 2nd Resistance to Touch of Death and Suspend Life
   index: Resistance!Touch of Death!2nd
   stats:

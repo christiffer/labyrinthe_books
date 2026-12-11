@@ -12,12 +12,10 @@ entries:
     stats:
       Available To: Undead
       Cost: 30*
-    description: Resistance (1/2 effect) Light of Purity
   - title: Immunity to Cage of Light
     stats:
       Available To: Undead
       Cost: 50
-    description: Immunity to Cage of Light
   - title: Pure Humanity 2
     stats:
       Available To: All Primal humans

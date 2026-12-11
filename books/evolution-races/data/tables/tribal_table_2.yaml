@@ -11,7 +11,7 @@ entries:
     stats:
       Available To: Troll
       Cost: 100
-    description: "[1] Double Regeneration rate"
+    description: "[1]"
   - title: Vicious Strike 1/day
     stats:
       Available To: Goblin
@@ -27,12 +27,10 @@ entries:
     stats:
       Available To: Goblin
       Cost: 50
-    description: Immunity to Backstab
   - title: +2 Backstab
     stats:
       Available To: Goblin
       Cost: 100
-    description: +2 Backstab
   - title: Casting Out
     stats:
       Available To: Shaman, Witch Doctor

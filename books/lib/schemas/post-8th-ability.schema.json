@@ -6,8 +6,7 @@
   "additionalProperties": false,
   "required": [
     "title",
-    "stats",
-    "description"
+    "stats"
   ],
   "properties": {
     "title": {
@@ -40,7 +39,7 @@
       }
     },
     "description": {
-      "description": "Markdown.",
+      "description": "Markdown. Left out (or empty) where the source gives nothing but the name (\"Repel Life 1/day\"): the title is printed alone.",
       "type": "string"
     }
   }

@@ -3,7 +3,7 @@
 #import "refs.typ": anchor, anchor-id
 #import "theme.typ": header-fill
 
-// The cells of one post-8th ability (`{title, index?, stats, description}`,
+// The cells of one post-8th ability (`{title, index?, stats, description?}`,
 // post-8th-ability.schema.json) as an ability-table row: its Available To and
 // Cost stats in their columns, and its title in bold above the description,
 // with any other stat after it (e.g. Max), except T: the table number, which
@@ -20,8 +20,10 @@
     .stats
     .pairs()
     .filter(((label, _)) => label not in ("Available To", "Cost", "T"))
+  // An ability that is only a name has no description: its title alone.
+  let desc = data.at("description", default: "")
   // A description longer than about half a page may break across pages.
-  let description = block(breakable: data.description.len() > 1500, {
+  let description = block(breakable: desc.len() > 1500, {
     if "index" in data {
       anchor(data.index)
       index[#data.index;; (*Table*: #t;; *Cost*: #cost.first())]
@@ -31,8 +33,10 @@
     }
     anchor-id(data)
     strong(data.title)
-    linebreak()
-    prose(data.description)
+    if desc != "" {
+      linebreak()
+      prose(desc)
+    }
     for (label, value) in others {
       parbreak()
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]

@@ -30,13 +30,11 @@
   stats:
     Available To: ALL
     Cost: 50
-  description: Live to -6 tblp
 - title: ½ Damage from Minor and Major Ward of Power
   index: Resistance!Ward of Power
   stats:
     Available To: ALL
     Cost: 60
-  description: ½ Damage from Minor and Major Ward of Power
 - title: Sixth Sense
   index: Sixth Sense
   stats:

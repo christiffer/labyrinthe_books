@@ -11,19 +11,16 @@
   stats:
     Available To: ALL
     Cost: 30
-  description: 3rd Resistance to Spirit Bolt
 - title: 3rd Resistance to Touch of Death
   index: Resistance!Touch of Death!3rd
   stats:
     Available To: ALL
     Cost: 50
-  description: 3rd Resistance to Touch of Death
 - title: 3rd Resistance to Causing
   index: Resistance!Causing!3rd
   stats:
     Available To: ALL
     Cost: 50
-  description: 3rd Resistance to Causing
 - title: Survival of a Legend
   index: "Survival!3: Legend"
   stats:

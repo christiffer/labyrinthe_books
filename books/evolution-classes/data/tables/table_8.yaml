@@ -10,7 +10,6 @@
   stats:
     Available To: ALL
     Cost: 45
-  description: Immunity to destruction by Hand of Purity/Putrefaction
 - title: Resistance to Avenging Spirit
   index: Resistance!Avenging Spirit
   stats:
@@ -46,7 +45,6 @@
   stats:
     Available To: ALL bar Priest
     Cost: 50
-  description: Immunity to Bruising using MAC and DAC vs. Pure Magic blows
 - title: +3 MAC
   index: MAC!3
   stats:
@@ -64,7 +62,6 @@
   stats:
     Available To: ALL bar Wizard
     Cost: 50
-  description: Immunity to Bruising using SAC and DAC vs. Pure Spirit blows
 - title: +3 SAC
   index: SAC!3
   stats:

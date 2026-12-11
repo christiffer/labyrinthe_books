@@ -6,12 +6,10 @@ entries:
     stats:
       Available To: Orc
       Cost: 30
-    description: Immunity to +/- D.A.C. in light or darkness
   - title: See through All forms of Supernatural Darkness
     stats:
       Available To: Orc
       Cost: 60
-    description: See through All forms of Supernatural Darkness
   - title: Insensitive Skin
     stats:
       Available To: Orc, Ogre, Troll

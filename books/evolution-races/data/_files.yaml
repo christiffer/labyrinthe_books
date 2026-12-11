@@ -112,6 +112,8 @@
   - "/books/evolution-races/data/races/ishmaic/half_athfanal.yaml"
   - "/books/evolution-races/data/races/ishmaic/ishmaic_humans.yaml"
   - "/books/evolution-races/data/races/ishmaic/samila.yaml"
+"races/regional":
+  - "/books/evolution-races/data/races/regional/dtreal.yaml"
 "races/tribals":
   - "/books/evolution-races/data/races/tribals/goblin.yaml"
   - "/books/evolution-races/data/races/tribals/orc.yaml"

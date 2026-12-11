@@ -18,7 +18,7 @@
 ***Blessed by the Fates, and agreed in the halls where our ancestors took their first meals in Amles we ask the Heavens to witness this accord and lend their strength to our endeavour.***
 
 Within the Jade Empire the following Clans have declared support for the peace:\
-Panama, Hare, Crane, Jade Dragon, Kumo, Boar, Manits, Ox, Snow Tiger, Minotaur
+Panama, Hare, Crane, Jade Dragon, Kumo, Boar, Mantis, Ox, Snow Tiger, Minotaur
 
 And the following Clans have stated they will not support it, the most common reason being the presence of the Oryx tribe as signatories to it:\
 Snake, Eagle, Hawk, Bear, Dog, Monkey, Phoenix, Lion.

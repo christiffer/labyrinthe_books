@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: "City Bastion"
+stats:
+  Council Member: Commisant
+  Required Stat: Stability
+levels:
+  - level: 1
+    score: 0
+    description: "The City Bastion does not take patrols, and run scared of enemies that face down the City. Monsters run riot around the towns and habitations around the City, even banging on the gates from time to time."
+    stats:
+      Effect: "This City musters no NPC force during Siege Events. Referees have access to wandering monster encounters from the desk when setting a dungeon in or around this City."
+      Upgrade: "1000s"
+  - level: 2
+    score: 10
+    description: "Monsters are prevalent on the borders of the City’s territory, and will attack mercenaries in the area."
+    stats:
+      Effect: "Referees have access to wandering monster encounters from the desk when setting a dungeon in or around this City."
+      Upgrade: "1500s"
+  - level: 3
+    score: 35
+    description: "The city is defended by a force of semi-competent soldiers. Patrols are made and are enough to repel a large swathe of the local monsters."
+    stats:
+      Effect: "No Effect."
+      Upgrade: "2500s"
+  - level: 4
+    score: 60
+    description: "Patrols successfully repel monsters from the area, and are a strong enough force that most would baulk at the idea of attacking the City."
+    stats:
+      Effect: "This City musters a large NPC force during Siege Events."
+      Upgrade: "3500s, City Banner"
+  - level: 5
+    score: 85
+    description: "The army that defends this City is amongst the best in the world. They are constantly on-alert, slay monsters by the horde, and stand firm against calamity."
+    stats:
+      Effect: "This City musters a huge NPC force during Siege Events."
+      Upgrade: "5000s, City Banner"
+  - level: 6
+    score: 100
+    description: "The army that resides in this City Bastion is the pride of the nation. It is capable of waging interdimensional war, if it came to it. The citizens of this City sleep safe in their beds, knowing that they are defended from all threats."
+    stats:
+      Effect: "This City musters a titanic NPC force during Siege Events."

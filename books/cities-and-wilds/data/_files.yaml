@@ -76,3 +76,7 @@
   - "/books/cities-and-wilds/data/council_buildings/city_bank_and_stores.yaml"
   - "/books/cities-and-wilds/data/council_buildings/watchhouse_and_jail.yaml"
   - "/books/cities-and-wilds/data/council_buildings/courthouse.yaml"
+  - "/books/cities-and-wilds/data/council_buildings/city_bastion.yaml"
+  - "/books/cities-and-wilds/data/council_buildings/ritual_halls.yaml"
+  - "/books/cities-and-wilds/data/council_buildings/noble_society.yaml"
+  - "/books/cities-and-wilds/data/council_buildings/hiring_hall.yaml"

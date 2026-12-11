@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: "Noble Society"
+stats:
+  Council Member: Mennihaft
+  Required Stat: Allegiance
+levels:
+  - level: 1
+    score: 0
+    description: "The Nobility actively rebel against any Council decisions, as they feel entirely ignored by them. They refuse to turn up to meetings given the generally shoddy state of the furnishings in this building."
+    stats:
+      Effect: "All Capital Buildings in this City cost an additional 2 WPs as part of their upkeep."
+      Upgrade: "1000s"
+  - level: 2
+    score: 10
+    description: "Steps have been taken to at least get the Nobles to attend planning meetings, but they are still not happy about having to attend in such a slovenly building. Many do not, and still work to undermine the Council’s ideas."
+    stats:
+      Effect: "All Capital Buildings in this City cost an additional 1 WP as part of their upkeep."
+      Upgrade: "1500s"
+  - level: 3
+    score: 35
+    description: "Most of the Nobles are willing to hear the Council’s plans, but they are rarely lubricated with enough wine and entertainment to make any real effort to support them."
+    stats:
+      Effect: "No Effect."
+      Upgrade: "2500s"
+  - level: 4
+    score: 60
+    description: "The Noble Society is now pleasant enough to take a visitor to dine there without overwhelming embarrassment. As such, there are usually pockets of nobility that the Mennihaft can sweet talk on any given night of the week."
+    stats:
+      Effect: "Capital Buildings in this City cannot drop below Level 2 (though they can still be reduced below 10 WPs)."
+      Upgrade: "3500s, Chateux D’Amorphus"
+  - level: 5
+    score: 85
+    description: "A visit to the Noble Society is now the highlight of the week. Visiting dignitaries ask to attend, and a reserved table is rumoured to be worth in the region of G1,000,000. Nobles are now actively looking to implement the Council’s plans in order to gain favour."
+    stats:
+      Effect: "Capital Buildings in this City cannot drop below Level 3 (though they can still be reduced below 35 WPs)."
+      Upgrade: "5000s, Chateux D’Amorphus"
+  - level: 6
+    score: 100
+    description: "Nobles push for Council plans with all of their might. The Noble Society is a place of laughter, magic, mystery, and joy to all those that attend."
+    stats:
+      Effect: "Capital Buildings in this City cannot drop below Level 5 (though they can still be reduced below 85 WPs)."

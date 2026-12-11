@@ -1,26 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: The Tryst
-officers:
-  - High Priest Serin Arneherne
+faith: /books/divine-guidance/text/churches/the_tryst.md
 sections:
-  - label: PRE-REQUISITES
-    description: Any Evil Priest can join this guild.
-  - label: ETHOS
-    description: The Tryst is a church that takes spiritual power from the Imbaiu demons. It is important to understand that the church do not serve the Imbaiu, but binds, dominates and commands them. References to the Imbaiu Masters refer to those Imbaiu with mastery over lesser demons. The Imbaiu Masters that accept the bindings of the church do so because this link to Primus gives them strength upon their own worlds that they use to remain at the top of their demonic hierarchy.
-  - label: MIRACLE LIST
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Halt, Power Meld,"]
-        - [2nd, "Cause Wound, Spirit of Seeing and Hearing"]
-        - [3rd, "Curse, Talk to Spirits, Spirit Shield, Cause Serious Wounds, Protection From Spirits"]
-        - [4th, "Spirit Shift, Spirit Bolt, Cause Disease, Create Ghoul"]
-        - [5th, "Spiritual Invisibility, Cause Grievous Wounds"]
-        - [6th, "Control Wraith, Serin’s Bound Spirit of Undeath, Walk Through Walls"]
-        - [7th, "Suspend Life"]
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - /books/words-from-above/data/miracles/denomination/the_tryst/claws_of_the_imbaiu.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

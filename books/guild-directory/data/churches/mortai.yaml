@@ -1,29 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Mortai
-officers:
-  - Immortal High Priest Lithmore
-  - Custodian of the Faith Squire
-  - Guild Symbol White dove motif on black shield background.
+faith: /books/divine-guidance/text/churches/mortai.md
 sections:
-  - label: PRE-REQUISITES
-    description: Be a goodly weapons-wielding priest (not pure priest, hospitaller, armoured priest), or a paladin.
-  - label: ETHOS
-    description: |-
-      Mortai is the brother god of Shaehan, and her defender. He strongly believes in the sanctity of life, and is the overseer of Undead across the planes. His role is to ensure that they do not stray outside the restrictions to which they are bound, by invading the dead bodies of mortals or otherwise seeking to take revenge on living spirits. His priests are expected to harm no living thing except where it is essential to defend a life, although those who raise Undead are an exception to this rule and may be acted against as the priest sees fit. Undead must be returned to their own plane, by force if necessary, and trapped mortal bodies freed from their corruption. Antagonistic daemonkind should also be destroyed or banished, as their spirits are also perversions of lost souls and they are drawn to harm the living.
-  - label: MIRACLE LIST
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Dismiss Zombie, Cure Wound"]
-        - [2nd, "Dismiss Skeleton, Halt Undead, Cure Serious Wounds"]
-        - [3rd, "Dismiss Ghoul, Protection from Spirits, Talk to Spirits, Spirit Shield, Cure Disease, Bless"]
-        - [4th, "Spirit Bolt, Heal, Dismiss Mummy"]
-        - [5th, "Spiritual Invisibility, Dismiss Wraith"]
-        - [6th, "Total Heal, Dismiss Vampire"]
-        - [7th, Dismiss Level 7 Undead]
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - /books/words-from-above/data/miracles/denomination/mortai/righteous_aura.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

@@ -10,14 +10,17 @@
 **Centres of Religion:** Alguz (Cathedral), Bildteve, Scarlene and Caer Talthar\
 **Symbol:** Seven interlocking rings forming a circle
 
+
+**Prerequisites:** Be a goodly aligned priest or Paladin
+
 ### Miracle List ~ Neutral Good
 
 1st: [Cure Wound](#words-from-above:cure-wound), [Halt](#words-from-above:halt)\
 2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Bless](#words-from-above:bless), [Talk to Spirit](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits)\
-4th: [Heal](#words-from-above:heal), [Spirit Bolt](#words-from-above:spirit-bolt)\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Protection from Spirits](#words-from-above:protection-from-spirits), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Bless](#words-from-above:bless)\
+4th: [Spirit Bolt](#words-from-above:spirit-bolt), [Heal](#words-from-above:heal)\
 5th: [Voice of Power](#words-from-above:voice-of-power), [Remove Voice of Power](#words-from-above:remove-voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
-6th: [Total Heal](#words-from-above:total-heal), [Regeneration](#words-from-above:regeneration), [Dismiss Vampire](#words-from-above:dismiss-vampire)\
+6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire), [Regeneration](#words-from-above:regeneration)\
 8th: [Restore Life](#words-from-above:restore-life)
 
 ### Denominational Miracle
@@ -26,7 +29,7 @@
 
 ### Ethos
 
-Talthar is the Lord of Hope, a burning beacon of inspiration to his followers. Whilst the vast majority of Talthar's priests spend their time ministering to their congregations within the Church of Talthar works a dedicated core of worshipers, these are known as The Rings of Talthar. The Rings of Talthar are some of the most fervent worshipers of the Lord of Hope, those of the faith imbued with Vitae.
+Talthar is the Lord of Hope, a burning beacon of inspiration to his followers. Whilst the vast majority of Talthar's priests spend their time ministering to their congregations within the Church of Talthar works a dedicated core of worshipers; these are known as The Rings of Talthar. The Rings of Talthar are some of the most fervent worshipers of the Lord of Hope, those of the faith imbued with Vitae.
 
 ### Tenets of the faith
 

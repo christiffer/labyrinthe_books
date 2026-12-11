@@ -1,32 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: The Rosarian Faith
-officers:
-  - Abbot Marshall Rhiannon
+faith: /books/divine-guidance/text/churches/temple_of_the_rose.md
 sections:
-  - label: PRE-REQUISITES
-    description: Be an armour wearing, weapon wielding, pro-imperial priest.
-  - label: ETHOS
-    description: |-
-      The Rosarian faith is a curious anomaly. A monastic faith without a divine figurehead, comprised of warrior-ascetics and a laity drawn mostly from soldiers, both retired and serving. It’s a soldier’s faith, a warrior-cult, devoted to the Empire, at its core built on twin pillars of belief; one is vitae, and the other is karmic reincarnation. They believe in fate as a concept, both accepting it and acknowledging that they can improve their next life by facing it. Rosarians refer to fate as The Source Of All Things; where say a Michaelean might say “If St. Michael wills it”, a Rosarian would say “If the Source wills it” to mean ‘if it is my fate’.
-
-      To Rosarians the notion that to serve the Empire well, and overcoming adversity to do this, means a better station in the next life; the ultimate goal is to achieve a form of enlightenment the Rosarians call ‘Vorder’, where the spirit sheds the mortal realm and moves on to the spirit world, where they can guide members of the faith. It is these spirits the Rosarians channel in a quasi-shamanistic fashion to perform miracles and question for knowledge.
-  - label: RESTRICTIONS
-    description: Wear Black. Wear armour and carry weapons, there are no Rosarian armoured or pure priests. Fight, but try not to get hit; parrying is better than using healing. Try to be calm, frugal and efficient, avoid rages. Try to be as self-sufficient as possible.
-  - label: Miracle List
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Halt, Cure Wound, Detect Spirit’s Nature, Spirit of Seeing"]
-        - [2nd, "Spirit of Seeing and Hearing"]
-        - [3rd, "Cure Disease, Talk to Spirits, Spirit Shield, Protection from Spirits, Detect Lie"]
-        - [4th, "Communication, Spirit Bolt, Control Ghoul"]
-        - [5th, "Minor Ward of Power, Spiritual Invisibility"]
-        - [6th, "Control Wraith, Total Heal"]
-        - [8th, "Greater Communication"]
-  - label: DENOMINATIONAL MIRACLE
-    description: This miracle may be learnt by priests of the Church post 8th.
-    powers:
-      - /books/words-from-above/data/miracles/denomination/rosarian/rosarians_batton.yaml
   - label: Guild Benefits
     table:
       columns: [Benefits]

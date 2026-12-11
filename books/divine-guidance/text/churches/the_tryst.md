@@ -1,7 +1,7 @@
 ## The Tryst
 
 **Name of Deity:** None\
-**High Priest:** Barab Khan III\
+**High Priest:** Serin Arneherne\
 **Guild Founder:** Washall\
 **Centres of Religion:** Halgar\
 **Symbol:** The faith has various symbols:
@@ -10,16 +10,16 @@
 - Deep reds and black coloured designs edged in silver.
 - A clawed demonic hand.
 
-**Pre-requisites:** Any Evil Priest can join this guild
+**Pre-requisites:** Any Evil Priest can join this guild.
 
 ### Miracle List ~ Neutral Evil
 
-1st: [Halt](#words-from-above:halt), [Power Meld](#words-from-above:power-meld)\
+1st: [Halt](#words-from-above:halt), [Power Meld](#words-from-above:power-meld), \
 2nd: [Cause Wound](#words-from-above:cause-wound), [Spirit of Seeing and Hearing](#words-from-above:spirit-of-seeing-and-hearing)\
 3rd: [Curse](#words-from-above:curse), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Cause Serious Wounds](#words-from-above:cause-serious-wounds), [Protection From Spirits](#words-from-above:protection-from-spirits)\
 4th: [Spirit Shift](#words-from-above:spirit-shift), [Spirit Bolt](#words-from-above:spirit-bolt), [Cause Disease](#words-from-above:cause-disease), [Create Ghoul](#words-from-above:create-ghoul)\
 5th: [Spiritual Invisibility](#words-from-above:spiritual-invisibility), [Cause Grievous Wounds](#words-from-above:cause-grievous-wounds)\
-6th: [Control Wraith](#words-from-above:control-wraith), [Steal Life Essence](#words-from-above:steal-life-essence), [Walk Through Walls](#words-from-above:walk-through-walls)\*\
+6th: [Control Wraith](#words-from-above:control-wraith), [Serin’s Bound Spirit of Undeath](#words-from-above:serin-s-bound-spirit-of-undeath), [Walk Through Walls](#words-from-above:walk-through-walls)\
 7th: [Suspend Life](#words-from-above:suspend-life)
 
 ### Denominational Miracle
@@ -28,9 +28,7 @@
 
 ### Ethos
 
-The Tryst is a church that draws spiritual power from the Imbaiu demons. It is important to understand that the church do not serve the Imbaiu, but binds and commands them. References to the Imbaiu Masters refer to those Imbaiu with mastery over lesser demons. The Imbaiu Masters that accept the bindings of the church do so because this link to Primus gives them strength upon their own worlds that they use to remain at the top of their demonic hierarchy.
-
-The church's growing experience at dealing with demons is making them increasingly more able to fight the many demonic invaders that incessantly attack Primus.
+The Tryst is a church that takes spiritual power from the Imbaiu demons. It is important to understand that the church do not serve the Imbaiu, but binds, dominates and commands them. References to the Imbaiu Masters refer to those Imbaiu with mastery over lesser demons. The Imbaiu Masters that accept the bindings of the church do so because this link to Primus gives them strength upon their own worlds that they use to remain at the top of their demonic hierarchy.
 
 ### Notes From Aramis De’Ville
 

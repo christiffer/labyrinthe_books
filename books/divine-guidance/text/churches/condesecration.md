@@ -1,23 +1,24 @@
 ## Condesecration
 
 **Name of Deity:** None\
-**High Priest:** Treare\
+**High Priest:** Flock\
 **Spherical Leaning:** None\
 **Diametrical Opposition:** None\
 **Centres of Religion:** None\
 **Symbol:** None\
-**Pre-Requisites:** Evil Priest
+**Pre-Requisites:** Any Evil Priest Subclass, Hermits and the alike may choose to keep their own lists, Unholy Champions may also join. Any member that worships a God of their own free will, will be excommunicated.
+**Black Eldar:** Blake
 
 ### Miracle List ~ Neutral Evil
 
-1st: [Halt](#words-from-above:halt), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
-2nd: [Cause Wound](#words-from-above:cause-wound)\
-3rd: [Cause Serious Wounds](#words-from-above:cause-serious-wounds), [Talk To Spirit](#words-from-above:talk-to-spirit), [Protection from Spirits](#words-from-above:protection-from-spirits), [Spirit Shield](#words-from-above:spirit-shield), [Curse](#words-from-above:curse)\
-4th: [Cause Disease](#words-from-above:cause-disease), [Spirit bolt](#words-from-above:spirit-bolt), [Control Ghoul](#words-from-above:control-ghoul)\
-5th: [Cause Grievous Wounds](#words-from-above:cause-grievous-wounds), [Voice of Power](#words-from-above:voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
-6th: [Control Wraith](#words-from-above:control-wraith)\
-7th: [Suspend Life](#words-from-above:suspend-life)\
-8th: [Touch of Death](#words-from-above:touch-of-death)
+1: [Halt](#words-from-above:halt), [Spirit Of Seeing](#words-from-above:spirit-of-seeing)\
+2: [Cause Wound](#words-from-above:cause-wound)\
+3: [Cause Serious Wounds](#words-from-above:cause-serious-wounds), [Talk To Spirit](#words-from-above:talk-to-spirit), [Protection From Spirits](#words-from-above:protection-from-spirits), [Spirit Shield](#words-from-above:spirit-shield), [Curse](#words-from-above:curse)\
+4: [Cause Disease](#words-from-above:cause-disease), [Spirit Bolt](#words-from-above:spirit-bolt), [Control Ghoul](#words-from-above:control-ghoul)\
+5: [Cause Grievous Wounds](#words-from-above:cause-grievous-wounds), [Voice Of Power](#words-from-above:voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
+6: [Control Wraith](#words-from-above:control-wraith)\
+7: [Suspend Life](#words-from-above:suspend-life)\
+8: [Touch Of Death](#words-from-above:touch-of-death)
 
 ### Denominational Miracle
 
@@ -25,9 +26,15 @@
 
 ### Ethos
 
-Martial priest are the majority, as even though the war was many years ago those without a spirit are still seen as The Enemy, therefore it is advised that if you are a weaponless priest you gain access to ways of dealing with creatures without a soul.
+A Dark faith built upon the darkest whispers of the world, this church worships the malevolence woven into the fabric of the existence itself.
 
-The church’s power is now gained from the evil within men’s hearts. In the eyes of the church spiritless creatures have no heart therefore no power is gained from them. Killing peons is frowned open as this reduces the church’s power, of course sometimes there is no other option and sometimes we do it because we are evil…
+Core Belief: The world is a tainted and imperfect place, not because of chance, but because darkness is intrinsic to its nature, Evil spirits are not aberration - they are the world’s architects, unseen but ever-present. The hearts of men, with greed, hatred and ambition, are merely conduits for this eternal corruption. To resist is folly, to embrace is power. It was though Treare The Ghoul Lord teaching’s that when Lord Waste left, it was him that swore never to follow a god again and find the true path to power, strength though the darkness that lives in all soul’s and this is what follower’s draw upon.
+
+Corruption Is Truth: Purity is a myth fed to the weak, All things decay, and the strong must harness the inevitable rot.
+
+The Will of Shadows: Evil spirits, lurking beyond mortal sight, whispers their desires into the ears of men, the faithful must listen and act.
+
+Last word’s of the High Priest: Darkness is everywhere, bind it and learn control, killing randomly and without thinking is disliked by the current leadership and harming peons is such a waste as they are a source of our strength.
 
 ### History
 

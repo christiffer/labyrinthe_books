@@ -1,7 +1,7 @@
 ## Saint Michael
 
 **Name of Deity:** Michael\
-**High Priest:** Anarchus\
+**High Priest:** Castiel\
 **Cardinal:** Martaine Ettien Navar\
 **Bishop:** Dalin\
 **War Abbots:** Vayle D'Lyte & Kamac MacCloud\
@@ -14,10 +14,10 @@
 
 ### Miracle List ~ Neutral Good
 
-1st: [Halt](#words-from-above:halt), [Cure Wound](#words-from-above:cure-wound), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
-2nd: [Cure Serious](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spiritshield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Bless](#words-from-above:bless), [Dismiss Ghoul](#words-from-above:dismiss-ghoul)\
-4th: [Heal](#words-from-above:heal), [Spiritbolt](#words-from-above:spirit-bolt)\
+1st: [Cure Wound](#words-from-above:cure-wound), [Detect Spirit’s Nature](#words-from-above:detect-spirit-s-nature), [Halt](#words-from-above:halt), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
+2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirit](#words-from-above:talk-to-spirit), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection from Spirits](#words-from-above:protection-from-spirits), [Spirit Shield](#words-from-above:spirit-shield), [Bless](#words-from-above:bless)\
+4th: [Heal](#words-from-above:heal), [Spirit Bolt](#words-from-above:spirit-bolt)\
 5th: [Dismiss Wraith](#words-from-above:dismiss-wraith), [Voice of Power](#words-from-above:voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire)\
 8th: [Restore Life](#words-from-above:restore-life)
@@ -28,7 +28,7 @@
 
 ### Ethos
 
-Priests of Saint Michael follow the Creator of all things and on the whole try to reason with most problems before beating it to death, a guild for reasonable characters. *E.g. will try to persuade those of a dark disposition to repent rather than kill them, as opposed to other religion's fanatics (though fanatics can be fun!).* However, many of the longer-standing members of the Church tend to interpret St Michael's teachings in more 'extreme' ways, and this has led to some discussion about the possible division of the guild. The High Priest is at pains to point out, however, that the scriptures can be read in more than one way.
+Priests of Saint Michael follow the Creator of all things and on the whole try to reason with most problems; a guild for reasonable characters. However, many of the longer-standing members of the Church tend to interpret St Michael’s teachings in more ‘extreme’ ways, and this has led to some discussion about the possible division of the guild. The High Priest is at pains to point out, however, that the scriptures can be read in more than one way. Robert - It is worth noting that Robert, Cardinal of Saint Michael (Forum name - Mart07), has a Spirit Link, as per the tables ability, with all Guild members.
 
 ### Major Exponents of the Faith Past and Present
 

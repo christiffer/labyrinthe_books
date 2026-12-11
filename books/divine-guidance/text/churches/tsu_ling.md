@@ -15,11 +15,11 @@
 
 ### Miracle List ~ Lawful Good
 
-1st: [Cure Wound](#words-from-above:cure-wound), [Summon Spiritual Candles](#words-from-above:spiritual-candles), [Halt](#words-from-above:halt)\
+1st: [Cure Wound](#words-from-above:cure-wound), Summon Spiritual Candles, [Halt](#words-from-above:halt)\
 2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Healing Hand](#words-from-above:healing-hand), [Bless](#words-from-above:bless), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits)\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Healing Hand](#words-from-above:healing-hand), [Bless](#words-from-above:bless), [Talk To Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Protection From Spirits](#words-from-above:protection-from-spirits)\
 4th: [Heal](#words-from-above:heal)\
-5th: [Remove Fear and Paralysis](#words-from-above:remove-fear-and-paralysis), [Remove Voice of Power](#words-from-above:remove-voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
+5th: [Remove Fear And Paralysis](#words-from-above:remove-fear-and-paralysis), [Remove Voice of Power](#words-from-above:remove-voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Total Heal](#words-from-above:total-heal), [Spiritual Freedom](#words-from-above:spiritual-freedom), [Stronghold of Goodness](#words-from-above:stronghold-of-goodness)\
 8th: [Restore Life](#words-from-above:restore-life)
 
@@ -29,14 +29,11 @@
 
 ### Ethos
 
-The Lingists follow the Ling Chan the teachings of Tsu-Ling, Oceanic god of Peace and Tranquillity. They believe in promoting the cause of peace and aiding the lives of the common folk of Primus, protecting them from the ravages of war. As such the followers of this young demigod are primarily opposed to the teachings of the wargod Harpell~Who~Is~Elbrime. However this opposition is generally a philosophical one rather than one of actual battle with both Tsu-Ling and Harpell understanding that the “conflict” between them is for the hearts and minds of the people. Indeed the two deities have stood side by side to protect Primus with each employing their different methods for the same aim.
+The Lingists follow the Ling Chan the teachings of Tsu-Ling, Oceanic god of Peace and Tranquillity. They believe in promoting the cause of peace and aiding the lives of the common folk of Primus, protecting them from the ravages of war.
 
 ### Restrictions
 
-1\. *Tranquillity:* May never use rages\
-2\. *Peace:* May only attack in self defence\
-3\. *Poverty:* Suffers Item restrictions as Paladin\
-4\. *Restraint:* May only kill living creatures as a last resort
+May never use rages, May only attack in self defence. Suffers Item restrictions as Paladin. May only kill living creatures as a last resort.
 
 ### The Ling Chan [The Tenets of the Faith]
 

@@ -1,7 +1,7 @@
 ## Shaehan
 
 **Name of Deity:** Shaehan\
-**High Priest:** Duchess Latona Stoneheart\
+**High Priest:** Vacant\
 **Avatar:** Chernobyl\
 **Guild Founder / Celestial High Priestess:** Lady Torwin Mortis Blacksoul\
 **Guild Founder:** Torwin\
@@ -9,19 +9,21 @@
 **Centres of Religion:** Sellaville, Scarlene and the Heartlands of the Empire\
 **Symbol:** A Dove
 
-**Prerequisites:** Goodly non-weapon using priest.
+**Prerequisites:** Goodly non weapon using priest.
+
+### Restrictions
+
+They must never kill, or they will be instantly excommunicated by the goddess (referee), unless it is against Undead or evil supernatural creatures which are antagonistic. May never manufacture anything supernatural except spiritual scrolls.
 
 ### Miracle List ~ Lawful Good
 
 1st: [Cure Wound](#words-from-above:cure-wound), [Detect Spirit’s Nature](#words-from-above:detect-spirit-s-nature), [Halt](#words-from-above:halt)\
 2nd: [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirit](#words-from-above:talk-to-spirit), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection From Spirits](#words-from-above:protection-from-spirits), [Spirit Shield](#words-from-above:spirit-shield), [Bless](#words-from-above:bless)\
-4th: [Heal](#words-from-above:heal), [Spirit Shift](#words-from-above:spirit-shift)\*\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirit](#words-from-above:talk-to-spirit), [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection from Spirits](#words-from-above:protection-from-spirits), [Spirit Shield](#words-from-above:spirit-shield), [Bless](#words-from-above:bless)\
+4th: [Heal](#words-from-above:heal)\
 5th: [Dismiss Wraith](#words-from-above:dismiss-wraith), [Remove Fear and Paralysis](#words-from-above:remove-fear-and-paralysis), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire), [Spiritual Freedom](#words-from-above:spiritual-freedom)\
 8th: [Restore Life](#words-from-above:restore-life)
-
-\*Spirit Shift: As Words From Above but is a 4sp goodly miracle. Verbal: "Shaehan, Take me hence!" however members may only cast this miracle if battleboarding the Church as a Professional Guild.
 
 ### Denominational Miracle
 
@@ -29,7 +31,7 @@
 
 ### Ethos
 
-Shaehan is the Goddess of Healing, Mercy and Charity. Shaehan priests will cure all who ask for it, though may ask those of evil alignment to repent before doing so. The priests have a similar outlook to Hospitallers but realise that fighting is a way of life and thus will not always try to stop a fight, although they will advise against it and will tidy up afterwards. They must never kill, or they will be instantly excommunicated by the goddess, unless it is against undead or evil supernatural creatures which are antagonistic. Above all Shaehan priests believe in healing, mercy and the right of life regardless of alignment.
+Shaehan is the Goddess of Healing, Mercy and Charity. Shaehan priests will cure all who ask for it, though may ask those of evil alignment to repent before doing so. The priests have a similar outlook to Hospitallers but realise that fighting is a way of life and thus will not always try to stop a fight, although they will advise against it and will tidy up afterwards. They must never kill, or they will be instantly excommunicated by the goddess, unless it is against Undead or evil supernatural creatures which are antagonistic. Above all Shaehan priests believe in healing, mercy and the right of life regardless of alignment.
 
 ### History
 

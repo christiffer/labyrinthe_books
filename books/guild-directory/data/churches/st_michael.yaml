@@ -1,26 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: St Michael
-officers:
-  - High Priest Castiel
+faith: /books/divine-guidance/text/churches/saint_michael.md
 sections:
-  - label: PREREQUISITES
-    description: Be a goodly aligned priest
-  - label: ETHOS
-    description: Priests of Saint Michael follow the Creator of all things and on the whole try to reason with most problems; a guild for reasonable characters. However, many of the longer-standing members of the Church tend to interpret St Michael’s teachings in more ‘extreme’ ways, and this has led to some discussion about the possible division of the guild. The High Priest is at pains to point out, however, that the scriptures can be read in more than one way. Robert - It is worth noting that Robert, Cardinal of Saint Michael (Forum name - Mart07), has a Spirit Link, as per the tables ability, with all Guild members.
-  - label: Miracle List
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Cure Wound, Detect Spirit’s Nature, Halt, Power Meld, Spirit of Seeing"]
-        - [2nd, "Cure Serious Wounds"]
-        - [3rd, "Cure Disease, Talk to Spirit, Dismiss Ghoul, Protection from Spirits, Spirit Shield, Bless"]
-        - [4th, "Heal, Spirit Bolt"]
-        - [5th, "Dismiss Wraith, Voice of Power, Spiritual Invisibility"]
-        - [6th, "Total Heal, Dismiss Vampire"]
-        - [8th, "Restore Life"]
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - /books/words-from-above/data/miracles/denomination/st_michael/sight_of_the_blind.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

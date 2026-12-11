@@ -1,29 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Church of Tsu-Ling
-officers:
-  - "High Priest: Sol"
+faith: /books/divine-guidance/text/churches/tsu_ling.md
 sections:
-  - label: ETHOS
-    description: |-
-      The Lingists follow the Ling Chan the teachings of Tsu-Ling, Oceanic god of Peace and Tranquillity. They believe in promoting the cause of peace and aiding the lives of the common folk of Primus, protecting them from the ravages of war.
-  - label: RESTRICTIONS
-    description: |-
-      May never use rages, May only attack in self defence. Suffers Item restrictions as Paladin. May only kill living creatures as a last resort.
-  - label: MIRACLE LIST
-  - label: Miracle List
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - [1st, "Cure Wound, Summon Spiritual Candles, Halt"]
-        - [2nd, Cure Serious Wounds]
-        - [3rd, "Cure Disease, Healing Hand, Bless, Talk To Spirits, Spirit Shield, Protection From Spirits"]
-        - [4th, Heal]
-        - [5th, "Remove Fear And Paralysis, Remove Voice of Power, Spiritual Invisibility"]
-        - [6th, "Total Heal, Spiritual Freedom, Stronghold of Goodness"]
-        - [8th, Restore Life]
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - /books/words-from-above/data/miracles/denomination/tsu_ling/the_tranquil_seas.yaml
   - table:
       columns: [Benefits]
       rows:

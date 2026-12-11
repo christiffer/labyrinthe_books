@@ -1,20 +1,10 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Dead Heroes
-officers:
-  - High Priest Andric
+faith: /books/divine-guidance/text/churches/dead_heroes.md
 sections:
   - label: NOTE
     description: |-
       Any member of the Church of Dead Heroes laid to rest in the Hall of Heroes on the Isle of Dragons gains the benefits of a Crypt.
-  - label: PRE-REQUISITES
-    description: |-
-      Priests or Lay Believers of Dead Heroes may be any alignment. Outlaws may not join without the high priest’s permission, and members who are Outlawed may not remain without his permission. No member of the church may act against the Empire of Glass as it is the current belief of the Church that this Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the High Priest. People belonging to other churches or who worship other deities may not join.
-  - label: ETHOS
-    description: |-
-      In our past hundreds and thousands have died defending both the Empire and Primus from threats and conflict. Some have died willingly, many of the vitae infused heroes, and others less willingly, the soldiers of the armies of the Empire. As such these people, these Heroes, responsible for our existence today should be remembered and their names and stories passed from generation to generation. However we should remember that one man’s hero may be another’s villain. While we venerate Heroes and remember them, they are not our gods. It may be required for us to stand against them, and even kill them. The faith’s duty is in inspiring – remembering the deeds of a Hero and inspiring others with it, not bending knee to them. Kurten D’treal has spirit link to all dead guild members, and can choose to Word of Recall them to him. As such members are free to inform him OOC of their death and he can choose to rescue them, or leave them to ascend to being a Dead Hero as he wishes.
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - /books/words-from-above/data/miracles/denomination/dead_heroes/death_rites.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

@@ -1,38 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
 title: Condesecration
-officers:
-  - High Priest Flock
-  - Black Eldar Blake
+faith: /books/divine-guidance/text/churches/condesecration.md
 sections:
-  - label: PRE-REQUISITES
-    description: |-
-      Any Evil Priest Subclass, Hermits and the alike may choose to keep their own lists, Unholy Champions may also join. Any member that worships a God of their own free will, will be excommunicated.
-  - label: ETHOS
-    description: |-
-      A Dark faith built upon the darkest whispers of the world, this church worships the malevolence woven into the fabric of the existence itself.
-
-      Core Belief: The world is a tainted and imperfect place, not because of chance, but because darkness is intrinsic to its nature, Evil spirits are not aberration - they are the world’s architects, unseen but ever-present. The hearts of men, with greed, hatred and ambition, are merely conduits for this eternal corruption. To resist is folly, to embrace is power. It was though Treare The Ghoul Lord teaching’s that when Lord Waste left, it was him that swore never to follow a god again and find the true path to power, strength though the darkness that lives in all soul’s and this is what follower’s draw upon.
-
-      Corruption Is Truth: Purity is a myth fed to the weak, All things decay, and the strong must harness the inevitable rot.
-
-      The Will of Shadows: Evil spirits, lurking beyond mortal sight, whispers their desires into the ears of men, the faithful must listen and act.
-
-      Last word’s of the High Priest: Darkness is everywhere, bind it and learn control, killing randomly and without thinking is disliked by the current leadership and harming peons is such a waste as they are a source of our strength.
-  - label: MIRACLE LIST
-    table:
-      columns: [Level, Miracles]
-      rows:
-        - ["1:", "Halt, Spirit Of Seeing"]
-        - ["2:", Cause Wound]
-        - ["3:", "Cause Serious Wounds, Talk To Spirit, Protection From Spirits, Spirit Shield, Curse"]
-        - ["4:", "Cause Disease, Spirit Bolt, Control Ghoul"]
-        - ["5:", "Cause Grievous Wounds, Voice Of Power, Spiritual Invisibility"]
-        - ["6:", Control Wraith]
-        - ["7:", Suspend Life]
-        - ["8:", Touch Of Death]
-  - label: DENOMINATIONAL MIRACLE
-    powers:
-      - /books/words-from-above/data/miracles/denomination/condesecration/lakh.yaml
   - label: Guild Benefits
     benefits:
       - tier: Basic

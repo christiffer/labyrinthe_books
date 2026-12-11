@@ -1,24 +1,26 @@
 ## Mortai
 
 **Name of Deity:** Mortai\
-**High Priest:** Halvor Gowan\
+**Immortal High Priest:** Lithmore\
 **Avatar:** Halvor Gowan\
 **Guild Founder:** Squire\
 **Spherical Leaning:** Dismissal\
 **Diametrical Opposition:** Despite not having a true antithesis to the faith, the teachings of the Church of Mortai clash with more than one evil Church who desire to bring suffering into the world through causing pain directly or using the tools of undeath.\
 **Centres of Religion:** Roxbridge\
-**Symbol:** White dove carrying olive branch motif on shield background.
+**Symbol:** White dove motif on black shield background.\
+**Custodian of the Faith:** Squire
 
-**Prerequisites:** Be a weapons-wielding priest (not pure, armoured or hospitaller), or be a paladin
+**Prerequisites:** Be a goodly weapons-wielding priest (not pure priest, hospitaller, armoured priest), or a paladin.
 
 ### Miracle List ~ Lawful Good
 
-1st: [Dismiss Zombie](#words-from-above:dismiss-zombie), [Cure Wound](#words-from-above:cure-wound), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing), [Detect Spirit's Nature](#words-from-above:detect-spirit-s-nature)\
-2nd: [Dismiss Skeleton](#words-from-above:dismiss-skeleton), Repel Undead\
+1st: [Dismiss Zombie](#words-from-above:dismiss-zombie), [Cure Wound](#words-from-above:cure-wound)\
+2nd: [Dismiss Skeleton](#words-from-above:dismiss-skeleton), [Halt Undead](#words-from-above:halt-undead), [Cure Serious Wounds](#words-from-above:cure-serious-wounds)\
 3rd: [Dismiss Ghoul](#words-from-above:dismiss-ghoul), [Protection from Spirits](#words-from-above:protection-from-spirits), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Cure Disease](#words-from-above:cure-disease), [Bless](#words-from-above:bless)\
-4th: [Spirit Bolt](#words-from-above:spirit-bolt), [Heal](#words-from-above:heal), Reveal Undead Name, [Dismiss Mummy](#words-from-above:dismiss-mummy)\
+4th: [Spirit Bolt](#words-from-above:spirit-bolt), [Heal](#words-from-above:heal), [Dismiss Mummy](#words-from-above:dismiss-mummy)\
 5th: [Spiritual Invisibility](#words-from-above:spiritual-invisibility), [Dismiss Wraith](#words-from-above:dismiss-wraith)\
-6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire)
+6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire)\
+7th: [Dismiss Level 7 Undead](#words-from-above:dismiss-level-7-undead)
 
 ### Denominational Miracle
 
@@ -26,7 +28,7 @@
 
 ### Ethos
 
-Mortai is the brother god of Shaehan, and her defender. He too strongly believes in the sanctity of life, and is the overseer of undead across the planes. His role is to ensure that they do not stray outside the restrictions to which they are bound, by invading the dead bodies of mortals or otherwise seeking to take revenge on living spirits, as is so often their way. His priests are expected to harm no living thing except where it is essential to defend a life, although those who raise undead are an exception to this rule and may be acted against as the priest sees fit. Undead must be returned to their own plane, by force if necessary, and trapped mortal bodies freed from their corruption. Antagonistic daemonkind should also be destroyed or banished, as their spirits are also perversions of lost souls and they are drawn to harm the living. Mercy is a paramount virtue for the church, and any who ask it should be granted it – in the case of undead for example, the priest should work to find some way to free their spirit painlessly. The church's symbol is a dove on a shield.
+Mortai is the brother god of Shaehan, and her defender. He strongly believes in the sanctity of life, and is the overseer of Undead across the planes. His role is to ensure that they do not stray outside the restrictions to which they are bound, by invading the dead bodies of mortals or otherwise seeking to take revenge on living spirits. His priests are expected to harm no living thing except where it is essential to defend a life, although those who raise Undead are an exception to this rule and may be acted against as the priest sees fit. Undead must be returned to their own plane, by force if necessary, and trapped mortal bodies freed from their corruption. Antagonistic daemonkind should also be destroyed or banished, as their spirits are also perversions of lost souls and they are drawn to harm the living.
 
 ### Tenets
 

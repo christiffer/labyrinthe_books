@@ -1,21 +1,15 @@
 ## Dead Heroes
 
 **Name of Deity:** Milora\
-**High Priest:** Arius De’ville\
+**High Priest:** Andric\
 **Guild Founder:** Amora De’Ville & Gustav Thorenstein\
 **Centres of Religion:** Halgar
 
-**Pre-Requisites:** Priests of Dead Heroes may be of any alignment as this represents the fact that the church has many, many heroes it follows and they are of different alignments. Outlaws may not join without the council’s permission and outlaws may not remain without the council permission. No member of the church may act against the Empire as it is the current belief of the church that the Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the council.
+**Pre-Requisites:** Priests or Lay Believers of Dead Heroes may be any alignment. Outlaws may not join without the high priest’s permission, and members who are Outlawed may not remain without his permission. No member of the church may act against the Empire of Glass as it is the current belief of the Church that this Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the High Priest. People belonging to other churches or who worship other deities may not join.
 
 ### Ethos
 
-In our past hundreds and thousands have died defending both the Empire and Primus from threats and conflict. Some have died willingly, many of the vitae infused heroes, and others less willingly, the soldiers of the armies of the Empire. As such these people responsible for our existence today should be remembered and their names and stories passed from generation to generation. Further more, when times are troubled who better to call upon for aid or advice than those that have been there and done it before?
-
-The memories, powers, knowledge and strength of the dead heroes can all be called on by the faithful who cause the dead to be remembered. Finally in the darker recesses of the church when other solutions fail there are those priests willing to call back the spirits of the dead to once more fight for Primus and the Empire.
-
-It should be noted that the general ethos of the church is pro existence, pro primus, pro empire and vaguely on the whole heroic and doing the right thing for people. Various priests within the church have more specific roles - keepers of knowledge, tellers of stories, raisers of the angry dead, channeler of the spirits of aid, communicators with the knowledgeable dead etc.
-
-Anyone, with the Guild Master’s permission, may join as a lay believer if they are both from the Empire and Primus. Again due to the nature of the church alignment is not relevant. People belonging to other churches or who worship other deities may not join. Outlaws may not be lay believers in this church without permission of the council.
+In our past hundreds and thousands have died defending both the Empire and Primus from threats and conflict. Some have died willingly, many of the vitae infused heroes, and others less willingly, the soldiers of the armies of the Empire. As such these people, these Heroes, responsible for our existence today should be remembered and their names and stories passed from generation to generation. However we should remember that one man’s hero may be another’s villain. While we venerate Heroes and remember them, they are not our gods. It may be required for us to stand against them, and even kill them. The faith’s duty is in inspiring – remembering the deeds of a Hero and inspiring others with it, not bending knee to them. Kurten D’treal has spirit link to all dead guild members, and can choose to Word of Recall them to him. As such members are free to inform him OOC of their death and he can choose to rescue them, or leave them to ascend to being a Dead Hero as he wishes.
 
 ### Denominational Miracle
 

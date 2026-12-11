@@ -2,7 +2,7 @@
 
 **Name of Deity:** Elbereth, Lady of the Stars\
 **Guild Head:** Boukephela Starkadder\
-**High Priest:** Basil Jack of Stars\
+**High Priest:** Zhara, Djinn of the Starlit Night\
 **Guild Founder:**\
 **Centres of Religion:** Gothiel\
 **Symbol:** Eight Pointed Star
@@ -12,9 +12,9 @@
 ### Miracle List ~ Neutral Good
 
 1st: [Halt](#words-from-above:halt), [Cure Wound](#words-from-above:cure-wound), [Detect Spirit’s Nature](#words-from-above:detect-spirit-s-nature), [Power Meld](#words-from-above:power-meld), [Spirit of Seeing](#words-from-above:spirit-of-seeing)\
-2nd: [Cure Serious](#words-from-above:cure-serious-wounds)\
-3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spiritshield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Bless](#words-from-above:bless), [Dismiss Ghoul](#words-from-above:dismiss-ghoul)\
-4th: [Heal](#words-from-above:heal), [Spiritbolt](#words-from-above:spirit-bolt)\
+2nd: Cure Serious\
+3rd: [Cure Disease](#words-from-above:cure-disease), [Talk to Spirits](#words-from-above:talk-to-spirit), [Spirit Shield](#words-from-above:spirit-shield), [Protection from Spirits](#words-from-above:protection-from-spirits), [Bless](#words-from-above:bless), [Dismiss Ghoul](#words-from-above:dismiss-ghoul)\
+4th: [Heal](#words-from-above:heal), [Spirit Bolt](#words-from-above:spirit-bolt)\
 5th: [Dismiss Wraith](#words-from-above:dismiss-wraith), [Voice of Power](#words-from-above:voice-of-power), [Spiritual Invisibility](#words-from-above:spiritual-invisibility)\
 6th: [Total Heal](#words-from-above:total-heal), [Dismiss Vampire](#words-from-above:dismiss-vampire)\
 8th: [Restore Life](#words-from-above:restore-life)
@@ -25,9 +25,7 @@
 
 ### Ethos
 
-Elbereth, Lady of the Stars, is the Goddess of Light, Beauty and Joy. In the words of the current guild leader: "Those things that make life worth enjoying, not *merely enduring*". Until recently, the church in Labyrinthia directed much of its energy towards destruction of the Void God, but now that that end has been achieved, they have had a chance to step back and return the faith to its earlier roots.
-
-Because followers of the Lady of the Stars must offer their whole-hearted love and devotion to the Lady, no individual who draws spiritual power from any other source or patron may claim membership of the Church of Elbereth. Any priest of the church who in some way acquires another spiritual patron must either reject that patron and their power *utterly*, or else leave the church. The only exception to this rule is followers of the other Valar, since the Lady is the representative of that pantheon upon this plane.
+The Lady of the Stars, is the Goddess of Light, Beauty and Joy, "those things that make life worth enjoying, not merely enduring". Historically, the church in Labyrinthia directed much of its energy towards the destruction of the Void God, but now that that end has been achieved, they have had a chance to step back and return the faith to its earlier roots. Since followers of the Lady of the Stars offer their whole-hearted love and devotion to the Lady, no individual who draws spiritual power from any other source or patron may claim membership of the Church of The Lady of the Stars. Any priest of the church who in some way acquires another spiritual patron must either reject that patron and their power \*utterly\*, or else leave the church (refusal to leave is an excommunicable offence). The only exception to this rule is followers of the other Valar, since the Lady is the representative of that pantheon upon this plane.
 
 ### Tenets
 

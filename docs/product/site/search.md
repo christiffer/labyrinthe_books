@@ -9,7 +9,7 @@
 
 ## Overview
 
-Pagefind full-text search over the site.
+Pagefind full-text search over the site, in place of the PDF's index.
 
 ## User stories
 
@@ -17,13 +17,14 @@ Pagefind full-text search over the site.
 
 ## Business rules
 
-None beyond its parent's.
+1. Search works only when the site is served (`--serve`, GitHub Pages), not opened as files.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-None.
+- [`labyrinthe::books::site::pages`](pages.md): Site pages
+- [`labyrinthe::books::build::toolchain`](../build/toolchain.md): Toolchain
 
 ## Depends on
 
@@ -35,4 +36,5 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::ci::check`](../ci/check.md): Check
+- [`labyrinthe::books::ci::release`](../ci/release.md): Release

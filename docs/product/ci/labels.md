@@ -9,7 +9,7 @@
 
 ## Overview
 
-`label.yml` adds `book: <book>` and `framework` labels to each PR (`scripts/pr-labels.sh`), which the release notes group by.
+`label.yml` adds `book: <book>` and `framework` labels to each PR (`scripts/pr-labels.sh`), which the release notes group by. A book that includes a changed file from another book gets its label too.
 
 ## User stories
 
@@ -17,13 +17,13 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. Labels are only added, never removed.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-None.
+- [`labyrinthe::books::content::shared_content`](../content/shared_content.md): Shared content
 
 ## Depends on
 
@@ -35,4 +35,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::ci::release`](release.md): Release

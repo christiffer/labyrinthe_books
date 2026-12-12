@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::build::toolchain`](toolchain.md)<br>[`labyrinthe::books::build::pdf`](pdf.md)<br>[`labyrinthe::books::build::changes_pdf`](changes_pdf.md) |
+| Sub-features | [`labyrinthe::books::build::toolchain`](toolchain.md)<br>[`labyrinthe::books::build::pdf`](pdf.md)<br>[`labyrinthe::books::build::cover`](cover.md)<br>[`labyrinthe::books::build::book_index`](book_index.md)<br>[`labyrinthe::books::build::changes_pdf`](changes_pdf.md) |
 
 ## Overview
 

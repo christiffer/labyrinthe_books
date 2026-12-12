@@ -6,11 +6,11 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::site::pages`](pages.md)<br>[`labyrinthe::books::site::search`](search.md) |
+| Sub-features | [`labyrinthe::books::site::pages`](pages.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::page_weight`](page_weight.md) |
 
 ## Overview
 
-Every book as HTML (`books/site.typ`), published to GitHub Pages with each release (#20).
+Every book as HTML (`books/site.typ`, `devbox run site`), published to GitHub Pages with each release that isn't a pre-release (#20).
 
 ## User stories
 

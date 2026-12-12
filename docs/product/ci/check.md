@@ -9,7 +9,7 @@
 
 ## Overview
 
-`devbox run check` on PRs and pushes to `main`: pre-commit hooks, every book and the site, warnings failing.
+`devbox run check` on PRs and pushes to `main`: the pre-commit hooks on all files, every book and the site, warnings failing (`STRICT=1`). It uploads the PDFs and the site as artifacts.
 
 ## User stories
 
@@ -17,15 +17,17 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. Every CI step builds with the same `VERSION`, `DATE` and `SOURCE_DATE_EPOCH`, so later steps reuse the PDFs it built.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
+- [`labyrinthe::books::ci::pre_commit`](pre_commit.md): Pre-commit hooks
 - [`labyrinthe::books::build::pdf`](../build/pdf.md): PDF build
 - [`labyrinthe::books::site::pages`](../site/pages.md): Site pages
-- [`labyrinthe::books::content::schemas`](../content/schemas.md): Schemas
+- [`labyrinthe::books::site::search`](../site/search.md): Site search
+- [`labyrinthe::books::site::page_weight`](../site/page_weight.md): Page weight
 
 ## Depends on
 
@@ -37,4 +39,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::ci::compare`](compare.md): Compare

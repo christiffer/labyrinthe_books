@@ -18,6 +18,7 @@ JSON Schemas (`books/lib/schemas/`) for every data type and for `book.yaml`, che
 ## Business rules
 
 1. A data file without a schema line isn't validated; every file should have one.
+2. A schema line naming a schema that doesn't exist fails the check.
 
 ## Uses
 
@@ -35,5 +36,6 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::content::books`](books.md): Book definition
 - [`labyrinthe::books::content::data_files`](data_files.md): Data files
-- [`labyrinthe::books::ci::check`](../ci/check.md): Check
+- [`labyrinthe::books::ci::pre_commit`](../ci/pre_commit.md): Pre-commit hooks

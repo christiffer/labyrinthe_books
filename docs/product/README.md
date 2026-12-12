@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md) |
+| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::layout`](layout/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md) |
 
 ## Overview
 
@@ -60,20 +60,33 @@ A feature does one thing. When a page needs "and also", that is a sub-feature.
 
 - [Labyrinthe rulebooks](README.md) `labyrinthe::books` (Existing)
   - [Rules content](content/README.md) `labyrinthe::books::content` (Existing)
+    - [Book definition](content/books.md) `labyrinthe::books::content::books` (Existing)
     - [Data files](content/data_files.md) `labyrinthe::books::content::data_files` (Existing)
+    - [Markdown prose](content/prose.md) `labyrinthe::books::content::prose` (Existing)
     - [Schemas](content/schemas.md) `labyrinthe::books::content::schemas` (Existing)
     - [References](content/references.md) `labyrinthe::books::content::references` (Existing)
     - [Shared content](content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
     - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
+  - [Layout](layout/README.md) `labyrinthe::books::layout` (Existing)
+    - [Theme](layout/theme.md) `labyrinthe::books::layout::theme` (Existing)
+    - [Components](layout/components.md) `labyrinthe::books::layout::components` (Existing)
   - [Build](build/README.md) `labyrinthe::books::build` (Existing)
     - [Toolchain](build/toolchain.md) `labyrinthe::books::build::toolchain` (Existing)
     - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
+    - [Cover](build/cover.md) `labyrinthe::books::build::cover` (Existing)
+    - [Book index](build/book_index.md) `labyrinthe::books::build::book_index` (Existing)
     - [Changes PDF](build/changes_pdf.md) `labyrinthe::books::build::changes_pdf` (Existing)
   - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
     - [Site pages](site/pages.md) `labyrinthe::books::site::pages` (Existing)
     - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
+    - [Page weight](site/page_weight.md) `labyrinthe::books::site::page_weight` (Existing)
   - [Continuous integration](ci/README.md) `labyrinthe::books::ci` (Existing)
+    - [Pre-commit hooks](ci/pre_commit.md) `labyrinthe::books::ci::pre_commit` (Existing)
     - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing)
     - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing)
     - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing)
     - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing)
+  - [Rulebook conversion](conversion/README.md) `labyrinthe::books::conversion` (Existing)
+    - [New book](conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
+    - [Source text](conversion/source_text.md) `labyrinthe::books::conversion::source_text` (Existing)
+    - [Proof](conversion/proof.md) `labyrinthe::books::conversion::proof` (Existing)

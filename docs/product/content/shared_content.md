@@ -9,7 +9,7 @@
 
 ## Overview
 
-Text two books print in full lives in one file, owned by one book and included by path in the others (#161).
+Text two books print in full lives in one file, owned by one book and included by path in the others: `read()` in a chapter, an `<!-- include: … -->` line in Markdown, or another book's ability file as a post-8th table row (#161).
 
 ## User stories
 
@@ -18,12 +18,13 @@ Text two books print in full lives in one file, owned by one book and included b
 ## Business rules
 
 1. A change to a shared file changes every book that includes it.
+2. The file stays in its owner's folder; no symlinks.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-None.
+- [`labyrinthe::books::content::references`](references.md): References
 
 ## Depends on
 
@@ -35,4 +36,6 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::prose`](prose.md): Markdown prose
+- [`labyrinthe::books::build::changes_pdf`](../build/changes_pdf.md): Changes PDF
+- [`labyrinthe::books::ci::labels`](../ci/labels.md): Labels

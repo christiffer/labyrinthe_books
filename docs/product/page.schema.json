@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Product architecture page",
+  "description": "The front matter of a page in docs/product/, checked and turned into the page's header and links by scripts/product.sh.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fqn",
+    "title",
+    "status",
+    "uses",
+    "depends_on"
+  ],
+  "properties": {
+    "fqn": {
+      "description": "The feature's place in the hierarchy. It must match the page's path: docs/product/books/site/search.md is labyrinthe::books::site::search, a folder's README.md is the folder's feature.",
+      "$ref": "#/$defs/fqn"
+    },
+    "title": {
+      "description": "The feature's name, as a stakeholder would say it.",
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "description": "existing: the product does it now. The architecture describes only what exists, so this is the only status.",
+      "enum": [
+        "existing"
+      ]
+    },
+    "uses": {
+      "description": "Features it calls or builds on while it runs.",
+      "$ref": "#/$defs/fqns"
+    },
+    "depends_on": {
+      "description": "Features that must be delivered before it can be.",
+      "$ref": "#/$defs/fqns"
+    },
+    "order": {
+      "description": "Optional, on a feature with sub-features: their names (the last part of their fqn) in the order to list them. It must name every sub-feature once. Without it they are listed alphabetically.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "fqn": {
+      "type": "string",
+      "pattern": "^labyrinthe(::[a-z][a-z0-9_]*)*$"
+    },
+    "fqns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fqn"
+      },
+      "uniqueItems": true
+    }
+  }
+}

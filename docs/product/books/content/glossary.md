@@ -1,0 +1,48 @@
+---
+fqn: labyrinthe::books::content::glossary
+title: Glossary
+status: existing
+uses: []
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
+# Glossary
+
+`labyrinthe::books::content::glossary`
+
+| | |
+| --- | --- |
+| Status | Existing |
+| Parent | [`labyrinthe::books::content`](README.md) |
+
+## Overview
+
+A list of setting terms and names that look like typos but are right ("Exostance", "Commisant").
+
+## User stories
+
+- As a member of the rules committee, I want terms that look like typos recorded, so that nobody "fixes" them.
+
+## Business rules
+
+1. A term confirmed as correct is added to the glossary, so the question isn't asked again.
+
+## Uses
+
+Features it calls or builds on while it runs.
+
+None.
+
+## Depends on
+
+Features that must be delivered before it can be.
+
+None.
+
+## Used by
+
+Features that use or depend on this one.
+
+None.

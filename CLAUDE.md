@@ -20,6 +20,7 @@ devbox run check                       # pre-commit on all files + build everyth
 devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
 devbox run changes [ref] [book…]       # books with rules changes since ref highlighted -> build/changes/ (default: latest release tag)
 devbox run generate                    # regenerate books/*/data/_files.yaml after adding/removing/renaming data files
+devbox run product [--check]           # check docs/product/ and write its generated parts (--check: only report)
 devbox run new-book <book> "<Title>" "<Folder>/<File>.pdf"   # start a book from a source rulebook
 devbox run magick <args>               # ImageMagick, from scripts/authoring/ (not installed in CI)
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
@@ -154,6 +155,10 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 
 `GLOSSARY.md` lists setting terms and names that look like typos or inconsistencies but are right ("exostance", "held", "Commisant", "Weregild"). Check it before fixing a word or raising it as a rules question, and add to it when a question settles one.
 
+## Product architecture
+
+`docs/product/` is the product architecture: everything built for Labyrinthe as a hierarchy of products and features, one page each, named by FQN (`labyrinthe::<product>::<area>::<feature>…`, folders following it: the rulebooks are `labyrinthe::books` in `docs/product/books/`, the product architecture itself `labyrinthe::architecture`): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for a product's users and its product owner (for the books, players and the rules committee), and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists. Each page starts with YAML front matter (`fqn`, `title`, `status`, `uses`, `depends_on`, and `order` for a feature's sub-features), validated against `docs/product/page.schema.json`; you write it and the Overview, User stories and Business rules sections, and `devbox run product` (`scripts/product.sh`, the pre-commit hook) writes the rest: the header table, the Uses, Depends on and Used by links and the feature tree. It also checks that each `fqn` matches its page's path, that every feature named has a page, that Depends on has no cycle, and that stories ("- As a …, I want …, so that ….") and rules (numbered) keep their form. CI runs it with `--check` as a step of its own. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page.
+
 ## Task Tracking
 
 Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.
@@ -176,6 +181,7 @@ Pre-commit hooks run automatically on commit:
 - Trailing whitespace removal
 - End-of-file fixing
 - `scripts/generate.sh` regenerates `books/*/data/_files.yaml` (commit the result)
+- `scripts/product.sh` checks `docs/product/` and rewrites its generated parts (commit the result)
 
 The local hooks run the devbox-pinned tools through `scripts/tool.sh`, which falls back to `devbox run` outside the devbox shell.
 

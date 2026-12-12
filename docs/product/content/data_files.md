@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::content`](README.md) |
 
 ## Overview
@@ -20,6 +20,7 @@ Repeated entries (classes, races, powers, post-8th abilities, tables) as one YAM
 1. One entry per file; the first line names its schema.
 2. Prose fields are Markdown; other values are structured fields.
 3. `data/_files.yaml` is generated and never edited by hand.
+4. *Planned in Suggestions:* A suggestion changes fields of existing files only; it never adds, removes or renames a file, nor touches `data/_files.yaml`.
 
 ## Uses
 

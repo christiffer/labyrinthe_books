@@ -25,7 +25,7 @@ The index ships with each release's site as `content-index.json`, and CI builds 
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::site::pages`](../../site/pages.md): Site pages. The index ships inside the site bundle.
+- [`labyrinthe::books::site::pages`](../../site/pages/README.md): Site pages. The index ships inside the site bundle.
 - [`labyrinthe::books::ci::check`](../../ci/check.md): Check
 
 ## Depends on

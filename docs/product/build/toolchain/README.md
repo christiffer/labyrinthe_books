@@ -38,6 +38,7 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::build::pdf`](../pdf.md): PDF build
-- [`labyrinthe::books::site::pages`](../../site/pages.md): Site pages
+- [`labyrinthe::books::site::pages`](../../site/pages/README.md): Site pages
 - [`labyrinthe::books::content::index`](../../content/index/README.md): Content index
 - [`labyrinthe::books::build::toolchain::image`](image.md): Toolchain image
+- [`labyrinthe::books::gateway::proposals::validate::format`](../../gateway/proposals/validate/format.md): Format check

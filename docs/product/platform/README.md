@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Read MCP |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::platform::hosting`](hosting.md)<br>[`labyrinthe::books::platform::secrets`](secrets.md)<br>[`labyrinthe::books::platform::monitoring`](monitoring.md) |
+| Sub-features | [`labyrinthe::books::platform::hosting`](hosting.md)<br>[`labyrinthe::books::platform::secrets`](secrets.md)<br>[`labyrinthe::books::platform::monitoring`](monitoring.md)<br>[`labyrinthe::books::platform::storage`](storage.md)<br>[`labyrinthe::books::platform::backups`](backups.md) |
 
 ## Overview
 

@@ -35,4 +35,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::gateway::proposals::validate::scope`](../gateway/proposals/validate/scope.md): Scope check

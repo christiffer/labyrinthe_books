@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Read MCP |
 | Parent | [`labyrinthe::books::gateway`](../README.md) |
-| Sub-features | [`labyrinthe::books::gateway::abuse_controls::rate_limits`](rate_limits.md) |
+| Sub-features | [`labyrinthe::books::gateway::abuse_controls::rate_limits`](rate_limits.md)<br>[`labyrinthe::books::gateway::abuse_controls::contribution_limits`](contribution_limits.md) |
 
 ## Overview
 

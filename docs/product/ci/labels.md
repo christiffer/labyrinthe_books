@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::ci`](README.md) |
 
 ## Overview
@@ -17,7 +17,7 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. *Planned in Suggestions:* Suggestion PRs also carry `suggestion` and `via: …` labels, set by the gateway when it opens them.
 
 ## Uses
 
@@ -35,4 +35,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::gateway::proposals::pull_request`](../gateway/proposals/pull_request.md): Pull request

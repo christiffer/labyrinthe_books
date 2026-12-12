@@ -24,7 +24,7 @@
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::build::pdf`](../build/pdf.md): PDF build
-- [`labyrinthe::books::site::pages`](../site/pages.md): Site pages
+- [`labyrinthe::books::site::pages`](../site/pages/README.md): Site pages
 - [`labyrinthe::books::content::schemas`](../content/schemas.md): Schemas
 - [`labyrinthe::books::content::index`](../content/index/README.md): Content index. Planned in Read MCP.
 
@@ -39,3 +39,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing
+- [`labyrinthe::books::ci::previews::upload`](previews/upload.md): Preview upload

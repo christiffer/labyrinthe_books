@@ -36,3 +36,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::mcp::read::get_glossary`](../mcp/read/get_glossary.md): get_glossary
+- [`labyrinthe::books::gateway::proposals::validate::glossary`](../gateway/proposals/validate/glossary.md): Glossary check

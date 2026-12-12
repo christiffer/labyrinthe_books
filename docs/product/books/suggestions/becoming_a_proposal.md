@@ -54,4 +54,5 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::in_word`](in_word/README.md): Suggesting in Word (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::comments`](in_word/comments.md): Comments (planned: Suggesting in Word)

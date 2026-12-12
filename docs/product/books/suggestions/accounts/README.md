@@ -50,5 +50,7 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::suggestions::in_chat`](../in_chat.md): Suggesting in chat (planned: Suggestions)
 - [`labyrinthe::books::suggestions::on_the_site`](../on_the_site.md): Suggesting on the site (planned: Suggestions)
+- [`labyrinthe::books::suggestions::in_word`](../in_word/README.md): Suggesting in Word (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::uploading`](../in_word/uploading.md): Uploading changes (planned: Suggesting in Word)
 - [`labyrinthe::books::suggestions::reporting_problems`](../reporting_problems.md): Reporting a problem (planned: Suggestions)
 - [`labyrinthe::books::suggestions::limits`](../limits.md): Limits (planned: Suggestions)

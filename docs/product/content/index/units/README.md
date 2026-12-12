@@ -44,3 +44,4 @@ Features that use or depend on this one.
 - [`labyrinthe::books::gateway::proposals`](../../../gateway/proposals/README.md): Proposals
 - [`labyrinthe::books::gateway::proposals::validate::scope`](../../../gateway/proposals/validate/scope.md): Scope check
 - [`labyrinthe::books::mcp::write::get_editable_units`](../../../mcp/write/get_editable_units.md): get_editable_units
+- [`labyrinthe::books::word::export::anchors`](../../../word/export/anchors.md): Anchors

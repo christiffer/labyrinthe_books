@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Planned · Suggestions |
+| Status | Planned · Suggestions · changes planned in Word round trip |
 | Parent | [`labyrinthe::books::gateway::abuse_controls`](README.md) |
 
 ## Overview
@@ -20,6 +20,7 @@ How much one contributor may submit, and how big one change may be.
 1. 20 proposals and 10 issues per contributor a day.
 2. 20,000 characters of new text per unit; 10 units per proposal.
 3. 10 open proposals per contributor at once.
+4. *Planned in Word round trip:* A Word import over the unit limit is split into one proposal per chapter instead of being refused.
 
 ## Uses
 
@@ -39,3 +40,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::gateway::proposals`](../proposals/README.md): Proposals
 - [`labyrinthe::books::gateway::issues::report`](../issues/report.md): Report an issue
+- [`labyrinthe::books::word::import::upload`](../../word/import/upload.md): Upload

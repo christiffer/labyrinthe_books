@@ -39,3 +39,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::site::suggest_edit::report_issue`](../../site/suggest_edit/report_issue.md): Report a problem
 - [`labyrinthe::books::mcp::write::report_rules_issue`](../../mcp/write/report_rules_issue.md): report_rules_issue
+- [`labyrinthe::books::word::import::comments`](../../word/import/comments.md): Comments

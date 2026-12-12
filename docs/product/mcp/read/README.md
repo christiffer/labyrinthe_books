@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Read MCP |
 | Parent | [`labyrinthe::books::mcp`](../README.md) |
-| Sub-features | [`labyrinthe::books::mcp::read::list_books`](list_books.md)<br>[`labyrinthe::books::mcp::read::get_book_outline`](get_book_outline.md)<br>[`labyrinthe::books::mcp::read::search_books`](search_books.md)<br>[`labyrinthe::books::mcp::read::get_entry`](get_entry.md)<br>[`labyrinthe::books::mcp::read::find_references`](find_references.md)<br>[`labyrinthe::books::mcp::read::get_glossary`](get_glossary.md) |
+| Sub-features | [`labyrinthe::books::mcp::read::list_books`](list_books.md)<br>[`labyrinthe::books::mcp::read::get_book_outline`](get_book_outline.md)<br>[`labyrinthe::books::mcp::read::search_books`](search_books.md)<br>[`labyrinthe::books::mcp::read::get_entry`](get_entry.md)<br>[`labyrinthe::books::mcp::read::find_references`](find_references.md)<br>[`labyrinthe::books::mcp::read::get_glossary`](get_glossary.md)<br>[`labyrinthe::books::mcp::read::get_word_export`](get_word_export.md) |
 
 ## Overview
 

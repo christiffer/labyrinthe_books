@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Planned · Read MCP · changes planned in Suggestions |
+| Status | Planned · Read MCP · changes planned in Suggestions · changes planned in Word round trip |
 | Parent | [`labyrinthe::books::platform`](README.md) |
 
 ## Overview
@@ -21,6 +21,7 @@ Deployments for the gateway (including the MCP server), behind the cluster's ing
 2. A single gateway replica is enough; it must restart cleanly, rebuilding what it caches from GitHub.
 3. Health and readiness endpoints for the cluster.
 4. *Planned in Suggestions:* A second host serves the public previews.
+5. *Planned in Word round trip:* The gateway serves the Word upload page and export downloads.
 
 ## Uses
 

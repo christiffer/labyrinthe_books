@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md)<br>[`labyrinthe::books::platform`](platform/README.md)<br>[`labyrinthe::books::gateway`](gateway/README.md)<br>[`labyrinthe::books::mcp`](mcp/README.md)<br>[`labyrinthe::books::identity`](identity/README.md) |
+| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md)<br>[`labyrinthe::books::platform`](platform/README.md)<br>[`labyrinthe::books::gateway`](gateway/README.md)<br>[`labyrinthe::books::mcp`](mcp/README.md)<br>[`labyrinthe::books::identity`](identity/README.md)<br>[`labyrinthe::books::word`](word/README.md) |
 
 ## Overview
 
@@ -77,6 +77,8 @@ Planned work comes in milestones, each building on the one before. A planned fea
 - **No staleness checks.** A suggestion branches from the commit its text was read at, so it never silently overwrites a later change; if `main` has moved, the committee resolves it on the PR.
 - **Edits address units**: a field of a data file or a section of a Markdown text. Prose written directly in Typst chapters can be reported, not edited.
 
+- **Word imports apply tracked changes only**, inside the anchored text; everything else is reported, never guessed.
+
 
 ## Feature tree
 
@@ -96,11 +98,11 @@ Planned work comes in milestones, each building on the one before. A planned fea
         - [Markdown section units](content/index/units/markdown_sections.md) `labyrinthe::books::content::index::units::markdown_sections` (Planned · Suggestions)
   - [Build](build/README.md) `labyrinthe::books::build` (Existing)
     - [Toolchain](build/toolchain/README.md) `labyrinthe::books::build::toolchain` (Existing · changes planned in Read MCP)
-      - [Toolchain image](build/toolchain/image.md) `labyrinthe::books::build::toolchain::image` (Planned · Read MCP)
+      - [Toolchain image](build/toolchain/image.md) `labyrinthe::books::build::toolchain::image` (Planned · Read MCP · changes planned in Word round trip)
     - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
     - [Changes PDF](build/changes_pdf.md) `labyrinthe::books::build::changes_pdf` (Existing)
   - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
-    - [Site pages](site/pages/README.md) `labyrinthe::books::site::pages` (Existing · changes planned in Suggestions)
+    - [Site pages](site/pages/README.md) `labyrinthe::books::site::pages` (Existing · changes planned in Suggestions · changes planned in Word round trip)
       - [Unit markers](site/pages/unit_markers.md) `labyrinthe::books::site::pages::unit_markers` (Planned · Suggestions)
     - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
     - [Suggest an edit](site/suggest_edit/README.md) `labyrinthe::books::site::suggest_edit` (Planned · Suggestions)
@@ -117,10 +119,10 @@ Planned work comes in milestones, each building on the one before. A planned fea
       - [Preview upload](ci/previews/upload.md) `labyrinthe::books::ci::previews::upload` (Planned · Suggestions)
       - [Preview retention](ci/previews/retention.md) `labyrinthe::books::ci::previews::retention` (Planned · Suggestions)
   - [Platform](platform/README.md) `labyrinthe::books::platform` (Planned · Read MCP)
-    - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP · changes planned in Suggestions)
+    - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP · changes planned in Suggestions · changes planned in Word round trip)
     - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Read MCP · changes planned in Suggestions)
     - [Monitoring](platform/monitoring.md) `labyrinthe::books::platform::monitoring` (Planned · Read MCP · changes planned in Suggestions)
-    - [Storage](platform/storage.md) `labyrinthe::books::platform::storage` (Planned · Suggestions)
+    - [Storage](platform/storage.md) `labyrinthe::books::platform::storage` (Planned · Suggestions · changes planned in Word round trip)
     - [Backups](platform/backups.md) `labyrinthe::books::platform::backups` (Planned · Suggestions)
   - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Read MCP · changes planned in Suggestions)
     - [Gateway API](gateway/api.md) `labyrinthe::books::gateway::api` (Planned · Read MCP · changes planned in Suggestions)
@@ -128,7 +130,7 @@ Planned work comes in milestones, each building on the one before. A planned fea
     - [Search](gateway/search.md) `labyrinthe::books::gateway::search` (Planned · Read MCP)
     - [Abuse controls](gateway/abuse_controls/README.md) `labyrinthe::books::gateway::abuse_controls` (Planned · Read MCP)
       - [Rate limits](gateway/abuse_controls/rate_limits.md) `labyrinthe::books::gateway::abuse_controls::rate_limits` (Planned · Read MCP)
-      - [Contribution limits](gateway/abuse_controls/contribution_limits.md) `labyrinthe::books::gateway::abuse_controls::contribution_limits` (Planned · Suggestions)
+      - [Contribution limits](gateway/abuse_controls/contribution_limits.md) `labyrinthe::books::gateway::abuse_controls::contribution_limits` (Planned · Suggestions · changes planned in Word round trip)
     - [GitHub App](gateway/github_app.md) `labyrinthe::books::gateway::github_app` (Planned · Suggestions)
     - [Proposals](gateway/proposals/README.md) `labyrinthe::books::gateway::proposals` (Planned · Suggestions)
       - [Proposal preview](gateway/proposals/preview.md) `labyrinthe::books::gateway::proposals::preview` (Planned · Suggestions)
@@ -140,7 +142,7 @@ Planned work comes in milestones, each building on the one before. A planned fea
         - [Markdown check](gateway/proposals/validate/markdown.md) `labyrinthe::books::gateway::proposals::validate::markdown` (Planned · Suggestions)
         - [Reference check](gateway/proposals/validate/references.md) `labyrinthe::books::gateway::proposals::validate::references` (Planned · Suggestions)
         - [Glossary check](gateway/proposals/validate/glossary.md) `labyrinthe::books::gateway::proposals::validate::glossary` (Planned · Suggestions)
-      - [Pull request](gateway/proposals/pull_request.md) `labyrinthe::books::gateway::proposals::pull_request` (Planned · Suggestions)
+      - [Pull request](gateway/proposals/pull_request.md) `labyrinthe::books::gateway::proposals::pull_request` (Planned · Suggestions · changes planned in Word round trip)
       - [Attribution](gateway/proposals/attribution.md) `labyrinthe::books::gateway::proposals::attribution` (Planned · Suggestions)
     - [Issues](gateway/issues/README.md) `labyrinthe::books::gateway::issues` (Planned · Suggestions)
       - [Report an issue](gateway/issues/report.md) `labyrinthe::books::gateway::issues::report` (Planned · Suggestions)
@@ -154,6 +156,7 @@ Planned work comes in milestones, each building on the one before. A planned fea
       - [get_entry](mcp/read/get_entry.md) `labyrinthe::books::mcp::read::get_entry` (Planned · Read MCP)
       - [find_references](mcp/read/find_references.md) `labyrinthe::books::mcp::read::find_references` (Planned · Read MCP)
       - [get_glossary](mcp/read/get_glossary.md) `labyrinthe::books::mcp::read::get_glossary` (Planned · Read MCP)
+      - [get_word_export](mcp/read/get_word_export.md) `labyrinthe::books::mcp::read::get_word_export` (Planned · Word round trip)
     - [MCP authorization](mcp/auth.md) `labyrinthe::books::mcp::auth` (Planned · Suggestions)
     - [Write tools](mcp/write/README.md) `labyrinthe::books::mcp::write` (Planned · Suggestions)
       - [preview_change](mcp/write/preview_change.md) `labyrinthe::books::mcp::write::preview_change` (Planned · Suggestions)
@@ -168,3 +171,19 @@ Planned work comes in milestones, each building on the one before. A planned fea
     - [Roles](identity/roles.md) `labyrinthe::books::identity::roles` (Planned · Suggestions)
     - [Contribution terms](identity/contribution_terms.md) `labyrinthe::books::identity::contribution_terms` (Planned · Suggestions)
     - [Privacy](identity/privacy.md) `labyrinthe::books::identity::privacy` (Planned · Suggestions)
+  - [Word round trip](word/README.md) `labyrinthe::books::word` (Planned · Word round trip)
+    - [Word export](word/export/README.md) `labyrinthe::books::word::export` (Planned · Word round trip)
+      - [Render](word/export/render.md) `labyrinthe::books::word::export::render` (Planned · Word round trip)
+      - [Anchors](word/export/anchors.md) `labyrinthe::books::word::export::anchors` (Planned · Word round trip)
+      - [Export metadata](word/export/metadata.md) `labyrinthe::books::word::export::metadata` (Planned · Word round trip)
+      - [Download](word/export/download.md) `labyrinthe::books::word::export::download` (Planned · Word round trip)
+    - [Word import](word/import/README.md) `labyrinthe::books::word::import` (Planned · Word round trip)
+      - [Upload](word/import/upload.md) `labyrinthe::books::word::import::upload` (Planned · Word round trip)
+      - [Verify](word/import/verify.md) `labyrinthe::books::word::import::verify` (Planned · Word round trip)
+      - [Tracked changes](word/import/tracked_changes.md) `labyrinthe::books::word::import::tracked_changes` (Planned · Word round trip)
+      - [Untracked changes](word/import/untracked_changes.md) `labyrinthe::books::word::import::untracked_changes` (Planned · Word round trip)
+      - [Formatting changes](word/import/formatting.md) `labyrinthe::books::word::import::formatting` (Planned · Word round trip)
+      - [Comments](word/import/comments.md) `labyrinthe::books::word::import::comments` (Planned · Word round trip)
+      - [Unsupported edits](word/import/unsupported.md) `labyrinthe::books::word::import::unsupported` (Planned · Word round trip)
+      - [Apply](word/import/apply.md) `labyrinthe::books::word::import::apply` (Planned · Word round trip)
+      - [Import report](word/import/report.md) `labyrinthe::books::word::import::report` (Planned · Word round trip)

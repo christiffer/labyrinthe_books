@@ -7,6 +7,7 @@ uses:
   - labyrinthe::books::content::cross_references
   - labyrinthe::books::print
   - labyrinthe::books::site
+  - labyrinthe::books::architecture::audit
 depends_on: []
 ---
 
@@ -23,7 +24,7 @@ depends_on: []
 
 ## Overview
 
-Every proposed change is tidied and checked as it is written and again when it is proposed: entries are validated, references resolved, and every book and the site are made from it.
+Every proposed change is tidied and checked as it is written and again when it is proposed: entries are validated, references resolved, the product architecture audited, and every book and the site are made from it.
 
 ## User stories
 
@@ -43,6 +44,7 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::content::cross_references`](../content/cross_references.md): Cross-references
 - [`labyrinthe::books::print`](../print/README.md): Printed books
 - [`labyrinthe::books::site`](../site/README.md): Web site
+- [`labyrinthe::books::architecture::audit`](../architecture/audit.md): Architecture audit
 
 ## Depends on
 

@@ -2,7 +2,7 @@
 fqn: labyrinthe::books
 title: Labyrinthe rulebooks
 status: existing
-order: [content, presentation, print, site, review, releases, conversion]
+order: [content, presentation, print, site, review, releases, conversion, architecture]
 uses: []
 depends_on: []
 ---
@@ -16,7 +16,7 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::presentation`](presentation/README.md)<br>[`labyrinthe::books::print`](print/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::review`](review/README.md)<br>[`labyrinthe::books::releases`](releases/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md) |
+| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::presentation`](presentation/README.md)<br>[`labyrinthe::books::print`](print/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::review`](review/README.md)<br>[`labyrinthe::books::releases`](releases/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md)<br>[`labyrinthe::books::architecture`](architecture/README.md) |
 
 ## Overview
 
@@ -102,3 +102,7 @@ Each page starts with a short block of facts: its name, its status and the featu
     - [Starting a book](conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
     - [Transcription](conversion/transcription.md) `labyrinthe::books::conversion::transcription` (Existing)
     - [Proofreading](conversion/proofreading.md) `labyrinthe::books::conversion::proofreading` (Existing)
+  - [Product architecture](architecture/README.md) `labyrinthe::books::architecture` (Existing)
+    - [Feature pages](architecture/feature_pages.md) `labyrinthe::books::architecture::feature_pages` (Existing)
+    - [Feature map](architecture/feature_map.md) `labyrinthe::books::architecture::feature_map` (Existing)
+    - [Architecture audit](architecture/audit.md) `labyrinthe::books::architecture::audit` (Existing)

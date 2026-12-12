@@ -22,10 +22,9 @@
       "minLength": 1
     },
     "status": {
-      "description": "existing: the product does it now. planned: agreed, not built yet.",
+      "description": "existing: the product does it now. The architecture describes only what exists, so this is the only status.",
       "enum": [
-        "existing",
-        "planned"
+        "existing"
       ]
     },
     "uses": {

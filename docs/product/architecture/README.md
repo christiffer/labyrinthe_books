@@ -31,7 +31,7 @@ A plain-language description of what each product does and why, one page per fea
 ## Business rules
 
 1. The architecture is written for non-technical readers: no file formats, tools, commands or code.
-2. It describes the product as it is, and features agreed but not built yet, marked as planned.
+2. It describes only what the product does now; a feature gets a page when it exists.
 3. Every product built for Labyrinthe is described in it, as a product of its own.
 4. A change that adds or changes something a stakeholder would notice updates the architecture in the same proposal.
 

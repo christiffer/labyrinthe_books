@@ -30,7 +30,7 @@ Pages load quickly, on a phone as on a computer. Speed is measured by one indica
 
 1. Service level indicator: the share of page loads in which the page's main content is shown within 2 seconds, on a typical phone over a mobile connection.
 2. Target: at least 95% of page loads, over any 28 days.
-3. The indicator isn't measured yet; measuring it is future work on observing the site.
+3. The indicator isn't measured yet.
 4. Images and lettering are sent no larger than the reader's screen needs.
 5. Search never delays the page it is on.
 

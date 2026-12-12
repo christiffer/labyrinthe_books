@@ -21,7 +21,7 @@ DOCS = "docs/product"
 ROOT_FQN = "labyrinthe"
 REQUIRED = ["Overview", "User stories", "Business rules"]
 GENERATED = ["Uses", "Depends on", "Used by", "Feature tree"]
-STATUS = {"existing": "Existing", "planned": "Planned"}
+STATUS = {"existing": "Existing"}
 NOTICE = (
     "<!-- The front matter and the Overview, User stories and Business rules"
     " sections are written by hand; the rest is generated from the front matter"

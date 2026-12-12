@@ -1,5 +1,5 @@
 ---
-fqn: labyrinthe::books::architecture::feature_pages
+fqn: labyrinthe::architecture::feature_pages
 title: Feature pages
 status: existing
 uses: []
@@ -10,21 +10,21 @@ depends_on: []
 
 # Feature pages
 
-`labyrinthe::books::architecture::feature_pages`
+`labyrinthe::architecture::feature_pages`
 
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books::architecture`](README.md) |
+| Parent | [`labyrinthe::architecture`](README.md) |
 
 ## Overview
 
-Each feature has a page in the same shape: what it is, who wants it and why, the rules it must always keep, and the features it relies on. Features nest: an area holds its features, a feature its sub-features, and each has a name that says where it sits.
+Each feature has a page in the same shape: what it is, who wants it and why, the rules it must always keep, and the features it relies on. Features nest: a product holds its areas, an area its features, a feature its sub-features, and each has a name that says where it sits.
 
 ## User stories
 
 - As a reader of the architecture, I want every page laid out the same way, so that I know where to look for what a feature must do.
-- As a member of the rules committee, I want each feature to do one thing, so that a decision about it doesn't affect more than it says.
+- As a product owner, I want each feature to do one thing, so that a decision about it doesn't affect more than it says.
 
 ## Business rules
 
@@ -49,5 +49,5 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::architecture::feature_map`](feature_map.md): Feature map
-- [`labyrinthe::books::architecture::audit`](audit.md): Architecture audit
+- [`labyrinthe::architecture::feature_map`](feature_map.md): Feature map
+- [`labyrinthe::architecture::audit`](audit.md): Architecture audit

@@ -13,7 +13,7 @@
   ],
   "properties": {
     "fqn": {
-      "description": "The feature's place in the hierarchy. It must match the page's path: docs/product/site/search.md is labyrinthe::books::site::search, a folder's README.md is the folder's feature.",
+      "description": "The feature's place in the hierarchy. It must match the page's path: docs/product/books/site/search.md is labyrinthe::books::site::search, a folder's README.md is the folder's feature.",
       "$ref": "#/$defs/fqn"
     },
     "title": {
@@ -49,7 +49,7 @@
   "$defs": {
     "fqn": {
       "type": "string",
-      "pattern": "^labyrinthe::books(::[a-z][a-z0-9_]*)*$"
+      "pattern": "^labyrinthe(::[a-z][a-z0-9_]*)*$"
     },
     "fqns": {
       "type": "array",

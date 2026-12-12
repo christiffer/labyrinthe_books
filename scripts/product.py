@@ -18,7 +18,7 @@ import re
 import sys
 
 DOCS = "docs/product"
-ROOT_FQN = "labyrinthe::books"
+ROOT_FQN = "labyrinthe"
 REQUIRED = ["Overview", "User stories", "Business rules"]
 GENERATED = ["Uses", "Depends on", "Used by", "Feature tree"]
 STATUS = {"existing": "Existing", "planned": "Planned"}
@@ -38,7 +38,7 @@ def error(path, message):
 
 
 def fqn_of(path):
-    """docs/product/a/b.md -> labyrinthe::books::a::b; a/README.md -> ::a."""
+    """docs/product/a/b.md -> labyrinthe::a::b; a/README.md -> labyrinthe::a."""
     parts = os.path.relpath(path, DOCS).split(os.sep)
     parts[-1] = parts[-1][: -len(".md")]
     if parts[-1] == "README":
@@ -130,7 +130,7 @@ def main():
             error(dirpath, "a folder is a feature with sub-features: it needs a README.md")
 
     if ROOT_FQN not in pages:
-        error(DOCS, "no README.md for labyrinthe::books")
+        error(DOCS, "no README.md for labyrinthe")
     for fqn, page in pages.items():
         parent = parent_of(fqn)
         if parent is not None and parent not in pages:

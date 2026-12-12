@@ -1,9 +1,9 @@
 ---
-fqn: labyrinthe::books::architecture::feature_map
+fqn: labyrinthe::architecture::feature_map
 title: Feature map
 status: existing
 uses:
-  - labyrinthe::books::architecture::feature_pages
+  - labyrinthe::architecture::feature_pages
 depends_on: []
 ---
 
@@ -11,12 +11,12 @@ depends_on: []
 
 # Feature map
 
-`labyrinthe::books::architecture::feature_map`
+`labyrinthe::architecture::feature_map`
 
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books::architecture`](README.md) |
+| Parent | [`labyrinthe::architecture`](README.md) |
 
 ## Overview
 
@@ -24,7 +24,7 @@ The links between features are filled in automatically: each page shows its pare
 
 ## User stories
 
-- As a member of the rules committee, I want to see what relies on a feature, so that I know what a change to it affects.
+- As a product owner, I want to see what relies on a feature, so that I know what a change to it affects.
 - As a contributor, I want the links between pages kept for me, so that I only write what a feature does.
 
 ## Business rules
@@ -37,7 +37,7 @@ The links between features are filled in automatically: each page shows its pare
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::architecture::feature_pages`](feature_pages.md): Feature pages
+- [`labyrinthe::architecture::feature_pages`](feature_pages.md): Feature pages
 
 ## Depends on
 
@@ -49,4 +49,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::architecture::audit`](audit.md): Architecture audit
+- [`labyrinthe::architecture::audit`](audit.md): Architecture audit

@@ -7,7 +7,7 @@ uses:
   - labyrinthe::books::content::cross_references
   - labyrinthe::books::print
   - labyrinthe::books::site
-  - labyrinthe::books::architecture::audit
+  - labyrinthe::architecture::audit
 depends_on: []
 ---
 
@@ -44,7 +44,7 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::content::cross_references`](../content/cross_references.md): Cross-references
 - [`labyrinthe::books::print`](../print/README.md): Printed books
 - [`labyrinthe::books::site`](../site/README.md): Web site
-- [`labyrinthe::books::architecture::audit`](../architecture/audit.md): Architecture audit
+- [`labyrinthe::architecture::audit`](../../architecture/audit.md): Architecture audit
 
 ## Depends on
 

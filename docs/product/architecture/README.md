@@ -1,5 +1,5 @@
 ---
-fqn: labyrinthe::books::architecture
+fqn: labyrinthe::architecture
 title: Product architecture
 status: existing
 order: [feature_pages, feature_map, audit]
@@ -11,28 +11,29 @@ depends_on: []
 
 # Product architecture
 
-`labyrinthe::books::architecture`
+`labyrinthe::architecture`
 
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::architecture::feature_pages`](feature_pages.md)<br>[`labyrinthe::books::architecture::feature_map`](feature_map.md)<br>[`labyrinthe::books::architecture::audit`](audit.md) |
+| Parent | [`labyrinthe`](../README.md) |
+| Sub-features | [`labyrinthe::architecture::feature_pages`](feature_pages.md)<br>[`labyrinthe::architecture::feature_map`](feature_map.md)<br>[`labyrinthe::architecture::audit`](audit.md) |
 
 ## Overview
 
-A plain-language description of what the product does and why, one page per feature, which the rules committee and contributors agree on before anything is built or changed. It drives the technical design; it doesn't describe it.
+A plain-language description of what each product does and why, one page per feature, which its product owner (the people who decide what it does) and its contributors agree on before anything is built or changed. It covers everything built for Labyrinthe, one product at a time. It drives the technical design; it doesn't describe it.
 
 ## User stories
 
-- As a member of the rules committee, I want what the product does written down in terms I understand, so that I decide what it should do without reading code.
+- As a product owner (for the rulebooks, the rules committee), I want what the product does written down in terms I understand, so that I decide what it should do without reading code.
 - As a contributor, I want to know what a feature must do and what it relies on, so that what I build matches what was agreed.
 
 ## Business rules
 
 1. The architecture is written for non-technical readers: no file formats, tools, commands or code.
 2. It describes the product as it is, and features agreed but not built yet, marked as planned.
-3. A change that adds or changes something a stakeholder would notice updates the architecture in the same proposal.
+3. Every product built for Labyrinthe is described in it, as a product of its own.
+4. A change that adds or changes something a stakeholder would notice updates the architecture in the same proposal.
 
 ## Uses
 

@@ -1,10 +1,10 @@
 ---
-fqn: labyrinthe::books::architecture::audit
+fqn: labyrinthe::architecture::audit
 title: Architecture audit
 status: existing
 uses:
-  - labyrinthe::books::architecture::feature_pages
-  - labyrinthe::books::architecture::feature_map
+  - labyrinthe::architecture::feature_pages
+  - labyrinthe::architecture::feature_map
 depends_on: []
 ---
 
@@ -12,12 +12,12 @@ depends_on: []
 
 # Architecture audit
 
-`labyrinthe::books::architecture::audit`
+`labyrinthe::architecture::audit`
 
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books::architecture`](README.md) |
+| Parent | [`labyrinthe::architecture`](README.md) |
 
 ## Overview
 
@@ -25,7 +25,7 @@ Every proposed change to the architecture is checked: every page is where its na
 
 ## User stories
 
-- As a member of the rules committee, I want an inconsistent architecture caught before it is accepted, so that I can trust what it says.
+- As a product owner, I want an inconsistent architecture caught before it is accepted, so that I can trust what it says.
 - As a contributor, I want to know exactly what is wrong with a page, so that I can fix it without a review round.
 
 ## Business rules
@@ -38,8 +38,8 @@ Every proposed change to the architecture is checked: every page is where its na
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::architecture::feature_pages`](feature_pages.md): Feature pages
-- [`labyrinthe::books::architecture::feature_map`](feature_map.md): Feature map
+- [`labyrinthe::architecture::feature_pages`](feature_pages.md): Feature pages
+- [`labyrinthe::architecture::feature_map`](feature_map.md): Feature map
 
 ## Depends on
 
@@ -51,4 +51,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
+- [`labyrinthe::books::review::checks`](../books/review/checks.md): Automatic checks

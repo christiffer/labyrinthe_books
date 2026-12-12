@@ -35,7 +35,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing
-- [`labyrinthe::books::site::main_edition`](main_edition.md): Upcoming edition site
 - [`labyrinthe::books::ci::check`](../ci/check.md): Check
-- [`labyrinthe::books::word::export::render`](../word/export/render.md): Render

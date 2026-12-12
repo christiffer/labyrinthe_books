@@ -36,7 +36,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::content::data_files`](data_files.md): Data files
-- [`labyrinthe::books::content::index::units::data_fields`](index/units/data_fields.md): Data field units
 - [`labyrinthe::books::ci::check`](../ci/check.md): Check
-- [`labyrinthe::books::gateway::proposals::validate::schema`](../gateway/proposals/validate/schema.md): Schema check
-- [`labyrinthe::books::gateway::proposals::new_entry`](../gateway/proposals/new_entry.md): New entries

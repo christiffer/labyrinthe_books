@@ -37,5 +37,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::content::index`](index/README.md): Content index
-- [`labyrinthe::books::gateway::proposals::new_entry`](../gateway/proposals/new_entry.md): New entries
+None.

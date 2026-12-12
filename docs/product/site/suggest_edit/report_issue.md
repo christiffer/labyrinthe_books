@@ -13,7 +13,7 @@ For a question or a problem the reader can't fix themselves (a rule that contrad
 
 ## User stories
 
-- As a player, I want to flag a rules problem without proposing the wording, so that the maintainers can decide.
+- As a player, I want to flag a rules problem without proposing the wording, so that the committee can decide.
 
 ## Business rules
 

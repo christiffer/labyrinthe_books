@@ -13,7 +13,7 @@ The changed files are run through the repository's formatters (yamlfmt, end-of-f
 
 ## User stories
 
-- As a maintainer, I want suggestion PRs to pass pre-commit, so that I never fix whitespace by hand.
+- As a member of the rules committee, I want suggestion PRs to pass pre-commit, so that I never fix whitespace by hand.
 
 ## Business rules
 

@@ -35,4 +35,5 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::platform::site_hosting`](../platform/site_hosting.md): Site hosting
 - [`labyrinthe::books::gateway::proposals::status`](../gateway/proposals/status.md): Proposal status

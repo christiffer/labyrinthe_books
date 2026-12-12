@@ -40,5 +40,6 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::ci::previews`](../ci/previews/README.md): Public previews
+- [`labyrinthe::books::platform::site_hosting`](site_hosting.md): Site hosting
 - [`labyrinthe::books::gateway`](../gateway/README.md): Gateway
 - [`labyrinthe::books::mcp::server`](../mcp/server.md): MCP endpoints

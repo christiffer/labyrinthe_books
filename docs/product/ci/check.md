@@ -13,7 +13,7 @@
 
 ## User stories
 
-- As a maintainer, I want a broken change caught before merging, so that `main` always builds.
+- As a member of the rules committee, I want a broken change caught before merging, so that `main` always builds.
 
 ## Business rules
 

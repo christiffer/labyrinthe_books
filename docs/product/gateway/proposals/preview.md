@@ -18,7 +18,7 @@ A dry run: apply the edits to a scratch copy, validate, and return the source di
 ## Business rules
 
 1. Uses exactly the steps `create` uses, so a clean preview means a clean submit (unless `main` moves).
-2. Available to readers who are signed in but not yet approved.
+2. Available to anyone signed in, before accepting the terms or (in approval mode) being approved.
 3. Creates no branch, PR or stored proposal.
 
 ## Uses

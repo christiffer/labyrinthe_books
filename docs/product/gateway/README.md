@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Phase 2 · Read |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::gateway::api`](api.md)<br>[`labyrinthe::books::gateway::content_sync`](content_sync.md)<br>[`labyrinthe::books::gateway::search`](search.md)<br>[`labyrinthe::books::gateway::github_app`](github_app.md)<br>[`labyrinthe::books::gateway::proposals`](proposals/README.md)<br>[`labyrinthe::books::gateway::issues`](issues/README.md)<br>[`labyrinthe::books::gateway::abuse_controls`](abuse_controls.md)<br>[`labyrinthe::books::gateway::audit_log`](audit_log.md)<br>[`labyrinthe::books::gateway::notifications`](notifications.md) |
+| Sub-features | [`labyrinthe::books::gateway::api`](api.md)<br>[`labyrinthe::books::gateway::content_sync`](content_sync.md)<br>[`labyrinthe::books::gateway::search`](search.md)<br>[`labyrinthe::books::gateway::github_app`](github_app.md)<br>[`labyrinthe::books::gateway::proposals`](proposals/README.md)<br>[`labyrinthe::books::gateway::issues`](issues/README.md)<br>[`labyrinthe::books::gateway::abuse_controls`](abuse_controls/README.md)<br>[`labyrinthe::books::gateway::audit_log`](audit_log.md)<br>[`labyrinthe::books::gateway::notifications`](notifications.md) |
 
 ## Overview
 
@@ -14,7 +14,7 @@ The service between people and the repository: it keeps the content in sync, ans
 
 ## User stories
 
-- As a maintainer, I want every channel to obey the same rules, so that a change from chat is checked exactly like one from the site.
+- As a member of the rules committee, I want every channel to obey the same rules, so that a change from chat is checked exactly like one from the site.
 
 ## Business rules
 

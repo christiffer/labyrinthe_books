@@ -13,7 +13,7 @@ Checks the document is one of our exports (known export ID, matching book and co
 
 ## User stories
 
-- As a maintainer, I want an import accepted only from a real export, so that someone can't fabricate unit addresses.
+- As a member of the rules committee, I want an import accepted only from a real export, so that someone can't fabricate unit addresses.
 
 ## Business rules
 

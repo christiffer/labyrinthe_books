@@ -20,12 +20,13 @@ A proposal is one contributor's change to one or more units, with a summary and 
 
 1. One proposal = one branch = one pull request.
 2. A proposal changes units only: no files are added, removed or renamed (see "Later" features for new entries).
-3. At most 10 units per proposal (setting), to keep reviews small.
+3. At most 10 units per proposal (see Size limits), to keep reviews small.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
+- [`labyrinthe::books::gateway::abuse_controls::size_limits`](../abuse_controls/size_limits.md): Size limits
 - [`labyrinthe::books::gateway::github_app`](../github_app.md): GitHub App
 - [`labyrinthe::books::identity::contributors`](../../identity/contributors.md): Contributors
 

@@ -9,11 +9,11 @@
 
 ## Overview
 
-Email to a contributor when their proposal's status changes or a maintainer comments, and to maintainers when someone awaits approval.
+Email to a contributor when their proposal's status changes or the committee comments, and to the committee when someone awaits approval.
 
 ## User stories
 
-- As a contributor, I want an email when a maintainer asks me something, so that I don't have to keep checking.
+- As a contributor, I want an email when the committee asks me something, so that I don't have to keep checking.
 
 ## Business rules
 

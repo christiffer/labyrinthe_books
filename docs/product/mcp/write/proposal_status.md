@@ -9,7 +9,7 @@
 
 ## Overview
 
-A proposal's status, preview links and maintainers' feedback.
+A proposal's status, preview links and the committee's feedback.
 
 ## User stories
 

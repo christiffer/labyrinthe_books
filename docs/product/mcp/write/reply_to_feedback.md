@@ -9,11 +9,11 @@
 
 ## Overview
 
-Posts the contributor's reply to a maintainer's comment on their proposal.
+Posts the contributor's reply to a committee member's comment on their proposal.
 
 ## User stories
 
-- As a contributor, I want to answer a maintainer's question from chat, so that the review can continue.
+- As a contributor, I want to answer a committee member's question from chat, so that the review can continue.
 
 ## Business rules
 

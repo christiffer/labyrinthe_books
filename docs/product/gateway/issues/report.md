@@ -13,7 +13,7 @@ Creates an issue: title, description, the entries concerned (linked), the report
 
 ## User stories
 
-- As a player, I want to raise a contradiction between two rules, so that the maintainers settle it.
+- As a player, I want to raise a contradiction between two rules, so that the committee settles it.
 
 ## Business rules
 
@@ -25,7 +25,7 @@ Creates an issue: title, description, the entries concerned (linked), the report
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::gateway::github_app`](../github_app.md): GitHub App
-- [`labyrinthe::books::gateway::abuse_controls`](../abuse_controls.md): Abuse controls
+- [`labyrinthe::books::gateway::abuse_controls`](../abuse_controls/README.md): Abuse controls
 
 ## Depends on
 

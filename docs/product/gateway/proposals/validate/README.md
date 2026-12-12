@@ -14,7 +14,7 @@ The checks a proposal must pass, each a sub-feature, each giving errors (block) 
 
 ## User stories
 
-- As a maintainer, I want problems caught before a PR exists, so that suggestion PRs arrive green.
+- As a member of the rules committee, I want problems caught before a PR exists, so that suggestion PRs arrive green.
 
 ## Business rules
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-A page listing the contributor's proposals and reported problems with their status, preview links and maintainers' feedback, where they can revise or withdraw one.
+A page listing the contributor's proposals and reported problems with their status, preview links and the committee's feedback, where they can revise or withdraw one.
 
 ## User stories
 

@@ -13,7 +13,7 @@ Turns the units' new texts into one proposal and submits it.
 
 ## User stories
 
-- As a contributor, I want one suggestion for my whole document, so that the maintainers review it together.
+- As a contributor, I want one suggestion for my whole document, so that the committee reviews it together.
 
 ## Business rules
 

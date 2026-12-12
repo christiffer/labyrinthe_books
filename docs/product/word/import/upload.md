@@ -18,14 +18,14 @@ A gateway page where a signed-in contributor uploads the `.docx`, with a summary
 ## Business rules
 
 1. `.docx` only, at most 20 MB.
-2. Requires sign-in, approval and accepted terms.
+2. Requires a contributor (signed in, terms accepted).
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::identity::login`](../../identity/login/README.md): Sign-in
-- [`labyrinthe::books::gateway::abuse_controls`](../../gateway/abuse_controls.md): Abuse controls
+- [`labyrinthe::books::gateway::abuse_controls`](../../gateway/abuse_controls/README.md): Abuse controls
 
 ## Depends on
 

@@ -13,7 +13,7 @@ Warns when an edit replaces a term listed in the glossary with what it is "Not" 
 
 ## User stories
 
-- As a contributor, I want to learn that a word I'm "fixing" is right, so that I don't waste a maintainer's time.
+- As a contributor, I want to learn that a word I'm "fixing" is right, so that I don't waste the committee's time.
 
 ## Business rules
 

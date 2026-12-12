@@ -13,11 +13,11 @@ A record of every sign-in, approval, role change, proposal, revision, withdrawal
 
 ## User stories
 
-- As a maintainer, I want to see what an account did, so that I can deal with misuse fairly.
+- As a member of the rules committee, I want to see what an account did, so that I can deal with misuse fairly.
 
 ## Business rules
 
-1. Append-only; visible to maintainers.
+1. Append-only; visible to the committee.
 2. Kept 2 years, then deleted.
 
 ## Uses

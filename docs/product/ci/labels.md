@@ -13,7 +13,7 @@
 
 ## User stories
 
-- As a maintainer, I want PRs labelled by book automatically, so that release notes are grouped without effort.
+- As a member of the rules committee, I want PRs labelled by book automatically, so that release notes are grouped without effort.
 
 ## Business rules
 

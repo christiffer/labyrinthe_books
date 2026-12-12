@@ -13,7 +13,7 @@ Sending the edit: a one-line summary, a reason, and agreement to the contributio
 
 ## User stories
 
-- As a contributor, I want to explain why, so that the maintainers understand my change.
+- As a contributor, I want to explain why, so that the committee understands my change.
 
 ## Business rules
 

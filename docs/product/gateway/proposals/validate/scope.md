@@ -13,7 +13,7 @@ The edit targets a unit that exists on `main` and is editable.
 
 ## User stories
 
-- As a maintainer, I want services kept away from code and generated files, so that a suggestion can only change rules text.
+- As a member of the rules committee, I want services kept away from code and generated files, so that a suggestion can only change rules text.
 
 ## Business rules
 

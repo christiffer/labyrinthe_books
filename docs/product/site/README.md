@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::site::pages`](pages.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::unit_markers`](unit_markers.md)<br>[`labyrinthe::books::site::suggest_edit`](suggest_edit/README.md) |
+| Sub-features | [`labyrinthe::books::site::pages`](pages.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::main_edition`](main_edition.md)<br>[`labyrinthe::books::site::unit_markers`](unit_markers.md)<br>[`labyrinthe::books::site::suggest_edit`](suggest_edit/README.md) |
 
 ## Overview
 

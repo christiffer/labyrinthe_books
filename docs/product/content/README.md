@@ -14,7 +14,7 @@ The rules as sources: data files, Markdown text and Typst chapters under `books/
 
 ## User stories
 
-- As a maintainer, I want the rules held as structured sources, so that tools can read, address and change them safely.
+- As a member of the rules committee, I want the rules held as structured sources, so that tools can read, address and change them safely.
 
 ## Business rules
 

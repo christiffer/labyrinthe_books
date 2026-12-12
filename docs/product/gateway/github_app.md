@@ -13,7 +13,7 @@ A GitHub App installed only on this repository, which the gateway acts as: it cr
 
 ## User stories
 
-- As a maintainer, I want the service's access limited and visible, so that it can't do more than open suggestions.
+- As a member of the rules committee, I want the service's access limited and visible, so that it can't do more than open suggestions.
 
 ## Business rules
 

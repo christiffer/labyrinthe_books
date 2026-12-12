@@ -19,7 +19,7 @@ A proposal's state, from the PR's state and CI: `open`, `checks_failed`, `in_rev
 
 1. Updated from webhooks; `released` when a release tag contains the merge commit.
 2. Status includes the public preview links once CI has uploaded them.
-3. Visible to its contributor and to maintainers; the PR itself is public on GitHub anyway.
+3. Visible to its contributor and to the committee; the PR itself is public on GitHub anyway.
 
 ## Uses
 

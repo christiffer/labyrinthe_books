@@ -38,5 +38,6 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::site::main_edition`](../../site/main_edition.md): Upcoming edition site
 - [`labyrinthe::books::site::suggest_edit::editor`](../../site/suggest_edit/editor.md): Editor
 - [`labyrinthe::books::mcp::read`](../../mcp/read/README.md): Read tools

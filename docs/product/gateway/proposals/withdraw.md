@@ -13,7 +13,7 @@ The contributor closes their own proposal; the PR is closed with a comment and t
 
 ## User stories
 
-- As a contributor who changed my mind, I want to withdraw my suggestion, so that maintainers don't spend time on it.
+- As a contributor who changed my mind, I want to withdraw my suggestion, so that the committee doesn't spend time on it.
 
 ## Business rules
 

@@ -13,7 +13,7 @@ Word comments carried into the pull request: those in a unit listed under that u
 
 ## User stories
 
-- As a reviewer in Word, I want my margin notes to reach the maintainers, so that I can explain or ask without changing text.
+- As a reviewer in Word, I want my margin notes to reach the committee, so that I can explain or ask without changing text.
 
 ## Business rules
 

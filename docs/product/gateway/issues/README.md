@@ -14,7 +14,7 @@ Turning a reported problem or rules question into a GitHub issue that points at 
 
 ## User stories
 
-- As a maintainer, I want rules problems in the issue tracker, so that they're handled with the rest of the content work.
+- As a member of the rules committee, I want rules problems in the issue tracker, so that they're handled with the rest of the content work.
 
 ## Business rules
 

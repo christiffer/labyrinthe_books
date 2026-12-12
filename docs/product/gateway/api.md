@@ -26,7 +26,7 @@ The gateway's HTTP/JSON API that the MCP server, the editor pages and the Word i
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::identity::sessions`](../identity/sessions.md): Sessions
-- [`labyrinthe::books::gateway::abuse_controls`](abuse_controls.md): Abuse controls
+- [`labyrinthe::books::gateway::abuse_controls`](abuse_controls/README.md): Abuse controls
 
 ## Depends on
 

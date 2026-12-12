@@ -13,7 +13,7 @@ JSON Schemas (`books/lib/schemas/`) for every data type and for `book.yaml`, che
 
 ## User stories
 
-- As a maintainer, I want a data file that doesn't fit its type rejected, so that a typo can't break a book.
+- As a member of the rules committee, I want a data file that doesn't fit its type rejected, so that a typo can't break a book.
 
 ## Business rules
 

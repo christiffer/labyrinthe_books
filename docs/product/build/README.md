@@ -14,7 +14,7 @@ Turning the sources into PDFs through Devbox and `scripts/build.sh`.
 
 ## User stories
 
-- As a maintainer, I want the same PDF on every machine and in CI, so that a preview shows exactly what will be released.
+- As a member of the rules committee, I want the same PDF on every machine and in CI, so that a preview shows exactly what will be released.
 
 ## Business rules
 

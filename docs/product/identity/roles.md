@@ -9,17 +9,18 @@
 
 ## Overview
 
-`reader` (anyone, signed in or not), `contributor` (may propose and report), `maintainer` (approves contributors, sees the audit log) and `suspended`.
+`reader` (anyone, signed in or not), `contributor` (signed in and has accepted the terms: may propose and report), `committee` (a member of the rules committee: also approves contributors in approval mode, suspends accounts and sees the audit log) and `suspended`.
 
 ## User stories
 
-- As a maintainer, I want to suspend someone abusing the service, so that they can't open more pull requests.
+- As a member of the rules committee, I want to suspend someone abusing the service, so that they can't open more pull requests.
 
 ## Business rules
 
-1. Maintainers are set by the operator; the first maintainer is configured at deploy.
-2. A suspended contributor's open proposals stay open on GitHub for maintainers to decide.
-3. Merging is not a gateway role: maintainers merge on GitHub.
+1. Anyone who signs in and accepts the contribution terms is a contributor (in the default `open` access mode).
+2. Committee members are set by the operator; the first is configured at deploy. The role mirrors the committee: it grants nothing on GitHub, where merge rights are managed separately.
+3. A suspended contributor's open proposals stay open on GitHub for the committee to decide.
+4. Merging is not a gateway role: the committee merges on GitHub.
 
 ## Uses
 
@@ -38,5 +39,5 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::identity::contributors`](contributors.md): Contributors
-- [`labyrinthe::books::identity::approval`](approval.md): Contributor approval
-- [`labyrinthe::books::gateway::abuse_controls`](../gateway/abuse_controls.md): Abuse controls
+- [`labyrinthe::books::identity::access`](access.md): Contributor access
+- [`labyrinthe::books::gateway::abuse_controls`](../gateway/abuse_controls/README.md): Abuse controls

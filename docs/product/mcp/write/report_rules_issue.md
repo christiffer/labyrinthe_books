@@ -13,7 +13,7 @@ Reports a rules problem or question as an issue, after showing possible duplicat
 
 ## User stories
 
-- As a player who found a contradiction while chatting, I want the assistant to report it, so that it reaches the maintainers.
+- As a player who found a contradiction while chatting, I want the assistant to report it, so that it reaches the committee.
 
 ## Business rules
 

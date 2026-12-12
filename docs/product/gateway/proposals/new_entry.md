@@ -17,7 +17,7 @@ Proposals that add a data file (a new class, spell, ability) from a form generat
 
 ## Business rules
 
-1. Out of scope until edits to existing units are proven; maintainers add entries directly meanwhile.
+1. Out of scope until edits to existing units are proven; the committee adds entries directly meanwhile.
 
 ## Uses
 

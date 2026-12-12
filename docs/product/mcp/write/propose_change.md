@@ -13,7 +13,7 @@ Submits edits with a summary and reason; returns the proposal ID, the PR link an
 
 ## User stories
 
-- As a contributor, I want to say "submit it", so that my change becomes a suggestion for the maintainers.
+- As a contributor, I want to say "submit it", so that my change becomes a suggestion for the committee.
 
 ## Business rules
 

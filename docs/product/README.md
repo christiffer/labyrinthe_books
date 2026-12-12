@@ -14,14 +14,14 @@ The Labyrinthe rulebooks as one product: the Typst sources in this repository, t
 ## User stories
 
 - As a Labyrinthe player, I want the current rules in a form I can read, search and ask about, so that I can play by them.
-- As a club member who knows the rules, I want to propose a correction or a change in the tools I already use (chat, the web site, Word), so that the rulebooks improve without my learning git.
-- As a rules maintainer, I want every proposed change to arrive as a reviewable pull request with a rendered preview, so that nothing changes the rules without review.
+- As anyone who plays, I want to propose a correction or a change in the tools I already use (chat, the web site, Word), so that the rulebooks improve without my learning git.
+- As a member of the rules committee, I want every proposed change to arrive as a reviewable pull request with a rendered preview, so that nothing changes the rules without review.
 
 ## Business rules
 
 1. The repository on GitHub is the single source of truth. Every change, from any channel, becomes a pull request against `main`; nothing else writes to the rules.
-2. Only maintainers merge, on GitHub. No service merges, approves or pushes to `main`.
-3. Readers never need an account. Proposing a change needs a contributor account (Google sign-in to start).
+2. The rules committee decides: its members review and merge, on GitHub. No service merges, approves or pushes to `main`.
+3. Anyone may propose a change or report a problem: they sign in (Google to start) and accept the contribution terms. Reading needs no account.
 4. Rules content stays © The Labyrinthe Club Ltd.; contributors accept the contribution terms before their first proposal.
 
 ## Uses
@@ -59,8 +59,9 @@ A feature does one thing. When a page needs "and also", that is a sub-feature. *
 
 ## Decisions so far
 
-- **GitHub stays the source of truth.** Every channel ends in a pull request that maintainers review and merge on GitHub. No service merges or pushes to `main`.
-- **New services run on the homelab Kubernetes cluster**, through its existing ingress: the gateway (with the MCP server) and the public previews. The released site stays on GitHub Pages, so reading the released rules doesn't depend on the homelab.
+- **GitHub stays the source of truth.** Every channel ends in a pull request that the rules committee reviews and merges on GitHub. No service merges or pushes to `main`.
+- **The rules committee decides; anyone may propose.** Anyone who signs in and accepts the contribution terms can suggest a change or report a problem. The committee reviews and merges, and can switch to approving new accounts first if open contributions are abused.
+- **New services run on the homelab Kubernetes cluster**, through its existing ingress: the gateway (with the MCP server) and the public previews. The released site stays on GitHub Pages for now and can move to the cluster when a feature needs it (`platform::site_hosting`); the release PDFs stay on GitHub either way.
 - **Contributors sign in with Google** to start; providers are pluggable. Nobody needs a GitHub account.
 - **One gateway, several channels.** The MCP server, the site's "Suggest an edit" and the Word import are thin front ends; the rules live in the gateway.
 - **Edits address units, not files**: a field of a data file or a section of a Markdown text, with a hash of the text it was read from, so stale edits are caught.
@@ -74,7 +75,7 @@ A feature does one thing. When a page needs "and also", that is a sub-feature. *
 | 3 · Contribute | Identity (Google), proposals, issues, GitHub App, MCP write tools | The edit pipeline, proven with the smallest front end. |
 | 4 · Suggest an edit | Unit markers on the site, the editor, "My suggestions" | Reaches people who don't use a chat assistant. |
 | 5 · Word | Word export and tracked-changes import | The costliest channel, built on everything before it. |
-| Later | Chapter prose units, quick previews, new entries, notifications | Valuable, but not needed to prove the approach. |
+| Later | Chapter prose units, quick previews, new entries, notifications, site on the cluster, upcoming-edition site | Valuable, but not needed to prove the approach. |
 
 ## Feature tree
 
@@ -100,6 +101,7 @@ A feature does one thing. When a page needs "and also", that is a sub-feature. *
   - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
     - [Site pages](site/pages.md) `labyrinthe::books::site::pages` (Existing)
     - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
+    - [Upcoming edition site](site/main_edition.md) `labyrinthe::books::site::main_edition` (Planned · Later)
     - [Unit markers](site/unit_markers.md) `labyrinthe::books::site::unit_markers` (Planned · Phase 4 · Suggest an edit)
     - [Suggest an edit](site/suggest_edit/README.md) `labyrinthe::books::site::suggest_edit` (Planned · Phase 4 · Suggest an edit)
       - [Entry points](site/suggest_edit/entry_points.md) `labyrinthe::books::site::suggest_edit::entry_points` (Planned · Phase 4 · Suggest an edit)
@@ -119,6 +121,7 @@ A feature does one thing. When a page needs "and also", that is a sub-feature. *
   - [Platform](platform/README.md) `labyrinthe::books::platform` (Planned · Phase 1 · Foundations)
     - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Phase 1 · Foundations)
     - [Toolchain image](platform/toolchain_image.md) `labyrinthe::books::platform::toolchain_image` (Planned · Phase 1 · Foundations)
+    - [Site hosting](platform/site_hosting.md) `labyrinthe::books::platform::site_hosting` (Planned · Later)
     - [Storage](platform/storage.md) `labyrinthe::books::platform::storage` (Planned · Phase 1 · Foundations)
     - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Phase 1 · Foundations)
     - [Backups](platform/backups.md) `labyrinthe::books::platform::backups` (Planned · Phase 3 · Contribute)
@@ -129,7 +132,7 @@ A feature does one thing. When a page needs "and also", that is a sub-feature. *
     - [Sessions](identity/sessions.md) `labyrinthe::books::identity::sessions` (Planned · Phase 3 · Contribute)
     - [Contributors](identity/contributors.md) `labyrinthe::books::identity::contributors` (Planned · Phase 3 · Contribute)
     - [Roles](identity/roles.md) `labyrinthe::books::identity::roles` (Planned · Phase 3 · Contribute)
-    - [Contributor approval](identity/approval.md) `labyrinthe::books::identity::approval` (Planned · Phase 3 · Contribute)
+    - [Contributor access](identity/access.md) `labyrinthe::books::identity::access` (Planned · Phase 3 · Contribute)
     - [Contribution terms](identity/contribution_terms.md) `labyrinthe::books::identity::contribution_terms` (Planned · Phase 3 · Contribute)
     - [Privacy](identity/privacy.md) `labyrinthe::books::identity::privacy` (Planned · Phase 3 · Contribute)
   - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Phase 2 · Read)
@@ -159,7 +162,10 @@ A feature does one thing. When a page needs "and also", that is a sub-feature. *
     - [Issues](gateway/issues/README.md) `labyrinthe::books::gateway::issues` (Planned · Phase 3 · Contribute)
       - [Report an issue](gateway/issues/report.md) `labyrinthe::books::gateway::issues::report` (Planned · Phase 3 · Contribute)
       - [Duplicate detection](gateway/issues/duplicates.md) `labyrinthe::books::gateway::issues::duplicates` (Planned · Phase 3 · Contribute)
-    - [Abuse controls](gateway/abuse_controls.md) `labyrinthe::books::gateway::abuse_controls` (Planned · Phase 2 · Read)
+    - [Abuse controls](gateway/abuse_controls/README.md) `labyrinthe::books::gateway::abuse_controls` (Planned · Phase 2 · Read)
+      - [Rate limits](gateway/abuse_controls/rate_limits.md) `labyrinthe::books::gateway::abuse_controls::rate_limits` (Planned · Phase 2 · Read)
+      - [Size limits](gateway/abuse_controls/size_limits.md) `labyrinthe::books::gateway::abuse_controls::size_limits` (Planned · Phase 3 · Contribute)
+      - [New contributors](gateway/abuse_controls/new_contributors.md) `labyrinthe::books::gateway::abuse_controls::new_contributors` (Planned · Phase 3 · Contribute)
     - [Audit log](gateway/audit_log.md) `labyrinthe::books::gateway::audit_log` (Planned · Phase 3 · Contribute)
     - [Notifications](gateway/notifications.md) `labyrinthe::books::gateway::notifications` (Planned · Later)
   - [MCP server](mcp/README.md) `labyrinthe::books::mcp` (Planned · Phase 2 · Read)

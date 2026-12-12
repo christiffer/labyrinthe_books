@@ -9,11 +9,11 @@
 
 ## Overview
 
-Maintainers' review comments and PR comments, shown to the contributor with their proposal.
+The committee's review comments and PR comments, shown to the contributor with their proposal.
 
 ## User stories
 
-- As a contributor, I want to read the maintainers' questions where I submitted, so that I can answer them without a GitHub account.
+- As a contributor, I want to read the committee's questions where I submitted, so that I can answer them without a GitHub account.
 
 ## Business rules
 

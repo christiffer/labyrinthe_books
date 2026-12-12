@@ -18,7 +18,7 @@ While the PR is open, the contributor changes their edits; the gateway pushes a 
 ## Business rules
 
 1. Same validation as create; base hashes are the PR branch's current text.
-2. Only the proposal's contributor revises; maintainers edit the branch on GitHub directly.
+2. Only the proposal's contributor revises; the committee edits the branch on GitHub directly.
 3. Not allowed once merged, closed or withdrawn.
 
 ## Uses

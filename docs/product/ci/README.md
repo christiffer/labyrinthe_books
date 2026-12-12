@@ -14,7 +14,7 @@ GitHub Actions workflows: checks on every PR, the PR's rendered comparison, labe
 
 ## User stories
 
-- As a maintainer, I want every PR checked and previewed automatically, so that I review content, not builds.
+- As a member of the rules committee, I want every PR checked and previewed automatically, so that I review content, not builds.
 
 ## Business rules
 

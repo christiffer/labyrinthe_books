@@ -13,7 +13,7 @@ Repeated entries (classes, races, powers, post-8th abilities, tables) as one YAM
 
 ## User stories
 
-- As a maintainer, I want each entry in a file of its own, so that a change to one entry is a small, reviewable diff.
+- As a member of the rules committee, I want each entry in a file of its own, so that a change to one entry is a small, reviewable diff.
 
 ## Business rules
 

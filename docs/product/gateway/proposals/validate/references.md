@@ -19,7 +19,7 @@ Every link `#slug` or `#book:slug` in the new text points at a target, and a ren
 
 1. Error: a link to a missing target in a book that is in the repository (the build would fail).
 2. Warning: a link to a book not in the repository yet (it prints as text until the book arrives).
-3. Error: renaming a target that other entries reference, unless the proposal also updates them, or the entry gets an `id` (maintainers' choice; the message says so).
+3. Error: renaming a target that other entries reference, unless the proposal also updates them, or the entry gets an `id` (the committee's choice; the message says so).
 
 ## Uses
 

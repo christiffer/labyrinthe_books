@@ -13,7 +13,7 @@
 
 ## User stories
 
-- As a maintainer, I want terms that look like typos recorded, so that nobody "fixes" them.
+- As a member of the rules committee, I want terms that look like typos recorded, so that nobody "fixes" them.
 
 ## Business rules
 

@@ -13,7 +13,7 @@ Text two books print in full lives in one file, owned by one book and included b
 
 ## User stories
 
-- As a maintainer, I want shared text changed in one place, so that the books can't drift apart.
+- As a member of the rules committee, I want shared text changed in one place, so that the books can't drift apart.
 
 ## Business rules
 

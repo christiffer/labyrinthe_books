@@ -39,3 +39,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::gateway::proposals`](../proposals/README.md): Proposals
 - [`labyrinthe::books::gateway::issues::report`](../issues/report.md): Report an issue
+- [`labyrinthe::books::word::import::upload`](../../word/import/upload.md): Upload

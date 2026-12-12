@@ -40,3 +40,4 @@ Features that use or depend on this one.
 - [`labyrinthe::books::ci::previews`](../ci/previews/README.md): Public previews
 - [`labyrinthe::books::ci::previews::retention`](../ci/previews/retention.md): Preview retention
 - [`labyrinthe::books::platform::backups`](backups.md): Backups
+- [`labyrinthe::books::word::export::metadata`](../word/export/metadata.md): Export metadata

@@ -39,3 +39,4 @@ Features that use or depend on this one.
 - [`labyrinthe::books::platform::hosting`](hosting.md): Hosting
 - [`labyrinthe::books::gateway::content_sync`](../gateway/content_sync.md): Content sync
 - [`labyrinthe::books::gateway::proposals::validate::schema`](../gateway/proposals/validate/schema.md): Schema check
+- [`labyrinthe::books::word::export::render`](../word/export/render.md): Render

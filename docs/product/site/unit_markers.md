@@ -39,3 +39,5 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::site::suggest_edit`](suggest_edit/README.md): Suggest an edit
 - [`labyrinthe::books::site::suggest_edit::entry_points`](suggest_edit/entry_points.md): Entry points
+- [`labyrinthe::books::word`](../word/README.md): Word round trip
+- [`labyrinthe::books::word::export::anchors`](../word/export/anchors.md): Anchors

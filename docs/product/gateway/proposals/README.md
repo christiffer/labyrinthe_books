@@ -45,3 +45,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::site::suggest_edit`](../../site/suggest_edit/README.md): Suggest an edit
 - [`labyrinthe::books::mcp::write`](../../mcp/write/README.md): Write tools
+- [`labyrinthe::books::word`](../../word/README.md): Word round trip

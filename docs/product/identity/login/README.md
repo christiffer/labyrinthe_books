@@ -44,3 +44,4 @@ Features that use or depend on this one.
 - [`labyrinthe::books::site::suggest_edit::report_issue`](../../site/suggest_edit/report_issue.md): Report a problem
 - [`labyrinthe::books::gateway::proposals`](../../gateway/proposals/README.md): Proposals
 - [`labyrinthe::books::mcp::auth`](../../mcp/auth.md): MCP authorization
+- [`labyrinthe::books::word::import::upload`](../../word/import/upload.md): Upload

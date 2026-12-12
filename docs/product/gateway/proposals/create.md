@@ -43,3 +43,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::site::suggest_edit::submit`](../../site/suggest_edit/submit.md): Submit a suggestion
 - [`labyrinthe::books::mcp::write::propose_change`](../../mcp/write/propose_change.md): propose_change
+- [`labyrinthe::books::word::import::apply`](../../word/import/apply.md): Apply

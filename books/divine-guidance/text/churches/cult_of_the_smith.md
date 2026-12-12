@@ -46,7 +46,7 @@ We have brought together the ancient wisdom of the shaman together with the skil
 
 This is just the beginning of what we shall teach you. You shall begin your training as apprentices, sometimes it will be hard, there will be much labour and learning, but it will be worth it. Some of you will become Journeymen, some, perhaps, even more....
 
-*Part of a speech delivered at a meeting of the Church, sometimes Cult, of the Smith, overheard by agent [Name removed for Imperial security] IM1002.*
+*Part of a speech delivered at a meeting of the Church, sometimes Cult, of the Smith, overheard by agent [Name removed for Imperial security] IM 1002.*
 
 **Report reads as follows:** The Church appears to conform to a rigid hierarchy. On emergence some members of the Inquisition suggested that this may even be a Black Guild, however after close inspection of their rites and the miracles they utilise, it was decided that this is not the case. The church is very secretive, but it has been discerned that the rank structure is as follows: Apprentice, leading to Journeyman, leading to Master. There is, at present, only one known Grand Master, a man called Leto, living in Halgar. It is unknown whether there are others, or even if there are allowed to be more.
 

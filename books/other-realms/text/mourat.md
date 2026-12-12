@@ -122,7 +122,7 @@ The touch of Decadence also changed their bodies so that they were no longer sub
 
 Unfortunately, this secret was too much for all but the most enlightened and aware. Most of the Decadent are like the [nightsoil](#evolution-races:nightsoil) of [Thimon](#world-of-primus-book-two:thimon) or [Bildteve](#world-of-primus-book-two:bildteve), shadows of their former selves. Stronger men and women however retained their personalities and intellect and accepted and championed the cause that had been presented to them, seeking to free their friends and family from an eternity of bonded slavery to jumped-up animal spirits.
 
-During the War of the Realm their leader and originator was Puchal, who slew the realm spirit of Mourat and wrested the power of belief from the people touched by his power. He was killed in Mai 1009 by the Champions of the Golden Throne, leaving the Decadent leaderless. Many of them remain however, and the stronger ones amongst them guide and direct the weaker such that they remain a formidable force, fighting for the freedom of their loved ones who are too blind to see that they are trapped.
+During the War of the Realm their leader and originator was Puchal, who slew the realm spirit of Mourat and wrested the power of belief from the people touched by his power. He was killed in Mai IM 1009 by the Champions of the Golden Throne, leaving the Decadent leaderless. Many of them remain however, and the stronger ones amongst them guide and direct the weaker such that they remain a formidable force, fighting for the freedom of their loved ones who are too blind to see that they are trapped.
 
 *The rules for characters from Mourat are in* [Evolution (Races)](#evolution-races:mourat).
 

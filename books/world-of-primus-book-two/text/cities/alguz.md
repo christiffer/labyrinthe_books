@@ -174,13 +174,13 @@ At the end of Amora's reign the city was one of the weaker cities in the Empire.
 
 #### Talthar Manifests
 
-The Church of Talthar established itself within the city with the blessing of Houses Omacron and Saul. This led to the construction of the Great Cathedral, and by the end of 1002 the faith the citizens had in Talthar and the hope he gave them caused his presence to be felt and he became the first Divinity to manifest his power on Primus in over a century.
+The Church of Talthar established itself within the city with the blessing of Houses Omacron and Saul. This led to the construction of the Great Cathedral, and by the end of IM 1002 the faith the citizens had in Talthar and the hope he gave them caused his presence to be felt and he became the first Divinity to manifest his power on Primus in over a century.
 
 #### The Blade Wind
 
 This hope was short lived however as the Spiter turned his eye to the city, seeing it as a pivotal point in his war. A great prophecy said that a battle for Alguz would determine the fate of the War with the Foe. And so he launched a great ritual assault on the city.
 
-Mercenaries tried to halt this but were unable to find its source. The ritual lasted a clear year, but the city endured. In March 1004 the ritualists were finally located in the Brandins and put to the sword and the city began the long work of repair.
+Mercenaries tried to halt this but were unable to find its source. The ritual lasted a clear year, but the city endured. In March IM 1004 the ritualists were finally located in the Brandins and put to the sword and the city began the long work of repair.
 
 #### The Return of the Barge Masters
 
@@ -192,21 +192,21 @@ Over the next year the City's markets grew and prosperity returned, again.
 
 #### Geld with the Tribes
 
-As the city's prosperity returns the tribes of the north began to turn an eye to it. Some sought to trade the furs they gathered in hunting for food and the finer things in life. Others were less inclined to be reasonable. Seeing this danger Galdor and Watching Owl sought to form a truce with the tribes, and a Geld was formed in 1005. Slowly this Geld led to closer relationships with the tribes, and a friendship born of trust was formed.
+As the city's prosperity returns the tribes of the north began to turn an eye to it. Some sought to trade the furs they gathered in hunting for food and the finer things in life. Others were less inclined to be reasonable. Seeing this danger Galdor and Watching Owl sought to form a truce with the tribes, and a Geld was formed in IM 1005. Slowly this Geld led to closer relationships with the tribes, and a friendship born of trust was formed.
 
-#### Joining Heaven 1008
+#### Joining Heaven IM 1008
 
-At the end of 1008 the faith in Talthar had grown so much that during the Final Dawn celebrations his presence was called to the land and it washed over it. The power of the Empress, and the Realm of Glass, was pushed back. The City, and its land, became part of Heaven.
+At the end of IM 1008 the faith in Talthar had grown so much that during the Final Dawn celebrations his presence was called to the land and it washed over it. The power of the Empress, and the Realm of Glass, was pushed back. The City, and its land, became part of Heaven.
 
 The people rejoiced, even though many of the Guilds' rituals ceased to function. The result was the guilds turned to the Artisans and began to use their techniques. While slower they proved sturdy and effective.
 
 However not all were happy. The Nobility complained they had not been spoken to, some even said it was theft. The Senate declared it to be an Attack on the Empress.
 
-What followed was threat and discussion until the Dawn of 1009 when a ritual was enacted to return the City to the Realm of Glass. However, through the congruent actions of the Talthari at the same time, Heaven's touch remains and is felt by all.
+What followed was threat and discussion until the Dawn of IM 1009 when a ritual was enacted to return the City to the Realm of Glass. However, through the congruent actions of the Talthari at the same time, Heaven's touch remains and is felt by all.
 
-#### The Myron Attacks 1009 to 1015
+#### The Myron Attacks IM 1009 to IM 1015
 
-In March 1009 the Empire detected the gathering of Myronese forces at the top of the Icewater pass. It seemed the City had finally decided to move against the Empire.
+In March IM 1009 the Empire detected the gathering of Myronese forces at the top of the Icewater pass. It seemed the City had finally decided to move against the Empire.
 
 As the closest city, despite, or perhaps because of, the issues with the Realm of Glass, the Empire moved the majority of its Legions into Alguz, taking almost all of the Western Quarter over.
 

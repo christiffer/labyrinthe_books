@@ -26,7 +26,7 @@ The Western Quarter is perhaps what makes Scarlene unique. The majority of the T
 
 ### Religion
 
-Under the Governorship of Gysmo in the early years of the Third Age the city made an effort to set aside the normal bickering of faiths and instituted the Scarlene Accords. Any faith wishing a temple within the city had to sign up to these accords. The Accords were a broad pledge to deal with issues with words and not violence. Until the Void War of 1002 this led to the strange sight of the Morgoth Cathedral sitting across the street from the Shaehan Temple. Despite his retirement the Accords have remained in place and continue to provide a degree of stability in the city with the people viewing them as a welcome barrier against the overbearing effects of religion across the Empire. The result is people tend to follow more than one religion in the city.
+Under the Governorship of Gysmo in the early years of the Third Age the city made an effort to set aside the normal bickering of faiths and instituted the Scarlene Accords. Any faith wishing a temple within the city had to sign up to these accords. The Accords were a broad pledge to deal with issues with words and not violence. Until the Void War of IM 1002 this led to the strange sight of the Morgoth Cathedral sitting across the street from the Shaehan Temple. Despite his retirement the Accords have remained in place and continue to provide a degree of stability in the city with the people viewing them as a welcome barrier against the overbearing effects of religion across the Empire. The result is people tend to follow more than one religion in the city.
 
 ### Law and Order
 
@@ -94,7 +94,7 @@ A large amount of the estates around Scarlene are held by House Hylos, and given
 
 While they are drawn from all walks of life within the city the majority, as is common, come from the less fortunate within the southern quarter, though a remarkable number of market traders are loyal servants of the City Spirit acting as its eyes and ears across the city.
 
-In early 1018 the Kallah Lord of the City Spirit bound to Certizal was engaged in battle and fled the city after slaughtering those opposed to him. His whereabouts remain unknown, but he has sworn vengeance on the Kallah and City of Scarlene.
+In early IM 1018 the Kallah Lord of the City Spirit bound to Certizal was engaged in battle and fled the city after slaughtering those opposed to him. His whereabouts remain unknown, but he has sworn vengeance on the Kallah and City of Scarlene.
 
 As it stands no-one claims the mantle of Kallah Lord, and the City Spirit remains a mystery, though the Kallah are certain one is present in the city as they can feel their presence.
 
@@ -118,7 +118,7 @@ A quaint, almost idyllic, village. It sits on a small river and is dominated by 
 
 #### County of Lochmere
 
-A Barony drawn to Scarlene from the Mittlenacht in 1012 by Petulia Hylos. The people had spent a hundred years in the ’Nacht so are hardy folk. The land is now expanding, and has been recognised as a County. It is rapidly turning into a thriving farming estate and the village within is growing.
+A Barony drawn to Scarlene from the Mittlenacht in IM 1012 by Petulia Hylos. The people had spent a hundred years in the ’Nacht so are hardy folk. The land is now expanding, and has been recognised as a County. It is rapidly turning into a thriving farming estate and the village within is growing.
 
 #### Farthing Reach
 
@@ -164,7 +164,7 @@ The city has been a hive of mercenary activity over the Third Age, exploring the
 
 #### The Scarlene Accords
 
-Established in 1001 by Governor Gysmo all faiths wishing a place of worship in the city, or to preach, must be signed to the Accords. They are an agreement that no violence will take part between faiths within the city, and they will keep their actions to words rather than attacking each other. It has allowed the city to become a hub of religion and scholars debate the merits of each faith and how it impacts in the world in the University.
+Established in IM 1001 by Governor Gysmo all faiths wishing a place of worship in the city, or to preach, must be signed to the Accords. They are an agreement that no violence will take part between faiths within the city, and they will keep their actions to words rather than attacking each other. It has allowed the city to become a hub of religion and scholars debate the merits of each faith and how it impacts in the world in the University.
 
 #### Gysmo's Watching
 
@@ -172,20 +172,20 @@ As Gysmo's presence in the mercenary world reduced he began to cast his watching
 
 #### Destruction of the Cathedral of the Void
 
-A key moment of the War of the Void (IM1002). Maxinder Hylos, the High Priest of the Void Lord, sealed the temple and had it surrounded by the 28th Legion. The building's ritual protections were lowered and it was burnt to the ground. Many have been puzzled why Hylos took this action, siding with the Lady of the Stars to ensure the defeat and death of his Lord. The most common is that the Voidal God had become a threat to the Empire and Hylos chose his loyalty to Blood over Faith.
+A key moment of the War of the Void (IM 1002). Maxinder Hylos, the High Priest of the Void Lord, sealed the temple and had it surrounded by the 28th Legion. The building's ritual protections were lowered and it was burnt to the ground. Many have been puzzled why Hylos took this action, siding with the Lady of the Stars to ensure the defeat and death of his Lord. The most common is that the Voidal God had become a threat to the Empire and Hylos chose his loyalty to Blood over Faith.
 
 #### Attack by the Foe
 
-The first military threat of the Third Age to the city came in 1009. The great pirate ships of the Foe sailed from the Sunless with the garish Duidoin colours, or the horrific masts of the Ggrutuck. They found a city lacking sea based defence and easily breached the port, but the city had been prepared and when they entered their escape was prevented by sinking two great Galleons in the entrance to the port and the Foe trapped in the port were slowly defeated by the gathered forces of the Empire.
+The first military threat of the Third Age to the city came in IM 1009. The great pirate ships of the Foe sailed from the Sunless with the garish Duidoin colours, or the horrific masts of the Ggrutuck. They found a city lacking sea based defence and easily breached the port, but the city had been prepared and when they entered their escape was prevented by sinking two great Galleons in the entrance to the port and the Foe trapped in the port were slowly defeated by the gathered forces of the Empire.
 
 #### Rise of Certizal
 
-Over the Dawn of 1014 Mercenaries ensured that Certizal, Shadow of the First Evil, ascended to Godhood within Scarlene. Moving beyond a simple powerful and ancient Demon his manifestation in Scarlene changed the city. The Blessings of Gysmo crumbled and faded, the nature of the City Spirit shifted and fell into service.
+Over the Dawn of IM 1014 Mercenaries ensured that Certizal, Shadow of the First Evil, ascended to Godhood within Scarlene. Moving beyond a simple powerful and ancient Demon his manifestation in Scarlene changed the city. The Blessings of Gysmo crumbled and faded, the nature of the City Spirit shifted and fell into service.
 
 At every turn people's efforts to thwart Certizal were countered, or found wanting. It was an effort of small steps. A counter here, a shrine destroyed there, until eventually it became possible to strike at the heart of the problem.
 
-At the end of 1017 the Guardians of the Cosmic Balance interceded and ensured that Certizal's power was driven from the city, and cast beyond the borders of the Empire.
+At the end of IM 1017 the Guardians of the Cosmic Balance interceded and ensured that Certizal's power was driven from the city, and cast beyond the borders of the Empire.
 
-This weakening allowed the City Spirit to be slain in early 1018.
+This weakening allowed the City Spirit to be slain in early IM 1018.
 
 While Certizal remains strong his influence no longer passes through every aspect of the city's life.

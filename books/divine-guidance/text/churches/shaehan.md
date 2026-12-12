@@ -66,7 +66,7 @@ In this way although I strive to protect all people I appreciate that it is the 
 
 As months and years passed the Templers and I found differing goals and many of them returned to their homelands to protect their families more directly. Our journeys were far from over, many lands were travelled to, many people saved but by no means all. The cost began to tell on Gysmo and he sought to settle somewhat himself. He spent more and more time in Scarlene slowly honing his skills to protect the people of the city and yet he did not forget those beyond. This is where I truly begin, for he created me from his own essence such that I could travel in his stead to aid those of the Empire and further a field. In this act he slowly attuned himself to the city so that he could channel more of our Ladies strength through me.
 
-As of the end of IM1002 he truly became part of Scarlene though he is still there watching over us and probably always will be. There are still things he must do, things that he would see undone and to that end I continue to work in Shaehan's name both as his form in Scarlene and beyond. So where does that leave our concept of the church of Shaehan?
+As of the end of IM 1002 he truly became part of Scarlene though he is still there watching over us and probably always will be. There are still things he must do, things that he would see undone and to that end I continue to work in Shaehan's name both as his form in Scarlene and beyond. So where does that leave our concept of the church of Shaehan?
 
 The church is a distinct set of individuals each with their own strengths and beliefs formed from the very effort of their faith. Some choose a more martial path in the defense from the supernatural; undead, demons and suchlike. Others steer more towards the strictly non militant path which is certainly our choice. I would like to think that Gysmo has had an impact in the tendency of the views towards the non militant end of the scale.
 
@@ -81,7 +81,7 @@ May you live in Peace
 ### Holy Days
 
 20th Februar ~ Reformation Day [High Holy Day]\
-*This day in IM990, the church of Shallya was reformed, 300 years after its priests in Labyrinthia were destroyed.*
+*This day in IM 990, the church of Shallya was reformed, 300 years after its priests in Labyrinthia were destroyed.*
 
 3rd Juon ~ Illumination Day [Holy Day]\
 *The birthday of Torwin, Celestial High Priestess and Founder of the Church of Shaehan. Date is as near as can be calculated.*

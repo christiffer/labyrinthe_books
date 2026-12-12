@@ -21,7 +21,7 @@
 
 **To:** Spiratus Watching Owl\
 **From:** Inquisitorial agent Maxian Greensby\
-**Date:** 3rd Aiprus IM998
+**Date:** 3rd Aiprus IM 998
 
 My Lord Spiratus,
 

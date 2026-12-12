@@ -124,7 +124,7 @@ To the north of Gothiel, even beyond the Greenwood, is Ockley Village which is t
 
 #### Magefold Mount
 
-Newly arrived, even for the city. The village sits to the west of the city, on what was once the borders of Kessleharn and Seval. It was drawn back from the Mittlenacht by the efforts of the Catskinners in 1013. It is slowly integrating with the city as a whole. The village is home to a Shrine to the Dead Heroes, though over-all is filled with nice people. The village is watched by an angel, though the village calls it a hero, that assaults any undead that approach. It is also believed to be hunting the Great Black Anchor. The village is popular with the city's ritualists as it sits on a well of raw elemental power that can be used to enact rites.
+Newly arrived, even for the city. The village sits to the west of the city, on what was once the borders of Kessleharn and Seval. It was drawn back from the Mittlenacht by the efforts of the Catskinners in IM 1013. It is slowly integrating with the city as a whole. The village is home to a Shrine to the Dead Heroes, though over-all is filled with nice people. The village is watched by an angel, though the village calls it a hero, that assaults any undead that approach. It is also believed to be hunting the Great Black Anchor. The village is popular with the city's ritualists as it sits on a well of raw elemental power that can be used to enact rites.
 
 #### Upman Lowing
 
@@ -148,18 +148,18 @@ As a young city the events of the Third Age are almost the entire history of Got
 
 #### Silverfolk Attack
 
-This first challenge to face the city came in late 1007. A great force of silverfolk arrived to attack the city. The force masses not far from the gates seeking to gain vengeance for the acts of the Church of the Lady of the Stars in the past. The skirmishes lasted several months before an outright assault was attempted. The silverfolk were cut down to a man before they even had a chance to lay siege to the city proper.
+This first challenge to face the city came in late IM 1007. A great force of silverfolk arrived to attack the city. The force masses not far from the gates seeking to gain vengeance for the acts of the Church of the Lady of the Stars in the past. The skirmishes lasted several months before an outright assault was attempted. The silverfolk were cut down to a man before they even had a chance to lay siege to the city proper.
 
 #### Magefold Appears
 
-It was early summer in 1013 when [Magefold mount](#magefold-mount-history) re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the Mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
+It was early summer in IM 1013 when [Magefold mount](#magefold-mount-history) re-appeared. A village thought lost during the war between Seval and Kessleharn some hundred years ago. The Catskinners were hired by the Inquisition to investigate the situation. It transpired that the village had been cast to the Mittlenacht and lost for all this time. Fortunately the village was returned, and has now begun to integrate with the city.
 
 #### The Pine Attack
 
-Arriving from the North the Pine Warriors arrived in the lands of Gothiel in mid 1013. Part of the invasion force sent from the North to travel to Trollsville and claim the world tree.
+Arriving from the North the Pine Warriors arrived in the lands of Gothiel in mid IM 1013. Part of the invasion force sent from the North to travel to Trollsville and claim the world tree.
 
 The Far Rangers slowed their advance before concerted mercenary action wiped large chunks of the force out. The militia of Gothiel split the pine warriors in to two, those that pressed on and those that sought cover in the Greenwood. Alas those cowering were not ready for the fury of the Lady and a great ritual of fire was cast over the forest seeking out those Pine of evil heart and burning them with the Fires of the Lady's Crucible. A few Pine that did not follow evil remain, keeping mostly to themselves. Some of the lucky ones that survived the fires, if they can be called that, were scorched beyond belief and stalk the Greenwood, hunting lone travellers but mostly trying to avoid being found by the Faithful.
 
 #### Starlight Reigns
 
-It was at the end of 1013, a busy year for the city, that the Church of the Lady empowered the Starlit Throne. A great beacon of the faith. Its presence was felt over the city, and beyond, for two years before it faded. The throne still sits in the Cathedral, a beacon of power and faith.
+It was at the end of IM 1013, a busy year for the city, that the Church of the Lady empowered the Starlit Throne. A great beacon of the faith. Its presence was felt over the city, and beyond, for two years before it faded. The throne still sits in the Cathedral, a beacon of power and faith.

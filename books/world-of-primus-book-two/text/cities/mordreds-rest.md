@@ -84,7 +84,7 @@ While the City received good funding from Nobles when started few decided to set
 
 Of the main houses that did the Squireteaks, led by Lord Squireteak and Meldrose, led by Lord Meldrose, did so because of the city's Warsmiths. Both lead hosts that join the Empire in battle when required, or travel to the edges to deal with incursions by Tribals or other threats. Outside of winter neither of the Lords spends much time in the Rest, instead on the campaign trail with their men. Both houses however support the Knights, and the Empire, and count many that have been trained by the Knights in their ranks.
 
-House Bless is a farming house, responsible for a large amount of the farmland around the city. The young Lord, that inherited from his father in 1009, continues his family's traditions and ensures the land is worked, and the land wed annually.
+House Bless is a farming house, responsible for a large amount of the farmland around the city. The young Lord, that inherited from his father in IM 1009, continues his family's traditions and ensures the land is worked, and the land wed annually.
 
 House Havenard. A newly founded Noble house has based itself here after Lord Havenard purchased land from the Empress herself in recognition for his Held's aid in keeping the Empire safe while the Bastion fought Myron.
 
@@ -134,10 +134,10 @@ Set to the east of the city sits the village which is named after the prospector
 
 Mordred's Rest has survived the Third Age better than most cities. Perhaps the defence offered by the Knights of the Land has dissuaded attackers, or perhaps other cities have proved better targets. With that said it has not all been calm and tranquillity.
 
-#### The Knights of Dark Renown and Legend (1004-1009)
+#### The Knights of Dark Renown and Legend (IM 1004-IM 1009)
 
 A rip appeared in the heart of the ’Rest, a portal to Legend. A squire from the Knights within Legend, a man called the Keeper of the Ways, arrived seeking aid. It seems that in the years since the Knights had last travelled there Imrazil had been attacked and the land was falling into the hands of the Knights of Dark Renown. While the battle was mostly fought in Legend Mordred's Rest felt its presence. Over the five years of conflict the city sent weapons, and food, to Jayrek's Stand in Legend to aid in the battle.
 
-The village of Am Na Nog was also saved from the Witches of Legend in 1006 and now forms a key part of the city's rural lands.
+The village of Am Na Nog was also saved from the Witches of Legend in IM 1006 and now forms a key part of the city's rural lands.
 
-With the defeat of the Knights of Dark Renown in late 1009 Legend became a place of trade and travel.
+With the defeat of the Knights of Dark Renown in late IM 1009 Legend became a place of trade and travel.

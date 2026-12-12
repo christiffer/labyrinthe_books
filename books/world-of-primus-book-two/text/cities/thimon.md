@@ -18,7 +18,7 @@ The north of the city is home to the slums. When the Rat Wars happened people lo
 
 The west of the city is virtually empty. Old homes lie unused and in decay, those that can afford to move here do and live in relative luxury. In recent years the City and its Nobility has started repairing these homes so those that wish to can move out of the slums in the north, but it is a slow process and one that will take over a decade to complete.
 
-The south of the city lies in ruins. Craters cover many of the streets and while some live here it is not many. The explosion caused by the Rats in 1003 laid waste to the city, bringing down tunnels and causing most of the quarter to collapse or become unsafe.
+The south of the city lies in ruins. Craters cover many of the streets and while some live here it is not many. The explosion caused by the Rats in IM 1003 laid waste to the city, bringing down tunnels and causing most of the quarter to collapse or become unsafe.
 
 Beneath the city sits the tunnels of the Rats. Strangely people seem to have come to accept them, and allow them to remain despite all the suffering they caused. Perhaps because they realised war would bring more suffering, or perhaps because the majority of the survivors had sided with the city during the War against their kin.
 
@@ -86,7 +86,7 @@ The third main house within the city is Ultrecht. Their main presence is within 
 
 ### The Kallah of the City
 
-Some of the most public Kallah across the Empire. They are relatively open about who they are, and can easily be found around the city. They are, however, secretive about their City Spirit after the death of Kith Kaharn in IM1008 as he was ascending to the role of City Spirit.
+Some of the most public Kallah across the Empire. They are relatively open about who they are, and can easily be found around the city. They are, however, secretive about their City Spirit after the death of Kith Kaharn in IM 1008 as he was ascending to the role of City Spirit.
 
 ### Attitudes to Mercenaries
 
@@ -98,7 +98,7 @@ While not the Heartlands the city has a fair share of villages and towns about i
 
 #### Crawley Rest
 
-A peaceful and quiet village for its part. It came to prominence in 1013 when it was used by the 138th as a staging point to move troops towards the city before taking control of it. Since the coup was put down the village has been closely watched, for fear it will again be used for action against the city.
+A peaceful and quiet village for its part. It came to prominence in IM 1013 when it was used by the 138th as a staging point to move troops towards the city before taking control of it. Since the coup was put down the village has been closely watched, for fear it will again be used for action against the city.
 
 #### Glowery's
 
@@ -110,7 +110,7 @@ The largest farm in Thimon, while classed as a village it is actually more like 
 
 #### Lost Miser
 
-Named after the village of Miser that was part of Thimon until 970 when a rockfall buried the village, killing over half the people that lived there. The survivors moved a short distance down the road and rebuilt their homes and started anew. Now, as then, they mine into the Brandins for metal ores, and occasionally gems.
+Named after the village of Miser that was part of Thimon until IM 970 when a rockfall buried the village, killing over half the people that lived there. The survivors moved a short distance down the road and rebuilt their homes and started anew. Now, as then, they mine into the Brandins for metal ores, and occasionally gems.
 
 #### Lowy's Keep
 
@@ -146,14 +146,14 @@ The Rat War is covered in more detail elsewhere, but it left its mark on the cit
 
 #### Resurrection of Kith Kaharn
 
-In late IM1007 word reached the city that some rats had taken action to return Kith Kaharn to life. He was returned as the voice of Slavik, their creator, their father, and their saviour.
+In late IM 1007 word reached the city that some rats had taken action to return Kith Kaharn to life. He was returned as the voice of Slavik, their creator, their father, and their saviour.
 
 #### The Final Death of Kith Kaharn
 
-As the Dawn of IM1008 closed in the Rats had gathered, intent of proclaiming Kith Kaharn the new City Spirit of Thimon, and gaining the home he had promised them. As the ceremony began, and the Dawn started, a brutal assault began. Appearing in a blur a pair of twisted creatures arrived and began slaughtering all present to reach their target, Kith himself. Despite the power he held Kith was no match for these beings and was easily slain. The creatures left over 100 rats dead before they were finally slain. Potent assassins sent to prevent the rise of Kith Kaharn once more.
+As the Dawn of IM 1008 closed in the Rats had gathered, intent of proclaiming Kith Kaharn the new City Spirit of Thimon, and gaining the home he had promised them. As the ceremony began, and the Dawn started, a brutal assault began. Appearing in a blur a pair of twisted creatures arrived and began slaughtering all present to reach their target, Kith himself. Despite the power he held Kith was no match for these beings and was easily slain. The creatures left over 100 rats dead before they were finally slain. Potent assassins sent to prevent the rise of Kith Kaharn once more.
 
 #### The 138th Legion
 
-As 1013 came to end the city was placed under martial law by the 138th Legion led by Captain Alexander Ross. Key structures in the city were taken by the Legion, and aided by a group of Ratfolk they sought to use the city as the basis for an attack on the Senate and the Nobility. They enacted several rituals of domination to control the Watch, Militia, and the peasantry. The legion even enacted rituals to tie their lives to the Nightsoil's rituals of resurrection so they could not be defeated.
+As IM 1013 came to end the city was placed under martial law by the 138th Legion led by Captain Alexander Ross. Key structures in the city were taken by the Legion, and aided by a group of Ratfolk they sought to use the city as the basis for an attack on the Senate and the Nobility. They enacted several rituals of domination to control the Watch, Militia, and the peasantry. The legion even enacted rituals to tie their lives to the Nightsoil's rituals of resurrection so they could not be defeated.
 
 Fortunately mercenaries arrived within the city and they managed to disrupt these rituals, and defeat the legion. The result however was a Kallah that became even more rabidly loyal to the Empire, and the City.

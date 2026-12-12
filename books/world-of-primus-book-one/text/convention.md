@@ -89,7 +89,7 @@ Its original form is believed to be:
 *To thy Peon be Guiding*\
 *To thyself be True*
 
-In 544 Isembard Daerk offered a slightly different translation that came into common use:
+In IM 544 Isembard Daerk offered a slightly different translation that came into common use:
 
 *To thy Elder thou shalt be Respectful and be Obedient*\
 *To thy Charges thou shalt be Nurturing and be Protective*\
@@ -99,7 +99,7 @@ In 544 Isembard Daerk offered a slightly different translation that came into co
 *To thy parents thou shalt be true and attentive*\
 *To thyself thou shalt be proud of thy victories*
 
-In 866 Duke Be'Akris offered a third translation, and also copied it into the common tongue earning the anger of his peers as they saw this as weakening their hold on power.
+In IM 866 Duke Be'Akris offered a third translation, and also copied it into the common tongue earning the anger of his peers as they saw this as weakening their hold on power.
 
 *All who live within our lands shall know two things,*\
 *That those who are their Regnant shall seek to care and protect them,*\
@@ -123,7 +123,7 @@ Parval-Regnant: The Regnant of a Parvus who is also Parvus in a connected matter
 Judicare Nobilis: Criticizing the Nobility\
 Diem Dicere: The judgment of a Noble on a civil matter
 
-At the Final Dawn of 1017 the Great Freedom was changed again. The rituals of the Amber Duke had caused Primus to believe it was once more the First Age. To change this an act of significance was settled upon, approved by Chancellor Theodore Be'Akris, and written by Earl Benkasifa Rapendour, Marquis Ruben Edwige, and Baron Tarquin Stoneheart it now reads:
+At the Final Dawn of IM 1017 the Great Freedom was changed again. The rituals of the Amber Duke had caused Primus to believe it was once more the First Age. To change this an act of significance was settled upon, approved by Chancellor Theodore Be'Akris, and written by Earl Benkasifa Rapendour, Marquis Ruben Edwige, and Baron Tarquin Stoneheart it now reads:
 
 *Those that enter the Realm of Glass shall be welcome but be expected to follow the Great Freedom;*\
 *To your Younger be Supportive*\

@@ -24,7 +24,7 @@ During the reign of the Spider Queen Nevirus were seen as a weak house. They hel
 
 The departure of the Spider Queen and the houses fleeing to Dem'Oristel left a void under Deci, and Eli'Qa was prepared to claim the power. She quickly declared loyalty for Nysh'aqal and began playing the other houses off against each other.
 
-At the Dawn of 1014 they agreed to support the taking of Deci with House Murbas and House Tor'Jarl but insisted none of the Houses of the Undercity ruled, bringing the compromise of Magus Valaine.
+At the Dawn of IM 1014 they agreed to support the taking of Deci with House Murbas and House Tor'Jarl but insisted none of the Houses of the Undercity ruled, bringing the compromise of Magus Valaine.
 
 The only problem they have is Eli'Qa is old, and because she used fear and treachery to retain her power people are positioning to claim the reins when she falls, so the house could easily fall into infighting and war.
 
@@ -36,7 +36,7 @@ A house of black mages. They have close ties to the Cathedral of the Black Mana 
 
 One of the older houses of the city they predate even the Magiocracies. When the Spider Queen left they immediately slaughtered the Matron and her servants and a new order was established. Seeking power beyond their old ways they turned to the worship of Vaz'karl, the Sword of Darkness; a powerful Demon. He agreed to lend them support in exchange for their worship.
 
-They soon began to gain power and influence, but realised they could achieve little shackled to the limits of the Undercity, and so using the excuse of Argoth's attack upon them they formed an alliance and claimed Deci at the 1014 dawn.
+They soon began to gain power and influence, but realised they could achieve little shackled to the limits of the Undercity, and so using the excuse of Argoth's attack upon them they formed an alliance and claimed Deci at the IM 1014 dawn.
 
 They are currently ruled by the Council of Swords, three powerful Drowe from the house. They always meet in private chambers, and no one knows their true identities apart from each other. Their current leader is called B'lye Murbas
 

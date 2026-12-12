@@ -149,7 +149,7 @@ Celebrates the arrival of winter storms and the season of the Air Dragons most d
 The anniversary of the awakening of the Ivory Drake, after 'The Night Of Cloaking'. Well rested, she sends her arch foes followers into hiding. This day is also rumoured to be the anniversary of 'Darkbane's' final death.
 
 **21st Deeber ~ Longest Night [All Powers True Shadow Day]**\
-The longest night of the year grants more time in the moons grace for those creatures, which would stalk the land, feeding from the citizens of the Empire. On this day the lay folk lie low, and mercenaries cannot move without demands for their services in fighting the undead and servants of black magic. It was also on this day that The Labyrinthian Emperor Michael I was crowned in the 2nd Age IM999. Perhaps not the most auspicious start, and may well have had something to do with the rumours that a dead man was ruling the Empire!
+The longest night of the year grants more time in the moons grace for those creatures, which would stalk the land, feeding from the citizens of the Empire. On this day the lay folk lie low, and mercenaries cannot move without demands for their services in fighting the undead and servants of black magic. It was also on this day that The Labyrinthian Emperor Michael I was crowned in the 2nd Age IM 999. Perhaps not the most auspicious start, and may well have had something to do with the rumours that a dead man was ruling the Empire!
 
 **23rd Deeber ~ Whiteivories Morn [Ebony Faithful Shadow Day]**\
 Dazzling truths send the ebony drakes followers into retreat, as the ivory drake shows her followers the true path …\

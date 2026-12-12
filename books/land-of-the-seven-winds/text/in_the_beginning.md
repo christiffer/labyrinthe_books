@@ -6,7 +6,7 @@ Only during the short lived reign of Michael I did it become clear that his sibl
 
 Little contact has been maintained with the Confederacy. Indeed, contact with the nearest landmass to the Empire was forbidden by Emperor Amora who feared a return of his kin with new, adventurous allies.
 
-They similarly maintained a distance from the deity-rich Empire and the Magiocracial states that became the Southern Baronies. As will be seen, what is now known as the Ishmaic Confederacy is an extremely young 'nation' - bear in mind that the Banished left the coastline of the Empire from Bildteve in 948, a little over half a century ago. They did not find an empty land…
+They similarly maintained a distance from the deity-rich Empire and the Magiocracial states that became the Southern Baronies. As will be seen, what is now known as the Ishmaic Confederacy is an extremely young 'nation' - bear in mind that the Banished left the coastline of the Empire from Bildteve in IM 948, a little over half a century ago. They did not find an empty land…
 
 ## The Banished
 

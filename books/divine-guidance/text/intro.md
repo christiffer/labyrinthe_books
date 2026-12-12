@@ -46,7 +46,7 @@ Be warned, for as you read there is much here that is only truth in as far as we
 
 My observations are just that, my observations, for all my perceived wisdoms and insights I am but a mortal man, and though many mysteries are opened to me by my arts of divination there will always be the shadows at the edge of even my perceptions.
 
-All references to The Final Dawn, unless specifically stated otherwise, refer to the specific period at the end of the second age, the last few days of IM999, now referred to as The High Final Dawn or Grand Final Dawn. A time of great upheaval. A period of time where the Senior Mennihaft declared Inquisitional Law and placed governance of the Empire in the hands of the Inquisition.
+All references to The Final Dawn, unless specifically stated otherwise, refer to the specific period at the end of the second age, the last few days of IM 999, now referred to as The High Final Dawn or Grand Final Dawn. A time of great upheaval. A period of time where the Senior Mennihaft declared Inquisitional Law and placed governance of the Empire in the hands of the Inquisition.
 
 The entries contained within are all correct at the final creation of this tome, it is quite likely of course that over time the information will be superseded and out of date. For more up to date details one is recommended to consult the Imperial Journals. The Volksraad updates its information on a regular basis and changes to the laws and hierarchies of the faiths will be noted.
 

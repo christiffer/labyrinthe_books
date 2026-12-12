@@ -1,0 +1,41 @@
+# Data files
+
+`labyrinthe::books::content::data_files`
+
+| | |
+| --- | --- |
+| Status | Existing |
+| Parent | [`labyrinthe::books::content`](README.md) |
+
+## Overview
+
+Repeated entries (classes, races, powers, post-8th abilities, tables) as one YAML file per entry under `books/<book>/data/`, with prose fields in Markdown.
+
+## User stories
+
+- As a maintainer, I want each entry in a file of its own, so that a change to one entry is a small, reviewable diff.
+
+## Business rules
+
+1. One entry per file; the first line names its schema.
+2. Prose fields are Markdown; other values are structured fields.
+3. `data/_files.yaml` is generated and never edited by hand or by a service.
+
+## Uses
+
+Features it calls or builds on while it runs.
+
+- [`labyrinthe::books::content::schemas`](schemas.md): Schemas. Each file declares and is validated against one.
+
+## Depends on
+
+Features that must be delivered before it can be.
+
+None.
+
+## Used by
+
+Features that use or depend on this one.
+
+- [`labyrinthe::books::content::index`](index/README.md): Content index
+- [`labyrinthe::books::gateway::proposals::new_entry`](../gateway/proposals/new_entry.md): New entries

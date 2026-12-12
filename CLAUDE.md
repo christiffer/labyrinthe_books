@@ -154,6 +154,10 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 
 `GLOSSARY.md` lists setting terms and names that look like typos or inconsistencies but are right ("exostance", "held", "Commisant", "Weregild"). Check it before fixing a word or raising it as a rules question, and add to it when a question settles one.
 
+## Product architecture
+
+`docs/product/` describes the product as a hierarchy of features, one page each, named by FQN (`labyrinthe::books::<area>::<feature>…`, folders following it): overview, user stories, business rules, Uses, Depends on and Used by. It covers what exists and what is planned (the content index, public previews, the gateway, the MCP server, Suggest an edit, the Word round trip). When you add or change a feature, update its page, add a sub-feature rather than overloading a page, and keep Used by in step with the Uses and Depends on that name it.
+
 ## Task Tracking
 
 Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tracks the framework revival and lists the phases in order.

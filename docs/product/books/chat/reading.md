@@ -55,4 +55,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::in_chat`](../suggestions/in_chat.md): Suggesting in chat (planned: Suggestions)

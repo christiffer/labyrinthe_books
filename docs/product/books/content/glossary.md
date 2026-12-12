@@ -48,3 +48,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::chat`](../chat/README.md): Rules in chat (planned: Rules in chat)
+- [`labyrinthe::books::suggestions::before_sending`](../suggestions/before_sending.md): Checks before sending (planned: Suggestions)

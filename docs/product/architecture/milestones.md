@@ -6,6 +6,9 @@ milestones:
   - id: rules_in_chat
     title: Rules in chat
     summary: Players ask their chat assistant about the rules, and it answers from the books themselves, quoting and linking them.
+  - id: suggestions
+    title: Suggestions
+    summary: Anyone suggests a change to the wording of the rules, from chat or from the site, without learning the tools the rules committee uses; each suggestion becomes a proposal for the committee to review.
 uses:
   - labyrinthe::architecture::feature_pages
 depends_on: []
@@ -87,3 +90,32 @@ Changes:
 - [`labyrinthe::books::content::glossary`](../books/content/glossary.md): Glossary
 - [`labyrinthe::books::site`](../books/site/README.md): Web site
 - [`labyrinthe::books::releases`](../books/releases/README.md): Releases
+
+### Suggestions
+
+Anyone suggests a change to the wording of the rules, from chat or from the site, without learning the tools the rules committee uses; each suggestion becomes a proposal for the committee to review.
+
+Adds:
+
+- [`labyrinthe::books::suggestions`](../books/suggestions/README.md): Suggestions (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts`](../books/suggestions/accounts/README.md): Contributor accounts (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::sign_in`](../books/suggestions/accounts/sign_in.md): Signing in (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::contribution_terms`](../books/suggestions/accounts/contribution_terms.md): Contribution terms (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::credit`](../books/suggestions/accounts/credit.md): Credit (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::privacy`](../books/suggestions/accounts/privacy.md): Privacy (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::suspension`](../books/suggestions/accounts/suspension.md): Suspension (planned: Suggestions)
+- [`labyrinthe::books::suggestions::what_can_be_changed`](../books/suggestions/what_can_be_changed.md): What can be changed (planned: Suggestions)
+- [`labyrinthe::books::suggestions::before_sending`](../books/suggestions/before_sending.md): Checks before sending (planned: Suggestions)
+- [`labyrinthe::books::suggestions::in_chat`](../books/suggestions/in_chat.md): Suggesting in chat (planned: Suggestions)
+- [`labyrinthe::books::suggestions::on_the_site`](../books/suggestions/on_the_site.md): Suggesting on the site (planned: Suggestions)
+- [`labyrinthe::books::suggestions::reporting_problems`](../books/suggestions/reporting_problems.md): Reporting a problem (planned: Suggestions)
+- [`labyrinthe::books::suggestions::becoming_a_proposal`](../books/suggestions/becoming_a_proposal.md): Becoming a proposal (planned: Suggestions)
+- [`labyrinthe::books::suggestions::limits`](../books/suggestions/limits.md): Limits (planned: Suggestions)
+
+Changes:
+
+- [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
+- [`labyrinthe::books::site`](../books/site/README.md): Web site
+- [`labyrinthe::books::chat::connecting`](../books/chat/connecting.md): Connecting an assistant
+- [`labyrinthe::books::review::preview`](../books/review/preview.md): Preview
+- [`labyrinthe::books::releases::release_notes`](../books/releases/release_notes.md): Release notes

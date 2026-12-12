@@ -47,4 +47,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions`](../suggestions/README.md): Suggestions (planned: Suggestions)

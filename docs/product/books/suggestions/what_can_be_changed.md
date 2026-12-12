@@ -51,4 +51,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::in_word::tracked_changes`](in_word/tracked_changes.md): Tracked changes (planned: Suggesting in Word)

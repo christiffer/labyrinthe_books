@@ -2,6 +2,7 @@
 fqn: labyrinthe::books::site::navigation
 title: Navigation
 status: existing
+planned_changes: [word]
 uses:
   - labyrinthe::books::print::cover
 depends_on: []
@@ -15,7 +16,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Suggesting in Word |
 | Parent | [`labyrinthe::books::site`](README.md) |
 
 ## Overview
@@ -29,6 +30,7 @@ A list of the books, a page per book with its cover, its download and its chapte
 ## Business rules
 
 1. From any page the reader can reach any book, and any section of the chapter they are reading.
+2. *Planned in Suggesting in Word:* Each book's page offers the book as a Word document, for suggesting changes.
 
 ## Uses
 

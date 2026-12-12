@@ -66,4 +66,5 @@ Features that use or depend on this one.
 - [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
 - [`labyrinthe::books::suggestions`](../suggestions/README.md): Suggestions (planned: Suggestions)
 - [`labyrinthe::books::suggestions::on_the_site`](../suggestions/on_the_site.md): Suggesting on the site (planned: Suggestions)
+- [`labyrinthe::books::suggestions::in_word::download`](../suggestions/in_word/download.md): Downloading a book (planned: Suggesting in Word)
 - [`labyrinthe::books::releases`](../releases/README.md): Releases

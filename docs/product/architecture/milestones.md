@@ -9,6 +9,9 @@ milestones:
   - id: suggestions
     title: Suggestions
     summary: Anyone suggests a change to the wording of the rules, from chat or from the site, without learning the tools the rules committee uses; each suggestion becomes a proposal for the committee to review.
+  - id: word
+    title: Suggesting in Word
+    summary: Contributors download a book as a Word document, make their changes with Track Changes, and upload it; the tracked changes become one suggestion.
 uses:
   - labyrinthe::architecture::feature_pages
 depends_on: []
@@ -119,3 +122,22 @@ Changes:
 - [`labyrinthe::books::chat::connecting`](../books/chat/connecting.md): Connecting an assistant
 - [`labyrinthe::books::review::preview`](../books/review/preview.md): Preview
 - [`labyrinthe::books::releases::release_notes`](../books/releases/release_notes.md): Release notes
+
+### Suggesting in Word
+
+Contributors download a book as a Word document, make their changes with Track Changes, and upload it; the tracked changes become one suggestion.
+
+Adds:
+
+- [`labyrinthe::books::suggestions::in_word`](../books/suggestions/in_word/README.md): Suggesting in Word (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::download`](../books/suggestions/in_word/download.md): Downloading a book (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::uploading`](../books/suggestions/in_word/uploading.md): Uploading changes (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::tracked_changes`](../books/suggestions/in_word/tracked_changes.md): Tracked changes (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::comments`](../books/suggestions/in_word/comments.md): Comments (planned: Suggesting in Word)
+- [`labyrinthe::books::suggestions::in_word::import_report`](../books/suggestions/in_word/import_report.md): Upload report (planned: Suggesting in Word)
+
+Changes:
+
+- [`labyrinthe::books::site::navigation`](../books/site/navigation.md): Navigation
+- [`labyrinthe::books::suggestions`](../books/suggestions/README.md): Suggestions
+- [`labyrinthe::books::suggestions::limits`](../books/suggestions/limits.md): Limits

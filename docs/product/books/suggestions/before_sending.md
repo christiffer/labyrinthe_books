@@ -59,4 +59,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::in_word::import_report`](in_word/import_report.md): Upload report (planned: Suggesting in Word)

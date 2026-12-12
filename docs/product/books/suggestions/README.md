@@ -3,7 +3,8 @@ fqn: labyrinthe::books::suggestions
 title: Suggestions
 status: planned
 milestone: suggestions
-order: [accounts, what_can_be_changed, before_sending, in_chat, on_the_site, reporting_problems, becoming_a_proposal, limits]
+planned_changes: [word]
+order: [accounts, what_can_be_changed, before_sending, in_chat, on_the_site, in_word, reporting_problems, becoming_a_proposal, limits]
 uses:
   - labyrinthe::books::review
 depends_on:
@@ -18,9 +19,9 @@ depends_on:
 
 | | |
 | --- | --- |
-| Status | Planned · Suggestions |
+| Status | Planned · Suggestions · changes planned in Suggesting in Word |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::suggestions::accounts`](accounts/README.md)<br>[`labyrinthe::books::suggestions::what_can_be_changed`](what_can_be_changed.md)<br>[`labyrinthe::books::suggestions::before_sending`](before_sending.md)<br>[`labyrinthe::books::suggestions::in_chat`](in_chat.md)<br>[`labyrinthe::books::suggestions::on_the_site`](on_the_site.md)<br>[`labyrinthe::books::suggestions::reporting_problems`](reporting_problems.md)<br>[`labyrinthe::books::suggestions::becoming_a_proposal`](becoming_a_proposal.md)<br>[`labyrinthe::books::suggestions::limits`](limits.md) |
+| Sub-features | [`labyrinthe::books::suggestions::accounts`](accounts/README.md)<br>[`labyrinthe::books::suggestions::what_can_be_changed`](what_can_be_changed.md)<br>[`labyrinthe::books::suggestions::before_sending`](before_sending.md)<br>[`labyrinthe::books::suggestions::in_chat`](in_chat.md)<br>[`labyrinthe::books::suggestions::on_the_site`](on_the_site.md)<br>[`labyrinthe::books::suggestions::in_word`](in_word/README.md)<br>[`labyrinthe::books::suggestions::reporting_problems`](reporting_problems.md)<br>[`labyrinthe::books::suggestions::becoming_a_proposal`](becoming_a_proposal.md)<br>[`labyrinthe::books::suggestions::limits`](limits.md) |
 
 ## Overview
 
@@ -36,6 +37,7 @@ Anyone can suggest a change to the wording of the rules, from their chat assista
 1. Anyone with an account can suggest a change; only the rules committee accepts one.
 2. A suggestion never changes the books by itself.
 3. Contributors aren't sent updates: they follow a suggestion, if they want to, from the link they are given.
+4. *Planned in Suggesting in Word:* A contributor can also suggest changes by editing a downloaded Word document.
 
 ## Uses
 

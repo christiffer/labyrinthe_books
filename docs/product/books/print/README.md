@@ -60,5 +60,6 @@ Features that use or depend on this one.
 - [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry (planned: Rules in chat)
 - [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
 - [`labyrinthe::books::review::highlighted_changes`](../review/highlighted_changes.md): Highlighted changes
+- [`labyrinthe::books::suggestions::in_word::download`](../suggestions/in_word/download.md): Downloading a book (planned: Suggesting in Word)
 - [`labyrinthe::books::releases`](../releases/README.md): Releases
 - [`labyrinthe::books::conversion::proofreading`](../conversion/proofreading.md): Proofreading

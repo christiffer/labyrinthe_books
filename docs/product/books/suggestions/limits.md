@@ -3,6 +3,7 @@ fqn: labyrinthe::books::suggestions::limits
 title: Limits
 status: planned
 milestone: suggestions
+planned_changes: [word]
 uses:
   - labyrinthe::books::suggestions::accounts
 depends_on: []
@@ -16,7 +17,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Suggestions |
+| Status | Planned · Suggestions · changes planned in Suggesting in Word |
 | Parent | [`labyrinthe::books::suggestions`](README.md) |
 
 ## Overview
@@ -31,6 +32,7 @@ Each account can send only so many suggestions and reports a day, so that a mist
 
 1. An account sends at most 20 suggestions and reports a day.
 2. A contributor who reaches the limit is told when they can send again.
+3. *Planned in Suggesting in Word:* An upload split into several suggestions counts as one against the daily limit.
 
 ## Uses
 

@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md) |
+| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md)<br>[`labyrinthe::books::platform`](platform/README.md)<br>[`labyrinthe::books::gateway`](gateway/README.md)<br>[`labyrinthe::books::mcp`](mcp/README.md) |
 
 ## Overview
 
@@ -65,6 +65,13 @@ Planned work comes in milestones, each building on the one before:
 | Suggestions | Anyone signs in with Google and suggests a change (from chat or from the site) or reports a problem; each suggestion becomes a pull request with a public preview, which the committee fixes up, merges or closes. |
 | Word round trip | Download a chapter as Word, edit with Track Changes, upload: the tracked changes become a suggestion. |
 
+## Decisions
+
+- **GitHub stays the source of truth.** Every change ends in a pull request that the rules committee reviews and merges on GitHub. No service merges or pushes to `main`.
+- **New services run on the homelab Kubernetes cluster**, through its existing ingress. The released site stays on GitHub Pages and can move to the cluster if a feature needs it; the release PDFs stay on GitHub either way.
+- **One gateway, several channels.** The MCP server and later front ends are thin; the business rules live in the gateway.
+- **Reading defaults to the released rules**; the state of `main` is available on request.
+
 
 ## Feature tree
 
@@ -75,6 +82,10 @@ Planned work comes in milestones, each building on the one before:
     - [References](content/references.md) `labyrinthe::books::content::references` (Existing)
     - [Shared content](content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
     - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
+    - [Content index](content/index/README.md) `labyrinthe::books::content::index` (Planned · Read MCP)
+      - [Entries](content/index/entries.md) `labyrinthe::books::content::index::entries` (Planned · Read MCP)
+      - [Editions](content/index/editions.md) `labyrinthe::books::content::index::editions` (Planned · Read MCP)
+      - [Index publishing](content/index/publish.md) `labyrinthe::books::content::index::publish` (Planned · Read MCP)
   - [Build](build/README.md) `labyrinthe::books::build` (Existing)
     - [Toolchain](build/toolchain.md) `labyrinthe::books::build::toolchain` (Existing)
     - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
@@ -87,3 +98,24 @@ Planned work comes in milestones, each building on the one before:
     - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing)
     - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing)
     - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing)
+  - [Platform](platform/README.md) `labyrinthe::books::platform` (Planned · Read MCP)
+    - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP)
+    - [Toolchain image](platform/toolchain_image.md) `labyrinthe::books::platform::toolchain_image` (Planned · Read MCP)
+    - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Read MCP)
+    - [Monitoring](platform/monitoring.md) `labyrinthe::books::platform::monitoring` (Planned · Read MCP)
+  - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Read MCP)
+    - [Gateway API](gateway/api.md) `labyrinthe::books::gateway::api` (Planned · Read MCP)
+    - [Content sync](gateway/content_sync.md) `labyrinthe::books::gateway::content_sync` (Planned · Read MCP)
+    - [Search](gateway/search.md) `labyrinthe::books::gateway::search` (Planned · Read MCP)
+    - [Abuse controls](gateway/abuse_controls/README.md) `labyrinthe::books::gateway::abuse_controls` (Planned · Read MCP)
+      - [Rate limits](gateway/abuse_controls/rate_limits.md) `labyrinthe::books::gateway::abuse_controls::rate_limits` (Planned · Read MCP)
+  - [MCP server](mcp/README.md) `labyrinthe::books::mcp` (Planned · Read MCP)
+    - [MCP endpoint](mcp/server.md) `labyrinthe::books::mcp::server` (Planned · Read MCP)
+    - [Server instructions](mcp/instructions.md) `labyrinthe::books::mcp::instructions` (Planned · Read MCP)
+    - [Read tools](mcp/read/README.md) `labyrinthe::books::mcp::read` (Planned · Read MCP)
+      - [list_books](mcp/read/list_books.md) `labyrinthe::books::mcp::read::list_books` (Planned · Read MCP)
+      - [get_book_outline](mcp/read/get_book_outline.md) `labyrinthe::books::mcp::read::get_book_outline` (Planned · Read MCP)
+      - [search_books](mcp/read/search_books.md) `labyrinthe::books::mcp::read::search_books` (Planned · Read MCP)
+      - [get_entry](mcp/read/get_entry.md) `labyrinthe::books::mcp::read::get_entry` (Planned · Read MCP)
+      - [find_references](mcp/read/find_references.md) `labyrinthe::books::mcp::read::find_references` (Planned · Read MCP)
+      - [get_glossary](mcp/read/get_glossary.md) `labyrinthe::books::mcp::read::get_glossary` (Planned · Read MCP)

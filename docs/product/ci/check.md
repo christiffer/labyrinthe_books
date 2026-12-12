@@ -37,4 +37,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing

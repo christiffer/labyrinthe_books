@@ -35,4 +35,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::mcp::read::get_glossary`](../mcp/read/get_glossary.md): get_glossary

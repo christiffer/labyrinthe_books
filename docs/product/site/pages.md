@@ -36,3 +36,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::ci::check`](../ci/check.md): Check
+- [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing

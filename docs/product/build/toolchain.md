@@ -37,3 +37,5 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::build::pdf`](pdf.md): PDF build
 - [`labyrinthe::books::site::pages`](../site/pages.md): Site pages
+- [`labyrinthe::books::content::index`](../content/index/README.md): Content index
+- [`labyrinthe::books::platform::toolchain_image`](../platform/toolchain_image.md): Toolchain image

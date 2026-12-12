@@ -13,7 +13,7 @@ To read the books, download the PDFs from the [latest release](../../releases/la
     *   `books/lib/`: the template and components every book shares.
     *   `books/site.typ`: the web site, built from the same chapters and data.
 *   `scripts/`: build and comparison scripts, run through Devbox (see below).
-*   `docs/`: design documents, among them the product architecture (`docs/product/`): every feature of the books and of the planned services, by FQN.
+*   `docs/`: design documents, among them the product architecture (`docs/product/`): every feature of the books, by FQN.
 *   `.github/workflows/`: CI and releases.
 
 Each of these folders has a short `README.md` saying what is in it.

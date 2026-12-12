@@ -1,26 +1,34 @@
-# Labyrinthe rulebooks
+---
+fqn: labyrinthe
+title: Labyrinthe
+status: existing
+order: [books, architecture]
+uses: []
+depends_on: []
+---
 
-`labyrinthe::books`
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
+# Labyrinthe
+
+`labyrinthe`
 
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md)<br>[`labyrinthe::books::platform`](platform/README.md)<br>[`labyrinthe::books::gateway`](gateway/README.md)<br>[`labyrinthe::books::mcp`](mcp/README.md) |
+| Sub-features | [`labyrinthe::books`](books/README.md)<br>[`labyrinthe::architecture`](architecture/README.md) |
 
 ## Overview
 
-The Labyrinthe rulebooks as one product: the Typst sources in this repository, and the PDFs and web site built from them.
+Everything built for Labyrinthe, as products: the rulebooks, and the product architecture that describes them and anything built next.
 
 ## User stories
 
-- As a Labyrinthe player, I want the current rules in a form I can read and search, so that I can play by them.
-- As a member of the rules committee, I want every change to arrive as a reviewable pull request with a rendered preview, so that nothing changes the rules without review.
+- As a product owner, I want every Labyrinthe product described the same way, so that I can compare and plan them together.
 
 ## Business rules
 
-1. The repository on GitHub is the single source of truth: every change is a pull request against `main`.
-2. The rules committee reviews and merges, on GitHub.
-3. Rules content stays © The Labyrinthe Club Ltd.
+1. Every product built for Labyrinthe has a place here, with its features under it.
 
 ## Uses
 
@@ -42,7 +50,9 @@ None.
 
 ## How to read these pages
 
-Each feature has a page. Its **FQN** (fully qualified name) is its place in the hierarchy, `labyrinthe::books::<area>::<feature>::<sub-feature>`, in lower-case snake case, and the folders here follow it: a feature with sub-features is a folder with a `README.md`, a leaf is a `.md` file.
+This is the product architecture: what the product does and why, in terms its users and its product owner (for the rulebooks, players and the rules committee) would use. It drives the technical design and implementation, and leaves them out: no file formats, tools, commands or code. If you wouldn't discuss it with a non-technical stakeholder, it belongs in the technical docs (`CLAUDE.md`, the folders' READMEs), not here.
+
+Each feature has a page. Its **FQN** (fully qualified name) is its place in the hierarchy, `labyrinthe::<product>::<area>::<feature>…`, in lower-case snake case, and the folders here follow it: a feature with sub-features is a folder with a `README.md`, a leaf is a `.md` file.
 
 Every page has the same sections:
 
@@ -51,71 +61,48 @@ Every page has the same sections:
 - **Business rules**: what must always hold.
 - **Uses**: features it calls or builds on while it runs.
 - **Depends on**: features that must be delivered before it can be.
-- **Used by**: the reverse of Uses and Depends on. Keep it in step when you change either.
+- **Used by**: the reverse of Uses and Depends on.
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
 
-## Roadmap
-
-Planned work comes in milestones, each building on the one before. A planned feature's **Status** is `Planned` with its milestone. A milestone may also change an existing feature, or one from an earlier milestone: those rules are marked *Planned in <milestone>*, and the feature's status lists the milestones that change it. A milestone places its features wherever they belong in the hierarchy, under existing features too. Numbers in planned rules (limits, retention) are defaults to confirm.
-
-| Milestone | Delivers |
-| --- | --- |
-| Read MCP | A public MCP server for reading, searching and asking about the rules, on a gateway in the homelab cluster, over an index of the books. |
-| Suggestions | Anyone signs in with Google and suggests a change (from chat or from the site) or reports a problem; each suggestion becomes a pull request with a public preview, which the committee fixes up, merges or closes. |
-| Word round trip | Download a chapter as Word, edit with Track Changes, upload: the tracked changes become a suggestion. |
-
-## Decisions
-
-- **GitHub stays the source of truth.** Every change ends in a pull request that the rules committee reviews and merges on GitHub. No service merges or pushes to `main`.
-- **New services run on the homelab Kubernetes cluster**, through its existing ingress. The released site stays on GitHub Pages and can move to the cluster if a feature needs it; the release PDFs stay on GitHub either way.
-- **One gateway, several channels.** The MCP server and later front ends are thin; the business rules live in the gateway.
-- **Reading defaults to the released rules**; the state of `main` is available on request.
-
+Each page starts with a short block of facts: its name, its status and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
 
 ## Feature tree
 
-- [Labyrinthe rulebooks](README.md) `labyrinthe::books` (Existing)
-  - [Rules content](content/README.md) `labyrinthe::books::content` (Existing)
-    - [Data files](content/data_files.md) `labyrinthe::books::content::data_files` (Existing)
-    - [Schemas](content/schemas.md) `labyrinthe::books::content::schemas` (Existing)
-    - [References](content/references.md) `labyrinthe::books::content::references` (Existing)
-    - [Shared content](content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
-    - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing · changes planned in Read MCP)
-    - [Content index](content/index/README.md) `labyrinthe::books::content::index` (Planned · Read MCP)
-      - [Entries](content/index/entries.md) `labyrinthe::books::content::index::entries` (Planned · Read MCP)
-      - [Editions](content/index/editions.md) `labyrinthe::books::content::index::editions` (Planned · Read MCP)
-      - [Index publishing](content/index/publish.md) `labyrinthe::books::content::index::publish` (Planned · Read MCP)
-  - [Build](build/README.md) `labyrinthe::books::build` (Existing)
-    - [Toolchain](build/toolchain/README.md) `labyrinthe::books::build::toolchain` (Existing · changes planned in Read MCP)
-      - [Toolchain image](build/toolchain/image.md) `labyrinthe::books::build::toolchain::image` (Planned · Read MCP)
-    - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
-    - [Changes PDF](build/changes_pdf.md) `labyrinthe::books::build::changes_pdf` (Existing)
-  - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
-    - [Site pages](site/pages.md) `labyrinthe::books::site::pages` (Existing)
-    - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
-  - [Continuous integration](ci/README.md) `labyrinthe::books::ci` (Existing)
-    - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing · changes planned in Read MCP)
-    - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing)
-    - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing)
-    - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing · changes planned in Read MCP)
-  - [Platform](platform/README.md) `labyrinthe::books::platform` (Planned · Read MCP)
-    - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP)
-    - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Read MCP)
-    - [Monitoring](platform/monitoring.md) `labyrinthe::books::platform::monitoring` (Planned · Read MCP)
-  - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Read MCP)
-    - [Gateway API](gateway/api.md) `labyrinthe::books::gateway::api` (Planned · Read MCP)
-    - [Content sync](gateway/content_sync.md) `labyrinthe::books::gateway::content_sync` (Planned · Read MCP)
-    - [Search](gateway/search.md) `labyrinthe::books::gateway::search` (Planned · Read MCP)
-    - [Abuse controls](gateway/abuse_controls/README.md) `labyrinthe::books::gateway::abuse_controls` (Planned · Read MCP)
-      - [Rate limits](gateway/abuse_controls/rate_limits.md) `labyrinthe::books::gateway::abuse_controls::rate_limits` (Planned · Read MCP)
-  - [MCP server](mcp/README.md) `labyrinthe::books::mcp` (Planned · Read MCP)
-    - [MCP endpoint](mcp/server.md) `labyrinthe::books::mcp::server` (Planned · Read MCP)
-    - [Server instructions](mcp/instructions.md) `labyrinthe::books::mcp::instructions` (Planned · Read MCP)
-    - [Read tools](mcp/read/README.md) `labyrinthe::books::mcp::read` (Planned · Read MCP)
-      - [list_books](mcp/read/list_books.md) `labyrinthe::books::mcp::read::list_books` (Planned · Read MCP)
-      - [get_book_outline](mcp/read/get_book_outline.md) `labyrinthe::books::mcp::read::get_book_outline` (Planned · Read MCP)
-      - [search_books](mcp/read/search_books.md) `labyrinthe::books::mcp::read::search_books` (Planned · Read MCP)
-      - [get_entry](mcp/read/get_entry.md) `labyrinthe::books::mcp::read::get_entry` (Planned · Read MCP)
-      - [find_references](mcp/read/find_references.md) `labyrinthe::books::mcp::read::find_references` (Planned · Read MCP)
-      - [get_glossary](mcp/read/get_glossary.md) `labyrinthe::books::mcp::read::get_glossary` (Planned · Read MCP)
+- [Labyrinthe](README.md) `labyrinthe` (Existing)
+  - [Labyrinthe rulebooks](books/README.md) `labyrinthe::books` (Existing)
+    - [Rules content](books/content/README.md) `labyrinthe::books::content` (Existing)
+      - [Book catalogue](books/content/catalogue.md) `labyrinthe::books::content::catalogue` (Existing)
+      - [Structured entries](books/content/entries/README.md) `labyrinthe::books::content::entries` (Existing)
+        - [Entry order](books/content/entries/order.md) `labyrinthe::books::content::entries::order` (Existing)
+      - [Plain-text writing](books/content/writing.md) `labyrinthe::books::content::writing` (Existing)
+      - [Content validation](books/content/validation.md) `labyrinthe::books::content::validation` (Existing)
+      - [Cross-references](books/content/cross_references/README.md) `labyrinthe::books::content::cross_references` (Existing)
+        - [References in print](books/content/cross_references/in_print.md) `labyrinthe::books::content::cross_references::in_print` (Existing)
+        - [References on the site](books/content/cross_references/on_the_site.md) `labyrinthe::books::content::cross_references::on_the_site` (Existing)
+      - [Shared content](books/content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
+      - [Glossary](books/content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
+    - [Presentation](books/presentation/README.md) `labyrinthe::books::presentation` (Existing)
+      - [House style](books/presentation/house_style.md) `labyrinthe::books::presentation::house_style` (Existing)
+      - [Entry layouts](books/presentation/entry_layouts.md) `labyrinthe::books::presentation::entry_layouts` (Existing)
+    - [Printed books](books/print/README.md) `labyrinthe::books::print` (Existing)
+      - [Cover](books/print/cover.md) `labyrinthe::books::print::cover` (Existing)
+      - [Index](books/print/index.md) `labyrinthe::books::print::index` (Existing)
+    - [Web site](books/site/README.md) `labyrinthe::books::site` (Existing)
+      - [Navigation](books/site/navigation.md) `labyrinthe::books::site::navigation` (Existing)
+      - [Search](books/site/search.md) `labyrinthe::books::site::search` (Existing)
+      - [Speed](books/site/speed.md) `labyrinthe::books::site::speed` (Existing)
+    - [Change review](books/review/README.md) `labyrinthe::books::review` (Existing)
+      - [Automatic checks](books/review/checks.md) `labyrinthe::books::review::checks` (Existing)
+      - [Highlighted changes](books/review/highlighted_changes.md) `labyrinthe::books::review::highlighted_changes` (Existing)
+      - [Preview](books/review/preview.md) `labyrinthe::books::review::preview` (Existing)
+    - [Releases](books/releases/README.md) `labyrinthe::books::releases` (Existing)
+      - [Release notes](books/releases/release_notes.md) `labyrinthe::books::releases::release_notes` (Existing)
+    - [Rulebook conversion](books/conversion/README.md) `labyrinthe::books::conversion` (Existing)
+      - [Starting a book](books/conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
+      - [Transcription](books/conversion/transcription.md) `labyrinthe::books::conversion::transcription` (Existing)
+      - [Proofreading](books/conversion/proofreading.md) `labyrinthe::books::conversion::proofreading` (Existing)
+  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
+    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
+    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
+    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)

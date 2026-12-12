@@ -103,7 +103,7 @@ tables:
   - title: Paladin Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Make Healing Balm, Enhanced Reflexes]
       - [Read Spirit Runes and Utilise Goodly Scrolls, Utilise Goodly Spirit Item]
     after: |-

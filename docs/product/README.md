@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books
+title: Labyrinthe rulebooks
+status: existing
+order: [content, presentation, print, site, review, releases, conversion]
+uses: []
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Labyrinthe rulebooks
 
 `labyrinthe::books`
@@ -54,9 +65,11 @@ Every page has the same sections:
 - **Business rules**: what must always hold.
 - **Uses**: features it calls or builds on while it runs.
 - **Depends on**: features that must be delivered before it can be.
-- **Used by**: the reverse of Uses and Depends on. Keep it in step when you change either.
+- **Used by**: the reverse of Uses and Depends on.
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
+
+Each page starts with a short block of facts: its name, its status and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
 
 ## Feature tree
 

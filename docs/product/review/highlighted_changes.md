@@ -1,3 +1,15 @@
+---
+fqn: labyrinthe::books::review::highlighted_changes
+title: Highlighted changes
+status: existing
+uses:
+  - labyrinthe::books::print
+  - labyrinthe::books::content::shared_content
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Highlighted changes
 
 `labyrinthe::books::review::highlighted_changes`

@@ -1,3 +1,15 @@
+---
+fqn: labyrinthe::books::content::writing
+title: Plain-text writing
+status: existing
+uses:
+  - labyrinthe::books::content::cross_references
+  - labyrinthe::books::content::shared_content
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Plain-text writing
 
 `labyrinthe::books::content::writing`

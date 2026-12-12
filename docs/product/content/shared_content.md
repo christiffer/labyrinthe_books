@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books::content::shared_content
+title: Shared content
+status: existing
+uses:
+  - labyrinthe::books::content::cross_references
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Shared content
 
 `labyrinthe::books::content::shared_content`

@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books::content
+title: Rules content
+status: existing
+order: [catalogue, entries, writing, validation, cross_references, shared_content, glossary]
+uses: []
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Rules content
 
 `labyrinthe::books::content`

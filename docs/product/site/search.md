@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books::site::search
+title: Search
+status: existing
+uses:
+  - labyrinthe::books::site::navigation
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Search
 
 `labyrinthe::books::site::search`

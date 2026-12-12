@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books::review
+title: Change review
+status: existing
+order: [checks, highlighted_changes, preview]
+uses: []
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Change review
 
 `labyrinthe::books::review`

@@ -6,6 +6,7 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `site.sh`: builds the web site into `build/site/` (`devbox run site`), with WebP copies of the covers and WOFF2 fonts in place of the originals (#172).
 - `env.sh`: settings and helpers `build.sh`, `site.sh` and `changes.sh` share (edition, date, font path, the book list in the order of `books/_order.yaml`, checked to name every book, and compiling several books at once).
 - `generate.sh`: writes each book's `data/_files.yaml` (`devbox run generate`).
+- `product.sh` and `product.py`: check the product architecture pages (`docs/product/`) against `docs/product/page.schema.json` and each other, and write their generated parts from their front matter (`devbox run product`; `--check` in CI and only reports).
 - `check-schemas.sh`: validates data files against their schemas (pre-commit and CI).
 - `compare.sh`: compares rendered pages with another git ref (`devbox run compare`). CI passes it the PDFs the check built (`HEAD_DIR`).
 - `changes.sh` and `changes.py`: build PDFs with the rules changes since a release highlighted (`devbox run changes`).

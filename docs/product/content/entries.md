@@ -1,3 +1,15 @@
+---
+fqn: labyrinthe::books::content::entries
+title: Structured entries
+status: existing
+uses:
+  - labyrinthe::books::content::validation
+  - labyrinthe::books::content::writing
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Structured entries
 
 `labyrinthe::books::content::entries`

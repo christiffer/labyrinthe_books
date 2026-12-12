@@ -1,3 +1,18 @@
+---
+fqn: labyrinthe::books::print
+title: Printed books
+status: existing
+order: [cover, index]
+uses:
+  - labyrinthe::books::content::catalogue
+  - labyrinthe::books::presentation::entry_layouts
+  - labyrinthe::books::content::writing
+  - labyrinthe::books::content::cross_references
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Printed books
 
 `labyrinthe::books::print`

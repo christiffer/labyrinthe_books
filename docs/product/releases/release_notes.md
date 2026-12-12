@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books::releases::release_notes
+title: Release notes
+status: existing
+uses:
+  - labyrinthe::books::content::shared_content
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Release notes
 
 `labyrinthe::books::releases::release_notes`

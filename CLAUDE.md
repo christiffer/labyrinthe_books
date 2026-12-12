@@ -20,6 +20,7 @@ devbox run check                       # pre-commit on all files + build everyth
 devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
 devbox run changes [ref] [book…]       # books with rules changes since ref highlighted -> build/changes/ (default: latest release tag)
 devbox run generate                    # regenerate books/*/data/_files.yaml after adding/removing/renaming data files
+devbox run product [--check]           # check docs/product/ and write its generated parts (--check: only report)
 devbox run new-book <book> "<Title>" "<Folder>/<File>.pdf"   # start a book from a source rulebook
 devbox run magick <args>               # ImageMagick, from scripts/authoring/ (not installed in CI)
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
@@ -156,7 +157,7 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 
 ## Product architecture
 
-`docs/product/` is the product architecture: the product as a hierarchy of features, one page each, named by FQN (`labyrinthe::books::<area>::<feature>…`, folders following it): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for players and the rules committee, and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page, and keep Used by in step with the Uses and Depends on that name it.
+`docs/product/` is the product architecture: the product as a hierarchy of features, one page each, named by FQN (`labyrinthe::books::<area>::<feature>…`, folders following it): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for players and the rules committee, and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists. Each page starts with YAML front matter (`fqn`, `title`, `status`, `uses`, `depends_on`, and `order` for a feature's sub-features), validated against `docs/product/page.schema.json`; you write it and the Overview, User stories and Business rules sections, and `devbox run product` (`scripts/product.sh`, the pre-commit hook) writes the rest: the header table, the Uses, Depends on and Used by links and the feature tree. It also checks that each `fqn` matches its page's path, that every feature named has a page, that Depends on has no cycle, and that stories ("- As a …, I want …, so that ….") and rules (numbered) keep their form. CI runs it with `--check` as a step of its own. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page.
 
 ## Task Tracking
 
@@ -180,6 +181,7 @@ Pre-commit hooks run automatically on commit:
 - Trailing whitespace removal
 - End-of-file fixing
 - `scripts/generate.sh` regenerates `books/*/data/_files.yaml` (commit the result)
+- `scripts/product.sh` checks `docs/product/` and rewrites its generated parts (commit the result)
 
 The local hooks run the devbox-pinned tools through `scripts/tool.sh`, which falls back to `devbox run` outside the devbox shell.
 

@@ -1,3 +1,17 @@
+---
+fqn: labyrinthe::books::releases
+title: Releases
+status: existing
+order: [release_notes]
+uses:
+  - labyrinthe::books::print
+  - labyrinthe::books::site
+  - labyrinthe::books::review::highlighted_changes
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Releases
 
 `labyrinthe::books::releases`

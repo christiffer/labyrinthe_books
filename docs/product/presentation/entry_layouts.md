@@ -1,3 +1,17 @@
+---
+fqn: labyrinthe::books::presentation::entry_layouts
+title: Entry layouts
+status: existing
+uses:
+  - labyrinthe::books::content::entries
+  - labyrinthe::books::content::writing
+  - labyrinthe::books::content::cross_references
+  - labyrinthe::books::presentation::house_style
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Entry layouts
 
 `labyrinthe::books::presentation::entry_layouts`

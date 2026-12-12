@@ -1,3 +1,14 @@
+---
+fqn: labyrinthe::books::presentation
+title: Presentation
+status: existing
+order: [house_style, entry_layouts]
+uses: []
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Presentation
 
 `labyrinthe::books::presentation`

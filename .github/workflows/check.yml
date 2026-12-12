@@ -40,6 +40,11 @@ jobs:
             echo "SOURCE_DATE_EPOCH=$(date +%s)"
           } >>"$GITHUB_ENV"
 
+      # Also run by pre-commit inside the check, but as a step of its own its
+      # failures are reported by name.
+      - name: Validate the product architecture (docs/product/)
+        run: devbox run product --check
+
       - name: Lint and build all books and the web site
         run: devbox run check
 

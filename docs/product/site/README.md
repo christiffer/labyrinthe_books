@@ -1,3 +1,19 @@
+---
+fqn: labyrinthe::books::site
+title: Web site
+status: existing
+order: [navigation, search, speed]
+uses:
+  - labyrinthe::books::content::catalogue
+  - labyrinthe::books::presentation::entry_layouts
+  - labyrinthe::books::content::writing
+  - labyrinthe::books::content::cross_references
+  - labyrinthe::books::print
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
 # Web site
 
 `labyrinthe::books::site`

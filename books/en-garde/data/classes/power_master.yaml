@@ -22,7 +22,7 @@ tables:
       - [2, 29, 10, 1, "", "", 6]
       - [3, 32, 11, 1, "", Immunity to Bless/Curse, 9]
       - [4, 35, 12, 2, "", "", 12]
-      - [5, 38, 13, 2, Weapon Mastery (Chosen Weapon), "", 15]
+      - [5, 38, 13, 2, 1st Weapon Mastery (Chosen Weapon), "", 15]
       - [6, 41, 14, 3, "", "Immunity to Beguile, Befriend and Spiritual Mastery. Self Heal 1/day", 18]
       - [7, 44, 15, 3, Specialist Skill, Resistance to Own Element, 21]
       - [8, 47, 16, 4, Specialist Skill, "", 24]
@@ -41,11 +41,11 @@ tables:
   - title: Power Master Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
-      - [+2 Weapon Mastery, Enhanced Reflexes]
+      - [+6/2 Stamina, 1st Weapon Mastery]
+      - [2nd Weapon Mastery, Enhanced Reflexes]
       - [Empower Chosen Weapon, ""]
     after: |-
-      The second Weapon Mastery may only be taken in the Chosen Weapon recorded on their character card.
+      The 2nd Weapon Mastery may only be taken in the Chosen Weapon recorded on their character card.
 post_8th: |-
   Power Masters may buy abilities as per Power Master.\
   Power Masters may buy abilities as per 2nd Class Monk.\

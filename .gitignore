@@ -1,5 +1,4 @@
 *.pdf
 .devbox/
 build/
-!/docs/product/build/
 .claude/settings.local.json

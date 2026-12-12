@@ -35,6 +35,7 @@
       ],
       "compare": "scripts/compare.sh $@",
       "generate": "scripts/generate.sh $@",
+      "product": "scripts/product.sh $@",
       "site": "scripts/site.sh $@",
       "changes": "scripts/changes.sh $@",
       "new-book": "scripts/new-book.sh \"$@\"",

@@ -26,6 +26,12 @@ repos:
         language: system
         pass_filenames: false
         always_run: true # adding or deleting a data file must also trigger it
+      - id: product-docs
+        name: Check the product architecture and write its generated parts (docs/product/)
+        entry: scripts/product.sh
+        language: system
+        pass_filenames: false
+        files: ^(docs/product/|scripts/product\.)
       - id: yamlfmt
         name: Format YAML files (yamlfmt)
         entry: scripts/tool.sh yamlfmt

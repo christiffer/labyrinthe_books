@@ -27,9 +27,9 @@ tables:
   - title: Wind Dancer Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Athletic Training, Enhanced Reflexes]
-      - [+2 Weapon Mastery, ""]
+      - [2nd Weapon Mastery, ""]
 post_8th: |-
   **Wind Dancers** buy as 1st Class Warrior.\
   **Wind Dancers** may also buy Jump related abilities as a monk.

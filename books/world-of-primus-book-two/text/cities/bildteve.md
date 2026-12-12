@@ -142,7 +142,7 @@ The fens themselves are a dangerous place with twisted waterways, lost Mittlenac
 
 #### Turlin's Standing and Besen Source
 
-A pair of forts built in 999 to stand against the Farfolk invasion. Since then small villagers have sprung up around them, and now they serve as stations for the militia that are used to strike out against the undead when they become too troublesome.
+A pair of forts built in IM 999 to stand against the Farfolk invasion. Since then small villagers have sprung up around them, and now they serve as stations for the militia that are used to strike out against the undead when they become too troublesome.
 
 #### Zombie Isle (or Feldraken Isle)
 
@@ -154,19 +154,19 @@ The lands are home to dozens of other villages, and hamlets, these include; Two 
 
 ### The City's Third Age History
 
-The city had a quiet start to the Third Age. It was not until 1003 that problems truly began for the city.
+The city had a quiet start to the Third Age. It was not until IM 1003 that problems truly began for the city.
 
 #### The Dead Rise
 
-In late 1003 travellers began to speak of undead stalking the wilderness. Several wagon trains reported being attacked by packs of zombies and ghouls. The city militia began to investigate, but the undead continued to grow in number.
+In late IM 1003 travellers began to speak of undead stalking the wilderness. Several wagon trains reported being attacked by packs of zombies and ghouls. The city militia began to investigate, but the undead continued to grow in number.
 
-By spring 1004 no one was willing to travel the rural lands at night for fear of attack. The undead were being called by a group of Kessleharn Liches that had awoken at the turn of the age and been building their armies.
+By spring IM 1004 no one was willing to travel the rural lands at night for fear of attack. The undead were being called by a group of Kessleharn Liches that had awoken at the turn of the age and been building their armies.
 
 As the year moved on the undead grew in number, and power. The City Spirit fearing their power would taint the city split the supernatural land in two. Drawing the faiths of light, and beneficent powers into the city it cast the powers of darkness and undeath into the rural lands. This also allowed him to strengthen the more rural Kallah to battle the undead. While this act protected the city, it also drove the undead on, a beacon of light became their target now.
 
-The skirmishes continued, building up to pitched battles, by 1006 villages and towns were evacuated and people moved to the city, stretching its already full walls, and causing refugee camps to be built around the city walls.
+The skirmishes continued, building up to pitched battles, by IM 1006 villages and towns were evacuated and people moved to the city, stretching its already full walls, and causing refugee camps to be built around the city walls.
 
-The war, for that is what it had become, came to a head in late 1009 when the forces of the city, led by Arcane the Commisant, managed to strike at the Liches' lair, killing them and destroying their phylacteries.
+The war, for that is what it had become, came to a head in late IM 1009 when the forces of the city, led by Arcane the Commisant, managed to strike at the Liches' lair, killing them and destroying their phylacteries.
 
 #### The Highlands
 
@@ -176,4 +176,4 @@ Reforming their old Houses and seeking to gain power. Old allegiances were renew
 
 As these great forces fought to claim control of the Highlands, and eventually Bildteve itself, the Church of Mortai and their allies sought to destroy these great evils.
 
-The battles lasted until 1012 when the last of the great Undead Houses was destroyed or cleansed. The great powers of light called forth during this time still touch the city today.
+The battles lasted until IM 1012 when the last of the great Undead Houses was destroyed or cleansed. The great powers of light called forth during this time still touch the city today.

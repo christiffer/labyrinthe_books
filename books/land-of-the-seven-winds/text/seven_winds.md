@@ -6,7 +6,7 @@ The Magiocracies had been aware that the continent to the west was a huge source
 
 It made a great deal of sense for each one to attempt to gain control of the land and therefore hopefully both increase their own power and deny elemental mana to their neighbours.
 
-However, despite a great many expeditions none of them were successful - indeed, only one such expedition sent any word at all. The state of Eemyron was informed by a single messenger in IM733 that the members of the party sent were remaining where they were - and further that any further attempt to contact them would result in the deaths of the messengers employed!
+However, despite a great many expeditions none of them were successful - indeed, only one such expedition sent any word at all. The state of Eemyron was informed by a single messenger in IM 733 that the members of the party sent were remaining where they were - and further that any further attempt to contact them would result in the deaths of the messengers employed!
 
 The land became a place for the dead only. Those who had been sent previously were mourned. The western continent became a place of exile. Those sent or who journeyed there were never to be referred to again in the corridors of power - they had ceased to have ever been.
 

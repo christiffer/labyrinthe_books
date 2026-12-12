@@ -176,17 +176,17 @@ And in the foothills of the Forgotten hills Deci has a dozen, or more, other min
 
 Deci has always had a rich and varied history. It is hard to relate everything that happens in the city, as events occur daily.
 
-#### Black Jack (1006 to 1007)
+#### Black Jack (IM 1006 to IM 1007)
 
-In 1006 the Gang Lord Black Jack rose to power. Seeking to claim control of the city he began to crack down on other gangs and groups. Any that didn't bow to him were crushed. It was late 1006 that to prove his power he set fire to Cheapside and burnt the quarter to the ground. Even today the scars of his actions can be seen. When the destruction of Cheapside failed to bring the city to heel he commenced the great slaughter of the heads of other gangs, guilds, and anyone that might stand against him.
+In IM 1006 the Gang Lord Black Jack rose to power. Seeking to claim control of the city he began to crack down on other gangs and groups. Any that didn't bow to him were crushed. It was late IM 1006 that to prove his power he set fire to Cheapside and burnt the quarter to the ground. Even today the scars of his actions can be seen. When the destruction of Cheapside failed to bring the city to heel he commenced the great slaughter of the heads of other gangs, guilds, and anyone that might stand against him.
 
-Claiming the title of King it was in late 1007 that the city of Deci, fronted by Jander and Troy, stood against him and attacked his forces. Late in the evening he was seen floating above the city dripping with entropy from ritual assaults only to be struck by lightning and killed.
+Claiming the title of King it was in late IM 1007 that the city of Deci, fronted by Jander and Troy, stood against him and attacked his forces. Late in the evening he was seen floating above the city dripping with entropy from ritual assaults only to be struck by lightning and killed.
 
-#### Were-wolves (1011)
+#### Were-wolves (IM 1011)
 
-In 1011 after a growing feud with the werewolves of the Shedeff Forest they launched an attack on the city. Finding no walls they entered the city and a slaughter began. During the battle Charming Billy, leader of the pack attacking, was slain. While other battles have lasted longer, or killed more, this cemented the hatred between the City and the Shedeff.
+In IM 1011 after a growing feud with the werewolves of the Shedeff Forest they launched an attack on the city. Finding no walls they entered the city and a slaughter began. During the battle Charming Billy, leader of the pack attacking, was slain. While other battles have lasted longer, or killed more, this cemented the hatred between the City and the Shedeff.
 
-#### Drowe (1014 to 1016)
+#### Drowe (IM 1014 to IM 1016)
 
 In January, following the weakening of the Black Dragon the council of Deci went to speak to the Drowe of the Undercity. During the discussions Argoth launched an attack upon the citizens of the Undercity, along with several companions. The assault lasted almost 15 minutes before they were driven out. The Undercity demanded restitution, and proof that the city council would take action against the Murder and his worshippers. A political statement was issued by Troy and nothing more happened.
 
@@ -198,16 +198,16 @@ Over the next four months as the nature of the city changed the City Spirit spli
 
 In mid-1015 Radah returned to the city. Deciding he would side against the Drowe he began taking actions to hunt down the Drowe city spirit, and even the Kallah Lord.
 
-After a year of work in April 1016 the final dice were thrown. Radah and his allies enacted a ritual to slay the Drowe's City Spirit, while others, led by Tangle, sought to bring peace.
+After a year of work in April IM 1016 the final dice were thrown. Radah and his allies enacted a ritual to slay the Drowe's City Spirit, while others, led by Tangle, sought to bring peace.
 
 What happened next remains unclear and confused. The Kallah Lord of the Drowe withdrew from the conflict. The old City Spirit, referred to only as Jim was slain again. Then after the ritual to weaken the Drowe City Spirit was completed Tangle slew it claiming its power. Within weeks the Drowe returned to their own city, with only a few remaining.
 
 Some suggest that Tangle had struck a deal with the Drowe all along, others that he was simply in the right place at the right time. A more hushed suggestion is he acted to stop the Wolfhead Radah from taking control of the city.
 
-#### Abraxis (1016 to 1018)
+#### Abraxis (IM 1016 to IM 1018)
 
-At the Dawn of 1016 Tangle was instrumental in attacks upon Abraxis, the City Spirit of Rodanne. During the process Abraxis, who has no physical form, had the power of Rodanne stripped from him by Tangle.
+At the Dawn of IM 1016 Tangle was instrumental in attacks upon Abraxis, the City Spirit of Rodanne. During the process Abraxis, who has no physical form, had the power of Rodanne stripped from him by Tangle.
 
 In response to these attacks Abraxis launched his own assault upon Tangle, and the City of Deci. The running skirmish resulted in regular sighting of mercenaries running through the streets being chased by beasts with crab arms, of bull like creatures with giant horns.
 
-The feud came to a head in April 1018 when Tangle and his allies sought to bind Abraxis and destroy him. As they called him they found Abraxis was causing his realm to manifest over Deci. In a brutal two hours of conflict they managed to destroy the rituals drawing his realm to Deci, and slay Abraxis forever.
+The feud came to a head in April IM 1018 when Tangle and his allies sought to bind Abraxis and destroy him. As they called him they found Abraxis was causing his realm to manifest over Deci. In a brutal two hours of conflict they managed to destroy the rituals drawing his realm to Deci, and slay Abraxis forever.

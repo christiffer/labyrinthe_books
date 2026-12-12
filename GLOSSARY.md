@@ -14,6 +14,7 @@ Words and names from the Labyrinthe setting that look like typos, inconsistencie
 | Earl | Gender neutral: "Earl/Earl" in the noble titles is right. (#118) | "Countess" |
 | Exostance | The wider reality beyond Primus that raiders and armies travel through. (#118) | "existence" |
 | Held | A military force (plural "helds"): "a held", "a Held's worth of yeomen". (#118) | |
+| IM | Imperial dates. Write every year as "IM 1010", with a space, and repeat it in a range or pair ("IM 1016 to IM 1018", "IM 998 and IM 999"). Decades and centuries ("the 990's") and tables with a Year column stay as printed. (#126) | "IM1010", "1010" |
 | Halls of Nobility | Another name for the Convention of Nobility. Both are right. (#118) | |
 | Knight Defender, Knight Reliant | Two different titles. (#118) | |
 | Magiocracial | The adjective of Magiocracy ("the great Magiocracial wars", "the Magiocracial states"). The source's "Magiocrial" and "Magiocracal" were normalised to it. (#118) | "Magiocratic" |

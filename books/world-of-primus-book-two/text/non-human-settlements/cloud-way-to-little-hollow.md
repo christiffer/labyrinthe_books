@@ -12,7 +12,7 @@ As a result of his continued diplomatic efforts, and in recognition of the work 
 
 ## Isle of Dragons
 
-As the Dawn of 1012 ended and 1013 began the rituals carried out by Lucius D'treal completed and his lands were drawn fully to Primus, and his House and titles recognised by the Empire. Settling off the west coast of the Empire, near Eldith, they reside on a large island called The Isle of Dragons. The island is large, but not huge. Having several small and one main settlement, the Island is not densely populated.
+As the Dawn of IM 1012 ended and IM 1013 began the rituals carried out by Lucius D'treal completed and his lands were drawn fully to Primus, and his House and titles recognised by the Empire. Settling off the west coast of the Empire, near Eldith, they reside on a large island called The Isle of Dragons. The island is large, but not huge. Having several small and one main settlement, the Island is not densely populated.
 
 #### Wild Port
 

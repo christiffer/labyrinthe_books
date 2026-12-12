@@ -1,4 +1,4 @@
-Since IM948, when the Banished first arrived in Ishma, further generations have been born. Even now the third youthful generation of the Banished are shaping the society of the Ishmaic Confederacy.
+Since IM 948, when the Banished first arrived in Ishma, further generations have been born. Even now the third youthful generation of the Banished are shaping the society of the Ishmaic Confederacy.
 
 Large numbers of small social or family groups ('Hetyan') roam the vast sands of Ishma - each being associated with one of the larger Clans that form the Confederacy. These groups either live in contentment or aspire to Clanship themselves.
 

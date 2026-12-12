@@ -49,7 +49,7 @@ The term ‘handbook spells’ is no longer in use. Spells fall in to three cate
 
 ### Dragons and Drakes
 
-With changes over the dawn of the Third Age, the status of Dragons has become less fixed. However, things are now calming down and the hierarchy of power becoming more stable. It is possible for people to elevate their Drakes (or Dragons) to a greater standing. Weakening a Dragon (or Drake) is harder, as they warded themselves against such attacks after the initial dangers of the Dawn of 1012. The status of Dragons does not affect wizards any longer. Anyone is free to use the mana from a Drake, Dragon, or Greater Dragon if they have the spell. The status of a Dragon is simply that, Status, reflecting how much power they hold. At present, the status of the various Mana Dragons are:
+With changes over the dawn of the Third Age, the status of Dragons has become less fixed. However, things are now calming down and the hierarchy of power becoming more stable. It is possible for people to elevate their Drakes (or Dragons) to a greater standing. Weakening a Dragon (or Drake) is harder, as they warded themselves against such attacks after the initial dangers of the Dawn of IM 1012. The status of Dragons does not affect wizards any longer. Anyone is free to use the mana from a Drake, Dragon, or Greater Dragon if they have the spell. The status of a Dragon is simply that, Status, reflecting how much power they hold. At present, the status of the various Mana Dragons are:
 
 Great Dragon – Ebony, Jade and Onyx\
 Dragon – Grey, Red, White, Blue, Black, Brown, Gold, Ivory and Green\

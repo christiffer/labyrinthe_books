@@ -68,7 +68,7 @@ Ulric- Ex War Angel, turned healer and only priest not a Knight of the Land. Ulr
 
 > *"...Great Mother, from the depths I cry unto thee - a voice raised in supplication. Most holy Border, Goddess of Justice, Lady of the Moon, She of the Many Faces, the Dancer Alone, the Light in the Darkness, the Wanderer's friend I beseech thee to grant me grace such that I may further the cause of Justice and freedom..."*
 >
-> -Ulric, Border's Priest IM1002
+> -Ulric, Border's Priest IM 1002
 
 ### Avenging Priests of the Crescent Moon
 

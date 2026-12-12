@@ -74,7 +74,7 @@ The outer quarters have alleys that are a walk through the life of the Empire, a
 
 Perhaps the biggest pride of Halgar is the Halgar University, it managed to remain despite the Night of Levity an educational institution for all (who can afford it).
 
-The city also houses Drakkon Square, where the Towers of High Magery reside, controlling magic across the Empire. While all Dragons, except Onyx, have a physical tower here, some have moved their power base elsewhere, most notably the Brown Dragon to Eartholme, and the Black Dragon to Deci. The newest addition is the Tower of Sorcerial Magic, established in 1015 by Jacoby Stillwater.
+The city also houses Drakkon Square, where the Towers of High Magery reside, controlling magic across the Empire. While all Dragons, except Onyx, have a physical tower here, some have moved their power base elsewhere, most notably the Brown Dragon to Eartholme, and the Black Dragon to Deci. The newest addition is the Tower of Sorcerial Magic, established in IM 1015 by Jacoby Stillwater.
 
 ### Taverns of the City
 
@@ -118,7 +118,7 @@ Those that oppose the Empire, seek to undermine it, or bring shame upon it with 
 
 ### The Rural Lands and Places of Note
 
-During the Dawn of 1014, portals were opened to rural Halgar allowing demonic forces to enter the rural lands. The Mercenaries distracted by other, more pressing matters, were unable to act to counter this, only stopping the direct assault on Halgar's gates at the last moment. Coupled with the fact that the Legions were still in the north fighting Myron this allowed the demonic army of Pelishtar to lay siege to Halgar. The majority of the villages and towns were taken, and people either captured or fled. For close to a year, the lands were ravaged and the farms destroyed. The smaller farmsteads and hamlets remain as burnt out ruins, and it is taking years to repair the villages and restore the lands to what they once were.
+During the Dawn of IM 1014, portals were opened to rural Halgar allowing demonic forces to enter the rural lands. The Mercenaries distracted by other, more pressing matters, were unable to act to counter this, only stopping the direct assault on Halgar's gates at the last moment. Coupled with the fact that the Legions were still in the north fighting Myron this allowed the demonic army of Pelishtar to lay siege to Halgar. The majority of the villages and towns were taken, and people either captured or fled. For close to a year, the lands were ravaged and the farms destroyed. The smaller farmsteads and hamlets remain as burnt out ruins, and it is taking years to repair the villages and restore the lands to what they once were.
 
 #### Stump
 
@@ -174,7 +174,7 @@ The village has turned to crop farming and the crops are fertile, thanks in no s
 
 #### Winterhaven Inn
 
-A large Inn with surrounding estates. It is a hub of trade in the rural lands. After being taken over by strange Demons in 1015 that possessed arachnids and insects it has been rebuilt. It is now again a thriving hub of the rural lands, the apiaries have returned and the farms are again growing crops.
+A large Inn with surrounding estates. It is a hub of trade in the rural lands. After being taken over by strange Demons in IM 1015 that possessed arachnids and insects it has been rebuilt. It is now again a thriving hub of the rural lands, the apiaries have returned and the farms are again growing crops.
 
 Keen druids have noticed that the bees here do not follow the normal trends of following the Queen Bee, instead their society appears equal and even, some may say, democratic...
 
@@ -188,25 +188,25 @@ The village around it has grown, including tinkers, smiths, and all the services
 
 Always the centre of the Empire Halgar has never been quiet, but it was towards the end of the first decade when things truly began.
 
-#### 1009 - Eugene Natal
+#### IM 1009 - Eugene Natal
 
 As the Dawn was coming to a close Eugene Natal, his body guard, and loyal followers entered the Plaza, his aim was to force the Empress to descend from Godhood, or relinquish the Throne.
 
 The mercenary forces arrayed against him tried to push him back. Driven on by ritual and will he was finally held at the steps of the Empress's temple by Josiah Jackson who channelled the might of the Empire through his body to survive.
 
-#### 1012 - Eldinoth Unleashed
+#### IM 1012 - Eldinoth Unleashed
 
 The screams rang around the centre of the city. A great demonic entity, dripping in blood entered the city from the Tryst temple. The great creature, summoned by rite, sought to bring chaos to the city and slaughter its populace. As Malory and the Shadow of Deci stood to fight it the creature's minions tore through the city. Over a thousand people lost their lives before the Militia, Watch, and Legions were able to get things under control.
 
 The central streets were left littered with the bodies of the dead, demon and citizen alike.
 
-#### 1014 - Halgar Under Siege
+#### IM 1014 - Halgar Under Siege
 
 As Primus faced chaos at the hands of the Dark Phoenix Halgar fell under attack. Demonic portals opened in the rural lands and demonic minions surged forth. With the legions in Myron or the Sunless, and mercenaries trying to protect Scarlene and stop the Dark Phoenix little was present to oppose them. It was only hours before the dawn that the Demons massed and prepared to launch an assault on Halgar itself. With the militia unprepared and ritualists busy with their own rites Halgar appeared certain to fall. However the Warlord William Chance and the gathered might of the most powerful mercenaries on Primus arrived to form a defiant stand on the bridge over Lake Halgar.
 
 By the time the demons fled Halgar had another wall formed of their bodies.
 
-#### 1017 Final Dawn
+#### IM 1017 Final Dawn
 
 As the year came to an end it became clear that great ancient powers had awoken. Amongst those being the great force of nature called Quill. The giant sought to destroy Halgar and the Throne to return the world to freedom in his image.
 

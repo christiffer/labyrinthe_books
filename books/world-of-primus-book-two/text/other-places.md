@@ -2,11 +2,11 @@ Across the Empire there are places of import that are not cities. Some Dark Barr
 
 ## Ainesford
 
-The most westerly part of Alguz, it sits within a short walk of the Deci border. Ruled by House Ainesford, and advised by their Stewards, the Darksuns, the Barony has been home to the Coven of Ainesford, a group of witches, and a Demonic Pantheon. House Ainesford had long been the subject of a great curse meaning they had no male heirs. In 1004 a group of mercenaries arrived and broke this curse. Weakening the Demons, and removing the current Coven and replacing them with Antony, Grizelda, and Gideon Despana.
+The most westerly part of Alguz, it sits within a short walk of the Deci border. Ruled by House Ainesford, and advised by their Stewards, the Darksuns, the Barony has been home to the Coven of Ainesford, a group of witches, and a Demonic Pantheon. House Ainesford had long been the subject of a great curse meaning they had no male heirs. In IM 1004 a group of mercenaries arrived and broke this curse. Weakening the Demons, and removing the current Coven and replacing them with Antony, Grizelda, and Gideon Despana.
 
-In 1008 Gideon was removed from the Coven and replaced by Lydia Ullion, who went on to marry the Baron, Joshua.
+In IM 1008 Gideon was removed from the Coven and replaced by Lydia Ullion, who went on to marry the Baron, Joshua.
 
-The Barony continued, until in late 1015 mercenaries finally defeated the Demons and removed them from the land.
+The Barony continued, until in late IM 1015 mercenaries finally defeated the Demons and removed them from the land.
 
 ## Barrowdells
 
@@ -24,7 +24,7 @@ The Barony of Eldith is found in the south west corner of the Empire. It shares 
 
 Eldith itself is largely covered by forest that spreads from the Brandin Mountains, named the Evergreen Forest, it was a dark and beautiful place once. At the centre of the Forest is the Tree of Life, a huge oak that towers above all other trees, and some ten miles from it, still surrounded in forest, lies the village of Evergreen itself now a refuge for the Old Ways.
 
-The main town of the Barony is called Cengarn, a large stone walled market town that covers five hills and The Wine river that runs through it. At the centre of the town upon one of the hills is the Castle of the Tewdric family, the barons of Eldith since the Treaty of Tarroc Bridge in IM980 a reward for their loyal service to the Empire.
+The main town of the Barony is called Cengarn, a large stone walled market town that covers five hills and The Wine river that runs through it. At the centre of the town upon one of the hills is the Castle of the Tewdric family, the barons of Eldith since the Treaty of Tarroc Bridge in IM 980 a reward for their loyal service to the Empire.
 
 The population of the barony is mainly human. Those that do not live in Cengarn inhabit numerous villages and farmsteads that cover the rolling hills and forested barony. Many are followers of Michael converting from the Old Ways due to the preaching of Gwydion, a half fire elf [Spirit Warrior](#words-from-above:spiritual-warrior) of the Faith. The Church of Michael is held in much awe by the populace for their ceaseless work against the perils that beset them some years ago. The result of which was the destruction of a ritual that had lasted 20 years and killed countless people.
 
@@ -38,9 +38,9 @@ That said the ruins of Myron still contain the remains of great tombs and ritual
 
 ## Shadowdells
 
-The Shadowdells has recently been married by Tarquin Stoneheart, severing the land's link with the villainous Magiarch Evelyn, who returned to his old lands in IM1016 after having been shot out into the ether in a shooting star during the time of the Chaos Wars.
+The Shadowdells has recently been married by Tarquin Stoneheart, severing the land's link with the villainous Magiarch Evelyn, who returned to his old lands in IM 1016 after having been shot out into the ether in a shooting star during the time of the Chaos Wars.
 
-For nearly 2 years from IM1014 to IM1016 a shifting supernatural dome formed around the boundary of the Shadowdells, known now to be linked with the demonic portal that opened around the time it appeared. Its influence changed over time, as did its size, and the boundary of the dome encroached on the lands around it. At the same time the demonic forces still bound to serve an ancient Magiarch started to travel through from their home plane, as part of a plan to be ready to serve him when his shooting star prison was to return to the area.
+For nearly 2 years from IM 1014 to IM 1016 a shifting supernatural dome formed around the boundary of the Shadowdells, known now to be linked with the demonic portal that opened around the time it appeared. Its influence changed over time, as did its size, and the boundary of the dome encroached on the lands around it. At the same time the demonic forces still bound to serve an ancient Magiarch started to travel through from their home plane, as part of a plan to be ready to serve him when his shooting star prison was to return to the area.
 
 A band of mercenaries heroically battled their way through the demonic forces that had flooded through the portal in the Shadowdells and met with the coven of witches who acted as supernatural guardians of the land, slew the corrupted place spirit of the ’Dells after the witches had severed his link with the land — allowing him to be reborn without his corruption. They then stormed the demonic force's underground lair at the Heart of the Dells, and Bartimaeus — Champion of the Ivory Drake, fought an epic battle with their dark general. After calling upon his very vitae for renewed power, he slew the Demonic Lord before breaking the rite keeping the portal open to the dark and desolate demonic plane the Shadowdells had been linked with.
 

@@ -112,7 +112,7 @@ The lands of Sellaville stretch to the south and into the Brandin foothills. The
 
 #### Ashley Mills
 
-In the early 900's the village was a series of successful wind mills and farms making flour and bread for Seval. However in 945 the village fell under attack by Orcs from the Brokenlands. They razed the entire village and slaughtered everyone that didn't flee.
+In the early 900's the village was a series of successful wind mills and farms making flour and bread for Seval. However in IM 945 the village fell under attack by Orcs from the Brokenlands. They razed the entire village and slaughtered everyone that didn't flee.
 
 When the people returned and tried to rebuild they found the soil too damaged to grow the majority of their old crops, and the mills beyond repair. So they turned to cattle farming, they used the cattle to move the goods they needed to repair their homes from the city and then set them to pasture. As time passed they managed to expand and are now a growing farming and cattle farming community.
 
@@ -166,7 +166,7 @@ Winslows claims to be the oldest cattle farm in the Empire, tracing itself back 
 
 The city of Sellaville has had a rich Third Age. Recovering from one set back after another, until now finally it may be on the road to recovering.
 
-#### The Mittlenacht Years (1002 to 1004)
+#### The Mittlenacht Years (IM 1002 to IM 1004)
 
 Perhaps the greatest challenge to face the people of Sellaville ever came when the city was ritual transported into the Mittlenacht, and then replaced by a Secundal version of Seval. The then governor, Nesphos, decided to embrace the return of Seval. Indeed some believed him responsible. Within the city fire pits returned and people were burnt alive for sport.
 
@@ -174,38 +174,38 @@ However in the ’Nacht worse occurred. The city was plagued by the mist of the 
 
 With every month mercenaries, and aid, from the Empire arrived to try and keep people safe, but it was never enough to stem the losses.
 
-It was in 1004 that the solution was found. A great mystical bell was obtained, and a gem of power from the Circle gained. As the final dawn came the bell was rung and Sellaville was returned to Primus, and Seval once more drifted to Secundus.
+It was in IM 1004 that the solution was found. A great mystical bell was obtained, and a gem of power from the Circle gained. As the final dawn came the bell was rung and Sellaville was returned to Primus, and Seval once more drifted to Secundus.
 
 Over half the population had been killed, and three quarters of the city lay in ruins.
 
 It was this event that birthed modern Sellaville, enduring and strong. Loyal to each other and tenacious. It was also the events that caused the city to form the bonds it has this day, with Houses Stoneheart and Winterhaven, with Shaehan, Mortai, Talthar and St Michael. Those that stood with them to aid in returning the city to its feet, and setting on the path it now follows.
 
-#### Sellaville Snow (1005)
+#### Sellaville Snow (IM 1005)
 
-It was in late 1005 when an undead army was being formed in the Barrowdells. Led by the King of Dusted Bone and Broken Truths, an ancient skeletal being, it was intent on slaughtering all within the city of Sellaville. Acting for vengeance for an ancient slight by Seval he cared little for peace and only wished bloodshed.
+It was in late IM 1005 when an undead army was being formed in the Barrowdells. Led by the King of Dusted Bone and Broken Truths, an ancient skeletal being, it was intent on slaughtering all within the city of Sellaville. Acting for vengeance for an ancient slight by Seval he cared little for peace and only wished bloodshed.
 
 The final battle was joined when Aaron Steadfast formed his Host, along with the 101st, the White Templars, and Ruk's Rabble to prevent the undead from reaching the city.
 
 The rites empowering the army would fade as the Dawn turned.
 
-So as the snow fell on the last day of 1005 the living stood against the dead. Blade met blade, mace met bone and the fighting was furious. It lasted well into the night until as the Dawn turned the army fell defeated. The King of Dusted Bone and Broken Truths' power returning to the Barrowdells.
+So as the snow fell on the last day of IM 1005 the living stood against the dead. Blade met blade, mace met bone and the fighting was furious. It lasted well into the night until as the Dawn turned the army fell defeated. The King of Dusted Bone and Broken Truths' power returning to the Barrowdells.
 
-#### Attack upon Slider (1014)
+#### Attack upon Slider (IM 1014)
 
-The attack began in late 1014. Jory Spear, Kallah of the city, sought to attack both the city, and Slider its Spirit. His plan to cast the city from Primus, and replace it with one belonging to the Lund. Fortunately before the plan could be enacted Jory was slain, and the ritual stopped. However in the process of breaking the ritual the power of the Entropic Wraith tainted Slider corrupting him with its undead nature.
+The attack began in late IM 1014. Jory Spear, Kallah of the city, sought to attack both the city, and Slider its Spirit. His plan to cast the city from Primus, and replace it with one belonging to the Lund. Fortunately before the plan could be enacted Jory was slain, and the ritual stopped. However in the process of breaking the ritual the power of the Entropic Wraith tainted Slider corrupting him with its undead nature.
 
-Over the next ten months the Council worked to find a way to resolve this, travelling to Port Miere and across Primus. Then in late November 1015 they found the rituals, and power they required to force the creature from Slider. Meeting with him he was convinced by his Kallah to allow the taint to be removed before it consumed him.
+Over the next ten months the Council worked to find a way to resolve this, travelling to Port Miere and across Primus. Then in late November IM 1015 they found the rituals, and power they required to force the creature from Slider. Meeting with him he was convinced by his Kallah to allow the taint to be removed before it consumed him.
 
-#### King of Dusted Bone and Broken Truths Returns (1015)
+#### King of Dusted Bone and Broken Truths Returns (IM 1015)
 
 While the council was busy dealing with the threat to Slider another problem arose. A decade on from the Battle of Sellaville Snow the King of Dusted Bone and Broken Truths returned. Raising his undead army again he sought to turn on the city. Seeking to avoid the bloodshed of a decade ago mercenaries arranged by the council gathered to face him down.
 
 There, armed with a mystical weapon forged in the trials of Sellaville and wielded by a Kallah from Ember Street, the army was held at bay and as the king was felled by this Kallah the army collapsed to dust, hopefully forever.
 
-#### Magiarchs' Comets (1014)
+#### Magiarchs' Comets (IM 1014)
 
-As 1014 was coming to an end the Comet that fell to Primus and landed in the Brandins was barely noticed as everyone was busy with other things. A few months later a second meteor crashed into the Shadowdells, an area that had been plagued by demonic activity for the past year.
+As IM 1014 was coming to an end the Comet that fell to Primus and landed in the Brandins was barely noticed as everyone was busy with other things. A few months later a second meteor crashed into the Shadowdells, an area that had been plagued by demonic activity for the past year.
 
 It emerged that the comets were prisons for Magiarchs Evelyn and Agostain. Both cast from Primus due to the death rituals that they had enacted. When they returned they began to build their own power bases and gain allies before falling against each other in battle once again. The reasons behind this have never been truly revealed, but it dates back to times of Seval where Evelyn betrayed Agostain.
 
-In late 1017 the forces gathered by Sellaville faced off with Evelyn and defeated him before he could slay Agostain or unleash his demonic army on the city.
+In late IM 1017 the forces gathered by Sellaville faced off with Evelyn and defeated him before he could slay Agostain or unleash his demonic army on the city.

@@ -14,7 +14,7 @@ Supernatural threats tend to come to a head around the Final Dawn and as such it
 
 ### Inquisitional Structure
 
-The Inquisition has undergone a fair number of personnel and structural changes since its inception during Amoran times, though in IM1014 Lord Inquisitor Nexus largely reverted the structure back to its original Amoran nature, which is what is described here.
+The Inquisition has undergone a fair number of personnel and structural changes since its inception during Amoran times, though in IM 1014 Lord Inquisitor Nexus largely reverted the structure back to its original Amoran nature, which is what is described here.
 
 *Senior Members:*\
 Lord Inquisitor – a member of the Senate; leads the Inquisition and Imperial Seers.\

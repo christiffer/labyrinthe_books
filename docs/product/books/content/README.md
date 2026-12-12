@@ -17,7 +17,7 @@ depends_on: []
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::content::catalogue`](catalogue.md)<br>[`labyrinthe::books::content::entries`](entries.md)<br>[`labyrinthe::books::content::writing`](writing.md)<br>[`labyrinthe::books::content::validation`](validation.md)<br>[`labyrinthe::books::content::cross_references`](cross_references.md)<br>[`labyrinthe::books::content::shared_content`](shared_content.md)<br>[`labyrinthe::books::content::glossary`](glossary.md) |
+| Sub-features | [`labyrinthe::books::content::catalogue`](catalogue.md)<br>[`labyrinthe::books::content::entries`](entries/README.md)<br>[`labyrinthe::books::content::writing`](writing.md)<br>[`labyrinthe::books::content::validation`](validation.md)<br>[`labyrinthe::books::content::cross_references`](cross_references/README.md)<br>[`labyrinthe::books::content::shared_content`](shared_content.md)<br>[`labyrinthe::books::content::glossary`](glossary.md) |
 
 ## Overview
 

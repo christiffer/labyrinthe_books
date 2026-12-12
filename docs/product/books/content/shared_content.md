@@ -35,7 +35,7 @@ When two books print the same text, it is written once, belongs to one book, and
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::cross_references`](cross_references.md): Cross-references
+- [`labyrinthe::books::content::cross_references`](cross_references/README.md): Cross-references
 
 ## Depends on
 

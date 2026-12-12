@@ -37,9 +37,9 @@ Each kind of entry (class, race, spell, ability table, building, guild…) has o
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::entries`](../content/entries.md): Structured entries
+- [`labyrinthe::books::content::entries`](../content/entries/README.md): Structured entries
 - [`labyrinthe::books::content::writing`](../content/writing.md): Plain-text writing
-- [`labyrinthe::books::content::cross_references`](../content/cross_references.md): Cross-references
+- [`labyrinthe::books::content::cross_references`](../content/cross_references/README.md): Cross-references
 - [`labyrinthe::books::presentation::house_style`](house_style.md): House style
 
 ## Depends on

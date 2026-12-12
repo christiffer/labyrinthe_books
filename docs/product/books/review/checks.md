@@ -41,7 +41,7 @@ Every proposed change is tidied and checked as it is written and again when it i
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::content::validation`](../content/validation.md): Content validation
-- [`labyrinthe::books::content::cross_references`](../content/cross_references.md): Cross-references
+- [`labyrinthe::books::content::cross_references`](../content/cross_references/README.md): Cross-references
 - [`labyrinthe::books::print`](../print/README.md): Printed books
 - [`labyrinthe::books::site`](../site/README.md): Web site
 - [`labyrinthe::architecture::audit`](../../architecture/audit.md): Architecture audit

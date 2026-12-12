@@ -35,7 +35,7 @@ Rules text is written in a simple plain-text form with light marks for emphasis,
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::cross_references`](cross_references.md): Cross-references
+- [`labyrinthe::books::content::cross_references`](cross_references/README.md): Cross-references
 - [`labyrinthe::books::content::shared_content`](shared_content.md): Shared content
 
 ## Depends on
@@ -48,7 +48,7 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::content::entries`](entries.md): Structured entries
+- [`labyrinthe::books::content::entries`](entries/README.md): Structured entries
 - [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
 - [`labyrinthe::books::print`](../print/README.md): Printed books
 - [`labyrinthe::books::site`](../site/README.md): Web site

@@ -2,6 +2,7 @@
 fqn: labyrinthe::books::content::entries
 title: Structured entries
 status: existing
+order: [order]
 uses:
   - labyrinthe::books::content::validation
   - labyrinthe::books::content::writing
@@ -17,11 +18,12 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books::content`](README.md) |
+| Parent | [`labyrinthe::books::content`](../README.md) |
+| Sub-features | [`labyrinthe::books::content::entries::order`](order.md) |
 
 ## Overview
 
-Repeated rules such as classes, races, spells and abilities, tables and costs are kept as separate entries with named parts (cost, level, description), rather than as running text.
+Repeated rules such as classes, races, spells and abilities, tables and costs are kept as separate entries with named parts (cost, level, description), rather than as running text. Each list of entries keeps its entries in order on its own (see Entry order).
 
 ## User stories
 
@@ -31,15 +33,15 @@ Repeated rules such as classes, races, spells and abilities, tables and costs ar
 ## Business rules
 
 1. One entry holds one class, race, power or ability.
-2. A new entry joins its list automatically, in alphabetical order or in an order the list sets.
+2. A new entry joins its list automatically, in its place in the list's order.
 3. Values such as costs and levels are kept as values, not buried in prose, so that they can be checked.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::validation`](validation.md): Content validation
-- [`labyrinthe::books::content::writing`](writing.md): Plain-text writing
+- [`labyrinthe::books::content::validation`](../validation.md): Content validation
+- [`labyrinthe::books::content::writing`](../writing.md): Plain-text writing
 
 ## Depends on
 
@@ -51,4 +53,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
+- [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts

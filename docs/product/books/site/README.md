@@ -7,7 +7,7 @@ uses:
   - labyrinthe::books::content::catalogue
   - labyrinthe::books::presentation::entry_layouts
   - labyrinthe::books::content::writing
-  - labyrinthe::books::content::cross_references
+  - labyrinthe::books::content::cross_references::on_the_site
   - labyrinthe::books::print
 depends_on: []
 ---
@@ -44,7 +44,7 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
 - [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
 - [`labyrinthe::books::content::writing`](../content/writing.md): Plain-text writing
-- [`labyrinthe::books::content::cross_references`](../content/cross_references.md): Cross-references
+- [`labyrinthe::books::content::cross_references::on_the_site`](../content/cross_references/on_the_site.md): References on the site
 - [`labyrinthe::books::print`](../print/README.md): Printed books
 
 ## Depends on

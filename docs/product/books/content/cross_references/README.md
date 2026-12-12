@@ -2,6 +2,7 @@
 fqn: labyrinthe::books::content::cross_references
 title: Cross-references
 status: existing
+order: [in_print, on_the_site]
 uses: []
 depends_on: []
 ---
@@ -15,11 +16,12 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books::content`](README.md) |
+| Parent | [`labyrinthe::books::content`](../README.md) |
+| Sub-features | [`labyrinthe::books::content::cross_references::in_print`](in_print.md)<br>[`labyrinthe::books::content::cross_references::on_the_site`](on_the_site.md) |
 
 ## Overview
 
-Wherever the rules say "see Stackable Glyphs", the reader can follow it: a page number in the printed book, a link on the web site, within a book or across books.
+Wherever the rules say "see Stackable Glyphs", the reader can follow it, within a book or across books. How a reference is followed depends on the medium: a page number in print, a link on the web site.
 
 ## User stories
 
@@ -29,8 +31,8 @@ Wherever the rules say "see Stackable Glyphs", the reader can follow it: a page 
 
 1. Every heading, spell and ability can be pointed at by its name.
 2. A reference to something that doesn't exist is an error, so that a renamed section can't leave dead pointers.
-3. In print, a reference within the book shows the page; one to another book reads as plain text.
-4. A reference to a book not converted yet is plain text until that book arrives, then becomes a link.
+3. A reference reads as the writer wrote it; the medium adds how to follow it.
+4. A reference to a book not converted yet reads as plain text until that book arrives.
 
 ## Uses
 
@@ -48,9 +50,7 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::content::writing`](writing.md): Plain-text writing
-- [`labyrinthe::books::content::shared_content`](shared_content.md): Shared content
-- [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
-- [`labyrinthe::books::print`](../print/README.md): Printed books
-- [`labyrinthe::books::site`](../site/README.md): Web site
-- [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
+- [`labyrinthe::books::content::writing`](../writing.md): Plain-text writing
+- [`labyrinthe::books::content::shared_content`](../shared_content.md): Shared content
+- [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts
+- [`labyrinthe::books::review::checks`](../../review/checks.md): Automatic checks

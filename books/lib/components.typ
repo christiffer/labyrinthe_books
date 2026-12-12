@@ -4,13 +4,13 @@
 #import "theme.typ": accent, header-fill, retained-colour
 
 // The cells of one post-8th ability (`{title, index?, stats, description?}`,
-// post-8th-ability.schema.json) as an ability-table row: its Available To and
-// Cost stats in their columns, and its title in bold above the description,
-// with any other stat after it (e.g. Max), except T: the table number, which
-// the heading gives. A stat printed on several rows (a list, e.g. one Available
-// To and Cost per class) gives a row per item beside the one description. It
-// is indexed and a reference target under its title, or under its `index`
-// term with its table `t` and cost.
+// post-8th-ability.schema.json) as an ability-table row: its title in bold,
+// its description, with any other stat after it (e.g. Max), except T: the
+// table number, which the heading gives, then its Available To and Cost stats.
+// A stat printed on several rows (a list, e.g. one Available To and Cost per
+// class) gives a row per item beside the one title and description. It is
+// indexed and a reference target under its title, or under its `index` term
+// with its table `t` and cost.
 #let power-row(data, t) = {
   let as-list(v) = if type(v) == array { v } else { (v,) }
   let available = as-list(data.stats.at("Available To"))
@@ -23,7 +23,7 @@
   // An ability that is only a name has no description: its title alone.
   let desc = data.at("description", default: "")
   // A description longer than about half a page may break across pages.
-  let description = block(breakable: desc.len() > 1500, {
+  let title = {
     if "index" in data {
       anchor(data.index)
       index[#data.index;; (*Table*: #t;; *Cost*: #cost.first())]
@@ -33,10 +33,9 @@
     }
     anchor-id(data)
     strong(data.title)
-    if desc != "" {
-      linebreak()
-      prose(desc)
-    }
+  }
+  let description = block(breakable: desc.len() > 1500, {
+    if desc != "" { prose(desc) }
     for (label, value) in others {
       parbreak()
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]
@@ -52,26 +51,32 @@
   } else { () }
   range(n)
     .map(i => (
+      ..if i == 0 {
+        (
+          table.cell(rowspan: n, title),
+          table.cell(rowspan: n, description),
+        )
+      },
       ..cell(available, i),
-      ..if i == 0 { (table.cell(rowspan: n, description),) },
       ..cell(cost, i),
     ))
     .flatten()
 }
 
-// A table of abilities to buy (a post-8th table): who may buy each, its
-// description and its cost. Each row is a post-8th ability (see power-row),
-// or the root-relative path of one's file (shared content, #161).
+// A table of abilities to buy (a post-8th table): each one's title, its
+// description, who may buy it and its cost. Each row is a post-8th ability
+// (see power-row), or the root-relative path of one's file (shared content, #161).
 // `t` is the table's name or number, for the index.
 #let ability-table(data, t) = {
-  let col_widths = (17%, 70%, 13%)
+  let col_widths = (18%, 54%, 17%, 11%)
   table(
     columns: col_widths,
     fill: header-fill,
     table.header(
       repeat: true,
-      align(center + horizon)[*Available To*],
+      align(center + horizon)[*Title*],
       align(center + horizon)[*Description*],
+      align(center + horizon)[*Available To*],
       align(center + horizon)[*Cost*],
     ),
     ..data

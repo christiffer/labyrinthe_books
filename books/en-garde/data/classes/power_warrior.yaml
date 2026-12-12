@@ -25,7 +25,7 @@ tables:
   - title: Power Warrior Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Empower Armour, Enhanced Reflexes]
 post_8th: |-
   Power Warriors may buy abilities as per Power Warrior.\

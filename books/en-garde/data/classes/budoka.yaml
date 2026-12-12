@@ -25,12 +25,12 @@ tables:
   - title: Budoka Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
-      - [+2 Weapon Mastery, Enhanced Reflexes]
+      - [+6/2 Stamina, 1st Weapon Mastery]
+      - [2nd Weapon Mastery, Enhanced Reflexes]
       - [Forearm Parry, Relaxed Fall]
       - [War Cry, ""]
     after: |-
-      If taken the +2 Weapon Mastery must be in the same weapon in which the first mastery is possessed.
+      If taken the 2nd Weapon Mastery must be in the same weapon in which the 1st Weapon Mastery is possessed.
 post_8th: |-
   Budoka may buy abilities as per Budoka.\
   Budoka may buy abilities as per 2nd Class Monk.\

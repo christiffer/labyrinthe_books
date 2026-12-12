@@ -1,6 +1,6 @@
 Not all specialist skills are available to all warrior classes, check the individual class entry or the following table for details. These specialist skills (with the exception of Smithing) no longer cost grulls to learn. They are either self taught, picked up along the way, or learnt from the various training schools and guilds that support mercenaries.
 
-## Weapon Mastery
+## 1st Weapon Mastery
 
 <!-- include: /books/en-garde/text/skills/weapon_mastery.md -->
 

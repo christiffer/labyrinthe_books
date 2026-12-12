@@ -6,6 +6,12 @@ Run it through scripts/product.sh, which extracts each page's front matter as
 JSON into <front-matter-dir> (docs/product/a/b.md -> docs__product__a__b.md.json)
 and validates it against docs/product/page.schema.json first.
 
+Planned work (see the Milestones page, labyrinthe::architecture::milestones):
+a planned feature names its milestone, and a feature that a later milestone
+changes lists it in planned_changes and marks the changed rules "*Planned in
+<milestone>:*". A feature relies only on features that exist or are planned in
+its own or an earlier milestone, unless it lists the later one as a change.
+
 A page is its front matter, then sections headed "## ". The person-written
 sections (Overview, User stories, Business rules, and any section not listed
 in GENERATED) are kept; everything else is written from the front matter of
@@ -20,8 +26,8 @@ import sys
 DOCS = "docs/product"
 ROOT_FQN = "labyrinthe"
 REQUIRED = ["Overview", "User stories", "Business rules"]
-GENERATED = ["Uses", "Depends on", "Used by", "Feature tree"]
-STATUS = {"existing": "Existing"}
+GENERATED = ["Uses", "Depends on", "Used by", "Feature tree", "Milestones"]
+MILESTONES_FQN = "labyrinthe::architecture::milestones"
 NOTICE = (
     "<!-- The front matter and the Overview, User stories and Business rules"
     " sections are written by hand; the rest is generated from the front matter"
@@ -142,6 +148,51 @@ def main():
                 elif other not in pages:
                     error(page["path"], f"{field} names {other}, which has no page")
 
+    # Milestones: what each one delivers, in delivery order.
+    milestones = pages.get(MILESTONES_FQN, {}).get("milestones", [])
+    title_of = {m["id"]: m["title"] for m in milestones}
+    rank = {m["id"]: i for i, m in enumerate(milestones)}
+    for fqn, page in pages.items():
+        if "milestones" in page and fqn != MILESTONES_FQN:
+            error(page["path"], f"only {MILESTONES_FQN} lists the milestones")
+        own = page.get("milestone")
+        for m in ([own] if own else []) + page.get("planned_changes", []):
+            if m not in rank:
+                error(page["path"], f"names the milestone {m}, which the Milestones page doesn't list")
+        if any(m not in rank for m in ([own] if own else []) + page.get("planned_changes", [])):
+            continue
+        for m in page.get("planned_changes", []):
+            if own and rank[m] <= rank[own]:
+                error(page["path"], f"planned_changes names {m}, which isn't later than its own milestone {own}")
+        rules = page["sections"].get("Business rules", "")
+        for m in page.get("planned_changes", []):
+            if f"*Planned in {title_of[m]}:*" not in rules:
+                error(page["path"], f'lists {m} in planned_changes, but no business rule is marked "*Planned in {title_of[m]}:*"')
+        for title in re.findall(r"\*Planned in ([^:*]+):\*", rules):
+            ids = [i for i, t in title_of.items() if t == title]
+            if not ids:
+                error(page["path"], f"a rule is marked \"Planned in {title}\", which isn't a milestone")
+            elif ids[0] not in page.get("planned_changes", []):
+                error(page["path"], f"a rule is marked \"Planned in {title}\", but planned_changes doesn't list {ids[0]}")
+
+    def available(page, target):
+        """Can page rely on target, given the milestones of both?"""
+        m = target.get("milestone")
+        if m is None or m not in rank:
+            return True
+        own = page.get("milestone")
+        return (own in rank and rank[m] <= rank[own]) or m in page.get("planned_changes", [])
+
+    for fqn, page in pages.items():
+        for field in ("uses", "depends_on"):
+            for other in page[field]:
+                if other in pages and not available(page, pages[other]):
+                    error(page["path"], f"{field} names {other}, planned in {pages[other]['milestone']}, which comes after what this feature belongs to; list that milestone in planned_changes")
+        parent = parent_of(fqn)
+        if parent in pages and page.get("milestone") and page.get("milestone") != pages[parent].get("milestone") \
+                and not available(pages[parent], page):
+            error(page["path"], f"is planned in {page['milestone']}, so its parent {parent} must list that milestone in planned_changes")
+
     # Depends on can't go round in a circle.
     state = {}
 
@@ -190,6 +241,10 @@ def main():
             yield from walk(child)
 
     tree_order = list(walk(ROOT_FQN))
+
+    def status(page):
+        text = "Existing" if page["status"] == "existing" else f"Planned · {title_of[page['milestone']]}"
+        return text + "".join(f" · changes planned in {title_of[m]}" for m in page.get("planned_changes", []))
     used_by = {fqn: [] for fqn in pages}
     for fqn in tree_order:
         for other in pages[fqn]["uses"] + pages[fqn]["depends_on"]:
@@ -200,17 +255,25 @@ def main():
         return os.path.relpath(pages[to]["path"], os.path.dirname(pages[frm]["path"]))
 
     def links(frm, fqns):
-        return "\n".join(f"- [`{o}`]({rel(frm, o)}): {pages[o]['title']}" for o in fqns) or "None."
+        return "\n".join(f"- [`{o}`]({rel(frm, o)}): {pages[o]['title']}"
+                         + (f" (planned: {title_of[pages[o]['milestone']]})" if pages[o]["status"] == "planned" else "")
+                         for o in fqns) or "None."
 
     def tree(fqn, depth=0):
         page = pages[fqn]
-        line = f"{'  ' * depth}- [{page['title']}]({rel(ROOT_FQN, fqn)}) `{fqn}` ({STATUS[page['status']]})"
+        line = f"{'  ' * depth}- [{page['title']}]({rel(ROOT_FQN, fqn)}) `{fqn}` ({status(page)})"
         return [line] + [l for c in children(fqn) for l in tree(c, depth + 1)]
+
+    def milestone_section(frm, m):
+        adds = [o for o in tree_order if pages[o].get("milestone") == m["id"]]
+        changes = [o for o in tree_order if m["id"] in pages[o].get("planned_changes", [])]
+        return (f"### {m['title']}\n\n{m['summary']}\n\nAdds:\n\n{links(frm, adds)}\n\nChanges:\n\n"
+                + ("\n".join(f"- [`{o}`]({rel(frm, o)}): {pages[o]['title']}" for o in changes) or "None."))
 
     stale = []
     for fqn in tree_order:
         page = pages[fqn]
-        rows = [f"| Status | {STATUS[page['status']]} |"]
+        rows = [f"| Status | {status(page)} |"]
         parent = parent_of(fqn)
         if parent is not None:
             rows.append(f"| Parent | [`{parent}`]({rel(fqn, parent)}) |")
@@ -228,6 +291,9 @@ def main():
                 out.append(f"## {name}\n\n{page['sections'][name]}")
         if fqn == ROOT_FQN:
             out.append("## Feature tree\n\n" + "\n".join(tree(ROOT_FQN)))
+        if fqn == MILESTONES_FQN and milestones:
+            out.append("## Milestones\n\nIn delivery order, with the features each one adds and the features it changes.\n\n"
+                       + "\n\n".join(milestone_section(fqn, m) for m in milestones))
         text = "\n\n".join(out) + "\n"
         with open(page["path"]) as f:
             current = f.read()

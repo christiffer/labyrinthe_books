@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Read MCP |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::mcp::server`](server.md)<br>[`labyrinthe::books::mcp::instructions`](instructions.md)<br>[`labyrinthe::books::mcp::read`](read/README.md) |
+| Sub-features | [`labyrinthe::books::mcp::server`](server.md)<br>[`labyrinthe::books::mcp::instructions`](instructions.md)<br>[`labyrinthe::books::mcp::read`](read/README.md)<br>[`labyrinthe::books::mcp::auth`](auth.md)<br>[`labyrinthe::books::mcp::write`](write/README.md) |
 
 ## Overview
 

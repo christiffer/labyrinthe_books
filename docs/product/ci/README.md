@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::ci::check`](check.md)<br>[`labyrinthe::books::ci::compare`](compare.md)<br>[`labyrinthe::books::ci::labels`](labels.md)<br>[`labyrinthe::books::ci::release`](release.md) |
+| Sub-features | [`labyrinthe::books::ci::check`](check.md)<br>[`labyrinthe::books::ci::compare`](compare.md)<br>[`labyrinthe::books::ci::labels`](labels.md)<br>[`labyrinthe::books::ci::release`](release.md)<br>[`labyrinthe::books::ci::previews`](previews/README.md) |
 
 ## Overview
 

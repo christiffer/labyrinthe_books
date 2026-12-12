@@ -38,3 +38,6 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::platform::hosting`](hosting.md): Hosting
 - [`labyrinthe::books::gateway::content_sync`](../gateway/content_sync.md): Content sync
+- [`labyrinthe::books::ci::previews::upload`](../ci/previews/upload.md): Preview upload
+- [`labyrinthe::books::identity::login::google`](../identity/login/google.md): Google sign-in
+- [`labyrinthe::books::gateway::github_app`](../gateway/github_app.md): GitHub App

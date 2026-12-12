@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Read MCP |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::gateway::api`](api.md)<br>[`labyrinthe::books::gateway::content_sync`](content_sync.md)<br>[`labyrinthe::books::gateway::search`](search.md)<br>[`labyrinthe::books::gateway::abuse_controls`](abuse_controls/README.md) |
+| Sub-features | [`labyrinthe::books::gateway::api`](api.md)<br>[`labyrinthe::books::gateway::content_sync`](content_sync.md)<br>[`labyrinthe::books::gateway::search`](search.md)<br>[`labyrinthe::books::gateway::abuse_controls`](abuse_controls/README.md)<br>[`labyrinthe::books::gateway::github_app`](github_app.md)<br>[`labyrinthe::books::gateway::proposals`](proposals/README.md)<br>[`labyrinthe::books::gateway::issues`](issues/README.md) |
 
 ## Overview
 

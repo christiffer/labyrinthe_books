@@ -35,4 +35,6 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::ci::previews`](previews/README.md): Public previews
+- [`labyrinthe::books::ci::previews::links`](previews/links.md): Preview links
+- [`labyrinthe::books::gateway::proposals::pull_request`](../gateway/proposals/pull_request.md): Pull request

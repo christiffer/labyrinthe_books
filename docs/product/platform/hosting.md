@@ -40,3 +40,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::gateway`](../gateway/README.md): Gateway
 - [`labyrinthe::books::mcp::server`](../mcp/server.md): MCP endpoint
+- [`labyrinthe::books::ci::previews`](../ci/previews/README.md): Public previews

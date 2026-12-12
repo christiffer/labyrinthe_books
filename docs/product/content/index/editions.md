@@ -39,3 +39,5 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::mcp::read`](../../mcp/read/README.md): Read tools
+- [`labyrinthe::books::site::suggest_edit::editor`](../../site/suggest_edit/editor.md): Editor
+- [`labyrinthe::books::mcp::write::get_editable_units`](../../mcp/write/get_editable_units.md): get_editable_units

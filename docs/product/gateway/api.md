@@ -39,3 +39,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::mcp`](../mcp/README.md): MCP server
 - [`labyrinthe::books::mcp::read`](../mcp/read/README.md): Read tools
+- [`labyrinthe::books::mcp::write`](../mcp/write/README.md): Write tools

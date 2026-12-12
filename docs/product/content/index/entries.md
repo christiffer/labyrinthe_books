@@ -43,3 +43,5 @@ Features that use or depend on this one.
 - [`labyrinthe::books::mcp::read::get_book_outline`](../../mcp/read/get_book_outline.md): get_book_outline
 - [`labyrinthe::books::mcp::read::get_entry`](../../mcp/read/get_entry.md): get_entry
 - [`labyrinthe::books::mcp::read::find_references`](../../mcp/read/find_references.md): find_references
+- [`labyrinthe::books::content::index::units`](units/README.md): Units
+- [`labyrinthe::books::gateway::proposals::validate::references`](../../gateway/proposals/validate/references.md): Reference check

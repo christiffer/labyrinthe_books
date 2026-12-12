@@ -36,3 +36,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::ci::compare`](../ci/compare.md): Compare
+- [`labyrinthe::books::ci::previews::upload`](../ci/previews/upload.md): Preview upload

@@ -37,4 +37,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::mcp::auth`](auth.md): MCP authorization

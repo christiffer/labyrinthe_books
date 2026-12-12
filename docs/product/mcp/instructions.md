@@ -37,3 +37,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::mcp::server`](server.md): MCP endpoint
+- [`labyrinthe::books::mcp::write`](write/README.md): Write tools

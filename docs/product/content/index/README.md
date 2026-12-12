@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Planned · Read MCP |
 | Parent | [`labyrinthe::books::content`](../README.md) |
-| Sub-features | [`labyrinthe::books::content::index::entries`](entries.md)<br>[`labyrinthe::books::content::index::editions`](editions.md)<br>[`labyrinthe::books::content::index::publish`](publish.md) |
+| Sub-features | [`labyrinthe::books::content::index::entries`](entries.md)<br>[`labyrinthe::books::content::index::editions`](editions.md)<br>[`labyrinthe::books::content::index::publish`](publish.md)<br>[`labyrinthe::books::content::index::units`](units/README.md) |
 
 ## Overview
 
@@ -42,3 +42,4 @@ Features that must be delivered before it can be.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::gateway::content_sync`](../../gateway/content_sync.md): Content sync
+- [`labyrinthe::books::site::unit_markers`](../../site/unit_markers.md): Unit markers

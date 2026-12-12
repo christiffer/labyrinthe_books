@@ -38,3 +38,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing
+- [`labyrinthe::books::ci::previews::upload`](previews/upload.md): Preview upload

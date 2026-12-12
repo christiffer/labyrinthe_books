@@ -9,7 +9,7 @@
 
 ## Overview
 
-Text two books print in full lives in one file, owned by one book and included by path in the others: `read()` in a chapter, an `<!-- include: … -->` line in Markdown, or another book's ability file as a post-8th table row (#161).
+When two books print the same text, it is written once, belongs to one book, and the other books include it.
 
 ## User stories
 
@@ -17,14 +17,14 @@ Text two books print in full lives in one file, owned by one book and included b
 
 ## Business rules
 
-1. A change to a shared file changes every book that includes it.
-2. The file stays in its owner's folder; no symlinks.
+1. A change to shared text changes every book that prints it, and is reviewed as a change to each.
+2. Before text is shared, the books agree on one wording; that is a rules change in its own right.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::references`](references.md): References
+- [`labyrinthe::books::content::cross_references`](cross_references.md): Cross-references
 
 ## Depends on
 
@@ -36,6 +36,6 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::content::prose`](prose.md): Markdown prose
-- [`labyrinthe::books::build::changes_pdf`](../build/changes_pdf.md): Changes PDF
-- [`labyrinthe::books::ci::labels`](../ci/labels.md): Labels
+- [`labyrinthe::books::content::writing`](writing.md): Plain-text writing
+- [`labyrinthe::books::review::highlighted_changes`](../review/highlighted_changes.md): Highlighted changes
+- [`labyrinthe::books::releases::release_notes`](../releases/release_notes.md): Release notes

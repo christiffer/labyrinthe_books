@@ -6,20 +6,21 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::conversion::new_book`](new_book.md)<br>[`labyrinthe::books::conversion::source_text`](source_text.md)<br>[`labyrinthe::books::conversion::proof`](proof.md) |
+| Sub-features | [`labyrinthe::books::conversion::new_book`](new_book.md)<br>[`labyrinthe::books::conversion::transcription`](transcription.md)<br>[`labyrinthe::books::conversion::proofreading`](proofreading.md) |
 
 ## Overview
 
-Turning a source rulebook PDF (outside the repository) into a book, a chunk at a time, tracked on the book's `new book` issue, following the `convert-book` skill (`.claude/skills/convert-book/`).
+Bringing an existing Labyrinthe rulebook into the project, a section at a time, faithful to the original.
 
 ## User stories
 
-- As a maintainer, I want each rulebook transcribed faithfully and in reviewable pieces, so that the conversion can be checked against the source.
+- As a member of the rules committee, I want each rulebook transcribed faithfully and in reviewable pieces, so that the conversion can be checked against the original.
 
 ## Business rules
 
-1. Source rulebooks are © The Labyrinthe Club Ltd. and never committed; `book.yaml`'s `source` names one relative to `$LABY_SOURCES`.
-2. One branch (`book/<book>`) and draft PR per book.
+1. The original rulebooks are © The Labyrinthe Club Ltd. and never published by the project.
+2. A conversion transcribes; any change to the rules it reveals is proposed separately.
+3. Each book's conversion is tracked as one piece of work, its sections ticked off as they are done.
 
 ## Uses
 

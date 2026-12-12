@@ -5,22 +5,23 @@
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::layout`](layout/README.md)<br>[`labyrinthe::books::build`](build/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::ci`](ci/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md) |
+| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::presentation`](presentation/README.md)<br>[`labyrinthe::books::print`](print/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::review`](review/README.md)<br>[`labyrinthe::books::releases`](releases/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md) |
 
 ## Overview
 
-The Labyrinthe rulebooks as one product: the Typst sources in this repository, and the PDFs and web site built from them.
+The Labyrinthe rulebooks as one product: the rules, kept as editable sources, and the printed books and web site made from them. Anyone may propose a change; the rules committee decides what is published.
 
 ## User stories
 
-- As a Labyrinthe player, I want the current rules in a form I can read and search, so that I can play by them.
-- As a member of the rules committee, I want every change to arrive as a reviewable pull request with a rendered preview, so that nothing changes the rules without review.
+- As a player, I want the current rules in a form I can read and search, so that I can play by them.
+- As a member of the rules committee, I want every proposed change shown to me as it will read before I accept it, so that nothing changes the rules without review.
+- As a contributor, I want to propose a change to the rules without being a programmer, so that the books improve from the people who play.
 
 ## Business rules
 
-1. The repository on GitHub is the single source of truth: every change is a pull request against `main`.
-2. The rules committee reviews and merges, on GitHub.
-3. Rules content stays © The Labyrinthe Club Ltd.
+1. There is one source of truth for the rules; the books and the web site are always made from it, never edited by hand.
+2. Every change is proposed, previewed and reviewed before it is published.
+3. The rules content stays © The Labyrinthe Club Ltd.
 
 ## Uses
 
@@ -42,6 +43,8 @@ None.
 
 ## How to read these pages
 
+This is the product architecture: what the product does and why, in terms a player or the rules committee would use. It drives the technical design and implementation, and leaves them out: no file formats, tools, commands or code. If you wouldn't discuss it with a non-technical stakeholder, it belongs in the technical docs (`CLAUDE.md`, the folders' READMEs), not here.
+
 Each feature has a page. Its **FQN** (fully qualified name) is its place in the hierarchy, `labyrinthe::books::<area>::<feature>::<sub-feature>`, in lower-case snake case, and the folders here follow it: a feature with sub-features is a folder with a `README.md`, a leaf is a `.md` file.
 
 Every page has the same sections:
@@ -55,38 +58,34 @@ Every page has the same sections:
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
 
-
 ## Feature tree
 
 - [Labyrinthe rulebooks](README.md) `labyrinthe::books` (Existing)
   - [Rules content](content/README.md) `labyrinthe::books::content` (Existing)
-    - [Book definition](content/books.md) `labyrinthe::books::content::books` (Existing)
-    - [Data files](content/data_files.md) `labyrinthe::books::content::data_files` (Existing)
-    - [Markdown prose](content/prose.md) `labyrinthe::books::content::prose` (Existing)
-    - [Schemas](content/schemas.md) `labyrinthe::books::content::schemas` (Existing)
-    - [References](content/references.md) `labyrinthe::books::content::references` (Existing)
+    - [Book catalogue](content/catalogue.md) `labyrinthe::books::content::catalogue` (Existing)
+    - [Structured entries](content/entries.md) `labyrinthe::books::content::entries` (Existing)
+    - [Plain-text writing](content/writing.md) `labyrinthe::books::content::writing` (Existing)
+    - [Content validation](content/validation.md) `labyrinthe::books::content::validation` (Existing)
+    - [Cross-references](content/cross_references.md) `labyrinthe::books::content::cross_references` (Existing)
     - [Shared content](content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
     - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
-  - [Layout](layout/README.md) `labyrinthe::books::layout` (Existing)
-    - [Theme](layout/theme.md) `labyrinthe::books::layout::theme` (Existing)
-    - [Components](layout/components.md) `labyrinthe::books::layout::components` (Existing)
-  - [Build](build/README.md) `labyrinthe::books::build` (Existing)
-    - [Toolchain](build/toolchain.md) `labyrinthe::books::build::toolchain` (Existing)
-    - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
-    - [Cover](build/cover.md) `labyrinthe::books::build::cover` (Existing)
-    - [Book index](build/book_index.md) `labyrinthe::books::build::book_index` (Existing)
-    - [Changes PDF](build/changes_pdf.md) `labyrinthe::books::build::changes_pdf` (Existing)
+  - [Presentation](presentation/README.md) `labyrinthe::books::presentation` (Existing)
+    - [House style](presentation/house_style.md) `labyrinthe::books::presentation::house_style` (Existing)
+    - [Entry layouts](presentation/entry_layouts.md) `labyrinthe::books::presentation::entry_layouts` (Existing)
+  - [Printed books](print/README.md) `labyrinthe::books::print` (Existing)
+    - [Cover](print/cover.md) `labyrinthe::books::print::cover` (Existing)
+    - [Index](print/index.md) `labyrinthe::books::print::index` (Existing)
   - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
-    - [Site pages](site/pages.md) `labyrinthe::books::site::pages` (Existing)
-    - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
-    - [Page weight](site/page_weight.md) `labyrinthe::books::site::page_weight` (Existing)
-  - [Continuous integration](ci/README.md) `labyrinthe::books::ci` (Existing)
-    - [Pre-commit hooks](ci/pre_commit.md) `labyrinthe::books::ci::pre_commit` (Existing)
-    - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing)
-    - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing)
-    - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing)
-    - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing)
+    - [Navigation](site/navigation.md) `labyrinthe::books::site::navigation` (Existing)
+    - [Search](site/search.md) `labyrinthe::books::site::search` (Existing)
+    - [Speed](site/speed.md) `labyrinthe::books::site::speed` (Existing)
+  - [Change review](review/README.md) `labyrinthe::books::review` (Existing)
+    - [Automatic checks](review/checks.md) `labyrinthe::books::review::checks` (Existing)
+    - [Highlighted changes](review/highlighted_changes.md) `labyrinthe::books::review::highlighted_changes` (Existing)
+    - [Preview](review/preview.md) `labyrinthe::books::review::preview` (Existing)
+  - [Releases](releases/README.md) `labyrinthe::books::releases` (Existing)
+    - [Release notes](releases/release_notes.md) `labyrinthe::books::releases::release_notes` (Existing)
   - [Rulebook conversion](conversion/README.md) `labyrinthe::books::conversion` (Existing)
-    - [New book](conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
-    - [Source text](conversion/source_text.md) `labyrinthe::books::conversion::source_text` (Existing)
-    - [Proof](conversion/proof.md) `labyrinthe::books::conversion::proof` (Existing)
+    - [Starting a book](conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
+    - [Transcription](conversion/transcription.md) `labyrinthe::books::conversion::transcription` (Existing)
+    - [Proofreading](conversion/proofreading.md) `labyrinthe::books::conversion::proofreading` (Existing)

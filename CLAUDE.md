@@ -156,7 +156,7 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 
 ## Product architecture
 
-`docs/product/` describes the product as a hierarchy of features, one page each, named by FQN (`labyrinthe::books::<area>::<feature>…`, folders following it): overview, user stories, business rules, Uses, Depends on and Used by. It covers what exists. When you add or change a feature, update its page, add a sub-feature rather than overloading a page, and keep Used by in step with the Uses and Depends on that name it.
+`docs/product/` is the product architecture: the product as a hierarchy of features, one page each, named by FQN (`labyrinthe::books::<area>::<feature>…`, folders following it): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for players and the rules committee, and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page, and keep Used by in step with the Uses and Depends on that name it.
 
 ## Task Tracking
 

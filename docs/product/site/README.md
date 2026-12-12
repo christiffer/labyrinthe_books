@@ -6,11 +6,11 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::site::pages`](pages.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::page_weight`](page_weight.md) |
+| Sub-features | [`labyrinthe::books::site::navigation`](navigation.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::speed`](speed.md) |
 
 ## Overview
 
-Every book as HTML (`books/site.typ`, `devbox run site`), published to GitHub Pages with each release that isn't a pre-release (#20).
+Every book online, readable on a phone, updated with each release.
 
 ## User stories
 
@@ -18,13 +18,18 @@ Every book as HTML (`books/site.typ`, `devbox run site`), published to GitHub Pa
 
 ## Business rules
 
-None of its own; see its sub-features.
+1. The site shows the same rules as the printed books of the same release.
+2. A new book appears on the site with no extra work.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-None.
+- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
+- [`labyrinthe::books::content::writing`](../content/writing.md): Plain-text writing
+- [`labyrinthe::books::content::cross_references`](../content/cross_references.md): Cross-references
+- [`labyrinthe::books::print`](../print/README.md): Printed books
 
 ## Depends on
 
@@ -36,4 +41,5 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
+- [`labyrinthe::books::releases`](../releases/README.md): Releases

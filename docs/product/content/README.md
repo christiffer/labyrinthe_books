@@ -6,20 +6,19 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::content::books`](books.md)<br>[`labyrinthe::books::content::data_files`](data_files.md)<br>[`labyrinthe::books::content::prose`](prose.md)<br>[`labyrinthe::books::content::schemas`](schemas.md)<br>[`labyrinthe::books::content::references`](references.md)<br>[`labyrinthe::books::content::shared_content`](shared_content.md)<br>[`labyrinthe::books::content::glossary`](glossary.md) |
+| Sub-features | [`labyrinthe::books::content::catalogue`](catalogue.md)<br>[`labyrinthe::books::content::entries`](entries.md)<br>[`labyrinthe::books::content::writing`](writing.md)<br>[`labyrinthe::books::content::validation`](validation.md)<br>[`labyrinthe::books::content::cross_references`](cross_references.md)<br>[`labyrinthe::books::content::shared_content`](shared_content.md)<br>[`labyrinthe::books::content::glossary`](glossary.md) |
 
 ## Overview
 
-The rules as sources: data files, Markdown text and Typst chapters under `books/`, with the conventions that keep them consistent.
+The rules themselves, written once and kept in a form that can be checked, compared and turned into any of the books' formats.
 
 ## User stories
 
-- As a member of the rules committee, I want the rules held as structured sources, so that they stay consistent and can be checked automatically.
+- As a member of the rules committee, I want the rules kept in a consistent, structured way, so that mistakes are caught before readers see them.
 
 ## Business rules
 
-1. Content follows the conventions in `CLAUDE.md`; these pages summarise them.
-2. Framework changes use the content as it is; rules-content problems go to an issue, not into a framework PR.
+1. Content and presentation are kept apart: a contributor writes what the rules say, never how they look.
 
 ## Uses
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-`GLOSSARY.md`: setting terms and names that look wrong but are right ("Exostance", "Commisant").
+A list of setting terms and names that look like typos but are right ("Exostance", "Commisant").
 
 ## User stories
 
@@ -17,7 +17,7 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. A term confirmed as correct is added to the glossary, so the question isn't asked again.
 
 ## Uses
 

@@ -2,6 +2,7 @@
 fqn: labyrinthe::books::content::catalogue
 title: Book catalogue
 status: existing
+order: [groups]
 uses: []
 depends_on: []
 ---
@@ -15,11 +16,12 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Parent | [`labyrinthe::books::content`](README.md) |
+| Parent | [`labyrinthe::books::content`](../README.md) |
+| Sub-features | [`labyrinthe::books::content::catalogue::groups`](groups.md) |
 
 ## Overview
 
-The list of books, in reading order, and for each one its title, cover, source rulebook and chapters.
+The list of books, in reading order, and for each one its title, cover, source rulebook and chapters. The books are sorted into groups of books that belong together, and the groups set the reading order.
 
 ## User stories
 
@@ -28,7 +30,7 @@ The list of books, in reading order, and for each one its title, cover, source r
 
 ## Business rules
 
-1. Every book appears in the catalogue exactly once; a book missing from it is an error, not a silent omission.
+1. Every book appears in the catalogue exactly once, in one group; a book missing from it is an error, not a silent omission.
 2. A book added to the catalogue appears in print and on the web site with no further work.
 
 ## Uses
@@ -47,8 +49,8 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::print`](../print/README.md): Printed books
-- [`labyrinthe::books::print::cover`](../print/cover.md): Cover
-- [`labyrinthe::books::site`](../site/README.md): Web site
-- [`labyrinthe::books::conversion::new_book`](../conversion/new_book.md): Starting a book
-- [`labyrinthe::books::conversion::transcription`](../conversion/transcription.md): Transcription
+- [`labyrinthe::books::print`](../../print/README.md): Printed books
+- [`labyrinthe::books::print::cover`](../../print/cover.md): Cover
+- [`labyrinthe::books::site`](../../site/README.md): Web site
+- [`labyrinthe::books::conversion::new_book`](../../conversion/new_book.md): Starting a book
+- [`labyrinthe::books::conversion::transcription`](../../conversion/transcription.md): Transcription

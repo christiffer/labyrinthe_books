@@ -4,6 +4,7 @@ title: Starting a book
 status: existing
 uses:
   - labyrinthe::books::content::catalogue
+  - labyrinthe::books::content::catalogue::groups
   - labyrinthe::books::print::cover
 depends_on: []
 ---
@@ -29,14 +30,15 @@ A new book is started from its original: it gets its title, its cover taken from
 
 ## Business rules
 
-1. A new book is added at the end of the catalogue, and moved to its place in a series by hand.
+1. A new book is started in a group, at the end of it, and moved to its place in a series by hand.
 2. An original with no usable cover gets a typeset one.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
+- [`labyrinthe::books::content::catalogue::groups`](../content/catalogue/groups.md): Book groups
 - [`labyrinthe::books::print::cover`](../print/cover.md): Cover
 
 ## Depends on

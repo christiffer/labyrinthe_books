@@ -36,4 +36,6 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::index`](index/README.md): Content index
+- [`labyrinthe::books::content::index::entries`](index/entries.md): Entries
+- [`labyrinthe::books::mcp::read::find_references`](../mcp/read/find_references.md): find_references

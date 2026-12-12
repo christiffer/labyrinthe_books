@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Read MCP |
 | Parent | [`labyrinthe::books::ci`](README.md) |
 
 ## Overview
@@ -17,7 +17,7 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. *Planned in Read MCP:* Also builds the content index, so a change that breaks it fails CI.
 
 ## Uses
 
@@ -26,6 +26,7 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::build::pdf`](../build/pdf.md): PDF build
 - [`labyrinthe::books::site::pages`](../site/pages.md): Site pages
 - [`labyrinthe::books::content::schemas`](../content/schemas.md): Schemas
+- [`labyrinthe::books::content::index`](../content/index/README.md): Content index. Planned in Read MCP.
 
 ## Depends on
 
@@ -37,4 +38,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing

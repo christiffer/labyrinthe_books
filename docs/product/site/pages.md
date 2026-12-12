@@ -23,7 +23,7 @@ None beyond its parent's.
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::build::toolchain`](../build/toolchain.md): Toolchain
+- [`labyrinthe::books::build::toolchain`](../build/toolchain/README.md): Toolchain
 
 ## Depends on
 
@@ -36,3 +36,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::ci::check`](../ci/check.md): Check
+- [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing

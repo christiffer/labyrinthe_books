@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Read MCP |
 | Parent | [`labyrinthe::books::ci`](README.md) |
 
 ## Overview
@@ -17,13 +17,13 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. *Planned in Read MCP:* Publishes `content-index.json` with the release and in the deployed site.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-None.
+- [`labyrinthe::books::content::index::publish`](../content/index/publish.md): Index publishing. Planned in Read MCP.
 
 ## Depends on
 

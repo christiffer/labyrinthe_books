@@ -6,7 +6,7 @@
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::content::data_files`](data_files.md)<br>[`labyrinthe::books::content::schemas`](schemas.md)<br>[`labyrinthe::books::content::references`](references.md)<br>[`labyrinthe::books::content::shared_content`](shared_content.md)<br>[`labyrinthe::books::content::glossary`](glossary.md) |
+| Sub-features | [`labyrinthe::books::content::data_files`](data_files.md)<br>[`labyrinthe::books::content::schemas`](schemas.md)<br>[`labyrinthe::books::content::references`](references.md)<br>[`labyrinthe::books::content::shared_content`](shared_content.md)<br>[`labyrinthe::books::content::glossary`](glossary.md)<br>[`labyrinthe::books::content::index`](index/README.md) |
 
 ## Overview
 

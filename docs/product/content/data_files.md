@@ -37,4 +37,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::index`](index/README.md): Content index

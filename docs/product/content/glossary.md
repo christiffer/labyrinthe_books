@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Read MCP |
 | Parent | [`labyrinthe::books::content`](README.md) |
 
 ## Overview
@@ -17,7 +17,7 @@
 
 ## Business rules
 
-None beyond its parent's.
+1. *Planned in Read MCP:* Served to assistants through the MCP server, so that they don't "correct" a listed term either.
 
 ## Uses
 
@@ -35,4 +35,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::mcp::read::get_glossary`](../mcp/read/get_glossary.md): get_glossary

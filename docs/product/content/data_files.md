@@ -19,7 +19,7 @@ Repeated entries (classes, races, powers, post-8th abilities, tables) as one YAM
 
 1. One entry per file; the first line names its schema.
 2. Prose fields are Markdown; other values are structured fields.
-3. `data/_files.yaml` is generated and never edited by hand or by a service.
+3. `data/_files.yaml` is generated and never edited by hand.
 
 ## Uses
 

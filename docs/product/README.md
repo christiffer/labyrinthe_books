@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Labyrinthe rulebooks as one product: the Typst sources in this repository, and the PDFs and web site built from them. Planned features add ways to read and change the rules without GitHub, Typst or Claude Code.
+The Labyrinthe rulebooks as one product: the Typst sources in this repository, and the PDFs and web site built from them.
 
 ## User stories
 
@@ -48,22 +48,12 @@ Every page has the same sections:
 
 - **Overview**: what it is, in a few sentences.
 - **User stories**: who wants it and why.
-- **Business rules**: what must always hold. Numbers in them (limits, retention) are defaults to confirm.
+- **Business rules**: what must always hold.
 - **Uses**: features it calls or builds on while it runs.
 - **Depends on**: features that must be delivered before it can be.
 - **Used by**: the reverse of Uses and Depends on. Keep it in step when you change either.
 
-A feature does one thing. When a page needs "and also", that is a sub-feature. **Status** is `Existing` (built) or `Planned` with the milestone that delivers it.
-
-## Roadmap
-
-Planned work comes in milestones, each building on the one before:
-
-| Milestone | Delivers |
-| --- | --- |
-| Read MCP | A public MCP server for reading, searching and asking about the rules, on a gateway in the homelab cluster, over an index of the books. |
-| Suggestions | Anyone signs in with Google and suggests a change (from chat or from the site) or reports a problem; each suggestion becomes a pull request with a public preview, which the committee fixes up, merges or closes. |
-| Word round trip | Download a chapter as Word, edit with Track Changes, upload: the tracked changes become a suggestion. |
+A feature does one thing. When a page needs "and also", that is a sub-feature.
 
 ## Decisions
 

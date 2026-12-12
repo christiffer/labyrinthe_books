@@ -13,11 +13,11 @@ The pinned tools in `devbox.json`: Typst, fonts, yamlfmt, typstyle, check-jsonsc
 
 ## User stories
 
-- As a service that validates or builds, I want the exact tools CI uses, so that what I accept CI accepts.
+- As a member of the rules committee, I want everyone's builds to match CI's, so that a PDF built locally is the PDF that will be released.
 
 ## Business rules
 
-1. Every service that formats, validates or renders uses these pinned versions, never its own.
+1. Always build through Devbox, never with system tools, so that system fonts and versions can't leak into a PDF.
 
 ## Uses
 

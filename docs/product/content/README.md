@@ -14,11 +14,11 @@ The rules as sources: data files, Markdown text and Typst chapters under `books/
 
 ## User stories
 
-- As a member of the rules committee, I want the rules held as structured sources, so that tools can read, address and change them safely.
+- As a member of the rules committee, I want the rules held as structured sources, so that they stay consistent and can be checked automatically.
 
 ## Business rules
 
-1. Content follows the conventions in `CLAUDE.md`; this tree describes them only where new features rely on them.
+1. Content follows the conventions in `CLAUDE.md`; these pages summarise them.
 
 ## Uses
 

@@ -1,0 +1,56 @@
+---
+fqn: labyrinthe::books::suggestions::in_chat
+title: Suggesting in chat
+status: planned
+milestone: suggestions
+uses:
+  - labyrinthe::books::chat::reading
+  - labyrinthe::books::chat::connecting
+  - labyrinthe::books::suggestions::accounts
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
+# Suggesting in chat
+
+`labyrinthe::books::suggestions::in_chat`
+
+| | |
+| --- | --- |
+| Status | Planned · Suggestions |
+| Parent | [`labyrinthe::books::suggestions`](README.md) |
+
+## Overview
+
+A contributor whose assistant is connected to the books describes the change they want, and the assistant drafts it against the text as the books print it, shows them the result and sends it once they agree.
+
+## User stories
+
+- As a contributor, I want to describe a fix in my own words in chat, so that the assistant does the editing.
+- As a contributor, I want to see exactly what my suggestion changes before it is sent, so that nothing goes in that I didn't mean.
+
+## Business rules
+
+1. Nothing is sent until the contributor has seen the change and agreed to it.
+2. The assistant changes only the passages the contributor asked about.
+
+## Uses
+
+Features it calls or builds on while it runs.
+
+- [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry (planned: Rules in chat)
+- [`labyrinthe::books::chat::connecting`](../chat/connecting.md): Connecting an assistant (planned: Rules in chat)
+- [`labyrinthe::books::suggestions::accounts`](accounts/README.md): Contributor accounts (planned: Suggestions)
+
+## Depends on
+
+Features that must be delivered before it can be.
+
+None.
+
+## Used by
+
+Features that use or depend on this one.
+
+None.

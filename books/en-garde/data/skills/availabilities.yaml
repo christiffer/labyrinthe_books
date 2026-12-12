@@ -3,7 +3,7 @@ rotate_headers: true
 note: "✓ = available."
 columns: ["Specialist Skills", "Warrior", "Ranger", "Archer", "Monk", "Duellist", "Cavalier", "Paladin", "Unholy Champion", "Grey Knight", "Budoka/Fighter", "Power Master", "Power Warrior", "Valdstayn", "Rovfugr", "Wind Dancer"]
 rows:
-  - ["Weapon Mastery", "✓", "✓", "", "", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+  - ["1st Weapon Mastery", "✓", "✓", "", "", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
   - ["Smithing", "✓", "", "", "", "", "", "", "", "", "", "", "", "", "", ""]
   - ["Enhanced Reflexes", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
   - ["\\+6/2 Stamina", "✓", "✓", "✓", "", "✓", "✓", "", "", "", "✓", "✓", "✓", "✓", "✓", "✓"]

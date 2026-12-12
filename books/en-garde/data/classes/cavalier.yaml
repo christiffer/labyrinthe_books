@@ -35,7 +35,7 @@ tables:
   - title: Cavalier Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Enhanced Reflexes, War Cry]
       - [Cold Rage, ""]
 post_8th: |-

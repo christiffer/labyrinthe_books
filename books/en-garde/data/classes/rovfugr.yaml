@@ -20,7 +20,7 @@ tables:
     rows:
       - [1, 30, 10, O, ""]
       - [2, 33, 11, E & H, DAC 1]
-      - [3, 36, 12, Weapon Mastery O class weapon, ""]
+      - [3, 36, 12, 1st Weapon Mastery O class weapon, ""]
       - [4, 39, 13, B, War Cry 1/4 levels]
       - [5, 42, 14, "", DAC 2]
       - [6, 45, 15, "", ""]
@@ -31,12 +31,12 @@ tables:
   - title: Rovfugr Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Athletic Training, Enhanced Reflexes]
       - [Forearm Parry, War Cry]
-      - [+2 Weapon Mastery, ""]
+      - [2nd Weapon Mastery, ""]
     after: |-
-      +2 weapon mastery may only be taken in the weapon chosen at 3rd level.
+      2nd Weapon Mastery may only be taken in the weapon chosen at 3rd level.
 post_8th: |-
   Rovfugr may buy abilities as per 2nd Class Monk\
   Rovfugr may buy abilities as per Warrior Subclass.\

@@ -25,7 +25,7 @@ After applying the edits, each changed data file still matches its schema.
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::content::schemas`](../../../content/schemas.md): Schemas
-- [`labyrinthe::books::platform::toolchain_image`](../../../platform/toolchain_image.md): Toolchain image
+- [`labyrinthe::books::build::toolchain::image`](../../../build/toolchain/image.md): Toolchain image
 
 ## Depends on
 

@@ -38,4 +38,5 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::site::pages`](../../site/pages/README.md): Site pages
 - [`labyrinthe::books::mcp::read::get_word_export`](../../mcp/read/get_word_export.md): get_word_export

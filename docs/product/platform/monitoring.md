@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Planned · Read MCP |
+| Status | Planned · Read MCP · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::platform`](README.md) |
 
 ## Overview
@@ -18,7 +18,8 @@ Uptime checks, error alerts and basic usage counts for the gateway and MCP serve
 ## Business rules
 
 1. Alert on: gateway down, content sync failing or stuck on an old commit.
-2. Usage counts are aggregate (tool calls, proposals); no reader is tracked.
+2. Usage counts are aggregate (tool calls, searches); no reader is tracked.
+3. *Planned in Suggestions:* Also alert when calls to GitHub as the App fail.
 
 ## Uses
 

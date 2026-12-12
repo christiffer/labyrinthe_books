@@ -24,8 +24,8 @@ The chapter's site HTML converted to `.docx` with pandoc and a reference documen
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::site::pages`](../../site/pages.md): Site pages
-- [`labyrinthe::books::platform::toolchain_image`](../../platform/toolchain_image.md): Toolchain image
+- [`labyrinthe::books::site::pages`](../../site/pages/README.md): Site pages
+- [`labyrinthe::books::build::toolchain::image`](../../build/toolchain/image.md): Toolchain image
 
 ## Depends on
 

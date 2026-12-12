@@ -25,7 +25,7 @@ A small "Suggest an edit" link beside each entry heading and an edit icon on eac
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::site::unit_markers`](../unit_markers.md): Unit markers
+- [`labyrinthe::books::site::pages::unit_markers`](../pages/unit_markers.md): Unit markers
 - [`labyrinthe::books::site::suggest_edit::editor`](editor.md): Editor
 - [`labyrinthe::books::site::suggest_edit::report_issue`](report_issue.md): Report a problem
 

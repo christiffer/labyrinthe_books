@@ -25,7 +25,7 @@ Each editable unit is wrapped in a Word content control tagged with its address;
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::site::unit_markers`](../../site/unit_markers.md): Unit markers
+- [`labyrinthe::books::site::pages::unit_markers`](../../site/pages/unit_markers.md): Unit markers
 - [`labyrinthe::books::content::index::units`](../../content/index/units/README.md): Units
 
 ## Depends on

@@ -37,5 +37,6 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::gateway::api`](../gateway/api.md): Gateway API
 - [`labyrinthe::books::identity::login`](login/README.md): Sign-in
 - [`labyrinthe::books::mcp::auth`](../mcp/auth.md): MCP authorization

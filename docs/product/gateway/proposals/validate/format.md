@@ -24,7 +24,7 @@ The changed files are run through the repository's formatters (yamlfmt, end-of-f
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::build::toolchain`](../../../build/toolchain.md): Toolchain
+- [`labyrinthe::books::build::toolchain`](../../../build/toolchain/README.md): Toolchain
 
 ## Depends on
 

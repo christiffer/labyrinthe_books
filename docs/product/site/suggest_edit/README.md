@@ -33,7 +33,7 @@ Features it calls or builds on while it runs.
 Features that must be delivered before it can be.
 
 - [`labyrinthe::books::gateway::proposals`](../../gateway/proposals/README.md): Proposals
-- [`labyrinthe::books::site::unit_markers`](../unit_markers.md): Unit markers
+- [`labyrinthe::books::site::pages::unit_markers`](../pages/unit_markers.md): Unit markers
 
 ## Used by
 

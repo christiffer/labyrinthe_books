@@ -1,11 +1,11 @@
 # Toolchain image
 
-`labyrinthe::books::platform::toolchain_image`
+`labyrinthe::books::build::toolchain::image`
 
 | | |
 | --- | --- |
-| Status | Planned · Read MCP |
-| Parent | [`labyrinthe::books::platform`](README.md) |
+| Status | Planned · Read MCP · changes planned in Word round trip |
+| Parent | [`labyrinthe::books::build::toolchain`](README.md) |
 
 ## Overview
 
@@ -19,12 +19,13 @@ A container image with the repository's Devbox toolchain, built by CI from `devb
 
 1. Rebuilt and tagged whenever `devbox.json` or `devbox.lock` changes on `main`, and published to GHCR.
 2. The gateway image builds on it; the gateway refuses to start if the toolchain version doesn't match the content it serves (warns and reloads after an upgrade).
+3. *Planned in Word round trip:* Also includes pandoc, for the Word export.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::build::toolchain`](../build/toolchain.md): Toolchain
+- [`labyrinthe::books::build::toolchain`](README.md): Toolchain
 
 ## Depends on
 
@@ -36,7 +37,7 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::platform::hosting`](hosting.md): Hosting
-- [`labyrinthe::books::gateway::content_sync`](../gateway/content_sync.md): Content sync
-- [`labyrinthe::books::gateway::proposals::validate::schema`](../gateway/proposals/validate/schema.md): Schema check
-- [`labyrinthe::books::word::export::render`](../word/export/render.md): Render
+- [`labyrinthe::books::platform::hosting`](../../platform/hosting.md): Hosting
+- [`labyrinthe::books::gateway::content_sync`](../../gateway/content_sync.md): Content sync
+- [`labyrinthe::books::gateway::proposals::validate::schema`](../../gateway/proposals/validate/schema.md): Schema check
+- [`labyrinthe::books::word::export::render`](../../word/export/render.md): Render

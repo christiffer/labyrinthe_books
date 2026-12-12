@@ -19,7 +19,6 @@ Tools for proposing changes and reporting problems, on the `/mcp/contribute` end
 ## Business rules
 
 1. Each write tool's description tells the assistant to show the person the change and get their agreement first; clients also confirm tool calls.
-2. On `/mcp/contribute` the server instructions add the editing conventions: references, Markdown escapes, the glossary, preview before proposing, and rules problems go to issues.
 
 ## Uses
 

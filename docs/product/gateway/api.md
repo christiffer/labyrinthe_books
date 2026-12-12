@@ -4,12 +4,12 @@
 
 | | |
 | --- | --- |
-| Status | Planned · Read MCP |
+| Status | Planned · Read MCP · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::gateway`](README.md) |
 
 ## Overview
 
-The gateway's HTTP/JSON API that the MCP server (and later channels) call.
+The gateway's HTTP/JSON API that the MCP server calls.
 
 ## User stories
 
@@ -20,12 +20,14 @@ The gateway's HTTP/JSON API that the MCP server (and later channels) call.
 1. Versioned (`/api/v1`), described with OpenAPI.
 2. Read endpoints are anonymous.
 3. Errors are structured (code, message, details per unit) so channels can explain them.
+4. *Planned in Suggestions:* Write endpoints need a session or token with the `contributor` role.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::gateway::abuse_controls`](abuse_controls/README.md): Abuse controls
+- [`labyrinthe::books::identity::sessions`](../identity/sessions.md): Sessions. Planned in Suggestions.
 
 ## Depends on
 

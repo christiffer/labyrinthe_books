@@ -37,6 +37,8 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::gateway`](README.md): Gateway
+- [`labyrinthe::books::gateway::content_sync`](content_sync.md): Content sync
 - [`labyrinthe::books::gateway::proposals`](proposals/README.md): Proposals
 - [`labyrinthe::books::gateway::proposals::pull_request`](proposals/pull_request.md): Pull request
 - [`labyrinthe::books::gateway::issues::report`](issues/report.md): Report an issue

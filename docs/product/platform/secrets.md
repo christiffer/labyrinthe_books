@@ -4,12 +4,14 @@
 
 | | |
 | --- | --- |
-| Status | Planned · Read MCP |
+| Status | Planned · Read MCP · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::platform`](README.md) |
 
 ## Overview
 
-Credentials the services hold: from the start the repository webhook's secret; later features add theirs (a GitHub App key, an OAuth client secret).
+Credentials the services hold: the repository webhook's secret.
+
+*Planned in Suggestions:* Suggestions add the GitHub App's private key, the Google OAuth client secret, the session signing key and the preview upload token (also a GitHub Actions secret).
 
 ## User stories
 
@@ -19,6 +21,7 @@ Credentials the services hold: from the start the repository webhook's secret; l
 
 1. Kubernetes Secrets (or the cluster's secret manager); never in the repository, images or logs.
 2. Each secret can be rotated without data loss.
+3. *Planned in Suggestions:* Rotating the session signing key signs everyone out.
 
 ## Uses
 

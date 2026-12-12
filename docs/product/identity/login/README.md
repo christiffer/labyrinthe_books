@@ -10,7 +10,7 @@
 
 ## Overview
 
-Signing in through an external identity provider. Google first; providers are pluggable so others (Discord, Apple, email links) can be added later.
+Signing in through an external identity provider. Google first; providers are pluggable so others (Discord, Apple, email links) can be added.
 
 ## User stories
 
@@ -20,7 +20,7 @@ Signing in through an external identity provider. Google first; providers are pl
 
 1. OpenID Connect; the gateway stores no passwords.
 2. A contributor is identified by (provider, subject), never by email, so a changed email keeps the account.
-3. Adding a provider later must not change existing accounts; linking a second provider to one account is a later feature.
+3. Adding a provider must not change existing accounts.
 
 ## Uses
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-Document properties naming the export ID, book, chapter and base commit; the export is recorded by the gateway, and documents are cached in a private `exports` bucket.
+Document properties naming the export ID, book, chapter and base commit; the export is recorded by the gateway.
 
 ## User stories
 

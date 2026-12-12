@@ -10,7 +10,7 @@ tables:
       - [2, 33, 11, "", E (Sword and Dagger combination only)]
       - [3, 38, 13, 1, H (Dagger only)]
       - [4, 43, 14, 1, ""]
-      - [5, 48, 16, 2, Weapon Mastery (Sword or Dagger only)]
+      - [5, 48, 16, 2, 1st Weapon Mastery (Sword or Dagger only)]
       - [6, 53, 18, 2, ""]
       - [7, 58, 19, 3, Specialist Skill]
       - [8, 63, 21, 3, Specialist Skill]
@@ -21,12 +21,12 @@ tables:
   - title: Duellist Specialist Skills
     columns: ["", ""]
     rows:
-      - [+6/2 Stamina, Weapon Mastery]
+      - [+6/2 Stamina, 1st Weapon Mastery]
       - [Enhanced Reflexes, Forearm Parry]
       - [Relaxed Fall, Athletic Training]
-      - [+2 Weapon Mastery, War Cry]
+      - [2nd Weapon Mastery, War Cry]
     after: |-
-      The +2 Weapon Mastery must be taken in the weapon chosen at 5th level.
+      The 2nd Weapon Mastery must be taken in the weapon chosen at 5th level.
 post_8th: |-
   Duellists may buy abilities as per Duellist.\
   Duellists may buy abilities as per Warrior Subclass.\

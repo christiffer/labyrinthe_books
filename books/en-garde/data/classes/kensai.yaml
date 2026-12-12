@@ -15,11 +15,11 @@ tables:
       - [1, 26, 9, O & B*, ""]
       - [2, 29, 10, E, 1]
       - [3, 32, 11, "", 1]
-      - [4, 35, 12, Weapon Mastery +1, 2]
+      - [4, 35, 12, 1st Weapon Mastery, 2]
       - [5, 38, 13, "", 2]
       - [6, 41, 14, "", 3]
       - [7, 44, 15, Ki Strike 1/4 levels, 3]
-      - [8, 47, 16, Weapon Mastery +2, 4]
+      - [8, 47, 16, 2nd Weapon Mastery, 4]
     after: |-
       A Kensai’s maximum armour class is 8. A Kensai cannot ever use a shield and can only ever wear light armour.
 

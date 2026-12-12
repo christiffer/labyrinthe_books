@@ -55,6 +55,16 @@ Every page has the same sections:
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
 
+## Roadmap
+
+Planned work comes in milestones, each building on the one before. A planned feature's **Status** is `Planned` with its milestone. A milestone may also change an existing feature, or one from an earlier milestone: those rules are marked *Planned in <milestone>*, and the feature's status lists the milestones that change it. A milestone places its features wherever they belong in the hierarchy, under existing features too. Numbers in planned rules (limits, retention) are defaults to confirm.
+
+| Milestone | Delivers |
+| --- | --- |
+| Read MCP | A public MCP server for reading, searching and asking about the rules, on a gateway in the homelab cluster, over an index of the books. |
+| Suggestions | Anyone signs in with Google and suggests a change (from chat or from the site) or reports a problem; each suggestion becomes a pull request with a public preview, which the committee fixes up, merges or closes. |
+| Word round trip | Download a chapter as Word, edit with Track Changes, upload: the tracked changes become a suggestion. |
+
 ## Decisions
 
 - **GitHub stays the source of truth.** Every change ends in a pull request that the rules committee reviews and merges on GitHub. No service merges or pushes to `main`.
@@ -71,26 +81,26 @@ A feature does one thing. When a page needs "and also", that is a sub-feature.
     - [Schemas](content/schemas.md) `labyrinthe::books::content::schemas` (Existing)
     - [References](content/references.md) `labyrinthe::books::content::references` (Existing)
     - [Shared content](content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
-    - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
+    - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing · changes planned in Read MCP)
     - [Content index](content/index/README.md) `labyrinthe::books::content::index` (Planned · Read MCP)
       - [Entries](content/index/entries.md) `labyrinthe::books::content::index::entries` (Planned · Read MCP)
       - [Editions](content/index/editions.md) `labyrinthe::books::content::index::editions` (Planned · Read MCP)
       - [Index publishing](content/index/publish.md) `labyrinthe::books::content::index::publish` (Planned · Read MCP)
   - [Build](build/README.md) `labyrinthe::books::build` (Existing)
-    - [Toolchain](build/toolchain.md) `labyrinthe::books::build::toolchain` (Existing)
+    - [Toolchain](build/toolchain/README.md) `labyrinthe::books::build::toolchain` (Existing · changes planned in Read MCP)
+      - [Toolchain image](build/toolchain/image.md) `labyrinthe::books::build::toolchain::image` (Planned · Read MCP)
     - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
     - [Changes PDF](build/changes_pdf.md) `labyrinthe::books::build::changes_pdf` (Existing)
   - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
     - [Site pages](site/pages.md) `labyrinthe::books::site::pages` (Existing)
     - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
   - [Continuous integration](ci/README.md) `labyrinthe::books::ci` (Existing)
-    - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing)
+    - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing · changes planned in Read MCP)
     - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing)
     - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing)
-    - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing)
+    - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing · changes planned in Read MCP)
   - [Platform](platform/README.md) `labyrinthe::books::platform` (Planned · Read MCP)
     - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP)
-    - [Toolchain image](platform/toolchain_image.md) `labyrinthe::books::platform::toolchain_image` (Planned · Read MCP)
     - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Read MCP)
     - [Monitoring](platform/monitoring.md) `labyrinthe::books::platform::monitoring` (Planned · Read MCP)
   - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Read MCP)

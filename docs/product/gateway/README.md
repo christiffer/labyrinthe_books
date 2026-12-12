@@ -10,11 +10,11 @@
 
 ## Overview
 
-The service between people and the repository: it keeps the content in sync and answers reads; later features add turning suggestions into pull requests. Every channel (the MCP server, later the site's editor) calls it, so the business rules live in one place.
+The service between people and the repository: it keeps the content in sync and answers reads. Every channel (the MCP server first) calls it, so the business rules live in one place.
 
 ## User stories
 
-- As a member of the rules committee, I want every channel to obey the same rules, so that an answer or a change from chat is handled exactly like one from the site.
+- As a member of the rules committee, I want every channel to obey the same rules, so that every channel gives the same answer.
 
 ## Business rules
 

@@ -4,8 +4,9 @@
 
 | | |
 | --- | --- |
-| Status | Existing |
-| Parent | [`labyrinthe::books::build`](README.md) |
+| Status | Existing · changes planned in Read MCP |
+| Parent | [`labyrinthe::books::build`](../README.md) |
+| Sub-features | [`labyrinthe::books::build::toolchain::image`](image.md) |
 
 ## Overview
 
@@ -18,6 +19,7 @@ The pinned tools in `devbox.json`: Typst, fonts, yamlfmt, typstyle, check-jsonsc
 ## Business rules
 
 1. Always build through Devbox, never with system tools, so that system fonts and versions can't leak into a PDF.
+2. *Planned in Read MCP:* The gateway builds and checks with these pinned versions too, through the toolchain image.
 
 ## Uses
 
@@ -35,7 +37,7 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::build::pdf`](pdf.md): PDF build
-- [`labyrinthe::books::site::pages`](../site/pages.md): Site pages
-- [`labyrinthe::books::content::index`](../content/index/README.md): Content index
-- [`labyrinthe::books::platform::toolchain_image`](../platform/toolchain_image.md): Toolchain image
+- [`labyrinthe::books::build::pdf`](../pdf.md): PDF build
+- [`labyrinthe::books::site::pages`](../../site/pages.md): Site pages
+- [`labyrinthe::books::content::index`](../../content/index/README.md): Content index
+- [`labyrinthe::books::build::toolchain::image`](image.md): Toolchain image

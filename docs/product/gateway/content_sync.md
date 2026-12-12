@@ -26,7 +26,7 @@ Keeps a checkout of the repository and builds the content index for both edition
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::content::index`](../content/index/README.md): Content index
-- [`labyrinthe::books::platform::toolchain_image`](../platform/toolchain_image.md): Toolchain image
+- [`labyrinthe::books::build::toolchain::image`](../build/toolchain/image.md): Toolchain image
 - [`labyrinthe::books::platform::secrets`](../platform/secrets.md): Secrets
 - [`labyrinthe::books::platform::monitoring`](../platform/monitoring.md): Monitoring
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-Credentials the services hold: from the start the repository webhook's secret; later features add theirs (a GitHub App key, an OAuth client secret).
+Credentials the services hold: the repository webhook's secret.
 
 ## User stories
 

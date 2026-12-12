@@ -9,7 +9,7 @@
 
 ## Overview
 
-The gateway's HTTP/JSON API that the MCP server (and later channels) call.
+The gateway's HTTP/JSON API that the MCP server calls.
 
 ## User stories
 

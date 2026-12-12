@@ -10,11 +10,11 @@
 
 ## Overview
 
-A machine-readable index of every book at a given commit: each reference target as an entry (title, kind, books, rendered text, site URL). It is what the read tools search, and what editing builds on (units).
+A machine-readable index of every book at a given commit: each reference target as an entry (title, kind, books, rendered text, site URL). It is what the read tools search.
 
 ## User stories
 
-- As a service (the MCP server, later the site's editor), I want every entry's text, links and location as data, so that I can show and search the rules without understanding Typst.
+- As the MCP server, I want every entry's text, links and location as data, so that I can show and search the rules without understanding Typst.
 
 ## Business rules
 
@@ -27,7 +27,7 @@ A machine-readable index of every book at a given commit: each reference target 
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::build::toolchain`](../../build/toolchain.md): Toolchain. The pinned Typst runs the queries.
+- [`labyrinthe::books::build::toolchain`](../../build/toolchain/README.md): Toolchain. The pinned Typst runs the queries.
 - [`labyrinthe::books::content::references`](../references.md): References. Entries are the reference targets.
 
 ## Depends on
@@ -41,4 +41,5 @@ Features that must be delivered before it can be.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::ci::check`](../../ci/check.md): Check
 - [`labyrinthe::books::gateway::content_sync`](../../gateway/content_sync.md): Content sync

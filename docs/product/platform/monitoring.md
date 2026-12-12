@@ -18,7 +18,7 @@ Uptime checks, error alerts and basic usage counts for the gateway and MCP serve
 ## Business rules
 
 1. Alert on: gateway down, content sync failing or stuck on an old commit.
-2. Usage counts are aggregate (tool calls, proposals); no reader is tracked.
+2. Usage counts are aggregate (tool calls, searches); no reader is tracked.
 
 ## Uses
 

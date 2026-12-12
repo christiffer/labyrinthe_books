@@ -38,4 +38,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::ci::release`](../../ci/release.md): Release

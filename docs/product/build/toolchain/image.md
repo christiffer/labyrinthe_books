@@ -1,11 +1,11 @@
 # Toolchain image
 
-`labyrinthe::books::platform::toolchain_image`
+`labyrinthe::books::build::toolchain::image`
 
 | | |
 | --- | --- |
 | Status | Planned · Read MCP |
-| Parent | [`labyrinthe::books::platform`](README.md) |
+| Parent | [`labyrinthe::books::build::toolchain`](README.md) |
 
 ## Overview
 
@@ -24,7 +24,7 @@ A container image with the repository's Devbox toolchain, built by CI from `devb
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::build::toolchain`](../build/toolchain.md): Toolchain
+- [`labyrinthe::books::build::toolchain`](README.md): Toolchain
 
 ## Depends on
 
@@ -36,6 +36,6 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::platform::hosting`](hosting.md): Hosting
-- [`labyrinthe::books::gateway::content_sync`](../gateway/content_sync.md): Content sync
-- [`labyrinthe::books::gateway::proposals::validate::schema`](../gateway/proposals/validate/schema.md): Schema check
+- [`labyrinthe::books::platform::hosting`](../../platform/hosting.md): Hosting
+- [`labyrinthe::books::gateway::content_sync`](../../gateway/content_sync.md): Content sync
+- [`labyrinthe::books::gateway::proposals::validate::schema`](../../gateway/proposals/validate/schema.md): Schema check

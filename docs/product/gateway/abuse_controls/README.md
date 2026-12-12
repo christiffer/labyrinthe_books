@@ -10,7 +10,7 @@
 
 ## Overview
 
-Limits that keep the service usable: rate limits for everyone, and later limits on contributions.
+Limits that keep the service usable.
 
 ## User stories
 

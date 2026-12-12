@@ -18,7 +18,7 @@ How much one contributor may submit, and how big one change may be.
 ## Business rules
 
 1. 20 proposals and 10 issues per contributor a day.
-2. 20,000 characters of new text per unit; 10 units per proposal (Word imports split by chapter instead).
+2. 20,000 characters of new text per unit; 10 units per proposal.
 3. 10 open proposals per contributor at once.
 
 ## Uses

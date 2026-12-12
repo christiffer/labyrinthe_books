@@ -37,6 +37,7 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::platform::hosting`](hosting.md): Hosting
 - [`labyrinthe::books::ci::previews`](../ci/previews/README.md): Public previews
 - [`labyrinthe::books::ci::previews::retention`](../ci/previews/retention.md): Preview retention
 - [`labyrinthe::books::platform::backups`](backups.md): Backups

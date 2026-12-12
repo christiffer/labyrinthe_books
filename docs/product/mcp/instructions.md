@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Status | Planned · Read MCP |
+| Status | Planned · Read MCP · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::mcp`](README.md) |
 
 ## Overview
@@ -19,6 +19,7 @@ The MCP server's instructions and a `labyrinthe://conventions` resource: how the
 
 1. Kept in the repository beside the server, reviewed like code, and written from `CLAUDE.md` and `GLOSSARY.md`.
 2. Tells the assistant to quote and link the entries it relies on and to name the edition.
+3. *Planned in Suggestions:* On `/mcp/contribute` they add the editing conventions: references, Markdown escapes, the glossary, preview before proposing, and rules problems go to issues.
 
 ## Uses
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Labyrinthe rulebooks as one product: the Typst sources in this repository, and the PDFs and web site built from them. Planned features add ways to read and change the rules without GitHub, Typst or Claude Code.
+The Labyrinthe rulebooks as one product: the Typst sources in this repository, and the PDFs and web site built from them.
 
 ## User stories
 
@@ -48,16 +48,16 @@ Every page has the same sections:
 
 - **Overview**: what it is, in a few sentences.
 - **User stories**: who wants it and why.
-- **Business rules**: what must always hold. Numbers in them (limits, retention) are defaults to confirm.
+- **Business rules**: what must always hold.
 - **Uses**: features it calls or builds on while it runs.
 - **Depends on**: features that must be delivered before it can be.
 - **Used by**: the reverse of Uses and Depends on. Keep it in step when you change either.
 
-A feature does one thing. When a page needs "and also", that is a sub-feature. **Status** is `Existing` (built) or `Planned` with the milestone that delivers it.
+A feature does one thing. When a page needs "and also", that is a sub-feature.
 
 ## Roadmap
 
-Planned work comes in milestones, each building on the one before:
+Planned work comes in milestones, each building on the one before. A planned feature's **Status** is `Planned` with its milestone. A milestone may also change an existing feature, or one from an earlier milestone: those rules are marked *Planned in <milestone>*, and the feature's status lists the milestones that change it. A milestone places its features wherever they belong in the hierarchy, under existing features too. Numbers in planned rules (limits, retention) are defaults to confirm.
 
 | Milestone | Delivers |
 | --- | --- |
@@ -82,50 +82,49 @@ Planned work comes in milestones, each building on the one before:
 
 - [Labyrinthe rulebooks](README.md) `labyrinthe::books` (Existing)
   - [Rules content](content/README.md) `labyrinthe::books::content` (Existing)
-    - [Data files](content/data_files.md) `labyrinthe::books::content::data_files` (Existing)
+    - [Data files](content/data_files.md) `labyrinthe::books::content::data_files` (Existing · changes planned in Suggestions)
     - [Schemas](content/schemas.md) `labyrinthe::books::content::schemas` (Existing)
-    - [References](content/references.md) `labyrinthe::books::content::references` (Existing)
+    - [References](content/references.md) `labyrinthe::books::content::references` (Existing · changes planned in Suggestions)
     - [Shared content](content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
-    - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
+    - [Glossary](content/glossary.md) `labyrinthe::books::content::glossary` (Existing · changes planned in Read MCP)
     - [Content index](content/index/README.md) `labyrinthe::books::content::index` (Planned · Read MCP)
-      - [Entries](content/index/entries.md) `labyrinthe::books::content::index::entries` (Planned · Read MCP)
-      - [Editions](content/index/editions.md) `labyrinthe::books::content::index::editions` (Planned · Read MCP)
+      - [Entries](content/index/entries.md) `labyrinthe::books::content::index::entries` (Planned · Read MCP · changes planned in Suggestions)
+      - [Editions](content/index/editions.md) `labyrinthe::books::content::index::editions` (Planned · Read MCP · changes planned in Suggestions)
       - [Index publishing](content/index/publish.md) `labyrinthe::books::content::index::publish` (Planned · Read MCP)
       - [Units](content/index/units/README.md) `labyrinthe::books::content::index::units` (Planned · Suggestions)
         - [Data field units](content/index/units/data_fields.md) `labyrinthe::books::content::index::units::data_fields` (Planned · Suggestions)
         - [Markdown section units](content/index/units/markdown_sections.md) `labyrinthe::books::content::index::units::markdown_sections` (Planned · Suggestions)
   - [Build](build/README.md) `labyrinthe::books::build` (Existing)
-    - [Toolchain](build/toolchain.md) `labyrinthe::books::build::toolchain` (Existing)
+    - [Toolchain](build/toolchain/README.md) `labyrinthe::books::build::toolchain` (Existing · changes planned in Read MCP)
+      - [Toolchain image](build/toolchain/image.md) `labyrinthe::books::build::toolchain::image` (Planned · Read MCP)
     - [PDF build](build/pdf.md) `labyrinthe::books::build::pdf` (Existing)
     - [Changes PDF](build/changes_pdf.md) `labyrinthe::books::build::changes_pdf` (Existing)
   - [Web site](site/README.md) `labyrinthe::books::site` (Existing)
-    - [Site pages](site/pages.md) `labyrinthe::books::site::pages` (Existing)
+    - [Site pages](site/pages/README.md) `labyrinthe::books::site::pages` (Existing · changes planned in Suggestions)
+      - [Unit markers](site/pages/unit_markers.md) `labyrinthe::books::site::pages::unit_markers` (Planned · Suggestions)
     - [Site search](site/search.md) `labyrinthe::books::site::search` (Existing)
-    - [Unit markers](site/unit_markers.md) `labyrinthe::books::site::unit_markers` (Planned · Suggestions)
     - [Suggest an edit](site/suggest_edit/README.md) `labyrinthe::books::site::suggest_edit` (Planned · Suggestions)
       - [Entry points](site/suggest_edit/entry_points.md) `labyrinthe::books::site::suggest_edit::entry_points` (Planned · Suggestions)
       - [Editor](site/suggest_edit/editor.md) `labyrinthe::books::site::suggest_edit::editor` (Planned · Suggestions)
       - [Submit a suggestion](site/suggest_edit/submit.md) `labyrinthe::books::site::suggest_edit::submit` (Planned · Suggestions)
       - [Report a problem](site/suggest_edit/report_issue.md) `labyrinthe::books::site::suggest_edit::report_issue` (Planned · Suggestions)
   - [Continuous integration](ci/README.md) `labyrinthe::books::ci` (Existing)
-    - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing)
-    - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing)
-    - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing)
-    - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing)
+    - [Check](ci/check.md) `labyrinthe::books::ci::check` (Existing · changes planned in Read MCP)
+    - [Compare](ci/compare.md) `labyrinthe::books::ci::compare` (Existing · changes planned in Suggestions)
+    - [Labels](ci/labels.md) `labyrinthe::books::ci::labels` (Existing · changes planned in Suggestions)
+    - [Release](ci/release.md) `labyrinthe::books::ci::release` (Existing · changes planned in Read MCP)
     - [Public previews](ci/previews/README.md) `labyrinthe::books::ci::previews` (Planned · Suggestions)
       - [Preview upload](ci/previews/upload.md) `labyrinthe::books::ci::previews::upload` (Planned · Suggestions)
-      - [Preview links](ci/previews/links.md) `labyrinthe::books::ci::previews::links` (Planned · Suggestions)
       - [Preview retention](ci/previews/retention.md) `labyrinthe::books::ci::previews::retention` (Planned · Suggestions)
   - [Platform](platform/README.md) `labyrinthe::books::platform` (Planned · Read MCP)
-    - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP)
-    - [Toolchain image](platform/toolchain_image.md) `labyrinthe::books::platform::toolchain_image` (Planned · Read MCP)
-    - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Read MCP)
-    - [Monitoring](platform/monitoring.md) `labyrinthe::books::platform::monitoring` (Planned · Read MCP)
+    - [Hosting](platform/hosting.md) `labyrinthe::books::platform::hosting` (Planned · Read MCP · changes planned in Suggestions)
+    - [Secrets](platform/secrets.md) `labyrinthe::books::platform::secrets` (Planned · Read MCP · changes planned in Suggestions)
+    - [Monitoring](platform/monitoring.md) `labyrinthe::books::platform::monitoring` (Planned · Read MCP · changes planned in Suggestions)
     - [Storage](platform/storage.md) `labyrinthe::books::platform::storage` (Planned · Suggestions)
     - [Backups](platform/backups.md) `labyrinthe::books::platform::backups` (Planned · Suggestions)
-  - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Read MCP)
-    - [Gateway API](gateway/api.md) `labyrinthe::books::gateway::api` (Planned · Read MCP)
-    - [Content sync](gateway/content_sync.md) `labyrinthe::books::gateway::content_sync` (Planned · Read MCP)
+  - [Gateway](gateway/README.md) `labyrinthe::books::gateway` (Planned · Read MCP · changes planned in Suggestions)
+    - [Gateway API](gateway/api.md) `labyrinthe::books::gateway::api` (Planned · Read MCP · changes planned in Suggestions)
+    - [Content sync](gateway/content_sync.md) `labyrinthe::books::gateway::content_sync` (Planned · Read MCP · changes planned in Suggestions)
     - [Search](gateway/search.md) `labyrinthe::books::gateway::search` (Planned · Read MCP)
     - [Abuse controls](gateway/abuse_controls/README.md) `labyrinthe::books::gateway::abuse_controls` (Planned · Read MCP)
       - [Rate limits](gateway/abuse_controls/rate_limits.md) `labyrinthe::books::gateway::abuse_controls::rate_limits` (Planned · Read MCP)
@@ -146,8 +145,8 @@ Planned work comes in milestones, each building on the one before:
     - [Issues](gateway/issues/README.md) `labyrinthe::books::gateway::issues` (Planned · Suggestions)
       - [Report an issue](gateway/issues/report.md) `labyrinthe::books::gateway::issues::report` (Planned · Suggestions)
   - [MCP server](mcp/README.md) `labyrinthe::books::mcp` (Planned · Read MCP)
-    - [MCP endpoint](mcp/server.md) `labyrinthe::books::mcp::server` (Planned · Read MCP)
-    - [Server instructions](mcp/instructions.md) `labyrinthe::books::mcp::instructions` (Planned · Read MCP)
+    - [MCP endpoint](mcp/server.md) `labyrinthe::books::mcp::server` (Planned · Read MCP · changes planned in Suggestions)
+    - [Server instructions](mcp/instructions.md) `labyrinthe::books::mcp::instructions` (Planned · Read MCP · changes planned in Suggestions)
     - [Read tools](mcp/read/README.md) `labyrinthe::books::mcp::read` (Planned · Read MCP)
       - [list_books](mcp/read/list_books.md) `labyrinthe::books::mcp::read::list_books` (Planned · Read MCP)
       - [get_book_outline](mcp/read/get_book_outline.md) `labyrinthe::books::mcp::read::get_book_outline` (Planned · Read MCP)

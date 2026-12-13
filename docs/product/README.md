@@ -2,7 +2,7 @@
 fqn: labyrinthe
 title: Labyrinthe
 status: existing
-order: [books, architecture]
+order: [architecture, books]
 uses: []
 depends_on: []
 ---
@@ -16,7 +16,7 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books`](books/README.md)<br>[`labyrinthe::architecture`](architecture/README.md) |
+| Sub-features | [`labyrinthe::architecture`](architecture/README.md)<br>[`labyrinthe::books`](books/README.md) |
 
 ## Overview
 
@@ -70,6 +70,10 @@ Each page starts with a short block of facts: its name, its status and the featu
 ## Feature tree
 
 - [Labyrinthe](README.md) `labyrinthe` (Existing)
+  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
+    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
+    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
+    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)
   - [Labyrinthe rulebooks](books/README.md) `labyrinthe::books` (Existing)
     - [Rules content](books/content/README.md) `labyrinthe::books::content` (Existing)
       - [Book catalogue](books/content/catalogue.md) `labyrinthe::books::content::catalogue` (Existing)
@@ -102,7 +106,3 @@ Each page starts with a short block of facts: its name, its status and the featu
       - [Starting a book](books/conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
       - [Transcription](books/conversion/transcription.md) `labyrinthe::books::conversion::transcription` (Existing)
       - [Proofreading](books/conversion/proofreading.md) `labyrinthe::books::conversion::proofreading` (Existing)
-  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
-    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
-    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
-    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)

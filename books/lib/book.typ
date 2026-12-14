@@ -195,9 +195,13 @@
     cover-background: meta.at("cover_background", default: false),
     chapters: meta.chapters.map(chapter => (
       name: chapter,
-      body: book-chapter(name, if chapter == "index" { book-index() } else {
-        include dir + "chapters/" + chapter + ".typ"
-      }),
+      body: book-chapter(
+        name,
+        chapter: chapter,
+        if chapter == "index" { book-index() } else {
+          include dir + "chapters/" + chapter + ".typ"
+        },
+      ),
     )),
   )
 }

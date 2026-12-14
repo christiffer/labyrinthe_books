@@ -11,7 +11,7 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
 - `tests/`: pytest against `tests/fixtures/index/`, a small made-up index. The rules' text is the Club's and stays out of this folder, which is code (GPL-3.0-or-later).
 - `deploy/`: its Kubernetes manifests (Kustomize) for the homelab cluster, which Argo CD syncs from here (#507, `docs/architecture/deployment.md`):
   - namespace (Pod Security restricted);
-  - Deployment: 2 replicas spread over nodes, non-root, read-only root filesystem, `MAX_CONCURRENT_REQUESTS` 32 per pod. The image is private on GHCR: it is pulled with the Secret `ghcr-pull` (type `kubernetes.io/dockerconfigjson`), which the homelab repository creates in the namespace;
+  - Deployment: 2 replicas spread over nodes, non-root, read-only root filesystem, `MAX_CONCURRENT_REQUESTS` 32 per pod. The image is public on GHCR, so it needs no pull secret;
   - PodDisruptionBudget and Service;
   - the Traefik rate limit, 20 requests a second and bursts of 200 per `Cf-Connecting-IP` (high, since a vendor's assistants share a few egress addresses; the server's concurrency cap protects the host). The header is trusted only because the homelab serves the app's Ingress on a Traefik entrypoint that only cloudflared can reach;
   - NetworkPolicy: only Traefik and Prometheus in, nothing out;

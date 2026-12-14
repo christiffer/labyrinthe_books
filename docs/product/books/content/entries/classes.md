@@ -20,7 +20,7 @@ depends_on: []
 
 ## Overview
 
-A class is kept as one entry: its background, its description and restrictions, what it gains at each level, and how it develops after 6th and 8th level. A class that comes in versions keeps each version's levels side by side.
+A class is kept as one entry: its background, its description and restrictions, what it gains at each level, and how it develops after 6th and 8th level. A class that comes in versions prints each version in turn, under its own heading with its own table of levels.
 
 ## User stories
 
@@ -31,7 +31,7 @@ A class is kept as one entry: its background, its description and restrictions, 
 ## Business rules
 
 1. A class gives its progression in one way only: a table of levels, a set of versions each with its own levels, or its own tables where the source's columns don't fit a table of levels. A class may have none, if it is only restrictions.
-2. Life at each level is kept with the level it belongs to.
+2. Where a class has a table of levels, life at each level is kept with the level it belongs to.
 3. A post-6th ability has a cost, the table it counts as and how many times it can be bought, each kept as a value.
 4. Post-8th development is written as text, followed by the class's own post-8th tables where it has them.
 5. The background is setting, not rules, and is printed before the description.

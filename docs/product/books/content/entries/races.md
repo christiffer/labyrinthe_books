@@ -4,6 +4,7 @@ title: Races
 status: existing
 uses:
   - labyrinthe::books::content::shared_content
+  - labyrinthe::books::content::entries::post_8th_abilities
 depends_on: []
 ---
 
@@ -40,6 +41,7 @@ A race or multi-race is kept as one entry: its background, its description, the 
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::content::shared_content`](../shared_content.md): Shared content
+- [`labyrinthe::books::content::entries::post_8th_abilities`](post_8th_abilities.md): Post-8th abilities
 
 ## Depends on
 

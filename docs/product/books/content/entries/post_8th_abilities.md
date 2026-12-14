@@ -21,7 +21,7 @@ depends_on: []
 
 ## Overview
 
-Abilities bought after 8th level are kept the same way in every book: the name written on the character card, who can buy it, its cost and a description. They make up the post-8th tables of classes, races and books.
+Abilities bought after 8th level are kept the same way in every book: the name written on the character card, who can buy it, its cost and a description. They make up the post-8th tables of races and books. A class's own post-8th tables (such as the Neuronics Trees) are tables of their own, not lists of post-8th abilities.
 
 ## User stories
 
@@ -54,4 +54,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::entries::races`](races.md): Races

@@ -23,7 +23,7 @@ depends_on: []
 
 ## Overview
 
-Repeated rules such as classes, races, spells and abilities, tables and costs are kept as separate entries with named parts (cost, level, description), rather than as running text. Each list of entries keeps its entries in order on its own (see Entry order). Each kind of entry has rules of its own, on its own page.
+Repeated rules such as classes, races, spells and abilities, tables and costs are kept as separate entries with named parts (cost, level, description), rather than as running text. Each list of entries keeps its entries in order on its own (see Entry order). The main kinds of entry have rules of their own, each on its own page.
 
 ## User stories
 
@@ -32,7 +32,7 @@ Repeated rules such as classes, races, spells and abilities, tables and costs ar
 
 ## Business rules
 
-1. One entry holds one class, race, power, ability, guild, status or cost table.
+1. One entry holds one class, race, power, ability, guild, status or cost table, or one of the smaller kinds without a page of their own: a feature (an archetype), an entry built up in levels (a Capital Building), a stat block (a building, ship or troop) or a table as printed.
 2. A new entry joins its list automatically, in its place in the list's order.
 3. Values such as costs and levels are kept as values, not buried in prose, so that they can be checked.
 

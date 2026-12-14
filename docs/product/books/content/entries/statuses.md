@@ -30,7 +30,7 @@ A social status (an Imperial Noble, a Yeoman, a Ritter order, a Pasha, a Neuroni
 
 1. A status is bought either in ranks, set out in one or more rank tables, or in stages bought in turn.
 2. A stage has its own cost and the table it is bought from.
-3. The cost of each rank, by class or by type, is printed last.
+3. The cost of each rank, by class or by type, is printed last, unless the status shares a cost table (rule 5).
 4. Ranks the source doesn't print are left out, not invented.
 5. Statuses that share a cost table print it once, after them.
 

@@ -33,7 +33,7 @@ Spells, miracles, neuronic abilities and evocations are kept as powers: a title,
 
 1. A power's stats are kept in the order and with the names the source prints; a stat printed without a value keeps its place.
 2. Every power can be referred to by its title, or by a name of its own where two powers share a title.
-3. A power belongs to one book; another book that prints it includes it rather than copying it.
+3. A power that two books print in full can be written once, in the book it belongs to, and included by the other; copies that still differ between books are merged as content changes.
 
 ## Uses
 
@@ -52,4 +52,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::content::entries::guilds`](guilds.md): Guilds, churches and factions

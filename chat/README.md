@@ -9,7 +9,7 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
 - `src/labyrinthe_chat/app.py`: the web app: `/mcp`, `/healthz`, `/readyz` (the edition served) and Prometheus metrics on a port of their own.
 - `src/labyrinthe_chat/metrics.py`: tool calls by outcome and duration, and the edition served. No arguments or addresses are recorded.
 - `tests/`: pytest against `tests/fixtures/index/`, a small made-up index. The rules' text is the Club's and stays out of this folder, which is code (GPL-3.0-or-later).
-- `Dockerfile`: the image, with an index built in (a build context named `index`), non-root, for a read-only root filesystem.
+- `Dockerfile`: the image, with an index built in (a build context named `index`), non-root, for a read-only root filesystem. CI publishes it to `ghcr.io/christiffer/labyrinthe-chat` (`.github/workflows/chat-image.yml`): `latest` is main's code with the latest full release's index. The package is private by design; the homelab pulls it with its owner's credentials.
 
 ```sh
 devbox run --config chat test                 # the tests

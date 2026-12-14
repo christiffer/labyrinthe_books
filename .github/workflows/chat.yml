@@ -1,9 +1,10 @@
 name: Chat server
 
-# Tests the chat server (chat/, #505) and builds its image, on pull requests
-# and pushes to main that change it. On main it then publishes the image with
-# the latest release's rules index (chat-image.yml, #506), so a code change
-# doesn't wait for a release.
+# Tests the chat server (chat/, #505) on pull requests and pushes to main that
+# change it. On a pull request it then builds the image with the test index
+# through chat-image.yml, pushing nothing, so changes to that workflow are
+# tested too. On main it publishes the image with the latest release's rules
+# index (chat-image.yml, #506), so a code change doesn't wait for a release.
 on:
   pull_request:
     paths: ["chat/**", ".github/workflows/chat.yml", ".github/workflows/chat-image.yml"]
@@ -14,9 +15,11 @@ on:
 permissions:
   contents: read
 
+# A newer push to a pull request replaces its older run. On main nothing is
+# cancelled, so a publish never stops halfway.
 concurrency:
   group: chat-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   test:
@@ -32,8 +35,18 @@ jobs:
       - name: Run the tests
         run: devbox run --config chat test
 
-      - name: Build the image with the test index
-        run: docker build --build-context index=chat/tests/fixtures/index -t labyrinthe-chat:test chat/
+  image:
+    # The image with the test index, not pushed. A called workflow may not ask
+    # for more than its caller grants, so this grants packages: write, which
+    # nothing uses with push: false (and a fork's token is read-only anyway).
+    needs: test
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+      packages: write
+    uses: ./.github/workflows/chat-image.yml
+    with:
+      push: false
 
   publish:
     needs: test

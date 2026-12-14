@@ -19,9 +19,13 @@ COPY --from=index . /srv/index/
 USER 65532:65532
 EXPOSE 8000 9090
 ENTRYPOINT ["python", "-m", "labyrinthe_chat.app"]
-ARG EDITION=unknown COMMIT=unknown
+# EDITION: the index's edition (v26.12.1); COMMIT: the server code's commit;
+# INDEX_COMMIT: the commit the index was built from (its release's).
+ARG EDITION=unknown COMMIT=unknown INDEX_COMMIT=unknown
 LABEL org.opencontainers.image.title="labyrinthe-chat" \
       org.opencontainers.image.source="https://github.com/christiffer/labyrinthe_books" \
       org.opencontainers.image.licenses="GPL-3.0-or-later" \
       org.opencontainers.image.version="$EDITION" \
-      org.opencontainers.image.revision="$COMMIT"
+      org.opencontainers.image.revision="$COMMIT" \
+      com.christiffer.labyrinthe.index.edition="$EDITION" \
+      com.christiffer.labyrinthe.index.revision="$INDEX_COMMIT"

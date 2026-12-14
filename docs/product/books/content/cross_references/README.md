@@ -50,6 +50,9 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::content::entries::powers`](../entries/powers.md): Powers
+- [`labyrinthe::books::content::entries::post_8th_abilities`](../entries/post_8th_abilities.md): Post-8th abilities
+- [`labyrinthe::books::content::entries::guilds`](../entries/guilds.md): Guilds, churches and factions
 - [`labyrinthe::books::content::writing`](../writing.md): Plain-text writing
 - [`labyrinthe::books::content::shared_content`](../shared_content.md): Shared content
 - [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts

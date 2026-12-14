@@ -11,3 +11,9 @@
 #for path in yaml("../data/_files.yaml").at("races/regional", default: ()) {
   race-entry(load-data(path))
 }
+
+== The Races of Carador and the Serpent Isle
+
+#for path in yaml("../data/_files.yaml").at("races/regional/carador") {
+  race-entry(load-data(path), heading-level: 3)
+}

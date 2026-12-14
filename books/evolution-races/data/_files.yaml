@@ -65,6 +65,7 @@
   - "/books/evolution-races/data/multi_races/winter_barbarian.yaml"
 "races":
   - "/books/evolution-races/data/races/elysians.yaml"
+  - "/books/evolution-races/data/races/enlightened_silverfolk.yaml"
   - "/books/evolution-races/data/races/farfolk.yaml"
   - "/books/evolution-races/data/races/halflings.yaml"
   - "/books/evolution-races/data/races/silver_folk.yaml"
@@ -144,6 +145,10 @@
   - "/books/evolution-races/data/races/regional/torsland_dales.yaml"
   - "/books/evolution-races/data/races/regional/wraithtree.yaml"
   - "/books/evolution-races/data/races/regional/wyrm_kin.yaml"
+"races/regional/carador":
+  - "/books/evolution-races/data/races/regional/carador/netherkin.yaml"
+  - "/books/evolution-races/data/races/regional/carador/cairns.yaml"
+  - "/books/evolution-races/data/races/regional/carador/merloc.yaml"
 "races/tribals":
   - "/books/evolution-races/data/races/tribals/goblin.yaml"
   - "/books/evolution-races/data/races/tribals/orc.yaml"

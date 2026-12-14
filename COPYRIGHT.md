@@ -15,7 +15,7 @@ You may read them and build the books from this repository for your own use, but
 
 ## Code: GNU GPL v3 or later
 
-Everything else (the build scripts in `scripts/`, the Typst template, components and helpers in `books/lib/`, the schemas, `books/site.typ`, the web site's stylesheet, CI workflows and tool configuration) is Copyright © 2025–2026 Chris Andrews and contributors, and licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).
+Everything else (the build scripts in `scripts/`, the chat server in `chat/`, the Typst template, components and helpers in `books/lib/`, the schemas, `books/site.typ`, the web site's stylesheet, CI workflows and tool configuration) is Copyright © 2025–2026 Chris Andrews and contributors, and licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).
 
 ## Third-party files
 

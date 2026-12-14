@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.22.0/.schema/devbox.schema.json",
+  "packages": {
+    "python": "3.12",
+    "uv": "latest"
+  },
+  "env": {
+    "UV_PYTHON_DOWNLOADS": "never"
+  },
+  "shell": {
+    "scripts": {
+      "test": "uv run --frozen pytest $@",
+      "serve": "uv run --frozen labyrinthe-chat $@"
+    }
+  }
+}

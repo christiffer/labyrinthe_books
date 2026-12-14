@@ -1,0 +1,183 @@
+name: Chat server image
+
+# Builds the chat server's image (chat/, #505) with a rules index built in, and
+# pushes it to ghcr.io/christiffer/labyrinthe-chat. The package is private by
+# design: the homelab pulls it with its owner's credentials. Its Argo CD Image
+# Updater follows the digest of `latest` (docs/architecture/deployment.md, #506).
+#
+# Chat serves only the latest full release, so `latest` is always the server
+# code at the tip of main with the latest full release's index, whoever calls
+# this. Every image is tagged sha-<code commit>-<edition>, and its labels carry
+# the code commit, the edition and the index's commit.
+#
+# Targets (one matrix job each):
+# - latest: main's tip + the latest full release's index (`gh release view`),
+#   pushed as `latest`. Skipped, without failing, while no full release has a
+#   rules index yet; any other error fails. With `version`, it runs only if
+#   that version is the latest full release.
+# - release (with `version`): main's tip + that release's own index, pushed as
+#   v<version>. A missing asset or any error fails.
+# - test (`push: false`): the checked-out code with the test index
+#   (chat/tests/fixtures/index), built and not pushed, so pull requests
+#   exercise this workflow.
+#
+# Concurrency: `latest` targets share one group and never cancel a running
+# build. Each reads main and the latest release when it starts, so they push in
+# the order they start, and the last one has the newest code and index: `latest`
+# never rolls back. A pending one that a newer run replaces loses nothing, since
+# the newer one reads newer state. A release target has a group of its own (its
+# run id), so nothing ever cancels it and its v<version> is never lost.
+#
+# Called by release.yml after a release (the new index) and by chat.yml on a
+# push to main that changes chat/ (new code) and on pull requests (test). Run
+# it by hand (Actions → Chat server image) from main or a v* tag to rebuild.
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: A release's version (26.12.1), for its v<version> image; empty for none
+        type: string
+        default: ""
+      push:
+        description: Push the images (false builds with the test index and pushes nothing)
+        type: boolean
+        default: true
+  workflow_dispatch:
+    inputs:
+      version:
+        description: A release's version (26.12.1), to rebuild its v<version> image; empty for latest only
+        type: string
+        default: ""
+      push:
+        description: Push the images (off builds with the test index and pushes nothing)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  IMAGE: ghcr.io/christiffer/labyrinthe-chat
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target: ${{ fromJSON(!inputs.push && '["test"]' || inputs.version != '' && '["release","latest"]' || '["latest"]') }}
+    concurrency:
+      group: chat-image-${{ matrix.target == 'latest' && 'latest' || github.run_id }}
+      cancel-in-progress: false
+    steps:
+      - name: Check where this runs from
+        if: inputs.push
+        run: |
+          if [[ "$GITHUB_REF" != refs/heads/main && "$GITHUB_REF" != refs/tags/v* ]]; then
+            echo "::error::Publish the chat image from main or a v* tag (this run is on $GITHUB_REF)."
+            exit 1
+          fi
+
+      # Published images always take the server code from main's tip, so an
+      # older caller (a release tagged before a fix) can't roll it back.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.push && 'main' || '' }}
+
+      - name: Get the rules index
+        id: index
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET: ${{ matrix.target }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          dir="$RUNNER_TEMP/index"
+          mkdir -p "$dir"
+          if [[ "$TARGET" == test ]]; then
+            cp -r chat/tests/fixtures/index/. "$dir"
+          else
+            # The latest full release (never a pre-release or a draft). Errors
+            # (auth, network) fail the step; only "no such release" doesn't.
+            # Each call is on a line of its own, so that its failure fails the
+            # step (set -e ignores one inside a test).
+            latest=""
+            any="$(gh release list --exclude-pre-releases --exclude-drafts --limit 1 --json tagName --jq '.[].tagName')"
+            if [[ -n "$any" ]]; then
+              latest="$(gh release view --json tagName --jq .tagName)"
+              assets="$(gh release view "$latest" --json assets --jq '.assets[].name')"
+            fi
+            if [[ "$TARGET" == release ]]; then
+              tag="v${VERSION#v}"
+            elif [[ -n "$VERSION" && "v${VERSION#v}" != "$latest" ]]; then
+              echo "::notice::v${VERSION#v} is not the latest full release (${latest:-none}): latest stays as it is."
+              echo "build=false" >>"$GITHUB_OUTPUT"
+              exit 0
+            elif [[ -z "$latest" ]]; then
+              echo "::notice::No full release yet: no image."
+              echo "build=false" >>"$GITHUB_OUTPUT"
+              exit 0
+            elif ! grep -q '^rules-index-.*\.zip$' <<<"$assets"; then
+              echo "::notice::The latest release, $latest, has no rules index: no image."
+              echo "build=false" >>"$GITHUB_OUTPUT"
+              exit 0
+            else
+              tag="$latest"
+            fi
+            # A release's own index must be there: failing here is an error.
+            gh release download "$tag" -p 'rules-index-*.zip' -D "$RUNNER_TEMP/zip"
+            unzip -q "$RUNNER_TEMP"/zip/rules-index-*.zip -d "$dir"
+            edition="$(jq -r .edition "$dir/manifest.json")"
+            if [[ "$edition" != "$tag" ]]; then
+              echo "::error::The rules index attached to $tag is of edition $edition."
+              exit 1
+            fi
+          fi
+          jq -r '"Index: \(.edition) (\(.entries) entries, commit \(.commit))"' "$dir/manifest.json"
+          {
+            echo "build=true"
+            echo "edition=$(jq -r .edition "$dir/manifest.json")"
+            echo "index-commit=$(jq -r .commit "$dir/manifest.json")"
+          } >>"$GITHUB_OUTPUT"
+
+      - name: Work out the tags
+        if: steps.index.outputs.build == 'true'
+        id: tags
+        env:
+          TARGET: ${{ matrix.target }}
+          EDITION: ${{ steps.index.outputs.edition }}
+        run: |
+          code="$(git rev-parse HEAD)"
+          tags="$IMAGE:sha-$code-$EDITION"
+          case "$TARGET" in
+            latest) tags+=",$IMAGE:latest" ;;
+            release) tags+=",$IMAGE:$EDITION" ;;
+          esac
+          echo "Code $code, index $EDITION: $tags"
+          {
+            echo "code=$code"
+            echo "tags=$tags"
+          } >>"$GITHUB_OUTPUT"
+
+      - uses: docker/setup-buildx-action@v4
+        if: steps.index.outputs.build == 'true'
+
+      - uses: docker/login-action@v4
+        if: steps.index.outputs.build == 'true' && inputs.push
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+
+      - name: Build and push
+        if: steps.index.outputs.build == 'true'
+        uses: docker/build-push-action@v7
+        with:
+          context: chat
+          build-contexts: index=${{ runner.temp }}/index
+          build-args: |
+            EDITION=${{ steps.index.outputs.edition }}
+            COMMIT=${{ steps.tags.outputs.code }}
+            INDEX_COMMIT=${{ steps.index.outputs.index-commit }}
+          tags: ${{ steps.tags.outputs.tags }}
+          push: ${{ inputs.push }}

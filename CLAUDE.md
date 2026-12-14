@@ -62,7 +62,7 @@ books/
     assets/                cover art etc.
 ```
 
-`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
+`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/`, `chat/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
 
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
@@ -166,6 +166,10 @@ Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tr
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
 - Rules-content problems (typos, wording, suspect values, `TO DO`s) go in an issue: the content pass (#14) is closed, so add them to an open issue on the same subject or open one. Don't fix them in framework PRs.
 - Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
+
+## Chat server (#505)
+
+`chat/` is Rules in chat's MCP server (Python, MCP SDK), which answers players' assistants from the rules index (`devbox run rules-index`, #504). It has its own Devbox project (`devbox run --config chat test`, `serve`), tests against a made-up index in `chat/tests/fixtures/` (never the rules' own text: `chat/` is code), and its own workflow, `chat.yml`. See `chat/README.md` and `docs/architecture/` (#503).
 
 ## Licensing
 

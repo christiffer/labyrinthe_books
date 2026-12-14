@@ -1,0 +1,34 @@
+name: Chat server
+
+# Tests the chat server (chat/, #505) and builds its image, on pull requests
+# and pushes to main that change it. Publishing the image is #506.
+on:
+  pull_request:
+    paths: ["chat/**", ".github/workflows/chat.yml"]
+  push:
+    branches: [main]
+    paths: ["chat/**", ".github/workflows/chat.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chat-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: jetify-com/devbox-install-action@v0.16.0
+        with:
+          project-path: chat
+          enable-cache: true
+
+      - name: Run the tests
+        run: devbox run --config chat test
+
+      - name: Build the image with the test index
+        run: docker build --build-context index=chat/tests/fixtures/index -t labyrinthe-chat:test chat/

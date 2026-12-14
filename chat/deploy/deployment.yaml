@@ -1,0 +1,86 @@
+# The chat server (chat/): two replicas, so a node drain or a rollout doesn't
+# interrupt lookups. The image has the rules index built in; Argo CD Image
+# Updater pins `latest` to its digest (kustomization.yaml, #508).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: labyrinthe-chat
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-chat
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: labyrinthe-chat
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      # A new pod must be ready (its index loaded) before an old one goes.
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: labyrinthe-chat
+    spec:
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: labyrinthe-chat
+      containers:
+        - name: labyrinthe-chat
+          image: ghcr.io/christiffer/labyrinthe-chat:latest
+          ports:
+            - name: http
+              containerPort: 8000
+              protocol: TCP
+            - name: metrics
+              containerPort: 9090
+              protocol: TCP
+          env:
+            - name: PORT
+              value: "8000"
+            - name: METRICS_PORT
+              value: "9090"
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            # The index (both its text and its search terms) is in memory.
+            requests:
+              memory: "256Mi"
+              cpu: "100m"
+            limits:
+              memory: "512Mi"
+              cpu: "1"
+          startupProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 2
+            failureThreshold: 30
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 20
+            failureThreshold: 3

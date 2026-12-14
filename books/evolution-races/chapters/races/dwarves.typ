@@ -10,7 +10,7 @@ Dwarves are subject to the following restrictions:
 + They cannot use 2 handed weapons or any weapon held in two hands, e.g. war axe.
 + They can only utilise (battleboard) 3 magical items at a time unless they are within the wizard bracket.
 
-However, Dwarves are naturally magic resistant, so they take only half effect from all magic, resisting spells as if they were twice their level. As a result of this Dwarven wizards only gain half their normal base mana (e.g. 36 at level 8).
+However, Dwarves are naturally magic resistant, so they take only half effect from all magic, resisting spells as if they were twice their level. As a result of this Dwarven wizards only gain half the mana after calculations, for example +10 mana would provide +5.
 
 At 3rd level all Dwarves obtain the skill - #xref("at-the-sharp-end:evaluate")[Evaluate] (see _'At the Sharp End'_) however they can only evaluate jewellery, metals, precious stones etc.
 

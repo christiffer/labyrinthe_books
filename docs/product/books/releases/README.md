@@ -2,6 +2,7 @@
 fqn: labyrinthe::books::releases
 title: Releases
 status: existing
+planned_changes: [rules_in_chat]
 order: [release_notes]
 uses:
   - labyrinthe::books::print
@@ -18,7 +19,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Rules in chat |
 | Parent | [`labyrinthe::books`](../README.md) |
 | Sub-features | [`labyrinthe::books::releases::release_notes`](release_notes.md) |
 
@@ -35,6 +36,7 @@ Numbered editions of the rules: every book and the site, published together, eac
 1. Editions are numbered by year and month, then by the release within the month.
 2. Every book and the site are released together, under one edition number.
 3. A trial release is published for review but not put on the web site.
+4. *Planned in Rules in chat:* A release also updates the rules chat assistants answer from. Changes accepted since the last release reach chat only with the next release.
 
 ## Uses
 
@@ -54,4 +56,5 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::chat::editions`](../chat/editions.md): Released rules (planned: Rules in chat)
+- [`labyrinthe::books::chat::freshness`](../chat/freshness.md): Up to date (planned: Rules in chat)

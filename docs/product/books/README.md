@@ -2,7 +2,8 @@
 fqn: labyrinthe::books
 title: Labyrinthe rulebooks
 status: existing
-order: [content, presentation, print, site, review, releases, conversion]
+planned_changes: [rules_in_chat]
+order: [content, presentation, print, site, chat, review, releases, conversion]
 uses: []
 depends_on: []
 ---
@@ -15,9 +16,9 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Rules in chat |
 | Parent | [`labyrinthe`](../README.md) |
-| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::presentation`](presentation/README.md)<br>[`labyrinthe::books::print`](print/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::review`](review/README.md)<br>[`labyrinthe::books::releases`](releases/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md) |
+| Sub-features | [`labyrinthe::books::content`](content/README.md)<br>[`labyrinthe::books::presentation`](presentation/README.md)<br>[`labyrinthe::books::print`](print/README.md)<br>[`labyrinthe::books::site`](site/README.md)<br>[`labyrinthe::books::chat`](chat/README.md)<br>[`labyrinthe::books::review`](review/README.md)<br>[`labyrinthe::books::releases`](releases/README.md)<br>[`labyrinthe::books::conversion`](conversion/README.md) |
 
 ## Overview
 
@@ -34,6 +35,7 @@ The Labyrinthe rulebooks as one product: the rules, kept as editable sources, an
 1. There is one source of truth for the rules; the books and the web site are always made from it, never edited by hand.
 2. Every change is proposed, previewed and reviewed before it is published.
 3. The rules content stays © The Labyrinthe Club Ltd.
+4. *Planned in Rules in chat:* The rules can also be read through a chat assistant, from the same source as the books and the site.
 
 ## Uses
 

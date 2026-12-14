@@ -21,7 +21,7 @@ The skills of the Chirurgeon lie in the healing and physical recovery of themsel
 - Gains +2 skill levels in Make Healing Potion [maximum 12]
 - Gains Healing Facility [without the need for the prerequisites] should this already be owned then may apply these increases to when administering healing potions to others, though the preparation time is increased to 1minute.
 - Bandaging skill, if possessed, now also heals 1pt of tblp in the same manner as the locational life.
-- May take the multi-class Very Well Equipped: Healing at 33% discount.
+- May take the multi-class Very Well Equipped: Healing at 33% discount. This discount only applies to the base cost of the multi-class, not to any additional potions bought from it.
 
 ## Cutthroat
 

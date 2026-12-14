@@ -33,12 +33,13 @@ Players connect their chat assistant (Claude, or another that can connect to out
 
 ## Business rules
 
-1. Reading the rules through an assistant needs no account.
-2. The assistant is given the rules exactly as the books print them, and can't change them.
+1. The service needs no account or sign-in of its own. A player's assistant may need its own account or plan, on its vendor's terms.
+2. The assistant is given the rules in the books' own words, with their emphasis, tables and references; what the books show only as a picture is given as a link to it. It can't change them.
 3. The assistant is given the glossary with the rules, so that it doesn't "correct" a term that is right.
 4. The books and the web site keep working whether or not the chat service does.
-5. The rules are given to chat assistants only with The Labyrinthe Club's agreement, as the owner of the rules' copyright.
+5. The rules are given to chat assistants only with The Labyrinthe Club's agreement, as the owner of the rules' copyright. Its acceptance is enough to build and test the service privately; the service opens to players only once that agreement is formal, and closes if the Club withdraws it.
 6. Players pay nothing to use the service.
+7. The questions players ask and the searches made for them are never kept.
 
 ## Uses
 

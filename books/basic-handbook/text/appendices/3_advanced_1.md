@@ -18,6 +18,12 @@ Unless specifically stated, all durational abilities last 5 minutes. This includ
 
 Goodly characters cannot hire assassins under any circumstances. Neutral characters may only hire assassins in extreme circumstances but expect to have to justify this.
 
+### Damage Reductions
+
+<!-- include: /books/basic-handbook/text/game_system/damage_reduction_order.md -->
+
+<!-- include: /books/basic-handbook/text/appendices/damage_reductions.md -->
+
 ### Inflicting Damage
 
 The system maximum damage for any hand or weapon blow for a character who does not gain specific max damage increases such +N Max Damage on X Strike or Max Damage Y Vs Z et cetera is 24pt Quad.

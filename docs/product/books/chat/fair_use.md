@@ -20,7 +20,7 @@ depends_on: []
 
 ## Overview
 
-Limits on how much one connection can ask in a short time, so that one heavy user, or a program, can't slow the service down for everyone else.
+Limits on how much one source of requests, and the service as a whole, can be asked in a short time, so that one heavy user, or a program, can't slow the service down for everyone else.
 
 ## User stories
 
@@ -28,9 +28,9 @@ Limits on how much one connection can ask in a short time, so that one heavy use
 
 ## Business rules
 
-1. The limits are generous for a person asking questions, and stop only floods of requests.
+1. The limits are generous enough for a room of players asking questions at once, and stop only floods of requests.
 2. When a limit is reached, the answer says when to try again.
-3. To apply the limits, only short-lived counts of requests are kept, never the questions asked.
+3. To apply the limits, only short-lived counts of requests are kept.
 
 ## Uses
 

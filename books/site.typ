@@ -112,6 +112,20 @@
     .map(load-book)
     .map(b => (..b, pages: site-chapters(b)))
 )
+// The books in their groups (#490), as `books/_order.yaml` gives them: each
+// group's name and its books (from `books`, in order). A group none of whose
+// books is in `books` is left out.
+#let groups = (
+  yaml("/books/_order.yaml")
+    .map(g => (
+      name: g.group,
+      books: g
+        .books
+        .map(n => books.find(b => b.name == n))
+        .filter(b => b != none),
+    ))
+    .filter(g => g.books.len() > 0)
+)
 #let version = sys.inputs.at("version", default: "0.0.1")
 #let date = sys.inputs.at("date", default: "Jan 0000")
 #let pdfs = sys.inputs.at("pdfs", default: "0") == "1"
@@ -123,6 +137,12 @@
   books.len() > 0,
   message: "no books: pass --input books=<book>,<book>,…",
 )
+#for b in books {
+  assert(
+    groups.any(g => g.books.any(x => x.name == b.name)),
+    message: b.name + " is in no group of books/_order.yaml",
+  )
+}
 
 #let pdf-path(b) = b.name + "-" + version + ".pdf"
 
@@ -180,8 +200,8 @@
   #el("span", class: "subtitle")[Rulebooks]
 ]
 
-// The sidebar: every book, the current one's chapters, the current chapter's
-// sections, search and the edition.
+// The sidebar: every book under its group's name, the current one's chapters,
+// the current chapter's sections, search and the edition.
 #let sidebar(current-book, current-chapter, root) = el(
   "nav",
   class: "sidebar",
@@ -191,36 +211,48 @@
   #el("div", id: "search")[]
   #el(
     "ul",
-    class: "books",
-    books
-      .map(b => el(
-        "li",
-        class: if b.name == current-book { "book current" } else { "book" },
-        {
-          el(
-            "span",
-            class: if b.name == current-book and current-chapter == none {
-              "here"
-            } else { none },
-            link(book-label(b), b.title),
-          )
-          if b.name == current-book {
-            el(
-              "ul",
-              class: "chapters",
-              b
-                .pages
-                .map(c => if c.name == current-chapter {
-                  el("li", class: "here", {
-                    link(chapter-label(b, c), c.title)
-                    sections(b, c)
-                  })
-                } else { el("li", link(chapter-label(b, c), c.title)) })
-                .join(),
-            )
-          }
-        },
-      ))
+    class: "groups",
+    groups
+      .map(g => el("li", class: "group", {
+        el("span", class: "group-name", g.name)
+        el(
+          "ul",
+          class: "books",
+          g
+            .books
+            .map(b => el(
+              "li",
+              class: if b.name == current-book { "book current" } else {
+                "book"
+              },
+              {
+                el(
+                  "span",
+                  class: if b.name == current-book and current-chapter == none {
+                    "here"
+                  } else { none },
+                  link(book-label(b), b.title),
+                )
+                if b.name == current-book {
+                  el(
+                    "ul",
+                    class: "chapters",
+                    b
+                      .pages
+                      .map(c => if c.name == current-chapter {
+                        el("li", class: "here", {
+                          link(chapter-label(b, c), c.title)
+                          sections(b, c)
+                        })
+                      } else { el("li", link(chapter-label(b, c), c.title)) })
+                      .join(),
+                  )
+                }
+              },
+            ))
+            .join(),
+        )
+      }))
       .join(),
   )
   #el(
@@ -293,7 +325,8 @@
   } else { void("img", src: src, ..attrs) }
 }
 
-// The landing page: the brand, as on a book's cover, then every book's cover.
+// The landing page: the brand, as on a book's cover, then every book's cover,
+// under its group's name.
 #site-page("index.html", root: "")[
   #el("div", class: "hero")[
     #void("img", src: "labyrinthe.jpeg", alt: "", class: "logo")
@@ -301,22 +334,26 @@
     #el("p", class: "subtitle")[Rulebooks]
     #el("p", class: "edition")[Edition #version · #date]
   ]
-  #el(
-    "ul",
-    class: "covers",
-    books
-      .map(b => el("li", link(book-label(b), {
-        cover-img(
-          b,
-          cover-path(b),
-          "(max-width: 30rem) 100vw, 14rem",
-          alt: "",
-          loading: "lazy",
-        )
-        el("span", b.title)
-      })))
-      .join(),
-  )
+  #for g in groups [
+    == #g.name
+    #el(
+      "ul",
+      class: "covers",
+      g
+        .books
+        .map(b => el("li", link(book-label(b), {
+          cover-img(
+            b,
+            cover-path(b),
+            "(max-width: 30rem) 100vw, 14rem",
+            alt: "",
+            loading: "lazy",
+          )
+          el("span", b.title)
+        })))
+        .join(),
+    )
+  ]
 ] #home-label
 
 #for b in books {

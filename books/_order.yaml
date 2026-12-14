@@ -1,21 +1,30 @@
-# The books in the order the web site lists them and a full build makes them.
-# Every book folder must be here, once (scripts/env.sh checks);
-# scripts/new-book.sh adds a new one at the end.
-- basic-handbook
-- at-the-sharp-end
-- cities-and-wilds
-- dominion-of-the-circle
-- druids-way
-- en-garde
-- evolution-classes
-- evolution-races
-- land-of-the-seven-winds
-- oraculum-insight
-- wizards-grimoire
-- words-from-above
-- divine-guidance
-- world-of-primus-book-one
-- world-of-primus-book-two
-- world-of-primus-book-three
-- other-realms
-- guild-directory
+# The books in groups, in the order the web site lists them (a heading per
+# group, its books under it) and a full build makes them. Every book folder
+# must be in one group, once (scripts/env.sh checks); scripts/new-book.sh adds
+# a new one at the end of the last group: move it to the group it belongs in.
+- group: Core
+  books:
+    - basic-handbook
+    - evolution-classes
+    - evolution-races
+- group: Class books
+  books:
+    - at-the-sharp-end
+    - druids-way
+    - en-garde
+    - oraculum-insight
+    - wizards-grimoire
+    - words-from-above
+- group: Supplements
+  books:
+    - cities-and-wilds
+    - divine-guidance
+    - guild-directory
+- group: Source books
+  books:
+    - dominion-of-the-circle
+    - land-of-the-seven-winds
+    - world-of-primus-book-one
+    - world-of-primus-book-two
+    - world-of-primus-book-three
+    - other-realms

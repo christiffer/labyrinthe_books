@@ -29,7 +29,7 @@ A new book is started from its original: it gets its title, its cover taken from
 
 ## Business rules
 
-1. A new book is added at the end of the catalogue, and moved to its place in a series by hand.
+1. A new book is added at the end of the catalogue's last group, and moved to its group and its place in a series by hand.
 2. An original with no usable cover gets a typeset one.
 
 ## Uses

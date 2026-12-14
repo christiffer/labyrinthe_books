@@ -127,8 +127,10 @@ jobs:
             # A release's own index must be there: failing here is an error.
             gh release download "$tag" -p 'rules-index-*.zip' -D "$RUNNER_TEMP/zip"
             unzip -q "$RUNNER_TEMP"/zip/rules-index-*.zip -d "$dir"
+            # The index's edition is the version without its "v" (release.yml's
+            # VERSION): compare them the same way.
             edition="$(jq -r .edition "$dir/manifest.json")"
-            if [[ "$edition" != "$tag" ]]; then
+            if [[ "v${edition#v}" != "$tag" ]]; then
               echo "::error::The rules index attached to $tag is of edition $edition."
               exit 1
             fi
@@ -151,7 +153,7 @@ jobs:
           tags="$IMAGE:sha-$code-$EDITION"
           case "$TARGET" in
             latest) tags+=",$IMAGE:latest" ;;
-            release) tags+=",$IMAGE:$EDITION" ;;
+            release) tags+=",$IMAGE:v${EDITION#v}" ;;
           esac
           echo "Code $code, index $EDITION: $tags"
           {

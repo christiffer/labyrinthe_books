@@ -1,0 +1,20 @@
+# Fair use (product chat::fair_use): about 60 requests a minute per client,
+# bursts of 20. Every request reaches Traefik from a cloudflared pod, so the
+# client is Cloudflare's Cf-Connecting-IP header: by the default source, all
+# players would share one bucket. Over the limit Traefik answers 429.
+#
+# The Ingress (generated in the homelab repository from network.yaml, #508)
+# names it: traefik.ingress.kubernetes.io/router.middlewares:
+# labyrinthe-chat-rate-limit@kubernetescrd
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 1
+    period: 1s
+    burst: 20
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

@@ -4,6 +4,7 @@ columns: [Level, Alignment, Miracle]
 rows:
   - ["3sp", "Good", "Benediction"]
   - ["4sp", "Good", "Shield Blessing"]
+  - ["4sp", "Good", "Peaceful Dreams"]
   - ["6sp", "Good", "Calming Trance (Other)"]
   - ["6sp", "Good", "Major Blessing"]
   - ["6sp", "Good", "Restoration"]

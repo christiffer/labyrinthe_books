@@ -26,6 +26,7 @@ devbox run magick <args>               # ImageMagick, from scripts/authoring/ (n
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
 devbox run proof <book> first-last     # build, then print the words that differ from those source pages
 devbox run targets <book> [regex]      # the reference targets (slugs) of a book; shared ones marked (×n)
+devbox run rules-index                 # the rules index for the chat server -> build/index/ (SITE_DIR: from a built site)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
 `scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once). The books come in the order of `books/_order.yaml`, which must name every book: a missing or unknown one fails every build.
@@ -62,7 +63,7 @@ books/
     assets/                cover art etc.
 ```
 
-`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
+`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/`, `chat/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
 
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
@@ -103,6 +104,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 ### References (#36)
 `books/lib/refs.typ`. Every heading, and every power or post-8th ability, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`). A post-8th ability with an `index` term is a target under that term instead of its title.
 - In Markdown prose, a reference is a link to `#<slug>` (same book) or `#<book>:<slug>` (another book): `see [*Stackable Glyphs*](#stackable-glyphs)`, `[Evaluate](#at-the-sharp-end:evaluate)`. In a chapter, `#xref("<book>:<slug>")[text]`.
+- On the site every target is also an empty `<div id="<slug>" class="anchor">` before its heading (or in its post-8th row), so a link to `<page>.html#<slug>` stays valid from one edition to the next (Typst's own `loc-n` ids change). Each target's metadata has a `kind`: `heading`, `post-8th-ability`, or the entry a component rendered, which it gives as its heading's `supplement` (`heading(level: 2, supplement: [power])`, one of `entry-kinds` in `refs.typ`). The rules index (`scripts/rules-index.sh`, #504) reads both.
 - It prints its text as written. It is a link when the target is in the document: the same book in a PDF, any book on the site. In a PDF, a reference within the book is followed by the target's page: "see *Stackable Glyphs* (p. 23)". A reference to another book in a PDF, or to a book not in the repository yet, is plain text, and becomes a link when the book arrives.
 - A reference to a book in the document with no such target fails the build (a typo, a renamed heading): a book's PDF checks its own references, and the site (so `devbox run check`) checks them all. So does a slug that two targets in one book share.
 - `scripts/changes.py` keeps a link's `](#…)` outside its change marks.
@@ -159,7 +161,7 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 
 ## Product architecture
 
-`docs/product/` is the product architecture: everything built for Labyrinthe as a hierarchy of products and features, one page each, named by FQN (`labyrinthe::<product>::<area>::<feature>…`, folders following it: the rulebooks are `labyrinthe::books` in `docs/product/books/`, the product architecture itself `labyrinthe::architecture`): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for a product's users and its product owner (for the books, players and the rules committee), and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists. Each page starts with YAML front matter (`fqn`, `title`, `status`, `uses`, `depends_on`, and `order` for a feature's sub-features), validated against `docs/product/page.schema.json`; you write it and the Overview, User stories and Business rules sections, and `devbox run product` (`scripts/product.sh`, the pre-commit hook) writes the rest: the header table, the Uses, Depends on and Used by links and the feature tree. It also checks that each `fqn` matches its page's path, that every feature named has a page, that Depends on has no cycle, and that stories ("- As a …, I want …, so that ….") and rules (numbered) keep their form. CI runs it with `--check` as a step of its own. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page.
+`docs/product/` is the product architecture: everything built for Labyrinthe as a hierarchy of products and features, one page each, named by FQN (`labyrinthe::<product>::<area>::<feature>…`, folders following it: the rulebooks are `labyrinthe::books` in `docs/product/books/`, the product architecture itself `labyrinthe::architecture`): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for a product's users and its product owner (for the books, players and the rules committee), and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists and what is planned. Each page starts with YAML front matter (`fqn`, `title`, `status`, `uses`, `depends_on`, and `order` for a feature's sub-features), validated against `docs/product/page.schema.json`; you write it and the Overview, User stories and Business rules sections, and `devbox run product` (`scripts/product.sh`, the pre-commit hook) writes the rest: the header table, the Uses, Depends on and Used by links and the feature tree. It also checks that each `fqn` matches its page's path, that every feature named has a page, that Depends on has no cycle, and that stories ("- As a …, I want …, so that ….") and rules (numbered) keep their form. CI runs it with `--check` as a step of its own. Planned work is grouped into milestones, listed in order in the front matter of the Milestones page (`labyrinthe::architecture::milestones`, `milestones`: `id`, `title`, `summary`), which also lists what each one adds and changes. A planned feature has `status: planned` and its `milestone`; a feature that a later milestone changes lists it in `planned_changes` and marks the changed business rules "*Planned in <milestone title>:*". The script checks that a feature relies only on what exists or is planned in its own or an earlier milestone (or one it lists in `planned_changes`), and that marks and `planned_changes` agree. When a milestone is delivered, its pages become `existing` and its marks go, in the same PR. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page.
 
 ## Task Tracking
 
@@ -168,6 +170,10 @@ Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tr
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
 - Rules-content problems (typos, wording, suspect values, `TO DO`s) go in an issue: the content pass (#14) is closed, so add them to an open issue on the same subject or open one. Don't fix them in framework PRs.
 - Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
+
+## Chat server (#505)
+
+`chat/` is Rules in chat's MCP server (Python, MCP SDK), which answers players' assistants from the rules index (`devbox run rules-index`, #504). It has its own Devbox project (`devbox run --config chat test`, `serve`), tests against a made-up index in `chat/tests/fixtures/` (never the rules' own text: `chat/` is code), and its own workflow, `chat.yml`. See `chat/README.md` and `docs/architecture/` (#503).
 
 ## Licensing
 

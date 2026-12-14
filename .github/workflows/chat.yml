@@ -1,0 +1,48 @@
+name: Chat server
+
+# Tests the chat server (chat/, #505), validates its Kubernetes manifests
+# (chat/deploy/, #507) and builds its image, on pull requests and pushes to
+# main that change it. On main it then publishes the image with the latest
+# release's rules index (chat-image.yml, #506), so a code change doesn't wait
+# for a release.
+on:
+  pull_request:
+    paths: ["chat/**", ".github/workflows/chat.yml", ".github/workflows/chat-image.yml"]
+  push:
+    branches: [main]
+    paths: ["chat/**", ".github/workflows/chat.yml", ".github/workflows/chat-image.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chat-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: jetify-com/devbox-install-action@v0.16.0
+        with:
+          project-path: chat
+          enable-cache: true
+
+      - name: Run the tests
+        run: devbox run --config chat test
+
+      - name: Validate the Kubernetes manifests (chat/deploy/)
+        run: devbox run --config chat deploy-check
+
+      - name: Build the image with the test index
+        run: docker build --build-context index=chat/tests/fixtures/index -t labyrinthe-chat:test chat/
+
+  publish:
+    needs: test
+    if: github.event_name == 'push'
+    permissions:
+      contents: read
+      packages: write
+    uses: ./.github/workflows/chat-image.yml

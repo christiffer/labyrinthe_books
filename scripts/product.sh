@@ -14,7 +14,8 @@
 # title, the Status/Parent/Sub-features table, the Uses, Depends on and Used by
 # links and the root page's feature tree. It also checks that each fqn matches
 # its page's path, that every feature named exists, that Depends on has no
-# cycle, and that user stories and business rules follow the house form.
+# cycle, that user stories and business rules follow the house form, and that
+# planned work relies only on what exists or comes in an earlier milestone.
 #
 # The pre-commit hook runs this script, and CI fails if a page is stale.
 set -euo pipefail

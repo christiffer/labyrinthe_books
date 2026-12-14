@@ -1,0 +1,21 @@
+# The chat server on the homelab cluster (docs/architecture/deployment.md):
+# synced by Argo CD from this folder (#508). Argo CD Image Updater pins the
+# image below to the digest of its `latest` tag, in the Application (not in
+# git), so this file only names the tag.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - namespace.yaml
+  - deployment.yaml
+  - pdb.yaml
+  - service.yaml
+  - middleware.yaml
+  - networkpolicy-default-deny.yaml
+  - networkpolicy.yaml
+  - servicemonitor.yaml
+  - prometheusrule.yaml
+
+images:
+  - name: ghcr.io/christiffer/labyrinthe-chat
+    newTag: latest

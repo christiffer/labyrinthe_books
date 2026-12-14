@@ -10,11 +10,15 @@ name: Release
 #
 # Each release has every book's PDF (<book>-<version>.pdf), the same book with
 # its changes since the previous release highlighted (<book>-<version>-changes.pdf,
-# scripts/changes.sh) and the web site (site-<version>.zip). Unzip it and serve the folder from any web server, e.g.
+# scripts/changes.sh), the web site (site-<version>.zip) and the rules index
+# the chat server answers from (rules-index-<version>.zip, #504). Unzip it and serve the folder from any web server, e.g.
 # `python3 -m http.server -d site` (search doesn't work from plain files).
 #
 # The same site goes live on GitHub Pages (the `pages` job), so the web site
 # always shows the latest release. Pre-releases don't replace it.
+#
+# So does the chat server (the `chat-image` job, chat-image.yml): its image is
+# rebuilt with the new rules index, and the homelab rolls it out (#506).
 #
 # The notes list the pull requests merged since the previous release under each
 # book they change and under Framework (scripts/release-notes.sh, from the labels
@@ -39,6 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       prerelease: ${{ steps.version.outputs.prerelease }}
+      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -89,10 +94,12 @@ jobs:
           # The site copies the PDFs just built rather than building them again,
           # so it goes before they are renamed.
           STRICT=1 PDF_DIR="$PWD/build" devbox run site
+          STRICT=1 SITE_DIR="$PWD/build/site" devbox run rules-index
           for f in build/*.pdf; do
             mv "$f" "build/$(basename "$f" .pdf)-$VERSION.pdf"
           done
           (cd build && zip -qr "site-$VERSION.zip" site)
+          (cd build/index && zip -qr "../rules-index-$VERSION.zip" .)
           ls -l build/
 
       - name: Upload the web site for GitHub Pages
@@ -123,14 +130,14 @@ jobs:
           PREV: ${{ steps.version.outputs.previous }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" build/*.pdf build/site-*.zip --clobber
+            gh release upload "$TAG" build/*.pdf build/site-*.zip build/rules-index-*.zip --clobber
           else
             notes="$RUNNER_TEMP/release-notes.md"
             scripts/release-notes.sh "$TAG" "$PREV" >"$notes"
             cat "$notes"
             flags=(--title "$TAG" --notes-file "$notes" --verify-tag)
             [[ "$TAG" == *-* ]] && flags+=(--prerelease)
-            gh release create "$TAG" build/*.pdf build/site-*.zip "${flags[@]}"
+            gh release create "$TAG" build/*.pdf build/site-*.zip build/rules-index-*.zip "${flags[@]}"
           fi
 
   pages:
@@ -153,3 +160,15 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v5
+
+  chat-image:
+    # The chat server's image with this release's rules index (chat-image.yml).
+    # Not for pre-releases: chat serves the latest release only.
+    needs: release
+    if: needs.release.outputs.prerelease == 'false'
+    permissions:
+      contents: read
+      packages: write
+    uses: ./.github/workflows/chat-image.yml
+    with:
+      version: ${{ needs.release.outputs.version }}

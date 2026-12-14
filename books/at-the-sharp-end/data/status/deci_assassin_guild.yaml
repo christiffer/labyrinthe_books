@@ -21,6 +21,6 @@ stages:
     cost: "+90pts"
     table: 7
     effects: |-
-      Is now Ostracised within the Labyrinthian Empire.\
+      Is now [Ostracised](#basic-handbook:ostracised) within the Labyrinthian Empire.\
       Gains a second use of Step through the Shadows, as per Stage One. May buy extra uses of Step through the Shadows at 60 points each, max 2.\
       Shadow Slip 1/day – May trigger a Step through the Shadows in response to a blow (must be declared within 2 seconds of the blow landing). Instead of shifting, takes ½ effect from the blow. May buy extra uses of Shadow Slip at 40 points each, max 2.

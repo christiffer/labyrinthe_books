@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/race.schema.json
+title: Netherkin
+background: |-
+  The Netherkin live in the great forest of Hellmore which covers vast amounts of the southlands. At the centre of the forest is the Mountain of Moons or Moon Mountain (As the world Carador is on has two moons). The mountains and their many caverns are used as a natural necropolis by the Netherkin and a place of worship to their Goddess, Narcalla the Mistress of the Afterlife.
+
+  When the Netherkin die, they wish to be taken to the mountains and buried there in the hope that Narcalla will raise them as undead to serve her in the afterlife on the 'Day of the Dead' a once a month ritual linked to the lunar circles of the moons. There is no greater honour for a family then when one of their loved ones is raised as an undead, either on their sacred day or by another Netherkin during a time of need (Normally during a conflict or war when more undead are needed).
+
+  The forests and mountains have a great many undead roaming about them. In fact, the undead are 'living' alongside the Netherkin and until the recent battles with the Brocaman, numbered in their thousands. The Netherkin live in forest settlements, often built in the trees and prefer the darkness offered by the thick branches of the forest.
+
+  The mercenaries from Primus, used a Skull of the Death Caller (The Death Caller was a powerful undead that was able to raise the bodies of the dead into various undead creatures just by screaming), to cause a necromantic rite to raise as many undead as possibly throughout the lands of Carador. A vast horde of undead spewed out of the catacombs in the Mountains of Moon, of incredible size and this army helped cause the defeat of the Brocaman.
+
+  Narcalla the Mistress of the Afterlife, is often pictured as a beautiful but pale lady with a see-through black veil covering her face. On the night of a lunar eclipse (when the two moons come together), the Netherkin perform a ritual that raises all of the recently dead buried in the mountains.
+description: |-
+  **LRP Notes:** In appearance, Netherkin look like sickly and pale humans, who often dress in black clothing adorned with bones or skulls. All Netherkin are evil and only gain the below abilities whilst evil. Netherkin can be any class a human can be.
+
+  From 1st level all Netherkin gain [Discern Nature of Undead](#words-from-above:discern-nature-of-undead) and Remember Unknown Undead Name. If discern nature of undead is already owned, they gain 'Undead Knowledge' 1/day which is a Lucky Idea concerning undead.
+
+  Also gains the ability to utilise Necromancy items and read handbook spiritual necromancy scrolls (As per priestly ability). If already owned, instead gain an innate 'Deadtongue' 1/day which allows the character to communicate with an undead as per [Depraved Cunning](#words-from-above:depraved-cunning) ability but doesn't have to be an undead they have summoned themselves. Netherkin like chatting to the undead having spent so much time living among them.
+
+  If a priest, must be a [hermit priest](#words-from-above:hermit-priests) and take major sphere [Necromancy](#words-from-above:major-necromancy). There are no dedicated churches to Narcalla. If a Mana-user, may only start as Black, Grey, Ebony or Onyx in colour.
+
+  Due to their sickly nature, Netherkin have one less level of life than normal. Netherkin can only multi-race to an [Undead](#undead) race (Published or non-standard) or [Vessel of the Dead](#vessel-of-the-dead). Due to their bond with the undead, Netherkin are unable to use neuronics and gain ½ effect beneficial miracles that do not affect the undead.

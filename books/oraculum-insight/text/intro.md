@@ -8,7 +8,7 @@ For convenience in understanding and standardising the workings of the system, w
 
 The distinguishing feature of focussed powers is that they are all some form of expression of will. The power does not come from ‘elsewhere’, there are no higher powers pleased with your acts who cause the desired effect, it is the strength of the individual and the ‘laws of the universe’ that dictate what works and what doesn’t.
 
-Focussed powers can be seen to be in a class sub-bracket of their own, which is not as ‘full’ as the standard class brackets; for example, it is possible to acquire some neuronics without entering the neuronic bracket. However, once a certain stage of development is reached the specialisation of study needed to continue means that the character is fully ‘in the bracket’. For further discussion of class brackets see the notes in the Evolution: Classes book but, in short, this restriction means that characters who develop strong talents in a focussed power will not be able to multi-class to class types other than their own starting type.
+Focussed powers can be seen to be in a class sub-bracket of their own, which is not as ‘full’ as the standard class brackets; for example, it is possible to acquire some neuronics without entering the neuronic bracket. However, once a certain stage of development is reached the specialisation of study needed to continue means that the character is fully ‘in the bracket’. For further discussion of class brackets see the notes in the Evolution: Classes book.
 
 The standard description of a focussed power ability should follow the below format:
 

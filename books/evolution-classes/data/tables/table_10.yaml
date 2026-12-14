@@ -81,6 +81,24 @@
     Available To: Mancer
     Cost: "+50"
   description: Utilise solely spiritual items of own alignment [from spiritual side of mantic items].
+- title: Utilise Mantic Items (Magical)
+  index: Utilise Mantic Items (Magical)
+  stats:
+    Available To: Spiritual Mancer
+    Cost: 50
+  description: Fully utilise magical side of mantic items of own alignment
+- title: Utilise Magical Items
+  index: Utilise Magical Items
+  stats:
+    Available To: Spiritual Mancer
+    Cost: 50
+  description: Utilise solely magical items of own colour(s) [from magical side of mantic items].
+- title: Mantic Second Colour
+  index: Second Colour!Mantic
+  stats:
+    Available To: Mancer
+    Cost: 30
+  description: Make 2nd colour mantic, makes an existing second colour purchased before going mancer mantic - replaces the 130pt mantic second colour
 - title: Immunity to Power Drain
   index: Immunity!Power Drain
   stats:

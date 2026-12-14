@@ -13,7 +13,7 @@ sections:
       Commander is Joram Hellion, Knight of the Realm and Unholy Knight of the Church of Iron and Empire. As such Unholy Champions, Nightsoil and undead characters are particularly welcomed to join this Legions ranks.
   - label: RESTRICTIONS
     description: |-
-      No Outlaws, Ostracized, convicted criminals or members of any guilds which are in some fashion anti Empire. No tribals or non-tribal characters who are members of any tribal guilds either directly or as hangers on may join. Party killing is strictly forbidden unless later ratified by the Inquisition or a local Magistrate as a legitimate and lawful act. No members of any faith or groups which are opposed to the concept of undead or demons may join this Legion. Members must be able to use weapons or abilities to harm and not have self defense restrictions.
+      No [Outlaws](#basic-handbook:outlaw), [Ostracized](#basic-handbook:ostracised), convicted criminals or members of any guilds which are in some fashion anti Empire. No tribals or non-tribal characters who are members of any tribal guilds either directly or as hangers on may join. Party killing is strictly forbidden unless later ratified by the Inquisition or a local Magistrate as a legitimate and lawful act. No members of any faith or groups which are opposed to the concept of undead or demons may join this Legion. Members must be able to use weapons or abilities to harm and not have self defense restrictions.
   - label: Guild Benefits
     benefits:
       - tier: Basic

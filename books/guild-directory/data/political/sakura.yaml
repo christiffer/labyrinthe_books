@@ -11,7 +11,7 @@ sections:
       Members should be seeking to encourage their clans/tribes or others to join the Accord/treaty and ensure the stability of the treaty under the guidance and advice of the Kotei.
   - label: RESTRICTIONS
     description: |-
-      Action against the emperor or outlawing results in immediate expulsion from guild and you cannot re-join unless you have cleared your honour by Seppuku or with the Kotei
+      Action against the emperor or [outlawing](#basic-handbook:outlaw) results in immediate expulsion from guild and you cannot re-join unless you have cleared your honour by Seppuku or with the Kotei
   - label: Guild Benefits
     benefits:
       - tier: Basic

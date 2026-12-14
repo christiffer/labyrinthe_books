@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/race.schema.json
+title: Enlightened Silverfolk
+background: |-
+  *Playable race as a result of a Campaign*
+
+  The Enlightened Silverfolk (or just "The Enlightened" as they refer to themselves) were until recently a spent force, having fought and lost a civil war for the "soul" of their people against their cousins the Silverfolk. A war that came at a great cost including the death of their Gods at the hands of the Silverfolk's own divine patrons.
+
+  In recent months however, one of the remaining few Enlightened gathered together the remains of his people and via temporal rites reinfused the dying race with Vitae, granting those remains a new hope that they might yet survive and overcome their fallen brethren.
+
+  All Enlightened have fought a generations long war against the Silverfolk, and they are not willing to let bygones be bygones; they will always do their utmost to destroy evil silverfolk when they find them.
+
+  All Enlightened take an ordered and balanced view of existence in an effort to avoid falling to the way of the Silverfolk, or embracing the chaotic approach of moral superiority; intellectual superiority is enough.
+
+  Due to the design and rituals used in the creation of the Silverfolk plague by Ka'Leth (herself one of the Enlightened) the Enlightened Silverfolk are not infected by it.
+
+  The Enlightened are not outlawed as a race, but with so much of their race destroyed they remain a people struggling to reestablish themselves.
+description: |-
+  **LARP Rules:**
+
+  - Enlightened Silverfolk are as per [Silverfolk](#silver-folk) but must be L/N or N/N in alignment.
+  - Rather than a need to kill all non-silverfolk neuronicists they must instead seek to kill all evil Silverfolk. Failure to do so results in them gaining no points for the dungeon.
+  - They can be classes as per a Silverfolk, but may not start in the priest bracket though they can multi-class into it. In addition they can be:
+    - "[Kensai](#en-garde:kensai-blade-master)" (Blade Master in the west) (life as per [Drowe](#drowe) Pathfinder)
+    - [Monks](#en-garde:monk) (life as per [Silverfolk Spirit warrior](#silver-folk))
+    - [Silver Warden](#oraculum-insight:silver-warden) (life as per [Slayer](#oraculum-insight:slayer)).

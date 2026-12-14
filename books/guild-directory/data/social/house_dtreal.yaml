@@ -12,7 +12,7 @@ sections:
       The Guild is dedicated to the strengthening of the Empire of Glass, and through it House D’treal itself. Members are expected to respect the ancient pacts and patrons the House has amassed over time, while embracing the modern world and the House’s place within the Empire.
   - label: RESTRICTIONS
     description: |-
-      Those individuals with legal issues with the Empire (Outlaw, Wolfshead, Ostracised etc.) can only remain a member with the Guild Heads permission. Individuals found to be acting against House D’treal or the Empire may be cast out of the guild by the Guild Head, and cannot re-join without the guild heads permission.
+      Those individuals with legal issues with the Empire ([Outlaw](#basic-handbook:outlaw), [Wolfshead](#basic-handbook:wolfshead), [Ostracised](#basic-handbook:ostracised) etc.) can only remain a member with the Guild Heads permission. Individuals found to be acting against House D’treal or the Empire may be cast out of the guild by the Guild Head, and cannot re-join without the guild heads permission.
   - label: Guild Benefits
     benefits:
       - tier: Basic

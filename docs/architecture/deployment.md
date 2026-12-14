@@ -41,7 +41,7 @@ The image's package is **public**, like the repository, the site and the PDFs, w
 - `networkpolicy.yaml`: default-deny, plus ingress from Traefik (`kube-system`, `app.kubernetes.io/name: traefik`) on the app port and from the `monitoring` namespace on the metrics port. It allows no egress at all, not even DNS, since the server looks nothing up. Ports are the container ports, since policies match after DNAT.
 - `kustomization.yaml`: the above, and `images:` naming `ghcr.io/christiffer/labyrinthe-chat:latest` (Image Updater adds the digest).
 
-**In the homelab repository** (tiffer/homelab#904 and #905, on its Forgejo):
+**In the homelab repository** (its pull requests 904 and 905, on the homelab's Forgejo):
 - **Argo CD Image Updater** v1.x, installed with Argo CD from its upstream `install.yaml` (`kubernetes/apps/argocd/`), in the `argocd` namespace, whose existing egress on 443 reaches GHCR. `argocd-apps/image-updater-labyrinthe-chat.yaml` is its `ImageUpdater` for this app: image `ghcr.io/christiffer/labyrinthe-chat:latest`, strategy `digest`, write-back `argocd`; the package is public, so it needs no registry credential.
 - `argocd-apps/labyrinthe-chat-server.yaml`: a plain Argo CD `Application` (the ApplicationSet only takes the homelab's own repository) with `repoURL: https://github.com/christiffer/labyrinthe_books.git`, `targetRevision: main`, `path: chat/deploy`, automated prune and self-heal, and `ServerSideApply`.
 - `ignoreDifferences` on the root app for that Application's `.spec.source.kustomize`, with `RespectIgnoreDifferences`, so self-heal and syncs keep Image Updater's digest.

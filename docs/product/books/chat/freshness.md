@@ -31,7 +31,7 @@ A release reaches assistants' answers within a day. Freshness is measured by one
 
 1. Measure: the time from a release until assistants are given its text.
 2. Target: within 24 hours, for every release except trial releases, which never reach chat.
-3. The indicator isn't measured yet.
+3. It is checked after every release, and a release that assistants aren't given within the target is reported.
 
 ## Uses
 

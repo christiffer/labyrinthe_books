@@ -13,7 +13,7 @@ sections:
       Working towards the health, security and wellbeing of a newly hatched Dragon located in the Far North and its symbiosis with the land while also assisting the Far North in its efforts to remain free from subduction, demonic entities who intend harm to the area and to ensure the ‘Great Freedom’ is enforced and encouraged regardless of race, creed, or background.
   - label: RESTRICTIONS
     description: |-
-      Demonic, Outlawed and Ostracised players must seek permission of the Guild Head prior to joining this Guild (excluding those who took part in the extended length). Any characters fundamentally opposed to the Far North are also prohibited from joining.
+      Demonic, [Outlawed](#basic-handbook:outlaw) and [Ostracised](#basic-handbook:ostracised) players must seek permission of the Guild Head prior to joining this Guild (excluding those who took part in the extended length). Any characters fundamentally opposed to the Far North are also prohibited from joining.
   - label: Guild Benefits
     benefits:
       - tier: Basic

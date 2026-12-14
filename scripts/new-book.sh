@@ -122,8 +122,11 @@ cat >"$dir/README.md" <<EOF
 
 Transcribed from \`$src\`. The book's layout is described in [\`books/README.md\`](../README.md).
 EOF
-# Last in the books' order; move it in books/_order.yaml if it belongs earlier.
-grep -qx -- "- $book" "$root/books/_order.yaml" || echo "- $book" >>"$root/books/_order.yaml"
+# Last in the books' order, at the end of the last group; move it in
+# books/_order.yaml to the group it belongs in.
+if ! book="$book" yq -e '.[].books[] | select(. == strenv(book))' "$root/books/_order.yaml" >/dev/null 2>&1; then
+  book="$book" yq -i '.[-1].books += [strenv(book)]' "$root/books/_order.yaml"
+fi
 cover "$book"
 "$root/scripts/generate.sh" >/dev/null
 echo "Created books/$book. Next: scripts/source.sh $book (the page map)."

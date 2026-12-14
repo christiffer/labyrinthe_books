@@ -8,7 +8,7 @@ levels:
     score: 0
     description: The court is so backed-up that most offences are dismissed without charge to try and clear the backlog, usually with a small purse of monies changing hands.
     stats:
-      Effect: Outlaws can take actions they normally couldn’t take due to their outlawhood in this City.
+      Effect: '[Outlaws](#basic-handbook:outlaw) can take actions they normally couldn’t take due to their outlawhood in this City.'
       Upgrade: 1000s
   - level: 2
     score: 10

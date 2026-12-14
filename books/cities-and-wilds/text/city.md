@@ -57,7 +57,7 @@ For example, Tenebrus of Deci might see 10x Silk (5) – 100s on the Deci Surplu
 
 ## Outlawhood
 
-Outlaws cannot take the build, expand, upgrade, or demolish actions in a base in the lands that they are outlawed in. In game terms, this is because all the basic paperwork needed to do so is immediately flagged to the relevant authorities. There are ways around this, though, and some specific cities or communities may allow for outlaws to take these actions.
+[Outlaws](#basic-handbook:outlaw) cannot take the build, expand, upgrade, or demolish actions in a base in the lands that they are outlawed in. In game terms, this is because all the basic paperwork needed to do so is immediately flagged to the relevant authorities. There are ways around this, though, and some specific cities or communities may allow for outlaws to take these actions.
 
 Should a character be immune to all info effects and able to don a disguise, they may apply to the CC system to play incognito.
 

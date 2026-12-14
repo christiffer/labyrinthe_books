@@ -38,7 +38,7 @@ Outlawed guilds have now been removed.
 
 ## Black Guilds
 
-A black guild is formed in the same way as a normal guild except that it has to be evil in alignment. The actions and practises of the guild place themselves at odds with right thinking society (The Empire). As such the guild as a whole is Ostracised and members are not protected by Imperial law. If an individual manages to have this status removed by some means other than a points ability then they will, by the time they next play, be deemed to have engaged in their religious practices that resulted in this state and be Ostracised again.
+A black guild is formed in the same way as a normal guild except that it has to be evil in alignment. The actions and practises of the guild place themselves at odds with right thinking society (The Empire). As such the guild as a whole is [Outlawed](#basic-handbook:outlaw) and members are not protected by the law. If an individual manages to have this status removed by some means other than a points ability then they will, by the time they next play, be deemed to have engaged in their religious practices that resulted in this state and be Outlawed again.
 
 Members of a black guild draw power from each other in a unique way. Whilst adventuring in a group of three or more, all members gain +1 spirit per level, +1 level of effect for casting level-based miracles, and no damage casting evil miracles. Spiritual Warriors and Wayfinders do not normally have spirits, so they may instead choose to gain life points as if one level higher (gaining one additional level of life post-8th). However, black guild members may only play if there at least two priests of their guild on an adventure, and when only two are present no benefits are gained.
 

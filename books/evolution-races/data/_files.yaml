@@ -144,6 +144,10 @@
   - "/books/evolution-races/data/races/regional/torsland_dales.yaml"
   - "/books/evolution-races/data/races/regional/wraithtree.yaml"
   - "/books/evolution-races/data/races/regional/wyrm_kin.yaml"
+"races/regional/carador":
+  - "/books/evolution-races/data/races/regional/carador/netherkin.yaml"
+  - "/books/evolution-races/data/races/regional/carador/cairns.yaml"
+  - "/books/evolution-races/data/races/regional/carador/merloc.yaml"
 "races/tribals":
   - "/books/evolution-races/data/races/tribals/goblin.yaml"
   - "/books/evolution-races/data/races/tribals/orc.yaml"

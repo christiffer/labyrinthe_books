@@ -2,7 +2,7 @@
 fqn: labyrinthe::books::content::entries
 title: Structured entries
 status: existing
-order: [order]
+order: [order, classes, races, powers, post_8th_abilities, guilds, statuses, cost_tables]
 uses:
   - labyrinthe::books::content::validation
   - labyrinthe::books::content::writing
@@ -19,11 +19,11 @@ depends_on: []
 | --- | --- |
 | Status | Existing |
 | Parent | [`labyrinthe::books::content`](../README.md) |
-| Sub-features | [`labyrinthe::books::content::entries::order`](order.md) |
+| Sub-features | [`labyrinthe::books::content::entries::order`](order.md)<br>[`labyrinthe::books::content::entries::classes`](classes.md)<br>[`labyrinthe::books::content::entries::races`](races.md)<br>[`labyrinthe::books::content::entries::powers`](powers.md)<br>[`labyrinthe::books::content::entries::post_8th_abilities`](post_8th_abilities.md)<br>[`labyrinthe::books::content::entries::guilds`](guilds.md)<br>[`labyrinthe::books::content::entries::statuses`](statuses.md)<br>[`labyrinthe::books::content::entries::cost_tables`](cost_tables.md) |
 
 ## Overview
 
-Repeated rules such as classes, races, spells and abilities, tables and costs are kept as separate entries with named parts (cost, level, description), rather than as running text. Each list of entries keeps its entries in order on its own (see Entry order).
+Repeated rules such as classes, races, spells and abilities, tables and costs are kept as separate entries with named parts (cost, level, description), rather than as running text. Each list of entries keeps its entries in order on its own (see Entry order). The main kinds of entry have rules of their own, each on its own page.
 
 ## User stories
 
@@ -32,7 +32,7 @@ Repeated rules such as classes, races, spells and abilities, tables and costs ar
 
 ## Business rules
 
-1. One entry holds one class, race, power or ability.
+1. One entry holds one class, race, power, ability, guild, status or cost table, or one of the smaller kinds without a page of their own: a feature (an archetype), an entry built up in levels (a Capital Building), a stat block (a building, ship or troop) or a table as printed.
 2. A new entry joins its list automatically, in its place in the list's order.
 3. Values such as costs and levels are kept as values, not buried in prose, so that they can be checked.
 
@@ -54,3 +54,5 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts
+- [`labyrinthe::books::chat::finding`](../../chat/finding.md): Finding rules (planned: Rules in chat)
+- [`labyrinthe::books::chat::reading`](../../chat/reading.md): Reading an entry (planned: Rules in chat)

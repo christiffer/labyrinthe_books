@@ -1,5 +1,6 @@
 #import "/books/lib/components.typ": titled-table
 #import "/books/lib/markdown.typ": prose
+#import "/books/lib/refs.typ": xref
 
 = Appendix One: Conclaves
 
@@ -25,3 +26,9 @@
 
   #titled-table(yaml("../data/conclaves/" + name + ".yaml"))
 ]
+
+// Not in the source: the fan 17.0 edition lists it among the Conclaves
+// (#522). The Guild Directory holds its text.
+== The Eternal Earth
+
+A sect open to members of any EP wielding class: see #xref("guild-directory:the-eternal-earth")[The Eternal Earth] in the Guild Directory.

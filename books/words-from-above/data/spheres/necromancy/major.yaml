@@ -2,6 +2,7 @@
 title: Major Necromancy
 columns: [Level, Alignment, Miracle]
 rows:
+  - ["2sp", "Evil", "Wings of the Netherworld"]
   - ["4sp", "Evil", "Wraith’s Touch (Level Drain)"]
   - ["5sp", "Evil", "Undead Alacrity"]
   - ["6sp", "Evil", "Command Undead"]

@@ -5,7 +5,7 @@ stats:
   Alignment: "Good"
   Sphere: "Major Healing"
   Range: "Self"
-  Duration: "Instant"
+  Duration: "Until struck"
   Verbal: "“Spirits of light abide with me for a while, let my touch tend to the suffering of others.”"
 description: |-
   Allows the caster to cast [cure wound](#cure-wound) for 0 spirits and 1 TBLP every 5 minutes. This curing cannot be used on self, and cannot be stored in any way.

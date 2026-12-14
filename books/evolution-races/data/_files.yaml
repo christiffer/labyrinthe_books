@@ -106,6 +106,7 @@
   - "/books/evolution-races/data/races/elves/wood_elf.yaml"
   - "/books/evolution-races/data/races/elves/drowe.yaml"
   - "/books/evolution-races/data/races/elves/seasonal_elf.yaml"
+  - "/books/evolution-races/data/races/elves/nebulaic.yaml"
 "races/faeries":
   - "/books/evolution-races/data/races/faeries/faeries.yaml"
 "races/ishmaic":
@@ -116,6 +117,8 @@
   - "/books/evolution-races/data/races/ishmaic/ishmaic_humans.yaml"
   - "/books/evolution-races/data/races/ishmaic/samila.yaml"
 "races/regional":
+  - "/books/evolution-races/data/races/regional/angelsea.yaml"
+  - "/books/evolution-races/data/races/regional/barony_of_greyshore.yaml"
   - "/books/evolution-races/data/races/regional/barony_of_tarneth.yaml"
   - "/books/evolution-races/data/races/regional/bildteve-highlands.yaml"
   - "/books/evolution-races/data/races/regional/briars_cross.yaml"

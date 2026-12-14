@@ -58,6 +58,7 @@ The alignment available to Elves and Draves is restricted according to the natur
 | Ivory Elf | Any Lawful |
 | Jade Elf | Any Goodly |
 | Light Elf | Any Goodly |
+| Nebulaïc | As Light or Dark Elf |
 | Onyx Elf | Any Evil |
 | Seasonal Elf | Any |
 | Twilight Elf | Any |

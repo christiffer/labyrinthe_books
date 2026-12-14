@@ -8,7 +8,7 @@ stages:
     table: 1
     effects: |-
       Available to Neuronic Classes which have purchased Emotionless.\
-      If the Seer is ever outlawed or breaks Imperial law they must hand themselves in at the end of the Dungeon. Failure to do so means they can’t use any form of Foci until their legal situation is resolved.\
+      If the Seer is ever [outlawed](#basic-handbook:outlaw) or breaks Imperial law they must hand themselves in at the end of the Dungeon. Failure to do so means they can’t use any form of Foci until their legal situation is resolved.\
       Gains Discern Outlaw which is Neuronic in nature, has a range of 20ft and costs 1 TBLP.\
       Gains Immunity to Fear.\
       Gains an additional Neural Foci.

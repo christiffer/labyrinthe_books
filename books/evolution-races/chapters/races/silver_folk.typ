@@ -1,5 +1,6 @@
 #import "/books/lib/components.typ": level-table, race-entry
 #import "/books/lib/markdown.typ": prose
+#import "/books/lib/refs.typ": xref
 
 == Silver Folk
 
@@ -13,7 +14,7 @@ Silver Folk gain the use of certain neuronic abilities. Use of these neuronic in
 
 All Silver Folk are extremely evil, and are immune to all forms of alignment change.
 
-Silver Folk are an outlawed race with all that that entails.
+Silver Folk are an #xref("basic-handbook:outlaw")[outlawed] race with all that that entails.
 
 === Silver Folk Racial Neuronics
 #level-table(yaml("../../data/races/silver_folk.yaml"))

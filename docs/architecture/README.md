@@ -27,7 +27,8 @@ flowchart LR
   end
   idx -- "image with the index<br>(on release, on server code changes)" --> ghcr["GHCR"]
   subgraph Homelab["Homelab Kubernetes"]
-    argo["Argo CD"] -- "syncs chat/deploy/" --> gh["GitHub"]
+    argo["Argo CD +<br>Image Updater"] -- "syncs chat/deploy/" --> gh["GitHub"]
+    argo -- "watches latest" --> ghcr
     srv -- "pulls image" --> ghcr
     argo --> srv["Chat server<br>(MCP, Streamable HTTP)"]
     cfd["cloudflared"] --> ing["Traefik<br>(rate limit)"] --> srv
@@ -56,8 +57,9 @@ flowchart LR
 ### Decisions
 - **Released rules only:** chat serves the latest release, never unreleased changes. Releases are planned about once a quarter, and a release reaches chat within a day (product `chat::editions`, `chat::freshness`).
 - **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Nothing goes live as a public service until it is formal.
-- **Host:** the homelab Kubernetes cluster, for now, at no cost to players (product `chat` 6). Argo CD syncs `chat/deploy/` from this repository, and the cluster is reached through its Cloudflare Tunnel, with Traefik as the ingress and kube-prometheus-stack for metrics.
+- **Host:** the homelab Kubernetes cluster, for now, at no cost to players (product `chat` 6). Argo CD syncs `chat/deploy/` from this repository, and the cluster is reached through its Cloudflare Tunnel, with Traefik as the ingress and kube-prometheus-stack for metrics. Argo CD Image Updater, installed for this, rolls out new images.
+- **Address:** `https://rules.christiffer.com/mcp`, until the Club has a domain of its own.
 
 ### Open questions
-- **Address:** a hostname under `christiffer.com` (proposed: `labyrinthe-chat.christiffer.com`), or a domain of the Club's.
-- **Rolling out images:** CI pins the tag in git, or Argo CD Image Updater is installed ([Deployment](deployment.md#rolling-out-a-new-image)).
+- **Going live:** the Club's formal agreement (see Decisions).
+- **The Club's domain:** when it has one, it is added as a second hostname ([Deployment](deployment.md#exposure-and-tls)).

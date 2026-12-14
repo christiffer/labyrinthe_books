@@ -20,7 +20,7 @@ serves:
 A remote [MCP](https://modelcontextprotocol.io) server: read-only, public, stateless. It answers assistants' tool calls from the [rules index](rules_index.md). It runs on the homelab Kubernetes cluster (see [Deployment](deployment.md)).
 
 ## Protocol
-- **Streamable HTTP** at one URL (`https://<host>/mcp`). It is stateless (no session id) and answers every request with JSON, without SSE: every tool answers at once. This is the open standard that Claude, ChatGPT and other clients connect to (product `chat::connecting` 2). Being stateless, any replica can answer any request.
+- **Streamable HTTP** at one URL (`https://rules.christiffer.com/mcp`). It is stateless (no session id) and answers every request with JSON, without SSE: every tool answers at once. This is the open standard that Claude, ChatGPT and other clients connect to (product `chat::connecting` 2). Being stateless, any replica can answer any request.
 - **No authentication.** No OAuth and no key (product `chat` 1, `chat::connecting` 1).
 - **Server instructions** (sent on `initialize`) tell the assistant to:
   - look rules up rather than answer from memory;

@@ -15,18 +15,19 @@ serves:
 The [chat server](chat_server.md) runs on the homelab Kubernetes cluster (k3s), for now. Everything homelab-specific is in this page, in `chat/deploy/` and in the homelab repository, so a move to another host later changes only them.
 
 ## Pull, not push
-CI only pushes images to GHCR ([Index publishing](index_publishing.md)) and changes files in this repository. The homelab's Argo CD syncs `chat/deploy/` from GitHub (anonymously, since the repository is public) and rolls the change out. So:
+CI only pushes images to GHCR ([Index publishing](index_publishing.md)). The homelab's Argo CD syncs `chat/deploy/` from GitHub (anonymously, since the repository is public), and its Image Updater notices new images. So:
 - the cluster needs no inbound access from GitHub;
-- GitHub holds no cluster credentials;
+- GitHub holds no cluster credentials, and the homelab holds none for GitHub;
 - a homelab outage doesn't fail the books' CI.
 
 The image is public (the rules index in it is already public on the site), so pulling needs no secret.
 
 ## Rolling out a new image
-The homelab has no Argo CD Image Updater (versions there are bumped by Renovate). Proposed: **CI pins the new tag in git.** After pushing an image, the workflow sets `newTag: sha-<commit>` in `chat/deploy/kustomization.yaml` and commits it to `main` as `github-actions[bot]`, with `[skip ci]` and only that line changed. Argo CD picks it up on its next poll, about 3 minutes later.
-- The deployed version is in git, so a rollback is a revert.
-- No new component in the homelab, and no GitHub write credential held there.
-- Alternative: install Image Updater with `argocd` write-back. That means a new homelab app, egress to ghcr.io, and an `ignoreDifferences` on the root app for `/spec/source/kustomize/images`, which self-heal otherwise reverts. Its `git` write-back would need a GitHub credential in the homelab.
+**Argo CD Image Updater**, installed in the homelab for this (and available to its other apps). CI pushes `sha-<commit>` and moves `latest` ([Index publishing](index_publishing.md)). Image Updater follows `latest` with the **`digest`** strategy: when the digest behind `latest` changes, it sets the Application's image to `ghcr.io/christiffer/labyrinthe-chat:latest@sha256:…`, and Argo CD rolls it out.
+- **Write-back `argocd`**: it changes the Application in the cluster, not git. It needs no credential for this repository, and CI makes no commits.
+- The root app's self-heal would revert that change, so the `labyrinthe-chat` Application is listed in the root app's `ignoreDifferences` for `/spec/source/kustomize/images`.
+- The image registry is polled every 2 minutes (Image Updater's default), so a release is served a few minutes after its image is pushed.
+- The version being served is visible in Argo CD and on `/readyz`, and the probe checks it ([Monitoring](monitoring.md)). Rolling back means pointing `latest` at the previous image (re-tagging `sha-<previous>`), or pausing the updater and setting the image by hand.
 
 ## Split between the two repositories
 
@@ -38,15 +39,17 @@ The homelab has no Argo CD Image Updater (versions there are bumped by Renovate)
 - `middleware.yaml`: a Traefik `Middleware` with `rateLimit` (`average: 1`, `period: 1s`, `burst: 20`, so about 60 a minute). It is keyed on **`sourceCriterion.requestHeaderName: Cf-Connecting-IP`**: every request reaches Traefik from a cloudflared pod, so the default key would put all players in one bucket.
 - `servicemonitor.yaml`: the `metrics` port, with label `release: kube-prometheus-stack`. `prometheusrule.yaml` holds the availability recording rules and burn-rate alerts, with the same label (see [Monitoring](monitoring.md)).
 - `networkpolicy.yaml`: default-deny, plus ingress from Traefik (`kube-system`, `app.kubernetes.io/name: traefik`) on the app port and from the `monitoring` namespace on the metrics port. It allows no egress at all, not even DNS, since the server looks nothing up. Ports are the container ports, since policies match after DNAT.
-- `kustomization.yaml`: the above, and `images:` with the pinned tag.
+- `kustomization.yaml`: the above, and `images:` naming `ghcr.io/christiffer/labyrinthe-chat:latest` (Image Updater adds the digest).
 
 **In the homelab repository** (one PR there):
+- `kubernetes/apps/argocd-image-updater/`: the Image Updater install (v1.x, an `ImageUpdater` resource per app), with a NetworkPolicy allowing egress to ghcr.io on 443 and to the Argo CD API. Its `ImageUpdater` for `labyrinthe-chat`: image `ghcr.io/christiffer/labyrinthe-chat`, strategy `digest`, tag `latest`, write-back `argocd`. GHCR's public images need no registry credential.
+- `ignoreDifferences` on the root app for the `labyrinthe-chat` Application's `/spec/source/kustomize/images`.
 - `kubernetes/argocd-apps/labyrinthe-chat.yaml`: a plain Argo CD `Application` (the ApplicationSet only takes the homelab's own repository) with `repoURL: https://github.com/christiffer/labyrinthe_books.git`, `targetRevision: main`, `path: chat/deploy`. It has automated prune and self-heal, plus `CreateNamespace` and `ServerSideApply`, as the other apps do.
 - A `network.yaml` entry for the hostname with `access.public: true`. That gives the proxied Cloudflare DNS record (`tofu apply`) and the generated Ingress, with class `traefik` and the hostname, kept in the homelab like every other hostname. Its only addition is the annotation `traefik.ingress.kubernetes.io/router.middlewares: labyrinthe-chat-rate-limit@kubernetescrd`, for the `/mcp` path.
 - A rule in `apps/cloudflared/configmap.yaml` sending the hostname to Traefik, and a bump of `homelab/config-revision` (cloudflared doesn't reload its config).
 
 ## Exposure and TLS
-Through the existing **Cloudflare Tunnel**: player's assistant → Cloudflare (TLS, DDoS protection) → cloudflared → Traefik (`web`, HTTP) → the server. TLS ends at Cloudflare's edge, as for the homelab's other public services, so the server needs no certificate. The hostname is one level under `christiffer.com` (e.g. `labyrinthe-chat.christiffer.com`), which Cloudflare's Universal SSL covers. It is proxied, so the home IP isn't exposed.
+Through the existing **Cloudflare Tunnel**: player's assistant → Cloudflare (TLS, DDoS protection) → cloudflared → Traefik (`web`, HTTP) → the server. TLS ends at Cloudflare's edge, as for the homelab's other public services, so the server needs no certificate. The hostname is **`rules.christiffer.com`**, one level under `christiffer.com`, which Cloudflare's Universal SSL covers. It moves to a domain of the Club's later: a second hostname on the same tunnel, with the old one kept as an alias so connected assistants keep working. It is proxied, so the home IP isn't exposed.
 
 Cloudflare's own rate limiting or WAF rules could later move the fair-use limits to the edge. The Traefik middleware is enough to start.
 

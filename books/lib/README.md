@@ -11,6 +11,7 @@ The template, components and helpers every book uses. Import them with root-rela
 - `theme.typ`: the Labyrinthe look, from the Cities and Wilds rulebook: colours, fonts and `display()` for titles. The PDFs and the site (its generated `theme.css`) both use it.
 - `changes.typ`: renders the change marks in a "changes" PDF (`devbox run changes`). It does nothing in an ordinary build.
 - `site.css`: the web site's stylesheet. Its fonts and red come from `theme.css`, which `books/site.typ` generates from `theme.typ`.
+- `site/chat.md`: the web site's page on connecting a chat assistant to the books (Rules in chat, #509), when the site is built with `CHAT_URL`.
 - `schemas/`: a JSON Schema for each kind of data file.
 - `fonts/`: fonts the books ship themselves: the theme's text and display fonts, and the cipher fonts.
 - `assets/`: shared images: the logo (the PDF covers, and the site's sidebar, landing page and favicon).

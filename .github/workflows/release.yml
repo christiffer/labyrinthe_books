@@ -81,6 +81,9 @@ jobs:
         env:
           VERSION: ${{ steps.version.outputs.version }}
           DATE: ${{ steps.version.outputs.date }}
+          # The chat server's address (a repository variable), once Rules in chat
+          # is live: the site then says how to connect an assistant (#509).
+          CHAT_URL: ${{ vars.CHAT_URL }}
         run: |
           STRICT=1 devbox run build
           # The site copies the PDFs just built rather than building them again,

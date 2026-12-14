@@ -14,6 +14,8 @@
 #   PDF_DIR        take the books' PDFs from <PDF_DIR>/<book>.pdf instead of
 #                  building them. They must be built from the same tree with
 #                  the same VERSION and DATE (`devbox run check` does this).
+#   CHAT_URL       the chat server's address (Rules in chat): adds chat.html,
+#                  which says how to connect a chat assistant to the books
 #   STRICT=1       fail on Typst warnings, except the "export is experimental"
 #                  ones. A "was ignored during HTML export" warning means a
 #                  page lost content.
@@ -48,6 +50,8 @@ args=(
   --input books="$(IFS=,; echo "${books[*]}")"
   --input version="$version" --input date="$date"
 )
+# Rules in chat (#509): the chat server's address gives the site its connect page.
+[[ -n "${CHAT_URL:-}" ]] && args+=(--input chat-url="$CHAT_URL")
 
 echo "==> site ($version, $date): ${books[*]}"
 rm -rf "$out"

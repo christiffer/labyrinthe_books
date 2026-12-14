@@ -20,13 +20,20 @@
 // each raster cover, and the pages pick one by its displayed width (srcset);
 // with `woff2` ("1") it makes fonts/*.woff2 from the TTFs, and theme.css
 // names those. Without them (`devbox run site --watch`) the originals serve.
+//
+// Rules in chat (#509): with `chat-url` (the chat server's address) the site
+// has chat.html, which says how to connect a chat assistant to the books
+// (books/lib/site/chat.md), linked from the sidebar and the landing page.
+// Without it, as in a local build or a fork, there is no such page.
 #import "/books/lib/book.typ": load-book
+#import "/books/lib/markdown.typ": prose
 #import "/books/lib/theme.typ": accent, theme-css, web-fonts
 
 #let site-title = "Labyrinthe Rulebooks"
 
 // Labels for the pages, so links between them resolve to relative paths.
 #let home-label = label("page:home")
+#let chat-label = label("page:chat")
 #let book-label(b) = label("page:" + b.name)
 #let chapter-label(b, c) = label("page:" + b.name + ":" + c.name)
 // Markers around a chapter's body, for the sidebar to find its sections.
@@ -119,6 +126,7 @@
   sys.inputs.at("cover-widths", default: "").split(",").filter(w => w != "")
 )
 #let woff2 = sys.inputs.at("woff2", default: "0") == "1"
+#let chat-url = sys.inputs.at("chat-url", default: "")
 #assert(
   books.len() > 0,
   message: "no books: pass --input books=<book>,<book>,…",
@@ -223,6 +231,15 @@
       ))
       .join(),
   )
+  #if chat-url != "" {
+    el(
+      "p",
+      class: if current-book == "chat" { "chat-link here" } else {
+        "chat-link"
+      },
+      link(chat-label)[Ask your chat assistant],
+    )
+  }
   #el(
     "p",
     class: "edition",
@@ -301,6 +318,12 @@
     #el("p", class: "subtitle")[Rulebooks]
     #el("p", class: "edition")[Edition #version · #date]
   ]
+  #if chat-url != "" {
+    el("p", class: "chat-intro")[
+      Questions about the rules?
+      #link(chat-label)[Ask your chat assistant]: it looks them up in these books.
+    ]
+  }
   #el(
     "ul",
     class: "covers",
@@ -394,3 +417,25 @@
 #for (_, file, ..) in web-fonts {
   asset("fonts/" + file, read("/books/lib/fonts/" + file, encoding: none))
 }
+
+// How to connect a chat assistant (Rules in chat, #509), when there is a server.
+#if chat-url != "" [
+  #site-page(
+    "chat.html",
+    title: "Ask your chat assistant",
+    root: "",
+    book: "chat",
+  )[
+    = Ask your chat assistant
+    #el("div", class: "chat-url")[
+      #el("code", id: "chat-url", chat-url)
+      #el(
+        "button",
+        type: "button",
+        class: "copy",
+        onclick: "navigator.clipboard.writeText(document.getElementById('chat-url').textContent).then(() => { this.textContent = 'Copied'; })",
+      )[Copy]
+    ]
+    #prose(read("/books/lib/site/chat.md"))
+  ] #chat-label
+]

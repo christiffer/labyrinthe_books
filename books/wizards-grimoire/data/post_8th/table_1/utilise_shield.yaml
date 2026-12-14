@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../../../../lib/schemas/post-8th-ability.schema.json
-title: "Utilise Shield"
-stats:
-  Available To: "Sorcerer"
-  Cost: "40pts"
-description: |-
-  Gains the ability to use shields. Metal shields count as 1 Bastard Sword worth of metal.

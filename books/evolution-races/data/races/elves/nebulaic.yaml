@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Nebulaïcs
+description: |-
+  Nebulaïcs are as [Light](#light-elf) or [Dark Elves](#dark-elf) with the following changes:
+
+  - Due to their ancient connection to Earthpower, they may play as any standard elven class or any class in the druid bracket (Druid, High Druid, Leywalker, Forest Guardian).
+  - They gain [mortal body](#mortal-body) for free (as tables).
+  - At 8th level they gain an innate [Freedom of the Drake](#wizards-grimoire:freedom-of-the-drake) which has the verbal “We shall kneel no more!” but is otherwise exactly as the Ivory Spell.
+  - They may not join Political Guilds.
+
+  Druids and High Druids gain life as [Alfar](#alfar).\
+  Forest Guardians gain life as [Alfar](#alfar).\
+  Leywalkers gain life as [Alfar](#alfar).

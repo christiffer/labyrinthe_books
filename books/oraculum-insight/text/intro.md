@@ -1,4 +1,4 @@
-You are holding an updated rule-book, which now contains the information to do with neuronic classes in the labyrinthe game system. It also contains the post 8th neuronic abilities available to the various neuronic races but the basic information for these is to be found in Evolution: Races. You will find that there are a number of changes from the previously published rules, which players who have neuronic using characters may need to be aware of. In general, these are improvements to the classes, such as extended post-8th buying options and similar, but in a few cases classes have lost certain buying options.
+Psychic powers have had a place in Labyrinthia for many years. Whilst the Psi-Scout may be a thing of the past, there are many races and classes that use the powers of the mind to advance their goals, and this is the book that provides the information about them. It also contains the post-8th neuronic abilities available to the various neuronic races, but the basic information for these is to be found in Evolution: Races.
 
 ## Focussed Power
 
@@ -8,7 +8,7 @@ For convenience in understanding and standardising the workings of the system, w
 
 The distinguishing feature of focussed powers is that they are all some form of expression of will. The power does not come from ‘elsewhere’, there are no higher powers pleased with your acts who cause the desired effect, it is the strength of the individual and the ‘laws of the universe’ that dictate what works and what doesn’t.
 
-Focussed powers can be seen to be in a class sub-bracket of their own, which is not as ‘full’ as the standard class brackets; for example, it is possible to acquire some neuronics without entering the neuronic bracket. However, once a certain stage of development is reached the specialisation of study needed to continue means that the character is fully ‘in the bracket’. For further discussion of class brackets see the notes in the Evolution: Classes book but, in short, this restriction means that characters who develop strong talents in a focussed power will not be able to multi-class to class types other than their own starting type.
+Focussed powers can be seen to be in a class sub-bracket of their own, which is not as ‘full’ as the standard class brackets; for example, it is possible to acquire some neuronics without entering the neuronic bracket. However, once a certain stage of development is reached the specialisation of study needed to continue means that the character is fully ‘in the bracket’. For further discussion of class brackets see the notes in the Evolution: Classes book.
 
 The standard description of a focussed power ability should follow the below format:
 

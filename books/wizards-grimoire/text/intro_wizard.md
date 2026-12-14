@@ -40,7 +40,7 @@ As they progress in casting levels they automatically gain their own plus grey g
 
 A player can elect to be a grey wizard, in which case he can only buy grey spells from the desk. Should they ever be lucky enough, a grey wizard can learn up to 3 spells of each other Elemental colour.
 
-Wizards take x2 casting damage for learning a spell, and may not use non-permanent casting levels (e.g. through a Magical Focus) or life-points to achieve it. This means that learning a spell much higher than your wizard level may kill you outright, and should be avoided!
+Wizards take x2 casting damage for learning a spell, and may not use non-permanent casting levels (such as a [Magical Focus](#magical-focus) or an innate) or life-points to achieve it. You can use any casting level which would be on your battleboard. This means that learning a spell much higher than your wizard level may kill you outright, and should be avoided!
 
 Once the spell glyph is learnt or bought, it can be re-used ad infinitum, provided the wizard has enough mana and life points. Only the wizard that bought the spell glyph can benefit from it, as purchase includes training in the use of the spell.
 

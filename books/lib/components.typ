@@ -20,9 +20,18 @@
     .stats
     .pairs()
     .filter(((label, _)) => label not in ("Available To", "Cost", "T"))
-  // An ability that is only a name has no description: its title alone.
   let desc = data.at("description", default: "")
-  // A description longer than about half a page may break across pages.
+  // A word of the title wider than its narrow column ("[Tanashiwara]") may
+  // hyphenate; the others keep whole. (On the site, tables scroll instead.)
+  let name = context if target() == "html" { strong(data.title) } else {
+    layout(size => data
+      .title
+      .split(" ")
+      .map(w => if measure(strong(w)).width > size.width {
+        text(hyphenate: true, strong(w))
+      } else { strong(w) })
+      .join(" "))
+  }
   let title = {
     if "index" in data {
       anchor(data.index)
@@ -32,8 +41,9 @@
       index(data.title)
     }
     anchor-id(data)
-    strong(data.title)
+    name
   }
+  // A description longer than about half a page may break across pages.
   let description = block(breakable: desc.len() > 1500, {
     if desc != "" { prose(desc) }
     for (label, value) in others {
@@ -41,21 +51,33 @@
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]
     }
   })
+  // A value may break before "(" and after "/", so that a long cost
+  // ("50pts*(Max 3)", "10pts/Spirit Point*") fits its narrow column.
+  let breakable(v) = (
+    str(v).replace("(", "\u{200B}(").replace("/", "/\u{200B}")
+  )
   // A single value beside several rows spans them all.
   let cell(values, i) = if values.len() == n {
-    (align(center, [#values.at(i)]),)
+    (align(center, breakable(values.at(i))),)
   } else if values.len() == 1 and i == 0 {
-    (table.cell(rowspan: n, align(center, [#values.first()])),)
+    (table.cell(rowspan: n, align(center, breakable(values.first()))),)
   } else if values.len() != 1 {
     panic(data.title + ": its Available To and Cost lists differ in length")
   } else { () }
+  // An ability that is only a name has no description: its title spans the
+  // Title and Description columns.
+  let only-title = desc == "" and others.len() == 0
   range(n)
     .map(i => (
       ..if i == 0 {
-        (
-          table.cell(rowspan: n, title),
-          table.cell(rowspan: n, description),
-        )
+        if only-title {
+          (table.cell(rowspan: n, colspan: 2, title),)
+        } else {
+          (
+            table.cell(rowspan: n, title),
+            table.cell(rowspan: n, description),
+          )
+        }
       },
       ..cell(available, i),
       ..cell(cost, i),
@@ -65,10 +87,10 @@
 
 // A table of abilities to buy (a post-8th table): each one's title, its
 // description, who may buy it and its cost. Each row is a post-8th ability
-// (see power-row), or the root-relative path of one's file (shared content, #161).
-// `t` is the table's name or number, for the index.
+// (see power-row), or the root-relative path of one's file (shared content,
+// #161). `t` is the table's name or number, for the index.
 #let ability-table(data, t) = {
-  let col_widths = (18%, 54%, 17%, 11%)
+  let col_widths = (19%, 53%, 16%, 12%)
   table(
     columns: col_widths,
     fill: header-fill,

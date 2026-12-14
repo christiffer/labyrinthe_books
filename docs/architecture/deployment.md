@@ -17,23 +17,23 @@ The [chat server](chat_server.md) runs on the homelab Kubernetes cluster (k3s), 
 ## Pull, not push
 CI only pushes images to GHCR ([Index publishing](index_publishing.md)). The homelab's Argo CD syncs `chat/deploy/` from GitHub (anonymously, since the repository is public), and its Image Updater notices new images. So:
 - the cluster needs no inbound access from GitHub;
-- GitHub holds no cluster credentials, and the homelab holds none for GitHub;
+- GitHub holds no cluster credentials, and the homelab holds only a read-only one for the image (below);
 - a homelab outage doesn't fail the books' CI.
 
-The image is private on GHCR. The homelab pulls it with the person's credentials: a Secret `ghcr-pull` (type `kubernetes.io/dockerconfigjson`) in the `labyrinthe-chat` namespace, which the homelab repository creates and the Deployment names in `imagePullSecrets`. This repository holds no credentials.
+The image's package is **private by design**: the homelab pulls it with its owner's credentials (a GitHub token with `read:packages` only), kept in the homelab as a pull secret for the `labyrinthe-chat` namespace and as Image Updater's registry credential for ghcr.io.
 
 ## Rolling out a new image
-**Argo CD Image Updater**, installed in the homelab for this (and available to its other apps). CI pushes `sha-<commit>` and moves `latest` ([Index publishing](index_publishing.md)). Image Updater follows `latest` with the **`digest`** strategy: when the digest behind `latest` changes, it sets the Application's image to `ghcr.io/christiffer/labyrinthe-chat:latest@sha256:…`, and Argo CD rolls it out.
+**Argo CD Image Updater**, installed in the homelab for this (and available to its other apps). CI pushes `sha-<code commit>-<edition>` and moves `latest` ([Index publishing](index_publishing.md)). Image Updater follows `latest` with the **`digest`** strategy: when the digest behind `latest` changes, it sets the Application's image to `ghcr.io/christiffer/labyrinthe-chat:latest@sha256:…`, and Argo CD rolls it out.
 - **Write-back `argocd`**: it changes the Application in the cluster, not git. It needs no credential for this repository, and CI makes no commits.
 - The root app's self-heal would revert that change, so the `labyrinthe-chat` Application is listed in the root app's `ignoreDifferences` for `/spec/source/kustomize/images`.
 - The image registry is polled every 2 minutes (Image Updater's default), so a release is served a few minutes after its image is pushed.
-- The version being served is visible in Argo CD and on `/readyz`, and the probe checks it ([Monitoring](monitoring.md)). Rolling back means pointing `latest` at the previous image (re-tagging `sha-<previous>`), or pausing the updater and setting the image by hand.
+- The version being served is visible in Argo CD and on `/readyz`, and the probe checks it ([Monitoring](monitoring.md)). Rolling back means pointing `latest` at the previous image (re-tagging the previous `sha-<code commit>-<edition>`), or pausing the updater and setting the image by hand.
 
 ## Split between the two repositories
 
 **In this repository, `chat/deploy/`** (Kustomize; modelled on the homelab's `apps/headlamp/`):
 - `namespace.yaml`: `labyrinthe-chat`, with Pod Security `restricted` (`warn`/`audit`, as the homelab does, and `enforce`, since the server needs nothing more).
-- `deployment.yaml`: 2 replicas, label `app: labyrinthe-chat`, non-root, read-only root filesystem, no service-account token. Requests 100m CPU / 256 Mi, limit 512 Mi (to be measured). It uses `RollingUpdate` with `maxUnavailable: 0` and the `/readyz` readiness probe, so a bad image never replaces a working one. Replicas are spread across nodes.
+- `deployment.yaml`: 2 replicas, label `app: labyrinthe-chat`, non-root, read-only root filesystem, no service-account token, and `imagePullSecrets` naming the pull secret the homelab provides. Requests 100m CPU / 256 Mi, limit 512 Mi (to be measured). It uses `RollingUpdate` with `maxUnavailable: 0` and the `/readyz` readiness probe, so a bad image never replaces a working one. Replicas are spread across nodes.
 - `pdb.yaml`: `minAvailable: 1`. It is new to the homelab (no app has one), but it is what keeps lookups up through node drains, which the availability target relies on.
 - `service.yaml`: ClusterIP, with the app port and a `metrics` port.
 - `middleware.yaml`: a Traefik `Middleware` with `rateLimit` (`average: 20`, `period: 1s`, `burst: 200`). It is high because players' assistants reach the server from their vendor's few egress addresses, so many players share one client address; it only stops one source from taking the whole server, and the server's cap on requests in flight (`MAX_CONCURRENT_REQUESTS`, 503 beyond it) protects the host. It is keyed on **`sourceCriterion.requestHeaderName: Cf-Connecting-IP`**: every request reaches Traefik from a cloudflared pod, so the default key would put all players in one bucket. The header can be trusted only because the route can be reached only through cloudflared (below).
@@ -42,7 +42,8 @@ The image is private on GHCR. The homelab pulls it with the person's credentials
 - `kustomization.yaml`: the above, and `images:` naming `ghcr.io/christiffer/labyrinthe-chat:latest` (Image Updater adds the digest).
 
 **In the homelab repository** (one PR there):
-- `kubernetes/apps/argocd-image-updater/`: the Image Updater install (v1.x, an `ImageUpdater` resource per app), with a NetworkPolicy allowing egress to ghcr.io on 443 and to the Argo CD API. Its `ImageUpdater` for `labyrinthe-chat`: image `ghcr.io/christiffer/labyrinthe-chat`, strategy `digest`, tag `latest`, write-back `argocd`. The image is private, so Image Updater needs a GHCR credential too, to read the digest behind `latest` (the same token as `ghcr-pull`).
+- `kubernetes/apps/argocd-image-updater/`: the Image Updater install (v1.x, an `ImageUpdater` resource per app), with a NetworkPolicy allowing egress to ghcr.io on 443 and to the Argo CD API. Its `ImageUpdater` for `labyrinthe-chat`: image `ghcr.io/christiffer/labyrinthe-chat`, strategy `digest`, tag `latest`, write-back `argocd`, with the owner's read-only GHCR credential, since the package is private.
+- The `labyrinthe-chat` namespace's pull secret for ghcr.io, with the same credential (kept out of this repository).
 - `ignoreDifferences` on the root app for the `labyrinthe-chat` Application's `/spec/source/kustomize/images`.
 - `kubernetes/argocd-apps/labyrinthe-chat.yaml`: a plain Argo CD `Application` (the ApplicationSet only takes the homelab's own repository) with `repoURL: https://github.com/christiffer/labyrinthe_books.git`, `targetRevision: main`, `path: chat/deploy`. It has automated prune and self-heal, plus `CreateNamespace` and `ServerSideApply`, as the other apps do.
 - A `network.yaml` entry for the hostname with `access.public: true`. That gives the proxied Cloudflare DNS record (`tofu apply`) and the generated Ingress, with class `traefik` and the hostname, kept in the homelab like every other hostname. Its only addition is the annotation `traefik.ingress.kubernetes.io/router.middlewares: labyrinthe-chat-rate-limit@kubernetescrd`, for the `/mcp` path, and its entrypoint: a Traefik entrypoint of its own that only the cloudflared pods can reach, so that no one on the LAN can reach the route with a made-up `Cf-Connecting-IP`.

@@ -14,6 +14,24 @@
             "title": "Wombats",
             "level": 2,
             "url": "https://example.org/books/test-handbook/spells.html#wombats"
+          },
+          {
+            "ref": "test-handbook:life-points",
+            "title": "Life Points",
+            "level": 3,
+            "url": "https://example.org/books/test-handbook/spells.html#life-points"
+          },
+          {
+            "ref": "test-handbook:mending",
+            "title": "Mending",
+            "level": 3,
+            "url": "https://example.org/books/test-handbook/spells.html#mending"
+          },
+          {
+            "ref": "test-handbook:assassin-s-eye",
+            "title": "Assassin's Eye",
+            "level": 2,
+            "url": "https://example.org/books/test-handbook/spells.html#assassin-s-eye"
           }
         ]
       }

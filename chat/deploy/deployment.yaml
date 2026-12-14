@@ -1,6 +1,11 @@
 # The chat server (chat/): two replicas, so a node drain or a rollout doesn't
 # interrupt lookups. The image has the rules index built in; Argo CD Image
 # Updater pins `latest` to its digest (kustomization.yaml, #508).
+#
+# The image is private on GHCR. The kubelet pulls it with the Secret
+# `ghcr-pull` (kubernetes.io/dockerconfigjson, a token that can read the
+# package), which the homelab repository creates in this namespace; this
+# repository holds no credentials.
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -25,6 +30,8 @@ spec:
         app: labyrinthe-chat
     spec:
       automountServiceAccountToken: false
+      imagePullSecrets:
+        - name: ghcr-pull
       enableServiceLinks: false
       securityContext:
         runAsNonRoot: true
@@ -32,13 +39,31 @@ spec:
         runAsGroup: 65532
         seccompProfile:
           type: RuntimeDefault
+      # The two replicas on different nodes, so one node going (a drain, an
+      # ephemeral node reclaimed) leaves one serving. DoNotSchedule rather
+      # than ScheduleAnyway, which could put both on one node; and a spread
+      # rather than a required anti-affinity, which would stall a rollout on
+      # two nodes: the surge pod would find a replica on each.
+      # - matchLabelKeys counts only pods of the same ReplicaSet, so the old
+      #   pods of a rollout don't skew where the new ones go (counting them,
+      #   both new pods could end up on one node). The surge pod goes
+      #   anywhere; the second new pod goes to another node than the first.
+      #   On two schedulable nodes that always exists, so the rollout
+      #   (maxSurge 1, maxUnavailable 0: at most three pods) progresses.
+      # - nodeTaintsPolicy Honor leaves out nodes the pod can't go to (a
+      #   cordoned node is tainted unschedulable), so with one node left the
+      #   only domain is that node and both replicas fit there, rather than
+      #   the second waiting for the cordoned node.
       topologySpreadConstraints:
         - maxSkew: 1
           topologyKey: kubernetes.io/hostname
-          whenUnsatisfiable: ScheduleAnyway
+          whenUnsatisfiable: DoNotSchedule
+          nodeTaintsPolicy: Honor
           labelSelector:
             matchLabels:
               app: labyrinthe-chat
+          matchLabelKeys:
+            - pod-template-hash
       containers:
         - name: labyrinthe-chat
           image: ghcr.io/christiffer/labyrinthe-chat:latest
@@ -54,6 +79,15 @@ spec:
               value: "8000"
             - name: METRICS_PORT
               value: "9090"
+            # Requests in flight per pod; beyond it the server answers 503
+            # (outcome overloaded). A lookup takes about 10 ms of CPU (a
+            # search of the real index is 0.2-2 ms, the rest is MCP's JSON),
+            # so 32 queued on the 1-CPU limit wait well under the 2 s target,
+            # and their responses (tens of kB each) add a few MB to the
+            # ~100 MB the index takes, far inside the 512Mi limit. It bounds
+            # the slow clients a pod holds, not its throughput.
+            - name: MAX_CONCURRENT_REQUESTS
+              value: "32"
           securityContext:
             readOnlyRootFilesystem: true
             allowPrivilegeEscalation: false
@@ -67,20 +101,31 @@ spec:
             limits:
               memory: "512Mi"
               cpu: "1"
+          # The real index (6,776 entries) is serving about 4 s after the
+          # container starts under a 1-CPU limit (measured); 16 s gives about
+          # 3x headroom for a slower node.
           startupProbe:
             httpGet:
               path: /readyz
               port: http
             periodSeconds: 2
-            failureThreshold: 30
+            timeoutSeconds: 2
+            failureThreshold: 8
+          # /readyz answers 503 when the index is empty.
           readinessProbe:
             httpGet:
               path: /readyz
               port: http
             periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          # Generous, so a CPU spike (a burst at the concurrency cap) slows
+          # the answer without getting the pod killed: a minute and a half of
+          # failures before a restart.
           livenessProbe:
             httpGet:
               path: /healthz
               port: http
-            periodSeconds: 20
+            periodSeconds: 30
+            timeoutSeconds: 5
             failureThreshold: 3

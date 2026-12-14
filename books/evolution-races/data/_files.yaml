@@ -106,6 +106,7 @@
   - "/books/evolution-races/data/races/elves/wood_elf.yaml"
   - "/books/evolution-races/data/races/elves/drowe.yaml"
   - "/books/evolution-races/data/races/elves/seasonal_elf.yaml"
+  - "/books/evolution-races/data/races/elves/nebulaic.yaml"
 "races/faeries":
   - "/books/evolution-races/data/races/faeries/faeries.yaml"
 "races/ishmaic":

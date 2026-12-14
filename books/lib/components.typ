@@ -43,9 +43,13 @@
     anchor-id(data)
     name
   }
-  // A description longer than about half a page may break across pages.
+  // A description longer than about half a page may break across pages. An
+  // ability that is only a name has none: a dash shows the cell is empty on
+  // purpose.
   let description = block(breakable: desc.len() > 1500, {
-    if desc != "" { prose(desc) }
+    if desc != "" { prose(desc) } else if others.len() == 0 {
+      align(center)[—]
+    }
     for (label, value) in others {
       parbreak()
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]
@@ -64,20 +68,13 @@
   } else if values.len() != 1 {
     panic(data.title + ": its Available To and Cost lists differ in length")
   } else { () }
-  // An ability that is only a name has no description: its title spans the
-  // Title and Description columns.
-  let only-title = desc == "" and others.len() == 0
   range(n)
     .map(i => (
       ..if i == 0 {
-        if only-title {
-          (table.cell(rowspan: n, colspan: 2, title),)
-        } else {
-          (
-            table.cell(rowspan: n, title),
-            table.cell(rowspan: n, description),
-          )
-        }
+        (
+          table.cell(rowspan: n, title),
+          table.cell(rowspan: n, description),
+        )
       },
       ..cell(available, i),
       ..cell(cost, i),

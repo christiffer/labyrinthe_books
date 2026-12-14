@@ -1,4 +1,4 @@
-#import "/books/lib/components.typ": level-table
+#import "/books/lib/components.typ": level-table, race-entry
 #import "/books/lib/markdown.typ": prose
 
 == Silver Folk
@@ -29,3 +29,8 @@ Due to the loss of their ties to their home plane the cost of any post-8th abili
 Silver Folk of any class may skip some abilities on the active and passive neuronics trees and buy others at reduced cost due to already having limited innates of the ability. The following tables replace the standard active and passive neuronics trees for Silver Folk.
 
 #prose(read("../../text/silver_folk_neuronics.md"))
+
+#race-entry(
+  yaml("../../data/races/enlightened_silverfolk.yaml"),
+  heading-level: 3,
+)

@@ -9,7 +9,6 @@ serves:
   - labyrinthe::books::chat::finding
   - labyrinthe::books::chat::reading
   - labyrinthe::books::chat::browsing
-  - labyrinthe::books::chat::editions
   - labyrinthe::books::chat::citations
   - labyrinthe::books::chat::fair_use
   - labyrinthe::books::chat::availability
@@ -34,14 +33,14 @@ A remote [MCP](https://modelcontextprotocol.io) server: read-only, public, state
 
 ## Tools
 
-All tools are read-only (`readOnlyHint: true`) and take an optional `edition` (`released` by default, or `upcoming`). Every entry they return carries `url`, `edition` and `book`; `read_entry` also carries `pdf_page` (product `chat::citations` 1).
+All tools are read-only (`readOnlyHint: true`) and answer from the latest release. Every entry they return carries `url`, `edition` (`v26.12.1`) and `book`; `read_entry` also carries `pdf_page` (product `chat::citations` 1).
 
 | Tool | Arguments | Returns | Product |
 | --- | --- | --- | --- |
 | `list_books` | — | the catalogue in order: title, folder, one-line summary, site and PDF links | browsing |
 | `table_of_contents` | `book` | the chapters and their sections, with slugs and links | browsing |
 | `search` | `query`, `book?`, `kind?`, `limit?` (10) | the best hits: ref (`<book>:<slug>`), title, kind, a snippet, link | finding |
-| `read_entry` | `ref` (a ref, or a title) | the whole entry as printed, `also_in`, `refs_out`, `changed_since_release`; when the ref doesn't match exactly, the five closest titles instead | reading, editions |
+| `read_entry` | `ref` (a ref, or a title) | the whole entry as printed, `also_in`, `refs_out`; when the ref doesn't match exactly, the five closest titles instead | reading |
 | `references_to` | `ref` | the entries that refer to it, in every book | references in chat |
 | `glossary` | — | the glossary | glossary |
 
@@ -51,11 +50,11 @@ All tools are read-only (`readOnlyHint: true`) and take an optional `edition` (`
 
 ## Implementation
 - **Python 3.12**, the language of `scripts/`, using the official MCP Python SDK (`FastMCP` with `stateless_http=True, json_response=True`) served by uvicorn.
-- **The index is baked into the image** (`/srv/index/released`, `/srv/index/upcoming`) and loaded into memory at start-up: two editions of about 10–15 MB of text each. The search index (BM25, titles boosted) is built in memory at start-up from `entries.jsonl`, which takes seconds, so it needs no serialised format. The readiness probe passes only once both editions are loaded.
+- **The index is baked into the image** (`/srv/index/`) and loaded into memory at start-up: about 10–15 MB of text. The search index (BM25, titles boosted) is built in memory at start-up from `entries.jsonl`, which takes seconds, so it needs no serialised format. The readiness probe passes only once the index is loaded.
 - **Endpoints:**
   - `/mcp`: the MCP endpoint.
   - `/healthz`: liveness.
-  - `/readyz`: readiness. It returns the served commits, for the freshness check.
+  - `/readyz`: readiness. It returns the edition being served, for the freshness check.
   - `/metrics`: Prometheus metrics, served on a separate port that isn't exposed outside the cluster.
 - Code: `chat/` at the repository root (GPL-3.0-or-later, like the other code), with `pyproject.toml`, `src/labyrinthe_chat/`, `tests/` (pytest against a small fixture index), a `Dockerfile` and its own `README.md`. Its toolchain (uv) goes in a Devbox project of its own, `chat/devbox.json`, like `scripts/authoring/`, so the books' CI doesn't install it.
 

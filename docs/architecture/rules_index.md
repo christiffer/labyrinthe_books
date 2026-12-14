@@ -14,15 +14,15 @@ serves:
 
 # Rules index
 
-A set of JSON files, built in CI from one edition of the books, that holds everything the chat server answers with. The server reads the files and never runs Typst.
+A set of JSON files, built in CI from a release of the books, that holds everything the chat server answers with. The server reads the files and never runs Typst.
 
 ## What it holds
 
-`index/<edition>/` (one folder per edition; see [Index publishing](index_publishing.md)):
+`index/` (built from the release; see [Index publishing](index_publishing.md)):
 
 | File | Contents |
 | --- | --- |
-| `manifest.json` | edition (`v26.12.1` or `upcoming`), commit, build time, schema version |
+| `manifest.json` | edition (`v26.12.1`), commit, build time, schema version |
 | `books.json` | the catalogue in `_order.yaml` order: folder, title, site URL, PDF URL, chapters with their sections (level 2–3 headings: title, slug, URL) |
 | `entries.jsonl` | one line per target (`<book>:<slug>`): title, book, chapter, kind, text, site URL, PDF page, `refs_out`, `also_in`, `text_hash` |
 | `refs_in.json` | for each target, the targets that refer to it, across every book |
@@ -46,4 +46,4 @@ A new step after the site build, `scripts/rules-index.sh` (Python, `-I`, standar
 
 ## Decisions to take
 - **Retained text and runes.** Retained (blue) text could be marked as `<retained>…</retained>`, or left plain. A rune could be written as its glyph name, `[rune: F, Spirit Runes]`. Proposal: mark both, since an assistant can't see colours or fonts.
-- **Size.** About 18 books × ~150 pages gives an estimated 10–15 MB of `entries.jsonl` per edition. The server holds both editions in memory (see [Chat server](chat_server.md#implementation)), which is comfortable, and the image grows by a few MB compressed.
+- **Size.** About 18 books × ~150 pages gives an estimated 10–15 MB of `entries.jsonl` The server holds it in memory (see [Chat server](chat_server.md#implementation)), which is comfortable, and the image grows by a few MB compressed.

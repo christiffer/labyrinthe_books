@@ -24,7 +24,7 @@ The image is public (the rules index in it is already public on the site), so pu
 
 ## Workload
 Namespace `labyrinthe-chat`:
-- A **Deployment** with 2 replicas, so a node drain or a rollout doesn't interrupt lookups. It is stateless, so it needs no volume. Requests: 100m CPU and 256 Mi memory, with a 512 Mi limit. Both editions are in memory, to be measured.
+- A **Deployment** with 2 replicas, so a node drain or a rollout doesn't interrupt lookups. It is stateless, so it needs no volume. Requests: 100m CPU and 256 Mi memory, with a 512 Mi limit. The index is in memory, to be measured.
 - The rollout is `RollingUpdate` with `maxUnavailable: 0`, gated by `/readyz`, so a bad image never replaces a working one.
 - A **PodDisruptionBudget** of `minAvailable: 1`, and replicas spread across nodes.
 - A **Service** (ClusterIP) and an **Ingress** for `/mcp` only, with TLS from cert-manager. The ingress's per-IP rate limit carries the fair-use limits, and its access logs are off for this host.

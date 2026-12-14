@@ -23,9 +23,9 @@ Milestone `rules_in_chat` ([product](../product/books/chat/README.md)). Players'
 flowchart LR
   subgraph CI["CI (GitHub Actions)"]
     src["books/ sources"] --> typst["Typst build<br>(PDFs, site)"]
-    typst --> idx["Rules index<br>(per edition)"]
+    typst --> idx["Rules index<br>(of the release)"]
   end
-  idx -- "image with both editions<br>(on release, on push to main)" --> ghcr["GHCR"]
+  idx -- "image with the index<br>(on release, on server code changes)" --> ghcr["GHCR"]
   subgraph Homelab["Homelab Kubernetes"]
     gitops["GitOps controller"] -- "pulls" --> ghcr
     gitops --> srv["Chat server<br>(MCP, Streamable HTTP)"]
@@ -53,10 +53,10 @@ flowchart LR
 4. **No personal data.** The server has no accounts and logs no questions, and the ingress keeps request counts only for rate limiting.
 
 ### Decisions
+- **Released rules only:** chat serves the latest release, never unreleased changes. Releases are planned about once a quarter, and a release reaches chat within a day (product `chat::editions`, `chat::freshness`).
 - **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Nothing goes live as a public service until it is formal.
 - **Host:** the homelab Kubernetes cluster, for now, at no cost to players (product `chat` 6).
 
 ### Open questions
 - **Address:** a domain of the Club's, or one of the homelab's.
 - The homelab specifics in [Deployment](deployment.md#open-questions).
-- **Upcoming links:** where an upcoming entry links ([Index publishing](index_publishing.md#upcoming-links)).

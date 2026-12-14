@@ -3,16 +3,23 @@ docs/architecture/chat_server.md."""
 
 from __future__ import annotations
 
-import functools
-import time
-from typing import Annotated, Any, Callable
+import contextvars
+import difflib
+from dataclasses import dataclass
+from typing import Annotated, Any
 
 from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError, UnexpectedToolError
 from mcp_types import CallToolResult, TextContent, ToolAnnotations
-from pydantic import Field
+from pydantic import Field, ValidationError
 
-from . import metrics
-from .index import Entry, RulesIndex
+from .index import Entry, Kind, RulesIndex
+
+# Bounds on the tools' string arguments: a name or a question is far shorter,
+# and every character costs work.
+MAX_QUERY = 500
+MAX_REF = 300
+MAX_BOOK = 100
 
 INSTRUCTIONS = """\
 You can read the Labyrinthe live role-playing game's rulebooks, as published in \
@@ -45,26 +52,47 @@ def error_result(text: str) -> CallToolResult:
     return CallToolResult(content=[TextContent(type="text", text=text)], is_error=True)
 
 
-def measured(fn: Callable[..., CallToolResult]) -> Callable[..., CallToolResult]:
-    """Count and time each call by outcome (monitoring.md). Arguments are
-    never recorded."""
+@dataclass
+class CallOutcome:
+    """The outcome of the tool call a request carries, set by
+    LabyrintheServer.call_tool and read by app.McpGate, which counts it."""
 
-    @functools.wraps(fn)
-    def wrapper(*args: Any, **kwargs: Any) -> CallToolResult:
-        start = time.perf_counter()
+    outcome: str | None = None
+
+
+CALL_OUTCOME: contextvars.ContextVar[CallOutcome | None] = contextvars.ContextVar("call_outcome", default=None)
+
+
+class LabyrintheServer(MCPServer):
+    """MCPServer that tells the request's CallOutcome how its tool call went,
+    including the calls the SDK refuses before the tool runs."""
+
+    async def call_tool(self, name: str, arguments: dict[str, Any], context: Any = None) -> Any:
+        holder = CALL_OUTCOME.get()
         outcome = "server_error"
         try:
-            result = fn(*args, **kwargs)
-            outcome = "tool_error" if result.is_error else "ok"
+            result = await super().call_tool(name, arguments, context)
+            outcome = "tool_error" if getattr(result, "is_error", False) else "ok"
             return result
+        except UnexpectedToolError:
+            raise
+        except ToolError as exc:
+            unknown = self._tool_manager.get_tool(name) is None
+            outcome = "invalid_args" if unknown or isinstance(exc.__cause__, ValidationError) else "tool_error"
+            raise
         finally:
-            metrics.record(fn.__name__, outcome, time.perf_counter() - start)
+            if holder is not None:
+                holder.outcome = outcome
 
-    return wrapper
+
+def quoted(text: str, n: int = 80) -> str:
+    """A query as echoed back: in quotes, and cut short."""
+    text = " ".join(text.split())
+    return f"\"{text[:n]}…\"" if len(text) > n else f"\"{text}\""
 
 
-def summary(e: Entry) -> dict:
-    return {
+def summary(e: Entry, index: RulesIndex | None = None) -> dict:
+    out = {
         "ref": e.ref,
         "title": e.title,
         "book": e.book,
@@ -72,6 +100,19 @@ def summary(e: Entry) -> dict:
         "url": e.url,
         "edition": e.edition,
     }
+    if index is not None:
+        p = index.parent_of(e)
+        out["parent"] = {"ref": p.ref, "title": p.title} if p else None
+    return out
+
+
+def located(e: Entry, index: RulesIndex) -> str:
+    """Where an entry is: its kind, the entry or section it is part of, its
+    book, edition, page and chapter. Same-named entries ("Life Points") are
+    told apart by their parent."""
+    p = index.parent_of(e)
+    part = f"in {p.title}, " if p else ""
+    return f"{e.kind}, {part}{heading_line(e, index)}"
 
 
 def heading_line(e: Entry, index: RulesIndex) -> str:
@@ -81,7 +122,7 @@ def heading_line(e: Entry, index: RulesIndex) -> str:
 
 
 def build_server(index: RulesIndex) -> MCPServer:
-    mcp = MCPServer(
+    mcp = LabyrintheServer(
         name="labyrinthe-rules",
         title="Labyrinthe rules",
         description="The Labyrinthe LRP rulebooks, read-only.",
@@ -92,14 +133,11 @@ def build_server(index: RulesIndex) -> MCPServer:
     book_ids = index.book_ids
 
     def unknown_book(book: str) -> CallToolResult:
-        import difflib
-
         near = difflib.get_close_matches(book, book_ids, n=1)
         hint = f" Did you mean `{near[0]}`?" if near else ""
         return error_result(f"There is no book `{book}`.{hint} `list_books` lists them.")
 
     @mcp.tool(annotations=READ_ONLY)
-    @measured
     def list_books() -> CallToolResult:
         """List the rulebooks in reading order: each one's id (for the other
         tools' `book`), title and links to it on the web site and as a PDF."""
@@ -111,9 +149,8 @@ def build_server(index: RulesIndex) -> MCPServer:
         return text_result("\n".join(lines), {"edition": index.edition, "books": out})
 
     @mcp.tool(annotations=READ_ONLY)
-    @measured
     def table_of_contents(
-        book: Annotated[str, Field(description="The book's id, from list_books, e.g. `wizards-grimoire`.")],
+        book: Annotated[str, Field(max_length=MAX_BOOK, description="The book's id, from list_books, e.g. `wizards-grimoire`.")],
     ) -> CallToolResult:
         """A book's chapters and their sections, with each section's ref (for
         read_entry) and link."""
@@ -130,15 +167,18 @@ def build_server(index: RulesIndex) -> MCPServer:
         return text_result("\n".join(lines).strip(), {"edition": index.edition, **b})
 
     @mcp.tool(annotations=READ_ONLY)
-    @measured
     def search(
-        query: Annotated[str, Field(description="Words to look for: a name, or words from the rule.")],
-        book: Annotated[str | None, Field(description="Only this book (an id from list_books).")] = None,
+        query: Annotated[
+            str,
+            Field(min_length=1, max_length=MAX_QUERY, description="Words to look for: a name, or words from the rule."),
+        ],
+        book: Annotated[str | None, Field(max_length=MAX_BOOK, description="Only this book (an id from list_books).")] = None,
         kind: Annotated[
-            str | None,
+            Kind | None,
             Field(
-                description="Only this kind of entry: heading, class, race, race-table, status, power "
-                "(a spell, miracle or ability), post-8th-ability, guild, feature, levelled, stat or table."
+                description="Only this kind of entry. Leave it out unless you need it: a spell, miracle or "
+                "ability is a `power`, a post-8th table row a `post-8th-ability`, and most rules are under a "
+                "`heading`."
             ),
         ] = None,
         limit: Annotated[int, Field(ge=1, le=50, description="How many results.")] = 10,
@@ -150,42 +190,80 @@ def build_server(index: RulesIndex) -> MCPServer:
             return unknown_book(book)
         hits = index.search(query, book=book, kind=kind, limit=limit)
         if not hits:
-            where = f" in `{book}`" if book else ""
-            return text_result(f"Nothing in the rulebooks{where} matches \"{query}\".", {"results": []})
-        lines = [f"Results for \"{query}\" ({index.edition}):", ""]
+            filters = [f"book `{book}`" if book else "", f"kind `{kind}`" if kind else ""]
+            filters = [f for f in filters if f]
+            if filters:
+                text = (
+                    f"Nothing matches {quoted(query)} with the filters {' and '.join(filters)}. "
+                    "That doesn't mean the rule doesn't exist: search again without "
+                    + ("them" if len(filters) > 1 else "it")
+                    + "."
+                )
+            else:
+                text = (
+                    f"Nothing in the rulebooks matches {quoted(query)}. Try other words, such as a name "
+                    "or a word the rule would use."
+                )
+            return text_result(text, {"results": [], "filters": {"book": book, "kind": kind}})
+        lines = [f"Results for {quoted(query)} ({index.edition}):", ""]
         for h in hits:
             e = h.entry
-            lines.append(f"- **{e.title}** (`{e.ref}`, {e.kind}, {heading_line(e, index)}): {h.snippet}")
-        return text_result("\n".join(lines), {"results": [{**summary(h.entry), "snippet": h.snippet} for h in hits]})
+            lines.append(f"- **{e.title}** (`{e.ref}`, {located(e, index)}): {h.snippet}")
+        return text_result(
+            "\n".join(lines), {"results": [{**summary(h.entry, index), "snippet": h.snippet} for h in hits]}
+        )
 
     @mcp.tool(annotations=READ_ONLY)
-    @measured
     def read_entry(
         ref: Annotated[
             str,
-            Field(description="An entry's ref from search or table_of_contents (`wizards-grimoire:shatter-touch`), or its exact title."),
+            Field(
+                max_length=MAX_REF,
+                description="An entry's ref from search or table_of_contents (`wizards-grimoire:shatter-touch`), "
+                "or its exact title.",
+            ),
         ],
+        offset: Annotated[
+            int,
+            Field(
+                ge=0,
+                le=10_000_000,
+                description="Where to start, in characters: 0, or the `next_offset` a long entry's "
+                "previous part gave.",
+            ),
+        ] = 0,
     ) -> CallToolResult:
         """Read an entry in full, exactly as the book prints it, with its link,
-        its page in the printed book and the other entries it refers to."""
+        its page in the printed book and the other entries it refers to. A
+        very long entry comes a part at a time: the answer then says so and
+        gives the `offset` to read the rest with."""
         e = index.resolve(ref)
         if e is None:
             same = index.same_title(ref)
             if len(same) > 1:
                 lines = [f"Several entries are called \"{same[0].title}\": read the one you mean by its ref.", ""]
-                lines += [f"- `{x.ref}` ({x.kind}, {heading_line(x, index)})" for x in same]
+                lines += [f"- `{x.ref}` ({located(x, index)})" for x in same]
                 return error_result("\n".join(lines))
             near = index.closest(ref)
-            lines = [f"No entry `{ref}`."]
+            lines = [f"No entry {quoted(ref)}."]
             if near:
-                lines += ["The closest are:", ""] + [f"- **{x.title}** (`{x.ref}`, {heading_line(x, index)})" for x in near]
+                lines += ["The closest are:", ""] + [f"- **{x.title}** (`{x.ref}`, {located(x, index)})" for x in near]
             return error_result("\n".join(lines))
-        text, left_out = index.full_text(e)
+        page = index.read(e, offset)
+        text, left_out = page.text, page.left_out
         lines = [f"# {e.title}", "", f"*{heading_line(e, index)}. {e.url}*", ""]
         if e.parent and e.parent in index.entries:
             p = index.entries[e.parent]
             lines += [f"Part of: {p.title} (`{p.ref}`)", ""]
-        lines.append(text or "(This heading has no text of its own.)")
+        if page.offset:
+            lines += [f"(Continued from character {page.offset} of {page.total}.)", ""]
+        lines.append(text or ("(This heading has no text of its own.)" if not page.offset else "(Nothing more.)"))
+        if page.next_offset is not None:
+            lines += [
+                "",
+                f"(Continued: this is characters {page.offset} to {page.next_offset} of {page.total}. "
+                f"Read the rest with read_entry, ref `{e.ref}`, offset {page.next_offset}, before relying on it.)",
+            ]
         if left_out:
             lines += ["", "This entry is long: its parts, each to read with read_entry:", ""]
             lines += [f"- {c.title} (`{c.ref}`)" for c in left_out]
@@ -199,6 +277,9 @@ def build_server(index: RulesIndex) -> MCPServer:
             "pdf_page": e.pdf_page,
             "parent": e.parent,
             "text": text,
+            "offset": page.offset,
+            "next_offset": page.next_offset,
+            "length": page.total,
             "parts": [c.ref for c in left_out],
             "also_in": e.also_in,
             "refs_out": e.refs_out,
@@ -206,14 +287,13 @@ def build_server(index: RulesIndex) -> MCPServer:
         return text_result("\n".join(lines), structured)
 
     @mcp.tool(annotations=READ_ONLY)
-    @measured
     def references_to(
-        ref: Annotated[str, Field(description="An entry's ref, e.g. `basic-handbook:vitae`.")],
+        ref: Annotated[str, Field(max_length=MAX_REF, description="An entry's ref, e.g. `basic-handbook:vitae`.")],
     ) -> CallToolResult:
         """List the entries, in every book, whose text refers to this one."""
         e = index.resolve(ref)
         if e is None:
-            return error_result(f"No entry `{ref}`. Find it with search first.")
+            return error_result(f"No entry {quoted(ref)}. Find it with search first.")
         refs = [r for x in [e.ref] + e.aliases for r in index.refs_in.get(x, [])]
         refs = [index.entries[r] for r in dict.fromkeys(refs) if r in index.entries]
         if not refs:
@@ -223,7 +303,6 @@ def build_server(index: RulesIndex) -> MCPServer:
         return text_result("\n".join(lines), {"ref": e.ref, "references": [summary(x) for x in refs]})
 
     @mcp.tool(annotations=READ_ONLY)
-    @measured
     def glossary() -> CallToolResult:
         """Setting terms and names that look like typos or inconsistencies but
         are right. Read it before calling a term in the rules a mistake."""

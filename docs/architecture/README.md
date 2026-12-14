@@ -50,13 +50,13 @@ flowchart LR
 ### Principles
 1. **The books stay the single source.** The index is built from the same Typst build as the PDFs and the site, so an assistant reads what the books print. It isn't a second copy that someone edits.
 2. **Static first.** Everything that can be computed is computed in CI: text, links, pages, references, the search index. The server only looks things up, so it is small, cheap and has no database.
-5. **Portable hosting.** It runs on the homelab Kubernetes cluster for now. Only [Deployment](deployment.md) and its manifests know that, so moving it changes nothing else.
 3. **The books never depend on it.** If the chat server is down, a build, a release and the site carry on (product rule `books::chat` 4).
 4. **No personal data.** The server has no accounts and logs no questions, and the ingress keeps request counts only for rate limiting.
+5. **Portable hosting.** It runs on the homelab Kubernetes cluster for now. Only [Deployment](deployment.md) and its manifests know that, so moving it changes nothing else.
 
 ### Decisions
 - **Released rules only:** chat serves the latest release, never unreleased changes. Releases are planned about once a quarter, and a release reaches chat within a day (product `chat::editions`, `chat::freshness`).
-- **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Nothing goes live as a public service until it is formal.
+- **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Until it is formal, nothing is public: the image, which holds the rules, is a private GHCR package that only the homelab pulls, with the owner's credentials, and the public hostname isn't switched on. Releases still attach the rules index (`rules-index-<version>.zip`), as they attach the PDFs.
 - **Host:** the homelab Kubernetes cluster, for now, at no cost to players (product `chat` 6). Argo CD syncs `chat/deploy/` from this repository, and the cluster is reached through its Cloudflare Tunnel, with Traefik as the ingress and kube-prometheus-stack for metrics. Argo CD Image Updater, installed for this, rolls out new images.
 - **Address:** `https://rules.christiffer.com/mcp`, until the Club has a domain of its own.
 

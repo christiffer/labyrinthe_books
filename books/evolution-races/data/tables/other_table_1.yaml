@@ -23,7 +23,7 @@ entries:
       Available To: Ancient Folk
       Cost: 25
     description: |-
-      Is no longer outlawed by Race, this does not remove any class restrictions, or outlawhoods separately received. This ability additionally costs a Ward Pact.
+      Is no longer [outlawed](#basic-handbook:outlaw) by Race, this does not remove any class restrictions, or outlawhoods separately received. This ability additionally costs a Ward Pact.
   - title: Sturdy Stock
     stats:
       Available To: Dwarf

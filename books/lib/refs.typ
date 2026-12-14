@@ -57,18 +57,56 @@
 )
 
 // An invisible anchor for `title` in `book`, to put just before it.
-#let anchor-in(book, title) = {
+// `kind` says what the target is, for the rules index (#504): "heading", or
+// the kind of entry a component rendered ("class", "power", …). On the site
+// the anchor is also an empty element with the slug as its id, so a link to
+// a section survives a rebuild (Typst's own "loc-n" ids don't).
+#let anchor-in(book, title, kind: "heading") = {
   let s = slug(title)
-  if s != "" [#metadata((anchor: s))#label(book + ":" + s)]
+  if s != "" {
+    [#metadata((anchor: s, kind: kind))#label(book + ":" + s)]
+    context if target() == "html" {
+      html.elem("div", attrs: (id: s, class: "anchor"))
+    }
+  }
 }
 
 // An anchor for an entry that isn't a heading, in the current book.
-#let anchor(title) = context anchor-in(current-book.get(), title)
+#let anchor(title, kind: "heading") = context anchor-in(
+  current-book.get(),
+  title,
+  kind: kind,
+)
 
 // An entry's own target, from its data's `id` (a slug), for an entry whose
 // title another target in the book shares: two spells called Tell Strength
 // (`id: bronze-tell-strength`). Nothing if the entry has no `id`.
-#let anchor-id(data) = if "id" in data { anchor(data.id) }
+#let anchor-id(data, kind: "heading") = if "id" in data {
+  anchor(data.id, kind: kind)
+}
+
+// The kinds of entry a component's heading can be, given as the heading's
+// supplement: `heading(level: 2, supplement: [power])[…]`.
+#let entry-kinds = (
+  "class",
+  "race",
+  "race-table",
+  "status",
+  "power",
+  "feature",
+  "levelled",
+  "stat",
+  "guild",
+  "table",
+)
+
+// A heading's kind: its supplement when that is one of entry-kinds.
+#let heading-kind(it) = {
+  let k = if it.supplement == none or it.supplement == auto { "" } else {
+    plain(it.supplement)
+  }
+  if k in entry-kinds { k } else { "heading" }
+}
 
 // A book's chapter: every heading in it gets an anchor, and the book is
 // marked as present, for xref(). load-book() wraps each chapter in this.
@@ -78,15 +116,18 @@
 // A heading with a label of its own (a Typst `== Cold Rage <monk-cold-rage>`,
 // or `<h3 id="monk-cold-rage">Cold Rage</h3>` in Markdown) is a target under
 // that slug too, for a title another target in the book shares.
-#let book-chapter(book, body) = {
+#let book-chapter(book, body, chapter: none) = {
   show heading: it => {
     let anchors = {
-      anchor-in(book, it.body)
-      if it.has("label") { anchor-in(book, str(it.label)) }
+      let kind = heading-kind(it)
+      anchor-in(book, it.body, kind: kind)
+      if it.has("label") { anchor-in(book, str(it.label), kind: kind) }
     }
     context if target() == "html" [#anchors#it] else [#it#anchors]
   }
-  [#current-book.update(book)#metadata((book: book))#label("book:" + book)]
+  [#current-book.update(book)#metadata((book: book, chapter: chapter))#label(
+      "book:" + book,
+    )]
   body
 }
 

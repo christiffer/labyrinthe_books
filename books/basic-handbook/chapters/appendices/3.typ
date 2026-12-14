@@ -11,3 +11,5 @@
 #prose(read("../../text/appendices/3_life_capping_2.md"))
 
 #prose(read("../../text/appendices/3_advanced_2.md"))
+
+#prose(read("../../text/appendices/3_advanced_3.md"))

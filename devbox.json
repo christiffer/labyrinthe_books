@@ -32,6 +32,7 @@
         "pre-commit run --all-files --show-diff-on-failure",
         "STRICT=1 scripts/build.sh",
         "STRICT=1 PDF_DIR=\"$PWD/build\" scripts/site.sh",
+        "STRICT=1 scripts/site.sh --chat-check",
         "STRICT=1 SITE_DIR=\"$PWD/build/site\" scripts/rules-index.sh"
       ],
       "compare": "scripts/compare.sh $@",

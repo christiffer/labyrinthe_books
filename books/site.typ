@@ -20,13 +20,22 @@
 // each raster cover, and the pages pick one by its displayed width (srcset);
 // with `woff2` ("1") it makes fonts/*.woff2 from the TTFs, and theme.css
 // names those. Without them (`devbox run site --watch`) the originals serve.
+//
+// Rules in chat (#509): with `chat-url` (the chat server's address) the site
+// has chat.html, which says how to connect a chat assistant to the books
+// (books/lib/site/chat.md), linked from the sidebar and the landing page.
+// Without it, as in a local build or a fork, there is no such page. Its label
+// and flag (`chat` on site-page) are apart from the books', so no book's name
+// can clash with them, and search leaves it out: it isn't rules.
 #import "/books/lib/book.typ": load-book
+#import "/books/lib/markdown.typ": prose
 #import "/books/lib/theme.typ": accent, theme-css, web-fonts
 
 #let site-title = "Labyrinthe Rulebooks"
 
 // Labels for the pages, so links between them resolve to relative paths.
 #let home-label = label("page:home")
+#let chat-label = label("site:chat")
 #let book-label(b) = label("page:" + b.name)
 #let chapter-label(b, c) = label("page:" + b.name + ":" + c.name)
 // Markers around a chapter's body, for the sidebar to find its sections.
@@ -133,6 +142,7 @@
   sys.inputs.at("cover-widths", default: "").split(",").filter(w => w != "")
 )
 #let woff2 = sys.inputs.at("woff2", default: "0") == "1"
+#let chat-url = sys.inputs.at("chat-url", default: "")
 #assert(
   books.len() > 0,
   message: "no books: pass --input books=<book>,<book>,…",
@@ -201,8 +211,9 @@
 ]
 
 // The sidebar: every book under its group's name, the current one's chapters,
-// the current chapter's sections, search and the edition.
-#let sidebar(current-book, current-chapter, root) = el(
+// the current chapter's sections, search and the edition. `chat`: this is the
+// chat page.
+#let sidebar(current-book, current-chapter, root, chat: false) = el(
   "nav",
   class: "sidebar",
   aria-label: "Books",
@@ -255,6 +266,13 @@
       }))
       .join(),
   )
+  #if chat-url != "" {
+    el(
+      "p",
+      class: if chat { "chat-link here" } else { "chat-link" },
+      link(chat-label)[Ask your chat assistant],
+    )
+  }
   #el(
     "p",
     class: "edition",
@@ -262,13 +280,15 @@
 ]
 
 // A page: <head> with the stylesheet and search, the sidebar, and `body` as
-// the main pane. `root` is the relative path back to the site root.
+// the main pane. `root` is the relative path back to the site root. `chat`:
+// the chat page, which search leaves out (no data-pagefind-body).
 #let site-page(
   path,
   title: none,
   root: "",
   book: none,
   chapter: none,
+  chat: false,
   body,
 ) = document(path)[
   #el("html", lang: "en-GB")[
@@ -297,8 +317,8 @@
         #html.elem("label", attrs: ("for": "menu", class: "menu-button"))[Menu]
         #el("span", class: "topbar-title", link(home-label, brand(root)))
       ]
-      #sidebar(book, chapter, root)
-      #el("main", data-pagefind-body: "")[
+      #sidebar(book, chapter, root, chat: chat)
+      #el("main", ..if not chat { (data-pagefind-body: "") })[
         #el("div", class: "page")[#site-rules(body)]
       ]
     ]
@@ -334,6 +354,12 @@
     #el("p", class: "subtitle")[Rulebooks]
     #el("p", class: "edition")[Edition #version · #date]
   ]
+  #if chat-url != "" {
+    el("p", class: "chat-intro", data-pagefind-ignore: "")[
+      Questions about the rules?
+      #link(chat-label)[Ask your chat assistant]: it looks them up in these books.
+    ]
+  }
   #for g in groups [
     == #g.name
     #el(
@@ -431,3 +457,34 @@
 #for (_, file, ..) in web-fonts {
   asset("fonts/" + file, read("/books/lib/fonts/" + file, encoding: none))
 }
+
+// How to connect a chat assistant (Rules in chat, #509), when there is a server.
+#let copy-script = (
+  "const a = document.getElementById('chat-url'), s = document.getElementById('chat-copied');"
+    + "const say = t => { s.textContent = t; clearTimeout(s.timer); s.timer = setTimeout(() => { s.textContent = ''; }, 3000); };"
+    + "const select = () => { const r = document.createRange(); r.selectNodeContents(a); const w = getSelection(); w.removeAllRanges(); w.addRange(r); say('Selected: press Ctrl+C or Cmd+C to copy'); };"
+    + "if (navigator.clipboard) navigator.clipboard.writeText(a.textContent).then(() => say('Copied'), select); else select();"
+)
+#if chat-url != "" [
+  #site-page(
+    "chat.html",
+    title: "Ask your chat assistant",
+    root: "",
+    chat: true,
+  )[
+    = Ask your chat assistant
+    #el("div", class: "chat-url")[
+      #el("code", id: "chat-url", chat-url)
+      #el(
+        "button",
+        type: "button",
+        class: "copy",
+        // Copies the address, or where it can't (the clipboard needs https)
+        // selects it for the reader to copy, and says which in the status.
+        onclick: copy-script,
+      )[Copy]
+      #el("span", id: "chat-copied", class: "copied", aria-live: "polite")[]
+    ]
+    #prose(read("/books/lib/site/chat.md").replace("{{CHAT_URL}}", chat-url))
+  ] #chat-label
+]

@@ -31,6 +31,8 @@ OpenAI documents custom MCP servers for ChatGPT Business, Enterprise and Edu, on
 
 On Plus and Pro it is less clear: OpenAI's pages have said different things over time about whether these plans can add their own MCP servers (through **Developer mode**), so check what your ChatGPT settings offer.
 
+*Steps checked on 14 December 2026, against Anthropic's and OpenAI's help pages. The assistants change often: if a step doesn't match what you see, follow your assistant's own help.*
+
 ### Any other assistant
 
 Any assistant or app that supports the Model Context Protocol can connect: add a remote server with the address above, using "Streamable HTTP" and no authentication.

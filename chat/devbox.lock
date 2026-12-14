@@ -5,6 +5,82 @@
       "last_modified": "2026-12-11T21:24:11Z",
       "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c?lastModified=1797024251&narHash=sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx%2F83xRaDsR0%2BqYyc%3D"
     },
+    "kubeconform@latest": {
+      "last_modified": "2026-12-11T21:24:11Z",
+      "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#kubeconform",
+      "source": "devbox-search",
+      "version": "0.8.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wp2i6ss3gxcdcss0w1qf08hrb6s63k4a-kubeconform-0.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wp2i6ss3gxcdcss0w1qf08hrb6s63k4a-kubeconform-0.8.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4fpzh21bw2di6sdkzvsdakcf9m29lqak-kubeconform-0.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4fpzh21bw2di6sdkzvsdakcf9m29lqak-kubeconform-0.8.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/42sdlk1z9vqv4j345dw476kq2d52nfmd-kubeconform-0.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/42sdlk1z9vqv4j345dw476kq2d52nfmd-kubeconform-0.8.0"
+        }
+      }
+    },
+    "kustomize@latest": {
+      "last_modified": "2026-12-11T21:24:11Z",
+      "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#kustomize",
+      "source": "devbox-search",
+      "version": "5.8.3",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/nj30jh7s67cbdr2ax7ibargz1b3jm385-kustomize-5.8.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/nj30jh7s67cbdr2ax7ibargz1b3jm385-kustomize-5.8.3"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/mzchki7z0akxhijryxwchmliffnqwik6-kustomize-5.8.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/mzchki7z0akxhijryxwchmliffnqwik6-kustomize-5.8.3"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/sn0yzhyrqa2qdyq9zzfrsvjcn78bm8v2-kustomize-5.8.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/sn0yzhyrqa2qdyq9zzfrsvjcn78bm8v2-kustomize-5.8.3"
+        }
+      }
+    },
     "python@3.12": {
       "last_modified": "2026-12-11T21:24:11Z",
       "plugin_version": "0.0.5",

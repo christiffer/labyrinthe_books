@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: labyrinthe-chat
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-chat
+spec:
+  selector:
+    app: labyrinthe-chat
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+    - name: metrics
+      port: 9090
+      targetPort: metrics

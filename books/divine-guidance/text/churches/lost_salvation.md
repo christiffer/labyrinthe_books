@@ -41,7 +41,7 @@ The majority of the Church are unhinged and lack the benefit of what we would te
 
 Advocates of the Church seem to accept that the pantheon that they venerate is so alien to them and their needs that their deities pay no heed to those who would follow them. Perhaps it is this rejection or rather complete indifference by the forces that they worship that cause this insanity. Perhaps their insight and communication into ancient dark mysteries overwhelms and destabilises their minds.
 
-Yet the church has consistently sought acceptance into Imperial Society. Many of its members have performed a number of tasks with the sole hope of being pardoned from the blanket outlawing that exists for all Black Guilds and many of their members have been pardoned.
+Yet the church has consistently sought acceptance into Imperial Society. Many of its members have performed a number of tasks with the sole hope of being pardoned from the blanket [outlawing](#basic-handbook:outlaw) that exists for all Black Guilds and many of their members have been pardoned.
 
 In its time the Church has performed acts of remarkable helpfulness towards the Empire. During the time of The Final Dawn it was they and they alone who averted the threat of the Elder Gods as they descended to Primus. The resultant desecration of the ruins of Gileenim being the price for their actions but their failing to do what they did would have been far greater.
 

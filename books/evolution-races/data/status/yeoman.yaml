@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Yeoman
 description: |-
-  This status option is only available to normal non-tribal characters from the Labyrinthian Empire. Oddly Faeries cannot buy the status, nor may Elysians or other races not natural to Primus. Clearly Outlaws may not buy this status.
+  This status option is only available to normal non-tribal characters from the Labyrinthian Empire. Oddly Faeries cannot buy the status, nor may Elysians or other races not natural to Primus. Clearly [Outlaws](#basic-handbook:outlaw) may not buy this status.
 
   A player who does not wear the required costume loses all benefits of ranks acquired, but retains all disadvantages for their character. An Imperial Yeoman needs to have his race written on his card at 1st level as Imperial Yeoman, the Yeoman may not use a multi-race option under any circumstances, nor may they belong to any Political or Social Guild that is not tied directly to the Yeomanry. They may now join professional guilds freely.
 costs:

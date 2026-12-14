@@ -17,11 +17,11 @@ stages:
     effects: |-
       Gains + 6 (total) Evil spirits.\
       May now use Strength of Evil as a pure force vs. Goodly spiritual effects targeting the caster.\
-      Is now Ostracised from the Empire.
+      Is now [Ostracised](#basic-handbook:ostracised) from the Empire.
   - stage: Three
     cost: "+100"
     table: 7
     effects: |-
       Now gains + 9 (total) Evil Spirits.\
       Gains 1 spirit off Evil miracles.\
-      Is now an Outlaw.
+      Is now an [Outlaw](#basic-handbook:outlaw).

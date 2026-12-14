@@ -11,7 +11,7 @@ sections:
       The charismatic face of a bunch of lowdown, scum of the earth types with a penchant for robbing tombs, breaking skulls and casual murder. Whereas more upstanding guilds are in it for clan or country, or “defending the land”, or similar weak, easily subverted ideals, there’s none of that nonsense in the Society. People are in the Society because they want power or riches or a place to hide from whatever dirt is in their past. And frankly it’s much easier to be the one giving out the beats if you have a bunch of other nasty pieces of work at your back. Sometimes the Society works for other people but mostly it works for itself, capitalising on opportunities members might find.
   - label: RESTRICTIONS
     description: |-
-      Only available to people interested in the myth of Khaniabhad, sharing tales of the city if they have briefly managed to see it, hopeful of meeting a Khazak or just wanting to emulate a notorious Denizen! No middlers. Contribute or get kicked out. Being part of this Society is a criminal offence in the eyes of the Confederecy. This doesn’t result in outlawhood or ostracism, but it does come up on relevant criminal discerns.
+      Only available to people interested in the myth of Khaniabhad, sharing tales of the city if they have briefly managed to see it, hopeful of meeting a Khazak or just wanting to emulate a notorious Denizen! No middlers. Contribute or get kicked out. Being part of this Society is a criminal offence in the eyes of the Confederecy. This doesn’t result in [outlawhood](#basic-handbook:outlaw) or [ostracism](#basic-handbook:ostracised), but it does come up on relevant criminal discerns.
   - label: Guild Benefits
     benefits:
       - tier: Basic

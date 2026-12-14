@@ -3,6 +3,7 @@ fqn: labyrinthe::books::site::navigation
 title: Navigation
 status: existing
 uses:
+  - labyrinthe::books::content::catalogue
   - labyrinthe::books::print::cover
 depends_on: []
 ---
@@ -20,20 +21,23 @@ depends_on: []
 
 ## Overview
 
-A list of the books, a page per book with its cover, its download and its chapters, and a page per chapter with its sections, always within reach, on a phone too.
+A list of the books under the names of their groups, a page per book with its cover, its download and its chapters, and a page per chapter with its sections, always within reach, on a phone too.
 
 ## User stories
 
 - As a reader, I want to move between books and chapters easily, so that I can find a rule.
+- As a reader, I want to see the books in their groups, such as the class books or the source books, so that I can find the book I need.
 
 ## Business rules
 
 1. From any page the reader can reach any book, and any section of the chapter they are reading.
+2. The list of books on every page, and the covers on the front page, show the books under their group's name, in the catalogue's order.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
+- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
 - [`labyrinthe::books::print::cover`](../print/cover.md): Cover
 
 ## Depends on

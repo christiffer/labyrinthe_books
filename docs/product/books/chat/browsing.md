@@ -1,7 +1,8 @@
 ---
 fqn: labyrinthe::books::chat::browsing
 title: Browsing the books
-status: existing
+status: planned
+milestone: rules_in_chat
 uses:
   - labyrinthe::books::content::catalogue
 depends_on: []
@@ -15,7 +16,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Planned · Rules in chat |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview

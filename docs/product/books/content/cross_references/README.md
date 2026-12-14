@@ -2,6 +2,7 @@
 fqn: labyrinthe::books::content::cross_references
 title: Cross-references
 status: existing
+planned_changes: [rules_in_chat]
 order: [in_print, on_the_site, in_chat]
 uses: []
 depends_on: []
@@ -15,7 +16,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Rules in chat |
 | Parent | [`labyrinthe::books::content`](../README.md) |
 | Sub-features | [`labyrinthe::books::content::cross_references::in_print`](in_print.md)<br>[`labyrinthe::books::content::cross_references::on_the_site`](on_the_site.md)<br>[`labyrinthe::books::content::cross_references::in_chat`](in_chat.md) |
 
@@ -33,7 +34,7 @@ Wherever the rules say "see Stackable Glyphs", the reader can follow it, within 
 2. A reference to something that doesn't exist is an error, so that a renamed section can't leave dead pointers.
 3. A reference reads as the writer wrote it; the medium adds how to follow it.
 4. A reference to a book not converted yet reads as plain text until that book arrives.
-5. A chat assistant can follow references too, and ask what refers to a rule.
+5. *Planned in Rules in chat:* A chat assistant can follow references too, and ask what refers to a rule.
 
 ## Uses
 

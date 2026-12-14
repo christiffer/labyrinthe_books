@@ -54,5 +54,5 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts
-- [`labyrinthe::books::chat::finding`](../../chat/finding.md): Finding rules
-- [`labyrinthe::books::chat::reading`](../../chat/reading.md): Reading an entry
+- [`labyrinthe::books::chat::finding`](../../chat/finding.md): Finding rules (planned: Rules in chat)
+- [`labyrinthe::books::chat::reading`](../../chat/reading.md): Reading an entry (planned: Rules in chat)

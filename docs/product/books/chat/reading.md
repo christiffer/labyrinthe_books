@@ -1,7 +1,8 @@
 ---
 fqn: labyrinthe::books::chat::reading
 title: Reading an entry
-status: existing
+status: planned
+milestone: rules_in_chat
 uses:
   - labyrinthe::books::content::entries
   - labyrinthe::books::content::shared_content
@@ -18,7 +19,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Planned · Rules in chat |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview

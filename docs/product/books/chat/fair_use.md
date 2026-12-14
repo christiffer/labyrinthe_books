@@ -1,7 +1,8 @@
 ---
 fqn: labyrinthe::books::chat::fair_use
 title: Fair use
-status: existing
+status: planned
+milestone: rules_in_chat
 uses: []
 depends_on: []
 ---
@@ -14,7 +15,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Planned · Rules in chat |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview

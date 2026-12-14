@@ -10,7 +10,7 @@ sections:
       The Enclave was created to act as a voice for the needs of Wizards and their lesser brethren, and to gain power, respect and influence for all mana users.
   - label: RESTRICTIONS
     description: |-
-      As the Enclave seeks to curry favour with the Imperium, Outlawed characters may join only on a guild special. Nobody who is declared [Wolfshead](#basic-handbook:wolfshead) for party killing may join or remain a member of the Enclave without the direct permission of the guild master.
+      As the Enclave seeks to curry favour with the Imperium, [Outlawed](#basic-handbook:outlaw) characters may join only on a guild special. Nobody who is declared [Wolfshead](#basic-handbook:wolfshead) for party killing may join or remain a member of the Enclave without the direct permission of the guild master.
   - label: Guild Benefits
     benefits:
       - tier: Basic

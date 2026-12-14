@@ -8,6 +8,7 @@ dependencies = [
   "mcp>=1.20",
   "uvicorn>=0.30",
   "prometheus-client>=0.20",
+  "snowballstemmer>=2.2",
 ]
 
 [project.scripts]

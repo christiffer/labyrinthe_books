@@ -37,6 +37,8 @@ Players connect their chat assistant (Claude, or another that can connect to out
 2. The assistant is given the rules exactly as the books print them, and can't change them.
 3. The assistant is given the glossary with the rules, so that it doesn't "correct" a term that is right.
 4. The books and the web site keep working whether or not the chat service does.
+5. The rules are given to chat assistants only with The Labyrinthe Club's agreement, as the owner of the rules' copyright.
+6. The Labyrinthe Club runs the service, on its own equipment, at no cost to players.
 
 ## Uses
 

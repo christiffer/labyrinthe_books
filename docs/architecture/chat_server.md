@@ -60,9 +60,9 @@ All tools are read-only (`readOnlyHint: true`) and answer from the latest releas
 
 ## Rate limiting (fair use)
 - Per client IP: about 60 requests a minute, with a burst of 20, generous for a person (product `chat::fair_use` 1). The numbers are to be tuned from real use.
-- **Enforced at the ingress**, with the ingress controller's per-IP limits (e.g. ingress-nginx `limit-rpm` / `limit-burst-multiplier`). This keeps the counts out of the app and shares them across replicas. The client IP must be the real one: through a tunnel or proxy, the ingress must trust its forwarded-for header.
+- **Enforced at the ingress** by a Traefik `rateLimit` middleware, keyed on Cloudflare's `Cf-Connecting-IP` header (see [Deployment](deployment.md)). This keeps the counts out of the app. Each Traefik pod counts on its own, so the limits are per pod, which is close enough.
 - Over the limit: HTTP 429 with `Retry-After` (product `chat::fair_use` 2). An assistant shows the HTTP error rather than a tool message, which is acceptable for floods.
-- The counts live in the ingress's memory for a minute. Nothing else is stored. Access logs for `/mcp` are switched off or IP-anonymised, and the app logs no tool arguments (product `chat::fair_use` 3, `chat::finding` 3).
+- The counts live in Traefik's memory for a minute. Nothing else is stored. Access logs for `/mcp` are switched off or IP-anonymised, and the app logs no tool arguments (product `chat::fair_use` 3, `chat::finding` 3).
 
 ## Independence
 The books' build, releases and the site never call the server. If the homelab is down, only chat lookups stop (product `chat` 4, `chat::availability` 4).

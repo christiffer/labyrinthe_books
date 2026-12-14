@@ -44,7 +44,7 @@ rank_tables:
           Righteous Indignation: +1 level of resistance to all Domination effects.
       - rank: 8
         effects: |-
-          If a Noble is charged with a crime, or standing trial for becoming an Outlaw, they can request Trial by Peers rather than the normal Covenant officials. If this is requested they are bound to accept the Trial’s outcome, or they must forfeit all titles and are banished from the Empire and Ostracised by it. All benefits of their Noble ranks are lost.
+          If a Noble is charged with a crime, or standing trial for being declared [Wolfshead](#basic-handbook:wolfshead), they can request Trial by Peers rather than the normal Covenant officials. If this is requested they are bound to accept the Trial’s outcome, or they must forfeit all titles and are banished from the Empire and [Ostracised](#basic-handbook:ostracised) by it. All benefits of their Noble ranks are lost.
       - rank: 12
         effects: |-
           Speaking with Authority – Character gains +1 level of effect with all Domination effects, this only stacks with published increases.
@@ -104,7 +104,7 @@ rank_tables:
           Gains an innate of [Daring Deed](#en-garde:daring-deed) (as per the warrior ability) 1/day
       - rank: 7
         effects: |-
-          Gains an innate Intimidation (as bully boy) but it only functions vs. enemies of the Empire, this includes Outlaws.
+          Gains an innate Intimidation (as bully boy) but it only functions vs. enemies of the Empire, this includes [Outlaws](#basic-handbook:outlaw).
       - rank: 8
         effects: |-
           The Noble gains Befriend Peon of up to half the character's own level at will after 10 seconds introduction. There are no side-effects to this befriend, and it is considered to be an emotion effect.

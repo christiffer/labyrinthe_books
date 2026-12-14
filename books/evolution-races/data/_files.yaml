@@ -117,6 +117,7 @@
   - "/books/evolution-races/data/races/ishmaic/ishmaic_humans.yaml"
   - "/books/evolution-races/data/races/ishmaic/samila.yaml"
 "races/regional":
+  - "/books/evolution-races/data/races/regional/angelsea.yaml"
   - "/books/evolution-races/data/races/regional/barony_of_tarneth.yaml"
   - "/books/evolution-races/data/races/regional/bildteve-highlands.yaml"
   - "/books/evolution-races/data/races/regional/briars_cross.yaml"

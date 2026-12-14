@@ -78,9 +78,13 @@ Once an individual has been convicted of a crime the Magistrate must set an appr
 
 A Wolfshead is wanted across Primus. The sentence can only be passed with the consent of all of the Nations of Primus. Those guilty of slaying a fellow Mercenary are automatically found guilty and this Sentence is passed until reviewed by a Magistrate.
 
+For the OOC rules on Wolfsheads and their trials, see [Legal Changes](#basic-handbook:legal-changes) in the Basic Handbook.
+
 #### Ostracism
 
 An individual is stripped of legal protections while within the Empire. They are no longer protected by the law, so can be slain freely, but are still bound by the law.
+
+For the OOC rules on Ostracism, see [Legal Changes](#basic-handbook:legal-changes) in the Basic Handbook.
 
 #### Death and Destruction
 

@@ -206,7 +206,7 @@ def test_list_books(client):
 
 def test_table_of_contents(client):
     text, data, error = call(client, "table_of_contents", book="test-grimoire")
-    assert "Grey Spells (`test-grimoire:grey-spells`)" in text
+    assert "Grey Spells (`test-grimoire:grey-spells`): https://example.org/" in text  # links in the text too
     text, _, error = call(client, "table_of_contents", book="test-grimore")
     assert error and "test-grimoire" in text
 
@@ -216,6 +216,7 @@ def test_search(client):
     assert not error
     assert data["results"][0]["ref"] == "test-grimoire:frobnicate"
     assert data["results"][0]["url"].endswith("#frobnicate")
+    assert data["results"][0]["url"] in text  # for clients that pass on only the text
     text, data, error = call(client, "search", query="zzzz")
     assert not error and data["results"] == []
     assert "Nothing in the rulebooks matches" in text
@@ -300,6 +301,7 @@ def test_read_entry_offers_closest(client):
 def test_references_to(client):
     text, data, error = call(client, "references_to", ref="test-grimoire:frobnicate")
     assert [r["ref"] for r in data["references"]] == ["test-grimoire:spark-touch"]
+    assert data["references"][0]["url"] in text
     _, data, _ = call(client, "references_to", ref="test-grimoire:grey-frobnicate")  # by alias
     assert [r["ref"] for r in data["references"]] == ["test-grimoire:spark-touch"]
 

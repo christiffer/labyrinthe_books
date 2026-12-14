@@ -12,7 +12,7 @@ levels:
     description: |-
       May Shadowmeld x1/level when not within 5' of a light-source or in direct daylight or supernatural light, as per Chameleon(s). Once used is broken by the presence of supernatural light, but not natural light-sources (25,∞).
 
-      Must purchase the ability “See Through Supernatural Darkness at all times” before buying this level.
+      Must purchase the ability “See Through Supernatural Darkness at all times” before buying this level, or be able to see through supernatural darkness at all times by other means.
   - level: 3
     description: Mantic Darkness(s) x1/2 levels (40, 6).
   - level: 4

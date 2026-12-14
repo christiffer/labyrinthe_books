@@ -1,9 +1,16 @@
 name: Chat server report
 
 # Rules in chat's availability over the last 28 days (#510): the share of the
-# probe's runs (chat-probe.yml) that passed, against the 99% target (product
-# chat::availability). Posted monthly on the service-levels issue (label
-# chat-service). Off until the repository variable CHAT_URL is set.
+# probe's scheduled runs (chat-probe.yml) that passed, against the 99% target
+# (product chat::availability). A probe run's conclusion is its probe's
+# result. Passed: success. Failed: failure, timed_out, startup_failure. Left
+# out: cancelled, skipped and anything else. Posted monthly on the
+# service-levels issue (label chat-service), with the date of the last probe
+# run, so that a probe paused by GitHub's 60-day inactivity rule shows.
+#
+# The runs API returns at most 1,000 runs per query, and the probe runs 288
+# times a day, so it counts one day at a time (created=<day>T00:00:00Z..
+# <day>T23:59:59Z). Off until the repository variable CHAT_URL is set.
 on:
   schedule:
     - cron: "0 6 1 * *"
@@ -22,26 +29,34 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts/chat-issue.sh
+          sparse-checkout-cone-mode: false
+
       - name: Count the probe's runs
         run: |
-          since="$(date -u -d '28 days ago' +%F)"
-          gh api --paginate "repos/$GH_REPO/actions/workflows/chat-probe.yml/runs?created=>=$since&per_page=100" \
-            --jq '.workflow_runs[] | select(.status == "completed") | .conclusion' >"$RUNNER_TEMP/runs.txt"
-          total="$(grep -cE '^(success|failure)$' "$RUNNER_TEMP/runs.txt" || true)"
-          passed="$(grep -c '^success$' "$RUNNER_TEMP/runs.txt" || true)"
+          runs="repos/$GH_REPO/actions/workflows/chat-probe.yml/runs"
+          : >"$RUNNER_TEMP/runs.txt"
+          for d in $(seq 28 -1 1); do
+            day="$(date -u -d "$d days ago" +%F)"
+            gh api --paginate "$runs?event=schedule&status=completed&created=${day}T00:00:00Z..${day}T23:59:59Z&per_page=100" \
+              --jq '.workflow_runs[].conclusion' >>"$RUNNER_TEMP/runs.txt"
+          done
+          since="$(date -u -d '28 days ago' +%F)" until="$(date -u -d '1 day ago' +%F)"
+          passed="$(grep -cx success "$RUNNER_TEMP/runs.txt" || true)"
+          failed="$(grep -cxE 'failure|timed_out|startup_failure' "$RUNNER_TEMP/runs.txt" || true)"
+          left="$(grep -cvxE 'success|failure|timed_out|startup_failure' "$RUNNER_TEMP/runs.txt" || true)"
+          total=$(( passed + failed ))
+          last="$(gh api "$runs?per_page=1" --jq '.workflow_runs[0].created_at // "never"')"
+          echo "Passed $passed, failed $failed, left out (cancelled, skipped, …) $left. Last probe run: $last." | tee -a "$GITHUB_STEP_SUMMARY"
           if (( total == 0 )); then
-            echo "No probe runs since $since." | tee -a "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          pct="$(awk -v p="$passed" -v t="$total" 'BEGIN { printf "%.2f", 100 * p / t }')"
-          verdict="$(awk -v x="$pct" 'BEGIN { print (x >= 99 ? "meets" : "misses") }')"
-          body="**Availability, $since to $(date -u +%F):** $pct% of $total probes passed, which $verdict the 99% target. Each probe lists the books, searches and reads an entry, each within 2 seconds (chat-probe.yml)."
-          echo "$body" >>"$GITHUB_STEP_SUMMARY"
-          gh label create chat-service --color 0e8a16 --description "Rules in chat: service levels" 2>/dev/null || true
-          issue="$(gh issue list --label chat-service --state open --json number --jq '.[0].number // empty')"
-          if [[ -z "$issue" ]]; then
-            gh issue create --label chat-service --title "Rules in chat: service levels" \
-              --body "Availability (monthly, chat-report.yml) and the time each release took to reach chat (chat-probe.yml). Targets: 99% of lookups over 28 days; every release within 24 hours."$'\n\n'"$body"
+            body="**Availability, $since to $until:** no probe runs to count. The last probe ran at $last: if that is old, GitHub may have paused chat-probe.yml after 60 days without activity (gh workflow enable chat-probe.yml)."
           else
-            gh issue comment "$issue" --body "$body"
+            pct="$(awk -v p="$passed" -v t="$total" 'BEGIN { printf "%.2f", 100 * p / t }')"
+            verdict="$(awk -v x="$pct" 'BEGIN { print (x >= 99 ? "meets" : "misses") }')"
+            body="**Availability, $since to $until:** $pct% of $total probes passed, which $verdict the 99% target. Each probe opens a session, lists the books, searches and reads an entry, each within 2 seconds, and reads the edition served (chat-probe.yml). The last probe ran at $last."
           fi
+          echo "$body" >>"$GITHUB_STEP_SUMMARY"
+          issue="$(scripts/chat-issue.sh service)"
+          gh issue comment "$issue" --body "$body"

@@ -29,7 +29,7 @@ Some people are just downright murderers – they do not look for the skill requ
 
 This tendency may only be taken by Evil characters.
 
-- Is automatically ‘ostracised’ within the Empire – meaning that they cannot buy equipment from the tavern, and other mercenaries are not outlawed for their death.
+- Is automatically ‘ostracised’ within the Empire – meaning that they cannot buy equipment from the tavern, and other mercenaries are not declared [Wolfshead](#basic-handbook:wolfshead) for their death.
 - Gains +1 cumulative Backstab – but to a maximum of 3.
 - 2/day Additional Stealth innate
 - 1/day Additional Greater Stealth innate

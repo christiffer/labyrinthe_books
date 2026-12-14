@@ -5,4 +5,4 @@ stats:
   T: 4
   Available To: "Any"
 description: |-
-  Allows the user to wear heavy armour, if was previously able to wear medium armour.
+  Allows the user to wear heavy armour, if was previously able to wear medium armour. Classes that may never acquire the ability to wear heavy armour, such as [Wayfinders](#wayfinder) and [Rogues](#rogue), cannot take this ability.

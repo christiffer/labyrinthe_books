@@ -68,7 +68,7 @@ tables:
   - title: Grey Knight Specialist Skills
     columns: ["", ""]
     rows:
-      - [Utilise Neutral Spirit Item, Weapon Mastery]
+      - [Utilise Neutral Spirit Item, 1st Weapon Mastery]
       - [Chosen of the Faithful, Enhanced Reflexes]
       - [Read Spirit Runes and Utilise Neutral Scrolls, ""]
 post_8th: |-

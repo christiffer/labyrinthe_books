@@ -98,7 +98,7 @@ tables:
   - title: Unholy Champion Specialist Skills
     columns: ["", ""]
     rows:
-      - [Utilise Evil Spirit Item, Weapon Mastery]
+      - [Utilise Evil Spirit Item, 1st Weapon Mastery]
       - [Make Poison, Enhanced Reflexes]
       - [Read Spirit Runes and Utilise Evil Scrolls, ""]
 post_8th: |-

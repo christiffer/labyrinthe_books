@@ -18,10 +18,10 @@ serves:
 
 # Chat server
 
-A remote [MCP](https://modelcontextprotocol.io) server: read-only, public, stateless. It answers assistants' tool calls from the [rules index](rules_index.md).
+A remote [MCP](https://modelcontextprotocol.io) server: read-only, public, stateless. It answers assistants' tool calls from the [rules index](rules_index.md). It runs on the homelab Kubernetes cluster (see [Deployment](deployment.md)).
 
 ## Protocol
-- **Streamable HTTP** at one URL (`https://<host>/mcp`). It is stateless (no session id) and answers every request with JSON, without SSE: every tool answers at once. This is the open standard that Claude, ChatGPT and other clients connect to (product `chat::connecting` 2).
+- **Streamable HTTP** at one URL (`https://<host>/mcp`). It is stateless (no session id) and answers every request with JSON, without SSE: every tool answers at once. This is the open standard that Claude, ChatGPT and other clients connect to (product `chat::connecting` 2). Being stateless, any replica can answer any request.
 - **No authentication.** No OAuth and no key (product `chat` 1, `chat::connecting` 1).
 - **Server instructions** (sent on `initialize`) tell the assistant to:
   - look rules up rather than answer from memory;
@@ -49,20 +49,21 @@ All tools are read-only (`readOnlyHint: true`) and take an optional `edition` (`
 - Errors are tool results with `isError: true` and a helpful message ("no book `wizard-grimoire`; did you mean `wizards-grimoire`?"), not protocol errors, so the assistant can recover.
 - Results are text (Markdown) with `structuredContent` alongside, for clients that use it.
 
+## Implementation
+- **Python 3.12**, the language of `scripts/`, using the official MCP Python SDK (`FastMCP` with `stateless_http=True, json_response=True`) served by uvicorn.
+- **The index is baked into the image** (`/srv/index/released`, `/srv/index/upcoming`) and loaded into memory at start-up: two editions of about 10–15 MB of text each. The search index (BM25, titles boosted) is built in memory at start-up from `entries.jsonl`, which takes seconds, so it needs no serialised format. The readiness probe passes only once both editions are loaded.
+- **Endpoints:**
+  - `/mcp`: the MCP endpoint.
+  - `/healthz`: liveness.
+  - `/readyz`: readiness. It returns the served commits, for the freshness check.
+  - `/metrics`: Prometheus metrics, served on a separate port that isn't exposed outside the cluster.
+- Code: `chat/` at the repository root (GPL-3.0-or-later, like the other code), with `pyproject.toml`, `src/labyrinthe_chat/`, `tests/` (pytest against a small fixture index), a `Dockerfile` and its own `README.md`. Its toolchain (uv) goes in a Devbox project of its own, `chat/devbox.json`, like `scripts/authoring/`, so the books' CI doesn't install it.
+
 ## Rate limiting (fair use)
 - Per client IP: about 60 requests a minute, with a burst of 20, generous for a person (product `chat::fair_use` 1). The numbers are to be tuned from real use.
-- Over the limit: HTTP 429 with `Retry-After`, and a tool error saying when to try again (`chat::fair_use` 2).
-- The counts live in the host's rate limiter, keyed by IP, for a minute. Nothing else is stored, and requests aren't logged with their arguments (`chat::fair_use` 3, `chat::finding` 3).
+- **Enforced at the ingress**, with the ingress controller's per-IP limits (e.g. ingress-nginx `limit-rpm` / `limit-burst-multiplier`). This keeps the counts out of the app and shares them across replicas. The client IP must be the real one: through a tunnel or proxy, the ingress must trust its forwarded-for header.
+- Over the limit: HTTP 429 with `Retry-After` (product `chat::fair_use` 2). An assistant shows the HTTP error rather than a tool message, which is acceptable for floods.
+- The counts live in the ingress's memory for a minute. Nothing else is stored. Access logs for `/mcp` are switched off or IP-anonymised, and the app logs no tool arguments (product `chat::fair_use` 3, `chat::finding` 3).
 
-## Hosting
-**Recommended: Cloudflare Workers**, TypeScript, with the official MCP TypeScript SDK.
-- The index is served as Workers static assets and read with the `ASSETS` binding. A Worker reads a book's entries on first use and keeps them in memory for the isolate's life.
-- The built-in rate-limiting binding does the fair-use limits.
-- Workers have no servers to run, and are fast worldwide. The free tier (100k requests a day) covers expected use, and the paid tier is $5 a month.
-- If the host is down, nothing else is affected (product `chat` 4, `chat::availability` 4).
-
-Alternatives considered:
-- **A Python server on a container host** (Fly.io, Cloud Run): it is the same language as `scripts/`, but it needs scale-to-zero cold starts or an always-on cost, and its own rate limiter.
-- **GitHub Pages alone:** it is free, but can't run code, and MCP needs a server.
-
-Code: `chat/` at the repository root (GPL-3.0-or-later, like the other code), with `wrangler.toml`, `src/`, tests (vitest against a small fixture index) and its own `README.md`. Its toolchain (Node, wrangler) goes in a Devbox project of its own, `chat/devbox.json`, like `scripts/authoring/`, so the books' CI doesn't install it.
+## Independence
+The books' build, releases and the site never call the server. If the homelab is down, only chat lookups stop (product `chat` 4, `chat::availability` 4).

@@ -25,30 +25,38 @@ flowchart LR
     src["books/ sources"] --> typst["Typst build<br>(PDFs, site)"]
     typst --> idx["Rules index<br>(per edition)"]
   end
-  idx -- "released: on release<br>upcoming: on push to main" --> srv
-  subgraph Host["Host"]
-    srv["Chat server<br>(MCP, Streamable HTTP)"]
+  idx -- "image with both editions<br>(on release, on push to main)" --> ghcr["GHCR"]
+  subgraph Homelab["Homelab Kubernetes"]
+    gitops["GitOps controller"] -- "pulls" --> ghcr
+    gitops --> srv["Chat server<br>(MCP, Streamable HTTP)"]
+    ing["Ingress<br>(TLS, rate limit)"] --> srv
   end
-  asst["Player's assistant<br>(Claude, ChatGPT, …)"] -- "search, read_entry, …" --> srv
+  asst["Player's assistant<br>(Claude, ChatGPT, …)"] -- "search, read_entry, …" --> ing
   srv -. "links" .-> site["Web site<br>(GitHub Pages)"]
-  mon["Monitoring"] -. "probes" .-> srv
+  mon["Probe<br>(GitHub Actions)"] -. "every 5 min" .-> ing
 ```
 
 | Component | Page | Serves |
 | --- | --- | --- |
 | Rules index | [rules_index.md](rules_index.md) | reading, browsing, finding, citations, references in chat, glossary |
 | Index publishing | [index_publishing.md](index_publishing.md) | editions, up to date, releases |
-| Chat server | [chat_server.md](chat_server.md) | connecting, finding, reading, browsing, citations, fair use, availability |
+| Chat server | [chat_server.md](chat_server.md) | connecting, finding, reading, browsing, editions, citations, fair use, availability |
 | Connect page | [connect_page.md](connect_page.md) | connecting, web site |
+| Deployment | [deployment.md](deployment.md) | availability, up to date, fair use, connecting |
 | Monitoring | [monitoring.md](monitoring.md) | availability, up to date |
 
 ### Principles
 1. **The books stay the single source.** The index is built from the same Typst build as the PDFs and the site, so an assistant reads what the books print. It isn't a second copy that someone edits.
 2. **Static first.** Everything that can be computed is computed in CI: text, links, pages, references, the search index. The server only looks things up, so it is small, cheap and has no database.
+5. **Portable hosting.** It runs on the homelab Kubernetes cluster for now. Only [Deployment](deployment.md) and its manifests know that, so moving it changes nothing else.
 3. **The books never depend on it.** If the chat server is down, a build, a release and the site carry on (product rule `books::chat` 4).
-4. **No personal data.** The server has no accounts, logs no questions, and keeps request counts only for rate limiting.
+4. **No personal data.** The server has no accounts and logs no questions, and the ingress keeps request counts only for rate limiting.
+
+### Decisions
+- **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Nothing goes live as a public service until it is formal.
+- **Host:** the homelab Kubernetes cluster, for now, at no cost to players (product `chat` 6).
 
 ### Open questions
-- **Rights:** The Labyrinthe Club's agreement to serve the rules to third-party assistants, before anything goes live.
-- **Host and cost:** who holds the hosting account. The recommendation, [Cloudflare Workers](chat_server.md#hosting), fits its free tier.
-- **Address:** a domain of the Club's, or the host's default (`*.workers.dev`).
+- **Address:** a domain of the Club's, or one of the homelab's.
+- The homelab specifics in [Deployment](deployment.md#open-questions).
+- **Upcoming links:** where an upcoming entry links ([Index publishing](index_publishing.md#upcoming-links)).

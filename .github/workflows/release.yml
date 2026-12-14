@@ -20,7 +20,8 @@ name: Release
 # So does the chat server (the `chat-image` job, chat-image.yml): its image is
 # rebuilt with the new rules index, and the homelab rolls it out (#506). If the
 # index fails to build, the PDFs and the site still go out, and the
-# `rules-index` job fails the run.
+# `rules-index` job fails the run. The `chat-schedules` job re-enables the chat
+# server's probe and report, which GitHub pauses after 60 days without activity.
 #
 # The notes list the pull requests merged since the previous release under each
 # book they change and under Framework (scripts/release-notes.sh, from the labels
@@ -203,3 +204,24 @@ jobs:
     uses: ./.github/workflows/chat-image.yml
     with:
       version: ${{ needs.release.outputs.version }}
+
+  chat-schedules:
+    # GitHub pauses a scheduled workflow after 60 days without activity in the
+    # repository, and the chat server's probe and report (chat-probe.yml,
+    # chat-report.yml) are scheduled. Each release turns them back on: the
+    # enable API does nothing to a workflow that is on. They stay idle until
+    # the repository variable CHAT_URL is set, which is their off switch.
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-enable the chat server's probe and report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for wf in chat-probe.yml chat-report.yml; do
+            gh api -X PUT "repos/$GH_REPO/actions/workflows/$wf/enable" ||
+              echo "::warning::Could not re-enable $wf (gh workflow enable $wf)."
+          done

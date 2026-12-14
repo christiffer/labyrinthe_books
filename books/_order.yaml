@@ -15,9 +15,8 @@
     - oraculum-insight
     - wizards-grimoire
     - words-from-above
-- group: Supplements
+- group: Guilds and faiths
   books:
-    - cities-and-wilds
     - divine-guidance
     - guild-directory
 - group: Source books
@@ -28,3 +27,6 @@
     - world-of-primus-book-two
     - world-of-primus-book-three
     - other-realms
+- group: Supplements
+  books:
+    - cities-and-wilds

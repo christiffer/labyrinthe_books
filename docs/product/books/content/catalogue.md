@@ -19,7 +19,7 @@ depends_on: []
 
 ## Overview
 
-The list of books, in groups of books that belong together (the core rules, the class books, the supplements, the source books), in reading order, and for each one its title, cover, source rulebook and chapters.
+The list of books, in groups of books that belong together (the core rules, the class books, the guilds and faiths, the source books, the supplements), in reading order, and for each one its title, cover, source rulebook and chapters.
 
 ## User stories
 

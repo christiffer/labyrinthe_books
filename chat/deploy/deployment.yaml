@@ -2,10 +2,7 @@
 # interrupt lookups. The image has the rules index built in; Argo CD Image
 # Updater pins `latest` to its digest (kustomization.yaml, #508).
 #
-# The image is private on GHCR. The kubelet pulls it with the Secret
-# `ghcr-pull` (kubernetes.io/dockerconfigjson, a token that can read the
-# package), which the homelab repository creates in this namespace; this
-# repository holds no credentials.
+# The image is public on GHCR, so it is pulled anonymously: no pull secret.
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -30,8 +27,6 @@ spec:
         app: labyrinthe-chat
     spec:
       automountServiceAccountToken: false
-      imagePullSecrets:
-        - name: ghcr-pull
       enableServiceLinks: false
       securityContext:
         runAsNonRoot: true

@@ -15,7 +15,7 @@ entries:
     description: 12Pts/mana-pt
   - title: Lembas Dependency
     stats:
-      Available To: Elf
+      Available To: Elf/Drave/Faerie
       Cost: 80
     description: |-
       Must eat at least eight lembas per day (or four per section on non- double-lengths), or loses all strength and two levels of life till next eats. Lembas now cure 3/3.

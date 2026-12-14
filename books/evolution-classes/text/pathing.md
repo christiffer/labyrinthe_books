@@ -71,6 +71,19 @@ A pathed character is able to cast a miracle which affects creatures equally bot
 
 The secondary power cost equals the cost to cast the miracle, so power reductions can be applied. Protection from Spirits for 0 spirits with certain conditions - in order to do this mantically the true cost must be matched *i.e. 3 mana*.
 
+**Casting Damage for Combined Magic and Spirit:** When casting a combined magical and spiritual spell or miracle, casting damage is calculated according to the power used.
+
+**Casting using mantic power:** When casting directly from a mantic power pool, the normal casting damage is doubled.
+
+**Casting using separate mana and spirits:** When a Priest/Wizard uses both mana and spirits to cast a combined effect, calculate casting damage separately for each powerbase:
+
+- Spiritual damage: 1 TBLP per spirit used.
+- Magical damage: TBLP equal to the casting damage for a spell of the relevant level, calculated using the character’s spellcasting levels.
+
+The total casting damage is the sum of both components. Any abilities that prevent or reduce casting damage apply to the relevant component as normal.
+
+**Power reductions:** Where an ability reduces the power cost of a combined magical and spiritual effect, the reduced cost applies equally to both powerbases. The cost of the second powerbase is equal to the modified cost of the first. Power reductions are applied before calculating any casting damage based on the power spent.
+
 Some notes about specific miracles:
 
 Casting a resurrection style ability on an Elven target requires the 'mantic miracle to be cast within 20' of the place where the Elf died, as its mystical life force rejoins the elements in that area. It doesn't matter if the remains have been brought out of the adventure, the Restore to Life must be cast in the location where the Elf died within the 20' limit.

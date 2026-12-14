@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/race.schema.json
+title: Angelsea
+description: |-
+  New characters from [Angelsea](#world-of-primus-book-two:angelsea) have stats as per a normal Labyrinthian human

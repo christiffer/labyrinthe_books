@@ -63,11 +63,13 @@
   stats:
     Available To: ALL Good
     Cost: 50*
+  description: This ability is a mantic effect; if used by somebody who is immune to magic or spirit it then becomes the powerbase they are not immune to.
 - title: Repel Good 1/day
   index: Repel Good
   stats:
     Available To: ALL Evil
     Cost: 40*
+  description: This ability is a mantic effect; if used by somebody who is immune to magic or spirit it then becomes the powerbase they are not immune to.
 - title: 3rd Extra Level of tblp/loc
   index: Extra TBLP/LOC!3rd Level
   stats:

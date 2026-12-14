@@ -48,7 +48,7 @@ Gains:
 - Gains Distillation and Potion Preserving skills – but solely for the purposes of Make Poison skill – should these skills already be possessed then no longer has to pay the additional grull cost to have these skills applied.
 - Due to constant handling of poisons and the like, suffers 50% less damage from baneful poison attacks. May buy Immunity to Poison at ½ published cost.
 - Herbal Infusion post-8th ability can now be purchased and at a 50% discount.
-- May take the multi class Very Well Equipped: Poison at a 33% discount.
+- May take the multi class Very Well Equipped: Poison at a 33% discount. This discount only applies to the base cost of the multi-class, not to any additional potions bought from it.
 
 ## Super Dabbler
 
@@ -78,7 +78,7 @@ Tinkers are wanderers and itinerants, moving from place to place – perhaps buy
 - Improvisation – after 5 minutes ‘foraging’ may create a makeshift weapon, either as any bladed weapon with –3 pts of base damage, or as any blunt weapon with no penalty. This is at ref’s discretion as to location – for example, it may well not be possible when locked in a cell. This ability may be used at will.
 - A Tinker given 2 minutes of Time In fiddling with a piece of master-crafted armour, can improve its durability, making it immune to Accuracy versus PAC. This is at will.
 - They may strike a Shatter blow against a normal non-supernatural object twice per day, after observing the object in question for at least 10 seconds.
-- They may buy the Very Well Equipped multi-class options at a 25% discount (round up).
+- They may buy the Very Well Equipped multi-class options at a 25% discount (round up). This discount only applies to the base cost of the multi-class, not to any additional potions bought from it.
 - They may buy any form of Cache innate as if they were 1000 pts higher for purposes of thresholds (i.e. they can buy Cache innates on Table 8 when they are 0 pts past 8th).
 - They may begin an adventure with any one of these:
   - A trusty, indestructible weapon (cf. ‘Well-Made Daggers’)

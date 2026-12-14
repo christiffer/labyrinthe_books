@@ -21,7 +21,7 @@ Two vantage points, because the server is on a homelab and its uplink is part of
 
 - The server exports `chat_tool_calls_total{tool, outcome}` (`ok`, `tool_error`, `server_error`) and `chat_tool_call_duration_seconds{tool}` (a histogram with a 2 s bucket). It exports no arguments and no IPs.
 - A good lookup is `ok` or `tool_error` (an unknown ref answered helpfully is a good answer) in under 2 s. Requests refused by the ingress's rate limit never reach the server, so they are in neither count.
-- Server metrics can't see an outage of the whole homelab or its uplink, so the **external probe** is the indicator of record. Every 5 minutes it calls `list_books`, `search` and `read_entry` on a known entry, and checks the answer and the time. The server's metrics show the error budget in detail, and the probe shows what players see.
+- Server metrics can't see an outage of the whole homelab or its uplink, so the **external probe** is the indicator of record. It samples: GitHub can delay or skip scheduled runs, so a missed run counts neither way, and an outage shorter than the gap between runs can be missed. Every 5 minutes it calls `list_books`, `search` and `read_entry` on a known entry, and checks the answer and the time. The server's metrics show the error budget in detail, and the probe shows what players see.
 - Recording rules and burn-rate alerts (1 h and 6 h) are a `PrometheusRule` in `chat/deploy/`. The homelab's Alertmanager has no receivers yet, so they show in Grafana and page no one. The probe writes its results to a long-lived issue, and a monthly workflow posts the 28-day figure there.
 
 ## Freshness

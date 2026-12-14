@@ -87,8 +87,10 @@ jobs:
           VERSION: ${{ steps.version.outputs.version }}
           DATE: ${{ steps.version.outputs.date }}
           # The chat server's address (a repository variable), once Rules in chat
-          # is live: the site then says how to connect an assistant (#509).
-          CHAT_URL: ${{ vars.CHAT_URL }}
+          # is live: the site then says how to connect an assistant (#509). Not
+          # for a pre-release, whose site would offer a server that answers
+          # from the latest release, not from this edition.
+          CHAT_URL: ${{ steps.version.outputs.prerelease == 'false' && vars.CHAT_URL || '' }}
         run: |
           STRICT=1 devbox run build
           # The site copies the PDFs just built rather than building them again,

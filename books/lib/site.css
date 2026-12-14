@@ -267,3 +267,5 @@ ol.paren > li::marker {
 .chat-url code { flex: 1 1 auto; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 4px; overflow-wrap: anywhere; }
 .chat-url .copy { padding: 0.5rem 1rem; border: 0; border-radius: 4px; background: var(--accent); color: #fff; cursor: pointer; font: inherit; }
 .chat-url .copy:hover { background: color-mix(in srgb, var(--accent), #000 20%); }
+.chat-url .copied { flex-basis: 100%; color: var(--muted); font-size: 0.9em; }
+.chat-url .copied:empty { display: none; }

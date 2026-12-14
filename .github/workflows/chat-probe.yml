@@ -1,0 +1,103 @@
+name: Chat server probe
+
+# Rules in chat's service levels, measured from outside the homelab
+# (docs/architecture/monitoring.md, #510). Every 5 minutes it calls the chat
+# server as a player's assistant would (scripts/chat_probe.py): a failed or
+# slow lookup fails the run, and the runs are the availability indicator of
+# record (chat-report.yml adds them up).
+#
+# It also watches freshness: when the server still serves an older edition an
+# hour after a release, it opens an issue (label chat-outage), and when a new
+# edition is served it notes on the service-levels issue (label chat-service)
+# how long that took. An outage opens one issue and closes it on recovery,
+# rather than one per run.
+#
+# Off until the repository variable CHAT_URL names the server
+# (https://rules.christiffer.com/mcp), i.e. until Rules in chat is live.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: chat-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: vars.CHAT_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      CHAT_URL: ${{ vars.CHAT_URL }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts/chat_probe.py
+          sparse-checkout-cone-mode: false
+
+      - name: Probe the chat server
+        id: probe
+        run: |
+          set +e
+          python3 -I scripts/chat_probe.py "$CHAT_URL" >"$RUNNER_TEMP/probe.json"
+          status=$?
+          set -e
+          jq . "$RUNNER_TEMP/probe.json"
+          {
+            echo "ok=$([[ $status == 0 ]] && echo true || echo false)"
+            echo "edition=$(jq -r '.edition // ""' "$RUNNER_TEMP/probe.json")"
+          } >>"$GITHUB_OUTPUT"
+          jq -r '"| Check | OK | Seconds | Error |\n|---|---|---|---|", (.checks[] | "| \(.name) | \(.ok) | \(.seconds) | \(.error // "") |")' \
+            "$RUNNER_TEMP/probe.json" >>"$GITHUB_STEP_SUMMARY"
+
+      - name: Open or close the outage issue
+        env:
+          OK: ${{ steps.probe.outputs.ok }}
+        run: |
+          gh label create chat-outage --color b60205 --description "Rules in chat: the chat server is down or stale" 2>/dev/null || true
+          open="$(gh issue list --label chat-outage --state open --search 'in:title "is failing"' --json number --jq '.[0].number // empty')"
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [[ "$OK" == false && -z "$open" ]]; then
+            gh issue create --label chat-outage --title "Rules in chat is failing lookups" \
+              --body "The probe (chat-probe.yml) failed at $(date -u '+%F %H:%M') UTC: $run_url. This issue closes when a probe passes again."
+          elif [[ "$OK" == true && -n "$open" ]]; then
+            gh issue close "$open" --comment "Recovered: a probe passed at $(date -u '+%F %H:%M') UTC ($run_url)."
+          fi
+
+      - name: Check the edition served
+        if: steps.probe.outputs.edition != ''
+        env:
+          SERVED: ${{ steps.probe.outputs.edition }}
+        run: |
+          release="$(gh api "repos/$GH_REPO/releases/latest" --jq '{tag: .tag_name, at: .published_at}')"
+          tag="$(jq -r .tag <<<"$release")" at="$(jq -r .at <<<"$release")"
+          age=$(( $(date -u +%s) - $(date -u -d "$at" +%s) ))
+          stale="$(gh issue list --label chat-outage --state open --search 'in:title "older edition"' --json number --jq '.[0].number // empty')"
+          if [[ "v${SERVED#v}" != "$tag" ]]; then
+            echo "Serving $SERVED; the latest release, $tag, was published ${age}s ago."
+            if (( age > 3600 )) && [[ -z "$stale" ]]; then
+              gh issue create --label chat-outage --title "Rules in chat serves an older edition than $tag" \
+                --body "An hour after $tag was released, the chat server still serves $SERVED. Check the image build (chat-image.yml) and the homelab's Image Updater. The target is 24 hours (product chat::freshness)."
+            fi
+            exit 0
+          fi
+          [[ -n "$stale" ]] && gh issue close "$stale" --comment "Now serving $tag."
+          # The first probe to see a new edition records how long it took.
+          gh label create chat-service --color 0e8a16 --description "Rules in chat: service levels" 2>/dev/null || true
+          issue="$(gh issue list --label chat-service --state open --json number --jq '.[0].number // empty')"
+          if [[ -z "$issue" ]]; then
+            issue="$(gh issue create --label chat-service --title "Rules in chat: service levels" \
+              --body "Availability (monthly, chat-report.yml) and the time each release took to reach chat (chat-probe.yml). Targets: 99% of lookups over 28 days; every release within 24 hours." | grep -o '[0-9]*$')"
+          fi
+          marker="<!-- freshness $tag -->"
+          if ! gh issue view "$issue" --json comments --jq '.comments[].body' | grep -qF "$marker"; then
+            gh issue comment "$issue" --body "$marker
+          **$tag** reached chat $(( age / 60 )) minutes after its release (target: 24 hours)."
+          fi

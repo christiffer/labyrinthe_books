@@ -1,0 +1,47 @@
+name: Chat server report
+
+# Rules in chat's availability over the last 28 days (#510): the share of the
+# probe's runs (chat-probe.yml) that passed, against the 99% target (product
+# chat::availability). Posted monthly on the service-levels issue (label
+# chat-service). Off until the repository variable CHAT_URL is set.
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+jobs:
+  report:
+    if: vars.CHAT_URL != ''
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Count the probe's runs
+        run: |
+          since="$(date -u -d '28 days ago' +%F)"
+          gh api --paginate "repos/$GH_REPO/actions/workflows/chat-probe.yml/runs?created=>=$since&per_page=100" \
+            --jq '.workflow_runs[] | select(.status == "completed") | .conclusion' >"$RUNNER_TEMP/runs.txt"
+          total="$(grep -cE '^(success|failure)$' "$RUNNER_TEMP/runs.txt" || true)"
+          passed="$(grep -c '^success$' "$RUNNER_TEMP/runs.txt" || true)"
+          if (( total == 0 )); then
+            echo "No probe runs since $since." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          pct="$(awk -v p="$passed" -v t="$total" 'BEGIN { printf "%.2f", 100 * p / t }')"
+          verdict="$(awk -v x="$pct" 'BEGIN { print (x >= 99 ? "meets" : "misses") }')"
+          body="**Availability, $since to $(date -u +%F):** $pct% of $total probes passed, which $verdict the 99% target. Each probe lists the books, searches and reads an entry, each within 2 seconds (chat-probe.yml)."
+          echo "$body" >>"$GITHUB_STEP_SUMMARY"
+          gh label create chat-service --color 0e8a16 --description "Rules in chat: service levels" 2>/dev/null || true
+          issue="$(gh issue list --label chat-service --state open --json number --jq '.[0].number // empty')"
+          if [[ -z "$issue" ]]; then
+            gh issue create --label chat-service --title "Rules in chat: service levels" \
+              --body "Availability (monthly, chat-report.yml) and the time each release took to reach chat (chat-probe.yml). Targets: 99% of lookups over 28 days; every release within 24 hours."$'\n\n'"$body"
+          else
+            gh issue comment "$issue" --body "$body"
+          fi

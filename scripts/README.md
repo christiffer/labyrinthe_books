@@ -15,6 +15,7 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `authoring.sh`: runs a tool that only authoring needs, ImageMagick (`magick`, also `devbox run magick`) or Ghostscript (`gs`), for book covers. They are pinned in `authoring/`, a Devbox project of their own, rather than in `devbox.json`, so that CI doesn't install and cache them (#99). Update them there: `devbox update --config scripts/authoring`.
 - `source.sh`: prints a book's source PDF as compact text, page by page, or a map of its pages (`devbox run source`).
 - `proof.sh` and `proof.py`: build a book and print the words that differ from the source pages it was transcribed from (`devbox run proof`).
+- `chat_probe.py`: probes the chat server (Rules in chat, #510) as an assistant would: lists the books, searches and reads a known entry, each within 2 seconds, and reads the edition it serves. Used by the `chat-probe.yml` workflow.
 - `targets.sh`: list the reference targets (slugs) of a book, for writing references (`devbox run targets`; see `books/lib/refs.typ`).
 - `next-version.sh`: prints the next release tag (used by the release workflow).
 - `pr-labels.sh`: prints the labels for a change, `book: <book>` per book it touches (or whose chapters include a file it changes, #161) and `framework` for anything else (used by the Label workflow).

@@ -7,11 +7,8 @@ options:
   - class: Assassin
     costs: [75, 150, 225, 300, 375, 500, 600, 750]
   - class: Disenchanter
-    costs: [40, 260, 330, 450, 610, 640]
-    notes: 1st Colour Grey; at the Wizard cost. Restrictions apply to the starting colour only
-  - class: Disenchanter
     costs: [160, 400, 480, 600, 760, 800]
-    notes: At the Wizard cost. Restrictions apply to the starting colour only; the second colouring may be any colour
+    notes: At the Wizard cost. The 2nd colour may be any colour
   - class: Focal Mage
     costs: [30, 50, 125, 375, 450, 540]
     notes: At the Wizard cost

@@ -17,10 +17,10 @@ The [chat server](chat_server.md) runs on the homelab Kubernetes cluster (k3s), 
 ## Pull, not push
 CI only pushes images to GHCR ([Index publishing](index_publishing.md)). The homelab's Argo CD syncs `chat/deploy/` from GitHub (anonymously, since the repository is public), and its Image Updater notices new images. So:
 - the cluster needs no inbound access from GitHub;
-- GitHub holds no cluster credentials, and the homelab holds only a read-only one for the image (below);
+- GitHub holds no cluster credentials, and the homelab holds none for GitHub: the repository and the image are both public;
 - a homelab outage doesn't fail the books' CI.
 
-The image's package is **private by design**: the homelab pulls it with its owner's credentials (a GitHub token with `read:packages` only), kept in the homelab as a pull secret for the `labyrinthe-chat` namespace and as Image Updater's registry credential for ghcr.io.
+The image's package is **public**, like the repository, the site and the PDFs, which publish the same rules: the kubelet and Image Updater pull it anonymously. GHCR makes a new package private, so its visibility is set to public once, by hand, after the first push.
 
 ## Rolling out a new image
 **Argo CD Image Updater**, installed in the homelab for this (and available to its other apps). CI pushes `sha-<code commit>-<edition>` and moves `latest` ([Index publishing](index_publishing.md)). Image Updater follows `latest` with the **`digest`** strategy: when the digest behind `latest` changes, it sets the Application's image to `ghcr.io/christiffer/labyrinthe-chat:latest@sha256:…`, and Argo CD rolls it out.

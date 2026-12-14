@@ -21,7 +21,7 @@ depends_on: []
 
 ## Overview
 
-Through a chat assistant, every reference is a link to the rule on the site, which the assistant can follow. The assistant can also ask what else points at a rule.
+Through a chat assistant, every reference to a rule in a book on the site is a link that the assistant can follow. The assistant can also ask what else points at a rule.
 
 ## User stories
 
@@ -30,7 +30,7 @@ Through a chat assistant, every reference is a link to the rule on the site, whi
 
 ## Business rules
 
-1. Every reference the books print can be followed, within a book or across books.
+1. Every reference to a rule in a book on the site can be followed, within a book or across books. A reference to a book not converted yet, or to a publication outside the rulebooks, is plain text, as in the books.
 2. What points at a rule is listed across every book.
 
 ## Uses

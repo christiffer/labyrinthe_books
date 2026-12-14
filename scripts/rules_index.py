@@ -6,9 +6,12 @@ entry the chat server reads, from the web site's HTML and `typst eval`.
 
 --site     a built site (scripts/site.sh). Each target is an empty
            <div id="<slug>" class="anchor"> just before its heading, or in the
-           first cell of its row in a post-8th table (books/lib/refs.typ).
+           first cell of its row in a post-8th table (books/lib/refs.typ); the
+           nth target of a slug is "<slug>~n", and an entry's own `id`, after
+           its heading, has the class "anchor alias".
 --queries  <book>.json per book: `typst eval` of each target's metadata and
-           its page in the PDF, with the chapter markers (scripts/rules-index.sh).
+           its page in the PDF, with the chapter markers (scripts/rules-index.sh),
+           matched to the site's anchors by slug and n.
 --books    the books in order (default: every <book>.json, sorted).
 
 Writes to --out: manifest.json, books.json, entries.jsonl, refs_in.json and
@@ -94,14 +97,22 @@ def is_anchor(n):
 
 # --- Markdown ---------------------------------------------------------------
 
+# Elements that start a block of their own; anything else is inline.
+BLOCK = {"p", "div", "section", "figure", "table", "ul", "ol", "li", "blockquote", "details", "nav"} | {f"h{i}" for i in range(1, 7)}
+# Invisible characters Typst writes (a zero-width space after "pts*", …).
+INVISIBLE = re.compile("[​‌‍⁠﻿]")
+
+
+def is_block(n):
+    return isinstance(n, Node) and n.tag in BLOCK and not is_anchor(n)
+
 
 class Renderer:
     """Renders HTML as Markdown. Links within the site become absolute URLs,
-    with Typst's "loc-n" ids replaced by the target's slug where known."""
+    with Typst's "loc-n" ids replaced by the id of the target's anchor."""
 
-    def __init__(self, page_url, loc_slugs):
-        self.page_url, self.loc_slugs = page_url, loc_slugs
-        self.links = []  # (book, slug) of each reference
+    def __init__(self, page_url, loc_ids):
+        self.page_url, self.loc_ids = page_url, loc_ids
 
     def href(self, h):
         if re.match(r"^[a-z]+:", h):
@@ -112,18 +123,23 @@ class Renderer:
         )
         url = normalise(url)
         if frag:
-            frag = self.loc_slugs.get((page_key(url), frag), frag)
-            self.links.append((page_key(url), frag))
-            url += "#" + frag
+            url += "#" + self.loc_ids.get((page_key(url), frag), frag)
         return url
+
+    def text(self, s):
+        return INVISIBLE.sub("", s).replace("*", r"\*")
 
     def inline(self, n):
         if isinstance(n, str):
-            return re.sub(r"\s+", " ", n.replace("*", r"\*"))
+            return re.sub(r"\s+", " ", self.text(n))
         if is_anchor(n) or n.get("data-pagefind-ignore") is not None:
             return ""
-        inner = "".join(self.inline(c) for c in n.children)
         t = n.tag
+        if t in ("ul", "ol"):
+            return "\n" + self.list(n) + "\n"
+        if t == "table":
+            return "\n\n" + self.table(n) + "\n\n"
+        inner = "".join(self.inline(c) for c in n.children)
         if t == "br":
             return "\\\n"
         if t in ("strong", "b"):
@@ -136,61 +152,99 @@ class Renderer:
             return "[figure]"
         if t == "img":
             return f"[image: {n.get('alt')}]" if n.get("alt") else "[image]"
-        if t in ("p", "div") and n.parent is not None:
+        if t in BLOCK:
             # Block content inside a cell or a list item.
-            return inner.strip() + "\n\n"
+            return "\n\n" + inner.strip() + "\n\n"
         return inner
+
+    def list(self, n):
+        """A list, an item to a line ("- " or "1. "), nested lists indented."""
+        items = [c for c in n.children if isinstance(c, Node) and c.tag == "li"]
+        out = []
+        for i, li in enumerate(items):
+            mark = f"{i + 1}." if n.tag == "ol" else "-"
+            body = clean("".join(self.inline(c) for c in li.children))
+            body = re.sub(r"\n+", "\n", body).replace("\n", "\n  ")
+            out.append(f"{mark} {body}")
+        return "\n".join(out)
 
     def block(self, n):
         """Markdown for a block element (no anchors inside)."""
         if isinstance(n, str):
-            s = re.sub(r"\s+", " ", n).strip()
-            return s.replace("*", r"\*")
+            return clean(self.inline(n))
         t = n.tag
         if is_anchor(n):
             return ""
         if re.fullmatch(r"h[1-6]", t):
-            return "#" * int(t[1]) + " " + self.inline(n).strip()
+            return "#" * int(t[1]) + " " + clean(self.inline(n))
         if t == "table":
             return self.table(n)
         if t in ("ul", "ol"):
-            out = []
-            for i, li in enumerate(c for c in n.children if isinstance(c, Node) and c.tag == "li"):
-                mark = f"{i + 1}." if t == "ol" else "-"
-                body = clean(self.inline(li)).replace("\n", "\n   ")
-                out.append(f"{mark} {body}")
-            return "\n".join(out)
+            return self.list(n)
         if t == "blockquote":
             return "\n".join("> " + l for l in clean(self.blocks(n.children)).split("\n"))
-        if t == "p":
-            return clean(self.inline(n))
         if t == "svg":
             return "[figure]"
-        if t in ("div", "section", "figure", "span", "em"):
+        if t in ("div", "section", "figure", "li"):
             return self.blocks(n.children)
         return clean(self.inline(n))
 
     def blocks(self, nodes):
-        return "\n\n".join(b for b in (self.block(c) for c in nodes) if b.strip())
+        """Block elements apart, each run of inline content between them one
+        paragraph."""
+        out, run = [], []
+
+        def flush():
+            s = clean("".join(self.inline(x) for x in run))
+            run.clear()
+            if s:
+                out.append(s)
+
+        for c in nodes:
+            if is_block(c):
+                flush()
+                b = self.block(c)
+                if b.strip():
+                    out.append(b)
+            else:
+                run.append(c)
+        flush()
+        return "\n\n".join(out)
 
     def cell(self, c, paragraphs=False):
         s = clean(self.inline(c))
         if paragraphs:
             return s
-        return s.replace("\n\n", " ").replace("\\\n", " ").replace("\n", " ").replace("|", r"\|")
+        # A pipe table's cell is one line: its lines and list items as <br>.
+        s = s.replace("|", r"\|").replace("\\\n", "\n")
+        return re.sub(r"\n+", "<br>", s)
 
     def table(self, n):
-        rows = list(n.find_all(lambda x: x.tag == "tr"))
-        grid = [[c for c in r.children if isinstance(c, Node) and c.tag in ("td", "th")] for r in rows]
+        grid = [cells(r) for r in rows(n)]
         spans = any(c.get("colspan") or c.get("rowspan") for r in grid for c in r)
         widths = {len(r) for r in grid}
-        if not spans and len(widths) == 1 and grid:
+        header = bool(grid) and bool(grid[0]) and all(c.tag == "th" for c in grid[0])
+        if header and not spans and len(widths) == 1:
             head = [self.cell(c) for c in grid[0]]
             out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
             out += ["| " + " | ".join(self.cell(c) for c in r) + " |" for r in grid[1:]]
             return "\n".join(out)
-        # A table with merged cells (a spell's stats): a line per row.
+        # A table with merged cells (a spell's stats) or no header row: a line
+        # per row.
         return "\n".join(" · ".join(x for x in (self.cell(c, True) for c in r) if x) for r in grid)
+
+
+def rows(table):
+    """A table's own rows, not those of a table in one of its cells."""
+    for c in table.children:
+        if isinstance(c, Node) and c.tag == "tr":
+            yield c
+        elif isinstance(c, Node) and c.tag in ("thead", "tbody", "tfoot"):
+            yield from (r for r in c.children if isinstance(r, Node) and r.tag == "tr")
+
+
+def cells(row):
+    return [c for c in row.children if isinstance(c, Node) and c.tag in ("td", "th")]
 
 
 def unbold(s):
@@ -206,6 +260,8 @@ def wrap(mark, s):
 
 def clean(s):
     s = re.sub(r"[ \t]+\n", "\n", s)
+    # A line break that ends a paragraph breaks nothing.
+    s = re.sub(r"(?:\\\n[ \t]*)+(?=\n|$)", "\n", s)
     s = re.sub(r"\n{3,}", "\n\n", s)
     return s.strip()
 
@@ -226,48 +282,108 @@ def page_key(url):
     return m.group(1) if m else url
 
 
+def flatten(node):
+    """Every element and non-blank text under node, in document order."""
+    for c in node.children:
+        if isinstance(c, Node):
+            yield c
+            yield from flatten(c)
+        elif c.strip():
+            yield c
+
+
+def loc_targets(root):
+    """Typst's "loc-n" ids on a page, each to the id of the anchor it stands
+    for: an empty <span id="loc-n"> just before the anchor (a link to a
+    target's label), or a heading's own id (the anchors just before it)."""
+    nodes = list(flatten(root))
+    out = {}
+    for i, n in enumerate(nodes):
+        if not isinstance(n, Node) or not (n.get("id") or "").startswith("loc-"):
+            continue
+        found = None
+        if re.fullmatch(r"h[1-6]", n.tag):
+            j = i - 1
+            while j >= 0 and is_loc_span(nodes[j]):
+                j -= 1
+            if j >= 0 and is_anchor(nodes[j]):
+                found = nodes[j].get("id")
+        elif n.tag == "span" and not n.children:
+            j = i + 1
+            while j < len(nodes) and is_loc_span(nodes[j]):
+                j += 1
+            if j < len(nodes) and is_anchor(nodes[j]):
+                found = nodes[j].get("id")
+        if found:
+            out[n.get("id")] = found
+    return out
+
+
+def is_loc_span(n):
+    return isinstance(n, Node) and n.tag == "span" and not n.children and (n.get("id") or "").startswith("loc-")
+
+
+def split_id(html_id):
+    """(slug, n) from an anchor's id: "<slug>" or "<slug>~n" (refs.typ)."""
+    s, _, n = html_id.partition("~")
+    return s, int(n) if n else 1
+
+
 # --- Entries ----------------------------------------------------------------
 
 
 def events(node, r):
-    """The chapter's content as a flat list of events: ("anchor", slug),
-    ("heading", level, title), ("text", markdown) and ("row", slugs, title,
-    markdown) for a row of a post-8th table."""
+    """The chapter's content as a flat list of events: ("anchor", id),
+    ("alias", id) for an entry's own id after its heading, ("heading", level,
+    title), ("text", markdown) and ("row", ids, title, markdown) for a row of
+    a post-8th table."""
+    run = []
+
+    def flush():
+        b = r.blocks(run)
+        run.clear()
+        if b.strip():
+            yield ("text", b)
+
     for c in node.children:
         if isinstance(c, str):
-            if c.strip():
-                yield ("text", r.block(c))
+            run.append(c)
             continue
         if c.get("data-pagefind-ignore") is not None or c.tag in ("details", "nav", "script"):
             continue
+        has_targets = c.find(lambda x: is_anchor(x) or re.fullmatch(r"h[1-6]", x.tag))
+        if not is_block(c) and not is_anchor(c) and not has_targets:
+            run.append(c)
+            continue
+        yield from flush()
         if is_anchor(c):
-            yield ("anchor", c.get("id"))
+            yield ("alias" if "alias" in c.classes else "anchor", c.get("id"))
         elif re.fullmatch(r"h[1-6]", c.tag):
             yield ("heading", int(c.tag[1]), clean(r.inline(c)))
         elif c.tag == "table" and c.find(is_anchor):
             yield from table_rows(c, r)
-        elif c.tag in ("div", "section") and c.find(lambda x: is_anchor(x) or re.fullmatch(r"h[1-6]", x.tag)):
+        elif has_targets:
             yield from events(c, r)
         else:
             b = r.block(c)
             if b.strip():
                 yield ("text", b)
+    yield from flush()
 
 
 def table_rows(table, r):
     """A post-8th table's rows, each anchored row with the unanchored rows
     after it (the other classes of a merged description)."""
-    rows = list(table.find_all(lambda x: x.tag == "tr"))
-    head = [unbold(r.cell(c)) for c in rows[0].children if isinstance(c, Node) and c.tag in ("th", "td")]
+    rs = list(rows(table))
+    head = [unbold(r.cell(c)) for c in cells(rs[0])]
     groups = []
-    for row in rows[1:]:
-        cells = [c for c in row.children if isinstance(c, Node) and c.tag in ("td", "th")]
-        slugs = [a.get("id") for a in row.find_all(is_anchor)]
-        if slugs or not groups:
-            groups.append((slugs, [cells]))
+    for row in rs[1:]:
+        ids = [a.get("id") for a in row.find_all(is_anchor)]
+        if ids or not groups:
+            groups.append((ids, [cells(row)]))
         else:
-            groups[-1][1].append(cells)
-    for slugs, grid in groups:
+            groups[-1][1].append(cells(row))
+    for ids, grid in groups:
         first = grid[0]
         named = dict(zip(head, first))
         title = unbold(clean(r.inline(named.get("Title", first[0]))))
@@ -279,119 +395,115 @@ def table_rows(table, r):
                 parts.append(d)
         others = [h for h in head if h not in ("Title", "Description")]
         lines = []
-        for i, cells in enumerate(grid):
+        for i, cs in enumerate(grid):
             if i == 0:
                 vals = [r.cell(named[h]) for h in others if h in named]
             else:
-                vals = [r.cell(c) for c in cells][-len(others):]
+                vals = [r.cell(c) for c in cs][-len(others):]
             lines.append("- " + "; ".join(f"{h}: {v}" for h, v in zip(others, vals)))
         parts.append("\n".join(lines))
-        yield ("row", slugs, title, "\n\n".join(parts))
+        yield ("row", ids, title, "\n\n".join(parts))
 
 
 def targets(query):
-    """(slug, kind, page) of each target in a book's `typst eval` output,
-    leaving out the index chapter's, which is only in the PDF."""
-    chapter = None
+    """(slug, n, kind, page) of each target in a book's `typst eval` output,
+    the nth of its slug in the book, leaving out the index chapter's, which
+    is only in the PDF (so not counted by the site's anchors either)."""
+    chapter, seen = None, {}
     for value, page in query:
         if "chapter" in value:
             chapter = value["chapter"]
         elif chapter != "index":
-            yield value["anchor"], value.get("kind", "heading"), page
+            s = value["anchor"]
+            seen[s] = seen.get(s, 0) + 1
+            yield s, seen[s], value.get("kind", "heading"), page
 
 
-def book_entries(book, chapters, site, site_url, query, loc_slugs, renderer_links):
-    kinds, pages = {}, {}
-    for slug, kind, page in targets(query):
-        kinds.setdefault(slug, kind)
-        pages.setdefault(slug, page)
-    entries, seen_refs = [], {}
+def html_id(slug, n):
+    return slug if n == 1 else f"{slug}~{n}"
+
+
+def book_entries(book, chapters, pages, site_url, query):
+    """A book's entries, from its chapters' parsed pages."""
+    records = {(s, n): (kind, page) for s, n, kind, page in targets(query)}
+    entries = []
     for ch in chapters:
-        path = site / book / f"{ch}.html"
-        if not path.exists():
+        if ch not in pages:
             continue
-        main = parse(path).find(lambda n: n.tag == "main")
+        main = pages[ch].find(lambda n: n.tag == "main")
         page = main.find(lambda n: "page" in n.classes) or main
         url = f"{site_url}{book}/{ch}.html"
-        r = Renderer(url, loc_slugs)
+        r = Renderer(url, LOC_IDS)
         stack = []  # open heading entries, innermost last
         pending, current = [], None
+        chapter_title = None
 
-        def new_entry(slugs, title, level, chapter_title):
-            ref = f"{book}:{slugs[0]}"
-            n = seen_refs[ref] = seen_refs.get(ref, 0) + 1
-            if n > 1:
-                # A title two targets share: refs.typ can't link to either,
-                # but each is still an entry.
-                ref += f"~{n}"
+        def new_entry(ids, title, level):
+            kind, pdf_page = records.get(split_id(ids[0]), ("heading", None))
             e = {
-                "ref": ref,
-                "aliases": [f"{book}:{s}" for s in slugs[1:]],
+                "_ids": list(ids),
+                "_parent": stack[-1] if stack else None,
+                "_children": [],
                 "book": book,
                 "chapter": chapter_title,
                 "title": title,
-                "kind": kinds.get(slugs[0], "heading"),
+                "kind": kind,
                 "level": level,
-                "url": f"{url}#{slugs[0]}",
-                "pdf_page": pages.get(slugs[0]),
-                "parent": stack[-1]["ref"] if stack else None,
-                "children": [],
+                "_page": url,
+                "pdf_page": pdf_page,
                 "text": "",
-                "_links": [],
             }
-            if e["parent"]:
-                stack[-1]["children"].append(e["ref"])
+            if e["_parent"]:
+                e["_parent"]["_children"].append(e)
             entries.append(e)
             return e
 
-        chapter_title = None
-        evs = list(events(page, r))
-        i = 0
-        while i < len(evs):
-            ev = evs[i]
-            if ev[0] == "anchor":
+        for ev in events(page, r):
+            if ev[0] == "alias" and current is not None:
+                current["_ids"].append(ev[1])
+            elif ev[0] in ("anchor", "alias"):
                 pending.append(ev[1])
             elif ev[0] == "heading":
                 level, title = ev[1], ev[2]
                 if chapter_title is None:
                     chapter_title = title
-                # Anchors just after the heading (an entry's `id`) are its aliases.
-                # Not when another heading follows them: they are its own.
-                j = i + 1
-                while j < len(evs) and evs[j][0] == "anchor":
-                    j += 1
-                if j >= len(evs) or evs[j][0] != "heading":
-                    pending += [ev[1] for ev in evs[i + 1 : j]]
-                    i = j - 1
                 while stack and stack[-1]["level"] >= level:
                     stack.pop()
                 if pending:
-                    current = new_entry(pending, title, level, chapter_title)
+                    current = new_entry(pending, title, level)
                     stack.append(current)
                 else:
                     current = None  # a heading that isn't a target (the chapter's title)
                 pending = []
             elif ev[0] == "row":
-                _, slugs, title, md = ev
-                links_before = len(r.links)
-                e = new_entry(slugs, title, (stack[-1]["level"] + 1) if stack else 7, chapter_title)
+                _, ids, title, md = ev
+                e = new_entry(ids, title, (stack[-1]["level"] + 1) if stack else 7)
                 e["text"] = md
-                e["_links"] = r.links[links_before:]
                 pending = []
             elif ev[0] == "text":
                 if pending:
                     # A target that isn't followed by a heading: it starts here.
-                    current = new_entry(pending, pending[0], 7, chapter_title)
+                    current = new_entry(pending, pending[0], 7)
                     pending = []
                 if current is not None:
                     current["text"] = (current["text"] + "\n\n" + ev[1]).strip()
-            i += 1
-        renderer_links.extend(r.links)
-        # Each entry's references: the links in its own text.
-        for e in entries:
-            if e["book"] == book and not e["_links"] and e["text"]:
-                e["_links"] = [(page_key(u), f) for u, f in re.findall(r"\]\(([^)#]+)#([^)]+)\)", e["text"])]
+
+    # Each entry's ref: its own `id` or heading label where it has one (a
+    # slug of its own, unlike a title the book may use twice), else its title's.
+    for e in entries:
+        ids = e["_ids"]
+        own = next((i for i in ids[1:] if "~" not in i), ids[0])
+        e["ref"] = f"{book}:{own}"
+        e["aliases"] = [f"{book}:{i}" for i in ids if i != own]
+        e["url"] = f"{e.pop('_page')}#{own}"
+    for e in entries:
+        p = e.pop("_parent")
+        e["parent"] = p["ref"] if p else None
+        e["children"] = [c["ref"] for c in e.pop("_children")]
     return entries
+
+
+LOC_IDS = {}  # (page, "loc-n") → the id of its target's anchor
 
 
 def main():
@@ -405,7 +517,7 @@ def main():
     ap.add_argument("--commit", default="")
     ap.add_argument("--site-url", required=True)
     ap.add_argument("--glossary", type=pathlib.Path)
-    ap.add_argument("--strict", action="store_true", help="fail when a target has no entry")
+    ap.add_argument("--strict", action="store_true", help="fail when a target has no entry, an anchor is no target or a link to the site doesn't resolve")
     a = ap.parse_args()
     site_url = a.site_url.rstrip("/") + "/"
     books = a.books or sorted(p.stem for p in a.queries.glob("*.json"))
@@ -433,37 +545,37 @@ def main():
             }
         )
 
-    # Typst's "loc-n" ids, per page, mapped to the slug of the anchor beside them.
-    loc_slugs = {}
+    # Every chapter's page, parsed once, and Typst's "loc-n" ids on it.
+    pages = {}
     for book in books:
+        pages[book] = {}
         for ch in chapters[book]:
             p = a.site / book / f"{ch}.html"
-            if not p.exists():
-                continue
-            text = p.read_text(encoding="utf-8")
-            key = f"{book}/{ch}.html"
-            for m in re.finditer(r'<span id="(loc-\d+)"></span><div id="([^"]+)" class="anchor">', text):
-                loc_slugs[(key, m.group(1))] = m.group(2)
-            for m in re.finditer(r'<div id="([^"]+)" class="anchor"></div>(?:<div id="[^"]+" class="anchor"></div>)*<h[1-6] id="(loc-\d+)"', text):
-                loc_slugs[(key, m.group(2))] = m.group(1)
+            if p.exists():
+                pages[book][ch] = parse(p)
+                for loc, target in loc_targets(pages[book][ch]).items():
+                    LOC_IDS[(f"{book}/{ch}.html", loc)] = target
 
-    entries, links = [], []
+    entries, queries = [], {}
     for book in books:
-        query = json.loads((a.queries / f"{book}.json").read_text())
-        entries += book_entries(book, chapters[book], a.site, site_url, query, loc_slugs, links)
+        queries[book] = json.loads((a.queries / f"{book}.json").read_text())
+        entries += book_entries(book, chapters[book], pages[book], site_url, queries[book])
 
-    # Refs: (page, slug) → the entry's ref, for refs_out / refs_in.
-    by_page_slug = {}
+    # Each entry's references: the links in its text to an anchor on the site.
+    by_anchor = {}  # (page, anchor id) → the entry's ref
     for e in entries:
         key = page_key(e["url"])
         for ref in [e["ref"]] + e["aliases"]:
-            by_page_slug[(key, ref.split(":", 1)[1])] = e["ref"]
-    refs_in = {}
+            by_anchor[(key, ref.split(":", 1)[1])] = e["ref"]
+    refs_in, unresolved = {}, []
+    link = re.compile(r"\]\((" + re.escape(site_url) + r"[^)\s#]*)#([^)\s]+)\)")
     for e in entries:
         outs = []
-        for key, slug in e.pop("_links"):
-            ref = by_page_slug.get((key, slug))
-            if ref and ref != e["ref"] and ref not in outs:
+        for url, frag in link.findall(e["text"]):
+            ref = by_anchor.get((page_key(url), frag))
+            if ref is None:
+                unresolved.append(f"{e['ref']}: {url}#{frag}")
+            elif ref != e["ref"] and ref not in outs:
                 outs.append(ref)
                 refs_in.setdefault(ref, []).append(e["ref"])
         e["refs_out"] = outs
@@ -513,17 +625,24 @@ def main():
         )
     )
 
-    # Every target the books declare should be an entry.
-    missing = []
+    # Every target the books declare should be an entry, and every anchor on
+    # the site a target (else the site's ids and the PDF's targets disagree).
+    missing, unknown = [], []
     for book in books:
-        query = json.loads((a.queries / f"{book}.json").read_text())
-        declared = {slug for slug, _, _ in targets(query)}
+        declared = {html_id(s, n) for s, n, _, _ in targets(queries[book])}
         found = {r.split(":", 1)[1] for e in entries if e["book"] == book for r in [e["ref"]] + e["aliases"]}
         missing += [f"{book}:{s}" for s in sorted(declared - found)]
-    print(f"rules index: {len(entries)} entries in {len(books)} books, {len(missing)} targets missing", file=sys.stderr)
-    for m in missing[:50]:
-        print(f"  missing: {m}", file=sys.stderr)
-    return 1 if missing and a.strict else 0
+        unknown += [f"{book}:{s}" for s in sorted(found - declared)]
+    left = [f"{e['ref']}: #loc-" for e in entries if "#loc-" in e["text"]]
+    print(
+        f"rules index: {len(entries)} entries in {len(books)} books, {len(missing)} targets missing, "
+        f"{len(unknown)} anchors not targets, {len(unresolved)} links unresolved, {len(left)} with #loc- ids",
+        file=sys.stderr,
+    )
+    for label, items in (("missing", missing), ("not a target", unknown), ("unresolved", unresolved), ("loc id", left)):
+        for m in items[:20]:
+            print(f"  {label}: {m}", file=sys.stderr)
+    return 1 if a.strict and (missing or unknown or unresolved or left) else 0
 
 
 if __name__ == "__main__":

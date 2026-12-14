@@ -2,15 +2,29 @@ name: Chat server probe
 
 # Rules in chat's service levels, measured from outside the homelab
 # (docs/architecture/monitoring.md, #510). Every 5 minutes it calls the chat
-# server as a player's assistant would (scripts/chat_probe.py): a failed or
-# slow lookup fails the run, and the runs are the availability indicator of
-# record (chat-report.yml adds them up).
+# server as a player's assistant would (scripts/chat_probe.py). The run's
+# conclusion is the probe's result and nothing else: the issue steps can't
+# fail it (continue-on-error), and the last step fails the run when the probe
+# failed. So the scheduled runs are the availability indicator of record
+# (chat-report.yml adds them up).
 #
-# It also watches freshness: when the server still serves an older edition an
-# hour after a release, it opens an issue (label chat-outage), and when a new
-# edition is served it notes on the service-levels issue (label chat-service)
-# how long that took. An outage opens one issue and closes it on recovery,
-# rather than one per run.
+# Outages: two failed probes in a row open an issue (label chat-outage), and a
+# passing probe closes it. One that closed within the last 24 hours is
+# reopened instead, so a flapping server keeps one issue
+# (scripts/chat-issue.sh).
+#
+# Freshness: when the server still serves an older edition an hour after a
+# release, it opens an issue (chat-outage) that closes once the release is
+# served. Only releases with a rules index (rules-index-<version>.zip) count,
+# since the image is built from it. When a new edition is first served it
+# notes on the service-levels issue (label chat-service) how long it took
+# after the release. Each run keeps its result as an artifact (probe, kept a
+# day) so that the next can tell when the edition changed.
+#
+# GitHub pauses scheduled workflows after 60 days without activity in the
+# repository. A release re-enables this one (release.yml), and the monthly
+# report (chat-report.yml) gives the date of the last probe, so a pause shows.
+# To restart it by hand: gh workflow enable chat-probe.yml.
 #
 # Off until the repository variable CHAT_URL names the server
 # (https://rules.christiffer.com/mcp), i.e. until Rules in chat is live.
@@ -21,6 +35,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   issues: write
 
 concurrency:
@@ -36,10 +51,13 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       CHAT_URL: ${{ vars.CHAT_URL }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: scripts/chat_probe.py
+          sparse-checkout: |
+            scripts/chat_probe.py
+            scripts/chat-issue.sh
           sparse-checkout-cone-mode: false
 
       - name: Probe the chat server
@@ -53,51 +71,111 @@ jobs:
           {
             echo "ok=$([[ $status == 0 ]] && echo true || echo false)"
             echo "edition=$(jq -r '.edition // ""' "$RUNNER_TEMP/probe.json")"
+            echo "at=$(jq -r '.at // ""' "$RUNNER_TEMP/probe.json")"
+            echo "failed=$(jq -r '[.checks[] | select(.ok | not) | "\(.name) (\(.error // "failed"))"] | join(", ")' "$RUNNER_TEMP/probe.json")"
           } >>"$GITHUB_OUTPUT"
           jq -r '"| Check | OK | Seconds | Error |\n|---|---|---|---|", (.checks[] | "| \(.name) | \(.ok) | \(.seconds) | \(.error // "") |")' \
             "$RUNNER_TEMP/probe.json" >>"$GITHUB_STEP_SUMMARY"
 
+      - name: Keep the result for the next probe
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: probe
+          path: ${{ runner.temp }}/probe.json
+          retention-days: 1
+
+      - name: Read the previous probe
+        id: prev
+        continue-on-error: true
+        run: |
+          # The last scheduled run that finished with a result (not cancelled
+          # or skipped): its conclusion is its probe's.
+          prev="$(gh api "repos/$GH_REPO/actions/workflows/chat-probe.yml/runs?event=schedule&status=completed&per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and (.conclusion | IN(\"success\", \"failure\", \"timed_out\", \"startup_failure\")))] | .[0] // empty | \"\(.id) \(.conclusion)\"")"
+          read -r id conclusion <<<"$prev" || true
+          echo "conclusion=${conclusion:-}" >>"$GITHUB_OUTPUT"
+          echo "Previous probe: ${id:-none} (${conclusion:-no result})"
+          if [[ -n "${id:-}" ]] && gh run download "$id" -n probe -D "$RUNNER_TEMP/prev" 2>/dev/null; then
+            {
+              echo "edition=$(jq -r '.edition // ""' "$RUNNER_TEMP/prev/probe.json")"
+              echo "at=$(jq -r '.at // ""' "$RUNNER_TEMP/prev/probe.json")"
+            } >>"$GITHUB_OUTPUT"
+          fi
+
       - name: Open or close the outage issue
+        continue-on-error: true
         env:
           OK: ${{ steps.probe.outputs.ok }}
+          AT: ${{ steps.probe.outputs.at }}
+          FAILED: ${{ steps.probe.outputs.failed }}
+          PREV: ${{ steps.prev.outputs.conclusion }}
         run: |
-          gh label create chat-outage --color b60205 --description "Rules in chat: the chat server is down or stale" 2>/dev/null || true
-          open="$(gh issue list --label chat-outage --state open --search 'in:title "is failing"' --json number --jq '.[0].number // empty')"
-          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-          if [[ "$OK" == false && -z "$open" ]]; then
-            gh issue create --label chat-outage --title "Rules in chat is failing lookups" \
-              --body "The probe (chat-probe.yml) failed at $(date -u '+%F %H:%M') UTC: $run_url. This issue closes when a probe passes again."
-          elif [[ "$OK" == true && -n "$open" ]]; then
-            gh issue close "$open" --comment "Recovered: a probe passed at $(date -u '+%F %H:%M') UTC ($run_url)."
+          if [[ "$OK" == true ]]; then
+            for n in $(gh issue list --label chat-outage --state open --search 'in:title "is failing"' --json number --jq '.[].number'); do
+              gh issue close "$n" --comment "Recovered: a probe passed at $AT ($RUN_URL)."
+            done
+          elif [[ "$PREV" =~ ^(failure|timed_out|startup_failure)$ ]]; then
+            scripts/chat-issue.sh outage "is failing" "Rules in chat is failing lookups" \
+              "Two probes in a row (chat-probe.yml) failed, the latest at $AT: $RUN_URL. Failed: $FAILED. This issue closes when a probe passes again."
+          else
+            echo "The first failed probe in a row: an issue opens if the next one fails too."
           fi
 
       - name: Check the edition served
         if: steps.probe.outputs.edition != ''
+        continue-on-error: true
         env:
           SERVED: ${{ steps.probe.outputs.edition }}
+          AT: ${{ steps.probe.outputs.at }}
+          PREV_EDITION: ${{ steps.prev.outputs.edition }}
+          PREV_AT: ${{ steps.prev.outputs.at }}
         run: |
-          release="$(gh api "repos/$GH_REPO/releases/latest" --jq '{tag: .tag_name, at: .published_at}')"
-          tag="$(jq -r .tag <<<"$release")" at="$(jq -r .at <<<"$release")"
-          age=$(( $(date -u +%s) - $(date -u -d "$at" +%s) ))
-          stale="$(gh issue list --label chat-outage --state open --search 'in:title "older edition"' --json number --jq '.[0].number // empty')"
+          # The edition chat should serve is the newest release with a rules
+          # index: chat-image.yml builds the image from that asset, so a
+          # release without one can't reach chat and isn't waited for.
+          releases="$(gh api "repos/$GH_REPO/releases?per_page=30" \
+            --jq '[.[] | select((.draft or .prerelease) | not)] | sort_by(.published_at) | reverse')"
+          latest="$(jq -r '.[0].tag_name // empty' <<<"$releases")"
+          target="$(jq -c '[.[] | select(any(.assets[]; .name | test("^rules-index-.*[.]zip$")))] | .[0] // empty' <<<"$releases")"
+          if [[ -z "$target" ]]; then
+            echo "No release has a rules index yet: nothing to compare with."
+            exit 0
+          fi
+          tag="$(jq -r .tag_name <<<"$target")" published="$(jq -r .published_at <<<"$target")"
+          [[ "$latest" != "$tag" ]] && echo "The latest release, $latest, has no rules index, so chat can't serve it: expecting $tag."
+          age=$(( $(date -u -d "$AT" +%s) - $(date -u -d "$published" +%s) ))
           if [[ "v${SERVED#v}" != "$tag" ]]; then
-            echo "Serving $SERVED; the latest release, $tag, was published ${age}s ago."
-            if (( age > 3600 )) && [[ -z "$stale" ]]; then
-              gh issue create --label chat-outage --title "Rules in chat serves an older edition than $tag" \
-                --body "An hour after $tag was released, the chat server still serves $SERVED. Check the image build (chat-image.yml) and the homelab's Image Updater. The target is 24 hours (product chat::freshness)."
+            echo "Serving $SERVED; $tag was published ${age}s ago."
+            if (( age > 3600 )); then
+              scripts/chat-issue.sh outage "older edition" "Rules in chat serves an older edition than $tag" \
+                "More than an hour after $tag was released, the chat server still serves $SERVED (probe at $AT: $RUN_URL). Check the image build (chat-image.yml) and the homelab's Image Updater. The target is 24 hours (product chat::freshness). Only releases with a rules index (a rules-index-<version>.zip asset) count: the image is built from that asset, so a release without one can't reach chat, and the edition expected is the newest release that has one. This issue closes when chat serves it."
             fi
             exit 0
           fi
-          [[ -n "$stale" ]] && gh issue close "$stale" --comment "Now serving $tag."
-          # The first probe to see a new edition records how long it took.
-          gh label create chat-service --color 0e8a16 --description "Rules in chat: service levels" 2>/dev/null || true
-          issue="$(gh issue list --label chat-service --state open --json number --jq '.[0].number // empty')"
-          if [[ -z "$issue" ]]; then
-            issue="$(gh issue create --label chat-service --title "Rules in chat: service levels" \
-              --body "Availability (monthly, chat-report.yml) and the time each release took to reach chat (chat-probe.yml). Targets: 99% of lookups over 28 days; every release within 24 hours." | grep -o '[0-9]*$')"
-          fi
+          for n in $(gh issue list --label chat-outage --state open --search 'in:title "older edition"' --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Now serving $tag, the newest release with a rules index."
+          done
+          # Record, once per release, how long it took to reach chat.
+          issue="$(scripts/chat-issue.sh service)"
           marker="<!-- freshness $tag -->"
-          if ! gh issue view "$issue" --json comments --jq '.comments[].body' | grep -qF "$marker"; then
-            gh issue comment "$issue" --body "$marker
-          **$tag** reached chat $(( age / 60 )) minutes after its release (target: 24 hours)."
+          seen="$(gh api --paginate "repos/$GH_REPO/issues/$issue/comments" --jq "any(.[]; .body | contains(\"$marker\"))")"
+          [[ "$seen" == *true* ]] && exit 0
+          # The time is known only when the probe just before, a few minutes
+          # earlier, saw another edition.
+          gap=$(( $(date -u -d "$AT" +%s) - $(date -u -d "${PREV_AT:-1970-01-01}" +%s) ))
+          if [[ -n "$PREV_EDITION" && "v${PREV_EDITION#v}" != "$tag" ]] && (( gap <= 1800 )); then
+            line="**$tag** reached chat $(( age / 60 )) minutes after its release (target: 24 hours): first seen at $AT; the probe before, at $PREV_AT, saw $PREV_EDITION."
+          else
+            line="**$tag** is served, first seen at probe start; time unknown (released at $published). No probe in the half hour before saw an older edition: the probe was just enabled, the server was down, or this issue is new."
           fi
+          gh issue comment "$issue" --body "$marker
+          $line"
+
+      - name: Fail when the probe failed
+        if: steps.probe.outputs.ok != 'true'
+        env:
+          FAILED: ${{ steps.probe.outputs.failed }}
+        run: |
+          echo "::error::The probe failed: $FAILED"
+          exit 1

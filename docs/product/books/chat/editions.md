@@ -29,8 +29,10 @@ An assistant answers from the released rules, the edition players play by, and o
 
 ## Business rules
 
-1. Assistants are given only the latest released edition, never changes that haven't been released.
-2. Every entry an assistant is given says which edition it comes from.
+1. Assistants are given only released editions, never changes that haven't been released.
+2. Assistants are given the latest released edition. For up to 24 hours after a release they may still be given the one before it (see Freshness).
+3. A trial release never reaches chat.
+4. Every entry an assistant is given says which edition it comes from.
 
 ## Uses
 

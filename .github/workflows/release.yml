@@ -18,7 +18,10 @@ name: Release
 # always shows the latest release. Pre-releases don't replace it.
 #
 # So does the chat server (the `chat-image` job, chat-image.yml): its image is
-# rebuilt with the new rules index, and the homelab rolls it out (#506).
+# rebuilt with the new rules index, and the homelab rolls it out (#506). If the
+# index fails to build, the PDFs and the site still go out, and the
+# `rules-index` job fails the run. The `chat-schedules` job re-enables the chat
+# server's probe and report, which GitHub pauses after 60 days without activity.
 #
 # The notes list the pull requests merged since the previous release under each
 # book they change and under Framework (scripts/release-notes.sh, from the labels
@@ -44,6 +47,7 @@ jobs:
     outputs:
       prerelease: ${{ steps.version.outputs.prerelease }}
       version: ${{ steps.version.outputs.version }}
+      index: ${{ steps.index.outcome == 'success' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -96,12 +100,29 @@ jobs:
           # The site copies the PDFs just built rather than building them again,
           # so it goes before they are renamed.
           STRICT=1 PDF_DIR="$PWD/build" devbox run site
+
+      # A step of its own, so that a failure here doesn't hold up the PDFs and
+      # the site: the release goes out without the index, the chat-image job
+      # is skipped, and the rules-index job fails the run, so it shows.
+      - name: Build the rules index
+        id: index
+        continue-on-error: true
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          DATE: ${{ steps.version.outputs.date }}
+        run: |
+          rm -rf build/index
           STRICT=1 SITE_DIR="$PWD/build/site" devbox run rules-index
+          (cd build/index && zip -qr "../rules-index-$VERSION.zip" .)
+
+      - name: Name the release files
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
           for f in build/*.pdf; do
             mv "$f" "build/$(basename "$f" .pdf)-$VERSION.pdf"
           done
           (cd build && zip -qr "site-$VERSION.zip" site)
-          (cd build/index && zip -qr "../rules-index-$VERSION.zip" .)
           ls -l build/
 
       - name: Upload the web site for GitHub Pages
@@ -131,15 +152,17 @@ jobs:
           TAG: ${{ steps.version.outputs.tag }}
           PREV: ${{ steps.version.outputs.previous }}
         run: |
+          shopt -s nullglob
+          files=(build/*.pdf build/site-*.zip build/rules-index-*.zip)
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" build/*.pdf build/site-*.zip build/rules-index-*.zip --clobber
+            gh release upload "$TAG" "${files[@]}" --clobber
           else
             notes="$RUNNER_TEMP/release-notes.md"
             scripts/release-notes.sh "$TAG" "$PREV" >"$notes"
             cat "$notes"
             flags=(--title "$TAG" --notes-file "$notes" --verify-tag)
             [[ "$TAG" == *-* ]] && flags+=(--prerelease)
-            gh release create "$TAG" build/*.pdf build/site-*.zip build/rules-index-*.zip "${flags[@]}"
+            gh release create "$TAG" "${files[@]}" "${flags[@]}"
           fi
 
   pages:
@@ -163,14 +186,47 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v5
 
-  chat-image:
-    # The chat server's image with this release's rules index (chat-image.yml).
-    # Not for pre-releases: chat serves the latest release only.
+  rules-index:
+    # Fails the run when the rules index didn't build, after the PDFs and the
+    # site have gone out without it.
     needs: release
-    if: needs.release.outputs.prerelease == 'false'
+    if: needs.release.outputs.index != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::The rules index didn't build (see the release job's \"Build the rules index\" step): the release has no rules-index zip, and the chat server keeps its current edition."
+          exit 1
+
+  chat-image:
+    # The chat server's image with this release's rules index (chat-image.yml):
+    # v<version>, and latest if this is the latest full release. Not for
+    # pre-releases (chat serves the latest release only), nor without an index.
+    needs: release
+    if: needs.release.outputs.prerelease == 'false' && needs.release.outputs.index == 'true'
     permissions:
       contents: read
       packages: write
     uses: ./.github/workflows/chat-image.yml
     with:
       version: ${{ needs.release.outputs.version }}
+
+  chat-schedules:
+    # GitHub pauses a scheduled workflow after 60 days without activity in the
+    # repository, and the chat server's probe and report (chat-probe.yml,
+    # chat-report.yml) are scheduled. Each release turns them back on: the
+    # enable API does nothing to a workflow that is on. They stay idle until
+    # the repository variable CHAT_URL is set, which is their off switch.
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-enable the chat server's probe and report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for wf in chat-probe.yml chat-report.yml; do
+            gh api -X PUT "repos/$GH_REPO/actions/workflows/$wf/enable" ||
+              echo "::warning::Could not re-enable $wf (gh workflow enable $wf)."
+          done

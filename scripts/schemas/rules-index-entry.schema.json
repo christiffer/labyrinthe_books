@@ -25,12 +25,12 @@
   ],
   "properties": {
     "ref": {
-      "description": "<book>:<slug>, with ~n added for the nth target of a title the book uses more than once",
+      "description": "<book>:<slug>: the entry's own `id` or heading label where it has one, else its title's slug; ~n is added for the nth target of a slug the book uses more than once, as in the anchor's id on the site",
       "type": "string",
       "pattern": "^[a-z0-9-]+:[^\\s:]+$"
     },
     "aliases": {
-      "description": "Other refs of the same entry (an entry's `id`, a heading's label)",
+      "description": "Other refs of the same entry (its title's slug, when the ref is its `id` or label)",
       "type": "array",
       "items": {
         "type": "string"

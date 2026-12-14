@@ -9,10 +9,12 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
 - `src/labyrinthe_chat/app.py`: the web app: `/mcp`, `/healthz`, `/readyz` (the edition served) and Prometheus metrics on a port of their own.
 - `src/labyrinthe_chat/metrics.py`: tool calls by outcome and duration, and the edition served. No arguments or addresses are recorded.
 - `tests/`: pytest against `tests/fixtures/index/`, a small made-up index. The rules' text is the Club's and stays out of this folder, which is code (GPL-3.0-or-later).
+- `deploy/`: its Kubernetes manifests (Kustomize) for the homelab cluster, which Argo CD syncs from here (#507, `docs/architecture/deployment.md`): namespace (Pod Security restricted), Deployment (2 replicas, non-root, read-only root filesystem), PodDisruptionBudget, Service, the Traefik rate limit keyed on `Cf-Connecting-IP`, NetworkPolicy (only Traefik and Prometheus in, nothing out), ServiceMonitor, and the PrometheusRule with the availability indicator and its burn-rate alerts. `devbox run --config chat deploy-check` builds them and validates them with kubeconform.
 - `Dockerfile`: the image, with an index built in (a build context named `index`), non-root, for a read-only root filesystem.
 
 ```sh
 devbox run --config chat test                 # the tests
+devbox run --config chat deploy-check         # validate deploy/ (kustomize, kubeconform)
 devbox run rules-index                        # build an index (repository root) -> build/index/
 INDEX_DIR=$PWD/build/index METRICS_PORT=0 devbox run --config chat serve   # http://localhost:8000/mcp
 docker build --build-context index=build/index -t labyrinthe-chat chat/

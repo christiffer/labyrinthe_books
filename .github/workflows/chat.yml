@@ -1,6 +1,7 @@
 name: Chat server
 
-# Tests the chat server (chat/, #505) and builds its image, on pull requests
+# Tests the chat server (chat/, #505), validates its Kubernetes manifests
+# (chat/deploy/, #507) and builds its image, on pull requests
 # and pushes to main that change it. Publishing the image is #506.
 on:
   pull_request:
@@ -29,6 +30,9 @@ jobs:
 
       - name: Run the tests
         run: devbox run --config chat test
+
+      - name: Validate the Kubernetes manifests (chat/deploy/)
+        run: devbox run --config chat deploy-check
 
       - name: Build the image with the test index
         run: docker build --build-context index=chat/tests/fixtures/index -t labyrinthe-chat:test chat/

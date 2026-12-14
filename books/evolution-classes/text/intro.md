@@ -1,7 +1,5 @@
-With the ever-expanding system it has become necessary to split Evolution into two books. What you have here is the advanced classes book. It contains the famous “All” tables, as well as numerous advanced classes, including the old favourites of Devout Priest or Spiritual Healer, and some new classes such as Mana Vortex and Spiritual Exorcist.
+You might think that every mercenary should have more than one string to their bow, or perhaps you are of the school of thought that specialisation is the way to true power. Whatever your viewpoint, it’s unlikely that your characters will get through their career as a mercenary without acquiring an additional class or two (or three). This book is the advanced classes book. It contains the famous “All” tables, as well as numerous advanced classes. You can use these to shape your characters’ skills, from being a daring acrobat to a bringer of savage wounds with evil spirits, or maybe an acrobatic causing priest.
 
 It is important to remember that when multi-classing a character retains the restrictions of their base class as well as gaining those of the class they are becoming.
-
-Hopefully the classes included will allow people to shape a character in the way they desire, without feeling they need to have points requests to be on a level playing field.
 
 Lee

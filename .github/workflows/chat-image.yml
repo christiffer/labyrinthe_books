@@ -1,8 +1,8 @@
 name: Chat server image
 
 # Builds the chat server's image (chat/, #505) with a rules index built in, and
-# pushes it to ghcr.io/christiffer/labyrinthe-chat. The package is private by
-# design: the homelab pulls it with its owner's credentials. Its Argo CD Image
+# pushes it to ghcr.io/christiffer/labyrinthe-chat, a public package (set public
+# by hand after its first push), which the homelab pulls anonymously. Its Argo CD Image
 # Updater follows the digest of `latest` (docs/architecture/deployment.md, #506).
 #
 # Chat serves only the latest full release, so `latest` is always the server

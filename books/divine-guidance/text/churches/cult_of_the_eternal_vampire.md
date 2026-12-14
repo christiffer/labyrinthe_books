@@ -9,7 +9,7 @@
 **Custos Sigillorum Sanguinis:** Zaall Taloghast (Tony Raven)
 
 
-**Prerequisites:** Any non-outlawed Evil Character in the Priest bracket may join, along with Unholy Champions who are not outlawed.
+**Prerequisites:** Any non-[outlawed](#basic-handbook:outlaw) Evil Character in the Priest bracket may join, along with Unholy Champions who are not outlawed.
 
 ### Restrictions
 

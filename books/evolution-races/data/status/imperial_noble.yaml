@@ -44,7 +44,7 @@ rank_tables:
           Righteous Indignation: +1 level of resistance to all Domination effects.
       - rank: 8
         effects: |-
-          If a Noble is charged with a crime, or standing trial for becoming an Outlaw, they can request Trial by Peers rather than the normal Covenant officials. If this is requested they are bound to accept the Trial’s outcome, or they must forfeit all titles and are banished from the Empire and Ostracised by it. All benefits of their Noble ranks are lost.
+          If a Noble is charged with a crime, or standing trial for being declared [Wolfshead](#basic-handbook:wolfshead), they can request Trial by Peers rather than the normal Covenant officials. If this is requested they are bound to accept the Trial’s outcome, or they must forfeit all titles and are banished from the Empire and Ostracised by it. All benefits of their Noble ranks are lost.
       - rank: 12
         effects: |-
           Speaking with Authority – Character gains +1 level of effect with all Domination effects, this only stacks with published increases.

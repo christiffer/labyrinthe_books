@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/race.schema.json
+title: Cairns
+background: |-
+  The Cairns are a barbaric warlike race who live for battle. The Cairns worship a demonic god called Deermat the Bloodied Conqueror through acts of violence, murder and blood sacrifice.
+
+  Cairns are barbarians tainted with demon blood through years of foul rituals or serve to Deermat, though any violent battle-thirst demon would likely attract a Cairn.
+
+  The Cairns live in tribes or clans and often fight amongst themselves when they don't have a common enemy. The Cairns believe in 'The Day of the Uniter' who legend has it will bring the clans together as a massive horde to conquer their enemies. Each clan believes that the Uniter will come from their clan but all believe the Uniter will be decided during the 'Challenge of Champions' when clans send their chieftains or champions to fight until only one survives. This only happens once every five years (The last one was during the campaign so IM1019, with the next one due IM1024). There have been many failed Uniters though, with the last one being Mantall Redhammer, who led the Cairns in their last major battle against the Brocaman. He was killed in single combat by a Brocaman General called Gallus Talmudius. The Cairn horde were defeated and a great wall was constructed to prevent future attacks or the Cairns finding allies in the Netherkin. The slaughtered horde was buried in a mass grave under the foundations of the wall and rose against the Brocaman following the rite used by the Netherkin and their allies from Primus. They now all dream that the next Uniter will be the true Uniter so they can rid Carador of the Brocaman.
+description: |-
+  **LRP Notes:** Cairns are as per human [tribal barbarians](#tribal-barbarians) but all are [demon-touched](#demon-touched) (currently to Deermat but not receiving any benefits as not active demon touched option. They can change allegiances to another demon touched sourced if on Primus). Cairns ritually mark their skins with black and/or red tattoos or woad. They have been known to scar themselves and file teeth in extreme cases. Cairns normally eat their battle dead to gain the strength of the fallen warriors.
+
+  Cairns may be of a class a human barbarian can play and form tribes as normal. However both [Witchdoctor](#wizards-grimoire:witch-doctor) and [Shaman](#words-from-above:shaman) have to be evil though with Witchdoctors only allowed to be Red or Black, and Shaman being Priests of Blood.
+
+  Cairns are stronger & tougher than normally barbarians, gaining +1 Strength at 4th level and they calculate their life as one level higher (CF [Ishmaics](#ishmaic)). They are also extremely violent and each Cairns regardless of class has a [Cold Rage](#en-garde:cold-rage-skill) innate 1/day.
+
+  As a result of this violent lifestyle, Cairns can only join social guilds for Cairns only e.g. a social guild purely for Cairn Barbarians. Cairns may only wear skins/furs and view those that wear armour as weak and cowardly.

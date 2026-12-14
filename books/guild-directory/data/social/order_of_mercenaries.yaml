@@ -4,7 +4,7 @@ officers:
   - Guild Head Emrie Soilbreaker As an OOC restriction the player of the character that is head of the Order cannot be head of any other guild, and the guild restrictions/ethos cannot be changed.
 sections:
   - label: PRE-REQUISITES
-    description: While open to all mercenaries, those with legal problems (Ostracised/Outlawed/Wolfshead) must have guild masters permission to join/remain a member. This open membership does not affect or apply to classes/races etc who are not permitted to join social guilds (or limited to those they can belong to).
+    description: While open to all mercenaries, those with legal problems ([Ostracised](#basic-handbook:ostracised)/[Outlawed](#basic-handbook:outlaw)/[Wolfshead](#basic-handbook:wolfshead)) must have guild masters permission to join/remain a member. This open membership does not affect or apply to classes/races etc who are not permitted to join social guilds (or limited to those they can belong to).
   - label: ETHOS
     description: |-
       While some gather to further a great cause, others to serve the Empire, and the most famous to protect the land, The Order of Mercenaries is formed to aid its members when conducting their daily business; adventuring. Members are expected to help each other out while on adventure together. This doesn’t have to mean giving equipment away but in general they should work together as a unified mercenary company.

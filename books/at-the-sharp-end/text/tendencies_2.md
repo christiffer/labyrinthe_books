@@ -7,7 +7,7 @@ From the lands of Amles come a truly secret sect of trained assassins – the Ni
 - Ninja as a basic character class may no longer be started as a new character.
 - All Amlesian characters must still have an appropriate accent – even when disguised.
 - Ninjas are immune to all informational powers that will reveal their true identity or alignment – the result of any alignment check is always Neutral.
-- Their lawful outlook means that they will only attack those they travel with in self defence – or if there is a bounty upon the person’s head, such as that offered on outlaws.
+- Their lawful outlook means that they will only attack those they travel with in self defence – or if there is a bounty upon the person’s head, such as that offered on [outlaws](#basic-handbook:outlaw).
 - The advanced training techniques taught by their elders allows for one of two pathways of development – the choice must be made upon purchasing the tendency – and recorded on the card. It is not possible to learn both pathways.
 
 ### Ninja [Magical]

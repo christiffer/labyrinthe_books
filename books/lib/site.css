@@ -94,6 +94,19 @@ main {
 .sidebar a { color: inherit; text-decoration: none; }
 .sidebar a:hover { text-decoration: underline; }
 .sidebar ul { list-style: none; margin: 0; padding: 0; }
+/* The books in groups (#490): each group's name over its books. */
+.sidebar .group { margin-top: 1.25rem; }
+.sidebar .group:first-child { margin-top: 0; }
+.sidebar .group-name {
+  display: block;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--display-font);
+  font-variant: small-caps;
+  letter-spacing: 0.02em;
+  font-size: 1.2rem;
+  color: var(--title);
+}
 .sidebar .book { margin: 0.6rem 0; }
 .sidebar .book > span { font-weight: 700; }
 .sidebar .chapters { margin: 0.35rem 0 0 0.6rem; border-left: 2px solid var(--line); }

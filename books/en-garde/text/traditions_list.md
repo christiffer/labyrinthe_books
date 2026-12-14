@@ -35,7 +35,7 @@ Despite this common perception of the Labyrinthian guard, their sense of duty an
 
 A member of the Empire’s Legions dedicated to the cause. Unlike a common soldier, their first loyalty is to the Empire, rather than the grull. Legionnaires should select a legion to join. Details of legions can be found on the Laby Wiki, in the Guild Directory (e.g. the [18th Imperial Legion](#guild-directory:18th-imperial-legion)), or by asking on the forums. Some legions may have joining restrictions or other requirements.
 
-- As long as a Legionnaire is not outlawed or ostracised they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five [6 point potions](#at-the-sharp-end:healing-potions), regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
+- As long as a Legionnaire is not [outlawed](#basic-handbook:outlaw) or [ostracised](#basic-handbook:ostracised) they gain their standard imperial potion allowance for free and are provided with a suit of normal master crafted armour every dungeon. The minimum potion allowance they will be given is always five [6 point potions](#at-the-sharp-end:healing-potions), regardless of system effects in place. A legionnaire is also well equipped with a trusty old weapon and shield, with no penalty for this loss.
 - Legionnaires also gain + 1 level of resistance vs. Domination effects not from a superior within their legion.
 - Finally, they gain an innate “For the Legion”. This acts as either a [Discipline Innate](#disciplined) (as per the post 8th ability), a War Cry, or grants immunity to repels for 5 minute.
 
@@ -98,7 +98,7 @@ This type of fighter is a dedicated mercenary, perhaps a lone wolf, member of a 
 - In addition to this the Sell Sword has his healing potion allowance paid for, i.e. no money has to be given to the referee in order to claim your 6pt allowance.
 - 1/day Primal Strike Through being able to call upon the power of Primus is able to empower a ‘normal’ [not otherwise supernatural] weapon such that whilst wielded by the Sell Sword it will inflict either magical or spiritual damage as required, even if the user could not usually use magical or spiritual artefacts.
 - Should a Sell Sword need to be resurrected ‘off-adventure’ they are deemed to have the Fated Hero ability from the post 8th development system.
-- Should a Sell Sword become outlawed then they lose the benefits of the additional payment and potion allowance until it is removed.
+- Should a Sell Sword become [outlawed](#basic-handbook:outlaw) then they lose the benefits of the additional payment and potion allowance until it is removed.
 
 ## Skirmisher
 

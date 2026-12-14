@@ -11,7 +11,7 @@ stages:
     effects: |-
       No longer requires a Baronial accent, but must have an accent of some kind.\
       Discern Circle Member. Requires 30 seconds talking to an individual about Baronial matters. This is a physical informational effect.\
-      Is considered Hedge and is thus Ostracised within the Baronies.
+      Is considered Hedge and is thus [Ostracised](#basic-handbook:ostracised) within the Baronies.
   - stage: "Two: Seditionist"
     cost: "+80pts"
     table: 5

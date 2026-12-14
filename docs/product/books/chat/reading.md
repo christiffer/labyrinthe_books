@@ -24,7 +24,7 @@ depends_on: []
 
 ## Overview
 
-The assistant reads any heading, spell, ability or other entry in full, as the books print it, with the books it appears in, its link on the site and its page in the printed book.
+The assistant reads any heading, spell, ability or other entry in full, as the books print it, with the books it appears in, its link on the site and its page in each printed book.
 
 ## User stories
 
@@ -35,6 +35,7 @@ The assistant reads any heading, spell, ability or other entry in full, as the b
 1. An entry is given in full, never cut short.
 2. An entry that several books print says which books print it.
 3. A name that doesn't match an entry exactly offers the closest ones.
+4. Every entry carries its page in each printed book that has it.
 
 ## Uses
 

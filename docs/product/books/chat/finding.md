@@ -32,7 +32,7 @@ The assistant searches every book at once for the words a player used, and can n
 
 1. Every book on the site can be searched.
 2. An entry's name counts for more than words in its text.
-3. Searches aren't recorded against anyone.
+3. Searches aren't kept (see Rules in chat).
 
 ## Uses
 

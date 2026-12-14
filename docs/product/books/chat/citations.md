@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::chat::citations
 title: Citations
-status: planned
-milestone: rules_in_chat
+status: existing
 uses:
   - labyrinthe::books::site
   - labyrinthe::books::content::cross_references::on_the_site
@@ -17,7 +16,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview

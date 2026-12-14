@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::chat::freshness
 title: Up to date
-status: planned
-milestone: rules_in_chat
+status: existing
 uses:
   - labyrinthe::books::releases
 depends_on: []
@@ -16,7 +15,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview

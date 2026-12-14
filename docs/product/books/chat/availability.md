@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::chat::availability
 title: Availability
-status: planned
-milestone: rules_in_chat
+status: existing
 uses: []
 depends_on: []
 ---
@@ -15,7 +14,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview
@@ -29,7 +28,7 @@ Assistants' lookups work whenever a player needs them. Availability is measured 
 
 ## Business rules
 
-1. Service level indicator: the share of lookups answered correctly within 2 seconds.
+1. Service level indicator: the share of lookups answered without error within 2 seconds.
 2. Target: at least 99% of lookups, over any 28 days.
 3. The indicator isn't measured yet.
 4. When the service is down, the books and the web site are unaffected.

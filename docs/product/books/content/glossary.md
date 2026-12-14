@@ -2,7 +2,6 @@
 fqn: labyrinthe::books::content::glossary
 title: Glossary
 status: existing
-planned_changes: [rules_in_chat]
 uses: []
 depends_on: []
 ---
@@ -15,7 +14,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing · changes planned in Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::content`](README.md) |
 
 ## Overview
@@ -29,7 +28,7 @@ A list of setting terms and names that look like typos but are right ("Exostance
 ## Business rules
 
 1. A term confirmed as correct is added to the glossary, so the question isn't asked again.
-2. *Planned in Rules in chat:* Chat assistants are given the glossary, so that they don't "correct" a listed term either.
+2. Chat assistants are given the glossary, so that they don't "correct" a listed term either.
 
 ## Uses
 
@@ -47,4 +46,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::chat`](../chat/README.md): Rules in chat (planned: Rules in chat)
+- [`labyrinthe::books::chat`](../chat/README.md): Rules in chat

@@ -2,7 +2,6 @@
 fqn: labyrinthe::books::site
 title: Web site
 status: existing
-planned_changes: [rules_in_chat]
 order: [navigation, search, speed]
 uses:
   - labyrinthe::books::content::catalogue
@@ -21,7 +20,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing · changes planned in Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
 | Sub-features | [`labyrinthe::books::site::navigation`](navigation.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::speed`](speed.md) |
 
@@ -37,7 +36,7 @@ Every book online, readable on a phone, updated with each release.
 
 1. The site shows the same rules as the printed books of the same release.
 2. A new book appears on the site with no extra work.
-3. *Planned in Rules in chat:* The site explains how to connect a chat assistant to the rules.
+3. The site explains how to connect a chat assistant to the rules.
 
 ## Uses
 
@@ -59,8 +58,8 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::chat::connecting`](../chat/connecting.md): Connecting an assistant (planned: Rules in chat)
-- [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry (planned: Rules in chat)
-- [`labyrinthe::books::chat::citations`](../chat/citations.md): Citations (planned: Rules in chat)
+- [`labyrinthe::books::chat::connecting`](../chat/connecting.md): Connecting an assistant
+- [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry
+- [`labyrinthe::books::chat::citations`](../chat/citations.md): Citations
 - [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
 - [`labyrinthe::books::releases`](../releases/README.md): Releases

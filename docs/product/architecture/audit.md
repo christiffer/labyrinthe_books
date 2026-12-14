@@ -5,7 +5,6 @@ status: existing
 uses:
   - labyrinthe::architecture::feature_pages
   - labyrinthe::architecture::feature_map
-  - labyrinthe::architecture::milestones
 depends_on: []
 ---
 
@@ -22,7 +21,7 @@ depends_on: []
 
 ## Overview
 
-Every proposed change to the architecture is checked: every page is where its name says, every feature it mentions exists, the links are up to date, the stories and rules keep their form, and planned work is built only on what comes before it.
+Every proposed change to the architecture is checked: every page is where its name says, every feature it mentions exists, the links are up to date, and the stories and rules keep their form.
 
 ## User stories
 
@@ -34,7 +33,6 @@ Every proposed change to the architecture is checked: every page is where its na
 1. A proposal whose architecture fails the audit can't be accepted.
 2. Every problem the audit finds names the page it is on.
 3. The audit a contributor runs is the same as the project's.
-4. A feature that relies on work planned for a later milestone than its own, or a planned change not marked on the page it changes, is a problem.
 
 ## Uses
 
@@ -42,7 +40,6 @@ Features it calls or builds on while it runs.
 
 - [`labyrinthe::architecture::feature_pages`](feature_pages.md): Feature pages
 - [`labyrinthe::architecture::feature_map`](feature_map.md): Feature map
-- [`labyrinthe::architecture::milestones`](milestones.md): Milestones
 
 ## Depends on
 

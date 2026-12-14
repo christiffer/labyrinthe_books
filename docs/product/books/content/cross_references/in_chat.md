@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::content::cross_references::in_chat
 title: References in chat
-status: planned
-milestone: rules_in_chat
+status: existing
 uses:
   - labyrinthe::books::content::cross_references::on_the_site
 depends_on: []
@@ -16,7 +15,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::content::cross_references`](README.md) |
 
 ## Overview

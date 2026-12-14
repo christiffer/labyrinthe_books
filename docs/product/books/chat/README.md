@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::chat
 title: Rules in chat
-status: planned
-milestone: rules_in_chat
+status: existing
 order: [connecting, finding, reading, browsing, editions, citations, fair_use, availability, freshness]
 uses:
   - labyrinthe::books::content::glossary
@@ -17,7 +16,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books`](../README.md) |
 | Sub-features | [`labyrinthe::books::chat::connecting`](connecting.md)<br>[`labyrinthe::books::chat::finding`](finding.md)<br>[`labyrinthe::books::chat::reading`](reading.md)<br>[`labyrinthe::books::chat::browsing`](browsing.md)<br>[`labyrinthe::books::chat::editions`](editions.md)<br>[`labyrinthe::books::chat::citations`](citations.md)<br>[`labyrinthe::books::chat::fair_use`](fair_use.md)<br>[`labyrinthe::books::chat::availability`](availability.md)<br>[`labyrinthe::books::chat::freshness`](freshness.md) |
 

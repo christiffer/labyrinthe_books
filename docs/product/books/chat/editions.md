@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::chat::editions
 title: Released and upcoming rules
-status: planned
-milestone: rules_in_chat
+status: existing
 uses:
   - labyrinthe::books::releases
 depends_on: []
@@ -16,7 +15,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview
@@ -31,7 +30,7 @@ An assistant answers from the released rules, the edition players play by. On re
 ## Business rules
 
 1. The released edition is the default.
-2. Every answer says which edition it comes from.
+2. Every entry an assistant is given says which edition it comes from, released or upcoming.
 3. Where the upcoming text of an entry differs from the released one, the assistant is told so.
 
 ## Uses

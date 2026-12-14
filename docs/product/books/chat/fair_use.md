@@ -1,8 +1,7 @@
 ---
 fqn: labyrinthe::books::chat::fair_use
 title: Fair use
-status: planned
-milestone: rules_in_chat
+status: existing
 uses: []
 depends_on: []
 ---
@@ -15,7 +14,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Rules in chat |
+| Status | Existing |
 | Parent | [`labyrinthe::books::chat`](README.md) |
 
 ## Overview
@@ -30,6 +29,7 @@ Limits on how much one connection can ask in a short time, so that one heavy use
 
 1. The limits are generous for a person asking questions, and stop only floods of requests.
 2. When a limit is reached, the answer says when to try again.
+3. To apply the limits, only short-lived counts of requests are kept, never the questions asked.
 
 ## Uses
 

@@ -22,23 +22,10 @@
       "minLength": 1
     },
     "status": {
-      "description": "existing: the product does it now. planned: agreed but not built yet; the page names its milestone.",
+      "description": "existing: the product does it now. The architecture describes only what exists, so this is the only status.",
       "enum": [
-        "existing",
-        "planned"
+        "existing"
       ]
-    },
-    "milestone": {
-      "description": "On a planned feature: the id of the milestone that delivers it, one of those listed on the Milestones page (labyrinthe::architecture::milestones).",
-      "$ref": "#/$defs/id"
-    },
-    "planned_changes": {
-      "description": "The ids of the later milestones that change this feature. Each marks its changes in the Business rules with \"*Planned in <milestone>:*\".",
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/id"
-      },
-      "uniqueItems": true
     },
     "uses": {
       "description": "Features it calls or builds on while it runs.",
@@ -56,32 +43,6 @@
         "pattern": "^[a-z][a-z0-9_]*$"
       },
       "uniqueItems": true
-    },
-    "milestones": {
-      "description": "Only on the Milestones page: the milestones, in delivery order.",
-      "type": "array",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "id",
-          "title",
-          "summary"
-        ],
-        "properties": {
-          "id": {
-            "$ref": "#/$defs/id"
-          },
-          "title": {
-            "type": "string",
-            "minLength": 1
-          },
-          "summary": {
-            "type": "string",
-            "minLength": 1
-          }
-        }
-      }
     }
   },
   "$defs": {
@@ -95,36 +56,6 @@
         "$ref": "#/$defs/fqn"
       },
       "uniqueItems": true
-    },
-    "id": {
-      "type": "string",
-      "pattern": "^[a-z][a-z0-9_]*$"
     }
-  },
-  "allOf": [
-    {
-      "if": {
-        "properties": {
-          "status": {
-            "const": "planned"
-          }
-        },
-        "required": [
-          "status"
-        ]
-      },
-      "then": {
-        "required": [
-          "milestone"
-        ]
-      },
-      "else": {
-        "not": {
-          "required": [
-            "milestone"
-          ]
-        }
-      }
-    }
-  ]
+  }
 }

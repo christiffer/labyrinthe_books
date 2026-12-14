@@ -50,5 +50,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::architecture::feature_map`](feature_map.md): Feature map
-- [`labyrinthe::architecture::milestones`](milestones.md): Milestones
 - [`labyrinthe::architecture::audit`](audit.md): Architecture audit

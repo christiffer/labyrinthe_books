@@ -1,6 +1,6 @@
 ---
 fqn: labyrinthe::books::chat::editions
-title: Released and upcoming rules
+title: Released rules
 status: planned
 milestone: rules_in_chat
 uses:
@@ -10,7 +10,7 @@ depends_on: []
 
 <!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
 
-# Released and upcoming rules
+# Released rules
 
 `labyrinthe::books::chat::editions`
 
@@ -21,18 +21,16 @@ depends_on: []
 
 ## Overview
 
-An assistant answers from the released rules, the edition players play by. On request it reads the rules as they stand with the changes accepted since that release, and says what has changed.
+An assistant answers from the released rules, the edition players play by, and only from them. Changes accepted since the last release stay out of chat until they are released.
 
 ## User stories
 
 - As a player, I want answers from the rules in force, so that I don't play by a change that hasn't been released.
-- As a member of the rules committee, I want to ask about accepted changes before releasing them, so that I can check how they read.
 
 ## Business rules
 
-1. The released edition is the default.
-2. Every entry an assistant is given says which edition it comes from, released or upcoming.
-3. Where the upcoming text of an entry differs from the released one, the assistant is told so.
+1. Assistants are given only the latest released edition, never changes that haven't been released.
+2. Every entry an assistant is given says which edition it comes from.
 
 ## Uses
 

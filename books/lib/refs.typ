@@ -60,29 +60,38 @@
 // `kind` says what the target is, for the rules index (#504): "heading", or
 // the kind of entry a component rendered ("class", "power", …). On the site
 // the anchor is also an empty element with the slug as its id, so a link to
-// a section survives a rebuild (Typst's own "loc-n" ids don't).
-#let anchor-in(book, title, kind: "heading") = {
+// a section survives a rebuild (Typst's own "loc-n" ids don't). The nth
+// target of a slug the book uses more than once gets the id "<slug>~n", so
+// every id is unique. `alias: true` marks an entry's own `id`, placed after
+// its heading (anchor-id): the rules index adds it to that heading's entry.
+#let anchor-in(book, title, kind: "heading", alias: false) = {
   let s = slug(title)
   if s != "" {
-    [#metadata((anchor: s, kind: kind))#label(book + ":" + s)]
+    let l = label(book + ":" + s)
+    [#metadata((anchor: s, kind: kind))#l]
     context if target() == "html" {
-      html.elem("div", attrs: (id: s, class: "anchor"))
+      let n = query(selector(l).before(here())).len()
+      html.elem("div", attrs: (
+        id: if n > 1 { s + "~" + str(n) } else { s },
+        class: if alias { "anchor alias" } else { "anchor" },
+      ))
     }
   }
 }
 
 // An anchor for an entry that isn't a heading, in the current book.
-#let anchor(title, kind: "heading") = context anchor-in(
+#let anchor(title, kind: "heading", alias: false) = context anchor-in(
   current-book.get(),
   title,
   kind: kind,
+  alias: alias,
 )
 
 // An entry's own target, from its data's `id` (a slug), for an entry whose
 // title another target in the book shares: two spells called Tell Strength
 // (`id: bronze-tell-strength`). Nothing if the entry has no `id`.
 #let anchor-id(data, kind: "heading") = if "id" in data {
-  anchor(data.id, kind: kind)
+  anchor(data.id, kind: kind, alias: true)
 }
 
 // The kinds of entry a component's heading can be, given as the heading's

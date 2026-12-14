@@ -1,7 +1,22 @@
-# Fair use (product chat::fair_use): about 60 requests a minute per client,
-# bursts of 20. Every request reaches Traefik from a cloudflared pod, so the
-# client is Cloudflare's Cf-Connecting-IP header: by the default source, all
-# players would share one bucket. Over the limit Traefik answers 429.
+# Fair use (product chat::fair_use): per client, 20 requests a second on
+# average, bursts of 200; over the limit Traefik answers 429.
+#
+# Why so high: players' assistants (claude.ai, ChatGPT, …) reach the server
+# from their vendor's few egress addresses, so many players share one client
+# address. An answer takes a handful of lookups, so 20/s sustained is roughly a
+# few hundred players asking at once through one vendor, and a burst of 200
+# absorbs their peaks. This limit only stops one source from taking the whole
+# server; what protects the host is the server's own cap on requests in
+# flight (MAX_CONCURRENT_REQUESTS in deployment.yaml), which answers 503.
+#
+# The client is Cloudflare's Cf-Connecting-IP header: every request reaches
+# Traefik from a cloudflared pod, so by the default source (the peer address)
+# all players would share one bucket. A header is only as trustworthy as the
+# path it came by, so the route must be reachable only through cloudflared:
+# the homelab puts this app's Ingress on a Traefik entrypoint of its own that
+# only the cloudflared pods can reach (homelab repository, #508). On an
+# entrypoint the LAN can reach, anyone could send a made-up Cf-Connecting-IP
+# and get a fresh bucket per request.
 #
 # The Ingress (generated in the homelab repository from network.yaml, #508)
 # names it: traefik.ingress.kubernetes.io/router.middlewares:
@@ -13,8 +28,8 @@ metadata:
   namespace: labyrinthe-chat
 spec:
   rateLimit:
-    average: 1
+    average: 20
     period: 1s
-    burst: 20
+    burst: 200
     sourceCriterion:
       requestHeaderName: Cf-Connecting-IP

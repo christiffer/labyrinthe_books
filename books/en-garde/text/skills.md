@@ -103,3 +103,5 @@ This skill allows the Power Master to inflict magic damage with their chosen wea
 ## Empower Armour
 
 This skill imbues the armour worn with a magical essence, granting magical armour class equal to half the value of the armour’s physical armour class (round up), and half effect the warrior’s opposite element (light or dark). These benefits are only gained when wearing master crafted armour, which appears appropriate to the warrior’s colour (e.g. should have white or black designs etc.).
+
+This does not make the armour +0 magical.

@@ -36,7 +36,7 @@ Numbered editions of the rules: every book and the site, published together, eac
 1. Editions are numbered by year and month, then by the release within the month.
 2. Every book and the site are released together, under one edition number.
 3. A trial release is published for review but not put on the web site.
-4. *Planned in Rules in chat:* A release also updates the rules chat assistants answer from. Changes accepted since the last release reach chat only with the next release.
+4. *Planned in Rules in chat:* A release, other than a trial release, also updates the rules chat assistants answer from. Changes accepted since the last release reach chat only with the next release.
 
 ## Uses
 

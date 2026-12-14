@@ -1,4 +1,4 @@
-You are holding an updated rule-book, which now contains the information to do with neuronic classes in the labyrinthe game system. It also contains the post 8th neuronic abilities available to the various neuronic races but the basic information for these is to be found in Evolution: Races. You will find that there are a number of changes from the previously published rules, which players who have neuronic using characters may need to be aware of. In general, these are improvements to the classes, such as extended post-8th buying options and similar, but in a few cases classes have lost certain buying options.
+Psychic powers have had a place in Labyrinthia for many years. Whilst the Psi-Scout may be a thing of the past, there are many races and classes that use the powers of the mind to advance their goals, and this is the book that provides the information about them. It also contains the post-8th neuronic abilities available to the various neuronic races, but the basic information for these is to be found in Evolution: Races.
 
 ## Focussed Power
 

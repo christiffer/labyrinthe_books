@@ -29,7 +29,7 @@ A set of JSON files, built in CI from a release of the books, that holds everyth
 | `glossary.md` | `GLOSSARY.md` as is |
 
 - **An entry is a target**, as `books/lib/refs.typ` defines it: every heading, and every power or post-8th ability. Its text runs to the next target at the same or a higher level, so a class entry includes its levels and tables.
-- **Text as printed**, as Markdown: paragraphs, emphasis, lists and tables (GFM pipe tables) kept, and references as `[text](<site URL>)`. Retained text (`retained-colour`) and runes need a decision (below).
+- **Text as printed**, as Markdown: paragraphs, emphasis, lists and tables (GFM pipe tables) kept, and references as `[text](<site URL>)`. A picture is a link, `[image: <alt>](…)` or `[figure](…)`: to its file, or, when the page builds it in (an inline SVG rune, a `data:` image), to its entry on the site. Retained text (`retained-colour`) and runes need a decision (below).
 - **`kind`** comes from the component that rendered the entry: `heading`, `class`, `race`, `power`, `post-8th-ability`, `guild`, `feature`, `building`… It is what `search`'s `kind` filter uses.
 - **`also_in`** lists the other books that print the same entry: shared content (#161) included by path, found by equal `text_hash`.
 

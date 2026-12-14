@@ -4,7 +4,7 @@
 **Lord of Feldraken Isle:** Ashgaroth\
 **Symbol:** Clear Glass Skull on a purple background.
 
-**Prerequisites:** Pro Empire un-outlawed Evil Priest or unholy champions.
+**Prerequisites:** Pro Empire un-[outlawed](#basic-handbook:outlaw) Evil Priest or unholy champions.
 
 ### Miracle List
 
@@ -28,7 +28,7 @@ In no way conventionally deific, this is an Imperial Church that typifies the da
 
 ### Restrictions
 
-Should a member become Outlawed or Ostracised by the Empire they are automatically excommunicated until the matter is resolved. In game terms they cannot cast any miracle from the Church list, nor miracles learnt whilst a member. However this does not trigger Dedicated Power restrictions unless the individual refuses to hand themselves in for trial.
+Should a member become [Outlawed](#basic-handbook:outlaw) or [Ostracised](#basic-handbook:ostracised) by the Empire they are automatically excommunicated until the matter is resolved. In game terms they cannot cast any miracle from the Church list, nor miracles learnt whilst a member. However this does not trigger Dedicated Power restrictions unless the individual refuses to hand themselves in for trial.
 
 Note: The Lord of Feldraken Isle can remove the High Priest from their role if they are not acting in the best interest of the Church, or simply fails to fulfil their duties.
 

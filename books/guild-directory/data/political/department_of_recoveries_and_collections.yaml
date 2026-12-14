@@ -5,13 +5,13 @@ officers:
 sections:
   - label: PRE-REQUISITES
     description: |-
-      Open to anyone able to understand and work for the Empire. Outlaws and individuals Ostracised by the Empire cannot join, or remain members.
+      Open to anyone able to understand and work for the Empire. [Outlaws](#basic-handbook:outlaw) and individuals [Ostracised](#basic-handbook:ostracised) by the Empire cannot join, or remain members.
   - label: ETHOS
     description: |-
       The Department of Recoveries and Collections are a small department in the inquisition that are responsible for finding, securing and making safe artefacts of power. Their mandate covers Primus but their primary work is done in the Empire of Glass via requests from other Imperial departments or private requests.
   - label: RESTRICTIONS
     description: |-
-      Characters cannot be outlawed and cannot gain any benefits while they are outlawed. They must never fail to hand in a dangerous artefact to their employer or if not to an Inquisition office (desk).
+      Characters cannot be [outlawed](#basic-handbook:outlaw) and cannot gain any benefits while they are outlawed. They must never fail to hand in a dangerous artefact to their employer or if not to an Inquisition office (desk).
   - label: Guild Benefits
     benefits:
       - tier: Basic

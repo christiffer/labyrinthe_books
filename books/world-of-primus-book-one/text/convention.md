@@ -44,7 +44,7 @@ In turn they gain certain rights for this:
 - Nobility can own land. Those not within the Nobility can only hold lease over it.
 - They have the power to vote in Tithes called before the Convention.
 - When charged with a crime, and having surrendered into custody, they can call to be tried by their peers rather than the Covenant's offices. A quorum of 3 other Nobles, not of the same house, is formed and they hear the case rather than a Magistrate.
-- The right of Secession. A Noble can choose to withdraw their lands from the Empire, and no longer form part of it. They will no longer be bound by, or protected by the Empire's laws. If a Noble uses this when they are facing trial for a crime then they are instantly Ostracised by the Empire should they return.
+- The right of Secession. A Noble can choose to withdraw their lands from the Empire, and no longer form part of it. They will no longer be bound by, or protected by the Empire's laws. If a Noble uses this when they are facing trial for a crime then they are instantly [Ostracised](#basic-handbook:ostracised) by the Empire should they return.
 - A Noble has the right to pay Weregild for their Parvus. This would include the Head of a House paying for their Juniors. A plea for Weregild can be made at any point before the sentence is announced and the Magistrate should set a fair price based on the crime at hand. The Noble then has seven days to pay the Weregild or the trial will continue. A plea can only be made once for each trial.
 
 Nobles found to be abusing their position may find themselves called before the Convention, and even face the possibility of Tithes being called against them.

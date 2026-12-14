@@ -12,7 +12,7 @@ sections:
 
       This guild is Eternal.
   - label: RESTRICTIONS
-    description: Outlaws, or those Ostracised within the Empire, require a guild master's permission to remain a member.
+    description: "[Outlaws](#basic-handbook:outlaw), or those [Ostracised](#basic-handbook:ostracised) within the Empire, require a guild master's permission to remain a member."
   - label: Guild Benefits
     benefits:
       - tier: Basic

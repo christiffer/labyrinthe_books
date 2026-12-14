@@ -26,7 +26,7 @@ The chat server serves only the latest release (not pre-releases), never `main` 
 - Tags: `sha-<code commit>-<edition>` on every image, `v<version>` for a release, and `latest`, which is what the cluster follows. A PR never moves `latest`. The image's labels carry the code's commit, the edition (`v26.12.1`) and the index's commit, as `manifest.json` does the last two.
 - Concurrency: builds of `latest` share a group and run one at a time, in the order they start, each reading main and the latest release when it starts, so the last to push is the newest. One waiting that a newer one replaces loses nothing. A release's own build has a group of its own and is never cancelled, so its `v<version>` is always pushed.
 - Pushing to GHCR uses the workflow's own `GITHUB_TOKEN` (`packages: write`), so no extra secret is needed. Publishing is allowed only from main or a `v*` tag.
-- The package is **private by design**: the homelab pulls it with its owner's credentials (see [Deployment](deployment.md)).
+- The package is **public**, like the repository and the PDFs, and the homelab pulls it anonymously (see [Deployment](deployment.md)). GHCR makes a new package private, so it is set public by hand after the first push.
 
 ## Freshness
 Time from a release to answers from it = the release workflow (minutes) + the image build and push (about a minute) + Image Updater's next poll of the registry (every 2 minutes; see [Deployment](deployment.md#rolling-out-a-new-image)) and the rollout. That is far inside the 24-hour target (product `chat::freshness` 2). The target mainly guards against a deploy that silently didn't happen, which [Monitoring](monitoring.md) checks.

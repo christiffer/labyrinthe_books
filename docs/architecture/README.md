@@ -56,7 +56,7 @@ flowchart LR
 
 ### Decisions
 - **Released rules only:** chat serves the latest release, never unreleased changes. Releases are planned about once a quarter, and a release reaches chat within a day (product `chat::editions`, `chat::freshness`).
-- **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Until it is formal, nothing is public: the image, which holds the rules, is a private GHCR package that only the homelab pulls, with the owner's credentials, and the public hostname isn't switched on. Releases still attach the rules index (`rules-index-<version>.zip`), as they attach the PDFs.
+- **Rights:** The Labyrinthe Club has agreed for now, and formal agreement is to come (product `chat` 5). Until it is formal, the service isn't public: the public hostname isn't switched on. The image is a public GHCR package, like the repository, the site and the PDFs, which already publish the same rules; releases attach the rules index (`rules-index-<version>.zip`), as they attach the PDFs.
 - **Host:** the homelab Kubernetes cluster, for now, at no cost to players (product `chat` 6). Argo CD syncs `chat/deploy/` from this repository, and the cluster is reached through its Cloudflare Tunnel, with Traefik as the ingress and kube-prometheus-stack for metrics. Argo CD Image Updater, installed for this, rolls out new images.
 - **Address:** `https://rules.christiffer.com/mcp`, until the Club has a domain of its own.
 

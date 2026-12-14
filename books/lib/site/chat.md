@@ -42,5 +42,5 @@ Any assistant or app that supports the Model Context Protocol can connect: add a
 - It answers from the latest released edition of every book. A new release reaches it within a day; changes accepted since then arrive with the next release.
 - It only reads the rules, exactly as the books print them, and can't change them.
 - It is told to say when the books don't cover a question rather than guess, but an assistant can still get things wrong: check the rule it links to.
-- This server doesn't keep your questions: it logs no requests, and its measurements don't include what you asked. On the way, they pass through Cloudflare and the server's web proxy. Your assistant keeps your conversation under its own privacy terms.
+- This server doesn't keep your questions or its searches for them, and its measurements don't include what you asked. On the way, requests pass through Cloudflare and the server's web proxy, which logs that a request came (its time and the app that sent it) but never what was asked. Your assistant keeps your conversation under its own privacy terms.
 - It is rate-limited and capped, so at busy times your assistant may be asked to wait.

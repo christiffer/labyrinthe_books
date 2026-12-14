@@ -11,7 +11,7 @@ sections:
 
       Muttley, Grand High Shamanic Magi of Thunder and Storms (who many thought was dead) has a spirit link to all guild members and can summon dead bodies. As such individuals are free to inform him OOC of their death and he can decide if they are worthy of being saved or left to rot like a goblin.
   - label: RESTRICTIONS
-    description: If asked must always lend aid in any form or help other tribals, unless you’re fighting against them...then kill them and eat them!! Any guild member who attacks and kills a fellow tribal guild member will be cast out of the guild. The Totemic guardians understand that your tribe always comes first, but you must always seek to aid and stand by your fellow Guild members. Outlaws must ask permission from guild heads before joining.
+    description: If asked must always lend aid in any form or help other tribals, unless you’re fighting against them...then kill them and eat them!! Any guild member who attacks and kills a fellow tribal guild member will be cast out of the guild. The Totemic guardians understand that your tribe always comes first, but you must always seek to aid and stand by your fellow Guild members. [Outlaws](#basic-handbook:outlaw) must ask permission from guild heads before joining.
   - label: Guild Benefits
     benefits:
       - tier: Basic

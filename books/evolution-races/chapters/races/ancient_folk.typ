@@ -16,7 +16,7 @@ Whatever the truth behind their origin, the Ancient Folk now number very few ind
 
 Adventurers of a nervous disposition should be aware that the Ancient Folk do not like to consider that they are not the mighty lords they once were, and are likely to act as though they were indeed still the masters of the world, demanding obedience and subservience from those around them, races which they claim to have 'bred' for service, who in their eyes are little better than animals.
 
-To play an Ancient Folk you must role-play a proud and arrogant individual. You must always wear an appropriate and superb costume, and all armour worn must be master-crafted. Ancient Folk will never use disguises or conceal their identity. Ancient Folk are outlawed across Primus and therefore may not buy equipment from the desk.
+To play an Ancient Folk you must role-play a proud and arrogant individual. You must always wear an appropriate and superb costume, and all armour worn must be master-crafted. Ancient Folk will never use disguises or conceal their identity. Ancient Folk are #xref("basic-handbook:outlaw")[outlawed] across Primus and therefore may not buy equipment from the desk.
 
 However, in recent times, some Ancient Folk have forged pacts with the Empire to remove this bounty. Indeed two Ancient Folk Houses (detailed below) have forged such a pact for all within their households.
 
@@ -28,7 +28,7 @@ They however gain access to #xref("ward-pacts")[Ward Pacts], detailed below, tha
 
 Over time two main Ancient Folk Houses have been established with slightly different stats to normal. The houses are:
 
-The Cloud Way ~ Their great bastion sits in the Brandin Mountains and they have forged close ties with the Empire and the Baronies. The result is that those that choose to start as members of the Cloud Way are not Outlawed. However they are required to follow the traditions of the Way which means their basic pacts are chosen for them as Undead at 2nd level, Wyverns at 4th level, Dwarves at 6th level, and their 8th level pact may be selected freely. Pacts with Dwarves and Wyverns function in the same manner as other pacts, with Dwarves covering all subspecies of Dwarf.
+The Cloud Way ~ Their great bastion sits in the Brandin Mountains and they have forged close ties with the Empire and the Baronies. The result is that those that choose to start as members of the Cloud Way are not #xref("basic-handbook:outlaw")[Outlawed]. However they are required to follow the traditions of the Way which means their basic pacts are chosen for them as Undead at 2nd level, Wyverns at 4th level, Dwarves at 6th level, and their 8th level pact may be selected freely. Pacts with Dwarves and Wyverns function in the same manner as other pacts, with Dwarves covering all subspecies of Dwarf.
 
 House D'treal ~ Found off the western coast of the Empire, this House has struck bargains with the Empress and the Throne of the Glass. The result is that members of the House gain #xref("evolution-races:ward-pact-with-glass")[Pact with Glass] (as per the post 8th system) for free, though it takes a pact slot as normal. Members of the House must be #xref("evolution-races:imperial-noble")[Noble Exhumanitas] (as detailed later), though it is possible to be a "Younger Sibling" to an already existing member of the House.
 

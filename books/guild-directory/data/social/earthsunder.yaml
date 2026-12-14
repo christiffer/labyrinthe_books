@@ -6,7 +6,7 @@ officers:
 sections:
   - label: PRE-REQUISITES
     description: |-
-      Be a non-evil dwarf, not outlawed or ostracised - evil dwarfs may join with the Thane’s permission provided this is discussed first, and they are not chaotic in alignment. Duregars cannot under any circumstances join this guild (no exceptions). Werewolves regardless of race may be considered for lay membership due to the history between these races and the support, understanding and pacts which have been formed in the past. (As an OOC note – Werewolves DO NOT gain guild benefits).
+      Be a non-evil dwarf, not [outlawed](#basic-handbook:outlaw) or [ostracised](#basic-handbook:ostracised) - evil dwarfs may join with the Thane’s permission provided this is discussed first, and they are not chaotic in alignment. Duregars cannot under any circumstances join this guild (no exceptions). Werewolves regardless of race may be considered for lay membership due to the history between these races and the support, understanding and pacts which have been formed in the past. (As an OOC note – Werewolves DO NOT gain guild benefits).
   - label: ETHOS
     description: |-
       To defend the Clan and its members and allies. We protect our home, families and each other. The Clan comes first, by working as one, we bring prosperity to all.
@@ -14,7 +14,7 @@ sections:
     description: |-
       For the people: The people come first, we are the guardians and protectors above all. To bring destruction or wilful harm to the people will result in immediate and unequivocal exile from the clan, resulting in being ostracised when dealing with dwarves only.
 
-      For the clan: The clan home is always important and second only to the people. Wilful betrayal of the clan will result in exile as above. A guild member that has been outlawed by the seers for party killing may remain with the Thane's permission.
+      For the clan: The clan home is always important and second only to the people. Wilful betrayal of the clan will result in exile as above. A guild member that has been declared [Wolfshead](#basic-handbook:wolfshead) by the seers for party killing may remain with the Thane's permission.
   - label: Guild Benefits
     benefits:
       - tier: Basic

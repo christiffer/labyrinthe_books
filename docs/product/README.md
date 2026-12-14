@@ -103,7 +103,7 @@ Each page starts with a short block of facts: its name, its status and the featu
       - [Finding rules](books/chat/finding.md) `labyrinthe::books::chat::finding` (Planned · Rules in chat)
       - [Reading an entry](books/chat/reading.md) `labyrinthe::books::chat::reading` (Planned · Rules in chat)
       - [Browsing the books](books/chat/browsing.md) `labyrinthe::books::chat::browsing` (Planned · Rules in chat)
-      - [Released and upcoming rules](books/chat/editions.md) `labyrinthe::books::chat::editions` (Planned · Rules in chat)
+      - [Released rules](books/chat/editions.md) `labyrinthe::books::chat::editions` (Planned · Rules in chat)
       - [Citations](books/chat/citations.md) `labyrinthe::books::chat::citations` (Planned · Rules in chat)
       - [Fair use](books/chat/fair_use.md) `labyrinthe::books::chat::fair_use` (Planned · Rules in chat)
       - [Availability](books/chat/availability.md) `labyrinthe::books::chat::availability` (Planned · Rules in chat)

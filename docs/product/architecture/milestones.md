@@ -77,7 +77,7 @@ Adds:
 - [`labyrinthe::books::chat::finding`](../books/chat/finding.md): Finding rules (planned: Rules in chat)
 - [`labyrinthe::books::chat::reading`](../books/chat/reading.md): Reading an entry (planned: Rules in chat)
 - [`labyrinthe::books::chat::browsing`](../books/chat/browsing.md): Browsing the books (planned: Rules in chat)
-- [`labyrinthe::books::chat::editions`](../books/chat/editions.md): Released and upcoming rules (planned: Rules in chat)
+- [`labyrinthe::books::chat::editions`](../books/chat/editions.md): Released rules (planned: Rules in chat)
 - [`labyrinthe::books::chat::citations`](../books/chat/citations.md): Citations (planned: Rules in chat)
 - [`labyrinthe::books::chat::fair_use`](../books/chat/fair_use.md): Fair use (planned: Rules in chat)
 - [`labyrinthe::books::chat::availability`](../books/chat/availability.md): Availability (planned: Rules in chat)

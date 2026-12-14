@@ -14,3 +14,7 @@ levels:
       (Halt effect at their own level)
   - level: 6
     description: Wither 1/day
+notes: |-
+  Jade and Onyx Elves may be Warriors, Archers, Pathfinders or Wizards of their own colour or grey.
+
+  Onyx Elves must have all exposed skin black, and their hair must be grey. They must be Evil and gain life as [Drowe](#drowe).

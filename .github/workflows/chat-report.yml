@@ -57,6 +57,9 @@ jobs:
             verdict="$(awk -v x="$pct" 'BEGIN { print (x >= 99 ? "meets" : "misses") }')"
             body="**Availability, $since to $until:** $pct% of $total probes passed, which $verdict the 99% target. Each probe opens a session, lists the books, searches and reads an entry, each within 2 seconds, and reads the edition served (chat-probe.yml). The last probe ran at $last."
           fi
+          # Product rule chat::connecting 4: the vendors' steps and plans change.
+          check='**Monthly check:** are the steps on the site'"'"'s chat page (books/lib/site/chat.md) still right for Claude and ChatGPT? Check them against the vendors'"'"' help pages, and update its "Steps checked" date.'
+          body="$body"$'\n\n'"$check"
           echo "$body" >>"$GITHUB_STEP_SUMMARY"
           issue="$(scripts/chat-issue.sh service)"
           gh issue comment "$issue" --body "$body"

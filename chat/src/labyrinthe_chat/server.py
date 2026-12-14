@@ -159,10 +159,10 @@ def build_server(index: RulesIndex) -> MCPServer:
             return unknown_book(book)
         lines = [f"# {b['title']} ({index.edition})", ""]
         for ch in b["chapters"]:
-            lines.append(f"## {ch['title']}")
+            lines.append(f"## {ch['title']}" + (f" ({ch['url']})" if ch.get("url") else ""))
             for s in ch["sections"]:
                 indent = "  " * (s["level"] - 2)
-                lines.append(f"{indent}- {s['title']} (`{s['ref']}`)")
+                lines.append(f"{indent}- {s['title']} (`{s['ref']}`): {s['url']}")
             lines.append("")
         return text_result("\n".join(lines).strip(), {"edition": index.edition, **b})
 
@@ -208,7 +208,7 @@ def build_server(index: RulesIndex) -> MCPServer:
         lines = [f"Results for {quoted(query)} ({index.edition}):", ""]
         for h in hits:
             e = h.entry
-            lines.append(f"- **{e.title}** (`{e.ref}`, {located(e, index)}): {h.snippet}")
+            lines.append(f"- **{e.title}** (`{e.ref}`, {located(e, index)}, {e.url}): {h.snippet}")
         return text_result(
             "\n".join(lines), {"results": [{**summary(h.entry, index), "snippet": h.snippet} for h in hits]}
         )
@@ -299,7 +299,7 @@ def build_server(index: RulesIndex) -> MCPServer:
         if not refs:
             return text_result(f"Nothing in the rulebooks refers to **{e.title}** (`{e.ref}`).", {"ref": e.ref, "references": []})
         lines = [f"Entries that refer to **{e.title}** (`{e.ref}`):", ""]
-        lines += [f"- **{x.title}** (`{x.ref}`, {heading_line(x, index)})" for x in refs]
+        lines += [f"- **{x.title}** (`{x.ref}`, {heading_line(x, index)}): {x.url}" for x in refs]
         return text_result("\n".join(lines), {"ref": e.ref, "references": [summary(x) for x in refs]})
 
     @mcp.tool(annotations=READ_ONLY)

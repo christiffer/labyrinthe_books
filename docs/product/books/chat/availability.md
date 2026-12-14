@@ -31,7 +31,7 @@ Assistants' lookups work whenever a player needs them. Availability is measured 
 
 1. Measure: the share of lookups answered without error within 2 seconds, timed at the service. A lookup is one request an assistant makes, such as a search or reading an entry. Requests refused under fair use don't count either way.
 2. Target: at least 99% of lookups, over any 28 days.
-3. The indicator isn't measured yet.
+3. It is checked every few minutes from outside, as a player would reach it, and the figure for the last 28 days is reported every month. An outage is reported as it happens.
 4. When the service is down, the books and the web site are unaffected.
 
 ## Uses

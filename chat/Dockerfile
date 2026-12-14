@@ -25,9 +25,12 @@ ENTRYPOINT ["python", "-m", "labyrinthe_chat.app"]
 # EDITION: the index's edition (v26.12.1); COMMIT: the server code's commit;
 # INDEX_COMMIT: the commit the index was built from (its release's).
 ARG EDITION=unknown COMMIT=unknown INDEX_COMMIT=unknown
+# The server is GPL; the rules index in /index is © The Labyrinthe Club Ltd.,
+# all rights reserved (COPYRIGHT.md).
 LABEL org.opencontainers.image.title="labyrinthe-chat" \
+      org.opencontainers.image.description="Labyrinthe rules in chat: a read-only MCP server over the rulebooks. The rulebooks are (c) The Labyrinthe Club Ltd., all rights reserved." \
       org.opencontainers.image.source="https://github.com/christiffer/labyrinthe_books" \
-      org.opencontainers.image.licenses="GPL-3.0-or-later" \
+      org.opencontainers.image.licenses="GPL-3.0-or-later AND LicenseRef-Labyrinthe-Club-All-Rights-Reserved" \
       org.opencontainers.image.version="$EDITION" \
       org.opencontainers.image.revision="$COMMIT" \
       com.christiffer.labyrinthe.index.edition="$EDITION" \

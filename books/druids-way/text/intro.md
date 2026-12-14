@@ -36,3 +36,5 @@ Details on the [Samila](#evolution-races:ishmaic-samila) can be found within the
 #### Leywalker
 
 Details of the [Leywalker](#at-the-sharp-end:leywalker) character class can be found within the At the Sharp End supplement, which features classes within the Pathfinder Bracket. Leywalkers are a cross between Druids and Pathfinders, gaining several abilities from each class type.
+
+If a Leywalker multiclasses to another Druid class, they lose the requirement to find ley lines to use their EP.

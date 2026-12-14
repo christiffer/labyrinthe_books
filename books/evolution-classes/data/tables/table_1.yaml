@@ -65,7 +65,7 @@
     Available To: ALL
     Cost: 25
   description: |-
-    The first non-“item” weapon (of type specified when ability bought) that the character begins the adventure with is immune to Shatter, Rust, Melt, Disintegrate, Warp, and similar as if supernatural until the end of the adventure. If this weapon is somehow destroyed or lost before the end of the adventure, the character gains zero achievement points for the mission (but gains a new weapon for the next adventure).
+    The first non-“item” weapon (of type specified when ability bought) that the character begins the adventure with is immune to Shatter, Rust, Melt, Disintegrate, Warp, and similar as if supernatural until the end of the adventure. If the weapon is lost or destroyed, they gain a new weapon for the next adventure.
 - title: Good Memory for Names
   index: Good Memory for Names
   stats:

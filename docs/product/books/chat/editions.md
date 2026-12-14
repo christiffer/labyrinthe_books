@@ -31,7 +31,7 @@ An assistant answers from the released rules, the edition players play by. On re
 ## Business rules
 
 1. The released edition is the default.
-2. Every answer says which edition it comes from.
+2. Every entry an assistant is given says which edition it comes from, released or upcoming.
 3. Where the upcoming text of an entry differs from the released one, the assistant is told so.
 
 ## Uses

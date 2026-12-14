@@ -2,7 +2,7 @@
 fqn: labyrinthe
 title: Labyrinthe
 status: existing
-order: [books, architecture]
+order: [architecture, books]
 uses: []
 depends_on: []
 ---
@@ -16,7 +16,7 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books`](books/README.md)<br>[`labyrinthe::architecture`](architecture/README.md) |
+| Sub-features | [`labyrinthe::architecture`](architecture/README.md)<br>[`labyrinthe::books`](books/README.md) |
 
 ## Overview
 
@@ -65,13 +65,16 @@ Every page has the same sections:
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
 
-A page's **status** says whether the feature exists or is planned, and for planned work, the milestone that delivers it. A milestone can also change a feature that already exists: the rules it changes are marked "*Planned in* …" with the milestone's name, and the feature's status lists the milestone. The [Milestones](architecture/milestones.md) page lists the milestones in order, with what each one adds and changes.
-
 Each page starts with a short block of facts: its name, its status and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
 
 ## Feature tree
 
 - [Labyrinthe](README.md) `labyrinthe` (Existing)
+  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
+    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
+    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
+    - [Milestones](architecture/milestones.md) `labyrinthe::architecture::milestones` (Existing)
+    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)
   - [Labyrinthe rulebooks](books/README.md) `labyrinthe::books` (Existing · changes planned in Rules in chat · changes planned in Suggestions)
     - [Rules content](books/content/README.md) `labyrinthe::books::content` (Existing)
       - [Book catalogue](books/content/catalogue.md) `labyrinthe::books::content::catalogue` (Existing)
@@ -129,8 +132,3 @@ Each page starts with a short block of facts: its name, its status and the featu
       - [Starting a book](books/conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
       - [Transcription](books/conversion/transcription.md) `labyrinthe::books::conversion::transcription` (Existing)
       - [Proofreading](books/conversion/proofreading.md) `labyrinthe::books::conversion::proofreading` (Existing)
-  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
-    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
-    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
-    - [Milestones](architecture/milestones.md) `labyrinthe::architecture::milestones` (Existing)
-    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)

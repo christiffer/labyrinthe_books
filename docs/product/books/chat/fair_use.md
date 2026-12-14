@@ -30,6 +30,7 @@ Limits on how much one connection can ask in a short time, so that one heavy use
 
 1. The limits are generous for a person asking questions, and stop only floods of requests.
 2. When a limit is reached, the answer says when to try again.
+3. To apply the limits, only short-lived counts of requests are kept, never the questions asked.
 
 ## Uses
 

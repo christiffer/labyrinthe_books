@@ -6,6 +6,6 @@ stats:
 description: |-
   Must wear master-crafted armour on locations this ability is to apply to.
 
-  \-1 pt of damage from sharp weapons before AC is applied for each time this ability is purchased.
+  \-1 pt of damage from sharp weapons after AC is applied for each time this ability is purchased.
 
   This is a numerical damage reduction and as such does not stack with any other numerical reduction.

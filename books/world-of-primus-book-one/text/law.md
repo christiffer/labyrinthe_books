@@ -76,7 +76,7 @@ Once an individual has been convicted of a crime the Magistrate must set an appr
 
 #### Declaration of Wolfshead
 
-A Wolfshead is wanted across Primus. The sentence can only be passed with the consent of all of the Nations of Primus. Those guilty of slaying a fellow Mercenary are automatically found guilty and this Sentence is passed until reviewed by a Magistrate.
+A Wolfshead is wanted across Primus. The sentence can only be passed with the consent of all of the Nations of Primus, except for those guilty of slaying a fellow Mercenary: they are automatically found guilty and this Sentence is passed until they hand themselves in for trial.
 
 For the OOC rules on Wolfsheads and their trials, see [Legal Changes](#basic-handbook:legal-changes) in the Basic Handbook.
 

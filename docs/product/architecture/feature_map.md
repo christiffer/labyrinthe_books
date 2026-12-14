@@ -32,6 +32,7 @@ The links between features are filled in automatically: each page shows its pare
 1. A page says only which features it uses and depends on; everything that follows from that is filled in for every page.
 2. "Used by" is always the exact reverse of the uses and dependencies that name the feature.
 3. A feature can't depend on itself, directly or through others.
+4. Each page's status says whether the feature exists or is planned, and in which milestone, and a link to a planned feature names its milestone.
 
 ## Uses
 

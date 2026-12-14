@@ -55,5 +55,6 @@ Features that use or depend on this one.
 - [`labyrinthe::books::print::cover`](../print/cover.md): Cover
 - [`labyrinthe::books::site`](../site/README.md): Web site
 - [`labyrinthe::books::site::navigation`](../site/navigation.md): Navigation
+- [`labyrinthe::books::chat::browsing`](../chat/browsing.md): Browsing the books (planned: Rules in chat)
 - [`labyrinthe::books::conversion::new_book`](../conversion/new_book.md): Starting a book
 - [`labyrinthe::books::conversion::transcription`](../conversion/transcription.md): Transcription

@@ -46,4 +46,6 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::content::cross_references::in_chat`](in_chat.md): References in chat (planned: Rules in chat)
 - [`labyrinthe::books::site`](../../site/README.md): Web site
+- [`labyrinthe::books::chat::citations`](../../chat/citations.md): Citations (planned: Rules in chat)

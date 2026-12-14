@@ -101,6 +101,9 @@ def is_anchor(n):
 BLOCK = {"p", "div", "section", "figure", "table", "ul", "ol", "li", "blockquote", "details", "nav"} | {f"h{i}" for i in range(1, 7)}
 # Invisible characters Typst writes (a zero-width space after "pts*", …).
 INVISIBLE = re.compile("[​‌‍⁠﻿]")
+# Stands for the entry's own URL in a figure's link, until the entry's ref
+# (and so its anchor) is known.
+HERE = "\x00here\x00"
 
 
 def is_block(n):
@@ -126,6 +129,15 @@ class Renderer:
             url += "#" + self.loc_ids.get((page_key(url), frag), frag)
         return url
 
+    def picture(self, n):
+        """A picture as a link (product chat rule 2): an image to its file, and
+        one built into the page (a rune, a glyph, a map: an inline SVG or a
+        data: URL) to its entry on the site."""
+        alt = (n.get("alt") or n.get("aria-label") or "").strip()
+        label = ("image" if n.tag == "img" else "figure") + (f": {alt}" if alt else "")
+        src = n.get("src") if n.tag == "img" else None
+        return f"[{label}]({self.href(src) if src and not src.startswith('data:') else HERE})"
+
     def text(self, s):
         return INVISIBLE.sub("", s).replace("*", r"\*")
 
@@ -148,10 +160,8 @@ class Renderer:
             return wrap("*", inner)
         if t == "a" and n.get("href"):
             return f"[{inner.strip()}]({self.href(n.get('href'))})" if inner.strip() else ""
-        if t == "svg":
-            return "[figure]"
-        if t == "img":
-            return f"[image: {n.get('alt')}]" if n.get("alt") else "[image]"
+        if t in ("svg", "img"):
+            return self.picture(n)
         if t in BLOCK:
             # Block content inside a cell or a list item.
             return "\n\n" + inner.strip() + "\n\n"
@@ -184,7 +194,7 @@ class Renderer:
         if t == "blockquote":
             return "\n".join("> " + l for l in clean(self.blocks(n.children)).split("\n"))
         if t == "svg":
-            return "[figure]"
+            return self.picture(n)
         if t in ("div", "section", "figure", "li"):
             return self.blocks(n.children)
         return clean(self.inline(n))
@@ -496,6 +506,7 @@ def book_entries(book, chapters, pages, site_url, query):
         e["ref"] = f"{book}:{own}"
         e["aliases"] = [f"{book}:{i}" for i in ids if i != own]
         e["url"] = f"{e.pop('_page')}#{own}"
+        e["text"] = e["text"].replace(HERE, e["url"])
     for e in entries:
         p = e.pop("_parent")
         e["parent"] = p["ref"] if p else None
@@ -634,6 +645,7 @@ def main():
         missing += [f"{book}:{s}" for s in sorted(declared - found)]
         unknown += [f"{book}:{s}" for s in sorted(found - declared)]
     left = [f"{e['ref']}: #loc-" for e in entries if "#loc-" in e["text"]]
+    left += [f"{e['ref']}: a picture without its link" for e in entries if HERE in e["text"]]
     print(
         f"rules index: {len(entries)} entries in {len(books)} books, {len(missing)} targets missing, "
         f"{len(unknown)} anchors not targets, {len(unresolved)} links unresolved, {len(left)} with #loc- ids",

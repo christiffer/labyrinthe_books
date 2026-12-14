@@ -4,13 +4,16 @@
 #   docker build --build-context index=build/index -t labyrinthe-chat chat/
 #
 # It runs as a non-root user on a read-only root filesystem.
-FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim AS build
+# Base images pinned by digest; the tag each was taken from is in its comment.
+# ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+FROM ghcr.io/astral-sh/uv@sha256:5d275ca5f0da33c3368ac8fbb85fafabad023b3b8a7cff39a94ac0baecfd9a50 AS build
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=never
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
 
-FROM python:3.12-slim-bookworm
+# python:3.12-slim-bookworm
+FROM python@sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d
 ENV PATH=/app/.venv/bin:$PATH PYTHONPATH=/app/src PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     INDEX_DIR=/srv/index PORT=8000 METRICS_PORT=9090
 COPY --from=build /app/.venv /app/.venv

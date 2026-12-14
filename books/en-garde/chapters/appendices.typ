@@ -35,3 +35,19 @@ If the life scale for a particular race is not listed then that combination is n
 #prose(read("/books/basic-handbook/text/game_system/damage_reduction_order.md"))
 
 #prose(read("/books/basic-handbook/text/appendices/damage_reductions.md"))
+
+== Resistance Levels
+
+#prose(read("/books/basic-handbook/text/appendices/resistance_levels.md"))
+
+=== Resistance Levels by Rage
+
+#titled-table(
+  yaml(
+    "/books/basic-handbook/data/appendices_3/resistance_levels_by_rage.yaml",
+  ),
+)
+
+=== Combining Resistances
+
+#prose(read("/books/basic-handbook/text/appendices/combining_resistances.md"))

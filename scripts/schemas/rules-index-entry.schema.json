@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rules-index-entry.schema.json",
+  "title": "A rules index entry",
+  "description": "One line of the rules index's entries.jsonl (scripts/rules_index.py, #504): a reference target of a book and its text as printed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ref",
+    "aliases",
+    "book",
+    "chapter",
+    "title",
+    "kind",
+    "level",
+    "parent",
+    "children",
+    "url",
+    "pdf_page",
+    "edition",
+    "refs_out",
+    "also_in",
+    "text_hash",
+    "text"
+  ],
+  "properties": {
+    "ref": {
+      "description": "<book>:<slug>: the entry's own `id` or heading label where it has one, else its title's slug; ~n is added for the nth target of a slug the book uses more than once, as in the anchor's id on the site",
+      "type": "string",
+      "pattern": "^[a-z0-9-]+:[^\\s:]+$"
+    },
+    "aliases": {
+      "description": "Other refs of the same entry (its title's slug, when the ref is its `id` or label)",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "book": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "chapter": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "heading",
+        "class",
+        "race",
+        "race-table",
+        "status",
+        "power",
+        "feature",
+        "levelled",
+        "stat",
+        "guild",
+        "table",
+        "post-8th-ability"
+      ]
+    },
+    "level": {
+      "description": "The heading level; deeper than any heading for a post-8th table row",
+      "type": "integer",
+      "minimum": 1
+    },
+    "parent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "children": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "pdf_page": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "edition": {
+      "type": "string"
+    },
+    "refs_out": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "also_in": {
+      "description": "Other books that print the same text",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "text_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "text": {
+      "description": "The entry's own text as Markdown, up to its first sub-entry",
+      "type": "string"
+    }
+  }
+}

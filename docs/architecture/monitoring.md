@@ -17,7 +17,7 @@ Two vantage points, because the server is on a homelab and its uplink is part of
 - **Outside it:** a scheduled GitHub Actions probe calls the public address, as a player's assistant would.
 
 ## Availability
-**Indicator:** the share of lookups (`tools/call` requests) answered without error within 2 seconds, over 28 days. **Target:** 99% (product `chat::availability` 1–2). That allows about 6.7 hours of downtime in 28 days, so a homelab's reboots and upgrades fit if they are kept short.
+**Indicator:** the share of lookups answered without error within 2 seconds, over 28 days, as the external probe sees them (the figure of record) and as the server counts its `tools/call` requests (the detail, over Prometheus's 10 days). The server being too busy (`overloaded`) is a failure; requests the rate limit refuses are in neither count. **Target:** 99% (product `chat::availability` 1–3). That allows about 6.7 hours of downtime in 28 days, so a homelab's reboots and upgrades fit if they are kept short.
 
 - The server exports `chat_tool_calls_total{tool, outcome}` (`ok`, `tool_error`, `invalid_args`, `server_error`, `overloaded`) and `chat_tool_call_duration_seconds{tool, outcome}` (a histogram with a 2 s bucket), measured from each request's arrival, for every `tools/call` that reaches it, the ones refused before the tool runs included. Every tool and outcome series exists from zero. It exports no arguments and no IPs.
 - A good lookup is `ok`, `tool_error` (an unknown ref answered helpfully is a good answer) or `invalid_args` (the client's mistake, answered) in under 2 s; `server_error` and `overloaded` (refused by the server's concurrency cap) are bad. Requests refused by the ingress's rate limit never reach the server, so they are in neither count.

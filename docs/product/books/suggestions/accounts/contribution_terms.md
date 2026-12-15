@@ -31,6 +31,7 @@ Before their first suggestion or report, a contributor agrees The Labyrinthe Clu
 1. Nothing is sent from an account that hasn't agreed the current terms.
 2. When the terms change, contributors agree the new ones before they next send anything.
 3. The terms say that what is sent is published at once, under the contributor's chosen name.
+4. Nothing can be sent until The Labyrinthe Club has agreed the terms and they are published.
 
 ## Uses
 

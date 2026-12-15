@@ -61,6 +61,10 @@ def blocks(source):
                 level = 2
             output.append({"kind": "heading", "level": level, "title": heading})
             continue
+        if line == "**Post-8th Great Ogre abilities**":
+            flush()
+            output.append({"kind": "heading", "level": 4, "title": "Post-8th Great Ogre abilities"})
+            continue
         if not line.startswith("|"):
             pending.append(line)
             continue
@@ -106,6 +110,7 @@ def blocks(source):
                     ],
                 })
         elif columns == ["Availability", "Ability", "Effect", "Cost", "Table", "Max purchases"]:
+            output.append({"kind": "heading", "level": 4, "title": "Post-6th and post-8th Bronze Golem abilities"})
             output.append({
                 "kind": "abilities", "table": "Bronze Golem abilities",
                 "rows": [ability(name, desc, available, cost, maximum, table)
@@ -114,6 +119,8 @@ def blocks(source):
         elif columns in (["Ability", "Effect", "Cost", "Table", "Max purchases"],
                          ["Post-8th ability", "Effect", "Cost", "Table", "Max"]):
             race = heading.split(" — ", 1)[-1]
+            if race == "Fire Demon":
+                output.append({"kind": "heading", "level": 4, "title": "Post-8th Fire Demon abilities"})
             output.append({
                 "kind": "abilities", "table": race + " abilities",
                 "rows": [ability(name, desc, "Post-8th " + race, cost, maximum, table)

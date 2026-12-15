@@ -128,15 +128,20 @@ def add_tools(
     issues_url: str,
     limits: accounts.Limits,
     trusted_client: Callable[[str], bool] = lambda client_id: False,
+    dev_account_id: int | None = None,
 ) -> None:
     """`trusted_client(client_id)`: whether that client's in-chat agreement is
-    trusted (oauth.client_trusted); without it, every send gets a link."""
+    trusted (oauth.client_trusted); without it, every send gets a link.
+    `dev_account_id`: the test mode's account (dev.py), which a call without
+    a token acts as, and whose agreement is asked in any client that can."""
     account_url = f"{public_url}/contribute/account"
     drafts = drafting.drafts
     book_title = drafting.book_title
 
     def current() -> Account | None:
         token = get_access_token()
+        if token is None and dev_account_id is not None:
+            return accounts.get(db, dev_account_id)
         if token is None or not (token.subject or "").isdigit():
             return None
         return accounts.get(db, int(token.subject))
@@ -321,7 +326,7 @@ def add_tools(
         if a is None or d is None or filer.precheck(a, d) is not None or not can_elicit(ctx):
             return None
         token = get_access_token()
-        if token is None or not trusted_client(token.client_id):
+        if dev_account_id is None and (token is None or not trusted_client(token.client_id)):
             return None
         return Elicit(f"Send this to the Labyrinthe rules committee, credited to {a.name}?\n\n{d.summary}", Agreement)
 

@@ -26,6 +26,12 @@ repos:
         language: system
         pass_filenames: false
         always_run: true # adding or deleting a data file must also trigger it
+      - id: issue-forms
+        name: Write the issue forms' Book options (.github/ISSUE_TEMPLATE/)
+        entry: scripts/issue-forms.sh
+        language: system
+        pass_filenames: false
+        files: ^(books/_order\.yaml|\.github/ISSUE_TEMPLATE/|scripts/issue-forms\.sh)
       - id: product-docs
         name: Check the product architecture and write its generated parts (docs/product/)
         entry: scripts/product.sh

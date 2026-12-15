@@ -13,7 +13,7 @@ serves:
 "Suggest an edit" on the site, and the editor it opens.
 
 ## The link on the site
-- `books/site.typ` puts a small "Suggest an edit" link beside every target (each entry and heading), to `<SUGGEST_URL>?ref=<book>:<slug>`. The site doesn't need to know which targets are editable: the page says so.
+- `books/lib/refs.typ` puts a small "Suggest an edit" link in every target's anchor (each entry and heading; one per heading, on its own label when it has one), to `<SUGGEST_URL>?ref=<book>:<id>&edition=<version>`, its accessible name "Suggest an edit to <title>". `<id>` is the anchor's id: the slug, or `<slug>~n` for a repeated title, which the index resolves as an alias. Because `~n` counts the targets before it, the page compares `edition` with the server's and, when they differ, shows the entry's title and asks the contributor to confirm it is the passage they meant. The site doesn't need to know which targets are editable: the page says so.
 - Like the connect page's `CHAT_URL`, the repository variable `SUGGEST_URL` switches it on, for full releases only (`--input suggest-url=…`). Without it, no link is rendered. `devbox run check` builds with a test address, so the links can't break unnoticed.
 - The link is hidden from Pagefind (`data-pagefind-ignore`) and from the rules index's text.
 

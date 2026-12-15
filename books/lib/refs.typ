@@ -30,9 +30,12 @@
 
 // Suggestions (#564): the suggest page's address (scripts/site.sh, from
 // $SUGGEST_URL). With it, each target on the site has a "Suggest an edit"
-// link to `<suggest-url>?ref=<book>:<id>`; without it (the PDFs, a local
-// build, a fork), none.
+// link to `<suggest-url>?ref=<book>:<id>&edition=<version>`; without it (the
+// PDFs, a local build, a fork), none. The edition lets the suggest page tell
+// when the site and the server are on different editions, since a `<slug>~n`
+// id counts the targets before it.
 #let suggest-url = sys.inputs.at("suggest-url", default: "")
+#let suggest-edition = sys.inputs.at("version", default: "")
 
 // The plain text of content (a title), with changes-PDF marks dropped: deleted
 // text goes, inserted text stays.
@@ -70,7 +73,17 @@
 // target of a slug the book uses more than once gets the id "<slug>~n", so
 // every id is unique. `alias: true` marks an entry's own `id`, placed after
 // its heading (anchor-id): the rules index adds it to that heading's entry.
-#let anchor-in(book, title, kind: "heading", alias: false) = {
+// `suggest: false` leaves out the "Suggest an edit" link, for the title of a
+// heading whose own label carries it, so a heading has one link; `name` is
+// the title the link names, when `title` is a label.
+#let anchor-in(
+  book,
+  title,
+  kind: "heading",
+  alias: false,
+  suggest: true,
+  name: none,
+) = {
   let s = slug(title)
   if s != "" {
     let l = label(book + ":" + s)
@@ -84,11 +97,23 @@
         // Suggestions (#564): with `suggest-url`, a link to suggest an edit
         // to the target. Inside the anchor, which the rules index skips, and
         // left out of search.
-        if suggest-url != "" and not alias {
+        // Its accessible name says which passage, since every link reads
+        // the same.
+        if suggest-url != "" and suggest and not alias {
+          let sep = if suggest-url.contains("?") { "&" } else { "?" }
+          let name = plain(if name == none { title } else { name })
           html.elem("a", attrs: (
             class: "suggest",
-            href: suggest-url + "?ref=" + book + ":" + id,
+            href: suggest-url
+              + sep
+              + "ref="
+              + book
+              + ":"
+              + id
+              + "&edition="
+              + suggest-edition,
             rel: "nofollow",
+            "aria-label": "Suggest an edit to " + name,
             "data-pagefind-ignore": "",
           ))[Suggest an edit]
         },
@@ -147,8 +172,10 @@
   show heading: it => {
     let anchors = {
       let kind = heading-kind(it)
-      anchor-in(book, it.body, kind: kind)
-      if it.has("label") { anchor-in(book, str(it.label), kind: kind) }
+      anchor-in(book, it.body, kind: kind, suggest: not it.has("label"))
+      if it.has("label") {
+        anchor-in(book, str(it.label), kind: kind, name: it.body)
+      }
     }
     context if target() == "html" [#anchors#it] else [#it#anchors]
   }

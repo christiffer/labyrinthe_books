@@ -36,3 +36,13 @@ A pull request opened with the workflow's `GITHUB_TOKEN` doesn't trigger other w
 
 ## Credit in the release notes
 `scripts/release-notes.sh` already lists each merged pull request. For one that closed a request, it adds "suggested by <name>", from the request's hidden block (product `release_notes` 2), and a pull request combining several credits each name. As in Take-up, the block counts only in an issue the Labyrinthe suggestions bot opened, and the name is escaped.
+
+## As built (#565)
+Where the build departs from or settles the design above:
+- The script is `scripts/take_up.py` (not `take-up.py`), so that the tests (`chat/tests/test_take_up.py`) can import it. It runs in the chat project's environment (`devbox run --config chat take-up`) because it writes data files with the suggestion checks' YAML writer (`checks.py`), so a value keeps its style; its `credit` command needs only the standard library, for the release notes.
+- The source map is that of the edition the request was read in: `sources.json` from that release's rules index. A release without one refuses the request, as a file it doesn't name does.
+- A field main no longer has, a file that is gone, or a value that can't be written (a number that wouldn't be one) is treated as an overlap: main stays as it is, and the change is listed for reconciling. A request none of whose changes apply still gets a draft pull request (with an empty commit), for the committee to reconcile by hand.
+- `into: #<pr>` adds only to an open pull request from a branch of this repository; the pull request's body gains the request's `Closes #<issue>` and credit.
+- A problem report has no wording to take up: `/take-up` answers so, as for an issue the bot didn't open.
+- The bot's login is the repository variable `SUGGESTIONS_BOT` (default `labyrinthe-suggestions[bot]`). It is checked in the forms the REST API (`<slug>[bot]`, type `Bot`) and `gh` (`app/<slug>`, a bot) give, which no person's login can take.
+- A Markdown section's change names the section in `field` as the source map does: its key, `~n` after it for a repeated heading, empty for the text before the first heading. The request format (`requests.py`) doesn't yet accept the last two.

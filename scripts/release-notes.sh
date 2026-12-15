@@ -12,7 +12,12 @@
 # with neither label, such as one merged before that workflow existed, is grouped
 # by the files its merge changed instead.
 #
-# Needs gh, signed in, and yq. Used by the release workflow.
+# A pull request that closes requests filed through Suggestions (#565) credits
+# each one's contributor: "suggested by <name>", from the request's hidden block,
+# and only in an issue the suggestions bot opened (scripts/take_up.py credit;
+# SUGGESTIONS_BOT, its login, if it isn't labyrinthe-suggestions[bot]).
+#
+# Needs gh, signed in, yq and python3. Used by the release workflow.
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -33,13 +38,25 @@ prev="${2-$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$
 version="${tag#v}"
 repo="${GITHUB_REPOSITORY:-$(gh repo view --json nameWithOwner --jq .nameWithOwner)}"
 
+# The names a pull request credits, escaped as Markdown: those of the requests
+# it closes in this repository ("Ana", "Ana and Ben"), or nothing.
+suggested_by() {
+  local n
+  gh pr view "$1" --json closingIssuesReferences \
+    --jq ".closingIssuesReferences[].url | select(startswith(\"https://github.com/$repo/issues/\")) | split(\"/\") | last" 2>/dev/null |
+    while read -r n; do
+      [[ "$n" =~ ^[0-9]+$ ]] && gh issue view "$n" --json author,body </dev/null 2>/dev/null || true
+    done | python3 -I "$root/scripts/take_up.py" credit || true
+}
+
 declare -A notes # label -> Markdown list of its pull requests
 other=""
 while read -r sha subject; do
   [[ "$subject" =~ ^Merge\ pull\ request\ \#([0-9]+)\  ]] || continue
   pr="${BASH_REMATCH[1]}"
   mapfile -t info < <(gh pr view "$pr" --json title,labels --jq '.title, .labels[].name' || true)
-  line="- ${info[0]:-Pull request} (#$pr)"$'\n'
+  credit="$(suggested_by "$pr")"
+  line="- ${info[0]:-Pull request} (#$pr)${credit:+, suggested by $credit}"$'\n'
   labels=()
   for l in "${info[@]:1}"; do
     [[ "$l" == "book: "* || "$l" == framework ]] && labels+=("$l")

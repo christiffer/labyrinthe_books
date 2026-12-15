@@ -25,7 +25,7 @@ How to take Suggestions from merged code to contributors sending suggestions, an
 | Suggesting in chat, and filing | #563 | — | `/contribute/mcp`, the GitHub App filing issues |
 | Suggest page (the editor) | #564 | — | `/contribute/suggest` |
 | `/take-up`, release-notes credit | #565 | — | the committee turning a request into a pull request |
-| Manifests and monitoring | #566 | (draft) | `chat/deploy/` for the contribute mode: Deployment, volumes, backups, routes and rate limits, alerts |
+| Manifests and monitoring | #566 | #580 | `chat/deploy/` for the contribute mode: Deployment, volumes, backups, routes and rate limits, alerts |
 | Homelab side | #567 | — | the Secret, where backups live |
 | Terms and privacy notice | #568 | — | the Club's agreement |
 

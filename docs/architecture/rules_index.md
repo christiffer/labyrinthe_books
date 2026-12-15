@@ -27,6 +27,13 @@ A set of JSON files, built in CI from a release of the books, that holds everyth
 | `entries.jsonl` | one line per target (`<book>:<slug>`): title, book, chapter, kind, text, site URL, PDF page, `refs_out`, `also_in`, `text_hash` |
 | `refs_in.json` | for each target, the targets that refer to it, across every book |
 | `glossary.md` | `GLOSSARY.md` as is |
+| `sources.json` | the source map (Suggestions, #559): for each target, the parts of the data and text files its words come from, `layout`, `renameable` and the `books` that print them. See [Source map](source_map.md). Schema: `scripts/schemas/rules-index-sources.schema.json` |
+| `sources/` | the edition's sources as they are: `books/*/data/**/*.yaml` (not the generated `_*.yaml` lists), `books/*/text/**/*.md`, `books/lib/schemas/`, `GLOSSARY.md` (about 5 MB, 16 MB on disk) |
+
+### The source map
+`scripts/source_map.py` (standard library only; `yq` turns the data files into JSON Lines for it) writes `sources.json` from the entries and the sources; how it places each part is in [Source map](source_map.md#how-it-is-built).
+
+So a part is only ever mapped where the book prints its words, which is the check. Parts no book prints whole (a data file no chapter uses, text the build prints differently) are listed in the build's output, not failed: a suggestion about them can only be a report. Typst isn't involved, so the books render nothing differently.
 
 - **An entry is a target**, as `books/lib/refs.typ` defines it: every heading, and every power or post-8th ability. Its text runs to the next target at the same or a higher level, so a class entry includes its levels and tables.
 - **Text as printed**, as Markdown: paragraphs, emphasis, lists and tables (GFM pipe tables) kept, and references as `[text](<site URL>)`. A picture is a link, `[image: <alt>](…)` or `[figure](…)`: to its file, or, when the page builds it in (an inline SVG rune, a `data:` image), to its entry on the site. Retained text (`retained-colour`) and runes need a decision (below).

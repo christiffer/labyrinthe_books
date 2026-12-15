@@ -55,10 +55,14 @@
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]
     }
   })
-  // A value may break before "(" and after "/", so that a long cost
-  // ("50pts*(Max 3)", "10pts/Spirit Point*") fits its narrow column.
-  let breakable(v) = (
-    str(v).replace("(", "\u{200B}(").replace("/", "/\u{200B}")
+  // A value is Markdown, as a description is, so that it may hold a
+  // reference (#554). It may break before "(" and after "/", so that a long
+  // cost ("50pts*(Max 3)", "10pts/Spirit Point*") fits its narrow column
+  // (not the "(" of a link's "](").
+  let breakable(v) = prose(
+    str(v)
+      .replace(regex("(^|[^\]])\("), m => m.captures.at(0) + "\u{200B}(")
+      .replace("/", "/\u{200B}"),
   )
   // A single value beside several rows spans them all.
   let cell(values, i) = if values.len() == n {

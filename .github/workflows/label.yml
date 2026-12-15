@@ -57,8 +57,11 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/issues/$PR/labels" "${args[@]}" --jq '.[].name'
 
   issue:
+    # A request the chat server filed (its hidden block) has its labels
+    # already: only a form's "### Book" answer is read.
     if: >-
       github.event_name == 'issues' &&
+      !contains(github.event.issue.body, '<!-- labyrinthe-request') &&
       (contains(github.event.issue.labels.*.name, 'suggestion') ||
        contains(github.event.issue.labels.*.name, 'problem report'))
     runs-on: ubuntu-latest

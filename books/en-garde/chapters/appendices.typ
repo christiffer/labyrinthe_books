@@ -1,4 +1,5 @@
-#import "/books/lib/markdown.typ": prose
+#import "/books/lib/markdown.typ": prose, prose-from
+#import "/books/lib/refs.typ": shared-from
 #import "/books/lib/components.typ": titled-table
 #import "/books/lib/data.typ": each-file
 
@@ -18,11 +19,12 @@ If the life scale for a particular race is not listed then that combination is n
 = Appendix Two: Life Caps
 
 // Shared with the Basic Handbook, which owns the rule (#161).
-#prose(read("/books/basic-handbook/text/appendices/3_life_capping_1.md"))
+#prose-from("/books/basic-handbook/text/appendices/3_life_capping_1.md")
 
+#shared-from("/books/basic-handbook/data/appendices_3/life_cap.yaml")
 #titled-table(yaml("/books/basic-handbook/data/appendices_3/life_cap.yaml"))
 
-#prose(read("/books/basic-handbook/text/appendices/3_life_capping_2.md"))
+#prose-from("/books/basic-handbook/text/appendices/3_life_capping_2.md")
 
 #pagebreak()
 
@@ -32,16 +34,19 @@ If the life scale for a particular race is not listed then that combination is n
 // (#161).
 == Damage Reductions
 
-#prose(read("/books/basic-handbook/text/game_system/damage_reduction_order.md"))
+#prose-from("/books/basic-handbook/text/game_system/damage_reduction_order.md")
 
-#prose(read("/books/basic-handbook/text/appendices/damage_reductions.md"))
+#prose-from("/books/basic-handbook/text/appendices/damage_reductions.md")
 
 == Resistance Levels
 
-#prose(read("/books/basic-handbook/text/appendices/resistance_levels.md"))
+#prose-from("/books/basic-handbook/text/appendices/resistance_levels.md")
 
 === Resistance Levels by Rage
 
+#shared-from(
+  "/books/basic-handbook/data/appendices_3/resistance_levels_by_rage.yaml",
+)
 #titled-table(
   yaml(
     "/books/basic-handbook/data/appendices_3/resistance_levels_by_rage.yaml",
@@ -50,4 +55,4 @@ If the life scale for a particular race is not listed then that combination is n
 
 === Combining Resistances
 
-#prose(read("/books/basic-handbook/text/appendices/combining_resistances.md"))
+#prose-from("/books/basic-handbook/text/appendices/combining_resistances.md")

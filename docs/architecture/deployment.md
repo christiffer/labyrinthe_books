@@ -57,3 +57,13 @@ Cloudflare's own rate limiting or WAF rules could later move the fair-use limits
 ## Notes
 - Alertmanager in the homelab has no receivers yet, so the burn-rate alerts are recorded but page nobody. The external probe's issues (see [Monitoring](monitoring.md)) are what actually notifies.
 - Argo CD already has egress to github.com on 443.
+
+## Contributing
+*Planned in Suggestions.* The [contribute mode](contributing.md) of the same image runs beside the reading Deployment, in the same namespace, from `chat/deploy/`:
+- `deployment-contribute.yaml`: **1 replica** with `MODE=contribute` and the `Recreate` strategy, since SQLite allows one writer. Same security context; the root filesystem stays read-only and the database is on the volume. A short outage at each rollout is acceptable: contributing isn't covered by the availability target, and reading is a separate Deployment.
+- `pvc-contribute.yaml`: 1 Gi on the cluster's default storage class (k3s `local-path`), for `/data/contribute.sqlite`.
+- **Backups:** a CronJob runs SQLite's online `.backup` every night to a second volume the homelab's backups already cover, keeping 14 days. Restoring is copying a file back. (Litestream to object storage can replace it if the homelab gets an S3-compatible store.)
+- **Secrets** (a `Secret` the homelab creates, never in this repository): the Google OAuth client, the GitHub App's id and private key, and the key that signs sessions and tokens.
+- `networkpolicy.yaml`: the contribute pods get **egress on 443** (Google's OAuth endpoints and `api.github.com`; a vanilla NetworkPolicy can't name hosts) and **DNS**. The reading pods keep no egress at all.
+- **Routing:** the Ingress sends `/contribute/` and `/.well-known/oauth-*` to the contribute Service, everything else to reading, on the same hostname, so the site links one address. The Traefik rate limit for these routes is far lower (1 request a second, bursts of 20, per `Cf-Connecting-IP`): a browser or a few tool calls, not a vendor's crowd.
+- In the homelab repository: the Secret, the backup target and the extra Ingress path.

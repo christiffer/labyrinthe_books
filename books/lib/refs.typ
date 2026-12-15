@@ -28,6 +28,12 @@
 // The book being rendered, set at the start of each chapter by load-book().
 #let current-book = state("refs-book", none)
 
+// Suggestions (#564): the suggest page's address (scripts/site.sh, from
+// $SUGGEST_URL). With it, each target on the site has a "Suggest an edit"
+// link to `<suggest-url>?ref=<book>:<id>`; without it (the PDFs, a local
+// build, a fork), none.
+#let suggest-url = sys.inputs.at("suggest-url", default: "")
+
 // The plain text of content (a title), with changes-PDF marks dropped: deleted
 // text goes, inserted text stays.
 #let plain(it) = {
@@ -71,10 +77,22 @@
     [#metadata((anchor: s, kind: kind))#l]
     context if target() == "html" {
       let n = query(selector(l).before(here())).len()
-      html.elem("div", attrs: (
-        id: if n > 1 { s + "~" + str(n) } else { s },
-        class: if alias { "anchor alias" } else { "anchor" },
-      ))
+      let id = if n > 1 { s + "~" + str(n) } else { s }
+      html.elem(
+        "div",
+        attrs: (id: id, class: if alias { "anchor alias" } else { "anchor" }),
+        // Suggestions (#564): with `suggest-url`, a link to suggest an edit
+        // to the target. Inside the anchor, which the rules index skips, and
+        // left out of search.
+        if suggest-url != "" and not alias {
+          html.elem("a", attrs: (
+            class: "suggest",
+            href: suggest-url + "?ref=" + book + ":" + id,
+            rel: "nofollow",
+            "data-pagefind-ignore": "",
+          ))[Suggest an edit]
+        },
+      )
     }
   }
 }

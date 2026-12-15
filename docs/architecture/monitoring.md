@@ -32,3 +32,6 @@ The probe and the monthly report run only when the repository variable `CHAT_URL
 
 - `/readyz` (and `chat_index_info{edition, commit}` in the metrics) reports the edition being served.
 - The probe compares the served edition with the newest GitHub release that has a rules index (a release without one can't reach chat, so it isn't waited for). When they differ it records the time since the release was published, and once that time passes 1 hour it opens an issue, well before the 24-hour target. That also catches a failed image build or a stuck GitOps controller. When a new edition is served, it records the release-to-serving time against the target, if the probe just before saw the older edition; otherwise (the probe just enabled, after downtime) it records the time as unknown. A server that reports no edition fails the probe.
+
+## Contributing
+*Planned in Suggestions.* No service level is set for contributing. The contribute mode exports `chat_requests_filed_total{kind, outcome}` (`ok`, `github_error`, `limited`, `suspended`, `checks_failed`) and the backup CronJob's last success. An alert (recorded, like the others) fires when filings fail for 30 minutes or the last backup is over two days old. The probe doesn't sign in, so it only checks that `/contribute/suggest` answers.

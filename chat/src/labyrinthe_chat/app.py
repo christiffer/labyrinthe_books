@@ -15,6 +15,9 @@ Environment:
   MAX_CONCURRENT_REQUESTS  requests to /mcp served at once (default 32); past
                            it, a request is refused at once with a 503 and
                            Retry-After: 1.
+  MODE                     "read" (default): the public MCP endpoint above;
+                           "contribute": contributors' accounts and sign-in
+                           (contribute/web.py lists its environment).
 
 The server is public and read-only, so by default it checks neither Host nor
 Origin: behind Cloudflare and Traefik the Host is the public name, and on a
@@ -255,15 +258,29 @@ def main() -> None:
     index_dir = Path(os.environ.get("INDEX_DIR", "/srv/index"))
     index = RulesIndex.load(index_dir)
     log.info("loaded %d entries, edition %s", len(index.entries), index.edition)
+    mode = os.environ.get("MODE", "read").strip() or "read"
+    if mode not in ("read", "contribute"):
+        raise SystemExit(f"MODE must be read or contribute, not {mode!r}")
+    if mode == "contribute":
+        # Imported only here: the reading side loads none of it.
+        from .contribute.web import ContributeConfig, create_contribute_app
+
+        try:
+            config = ContributeConfig.from_env()
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+        app = create_contribute_app(index, config)
+        metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
     metrics_port = int(os.environ.get("METRICS_PORT", "9090"))
     if metrics_port:
         start_http_server(metrics_port)
-    app = create_app(
-        index,
-        _list("ALLOWED_HOSTS"),
-        _list("ALLOWED_ORIGINS"),
-        int(os.environ.get("MAX_CONCURRENT_REQUESTS", str(DEFAULT_MAX_CONCURRENT))),
-    )
+    if mode == "read":
+        app = create_app(
+            index,
+            _list("ALLOWED_HOSTS"),
+            _list("ALLOWED_ORIGINS"),
+            int(os.environ.get("MAX_CONCURRENT_REQUESTS", str(DEFAULT_MAX_CONCURRENT))),
+        )
     # No access log: it would record clients' addresses (fair_use 3).
     uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), access_log=False, proxy_headers=True)
 

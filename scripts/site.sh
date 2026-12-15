@@ -8,10 +8,11 @@
 #                             # with live reload (http://localhost:3000). Only
 #                             # the pages: no search or PDFs.
 #   scripts/site.sh --chat-check  # only check that the chat page (chat.html)
-#                             # builds: the pages of the first book alone, with
-#                             # $CHAT_URL or a dummy address, into a temporary
-#                             # folder that is then removed. `devbox run check`
-#                             # runs it, as CI's site has no CHAT_URL.
+#                             # and the "Suggest an edit" links build: the
+#                             # pages of the first book alone, with $CHAT_URL
+#                             # and $SUGGEST_URL or dummy addresses, into a
+#                             # temporary folder that is then removed. `devbox
+#                             # run check` runs it, as CI's site has neither.
 #
 # Environment:
 #   VERSION, DATE  the edition, as for build.sh
@@ -21,6 +22,8 @@
 #                  the same VERSION and DATE (`devbox run check` does this).
 #   CHAT_URL       the chat server's address (Rules in chat): adds chat.html,
 #                  which says how to connect a chat assistant to the books
+#   SUGGEST_URL    the suggest page's address (Suggestions, #564): adds a
+#                  "Suggest an edit" link to every entry and heading
 #   STRICT=1       fail on Typst warnings, except the "export is experimental"
 #                  ones. A "was ignored during HTML export" warning means a
 #                  page lost content.
@@ -51,6 +54,7 @@ mapfile -t books < <(list_books)
 if [[ $mode == chat-check ]]; then
   books=("${books[0]}")
   CHAT_URL="${CHAT_URL:-https://chat.invalid/mcp}"
+  SUGGEST_URL="${SUGGEST_URL:-https://chat.invalid/contribute/suggest}"
   out="$(mktemp -d)"
 fi
 # The covers' WebP widths: the landing page shows a cover about 14rem wide, a
@@ -63,6 +67,8 @@ args=(
 )
 # Rules in chat (#509): the chat server's address gives the site its connect page.
 [[ -n "${CHAT_URL:-}" ]] && args+=(--input chat-url="$CHAT_URL")
+# Suggestions (#564): the suggest page's address gives every target a link.
+[[ -n "${SUGGEST_URL:-}" ]] && args+=(--input suggest-url="$SUGGEST_URL")
 
 echo "==> site ($version, $date): ${books[*]}${CHAT_URL:+ (chat page: $CHAT_URL)}"
 rm -rf "$out"

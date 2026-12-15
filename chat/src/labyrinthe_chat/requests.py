@@ -14,10 +14,17 @@ same request as JSON, which `parse` reads back:
 Everything a contributor writes is untrusted: it can't close the comment
 (every ">" in the JSON is written "\\u003e"), leave the diff's code fence (the
 fence is longer than any run of backticks in it), hide the rest of the body
-(no raw HTML in the readable part) or mention anyone. The body stays under
-GitHub's limit: the readable diff (then the note) is cut, never the JSON. No
-email address is ever part of a request: the credit is the name the
+(no raw HTML in the readable part), pass for the body's own sections (the note
+is quoted) or mention anyone. Text with a carriage return, a control or a
+bidirectional override is refused, so what the diff shows is what the data
+holds. The block is only read at the very end of the body. The body stays
+under GitHub's limit: the readable diff (then the note) is cut, never the
+JSON. No email address is ever part of a request: the credit is the name the
 contributor chose.
+
+Anyone can write a block into an issue by hand: trust a parsed request only
+from an issue the Labyrinthe suggestions bot opened (Take-up and the release
+notes check the issue's author).
 
 Standard library only.
 """
@@ -40,9 +47,20 @@ MAX_BODY = 65536
 MAX_TITLE = 256
 
 MARKER = "labyrinthe-request"
-_BLOCK = re.compile(r"<!-- " + MARKER + r"\n(.*?)\n-->", re.S)
+# The block is the body's last thing, its JSON on one line (json.dumps writes
+# newlines inside strings as "\\n"), so a marker in a contributor's wording,
+# earlier in the body, is never taken for it.
+_BLOCK = re.compile(r"<!-- " + MARKER + r"\n([^\n]*)\n-->\s*\Z")
 _BOOK = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-_REF = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*):[a-z0-9]+(?:-[a-z0-9]+)*")
+# A target of the rules index: <book>:<slug>, <book>:<slug>~n for a repeated
+# title, or an entry's own id; a slug keeps letters other than ASCII ("½").
+_REF = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*):[^\s:]+")
+# Characters a contributor's text can't hold: controls other than tab and
+# newline (a lone "\r" ends a Markdown line, so the diff would show what the
+# data doesn't hold), and bidirectional overrides and isolates.
+_BAD = re.compile(r"[\x00-\x08\x0b-\x1f\x7f\u202a-\u202e\u2066-\u2069]")
+MAX_BOOKS = 40
+MAX_NOTE = 20000
 _FILE = re.compile(r"books/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+")
 _FIELD = re.compile(r"[A-Za-z0-9_.\[\]-]+")
 _URL = re.compile(r"https?://[^\s()<>\[\]`\"']+")
@@ -86,9 +104,41 @@ class Request:
         return self.ref.split(":", 1)[0]
 
 
+_STRINGS = ("kind", "ref", "entry_title", "book_title", "url", "edition", "commit", "source", "credit", "note")
+
+
+def _check_text(name: str, value: object) -> None:
+    if not isinstance(value, str):
+        raise RequestError(f"{name} must be text")
+    if _BAD.search(value):
+        raise RequestError(f"{name} holds a control character or a bidirectional override")
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError:
+        raise RequestError(f"{name} isn't valid Unicode") from None
+
+
 def validate(request: Request) -> None:
     """Raise RequestError if the request can't be filed as it is."""
     r = request
+    for name in _STRINGS:
+        _check_text(name, getattr(r, name))
+    for name in ("warnings", "changes", "books"):
+        if not isinstance(getattr(r, name), list):
+            raise RequestError(f"{name} must be a list")
+    for w in r.warnings:
+        _check_text("a warning", w)
+    for b in r.books:
+        _check_text("a book", b)
+    for c in r.changes:
+        if not isinstance(c, Change):
+            raise RequestError("a change must be a file, a field and its wording")
+        for name in ("file", "field", "before", "after"):
+            _check_text(name, getattr(c, name))
+    if len(r.books) > MAX_BOOKS:
+        raise RequestError(f"a request is about at most {MAX_BOOKS} books")
+    if len(r.note) > MAX_NOTE:
+        raise RequestError(f"the note is longer than {MAX_NOTE} characters")
     if r.kind not in KINDS:
         raise RequestError(f"kind must be one of {KINDS}, not {r.kind!r}")
     if r.source not in SOURCES:
@@ -98,7 +148,7 @@ def validate(request: Request) -> None:
     for book in r.books:
         if not _BOOK.fullmatch(book):
             raise RequestError(f"not a book folder: {book!r}")
-    for name in ("entry_title", "book_title", "edition", "commit"):
+    for name in ("entry_title", "book_title", "edition", "commit", "credit"):
         if not getattr(r, name).strip():
             raise RequestError(f"{name} is empty")
     if r.kind == SUGGESTION and not r.changes:
@@ -168,7 +218,9 @@ def render(request: Request) -> tuple[str, str, list[str]]:
         cut = _text(raw) + "\n\n" + CUT_NOTE
         if _size(cut) <= budget or not raw:
             break
-        raw = raw[: max(len(raw) - (_size(cut) - budget), 0)]
+        # Escaping makes the text longer ("@" is 8 units), so shrink in
+        # proportion, and by one at least.
+        raw = raw[: min(len(raw) - 1, len(raw) * budget // _size(cut))]
     body = assemble(diff, cut)
     if _size(body) > MAX_BODY:  # only the header and checks are left to blame
         raise RequestError("the request is too big to file as an issue")
@@ -177,22 +229,30 @@ def render(request: Request) -> tuple[str, str, list[str]]:
 
 def parse(body: str) -> Request | None:
     """The request in an issue's hidden block, or None if it has none (an
-    issue filed by hand). The last block counts: the module writes it at the
-    end, after anything a contributor wrote. Raises RequestError for a block
-    that is broken or of an unknown version."""
-    blocks = _BLOCK.findall(body.replace("\r\n", "\n"))
-    if not blocks:
+    issue filed by hand). Only a block at the very end of the body counts:
+    the module writes it there, after anything a contributor wrote. Raises
+    RequestError for a block that is broken or of an unknown version.
+
+    Anyone can write a block by hand: trust it only from an issue the
+    Labyrinthe suggestions bot opened."""
+    block = _BLOCK.search(body.replace("\r\n", "\n"))
+    if not block:
         return None
     try:
-        data = json.loads(blocks[-1])
+        data = json.loads(block.group(1))
     except json.JSONDecodeError as e:
         raise RequestError(f"the request's data isn't JSON: {e}") from None
     if not isinstance(data, dict) or data.get("version") != VERSION:
         raise RequestError(f"not a version {VERSION} request")
     try:
-        changes = [Change(**c) for c in data.get("changes", [])]
+        changes = data.get("changes", [])
+        if not isinstance(changes, list) or not all(isinstance(c, dict) for c in changes):
+            raise TypeError("changes must be a list of objects")
         known = Request.__dataclass_fields__.keys() - {"changes"}
-        request = Request(changes=changes, **{k: v for k, v in data.items() if k in known})
+        request = Request(
+            changes=[Change(**c) for c in changes],
+            **{k: v for k, v in data.items() if k in known},
+        )
     except TypeError as e:
         raise RequestError(f"the request's data is incomplete: {e}") from None
     validate(request)
@@ -212,8 +272,8 @@ def _header(r: Request) -> str:
     by = "Suggested by" if r.kind == SUGGESTION else "Reported by"
     entry = _inline(r.entry_title)
     passage = f"[{entry}]({r.url})" if _URL.fullmatch(r.url) else entry
-    parts = [f"**{by}** {_inline(r.credit)}"] if r.credit.strip() else []
-    parts += [
+    parts = [
+        f"**{by}** {_inline(r.credit)}",
         f"**Passage** {passage} in *{_inline(r.book_title)}*",
         f"**Edition** {_inline(r.edition)}",
         f"**From** {r.source}",
@@ -280,8 +340,10 @@ def _escape_html(text: str) -> str:
 
 
 def _text(text: str) -> str:
-    """A contributor's Markdown, for a section of its own."""
-    return _escape_html(text.strip())
+    """A contributor's Markdown, for a section of its own: quoted, so a
+    heading in it can't pass for one of the body's (or the "### Book" the
+    label job reads), and a code fence it leaves open closes with the quote."""
+    return "\n".join(f"> {line}".rstrip() for line in _escape_html(text.strip()).split("\n"))
 
 
 def _line(text: str) -> str:

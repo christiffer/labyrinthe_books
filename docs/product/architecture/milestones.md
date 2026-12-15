@@ -116,5 +116,6 @@ Changes:
 
 - [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
 - [`labyrinthe::books::site`](../books/site/README.md): Web site
+- [`labyrinthe::books::chat`](../books/chat/README.md): Rules in chat
 - [`labyrinthe::books::chat::connecting`](../books/chat/connecting.md): Connecting an assistant
 - [`labyrinthe::books::releases::release_notes`](../books/releases/release_notes.md): Release notes

@@ -699,11 +699,13 @@ def test_admin_without_github_configured(index, fake, tmp_path):
 
 
 def test_health_and_readiness(client, app):
-    assert client.get("/healthz").text == "ok"
-    r = client.get("/readyz")
-    assert r.status_code == 200 and r.json()["database"] is True and r.json()["entries"] > 0
+    ok, body = app.contribute.ready()
+    assert ok and body["database"] is True and body["entries"] > 0
+    # Not on the app's port, which the ingress routes to (health.py).
+    assert client.get("/healthz").status_code == 404
+    assert client.get("/readyz").status_code == 404
     app.contribute.db.close()
-    assert client.get("/readyz").status_code == 503
+    assert app.contribute.ready()[0] is False
 
 
 def test_contribute_mode_serves_mcp_under_contribute_only(client):

@@ -7,8 +7,9 @@ serves.
 
 Prints one JSON object, always, even when the server is down: {"ok", "at",
 "edition", "checks": [{name, ok, seconds, error?}]}, and exits 1 when a check
-failed. The edition comes from /readyz, beside /mcp; a server that names none
-fails the "edition" check. Standard library only.
+failed. The edition comes from `list_books` (the health checks aren't public:
+they are on the server's internal port); a server that names none fails the
+"edition" check. Standard library only.
 
 The session follows MCP's Streamable HTTP transport: `initialize`, then the
 `notifications/initialized` notification, keeping the `Mcp-Session-Id` header
@@ -136,7 +137,9 @@ def probe(url):
         s.notify("notifications/initialized")
 
     def list_books():
-        assert s.tool("list_books").get("books"), "no books"
+        books = s.tool("list_books")
+        assert books.get("books"), "no books"
+        found["books_edition"] = books.get("edition")
 
     def search():
         assert s.tool("search", query="teleport", limit=3).get("results"), "no results"
@@ -146,12 +149,8 @@ def probe(url):
         assert entry.get("ref") == KNOWN_REF and entry.get("text"), "wrong entry"
 
     def edition():
-        readyz = url.rsplit("/mcp", 1)[0] + "/readyz"
-        req = urllib.request.Request(readyz, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            body = json.load(r)
-        found["edition"] = body.get("edition") if isinstance(body, dict) else None
-        assert found["edition"], "/readyz names no edition"
+        found["edition"] = found.get("books_edition")
+        assert found["edition"], "list_books names no edition"
 
     checks = [check(n, f) for n, f in (("initialize", initialize), ("list_books", list_books), ("search", search), ("read_entry", read_entry), ("edition", edition))]
     return checks, found.get("edition")

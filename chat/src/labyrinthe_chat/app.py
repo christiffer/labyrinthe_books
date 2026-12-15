@@ -1,10 +1,11 @@
-"""The web app: the MCP endpoint at /mcp, health checks, and Prometheus
-metrics on a port of their own.
+"""The web app: the MCP endpoint at /mcp; the health checks and Prometheus
+metrics are on an internal port of their own (health.py), never the app's.
 
 Environment:
   INDEX_DIR                the rules index (default /srv/index)
   PORT                     the app's port (default 8000)
-  METRICS_PORT             the metrics port (default 9090; 0 for none)
+  METRICS_PORT             the internal port: health checks and metrics
+                           (default 9090; 0 for none)
   ALLOWED_HOSTS            comma-separated Host headers /mcp accepts (default:
                            any). A name matches with any port or none
                            ("localhost" matches "localhost:8000"); "name:port"
@@ -35,13 +36,13 @@ from pathlib import Path
 
 import uvicorn
 from mcp.server.transport_security import TransportSecuritySettings
-from prometheus_client import start_http_server
 from starlette.datastructures import Headers
 from starlette.requests import Request
 from starlette.responses import JSONResponse, PlainTextResponse, Response
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from . import metrics
+from .health import index_ready, serve_internal
 from .index import RulesIndex
 from .server import CALL_OUTCOME, CallOutcome, build_server
 
@@ -225,19 +226,6 @@ def create_app(
 ):
     mcp = build_server(index)
 
-    @mcp.custom_route("/healthz", methods=["GET"], include_in_schema=False)
-    async def healthz(_: Request):
-        return PlainTextResponse("ok")
-
-    @mcp.custom_route("/readyz", methods=["GET"], include_in_schema=False)
-    async def readyz(_: Request):
-        # The index is loaded before the app starts, so ready means serving
-        # it: an index with no entries or no edition is not one to serve.
-        m = index.manifest
-        body = {"edition": m.get("edition"), "commit": m.get("commit"), "entries": len(index.entries)}
-        ready = bool(index.entries) and bool(m.get("edition"))
-        return JSONResponse(body, status_code=200 if ready else 503)
-
     tools = [t.name for t in mcp._tool_manager.list_tools()]
     metrics.precreate(tools)
     metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
@@ -276,10 +264,13 @@ def main() -> None:
         from .checks import Checker
 
         app = create_contribute_app(index, config, Checker.load(index_dir))
+        ready = app.contribute.ready  # type: ignore[attr-defined]
         metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
+    else:
+        ready = lambda: index_ready(index)  # noqa: E731
     metrics_port = int(os.environ.get("METRICS_PORT", "9090"))
     if metrics_port:
-        start_http_server(metrics_port)
+        serve_internal(metrics_port, ready)
     if mode == "read":
         app = create_app(
             index,

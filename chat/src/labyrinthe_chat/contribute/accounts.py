@@ -6,6 +6,8 @@ suspension, browser sessions and the daily limits
 from __future__ import annotations
 
 import hashlib
+import hmac
+import json
 import re
 import secrets
 import sqlite3
@@ -19,6 +21,8 @@ NAME_MIN, NAME_MAX = 2, 40
 SUSPEND_REASON_MAX = 500
 WINDOW = 24 * 60 * 60
 PER_ACCOUNT = 20
+PER_NEW_ACCOUNT = 3  # in an account's first week (product limits 1)
+NEW_FOR = 7 * 24 * 60 * 60
 PER_DAY = 200
 KINDS = ("suggestion", "problem")
 
@@ -60,12 +64,23 @@ def get(db: Database, account_id: int) -> Account | None:
     return Account.from_row(row) if row else None
 
 
-def sign_in(db: Database, provider: str, subject: str, email: str, at: int | None = None) -> tuple[Account, bool]:
+def identity(provider: str, subject: str, key: bytes) -> str:
+    """Who signed in, as a keyed hash: the anonymous marker's key. Keyed so
+    that it can't be matched against a list of known accounts."""
+    return hmac.new(key, f"{provider}:{subject}".encode(), hashlib.sha256).hexdigest()
+
+
+def sign_in(
+    db: Database, provider: str, subject: str, email: str, at: int | None = None, key: bytes = b""
+) -> tuple[Account, bool]:
     """The account of a provider's user, created at their first sign-in
     (product sign_in 1), with the email address the provider gave this time.
-    Returns the account and whether it is new."""
+    A new account takes over the anonymous marker its person left when they
+    closed one: its suspension, and its sends of the last 24 hours (product
+    suspension 3). Returns the account and whether it is new."""
     at = now() if at is None else at
     with db.tx() as c:
+        c.execute("DELETE FROM closed WHERE suspended_at IS NULL AND last_at <= ?", (at - WINDOW,))
         row = c.execute("SELECT id FROM accounts WHERE provider = ? AND subject = ?", (provider, subject)).fetchone()
         if row:
             c.execute("UPDATE accounts SET email = ? WHERE id = ?", (email, row["id"]))
@@ -76,6 +91,20 @@ def sign_in(db: Database, provider: str, subject: str, email: str, at: int | Non
                 (provider, subject, email, at),
             )
             account_id, created = cur.lastrowid, True
+            ident = identity(provider, subject, key)
+            marker = c.execute("SELECT * FROM closed WHERE identity = ?", (ident,)).fetchone()
+            if marker:
+                c.execute(
+                    "UPDATE accounts SET suspended_at = ?, suspended_reason = ? WHERE id = ?",
+                    (marker["suspended_at"], marker["suspended_reason"], account_id),
+                )
+                ids = [int(i) for i in json.loads(marker["sent_ids"])]
+                if ids:
+                    c.execute(
+                        f"UPDATE sent SET account_id = ? WHERE account_id IS NULL AND id IN ({','.join('?' * len(ids))})",
+                        (account_id, *ids),
+                    )
+                c.execute("DELETE FROM closed WHERE identity = ?", (ident,))
     return get(db, account_id), created
 
 
@@ -117,10 +146,32 @@ def agree_terms(db: Database, account_id: int, version: str, at: int | None = No
         )
 
 
-def close(db: Database, account_id: int) -> None:
+def close(db: Database, account_id: int, at: int | None = None, key: bytes = b"") -> None:
     """Deletes the account and its sessions; its `sent` rows keep their issue
-    numbers, unattributed (product privacy 2)."""
+    numbers, unattributed (product privacy 2). A suspended account, or one
+    that sent in the last 24 hours, leaves an anonymous marker (product
+    privacy 3), so closing ends neither."""
+    at = now() if at is None else at
     with db.tx() as c:
+        row = c.execute("SELECT * FROM accounts WHERE id = ?", (account_id,)).fetchone()
+        if row is None:
+            return
+        recent = [
+            r["id"]
+            for r in c.execute("SELECT id FROM sent WHERE account_id = ? AND at > ?", (account_id, at - WINDOW))
+        ]
+        if row["suspended_at"] is not None or recent:
+            c.execute(
+                "INSERT OR REPLACE INTO closed (identity, suspended_at, suspended_reason, sent_ids, last_at)"
+                " VALUES (?, ?, ?, ?, ?)",
+                (
+                    identity(row["provider"], row["subject"], key),
+                    row["suspended_at"],
+                    row["suspended_reason"],
+                    json.dumps(recent),
+                    at,
+                ),
+            )
         c.execute("UPDATE sent SET account_id = NULL WHERE account_id = ?", (account_id,))
         c.execute("DELETE FROM sessions WHERE account_id = ?", (account_id,))
         c.execute("DELETE FROM accounts WHERE id = ?", (account_id,))
@@ -210,6 +261,8 @@ def session_hash(token: str) -> str:
 @dataclass(frozen=True)
 class Limits:
     per_account: int = PER_ACCOUNT
+    per_new_account: int = PER_NEW_ACCOUNT
+    new_for: int = NEW_FOR
     per_day: int = PER_DAY
     window: int = WINDOW
 
@@ -241,11 +294,15 @@ def can_send(db: Database, account: Account, limits: Limits = Limits(), at: int 
         return SendCheck(False, f"This account is suspended: {account.suspended_reason}")
     at = now() if at is None else at
     since = at - limits.window
-    mine = _frees_at(db, "account_id = ?", (account.id,), limits.per_account, since, limits.window)
+    new = at - account.created_at < limits.new_for
+    per = min(limits.per_new_account, limits.per_account) if new else limits.per_account
+    mine = _frees_at(db, "account_id = ?", (account.id,), per, since, limits.window)
     if mine is not None:
-        return SendCheck(
-            False, f"You have sent {limits.per_account} suggestions and reports in the last 24 hours.", mine
-        )
+        if new:
+            why = f"In its first week, an account sends at most {per} suggestions and reports a day."
+        else:
+            why = f"You have sent {per} suggestions and reports in the last 24 hours."
+        return SendCheck(False, why, mine)
     everyone = _frees_at(db, "1 = 1", (), limits.per_day, since, limits.window)
     if everyone is not None:
         return SendCheck(False, "The server has taken all the suggestions and reports it can for today.", everyone)

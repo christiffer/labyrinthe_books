@@ -53,6 +53,16 @@ MIGRATIONS: list[str] = [
         CHECK ((kind = 'admin') = (admin_login IS NOT NULL))
     );
     CREATE INDEX sessions_expires ON sessions (expires_at);
+    -- The anonymous marker of a closed account that was suspended or had
+    -- sent in the last 24 hours (product suspension 3, privacy 3): no email
+    -- or name, only a keyed hash of who signed in.
+    CREATE TABLE closed (
+        identity TEXT PRIMARY KEY,
+        suspended_at INTEGER,
+        suspended_reason TEXT,
+        sent_ids TEXT NOT NULL,
+        last_at INTEGER NOT NULL
+    );
     """,
     # 2 (#563): the MCP clients' OAuth tables (oauth_clients, oauth_codes,
     # oauth_tokens) go here.

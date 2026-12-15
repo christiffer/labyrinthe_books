@@ -824,3 +824,53 @@ def test_chunked_body_over_the_cap_refused(client, fake):
     )
     assert token and r.status_code == 403
     assert len(sent) < 64  # stopped reading past the cap
+
+
+# --- the anonymous marker and new accounts (owner's decisions) ---
+
+
+def test_closing_a_suspended_account_keeps_the_suspension(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    a = ready_db_account(db)
+    accounts.suspend(db, a.id, "Sent spam")
+    accounts.close(db, a.id, key=b"k")
+    row = db.one("SELECT * FROM closed")
+    assert row and "g-1" not in row["identity"] and row["suspended_reason"] == "Sent spam"
+    assert db.one("SELECT COUNT(*) FROM accounts")[0] == 0  # the details are gone
+    again, created = accounts.sign_in(db, "google", "g-1", "g-1@example.test", key=b"k")
+    assert created and again.suspended and again.suspended_reason == "Sent spam"
+    assert db.one("SELECT COUNT(*) FROM closed")[0] == 0
+    other, _ = accounts.sign_in(db, "google", "g-2", "g-2@example.test", key=b"k")
+    assert not other.suspended
+
+
+def test_closing_keeps_the_days_count(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    a = ready_db_account(db)
+    limits = Limits(per_account=2, per_new_account=2)
+    for _ in range(2):
+        sent, _ = accounts.reserve(db, a, "suggestion", TERMS_VERSION, limits)
+        accounts.filed(db, sent, 900 + sent)
+    accounts.close(db, a.id, key=b"k")
+    b, _ = accounts.sign_in(db, "google", "g-1", "g-1@example.test", key=b"k")
+    assert not accounts.can_send(db, b, limits).allowed
+
+
+def test_closing_a_quiet_account_leaves_no_marker(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    c = ready_db_account(db, "g-3", "Cleo")
+    accounts.close(db, c.id, key=b"k")
+    assert db.one("SELECT COUNT(*) FROM closed")[0] == 0
+
+
+def test_a_new_account_sends_three_a_day_in_its_first_week(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    t0 = 1_800_000_000
+    a, _ = accounts.sign_in(db, "google", "g-1", "g@example.test", at=t0)
+    for i in range(3):
+        assert accounts.can_send(db, a, at=t0 + i).allowed
+        accounts.record_sent(db, a.id, "suggestion", None, at=t0 + i)
+    check = accounts.can_send(db, a, at=t0 + 10)
+    assert not check.allowed and "first week" in check.reason
+    week = t0 + accounts.NEW_FOR + 10
+    assert accounts.can_send(db, a, at=week).allowed

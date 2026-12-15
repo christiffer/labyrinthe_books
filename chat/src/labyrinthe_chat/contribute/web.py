@@ -20,6 +20,7 @@ Environment (see chat/README.md):
 from __future__ import annotations
 
 import contextlib
+import hashlib
 import hmac
 import html
 import logging
@@ -220,6 +221,9 @@ class Contribute:
         self.http = http
         self.db = Database(config.db_path)
         self.signer = Signer(config.session_secret)
+        # Keys the anonymous markers of closed accounts. Changing
+        # SESSION_SECRET forgets them.
+        self.marker_key = hashlib.sha256(b"closed-account:" + config.session_secret.encode()).digest()
         self.limits = Limits(per_day=config.max_requests_per_day)
         self.terms = terms_text()
         self.google = GoogleClient(
@@ -359,7 +363,7 @@ class Contribute:
         except httpx.HTTPError:
             log.exception("Google sign-in failed")
             return self._signin_failed("Google couldn't be reached.", ACCOUNT)
-        account, created = accounts.sign_in(self.db, who.provider, who.subject, who.email)
+        account, created = accounts.sign_in(self.db, who.provider, who.subject, who.email, key=self.marker_key)
         if created:
             log.info("account %d created", account.id)
         old = request.cookies.get(self.session_cookie)
@@ -500,7 +504,7 @@ class Contribute:
             return self.forbidden()
         if fields.get("confirm") != "yes":
             return self.render_account(account, token, error="Tick the box to confirm closing your account.")
-        accounts.close(self.db, account.id)
+        accounts.close(self.db, account.id, key=self.marker_key)
         log.info("account %d closed", account.id)
         response = page("Account closed", notice("Your account is closed and its details are deleted.", ok=True))
         self.clear_cookie(response, self.session_cookie)

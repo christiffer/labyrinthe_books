@@ -38,7 +38,7 @@ So a part is only ever mapped where the book prints its words, which is the chec
 - **An entry is a target**, as `books/lib/refs.typ` defines it: every heading, and every power or post-8th ability. Its text runs to the next target at the same or a higher level, so a class entry includes its levels and tables.
 - **Text as printed**, as Markdown: paragraphs, emphasis, lists and tables (GFM pipe tables) kept, and references as `[text](<site URL>)`. A picture is a link, `[image: <alt>](…)` or `[figure](…)`: to its file, or, when the page builds it in (an inline SVG rune, a `data:` image), to its entry on the site. Retained text (`retained-colour`) and runes need a decision (below).
 - **`kind`** comes from the component that rendered the entry: `heading`, `class`, `race`, `power`, `post-8th-ability`, `guild`, `feature`, `building`… It is what `search`'s `kind` filter uses.
-- **`also_in`** lists the other books that print the same entry: shared content (#161) included by path, found by equal `text_hash`.
+- **`also_in`** lists the entries in other books that print the same content, each with its book, ref and PDF page. They come from shared content (#161): wherever a book prints another file's content (a Markdown include line, a power or post-8th row given by path, a church's faith, `prose-from()` in a chapter), `shared-from()` in `books/lib/refs.typ` leaves an invisible mark that `typst eval` reads. The index groups the entries that print one file and adds the owner's own entry for it, found by its slug or by the file's opening words. Text that was copied rather than included is matched by equal `text_hash` (over 80 characters).
 
 ## How it is built
 

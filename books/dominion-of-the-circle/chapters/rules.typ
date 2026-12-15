@@ -1,14 +1,13 @@
-#import "/books/lib/markdown.typ": prose
+#import "/books/lib/markdown.typ": prose, prose-from
 
 // Background only: the rules are superseded by the other rulebooks, which each
 // section points at (#46). The background the current books also print is
 // theirs, included here (#161, #201): Evolution (Races), En-Garde and The
 // Wizards Grimoire. The parts in text/rules/ are this book's own.
 #let part(n) = prose(read("../text/rules/" + str(n) + ".md"))
-#let races(name) = prose(
-  yaml(
-    "/books/evolution-races/data/races/baronial/" + name + ".yaml",
-  ).background,
+#let races(name) = prose-from(
+  "/books/evolution-races/data/races/baronial/" + name + ".yaml",
+  field: "background",
 )
 
 #part(1)
@@ -19,9 +18,9 @@
 
 #part(3)
 
-#prose(read("/books/evolution-races/text/baronial_tribal_creatures.md"))
+#prose-from("/books/evolution-races/text/baronial_tribal_creatures.md")
 
-#prose(read("/books/evolution-races/text/baronial_magical_creatures.md"))
+#prose-from("/books/evolution-races/text/baronial_magical_creatures.md")
 
 #part(4)
 
@@ -33,19 +32,17 @@
 
 #part(6)
 
-#prose(read("/books/evolution-races/text/baronial_daemonkind.md"))
+#prose-from("/books/evolution-races/text/baronial_daemonkind.md")
 
 #part(7)
 
-#prose(
-  read("/books/evolution-races/text/baronial_daemonkind_flesh_and_blood.md"),
+#prose-from(
+  "/books/evolution-races/text/baronial_daemonkind_flesh_and_blood.md",
 )
 
 #part(8)
 
-#prose(
-  read("/books/evolution-races/text/baronial_daemonkind_planar_natives.md"),
-)
+#prose-from("/books/evolution-races/text/baronial_daemonkind_planar_natives.md")
 
 #part(9)
 
@@ -57,7 +54,7 @@
 
 #part(11)
 
-#prose(yaml("/books/en-garde/data/classes/rovfugr.yaml").background)
+#prose-from("/books/en-garde/data/classes/rovfugr.yaml", field: "background")
 
 #part(12)
 
@@ -65,14 +62,12 @@
 
 #part(13)
 
-#prose(
-  read(
-    "/books/wizards-grimoire/text/advanced_wizardry_vochstelen_background.md",
-  ),
+#prose-from(
+  "/books/wizards-grimoire/text/advanced_wizardry_vochstelen_background.md",
 )
 
 #part(14)
 
-#prose(yaml("/books/en-garde/data/classes/valdstayn.yaml").background)
+#prose-from("/books/en-garde/data/classes/valdstayn.yaml", field: "background")
 
 #part(15)

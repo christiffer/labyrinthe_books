@@ -46,7 +46,7 @@ Both serve the same index and [sources](source_map.md#the-sources-ship-with-the-
   - **Consent:** every authorization shows a consent page, even to a signed-in contributor: it names the client and the host it returns to, and the contributor approves with a form (CSRF token, `frame-ancestors 'none'`). Without it, a client anyone registered could take a signed-in contributor's session and send suggestions in their name.
   - **Clients:** a registered redirect URI must be `https`, or `http` on a loopback address; a code is bound to its client, its redirect URI and its PKCE challenge, and used once; tokens are bound to the resource `…/contribute/mcp` (RFC 8707) and stored hashed.
 - **The browser** (suggest and account pages) gets a session cookie, `Secure`, `HttpOnly`, `SameSite=Lax`, on the server's own host. The pages live on the server, not the site, so no third-party cookie is needed.
-- **The committee's admin page** signs in with GitHub instead, and admits anyone with write access to the repository, checked through the GitHub App at each sign-in.
+- **The committee's admin page** signs in with GitHub instead (a GitHub OAuth app, separate from the filing App), and admits anyone with write access to the repository: the rules committee is the repository's writers. The check uses the person's own token at sign-in, which isn't kept, so an admin session lasts an hour.
 
 ## Accounts (SQLite)
 | Table | Columns |

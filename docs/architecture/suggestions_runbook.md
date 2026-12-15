@@ -23,7 +23,7 @@ How to take Suggestions from merged code to contributors sending suggestions, an
 | Contribute mode: accounts and sign-in | #561 | #576 | Google sign-in, accounts, terms, limits, the admin page |
 | Checks before sending | #562 | (in progress) | what a draft must pass |
 | Suggesting in chat, and filing | #563 | — | `/contribute/mcp`, the GitHub App filing issues |
-| Suggest page (the editor) | #564 | — | `/contribute/suggest` |
+| Suggest page (the editor) | #564 | #583 | `/contribute/suggest` |
 | `/take-up`, release-notes credit | #565 | — | the committee turning a request into a pull request |
 | Manifests and monitoring | #566 | — | `chat/deploy/` for the contribute mode |
 | Homelab side | #567 | — | secrets, backups, ingress paths |

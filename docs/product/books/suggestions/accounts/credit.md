@@ -47,5 +47,5 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::suggestions::becoming_a_proposal`](../becoming_a_proposal.md): Becoming a proposal (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](../filing.md): Filing for the committee (planned: Suggestions)
 - [`labyrinthe::books::releases::release_notes`](../../releases/release_notes.md): Release notes

@@ -6,6 +6,7 @@ milestone: suggestions
 uses:
   - labyrinthe::books::site
   - labyrinthe::books::suggestions::accounts
+  - labyrinthe::books::suggestions::filing
 depends_on: []
 ---
 
@@ -39,6 +40,7 @@ Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::site`](../site/README.md): Web site
 - [`labyrinthe::books::suggestions::accounts`](accounts/README.md): Contributor accounts (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](filing.md): Filing for the committee (planned: Suggestions)
 
 ## Depends on
 

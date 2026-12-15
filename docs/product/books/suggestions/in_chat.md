@@ -7,6 +7,7 @@ uses:
   - labyrinthe::books::chat::reading
   - labyrinthe::books::chat::connecting
   - labyrinthe::books::suggestions::accounts
+  - labyrinthe::books::suggestions::filing
 depends_on: []
 ---
 
@@ -42,6 +43,7 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry (planned: Rules in chat)
 - [`labyrinthe::books::chat::connecting`](../chat/connecting.md): Connecting an assistant (planned: Rules in chat)
 - [`labyrinthe::books::suggestions::accounts`](accounts/README.md): Contributor accounts (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](filing.md): Filing for the committee (planned: Suggestions)
 
 ## Depends on
 

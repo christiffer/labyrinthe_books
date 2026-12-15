@@ -2,7 +2,6 @@
 fqn: labyrinthe::books::review::preview
 title: Preview
 status: existing
-planned_changes: [suggestions]
 uses:
   - labyrinthe::books::review::checks
   - labyrinthe::books::review::highlighted_changes
@@ -17,7 +16,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing · changes planned in Suggestions |
+| Status | Existing |
 | Parent | [`labyrinthe::books::review`](README.md) |
 
 ## Overview
@@ -33,7 +32,6 @@ Each proposal says which books and pages it changes, with each changed book and 
 
 1. The preview always reflects the latest version of the proposal.
 2. A change to how changes are marked previews every book, so that nothing is hidden.
-3. *Planned in Suggestions:* A proposal's preview opens without an account, so that a contributor can follow their suggestion.
 
 ## Uses
 
@@ -52,4 +50,4 @@ None.
 
 Features that use or depend on this one.
 
-- [`labyrinthe::books::suggestions::becoming_a_proposal`](../suggestions/becoming_a_proposal.md): Becoming a proposal (planned: Suggestions)
+None.

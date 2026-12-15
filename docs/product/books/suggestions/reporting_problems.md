@@ -5,6 +5,7 @@ status: planned
 milestone: suggestions
 uses:
   - labyrinthe::books::suggestions::accounts
+  - labyrinthe::books::suggestions::filing
 depends_on: []
 ---
 
@@ -21,7 +22,7 @@ depends_on: []
 
 ## Overview
 
-A contributor who can't or doesn't want to write the fix describes the problem instead, from chat or the site. It goes to the rules committee with the passage it is about.
+A contributor who can't or doesn't want to write the fix describes the problem instead, from chat or the site. It is filed for the rules committee with the passage it is about, like a suggestion.
 
 ## User stories
 
@@ -37,6 +38,7 @@ A contributor who can't or doesn't want to write the fix describes the problem i
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::suggestions::accounts`](accounts/README.md): Contributor accounts (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](filing.md): Filing for the committee (planned: Suggestions)
 
 ## Depends on
 

@@ -21,7 +21,7 @@ A remote [MCP](https://modelcontextprotocol.io) server: read-only, public, state
 
 ## Protocol
 - **Streamable HTTP** at one URL (`https://rules.christiffer.com/mcp`). It is stateless (no session id) and answers every request with JSON, without SSE: every tool answers at once. This is the open standard that Claude, ChatGPT and other clients connect to (product `chat::connecting` 2). Being stateless, any replica can answer any request.
-- **No authentication.** No OAuth and no key (product `chat` 1, `chat::connecting` 1).
+- **No authentication.** No OAuth and no key (product `chat` 1, `chat::connecting` 1). *Planned in Suggestions:* the same image also runs in a second mode, with accounts and sign-in, for sending suggestions ([Contributing](contributing.md)); this mode stays as it is.
 - **Server instructions** (sent on `initialize`) tell the assistant to:
   - look rules up rather than answer from memory;
   - quote the text it relies on and give its link;

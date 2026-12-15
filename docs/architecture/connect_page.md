@@ -18,3 +18,6 @@ A page of the web site, `chat.html`, that says how to connect an assistant to th
 - A link to it goes in the sidebar, under the books, and on the landing page.
 - The page is left out of the build when there's no `chat-url`, so a fork or a local build doesn't advertise a server that isn't there. `devbox run check` builds it with a test address (`scripts/site.sh --chat-check`), so it can't break unnoticed.
 - The steps say when they were last checked against the vendors' help pages. The monthly report reminds us to check them again (product `chat::connecting` 4).
+
+## Suggestions
+*Planned in Suggestions.* The page gains a section on the second address, `/contribute/mcp`, for contributors: connecting it signs them in with Google, and it offers the reading tools too, so a contributor needs only that one (product `chat::connecting` 5; [Contributing](contributing.md)).

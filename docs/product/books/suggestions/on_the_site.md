@@ -7,6 +7,9 @@ uses:
   - labyrinthe::books::site
   - labyrinthe::books::suggestions::accounts
   - labyrinthe::books::suggestions::filing
+  - labyrinthe::books::suggestions::what_can_be_changed
+  - labyrinthe::books::suggestions::before_sending
+  - labyrinthe::books::suggestions::reporting_problems
 depends_on: []
 ---
 
@@ -23,7 +26,7 @@ depends_on: []
 
 ## Overview
 
-Each entry and text section on the site has a "Suggest an edit" link. It opens the passage in a simple editor beside a preview of how it will look.
+Each entry and text section on the site has a "Suggest an edit" link. It opens the passage in a simple editor beside a preview of how it will look, or, for a passage that can only be reported, a form to report a problem with it.
 
 ## User stories
 
@@ -32,7 +35,8 @@ Each entry and text section on the site has a "Suggest an edit" link. It opens t
 ## Business rules
 
 1. The editor offers only what a suggestion can change: words, bold and italics.
-2. The preview shows the passage as the books will print it.
+2. The preview shows the passage as the site shows it.
+3. Where a passage can't be edited, the link offers a report instead.
 
 ## Uses
 
@@ -41,6 +45,9 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::site`](../site/README.md): Web site
 - [`labyrinthe::books::suggestions::accounts`](accounts/README.md): Contributor accounts (planned: Suggestions)
 - [`labyrinthe::books::suggestions::filing`](filing.md): Filing for the committee (planned: Suggestions)
+- [`labyrinthe::books::suggestions::what_can_be_changed`](what_can_be_changed.md): What can be changed (planned: Suggestions)
+- [`labyrinthe::books::suggestions::before_sending`](before_sending.md): Checks before sending (planned: Suggestions)
+- [`labyrinthe::books::suggestions::reporting_problems`](reporting_problems.md): Reporting a problem (planned: Suggestions)
 
 ## Depends on
 

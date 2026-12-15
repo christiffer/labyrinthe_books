@@ -28,8 +28,9 @@ The rules committee can suspend an account that sends spam or abuse, and lift th
 
 ## Business rules
 
-1. A suspended account can still read the rules, but can't suggest or report.
+1. A suspended account can still read the rules, but can't suggest or report, and is told why.
 2. Only the rules committee suspends an account or lifts a suspension.
+3. Closing a suspended account doesn't end its suspension: if the same person signs in again, the account is suspended again, with the same reason.
 
 ## Uses
 

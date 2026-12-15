@@ -9,6 +9,8 @@ import pytest
 from labyrinthe_chat.requests import (
     CUT_NOTE,
     MAX_BODY,
+    MAX_BOOKS,
+    MAX_NOTE,
     PROBLEM,
     SUGGESTION,
     Change,
@@ -71,7 +73,7 @@ def test_readable_body():
     )
     assert "```diff\n- The caster may blink up to 10 yards.\n+ The caster may blink up to 10 metres.\n```" in body
     assert "### Checks\n- ⚠ \"yards\" is in the glossary as correct.\n" in body
-    assert "### Why\nYards are imperial.\n" in body
+    assert "### Why\n> Yards are imperial.\n" in body
     assert body.rstrip().endswith("-->")
 
 
@@ -88,7 +90,7 @@ def test_report_without_changes():
     assert title == "Problem: Blink (The Sample Book)"
     assert body.startswith("**Reported by** Ana Ferreira")
     assert "### Wording" not in body and "```" not in body
-    assert "### Problem\nThe range is missing.\n" in body
+    assert "### Problem\n> The range is missing.\n" in body
     assert lbls[0] == "problem report"
     assert parse(body) == r
 
@@ -180,16 +182,84 @@ def test_long_diff_cut_but_data_whole():
     _, body, _ = render(r)
     assert len(body) <= MAX_BODY
     assert CUT_NOTE in body
-    assert "### Why\nYards are imperial." in body
+    assert "### Why\n> Yards are imperial." in body
     assert parse(body) == r  # the JSON is never cut
 
 
 def test_long_note_cut_after_the_diff():
-    r = suggestion(note="Because. " * 4000)
+    # Escaped, each "@" is 8 units: the note alone is too long to show.
+    r = suggestion(note="Why@@@@@ " * 2200)
     _, body, _ = render(r)
     assert len(body) <= MAX_BODY
     assert CUT_NOTE in body
+    assert body.count("Why@&#8203;") > 500  # shown escaped; cut in proportion, not to nothing
     assert parse(body) == r
+
+
+def test_note_too_long_refused():
+    with pytest.raises(RequestError):
+        render(suggestion(note="x" * (MAX_NOTE + 1)))
+
+
+def test_marker_in_wording_doesnt_break_parse():
+    for text in ("see <!-- labyrinthe-request", "<!-- labyrinthe-request\n{}\n-->", "a\n-->"):
+        r = suggestion(changes=[Change("books/sample-book/data/blink.yaml", "description", "Old.", text)])
+        _, body, _ = render(r)
+        assert parse(body) == r
+
+
+def test_block_only_at_the_end():
+    _, body, _ = render(suggestion())
+    assert parse(body + "\nMore text.") is None
+
+
+@pytest.mark.parametrize("bad", ["a\rb", "a\x00b", "a\u202eb", "a\u2066b", "a\ud800b"])
+def test_controls_and_overrides_refused(bad):
+    for r in (
+        suggestion(note=bad),
+        suggestion(changes=[Change("books/sample-book/data/blink.yaml", "description", "Old.", bad)]),
+    ):
+        with pytest.raises(RequestError):
+            render(r)
+
+
+def test_note_is_quoted():
+    note = "### Book\n\nen-garde\n```\nunclosed"
+    _, body, _ = render(suggestion(note=note))
+    assert "\n### Book" not in body
+    assert "> ### Book" in body
+    assert parse(body) == suggestion(note=note)
+
+
+def test_credit_required():
+    with pytest.raises(RequestError):
+        render(suggestion(credit=" "))
+
+
+def test_repeated_and_own_id_refs():
+    for ref in ("sample-book:blink~2", "sample-book:bronze-blink", "sample-book:mana-effect-black-½"):
+        r = suggestion(ref=ref)
+        _, body, _ = render(r)
+        assert parse(body) == r
+
+
+def test_too_many_books_refused():
+    with pytest.raises(RequestError):
+        render(suggestion(books=[f"book-{i}" for i in range(MAX_BOOKS + 1)]))
+
+
+@pytest.mark.parametrize(
+    "patch",
+    [{"ref": 5}, {"entry_title": 5}, {"credit": None}, {"books": [1]}, {"books": "ab"}, {"warnings": [{"x": 1}]}, {"changes": [{"file": 5, "field": "d", "before": "", "after": ""}]}, {"changes": "x"}],
+)
+def test_wrong_types_in_data_refused(patch):
+    _, body, _ = render(suggestion())
+    head, _, rest = body.rpartition("<!-- labyrinthe-request\n")
+    data = json.loads(rest.split("\n")[0])
+    data.update(patch)
+    forged = head + "<!-- labyrinthe-request\n" + json.dumps(data) + "\n-->\n"
+    with pytest.raises(RequestError):
+        parse(forged)
 
 
 def test_several_changes_cut_keep_fences_closed():

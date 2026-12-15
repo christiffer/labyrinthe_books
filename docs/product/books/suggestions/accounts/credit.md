@@ -20,7 +20,7 @@ depends_on: []
 
 ## Overview
 
-A contributor chooses the name they are credited by. It appears on their suggestions and in the release notes.
+A contributor chooses the name they are credited by. It appears on their suggestions and reports, and in the release notes.
 
 ## User stories
 
@@ -29,7 +29,8 @@ A contributor chooses the name they are credited by. It appears on their suggest
 ## Business rules
 
 1. Contributors are credited only by the name they chose.
-2. A contributor can change that name; it changes on their suggestions from then on.
+2. A contributor can change that name; it is used for what they send from then on, and what was already sent keeps the name it was sent under.
+3. No two contributors have the same name, and the rules committee can refuse a name that impersonates someone or gives offence.
 
 ## Uses
 

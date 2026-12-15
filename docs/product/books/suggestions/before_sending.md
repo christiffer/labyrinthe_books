@@ -25,19 +25,20 @@ depends_on: []
 
 ## Overview
 
-Before a suggestion is sent, the same checks the committee relies on are run on it, and anything wrong is explained in plain words, so that a contributor can put it right themselves.
+Before a suggestion is sent, the committee's checks that can run at once are run on it, and anything wrong is explained in plain words, so that a contributor can put it right themselves. The rest run when the committee takes it up.
 
 ## User stories
 
 - As a contributor, I want to know straight away if my change breaks something, so that I can fix it before sending.
-- As a member of the rules committee, I want suggestions to pass the checks before they reach me, so that I review rules, not mistakes.
+- As a member of the rules committee, I want suggestions to pass the quick checks before they reach me, so that I review rules, not mistakes.
 
 ## Business rules
 
 1. A suggestion that fails the checks isn't sent, and the contributor is told why in plain words.
-2. Changing a term the glossary says is right gives a warning, not a refusal.
-3. Renaming a section heading that other text points to gives a warning that says what points to it.
+2. Changing a term the glossary says is right is pointed out to the contributor, not refused.
+3. Renaming a section heading that other text names says which text names it.
 4. Changing text that several books print says which books will change.
+5. What is pointed out goes with the suggestion to the committee. Unlike a failed check, it doesn't stop the suggestion.
 
 ## Uses
 
@@ -59,4 +60,6 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::in_chat`](in_chat.md): Suggesting in chat (planned: Suggestions)
+- [`labyrinthe::books::suggestions::on_the_site`](on_the_site.md): Suggesting on the site (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](filing.md): Filing for the committee (planned: Suggestions)

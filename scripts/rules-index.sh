@@ -70,6 +70,15 @@ python3 -I "$root/scripts/rules_index.py" \
   --site-url "$site_url" --glossary "$root/GLOSSARY.md" \
   ${STRICT:+--strict}
 
+# The source map (#559): each target's source files and fields, and the
+# sources themselves, for suggestions. The data files go in as JSON Lines,
+# since the script is standard library only.
+find "$root/books" -path '*/data/*' -name '*.yaml' ! -name '_*' -print0 |
+  xargs -0 -n 300 yq ea -o=json -I0 '{"file": filename, "data": .}' >"$work/data.jsonl"
+python3 -I "$root/scripts/source_map.py" --root "$root" --index "$out" --data "$work/data.jsonl"
+check-jsonschema --schemafile "$root/scripts/schemas/rules-index-sources.schema.json" \
+  "$out/sources.json" >/dev/null
+
 # Every entry against its schema (check-jsonschema reads JSON, not JSON Lines).
 python3 -I -c 'import json, sys; json.dump([json.loads(l) for l in open(sys.argv[1])], open(sys.argv[2], "w"))' \
   "$out/entries.jsonl" "$work/entries.json"

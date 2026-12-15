@@ -59,3 +59,4 @@ Features that use or depend on this one.
 - [`labyrinthe::books::content::shared_content`](../shared_content.md): Shared content
 - [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts
 - [`labyrinthe::books::review::checks`](../../review/checks.md): Automatic checks
+- [`labyrinthe::books::suggestions::before_sending`](../../suggestions/before_sending.md): Checks before sending (planned: Suggestions)

@@ -1,0 +1,68 @@
+# A suggested change to the wording, filed by hand (docs/architecture/requests.md,
+# #560). The chat server files the same thing with its data attached. The Book
+# options are written by scripts/issue-forms.sh from books/_order.yaml, and
+# label.yml adds a "book: <book>" label from the one chosen.
+name: Suggestion
+description: Suggest a change to the wording of a rulebook.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Suggest a better wording for a passage of the rules. The rules committee reads every suggestion; if it takes yours up, it opens a pull request that closes this issue.
+  - type: dropdown
+    id: book
+    attributes:
+      label: Book
+      description: The book the passage is in, by its folder name.
+      options:
+        - basic-handbook
+        - evolution-classes
+        - evolution-races
+        - at-the-sharp-end
+        - druids-way
+        - en-garde
+        - oraculum-insight
+        - wizards-grimoire
+        - words-from-above
+        - divine-guidance
+        - guild-directory
+        - dominion-of-the-circle
+        - land-of-the-seven-winds
+        - world-of-primus-book-one
+        - world-of-primus-book-two
+        - world-of-primus-book-three
+        - other-realms
+        - cities-and-wilds
+    validations:
+      required: true
+  - type: input
+    id: passage
+    attributes:
+      label: Passage
+      description: A link to the passage on the web site, or its title.
+      placeholder: https://christiffer.github.io/labyrinthe_books/…
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current wording
+      description: The wording as the book prints it now.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested wording
+      description: The wording you suggest instead.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: Why the change is better.
+    validations:
+      required: false

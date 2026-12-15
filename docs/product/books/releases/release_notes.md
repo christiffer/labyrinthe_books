@@ -2,8 +2,10 @@
 fqn: labyrinthe::books::releases::release_notes
 title: Release notes
 status: existing
+planned_changes: [suggestions]
 uses:
   - labyrinthe::books::content::shared_content
+  - labyrinthe::books::suggestions::accounts::credit
 depends_on: []
 ---
 
@@ -15,7 +17,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Suggestions |
 | Parent | [`labyrinthe::books::releases`](README.md) |
 
 ## Overview
@@ -29,12 +31,14 @@ Each release lists what changed, grouped by book, with changes to the project it
 ## Business rules
 
 1. A proposal that changes shared text is listed under every book that prints it.
+2. *Planned in Suggestions:* A change that came from a suggestion credits its contributor by their chosen name.
 
 ## Uses
 
 Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::content::shared_content`](../content/shared_content.md): Shared content
+- [`labyrinthe::books::suggestions::accounts::credit`](../suggestions/accounts/credit.md): Credit (planned: Suggestions)
 
 ## Depends on
 

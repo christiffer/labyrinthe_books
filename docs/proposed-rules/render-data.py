@@ -18,8 +18,10 @@ def table_rows(lines):
     return rows[0], rows[2:]
 
 
-def ability(title, description, available, cost, maximum=None):
+def ability(title, description, available, cost, maximum=None, table=None):
     stats = {"Available To": available, "Cost": cost}
+    if table is not None:
+        stats["Table"] = table
     if maximum and maximum != "—":
         stats["Max"] = maximum
     return {"title": title, "description": description, "stats": stats}
@@ -103,18 +105,34 @@ def blocks(source):
                         for table, name, cost, maximum in rows if table == number
                     ],
                 })
+        elif columns == ["Availability", "Ability", "Effect", "Cost", "Table", "Max purchases"]:
+            output.append({
+                "kind": "abilities", "table": "Bronze Golem abilities",
+                "rows": [ability(name, desc, available, cost, maximum, table)
+                         for available, name, desc, cost, table, maximum in rows],
+            })
+        elif columns in (["Ability", "Effect", "Cost", "Table", "Max purchases"],
+                         ["Post-8th ability", "Effect", "Cost", "Table", "Max"]):
+            race = heading.split(" — ", 1)[-1]
+            output.append({
+                "kind": "abilities", "table": race + " abilities",
+                "rows": [ability(name, desc, "Post-8th " + race, cost, maximum, table)
+                         for name, desc, cost, table, maximum in rows],
+            })
         else:
             # Use the same shared general-purpose table component as the
             # published books. The few wide tables need explicit proportions.
             widths = {
                 ("Status", "Meaning"): [1, 3],
-                ("ID", "Title", "Target book", "Status", "Revision", "Approval reference", "Integration reference"): [1.2, 2.4, 2.0, 0.9, 0.9, 1.2, 1.2],
+                ("ID", "Title", "Target book", "Status", "Revision", "Approval reference", "Integration reference"): [1.25, 2.5, 2.05, 1.0, 0.75, 1.3, 1.15],
                 ("Level", "Abilities", "Cost"): [1, 7, 1.4],
                 ("Availability", "Ability", "Effect", "Cost", "Table", "Max purchases"): [1.5, 1.7, 3.5, 0.8, 1.0, 0.9],
                 ("Ability", "Effect", "Cost", "Table", "Max purchases"): [2, 4.8, 0.9, 0.9, 1],
                 ("Post-8th ability", "Effect", "Cost", "Table", "Max"): [2, 4.8, 0.9, 0.9, 1],
             }
             table = {"columns": columns, "rows": rows}
+            if columns[0] == "ID":
+                table["columns"] = ["ID", "Title", "Target book", "Status", "Rev.", "Approval", "Merged"]
             if tuple(columns) in widths:
                 table["widths"] = widths[tuple(columns)]
             output.append({"kind": "table", "data": table})

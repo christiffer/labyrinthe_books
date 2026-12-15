@@ -64,11 +64,19 @@
 // target of a slug the book uses more than once gets the id "<slug>~n", so
 // every id is unique. `alias: true` marks an entry's own `id`, placed after
 // its heading (anchor-id): the rules index adds it to that heading's entry.
-#let anchor-in(book, title, kind: "heading", alias: false) = {
+// `second: true` (an alias, a heading's label) marks a target that isn't the
+// first of its entry, for shared-from's count.
+#let anchor-in(
+  book,
+  title,
+  kind: "heading",
+  alias: false,
+  second: false,
+) = {
   let s = slug(title)
   if s != "" {
     let l = label(book + ":" + s)
-    [#metadata((anchor: s, kind: kind))#l]
+    [#metadata((anchor: s, kind: kind, second: alias or second))#l]
     context if target() == "html" {
       let n = query(selector(l).before(here())).len()
       html.elem("div", attrs: (
@@ -130,7 +138,9 @@
     let anchors = {
       let kind = heading-kind(it)
       anchor-in(book, it.body, kind: kind)
-      if it.has("label") { anchor-in(book, str(it.label), kind: kind) }
+      if it.has("label") {
+        anchor-in(book, str(it.label), kind: kind, second: true)
+      }
     }
     context if target() == "html" [#anchors#it] else [#it#anchors]
   }
@@ -138,6 +148,32 @@
       "book:" + book,
     )]
   body
+}
+
+// Shared content (#161) for the rules index (#555): the file at `path`
+// (root-relative, "/books/<book>/…", with "#<field>" for a field of a data
+// file) is printed here. It marks the entry it is in (`after: 0`: text
+// included into an entry), or the nth entry that starts after it (`after: 1`:
+// a whole entry rendered from the file, such as another book's power), so
+// that the index can list every book that prints the file. Text that starts
+// with a heading is that heading's entry: one further on (unless `heading:
+// false` says the heading isn't printed). `probe`, the start
+// of the included text, lets it find the owner's own entry (the path's book).
+// Invisible: it changes nothing in a PDF or on the site.
+#let shared-from(path, after: 0, heading: true) = {
+  let (file, ..field) = path.split("#")
+  let probe = if field.len() > 0 {
+    let v = yaml(file).at(field.first(), default: none)
+    if type(v) == str { v } else { none }
+  } else if file.ends-with(".md") { read(file) } else { none }
+  if probe != none {
+    let cs = probe.clusters()
+    probe = cs.slice(0, calc.min(400, cs.len())).join()
+    if heading and probe.trim().starts-with(regex("#{1,6} |<h[1-6][ >]")) {
+      after += 1
+    }
+  }
+  metadata((shared: path, after: after, probe: probe))
 }
 
 // A reference to `target` ("<slug>" or "<book>:<slug>"), printing `body`.

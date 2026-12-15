@@ -10,24 +10,36 @@ name: Take up
 # - The `check` job asks the API whether the commenter can write to the
 #   repository (write, maintain or admin) before anything else, with the
 #   workflow's own token, then parses the comment strictly and reads the
-#   request, only from an issue the suggestions bot opened
-#   (scripts/take_up.py; the bot's login is the variable SUGGESTIONS_BOT,
-#   default labyrinthe-suggestions[bot]). Any other issue gets an answer that
-#   only requests sent through Suggestions are taken up.
+#   request, only from an issue the suggestions bot opened and whose text no
+#   one else has edited (scripts/take_up.py; the bot's login is the variable
+#   SUGGESTIONS_BOT, default labyrinthe-suggestions[bot]). Any other issue gets
+#   an answer saying why it isn't taken up. The request it validated goes to
+#   the `take-up` job as an artifact: that job never reads the issue again.
 # - Only then does the `take-up` job, in the `take-up` environment (which
 #   only main may use), mint the Labyrinthe take-up App's token (secrets
-#   TAKE_UP_APP_ID and TAKE_UP_APP_PRIVATE_KEY). It pushes the branch and
-#   opens the pull request with it, so check.yml and label.yml run on it (a
-#   pull request opened with GITHUB_TOKEN starts no workflows). Branch
-#   protection on main applies to the App: it can only open pull requests.
+#   TAKE_UP_APP_ID and TAKE_UP_APP_PRIVATE_KEY; contents, pull requests and
+#   issues only). It pushes the branch and opens the pull request with it, so
+#   check.yml and label.yml run on it (a pull request opened with GITHUB_TOKEN
+#   starts no workflows). Branch protection on main applies to the App: it can
+#   only open pull requests.
 #
-# The take-up job applies the request to main (or to the pull request's
-# branch) with scripts/take_up.py, against the source map of the edition the
-# contributor read (the release's rules index); runs `devbox run generate`
-# and the pre-commit formatters; pushes `suggestion/<issue>` (never forced);
-# opens a draft pull request, "Closes #<issue>" and "Suggested by <name>";
-# comments any changes it couldn't apply on the pull request, labelled "needs
-# reconciling"; and answers on the issue with the pull request's link.
+# The take-up job runs only main's code: devbox, scripts/take_up.py,
+# generate.sh and the formatters all come from main's checkout. The branch it
+# changes (main, or the pull request's with `into:`) is fetched into a
+# directory of its own as data, with no hooks, and is never run: take_up.py
+# applies the request to its files against the source map of the edition the
+# contributor read (the release's rules index), main's generate.sh and
+# formatters run on them, and the commit is pushed (`suggestion/<issue>`,
+# never forced) with the App's token passed to that one git command, never
+# written to a git config. No cache is saved. It then opens a draft pull
+# request, "Closes #<issue>" and "Suggested by <name>"; comments any changes
+# it couldn't apply on the pull request, labelled "needs reconciling"; and
+# answers on the issue with the pull request's link.
+#
+# Concurrency: one take-up of an issue at a time. `into:` runs aimed at one
+# pull request may run side by side: each retries when its push isn't a fast
+# forward (fetching the branch again and applying its request on top), so none
+# is dropped (see docs/architecture/take_up.md).
 on:
   issue_comment:
     types: [created]
@@ -90,14 +102,45 @@ jobs:
         env:
           SUGGESTIONS_BOT: ${{ vars.SUGGESTIONS_BOT }}
         run: |
+          req="$RUNNER_TEMP/request"
+          mkdir -p "$req"
           gh api "repos/$GH_REPO/issues/$ISSUE" >"$RUNNER_TEMP/issue.json"
-          if python3 -I scripts/take_up.py request --issue "$RUNNER_TEMP/issue.json" \
-            >"$RUNNER_TEMP/request.json" 2>"$RUNNER_TEMP/refused"; then
-            echo "edition=$(jq -r .edition "$RUNNER_TEMP/request.json")" >>"$GITHUB_OUTPUT"
-            echo "go=true" >>"$GITHUB_OUTPUT"
-          else
-            gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/refused"
-          fi
+          # Who has edited the issue's text: anyone but the bot refuses it.
+          # shellcheck disable=SC2016 # the query's $variables are GraphQL's
+          gh api graphql -F n="$ISSUE" -f owner="${GH_REPO%%/*}" -f name="${GH_REPO#*/}" -f query='
+            query($owner: String!, $name: String!, $n: Int!) {
+              repository(owner: $owner, name: $name) {
+                issue(number: $n) {
+                  lastEditedAt
+                  editor { login __typename }
+                  userContentEdits(first: 100) { totalCount nodes { editor { login __typename } } }
+                }
+              }
+            }' >"$RUNNER_TEMP/edits.json" || echo '{}' >"$RUNNER_TEMP/edits.json"
+          rc=0
+          python3 -I scripts/take_up.py request --issue "$RUNNER_TEMP/issue.json" --edits "$RUNNER_TEMP/edits.json" \
+            >"$req/request.json" 2>"$RUNNER_TEMP/refused" || rc=$?
+          case $rc in
+            0)
+              jq -r .title "$RUNNER_TEMP/issue.json" >"$req/title.txt"
+              echo "edition=$(jq -r .edition "$req/request.json")" >>"$GITHUB_OUTPUT"
+              echo "go=true" >>"$GITHUB_OUTPUT"
+              ;;
+            3) gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/refused" ;;
+            *)
+              cat "$RUNNER_TEMP/refused" >&2
+              exit 1
+              ;;
+          esac
+
+      # The request as checked here is what the take-up job applies.
+      - uses: actions/upload-artifact@v7
+        if: steps.request.outputs.go == 'true'
+        with:
+          name: take-up-request
+          path: ${{ runner.temp }}/request/
+          retention-days: 1
+          if-no-files-found: error
 
       - name: Choose the branch
         id: branch
@@ -126,11 +169,11 @@ jobs:
     runs-on: ubuntu-latest
     # The App's key is a secret of this environment, which only main may use.
     environment: take-up
-    # One take-up of an issue at a time.
-    # Per issue; every "into:" run shares one group, so two take-ups aimed at
-    # the same pull request can't race on its branch.
+    # One take-up of an issue at a time. `into:` runs on different issues
+    # aimed at one pull request don't share a group (GitHub keeps only one
+    # pending run per group and cancels the others): they retry instead.
     concurrency:
-      group: take-up-${{ contains(github.event.comment.body, 'into:') && 'into' || github.event.issue.number }}
+      group: take-up-${{ github.event.issue.number }}
       cancel-in-progress: false
     permissions:
       contents: read
@@ -142,48 +185,38 @@ jobs:
       INTO: ${{ needs.check.outputs.into }}
       BRANCH: ${{ needs.check.outputs.branch }}
       EDITION: ${{ needs.check.outputs.edition }}
-      OUT: ${{ runner.temp }}/take-up
     steps:
+      # TARGET is the branch being changed: data only, never run.
+      - name: Paths
+        run: |
+          {
+            echo "OUT=$RUNNER_TEMP/take-up"
+            echo "REQ=$RUNNER_TEMP/request"
+            echo "TARGET=$RUNNER_TEMP/target"
+          } >>"$GITHUB_ENV"
+
+      # Main: the only code this job runs.
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
-      - name: Mint the take-up App's token
-        id: app
-        uses: actions/create-github-app-token@v2
+      - uses: actions/download-artifact@v8
         with:
-          app-id: ${{ secrets.TAKE_UP_APP_ID }}
-          private-key: ${{ secrets.TAKE_UP_APP_PRIVATE_KEY }}
-          repositories: ${{ github.event.repository.name }}
+          name: take-up-request
+          path: ${{ runner.temp }}/request
 
-      - name: Fetch the branch
+      - name: Check the branch and get the edition's source map
         env:
-          TOKEN: ${{ steps.app.outputs.token }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
-          echo "::add-mask::$auth"
-          git config --local "http.https://github.com/.extraheader" "$auth"
-          if [[ -z "$INTO" ]]; then
-            if git ls-remote --exit-code --heads origin "refs/heads/$BRANCH" >/dev/null; then
-              echo "This request has already been taken up: the branch \`$BRANCH\` exists. Delete it to take the request up again, or add it to an open pull request with \`/take-up into: #<pull request>\`." |
-                gh issue comment "$ISSUE" --body-file -
-              touch "$RUNNER_TEMP/answered"
-              echo "::error::$BRANCH exists."
-              exit 1
-            fi
-            git switch -c "$BRANCH"
-          else
-            git fetch --depth=1 origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
-            git switch -c "$BRANCH" "origin/$BRANCH"
+          if [[ -z "$INTO" ]] && gh api "repos/$GH_REPO/git/ref/heads/$BRANCH" --silent 2>/dev/null; then
+            echo "This request has already been taken up: the branch \`$BRANCH\` exists. Delete it to take the request up again, or add it to an open pull request with \`/take-up into: #<pull request>\`." |
+              gh issue comment "$ISSUE" --body-file -
+            touch "$RUNNER_TEMP/answered"
+            echo "::error::$BRANCH exists."
+            exit 1
           fi
-
-      - name: Get the request and the edition's source map
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          mkdir -p "$OUT" "$RUNNER_TEMP/index"
-          gh api "repos/$GH_REPO/issues/$ISSUE" >"$RUNNER_TEMP/issue.json"
+          mkdir -p "$RUNNER_TEMP/index"
           if ! gh release download "$EDITION" -p 'rules-index-*.zip' -D "$RUNNER_TEMP/zip" ||
             ! unzip -q -o "$RUNNER_TEMP"/zip/rules-index-*.zip sources.json -d "$RUNNER_TEMP/index"; then
             echo "The release this request was read in, $EDITION, has no source map, so its change can't be checked and isn't taken up. Make the change in a pull request of your own." |
@@ -193,63 +226,138 @@ jobs:
             exit 1
           fi
 
+      # Main's devbox.json; no cache saved or restored.
       - uses: jetify-com/devbox-install-action@v0.16.0
         with:
-          enable-cache: true
+          enable-cache: false
 
-      - name: Apply the request
+      - name: Mint the take-up App's token
+        id: app
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.TAKE_UP_APP_ID }}
+          private-key: ${{ secrets.TAKE_UP_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-issues: write
+
+      - name: Apply, commit and push
         id: apply
         env:
-          SUGGESTIONS_BOT: ${{ vars.SUGGESTIONS_BOT }}
           GH_TOKEN: ${{ github.token }}
-        run: |
-          devbox run --config chat take-up apply --issue "$RUNNER_TEMP/issue.json" --number "$ISSUE" \
-            --root "$GITHUB_WORKSPACE" --sources "$RUNNER_TEMP/index/sources.json" --out "$OUT" || true
-          if [[ -f "$OUT/refused.txt" ]]; then
-            gh issue comment "$ISSUE" --body-file "$OUT/refused.txt"
-            echo "refused=true" >>"$GITHUB_OUTPUT"
-            exit 0
-          fi
-          [[ -f "$OUT/result.json" ]] || {
-            echo "::error::take_up.py failed"
-            exit 1
-          }
-          echo "reconcile=$(jq -r .needs_reconciling "$OUT/result.json")" >>"$GITHUB_OUTPUT"
-
-      - name: Regenerate and format, as the pre-commit hooks would
-        if: steps.apply.outputs.refused != 'true'
-        run: |
-          devbox run generate
-          mapfile -t changed < <(git ls-files --modified --others --exclude-standard)
-          if [[ ${#changed[@]} -gt 0 ]]; then
-            # A hook that rewrites a file fails; the second run shows what is left.
-            devbox run -- pre-commit run --files "${changed[@]}" ||
-              devbox run -- pre-commit run --files "${changed[@]}" ||
-              echo "::warning::pre-commit still fails: the pull request's checks will show it."
-          fi
-
-      - name: Commit and push
-        if: steps.apply.outputs.refused != 'true'
-        env:
-          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_TOKEN: ${{ steps.app.outputs.token }}
           SLUG: ${{ steps.app.outputs.app-slug }}
         run: |
+          # The App's token stays in this shell: no process it starts sees it,
+          # but the one push it is passed to.
+          # shellcheck disable=SC2153 # set by the step's env
+          app_token="$APP_TOKEN"
+          unset APP_TOKEN
+          tools="$GITHUB_WORKSPACE"
+          remote="https://github.com/$GH_REPO.git"
+          read_auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          push_auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$app_token" | base64 -w0)"
+          echo "::add-mask::$read_auth"
+          echo "::add-mask::$push_auth"
+          unset app_token
+          base="main"
+          [[ -n "$INTO" ]] && base="$BRANCH"
+          # git in the target, with no hooks; the header, if any, for this one
+          # command only (an environment variable, never a config file).
+          tgit() {
+            local auth="$1"
+            shift
+            if [[ -n "$auth" ]]; then
+              GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.https://github.com/.extraheader" GIT_CONFIG_VALUE_0="$auth" \
+                git -C "$TARGET" -c core.hooksPath=/dev/null "$@"
+            else
+              git -C "$TARGET" -c core.hooksPath=/dev/null "$@"
+            fi
+          }
           id="$(gh api "users/$SLUG%5Bbot%5D" --jq .id)"
-          git config user.name "$SLUG[bot]"
-          git config user.email "$id+$SLUG[bot]@users.noreply.github.com"
-          title="$(jq -r .title "$RUNNER_TEMP/issue.json")"
-          printf 'Take up #%s: %s\n' "$ISSUE" "$title" >"$RUNNER_TEMP/message"
-          git add -A books
-          # The hooks ran in the step before (devbox installs them in .git).
-          if git diff --cached --quiet; then
-            # Nothing applied: a new pull request still opens (with nothing
-            # in it but this commit) for the committee to reconcile by hand.
-            [[ -n "$INTO" ]] && exit 0
-            git commit -q --no-verify --allow-empty -F "$RUNNER_TEMP/message"
-          else
-            git commit -q --no-verify -F "$RUNNER_TEMP/message"
-          fi
-          git push origin "HEAD:refs/heads/$BRANCH"
+          printf 'Take up #%s: %s\n' "$ISSUE" "$(cat "$REQ/title.txt")" >"$RUNNER_TEMP/message"
+
+          # One try: fetch the branch afresh, apply, tidy, commit, push.
+          # Returns 0 pushed (or nothing to add), 2 the push was refused,
+          # 3 the request was refused, 1 anything else.
+          attempt() {
+            rm -rf "$TARGET" "$OUT" "$RUNNER_TEMP/generate"
+            git init -q "$TARGET" || return 1
+            tgit "" config core.hooksPath /dev/null || return 1
+            tgit "" config user.name "${SLUG}[bot]" || return 1
+            tgit "" config user.email "$id+${SLUG}[bot]@users.noreply.github.com" || return 1
+            tgit "$read_auth" fetch -q --depth=1 "$remote" "refs/heads/$base" || return 1
+            tgit "" checkout -q --detach FETCH_HEAD || return 1
+
+            # Main's take_up.py, on the target's files.
+            (cd "$tools" && devbox run --config chat take-up apply --request "$REQ/request.json" --number "$ISSUE" \
+              --root "$TARGET" --sources "$RUNNER_TEMP/index/sources.json" --out "$OUT") || true
+            [[ -f "$OUT/refused.txt" ]] && return 3
+            [[ -f "$OUT/result.json" ]] || return 1
+
+            # Main's generate.sh, on the target's books: a copy whose root
+            # holds only a link to them.
+            mkdir -p "$RUNNER_TEMP/generate/scripts"
+            cp "$tools/scripts/generate.sh" "$RUNNER_TEMP/generate/scripts/"
+            ln -s "$TARGET/books" "$RUNNER_TEMP/generate/books"
+            (cd "$tools" && devbox run -- "$RUNNER_TEMP/generate/scripts/generate.sh") ||
+              echo "::warning::generate.sh failed: the pull request's checks will show it."
+
+            # Main's formatters (as its pre-commit hooks would run them).
+            local changed=() yaml=() f
+            while IFS= read -r -d '' f; do changed+=("$TARGET/$f"); done < <(tgit "" ls-files -z --modified --others --exclude-standard -- books)
+            for f in "${changed[@]}"; do [[ "$f" == *.yaml || "$f" == *.yml ]] && yaml+=("$f"); done
+            if ((${#yaml[@]})); then
+              (cd "$tools" && devbox run -- yamlfmt -conf "$tools/.yamlfmt.yaml" "${yaml[@]}") ||
+                echo "::warning::yamlfmt failed: the pull request's checks will show it."
+            fi
+            if ((${#changed[@]})); then
+              python3 -I "$tools/scripts/take_up.py" tidy "${changed[@]}" || return 1
+            fi
+
+            tgit "" add -A books || return 1
+            if tgit "" diff --cached --quiet; then
+              # Nothing applied: a new pull request still opens (with nothing
+              # in it but this commit) for the committee to reconcile by hand.
+              [[ -n "$INTO" ]] && return 0
+              tgit "" commit -q --no-verify --allow-empty -F "$RUNNER_TEMP/message" || return 1
+            else
+              tgit "" commit -q --no-verify -F "$RUNNER_TEMP/message" || return 1
+            fi
+            tgit "$push_auth" push -q "$remote" "HEAD:refs/heads/$BRANCH" || return 2
+          }
+
+          tries=5
+          for ((try = 1; ; try++)); do
+            rc=0
+            attempt || rc=$?
+            case $rc in
+              0) break ;;
+              3)
+                gh issue comment "$ISSUE" --body-file "$OUT/refused.txt"
+                touch "$RUNNER_TEMP/answered"
+                echo "refused=true" >>"$GITHUB_OUTPUT"
+                exit 0
+                ;;
+              2)
+                # Another take-up (or a person) pushed to the pull request's
+                # branch meanwhile: apply this request again on top of it.
+                if [[ -n "$INTO" ]] && ((try < tries)); then
+                  echo "::notice::$BRANCH moved; trying again ($try of $tries)."
+                  sleep $((try * 10))
+                  continue
+                fi
+                echo "::error::The push to $BRANCH was refused."
+                exit 1
+                ;;
+              *)
+                echo "::error::take_up.py failed"
+                exit 1
+                ;;
+            esac
+          done
+          echo "reconcile=$(jq -r .needs_reconciling "$OUT/result.json")" >>"$GITHUB_OUTPUT"
 
       - name: Open or update the pull request
         id: pr
@@ -258,12 +366,19 @@ jobs:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: |
           if [[ -z "$INTO" ]]; then
-            title="$(jq -r .title "$RUNNER_TEMP/issue.json")"
-            url="$(gh pr create --draft --base main --head "$BRANCH" --title "$title" --body-file "$OUT/body.md")"
+            url="$(gh pr create --draft --base main --head "$BRANCH" --title "$(cat "$REQ/title.txt")" --body-file "$OUT/body.md")"
           else
-            body="$(gh pr view "$INTO" --json body --jq .body)"
-            printf '%s\n%s' "$body" "$(cat "$OUT/addition.md")" >"$RUNNER_TEMP/body.md"
-            gh pr edit "$INTO" --body-file "$RUNNER_TEMP/body.md"
+            # Two take-ups into one pull request can edit its body at once:
+            # append this request's lines until they are there.
+            for try in 1 2 3 4 5; do
+              body="$(gh pr view "$INTO" --json body --jq .body)"
+              grep -qF -- "Closes #$ISSUE:" <<<"$body" && break
+              printf '%s\n%s' "$body" "$(cat "$OUT/addition.md")" >"$RUNNER_TEMP/body.md"
+              gh pr edit "$INTO" --body-file "$RUNNER_TEMP/body.md"
+              sleep $((try * 3))
+            done
+            grep -qF -- "Closes #$ISSUE:" <<<"$(gh pr view "$INTO" --json body --jq .body)" ||
+              echo "::warning::#$INTO's body doesn't say it closes #$ISSUE: add it by hand."
             url="$(gh pr view "$INTO" --json url --jq .url)"
           fi
           echo "url=$url" >>"$GITHUB_OUTPUT"
@@ -298,3 +413,23 @@ jobs:
           # Unless a step has already said why.
           [[ -f "$RUNNER_TEMP/answered" ]] ||
             echo "Taking up this request failed: see $RUN." | gh issue comment "$ISSUE" --body-file -
+
+  # A take-up cancelled before it ran (a later /take-up on the same issue
+  # replaced it while it waited, or someone cancelled the run) says so, rather
+  # than leaving the issue without an answer.
+  cancelled:
+    needs: [check, take-up]
+    if: always() && needs.check.outputs.go == 'true' && needs.take-up.result == 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Say it was cancelled
+        run: |
+          echo "Taking up this request was cancelled before it finished (see $RUN). If no pull request came of it, comment \`/take-up\` again." |
+            gh issue comment "$ISSUE" --body-file -

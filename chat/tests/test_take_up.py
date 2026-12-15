@@ -221,6 +221,24 @@ def test_pr_body_escapes_the_name():
     body = take_up.pr_body(42, request, take_up.Result())
     assert body.startswith("Closes #42\n")
     assert "\\*Ana\\* @&#8203;someone &lt;b&gt;" in body and "<b>" not in body
+    linky = make_request([(SPELL, "stats.Range", "10 feet", "10 metres")], credit="www.example.com #3")
+    assert "www.example" not in take_up.pr_addition(42, linky, take_up.Result())
+    assert "#3" not in take_up.pr_body(42, linky, take_up.Result()).replace("\\", "")
+
+
+@pytest.mark.parametrize("name, gone", [
+    ("https://evil.example/x", "https://"),
+    ("see www.example.com", "www."),
+    ("fixes #12", "#12"),
+    ("owner/repo#7", "#7"),
+    ("GH-12", "GH-12"),
+    ("deadbeef1", "deadbeef1"),
+    ("ana@example.com", "@example"),
+])
+def test_credit_names_never_link(name, gone):
+    shown = take_up.credit_name(name)
+    assert gone not in shown.replace("\\", "")
+    assert shown.replace(take_up.ZWSP, "").replace("&#8203;", "").replace("\\", "") == name
 
 
 def test_credits_for_release_notes():
@@ -229,39 +247,115 @@ def test_credits_for_release_notes():
     gh_b = {"author": {"login": "app/labyrinthe-suggestions", "is_bot": True}, "body": b["body"]}
     forged = issue_for(make_request([(SPELL, "stats.Range", "10 feet", "10 metres")], credit="Mallory"), "mallory", "User")
     broken = {"user": {"login": BOT, "type": "Bot"}, "body": "<!-- labyrinthe-request\n{not json\n-->"}
-    names = take_up.credits([a, forged, gh_b, a, broken], BOT)
-    assert names == ["Ana", "Ben_Smith"]
-    assert take_up.credit_line(names) == "Ana and Ben\\_Smith"
+    found = take_up.credits([a, forged, gh_b, a, broken], BOT)
+    assert found == [(requests.SUGGESTION, "Ana"), (requests.SUGGESTION, "Ben_Smith")]
+    assert take_up.credit_phrase(found) == "suggested by Ana and Ben\\_Smith"
     assert take_up.credit_line(["A", "B", "C"]) == "A, B and C"
-    assert take_up.credit_line([]) == ""
+    assert take_up.credit_phrase([]) == ""
+
+
+def test_reports_are_credited_as_reported():
+    report = issue_for(make_request([], credit="Cy", kind=requests.PROBLEM))
+    suggestion = issue_for(make_request([(SPELL, "stats.Range", "10 feet", "10 metres")], credit="Ana"))
+    assert take_up.credit_phrase(take_up.credits([report], BOT)) == "reported by Cy"
+    assert take_up.credit_phrase(take_up.credits([report, suggestion], BOT)) == "suggested by Ana, reported by Cy"
 
 
 def test_cli_credit(monkeypatch, capsys):
     a = issue_for(make_request([(SPELL, "stats.Range", "10 feet", "10 metres")], credit="Ana"))
     monkeypatch.setattr(sys, "stdin", io.StringIO(json.dumps([a])))
     assert take_up.main(["--bot", BOT, "credit"]) == 0
-    assert capsys.readouterr().out == "Ana\n"
+    assert capsys.readouterr().out == "suggested by Ana\n"
     b = issue_for(make_request([(SPELL, "stats.Range", "10 feet", "10 metres")], credit="Ben"))
     monkeypatch.setattr(sys, "stdin", io.StringIO(json.dumps(a, indent=2) + "\n" + json.dumps(b) + "\n"))
     assert take_up.main(["--bot", BOT, "credit"]) == 0
-    assert capsys.readouterr().out == "Ana and Ben\n"
+    assert capsys.readouterr().out == "suggested by Ana and Ben\n"
     monkeypatch.setattr(sys, "stdin", io.StringIO(""))
     assert take_up.main(["--bot", BOT, "credit"]) == 0
     assert capsys.readouterr().out == "\n"
 
 
-def test_cli_apply(tmp_path, capsys):
+# --- Edits to the issue ------------------------------------------------------
+
+BOT_ACTOR = {"login": "labyrinthe-suggestions", "__typename": "Bot"}
+
+
+def edits(last=None, editors=()):
+    return {"data": {"repository": {"issue": {
+        "lastEditedAt": "2026-12-01T00:00:00Z" if last else None, "editor": last,
+        "userContentEdits": {"totalCount": len(editors), "nodes": [{"editor": e} for e in editors]},
+    }}}}
+
+
+def test_unedited_or_edited_by_the_bot():
+    take_up.check_edits(edits(), BOT)
+    take_up.check_edits(edits(BOT_ACTOR, [BOT_ACTOR, BOT_ACTOR]), BOT)
+    take_up.check_edits(edits({"login": BOT, "__typename": "Bot"}, [BOT_ACTOR]), BOT)
+
+
+@pytest.mark.parametrize("e", [
+    edits({"login": "someone", "__typename": "User"}, [BOT_ACTOR]),
+    edits(BOT_ACTOR, [BOT_ACTOR, {"login": "someone", "__typename": "User"}]),
+    edits(BOT_ACTOR, [{"login": "other-app", "__typename": "Bot"}]),
+    edits({"login": "labyrinthe-suggestions", "__typename": "User"}, []),
+    edits(None, [None]),  # a deleted account
+])
+def test_edited_by_anyone_else(e):
+    with pytest.raises(take_up.Refused, match="edited"):
+        take_up.check_edits(e, BOT)
+
+
+def test_edits_unknown_or_not_all_seen():
+    with pytest.raises(take_up.Refused, match="can't be told"):
+        take_up.check_edits({"data": {"repository": {"issue": None}}}, BOT)
+    e = edits(BOT_ACTOR, [BOT_ACTOR])
+    e["data"]["repository"]["issue"]["userContentEdits"]["totalCount"] = 200
+    with pytest.raises(take_up.Refused, match="edited"):
+        take_up.check_edits(e, BOT)
+
+
+def test_trusted_request_checks_edits():
+    issue = issue_for(make_request([(SPELL, "stats.Range", "10 feet", "10 metres")]))
+    assert take_up.trusted_request(issue, BOT, edits()).credit == "Ana Ferreira"
+    with pytest.raises(take_up.Refused, match="edited"):
+        take_up.trusted_request(issue, BOT, edits({"login": "someone", "__typename": "User"}))
+
+
+# --- Tidying -----------------------------------------------------------------
+
+
+@pytest.mark.parametrize("text, tidied", [
+    ("a  \nb\t\n\n\n", "a\nb\n"), ("a", "a\n"), ("", ""), ("\n\n", ""), ("a \r\nb", "a\r\nb\n"),
+])
+def test_tidy(text, tidied):
+    assert take_up.tidy(text) == tidied
+
+
+# --- The command line ----------------------------------------------------------
+
+
+def test_cli_request_then_apply(tmp_path, capsys):
     (tmp_path / "root" / "books/test-book/data/spells").mkdir(parents=True)
     (tmp_path / "root" / SPELL).write_text(YAML_FILE, encoding="utf-8")
     (tmp_path / "issue.json").write_text(json.dumps(issue_for(make_request([(SPELL, "stats.Range", "10 feet", "10 metres")]))))
-    assert take_up.main(["--bot", BOT, "apply", "--issue", str(tmp_path / "issue.json"), "--number", "9",
+    (tmp_path / "edits.json").write_text(json.dumps(edits()))
+    assert take_up.main(["--bot", BOT, "request", "--issue", str(tmp_path / "issue.json"), "--edits", str(tmp_path / "edits.json")]) == 0
+    (tmp_path / "request.json").write_text(capsys.readouterr().out)
+    assert take_up.main(["--bot", BOT, "apply", "--request", str(tmp_path / "request.json"), "--number", "9",
                          "--root", str(tmp_path / "root"), "--out", str(tmp_path / "out")]) == 0
     assert "10 metres" in (tmp_path / "root" / SPELL).read_text()
     assert json.loads((tmp_path / "out/result.json").read_text())["changed"] == [SPELL]
     assert (tmp_path / "out/body.md").read_text().startswith("Closes #9\n\nSuggested by Ana Ferreira.")
     capsys.readouterr()
-    (tmp_path / "issue.json").write_text(json.dumps({"user": {"login": "x", "type": "User"}, "body": ""}))
-    assert take_up.main(["--bot", BOT, "apply", "--issue", str(tmp_path / "issue.json"), "--number", "9", "--root", str(tmp_path / "root"),
+    (tmp_path / "edits.json").write_text(json.dumps(edits({"login": "someone", "__typename": "User"})))
+    assert take_up.main(["--bot", BOT, "request", "--issue", str(tmp_path / "issue.json"), "--edits", str(tmp_path / "edits.json")]) == 3
+    assert "edited" in capsys.readouterr().err
+
+
+def test_cli_apply_refuses_a_report(tmp_path, capsys):
+    from dataclasses import asdict
+    (tmp_path / "request.json").write_text(json.dumps(asdict(make_request([], kind=requests.PROBLEM))))
+    assert take_up.main(["--bot", BOT, "apply", "--request", str(tmp_path / "request.json"), "--number", "9", "--root", str(tmp_path),
                          "--out", str(tmp_path / "refused")]) == 3
-    assert "Only requests sent through Suggestions" in capsys.readouterr().err
-    assert (tmp_path / "refused/refused.txt").read_text().startswith("Only requests sent through Suggestions")
+    assert "problem report" in capsys.readouterr().err
+    assert (tmp_path / "refused/refused.txt").read_text().startswith("This is a problem report")

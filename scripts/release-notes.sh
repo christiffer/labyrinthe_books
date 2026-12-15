@@ -13,9 +13,11 @@
 # by the files its merge changed instead.
 #
 # A pull request that closes requests filed through Suggestions (#565) credits
-# each one's contributor: "suggested by <name>", from the request's hidden block,
-# and only in an issue the suggestions bot opened (scripts/take_up.py credit;
-# SUGGESTIONS_BOT, its login, if it isn't labyrinthe-suggestions[bot]).
+# each one's contributor: "suggested by <name>" for a suggestion, "reported by
+# <name>" for a problem report, from the request's hidden block, and only in an
+# issue the suggestions bot opened (scripts/take_up.py credit; SUGGESTIONS_BOT,
+# its login, if it isn't labyrinthe-suggestions[bot]). The names are escaped, and
+# nothing in them links, mentions or references anything.
 #
 # Needs gh, signed in, yq and python3. Used by the release workflow.
 set -euo pipefail
@@ -38,9 +40,9 @@ prev="${2-$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$
 version="${tag#v}"
 repo="${GITHUB_REPOSITORY:-$(gh repo view --json nameWithOwner --jq .nameWithOwner)}"
 
-# The names a pull request credits, escaped as Markdown: those of the requests
-# it closes in this repository ("Ana", "Ana and Ben"), or nothing.
-suggested_by() {
+# Whom a pull request credits, for the requests it closes in this repository
+# ("suggested by Ana and Ben", "reported by Cy", or both), or nothing.
+credit_for() {
   local n
   gh pr view "$1" --json closingIssuesReferences \
     --jq ".closingIssuesReferences[].url | select(startswith(\"https://github.com/$repo/issues/\")) | split(\"/\") | last" 2>/dev/null |
@@ -55,8 +57,8 @@ while read -r sha subject; do
   [[ "$subject" =~ ^Merge\ pull\ request\ \#([0-9]+)\  ]] || continue
   pr="${BASH_REMATCH[1]}"
   mapfile -t info < <(gh pr view "$pr" --json title,labels --jq '.title, .labels[].name' || true)
-  credit="$(suggested_by "$pr")"
-  line="- ${info[0]:-Pull request} (#$pr)${credit:+, suggested by $credit}"$'\n'
+  credit="$(credit_for "$pr")"
+  line="- ${info[0]:-Pull request} (#$pr)${credit:+, $credit}"$'\n'
   labels=()
   for l in "${info[@]:1}"; do
     [[ "$l" == "book: "* || "$l" == framework ]] && labels+=("$l")

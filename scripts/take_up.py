@@ -3,15 +3,21 @@ See docs/architecture/take_up.md. The workflow `.github/workflows/take-up.yml`
 runs it; the functions are pure and tested in chat/tests/test_take_up.py.
 
     take_up.py comment                       # the comment (env COMMENT): {"into": null | <pr>}
-    take_up.py request --issue FILE          # the trusted request in an issue, as JSON
-    take_up.py apply --issue FILE --root DIR [--sources sources.json] [--out DIR]
-    take_up.py credit                        # issues (JSON, stdin) -> "Name, Other and Third"
+    take_up.py request --issue FILE --edits FILE   # the trusted request in an issue, as JSON
+    take_up.py apply --request FILE --number N --root DIR [--sources sources.json] [--out DIR]
+    take_up.py tidy FILE…                    # trailing whitespace and end of file, as the hooks fix them
+    take_up.py credit                        # issues (JSON, stdin) -> "suggested by Ana and Ben, reported by Cy"
 
 The issue is the JSON of the REST API (`user.login`, `user.type`, `body`) or
 of `gh issue view --json author,body` (`author.login`, `author.is_bot`). A
 request counts only from an issue the Labyrinthe suggestions bot opened
 (`--bot`, default env SUGGESTIONS_BOT, else `labyrinthe-suggestions[bot]`):
-anyone can write the hidden block into an issue by hand.
+anyone can write the hidden block into an issue by hand. `request` also
+refuses an issue whose text anyone but the bot has edited (`--edits`: the
+GraphQL issue's `lastEditedAt`, `editor` and `userContentEdits`), since the
+hidden block could then say something other than the diff the committee
+reads. `apply` takes the request `request` printed (the workflow's `check`
+job passes it on as an artifact), never the issue again.
 
 `apply` applies each change to the files under --root (main, or the branch
 of the pull request it adds to), field by field: a field still worded as the
@@ -47,6 +53,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "chat" / "src"))
 
 from labyrinthe_chat import requests  # noqa: E402  (standard library only)
+from labyrinthe_chat.requests import PROBLEM, SUGGESTION  # noqa: E402
 
 DEFAULT_BOT = "labyrinthe-suggestions[bot]"
 COMMAND = re.compile(r"/take-up(?:[ \t]+into:[ \t]*#([1-9][0-9]{0,8}))?[ \t]*")
@@ -90,27 +97,84 @@ def from_bot(issue: dict, bot: str) -> bool:
     return False
 
 
-def trusted_request(issue: dict, bot: str) -> requests.Request:
-    """The request in the issue's hidden block, from the bot's issues only."""
-    if not from_bot(issue, bot):
-        raise Refused("Only requests sent through Suggestions are taken up, and this issue wasn't filed by Suggestions. Make the change in a pull request of your own.")
-    try:
-        request = requests.parse(issue.get("body") or "")
-    except requests.RequestError as e:
-        raise Refused(f"This request's data can't be read ({e}), so it can't be taken up.") from None
-    if request is None:
-        raise Refused("This issue has no request data, so it can't be taken up. Make the change in a pull request of your own.")
-    if request.kind != requests.SUGGESTION:
+def _is_bot_actor(actor, bot: str) -> bool:
+    """A GraphQL actor (`login`, `__typename`) that is the bot: GraphQL gives
+    an App's bot as "<slug>", type Bot (REST: "<slug>[bot]")."""
+    slug = bot.removesuffix("[bot]")
+    return isinstance(actor, dict) and actor.get("__typename") == "Bot" and actor.get("login") in (slug, f"{slug}[bot]")
+
+
+EDITED = (
+    "This issue's text has been edited since Suggestions filed it, so its request data can't be trusted and isn't taken up. "
+    "Make the change in a pull request of your own, or ask the contributor to send it again."
+)
+
+
+def check_edits(edits: dict, bot: str) -> None:
+    """Refuse an issue whose body anyone but the bot has edited. `edits` is
+    the GraphQL answer for the issue (`data.repository.issue` with
+    `lastEditedAt`, `editor { login __typename }` and `userContentEdits {
+    totalCount nodes { editor { login __typename } } }`), or that issue
+    object itself. Anything it can't tell refuses too."""
+    issue = edits
+    for key in ("data", "repository", "issue"):
+        if isinstance(issue, dict) and key in issue:
+            issue = issue[key]
+    if not isinstance(issue, dict) or "lastEditedAt" not in issue or not isinstance(issue.get("userContentEdits"), dict):
+        raise Refused("Whether this issue's text was edited can't be told, so its request isn't taken up.")
+    history = issue["userContentEdits"]
+    nodes = history.get("nodes") or []
+    if not isinstance(history.get("totalCount", 0), int) or history.get("totalCount", 0) > len(nodes):
+        raise Refused(EDITED)
+    editors = [n.get("editor") if isinstance(n, dict) else None for n in nodes]
+    if issue.get("lastEditedAt") is not None:
+        editors.append(issue.get("editor"))
+    if not all(_is_bot_actor(e, bot) for e in editors):
+        raise Refused(EDITED)
+
+
+def _checked(request: requests.Request) -> requests.Request:
+    if request.kind != SUGGESTION:
         raise Refused("This is a problem report: it suggests no wording to take up. Make the change in a pull request of your own.")
     if not EDITION.fullmatch(request.edition):
         raise Refused(f"This request's edition isn't a release tag: {request.edition!r}.")
     return request
 
 
-def credits(issues: list[dict], bot: str) -> list[str]:
-    """The credited names of the requests among a pull request's closed issues,
+def trusted_request(issue: dict, bot: str, edits: dict | None = None) -> requests.Request:
+    """The request in the issue's hidden block, from the bot's issues only,
+    and (given `edits`) only if no one else has edited the issue's text."""
+    if not from_bot(issue, bot):
+        raise Refused("Only requests sent through Suggestions are taken up, and this issue wasn't filed by Suggestions. Make the change in a pull request of your own.")
+    if edits is not None:
+        check_edits(edits, bot)
+    try:
+        request = requests.parse(issue.get("body") or "")
+    except requests.RequestError as e:
+        raise Refused(f"This request's data can't be read ({e}), so it can't be taken up.") from None
+    if request is None:
+        raise Refused("This issue has no request data, so it can't be taken up. Make the change in a pull request of your own.")
+    return _checked(request)
+
+
+def request_from_json(data: dict) -> requests.Request:
+    """A trusted request as `request` printed it (asdict), validated again."""
+    try:
+        known = requests.Request.__dataclass_fields__.keys() - {"changes"}
+        request = requests.Request(
+            changes=[requests.Change(**c) for c in data.get("changes", [])],
+            **{k: v for k, v in data.items() if k in known},
+        )
+        requests.validate(request)
+    except (TypeError, AttributeError, requests.RequestError) as e:
+        raise Refused(f"This request's data can't be read ({e}), so it can't be taken up.") from None
+    return _checked(request)
+
+
+def credits(issues: list[dict], bot: str) -> list[tuple[str, str]]:
+    """(kind, name) for the requests among a pull request's closed issues,
     each once, in order. A broken block or another author's issue gives none."""
-    names: list[str] = []
+    out: list[tuple[str, str]] = []
     for issue in issues:
         if not from_bot(issue, bot):
             continue
@@ -118,9 +182,9 @@ def credits(issues: list[dict], bot: str) -> list[str]:
             request = requests.parse(issue.get("body") or "")
         except requests.RequestError:
             continue
-        if request and request.credit.strip() and request.credit not in names:
-            names.append(request.credit)
-    return names
+        if request and request.credit.strip() and (request.kind, request.credit) not in out:
+            out.append((request.kind, request.credit))
+    return out
 
 
 def load_issues(text: str) -> list[dict]:
@@ -136,12 +200,57 @@ def load_issues(text: str) -> list[dict]:
         out += value if isinstance(value, list) else [value]
 
 
+ZWSP = "​"
+# What GitHub would turn into a link or a reference inside a name: a URL's
+# "://", "www.", an issue ("#12", "GH-12", "owner/repo#12") or a commit's
+# hash. A zero-width space breaks each; "@" mentions, HTML and Markdown are
+# `requests._inline`'s.
+_LINKISH = [
+    (re.compile(r"://"), lambda m: ":" + ZWSP + "//"),
+    (re.compile(r"(?i)\b(www)\."), lambda m: m.group(1) + ZWSP + "."),
+    (re.compile(r"#(?=\d)"), lambda m: "#" + ZWSP),
+    (re.compile(r"(?i)\b(gh)-(?=\d)"), lambda m: m.group(1) + ZWSP + "-"),
+    (re.compile(r"(?i)\b([0-9a-f])([0-9a-f]{6,39})\b"), lambda m: m.group(1) + ZWSP + m.group(2)),
+]
+
+
+def credit_name(name: str) -> str:
+    """A credited name, for Markdown on GitHub: its own Markdown and HTML
+    escaped, and nothing in it a link, a mention or a reference."""
+    for pattern, repl in _LINKISH:
+        name = pattern.sub(repl, name)
+    return requests._inline(name)
+
+
 def credit_line(names: list[str]) -> str:
-    """"A", "A and B", "A, B and C", each name escaped as Markdown."""
-    shown = [requests._inline(n) for n in names]
+    """"A", "A and B", "A, B and C", each name made safe (credit_name)."""
+    shown = [credit_name(n) for n in names]
     if len(shown) <= 1:
         return "".join(shown)
     return ", ".join(shown[:-1]) + " and " + shown[-1]
+
+
+def credit_phrase(found: list[tuple[str, str]]) -> str:
+    """"suggested by A and B", "reported by C", or both: what the release
+    notes add after a pull request; "" when it credits no one."""
+    parts = []
+    for kind, verb in ((SUGGESTION, "suggested by"), (PROBLEM, "reported by")):
+        names = [n for k, n in found if k == kind]
+        if names:
+            parts.append(f"{verb} {credit_line(names)}")
+    return ", ".join(parts)
+
+
+# --- Tidying -------------------------------------------------------------------
+
+
+def tidy(text: str) -> str:
+    """What the trailing-whitespace and end-of-file-fixer hooks make of a
+    file: no spaces or tabs at the ends of lines, one newline at the end
+    (none in an empty file)."""
+    text = re.sub(r"[ \t]+(?=\r?\n|\Z)", "", text)
+    text = text.rstrip("\r\n")
+    return text + "\n" if text else ""
 
 
 # --- Which files ---------------------------------------------------------------
@@ -362,7 +471,7 @@ def conflicts_markdown(result: Result) -> str:
 
 def pr_body(issue: int, request: requests.Request, result: Result) -> str:
     """A new pull request's body."""
-    lines = [f"Closes #{issue}", "", f"Suggested by {requests._inline(request.credit)}."]
+    lines = [f"Closes #{issue}", "", f"Suggested by {credit_name(request.credit)}."]
     if result.needs_reconciling:
         lines += ["", f"**{NEEDS_RECONCILING.capitalize()}:** some changes couldn't be applied; see the comment below."]
     return "\n".join(lines) + "\n"
@@ -370,7 +479,7 @@ def pr_body(issue: int, request: requests.Request, result: Result) -> str:
 
 def pr_addition(issue: int, request: requests.Request, result: Result) -> str:
     """What `into:` adds to an open pull request's body."""
-    lines = ["", f"Closes #{issue}: suggested by {requests._inline(request.credit)}."]
+    lines = ["", f"Closes #{issue}: suggested by {credit_name(request.credit)}."]
     if result.needs_reconciling:
         lines.append(f"**{NEEDS_RECONCILING.capitalize()}** (#{issue}): see its comment below.")
     return "\n".join(lines) + "\n"
@@ -389,26 +498,34 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("comment", help="parse $COMMENT")
     r = sub.add_parser("request", help="print the issue's trusted request")
-    r.add_argument("--issue", type=Path, required=True)
-    a = sub.add_parser("apply", help="apply the issue's request to --root")
-    a.add_argument("--issue", type=Path, required=True)
+    r.add_argument("--issue", type=Path, required=True, help="the issue, as the REST API gives it")
+    r.add_argument("--edits", type=Path, required=True, help="the issue's edits, as GraphQL gives them (see check_edits)")
+    a = sub.add_parser("apply", help="apply a trusted request (what `request` printed) to --root")
+    a.add_argument("--request", type=Path, required=True)
     a.add_argument("--number", type=int, required=True, help="the issue's number")
     a.add_argument("--root", type=Path, required=True)
     a.add_argument("--sources", type=Path, help="the edition's sources.json")
     a.add_argument("--out", type=Path, help="where to write result.json, body.md, addition.md and conflicts.md (refused.txt if refused)")
-    sub.add_parser("credit", help="the credited names of the issues on stdin (a JSON list, or objects one after another)")
+    t = sub.add_parser("tidy", help="trim trailing whitespace and fix the end of each file, in place")
+    t.add_argument("files", type=Path, nargs="*")
+    sub.add_parser("credit", help="the credit for the issues on stdin (a JSON list, or objects one after another)")
     args = ap.parse_args(argv)
     try:
         if args.cmd == "comment":
             print(json.dumps({"into": parse_comment(os.environ.get("COMMENT", ""))}))
         elif args.cmd == "request":
-            request = trusted_request(json.loads(args.issue.read_text(encoding="utf-8")), _bot(args))
-            print(json.dumps(asdict(request), ensure_ascii=False))
-        elif args.cmd == "credit":
-            print(credit_line(credits(load_issues(sys.stdin.read()), _bot(args))))
-        elif args.cmd == "apply":
             issue = json.loads(args.issue.read_text(encoding="utf-8"))
-            request = trusted_request(issue, _bot(args))
+            edits = json.loads(args.edits.read_text(encoding="utf-8"))
+            print(json.dumps(asdict(trusted_request(issue, _bot(args), edits)), ensure_ascii=False))
+        elif args.cmd == "credit":
+            print(credit_phrase(credits(load_issues(sys.stdin.read()), _bot(args))))
+        elif args.cmd == "tidy":
+            for path in args.files:
+                text = path.read_text(encoding="utf-8")
+                if tidy(text) != text:
+                    path.write_text(tidy(text), encoding="utf-8")
+        elif args.cmd == "apply":
+            request = request_from_json(json.loads(args.request.read_text(encoding="utf-8")))
             sources = json.loads(args.sources.read_text(encoding="utf-8")) if args.sources else None
             root = args.root.resolve()
 

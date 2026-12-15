@@ -61,7 +61,7 @@ Keep every secret out of the repository. Each goes into the homelab's Secret (st
 ### 2.3 Two GitHub Apps (filing, and `/take-up`) **(after #563 and #565)**
 Two Apps, so the key in the internet-facing pod can't push code. For each: GitHub → Settings → Developer settings → GitHub Apps → New, homepage the site, no webhook, "Only on this account", installed on `christiffer/labyrinthe_books` only, no account permissions; generate a private key (a `.pem` file) and note the App ID and installation ID.
 1. **Labyrinthe suggestions** (filing): Issues: read and write, Metadata: read. Nothing else. Its id, installation id and key go to the homelab (§3), as `GITHUB_APP_ID`, `GITHUB_APP_INSTALLATION_ID` and the key file mounted at `GITHUB_APP_PRIVATE_KEY_PATH` (or its text in `GITHUB_APP_PRIVATE_KEY`). Create the labels `suggestion` and `problem report` in the repository first; the `book:` labels exist already.
-2. **Labyrinthe take-up**: Contents, Pull requests and Issues: read and write, Metadata: read; no Workflows permission. Its id and key go into a GitHub environment (`take-up`) that only `main` may use: Settings → Environments → New environment `take-up`, Deployment branches and tags: "Selected branches", `main` only; environment secrets `TAKE_UP_APP_ID` (the App ID) and `TAKE_UP_APP_PRIVATE_KEY` (the whole `.pem` file). Never into the homelab.
+2. **Labyrinthe take-up**: Contents, Pull requests and Issues: read and write, Metadata: read; no Workflows permission. Its id and key go into a GitHub environment (`take-up`) that only `main` may use: Settings → Environments → New environment `take-up`, Deployment branches and tags: "Selected branches", `main` only; environment secrets `TAKE_UP_APP_ID` (the App ID) and `TAKE_UP_APP_PRIVATE_KEY` (the whole `.pem` file). Never into the homelab. (`take-up.yml` mints its token with only those three permissions, and runs nothing from the branch it pushes to.)
    If the filing App's bot isn't `labyrinthe-suggestions[bot]` (its slug, then `[bot]`), set the repository variable `SUGGESTIONS_BOT` to its login: Take-up and the release notes trust requests only from issues it opened.
 3. Branch protection on `main` must apply to the take-up App too (no bypass), so it can only open pull requests.
 
@@ -89,7 +89,8 @@ Do these with `SUGGEST_URL` still unset, so no player sees links.
 4. **(after #564)** Open `/contribute/suggest?ref=<book>:<slug>` for the same passage, change a word, send.
 5. **(after #565)** Comment `/take-up` on the test issue: the issue gets the link to a draft pull request on `suggestion/<issue>`, opened by the take-up App, with the change, `Closes #<issue>` and "Suggested by <name>"; `check.yml` and `label.yml` run on it. Check too:
    - `/take-up` from an account without write access does nothing, and `/take-up` on an issue you opened by hand answers that only requests sent through Suggestions are taken up;
-   - change the same words on a branch and `/take-up into: #<that pull request>` on a second test request for the passage: the pull request gets a "needs reconciling" comment and label, and main's wording stays.
+   - change the same words on a branch and `/take-up into: #<that pull request>` on a second test request for the passage: the pull request gets a "needs reconciling" comment and label, and main's wording stays;
+   - edit a third test request's text (any word) and `/take-up` it: it answers that the issue's text was edited and opens nothing.
    Close the pull requests and issues, and delete the `suggestion/<issue>` branches.
 6. **Limits:** not worth exhausting by hand; the tests cover them.
 7. **Close** the test account on its account page, and check it has gone from the admin page.

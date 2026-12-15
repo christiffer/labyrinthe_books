@@ -8,6 +8,8 @@ uses:
   - labyrinthe::books::chat::connecting
   - labyrinthe::books::suggestions::accounts
   - labyrinthe::books::suggestions::filing
+  - labyrinthe::books::suggestions::what_can_be_changed
+  - labyrinthe::books::suggestions::before_sending
 depends_on: []
 ---
 
@@ -44,6 +46,8 @@ Features it calls or builds on while it runs.
 - [`labyrinthe::books::chat::connecting`](../chat/connecting.md): Connecting an assistant (planned: Rules in chat)
 - [`labyrinthe::books::suggestions::accounts`](accounts/README.md): Contributor accounts (planned: Suggestions)
 - [`labyrinthe::books::suggestions::filing`](filing.md): Filing for the committee (planned: Suggestions)
+- [`labyrinthe::books::suggestions::what_can_be_changed`](what_can_be_changed.md): What can be changed (planned: Suggestions)
+- [`labyrinthe::books::suggestions::before_sending`](before_sending.md): Checks before sending (planned: Suggestions)
 
 ## Depends on
 

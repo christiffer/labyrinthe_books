@@ -6,6 +6,7 @@ planned_changes: [suggestions]
 uses:
   - labyrinthe::books::content::shared_content
   - labyrinthe::books::suggestions::accounts::credit
+  - labyrinthe::books::suggestions::filing
 depends_on: []
 ---
 
@@ -31,7 +32,7 @@ Each release lists what changed, grouped by book, with changes to the project it
 ## Business rules
 
 1. A proposal that changes shared text is listed under every book that prints it.
-2. *Planned in Suggestions:* A change that came from a suggestion credits its contributor by their chosen name.
+2. *Planned in Suggestions:* A change that came from a suggestion or a report credits its contributor by the name it was sent under.
 
 ## Uses
 
@@ -39,6 +40,7 @@ Features it calls or builds on while it runs.
 
 - [`labyrinthe::books::content::shared_content`](../content/shared_content.md): Shared content
 - [`labyrinthe::books::suggestions::accounts::credit`](../suggestions/accounts/credit.md): Credit (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](../suggestions/filing.md): Filing for the committee (planned: Suggestions)
 
 ## Depends on
 

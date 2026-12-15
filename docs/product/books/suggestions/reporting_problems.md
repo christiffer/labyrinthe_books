@@ -30,7 +30,7 @@ A contributor who can't or doesn't want to write the fix describes the problem i
 
 ## Business rules
 
-1. A report names the book and passage it is about.
+1. A report names the book and passage it is about, or, for something missing or two books that disagree, the passages that come closest.
 2. A report changes nothing in the books.
 
 ## Uses
@@ -50,4 +50,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::on_the_site`](on_the_site.md): Suggesting on the site (planned: Suggestions)

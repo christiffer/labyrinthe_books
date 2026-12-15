@@ -20,7 +20,7 @@ depends_on: []
 
 ## Overview
 
-Before their first suggestion, a contributor agrees that what they suggest may be used in the books, which are © The Labyrinthe Club Ltd.
+Before their first suggestion or report, a contributor agrees The Labyrinthe Club's terms: what they send is published at once on the rules committee's public list under the name they chose, and what they suggest may be used in the books, which are © The Labyrinthe Club Ltd.
 
 ## User stories
 
@@ -28,8 +28,9 @@ Before their first suggestion, a contributor agrees that what they suggest may b
 
 ## Business rules
 
-1. No suggestion is accepted from an account that hasn't agreed the current terms.
-2. When the terms change, contributors agree the new ones before their next suggestion.
+1. Nothing is sent from an account that hasn't agreed the current terms.
+2. When the terms change, contributors agree the new ones before they next send anything.
+3. The terms say that what is sent is published at once, under the contributor's chosen name.
 
 ## Uses
 

@@ -46,7 +46,7 @@ Through their knowledge of anatomy the Monk may stop a location bleeding by deli
 
 <h2 id="monk-locational-curing-skill">Monk Locational Curing</h2>
 
-This skill allows the Monk to cure a certain amount of locational damage on himself, or on others. The total curable in this way is 1/3rd of the Monk’s tblp per day. Thus a Monk with 60 tblp could cure 20pts of locational damage. Monk locational curing and similar abilities require a certain amount of time to successfully apply. Not more than 2 points per second can be administered, and during this time both the giver and the recipient must be otherwise inactive (not in a fight, for example).
+This skill allows the Monk to cure a certain amount of locational damage on himself, or on others. The total curable in this way is 1/3rd of the Monk’s tblp, before [life capping](#appendix-two-life-caps), per day. Thus a Monk with 60 tblp could cure 20pts of locational damage. Monk locational curing and similar abilities require a certain amount of time to successfully apply. Not more than 2 points per second can be administered, and during this time both the giver and the recipient must be otherwise inactive (not in a fight, for example).
 
 ## Forearm Parry
 

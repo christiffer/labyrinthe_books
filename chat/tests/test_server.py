@@ -268,7 +268,8 @@ def test_read_entry_in_full_with_citation(client):
 
 def test_read_entry_shared_and_refs(client):
     text, data, _ = call(client, "read_entry", ref="test-handbook:wombats")
-    assert data["also_in"] == ["test-grimoire"]
+    assert data["also_in"] == [{"book": "test-grimoire", "ref": "test-grimoire:spells", "pdf_page": "1"}]
+    assert "Also printed in *The Test Grimoire*, p. 1 (`test-grimoire:spells`)." in text
     text, data, _ = call(client, "read_entry", ref="test-grimoire:spark-touch")
     assert data["refs_out"] == ["test-grimoire:frobnicate"]
 

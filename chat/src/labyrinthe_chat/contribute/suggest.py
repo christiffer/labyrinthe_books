@@ -21,23 +21,32 @@ site's "Suggest an edit" links open, at /contribute/suggest?ref=<book>:<id>&edit
   buttons, and the previews and checks again as the contributor pauses
   typing (POST /contribute/suggest/preview, which keeps no draft). Without
   it, everything works through the Check button.
+
+The checks and previews take a while on a long text, so each page is built
+in a worker thread (`anyio.to_thread`), the checks at most
+drafting.MAX_CHECKS at once, shared with the MCP tools. A part that grows by
+more than checks.MAX_GROWTH is refused on its length, and neither diffed nor
+previewed; a Check that fails keeps no draft.
 """
 
 from __future__ import annotations
 
 import logging
+import re
+from functools import partial
 from html import escape as h
 from urllib.parse import unquote, urlencode, urlsplit
 
+import anyio
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
 from starlette.routing import Route
 
 from .. import requests as rq
-from ..checks import Part, SourceError, UnknownTarget, normalise_text
+from ..checks import Editable, Part, SourceError, UnknownTarget, normalise_text, too_long
 from ..index import Entry
 from .accounts import Account
-from .drafting import Checked
+from .drafting import BUSY, Busy, Checked
 from .filing import PUBLISHED, Draft, diff_text
 from .preview import render
 
@@ -47,6 +56,25 @@ SUGGEST = "/contribute/suggest"
 # A suggestion's form holds every part's whole wording.
 MAX_SUGGEST_FORM = 256 * 1024
 MAX_ALSO_LINE = 300
+MAX_ALSO_BOX = (rq.MAX_ALSO + 1) * MAX_ALSO_LINE
+# An edition as the site names it (vYY.MM.N); anything else in a link is
+# called "another edition", never echoed.
+EDITION = re.compile(r"v?[0-9]{2}\.[0-9]{2}\.[0-9]{1,4}")
+OTHER_EDITION = "other"
+# Why a passage can only be reported (product what_can_be_changed 4).
+LAYOUT = (
+    "The words of this passage are set into the layout of the book, not kept as text, "
+    "so a suggestion can't change them here. Report the problem instead, and the rules committee will make the change."
+)
+NO_PARTS = (
+    "This passage has no wording of its own that can be changed here. "
+    "Report the problem instead, and the rules committee will make the change."
+)
+UNREADABLE = (
+    "This passage's source can't be read just now, so its words can't be changed here. "
+    "Report the problem instead, and the rules committee will make the change."
+)
+TOO_LONG_TO_PREVIEW = '<p class="caption">Too long to preview: see what Check says.</p>'
 # A data field holding prose: a box of several lines, whatever its length.
 PROSE_KEYS = {"description", "background", "notes", "note", "text", "prerequisite", "summary"}
 
@@ -158,6 +186,20 @@ def bullets(intro: str, items: list[str], cls: str = "", role: str = "status") -
     return f'<div class="notice{f" {cls}" if cls else ""}" role="{role}"><p>{h(intro)}</p><ul>{lis}</ul></div>'
 
 
+def clean_edition(raw: str) -> str:
+    """The edition a link names, if it looks like one; OTHER_EDITION for
+    anything else, so that a link can't put its own words on the page."""
+    raw = raw.strip()
+    if not raw:
+        return ""
+    return raw if EDITION.fullmatch(raw) else OTHER_EDITION
+
+
+def short(text: str, n: int = 80) -> str:
+    text = " ".join(text.split())
+    return text if len(text) <= n else text[: n - 1] + "…"
+
+
 def is_prose(part: Part) -> bool:
     if part.field is None:
         return True
@@ -210,7 +252,7 @@ class SuggestPage:
         back = f' <a href="{h(site)}">Find it on the site</a> and follow its "Suggest an edit" link again.' if site else ""
         return self.page(
             "Suggest an edit",
-            f'<p class="notice" role="alert">There is no passage “{h(ref)}” in edition {h(self.index.edition)} of the books. '
+            f'<p class="notice" role="alert">There is no passage “{h(short(ref))}” in edition {h(self.index.edition)} of the books. '
             f"It may have been renamed or moved since the page you came from.{back}</p>",
             404,
         )
@@ -218,23 +260,43 @@ class SuggestPage:
     def find(self, ref: str) -> Entry | None:
         return self.index.resolve(ref) if ref and len(ref) <= 300 else None
 
-    def editable(self, e: Entry):
-        """The entry's parts, or None when it can only be reported (set into
-        a layout, no parts, or sources that can't be read)."""
+    def editable(self, e: Entry) -> tuple[Editable | None, str]:
+        """The entry's parts, or None and why it can only be reported: set
+        into a layout, no parts, or sources that can't be read."""
         try:
             ed = self.c.checker.editable_parts(e.ref)
         except UnknownTarget:
-            return None
+            return None, NO_PARTS
         except SourceError:
             log.warning("the sources of %s couldn't be read", e.ref)
+            return None, UNREADABLE
+        if ed.layout:
+            return None, LAYOUT
+        return (ed, "") if ed.parts else (None, NO_PARTS)
+
+    def not_ready(self, account: Account, ref: str, edition: str) -> str | None:
+        """What the account still has to do on its account page before it
+        can send, as HTML with a link there that comes back; None if
+        nothing."""
+        missing = account.missing(self.c.config.terms_version)
+        if not missing:
             return None
-        return None if ed.layout or not ed.parts else ed
+        what = " and ".join(
+            {"name": "choose the name you are credited by", "terms": "agree the current contribution terms"}[m] for m in missing
+        )
+        link = f"/contribute/account?{urlencode({'next': self.here(ref, edition)})}"
+        return f'Before you can send, {h(what)} on <a href="{h(link)}">your account page</a>.'
+
+    async def threaded(self, fn, *args, **kwargs) -> Response:
+        """Build a page in a worker thread: the checks and previews take a
+        while on a long text, and the event loop serves everyone."""
+        return await anyio.to_thread.run_sync(partial(fn, *args, **kwargs))
 
     # --- GET /contribute/suggest ---
 
     async def suggest_page(self, request: Request) -> Response:
         ref = request.query_params.get("ref", "").strip()
-        edition = request.query_params.get("edition", "").strip()[:40]
+        edition = clean_edition(request.query_params.get("edition", "")[:40])
         account, token = self.c.account_of(request)
         if not ref:
             return self.page(
@@ -247,7 +309,7 @@ class SuggestPage:
         e = self.find(ref)
         if e is None:
             return self.missing_passage(ref)
-        return self.render(account, token, e, edition)
+        return await self.threaded(self.render, account, token, e, edition)
 
     # --- the page ---
 
@@ -267,7 +329,7 @@ class SuggestPage:
         `results`: the Check's; `report`: the report form as sent, with its
         review (`review`) or error (`error`)."""
         csrf = self.c.csrf(token)
-        ed = self.editable(e)
+        ed, why_not = self.editable(e)
         book = self.book_title(e.book)
         hidden = (
             f'<input type="hidden" name="csrf" value="{h(csrf)}">'
@@ -279,9 +341,10 @@ class SuggestPage:
             f'<a href="{h(e.url)}">Read it on the site</a>.</p>'
         ]
         if edition and edition != self.index.edition:
+            came = "another edition" if edition == OTHER_EDITION else f"edition {edition}"
             out.append(
                 notice(
-                    f"You came from edition {edition} of the books, and this is edition {self.index.edition}. "
+                    f"You came from {came} of the books, and this is edition {self.index.edition}. "
                     f"Passages may have changed or moved since: make sure “{e.title}” in {book} is the passage you meant."
                 )
             )
@@ -291,16 +354,9 @@ class SuggestPage:
             if outcome == "suspended":
                 out.append(notice(f"{message} It can still read the books, but not suggest or report."))
                 return self.page("Suggest an edit", "".join(out), 403)
-            if outcome == "not_ready" and account.missing(self.c.config.terms_version):
-                what = " and ".join(
-                    {"name": "choose the name you are credited by", "terms": "agree the current contribution terms"}[m]
-                    for m in account.missing(self.c.config.terms_version)
-                )
-                link = f"/contribute/account?{urlencode({'next': self.here(e.ref, edition)})}"
-                out.append(
-                    f'<p class="notice" role="alert">Before you can send, {h(what)} on <a href="{h(link)}">your account page</a>. '
-                    "You can write and check your suggestion meanwhile.</p>"
-                )
+            todo = self.not_ready(account, e.ref, edition) if outcome == "not_ready" else None
+            if todo is not None:
+                out.append(f'<p class="notice" role="alert">{todo} You can write and check your suggestion meanwhile.</p>')
             else:
                 out.append(notice(f"{message} You can still write and check a suggestion."))
 
@@ -323,12 +379,7 @@ class SuggestPage:
             )
             out.append(f'<div id="results" aria-live="polite">{results}</div>')
         else:
-            out.append(
-                notice(
-                    "The words of this passage are set into the layout of the book, not kept as text, "
-                    "so a suggestion can't change them here. Report the problem instead, and the rules committee will make the change."
-                )
-            )
+            out.append(notice(why_not))
         out.append(self.report_form(hidden, report, open_=ed is None or report is not None))
         return self.page("Suggest an edit", "".join(out), status, script=ed is not None)
 
@@ -355,10 +406,10 @@ class SuggestPage:
             control = (
                 f'<textarea id="{field_id}" name="{field_id}" rows="{rows}" data-marks="{h(p.label)}">\n{h(text)}</textarea>'
             )
-            preview = render(text)
+            preview = TOO_LONG_TO_PREVIEW if too_long(p.text, text) else render(text)
         else:
             control = f'<input type="text" id="{field_id}" name="{field_id}" value="{h(text)}" data-marks="{h(p.label)}">'
-            preview = render(text)
+            preview = TOO_LONG_TO_PREVIEW if too_long(p.text, text) else render(text)
         if p.keep:
             extra.append('<p class="caption">Keep its shared-text lines (<code>&lt;!-- … --&gt;</code>) as they are.</p>')
         if len(p.books) > 1:
@@ -390,7 +441,7 @@ class SuggestPage:
             f'<textarea id="description" name="description" rows="5" required maxlength="{rq.MAX_NOTE}">\n{h(report.get("description", ""))}</textarea></p>'
             '<p><label for="also">Other passages it is about (optional): for two books that disagree, the other passage. '
             "Paste its link from the site, one a line.</label>"
-            f'<textarea id="also" name="also" rows="2">\n{h(report.get("also", ""))}</textarea></p>'
+            f'<textarea id="also" name="also" rows="2" maxlength="{MAX_ALSO_BOX}">\n{h(report.get("also", ""))}</textarea></p>'
             '<button type="submit">Review the report</button></form>'
         )
         if report.get("review"):
@@ -439,7 +490,9 @@ class SuggestPage:
             out.append(f"<h3>{h(p.label)}</h3>")
             if ch.heading_after is not None:
                 out.append(f"<p>Heading: “{h(ch.heading_before or '')}” becomes “{h(ch.heading_after)}”.</p>")
-            if ch.after != ch.before:
+            if too_long(ch.before, ch.after):
+                out.append(f'<p class="caption">It grows by {len(ch.after) - len(ch.before):,} characters: too long to show.</p>')
+            elif ch.after != ch.before:
                 lines = []
                 for ln in diff_text(ch.before, ch.after):
                     cls = {"-": "del", "+": "ins"}.get(ln[:1], "")
@@ -477,16 +530,23 @@ class SuggestPage:
         e, refused = self._guard(account, fields)
         if refused is not None:
             return refused
-        edition = fields.get("edition", "")[:40]
+        return await self.threaded(self._check, account, token, e, fields)
+
+    def _check(self, account: Account, token: str, e: Entry, fields: dict[str, str]) -> Response:
+        edition = clean_edition(fields.get("edition", "")[:40])
         values = {k: v for k, v in fields.items() if k.startswith(("text-", "heading-"))}
         note = fields.get("note", "")
-        if self.editable(e) is None:
+        ed, _ = self.editable(e)
+        if ed is None:
             return self.render(account, token, e, edition, report={})
         try:
-            d, c = self.c.drafting.suggestion(account.id, e, self.changes_from(fields, e), note, "site")
+            # A failed Check keeps no draft: there is nothing to send.
+            d, c = self.c.drafting.suggestion(account.id, e, self.changes_from(fields, e), note, "site", keep_failed=False)
         except (UnknownTarget, SourceError):
-            return self.render(account, token, e, edition, report={"error": "This passage's words can't be changed here just now. Report the problem instead."})
-        results = self.results(c) + self.send_box(account, token, d, "suggestion")
+            return self.render(account, token, e, edition, report={"error": UNREADABLE})
+        except Busy:
+            return self.render(account, token, e, edition, values=values, note=note, results=notice(BUSY), status=503)
+        results = self.results(c) + (self.send_box(account, token, d, "suggestion", edition) if d is not None else "")
         return self.render(account, token, e, edition, values=values, note=note, results=results, status=200 if c.ok else 400)
 
     async def preview(self, request: Request) -> Response:
@@ -496,30 +556,42 @@ class SuggestPage:
         if fields is None:
             return JSONResponse({"error": "forbidden"}, status_code=403)
         e, refused = self._guard(account, fields)
-        if refused is not None or self.editable(e) is None:
+        if refused is not None:
+            return JSONResponse({"error": "not editable"}, status_code=400)
+        return await self.threaded(self._preview, e, fields)
+
+    def _preview(self, e: Entry, fields: dict[str, str]) -> Response:
+        ed, _ = self.editable(e)
+        if ed is None:
             return JSONResponse({"error": "not editable"}, status_code=400)
         try:
-            ed = self.c.checker.editable_parts(e.ref)
             changes = self.changes_from(fields, e)
-            previews = {
-                str(p.index): render(fields.get(f"text-{p.index}", p.text)) for p in ed.parts if not p.number
-            }
+            previews = {}
+            for p in ed.parts:
+                if not p.number:
+                    text = fields.get(f"text-{p.index}", p.text)
+                    previews[str(p.index)] = TOO_LONG_TO_PREVIEW if too_long(p.text, text) else render(text)
             if not changes:
                 return JSONResponse({"previews": previews, "results": ""})
             c = self.c.drafting.check(e, changes, fields.get("note", ""), "site")
         except (UnknownTarget, SourceError):
             return JSONResponse({"error": "not editable"}, status_code=400)
+        except Busy:
+            return JSONResponse({"error": "busy"}, status_code=503)
         results = self.results(c)
         if c.ok:
             results += '<p class="caption">Press Check to send it.</p>'
         return JSONResponse({"previews": previews, "results": results})
 
-    def send_box(self, account: Account, token: str, d: Draft, what: str) -> str:
+    def send_box(self, account: Account, token: str, d: Draft, what: str, edition: str = "") -> str:
         """Send, under the draft it sends, or why it can't be sent."""
         if not d.ok:
             return ""
         problem = self.c.filer.precheck(account, d)
         if problem is not None:
+            todo = self.not_ready(account, d.request.ref, edition) if problem[0] == "not_ready" else None
+            if todo is not None:
+                return f'<div id="send"><p class="notice" role="alert">{todo} Your draft is kept for an hour.</p></div>'
             return f'<div id="send">{notice(problem[1])}</div>'
         published = PUBLISHED.replace("under your chosen name", f"under your chosen name ({account.name})")
         return (
@@ -538,11 +610,19 @@ class SuggestPage:
         e, refused = self._guard(account, fields)
         if refused is not None:
             return refused
-        edition = fields.get("edition", "")[:40]
+        return await self.threaded(self._report, account, token, e, fields)
+
+    def _report(self, account: Account, token: str, e: Entry, fields: dict[str, str]) -> Response:
+        edition = clean_edition(fields.get("edition", "")[:40])
         description, also = fields.get("description", ""), fields.get("also", "")
         form = {"description": description, "also": also}
         others: list[Entry] = []
-        for line in [x for x in also.splitlines() if x.strip()]:
+        lines = [x for x in also.splitlines() if x.strip()]
+        if len(lines) > rq.MAX_ALSO + 1:
+            # Before resolving any: the box may hold many lines.
+            form["error"] = f"A report can be about at most {rq.MAX_ALSO} other passages."
+            return self.render(account, token, e, edition, report=form, status=400)
+        for line in lines:
             x = self.find(ref_of(line)[:MAX_ALSO_LINE])
             if x is None:
                 form["error"] = f"No passage “{line.strip()[:80]}” in this edition. Paste its link from the site, or leave it out."
@@ -560,7 +640,7 @@ class SuggestPage:
         if others:
             review.append("<p>Also about: " + "; ".join(f"“{h(x.title)}” ({h(self.book_title(x.book))})" for x in others) + "</p>")
         review.append(f'<p class="why">{h(d.request.note)}</p>')
-        form["review"] = "".join(review) + self.send_box(account, token, d, "report")
+        form["review"] = "".join(review) + self.send_box(account, token, d, "report", edition)
         return self.render(account, token, e, edition, report=form)
 
     # --- sending ---
@@ -590,7 +670,7 @@ class SuggestPage:
         return self.page(
             "Sent",
             notice(f"Your {what} is sent to the rules committee. Thank you.", ok=True)
-            + f'<p><a href="{h(filed.url)}">Follow it on GitHub</a>: the committee discusses it there, and you are credited by your chosen name.</p>'
+            + f'<p><a href="{h(filed.url)}">Follow it on the rules committee’s public list</a> (on GitHub): the committee discusses it there, and you are credited by your chosen name.</p>'
             + f'<p><a href="{h(passage.url)}">Back to “{h(passage.entry_title)}” on the site</a></p>',
         )
 

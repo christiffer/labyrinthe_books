@@ -115,7 +115,11 @@ def test_a_signed_in_account_without_terms_is_told_where_to_agree(client, fake):
     # The editor is there meanwhile, but Check offers no Send.
     r = check(client, SPARK, **{"text-1": "Makes a tiny spark. See [Frobnicate](#frobnicate)."})
     assert r.status_code == 200
-    assert "Before sending, choose the name" in r.text
+    box = re.search(r'<div id="send">(.*?)</div>', r.text, re.S).group(1)
+    # A link to the account page that comes back, not a bare address.
+    assert "Before you can send, choose the name you are credited by" in box
+    assert re.search(r'<a href="/contribute/account\?next=[^"]+">your account page</a>', box)
+    assert "http" not in box
     assert 'action="/contribute/suggest/send"' not in r.text
 
 
@@ -126,6 +130,18 @@ def test_no_ref_and_unknown_ref(signed_in):
     assert r.status_code == 404
     assert "There is no passage “test-grimoire:nowhere” in edition v99.01.1" in r.text
     assert "https://example.org/books/" in r.text
+
+
+def test_a_link_cant_put_its_own_words_on_the_page(signed_in):
+    r = signed_in.get("/contribute/suggest?ref=test-grimoire:spark-touch&edition=v1+-+your+account+is+locked")
+    assert "You came from another edition of the books, and this is edition v99.01.1" in r.text
+    assert "locked" not in r.text
+    # Checked again, it stays "another edition".
+    r = check(signed_in, "/contribute/suggest?ref=test-grimoire:spark-touch&edition=email+us", **{"text-1": "A spark."})
+    assert "You came from another edition" in r.text and "email us" not in r.text
+    long = "test-grimoire:" + "a" * 70 + "-your-account-is-locked-email-us"
+    r = signed_in.get(f"/contribute/suggest?ref={long}")
+    assert r.status_code == 404 and "a" * 60 + "…" in r.text and "email-us" not in r.text
 
 
 # --- the editor ---------------------------------------------------------------------
@@ -182,11 +198,20 @@ def test_renameable_heading_has_a_box(signed_in):
     assert re.search(r'<input type="text" id="heading-0" name="heading-0" value="Life Points"', r.text)
 
 
-@pytest.mark.parametrize("ref", ["test-grimoire:spells", "test-grimoire:grey-spells"])
-def test_layout_passages_offer_only_a_report(signed_in, ref):
+@pytest.mark.parametrize(
+    "ref, why",
+    [
+        ("test-grimoire:spells", "set into the layout of the book"),
+        # Not set into the layout: it has no parts.
+        ("test-grimoire:grey-spells", "This passage has no wording of its own that can be changed here."),
+    ],
+)
+def test_passages_that_cant_be_changed_offer_only_a_report(signed_in, ref, why):
     r = signed_in.get(f"/contribute/suggest?ref={ref}")
     assert r.status_code == 200
-    assert "set into the layout of the book" in r.text
+    assert why in r.text
+    if "layout" not in why:
+        assert "layout" not in r.text
     assert 'action="/contribute/suggest/check"' not in r.text
     assert '<details class="report" open>' in r.text
     # No editor, so no script.
@@ -210,7 +235,7 @@ def test_check_shows_the_change_then_send_files_it(signed_in, fake, app):
     r = send(signed_in, text)
     assert r.status_code == 200, r.text
     assert "Your suggestion is sent to the rules committee" in r.text
-    assert 'href="https://github.test/example/rulebooks/issues/100"' in r.text
+    assert 'href="https://github.test/example/rulebooks/issues/100">Follow it on the rules committee’s public list</a>' in r.text
     assert 'href="https://example.org/books/test-grimoire/spells.html#spark-touch"' in r.text
     issue = fake.issues[-1]
     assert "suggestion" in issue["labels"] and "book: test-grimoire" in issue["labels"]
@@ -354,6 +379,59 @@ def test_signed_out_posts_are_refused(client):
     assert client.post("/contribute/suggest/check", data={"ref": "test-grimoire:spark-touch"}).status_code == 403
 
 
+def test_a_part_too_long_is_refused_on_its_length_and_keeps_no_draft(signed_in, app):
+    long = "Makes a small spark. " + "Words " * 1000
+    before = len(app.contribute.drafts.items)
+    r = check(signed_in, SPARK, **{"text-1": long})
+    assert r.status_code == 400
+    assert "grows by" in r.text and "too long to show" in r.text
+    assert '<pre class="diff">' not in r.text and "Too long to preview" in r.text
+    # A failed Check keeps no draft, and offers no Send.
+    assert len(app.contribute.drafts.items) == before and 'id="send"' not in r.text
+    fields = form_of(signed_in.get(SPARK).text, "/contribute/suggest/check")
+    data = signed_in.post("/contribute/suggest/preview", data={**fields, "text-1": long}).json()
+    assert "Too long to preview" in data["previews"]["1"] and "grows by" in unescape(data["results"])
+
+
+def test_a_failed_check_keeps_no_draft(signed_in, app):
+    before = len(app.contribute.drafts.items)
+    r = check(signed_in, SPARK, **{"text-1": "A spark.\n# Big"})
+    assert r.status_code == 400 and len(app.contribute.drafts.items) == before
+
+
+def test_busy_checks_say_so(signed_in, app, monkeypatch):
+    import threading
+
+    from labyrinthe_chat.contribute import drafting
+
+    monkeypatch.setattr(drafting, "CHECK_WAIT", 0.01)
+    app.contribute.drafting.slots = threading.BoundedSemaphore(1)
+    app.contribute.drafting.slots.acquire()
+    r = check(signed_in, SPARK, **{"text-1": "A spark."})
+    assert r.status_code == 503 and "The server is busy" in unescape(r.text)
+    # What was written stays in the boxes.
+    assert form_of(r.text, "/contribute/suggest/check")["text-1"] == "A spark."
+    fields = form_of(signed_in.get(SPARK).text, "/contribute/suggest/check")
+    assert signed_in.post("/contribute/suggest/preview", data={**fields, "text-1": "A spark."}).status_code == 503
+
+
+def test_drafts_are_capped_by_size(monkeypatch):
+    from labyrinthe_chat.contribute import filing
+
+    monkeypatch.setattr(filing, "MAX_DRAFT_BYTES_PER_ACCOUNT", 25_000)
+    monkeypatch.setattr(filing, "MAX_DRAFT_BYTES", 50_000)
+    drafts = filing.Drafts()
+    request = rq.Request(kind=rq.PROBLEM, ref="a:b", entry_title="B", book_title="A", url="", edition="v1", commit="0", source="chat")
+    big = "x" * 10_000
+    mine = [drafts.add(1, request, big, []) for _ in range(3)]
+    # Three of 10,000 are over the account's 25,000: the oldest went.
+    assert drafts.get(mine[0].id, 1) is None and all(drafts.get(d.id, 1) for d in mine[1:])
+    theirs = [drafts.add(n, request, big, []) for n in (2, 3, 4, 5)]
+    # And over the server's 50,000: the oldest went, whoever's.
+    assert sum(d.size for d in drafts.items.values()) <= 50_000
+    assert drafts.get(mine[1].id, 1) is None and drafts.get(theirs[-1].id, 5)
+
+
 # --- the live preview ---------------------------------------------------------------------
 
 
@@ -403,6 +481,16 @@ def test_report_on_a_layout_passage(signed_in, fake):
     assert r.status_code == 200
     assert send(signed_in, r.text).status_code == 200
     assert rq.parse(fake.issues[-1]["body"]).ref == "test-grimoire:spells"
+
+
+def test_report_also_box_is_counted_before_its_lines_are_read(signed_in, app, monkeypatch):
+    looked_up = []
+    resolve = app.contribute.index.resolve
+    monkeypatch.setattr(app.contribute.index, "resolve", lambda ref: looked_up.append(ref) or resolve(ref))
+    also = "\n".join(f"test-grimoire:nowhere-{i}" for i in range(rq.MAX_ALSO + 2))
+    r = report(signed_in, SPARK, "Wrong.", also)
+    assert r.status_code == 400 and f"at most {rq.MAX_ALSO} other passages" in r.text
+    assert not [x for x in looked_up if "nowhere" in x]
 
 
 def test_report_errors_are_plain(signed_in):

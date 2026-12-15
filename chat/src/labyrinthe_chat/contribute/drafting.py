@@ -6,11 +6,17 @@ the same `Filer.file`.
 `check` runs the checks without keeping anything (the suggest page's
 preview as the contributor types); `suggestion` and `report` keep a draft
 for an hour (filing.Drafts).
+
+The checks take a while on a long text, so they run in worker threads (the
+SDK's for the MCP tools, `anyio.to_thread` on the suggest page), at most
+MAX_CHECKS at once: the others wait up to CHECK_WAIT seconds, then are told
+the server is busy (`Busy`).
 """
 
 from __future__ import annotations
 
 import logging
+import threading
 from dataclasses import dataclass, field
 
 from .. import requests as rq
@@ -19,6 +25,14 @@ from ..index import Entry, RulesIndex
 from .filing import Draft, Drafts, changes_of, report_summary, suggestion_summary
 
 log = logging.getLogger("labyrinthe_chat.contribute")
+
+MAX_CHECKS = 4
+CHECK_WAIT = 20.0
+BUSY = "The server is busy checking other suggestions. Try again in a moment."
+
+
+class Busy(Exception):
+    """Every check slot stayed taken for CHECK_WAIT seconds."""
 
 
 def plain_error(err: rq.RequestError) -> str:
@@ -56,6 +70,7 @@ class Drafting:
         self.index = index
         self.checker = checker
         self.drafts = drafts
+        self.slots = threading.BoundedSemaphore(MAX_CHECKS)
 
     def book_title(self, book: str) -> str:
         return next((b["title"] for b in self.index.books if b["book"] == book), book)
@@ -81,7 +96,16 @@ class Drafting:
 
     def check(self, e: Entry, changes: list[dict], note: str, source: str) -> Checked:
         """Apply the changes to the edition's sources and check them, keeping
-        nothing. Raises UnknownTarget or SourceError as `Checker` does."""
+        nothing. Raises UnknownTarget or SourceError as `Checker` does, and
+        Busy. Blocks: run it in a worker thread."""
+        if not self.slots.acquire(timeout=CHECK_WAIT):
+            raise Busy()
+        try:
+            return self._check(e, changes, note, source)
+        finally:
+            self.slots.release()
+
+    def _check(self, e: Entry, changes: list[dict], note: str, source: str) -> Checked:
         ed = self.checker.editable_parts(e.ref)
         checked = self.checker.apply(e.ref, changes)
         parts = {p.index: p for p in ed.parts}
@@ -103,10 +127,15 @@ class Drafting:
                 errors.append(plain_error(err))
         return Checked(e, ed, checked, request, errors)
 
-    def suggestion(self, account_id: int, e: Entry, changes: list[dict], note: str, source: str) -> tuple[Draft, Checked]:
+    def suggestion(
+        self, account_id: int, e: Entry, changes: list[dict], note: str, source: str, keep_failed: bool = True
+    ) -> tuple[Draft | None, Checked]:
         """Check a suggestion and keep it as a draft (sendable only if it
-        passed). Raises UnknownTarget or SourceError."""
+        passed; with `keep_failed` False, None for one that failed). Raises
+        UnknownTarget, SourceError or Busy."""
         c = self.check(e, changes, note, source)
+        if not c.ok and not keep_failed:
+            return None, c
         d = self.drafts.add(account_id, c.request, suggestion_summary(c.request, c.checked, c.editable), c.errors)
         if c.errors and not c.checked.errors:
             d.summary += "\n\nErrors (it can't be sent until they are fixed):\n- " + "\n- ".join(c.errors)

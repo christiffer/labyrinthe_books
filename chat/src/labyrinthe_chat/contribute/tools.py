@@ -47,7 +47,7 @@ from ..index import Entry, RulesIndex
 from ..server import MAX_REF, READ_ONLY, error_result, located, quoted, text_result
 from . import accounts
 from .accounts import Account
-from .drafting import Drafting
+from .drafting import BUSY, Busy, Drafting
 from .filing import Draft, Filer
 
 MAX_TEXT = 60_000
@@ -204,7 +204,7 @@ def add_tools(
             return error_result(f"The wording of **{e.title}** (`{e.ref}`) can't be suggested from here. Report a problem instead, with draft_report.")
         except SourceError as err:
             return error_result(f"The sources of **{e.title}** couldn't be read ({err}). Report a problem instead, with draft_report.")
-        head = f"# {ed.title} (`{ed.ref}`), {book_title(ed.book)}, edition {index.edition}"
+        head =f"# {ed.title} (`{ed.ref}`), {book_title(ed.book)}, edition {index.edition}"
         if ed.layout or not ed.parts:
             text = (
                 f"{head}\n\nIts words are set into the layout of the book, not kept as text, so a suggestion can't "
@@ -258,6 +258,8 @@ def add_tools(
             return error_result(f"The wording of **{e.title}** can't be suggested from here. Report a problem instead, with draft_report.")
         except SourceError as err:
             return error_result(f"The sources of **{e.title}** couldn't be read ({err}). Report a problem instead, with draft_report.")
+        except Busy:
+            return error_result(BUSY)
         checked, errors = c.checked, c.errors
         structured = {
             "ref": e.ref,

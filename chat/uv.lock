@@ -349,9 +349,11 @@ name = "labyrinthe-chat"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "httpx" },
     { name = "jsonschema" },
     { name = "mcp" },
     { name = "prometheus-client" },
+    { name = "pyjwt", extra = ["crypto"] },
     { name = "ruamel-yaml" },
     { name = "snowballstemmer" },
     { name = "uvicorn" },
@@ -365,9 +367,11 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "httpx", specifier = ">=0.27" },
     { name = "jsonschema", specifier = ">=4.23" },
     { name = "mcp", specifier = ">=1.20" },
     { name = "prometheus-client", specifier = ">=0.20" },
+    { name = "pyjwt", extras = ["crypto"], specifier = ">=2.8" },
     { name = "ruamel-yaml", specifier = ">=0.18" },
     { name = "snowballstemmer", specifier = ">=2.2" },
     { name = "uvicorn", specifier = ">=0.30" },

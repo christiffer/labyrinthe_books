@@ -11,6 +11,8 @@ dependencies = [
   "snowballstemmer>=2.2",
   "ruamel-yaml>=0.18",
   "jsonschema>=4.23",
+  "pyjwt[crypto]>=2.8",
+  "httpx>=0.27",
 ]
 
 [project.scripts]

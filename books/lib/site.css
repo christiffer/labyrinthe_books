@@ -282,3 +282,19 @@ ol.paren > li::marker {
 .chat-url .copy:hover { background: color-mix(in srgb, var(--accent), #000 20%); }
 .chat-url .copied { flex-basis: 100%; color: var(--muted); font-size: 0.9em; }
 .chat-url .copied:empty { display: none; }
+
+/* Suggestions (#564): "Suggest an edit", inside each target's anchor, at the
+   right of the heading or entry that follows it; quiet until pointed at. */
+.anchor .suggest {
+  float: right;
+  margin-left: 0.75rem;
+  font: 0.8rem/1.8 var(--body-font);
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+/* In a table cell (a post-8th ability's title) the link goes on a line of its
+   own, so short titles don't wrap around it. */
+td .anchor .suggest { float: none; display: block; text-align: right; margin: 0; }
+.anchor .suggest:hover, .anchor .suggest:focus-visible { color: var(--link); text-decoration: underline; }
+@media print { .anchor .suggest { display: none; } }

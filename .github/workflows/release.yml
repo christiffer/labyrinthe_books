@@ -95,6 +95,12 @@ jobs:
           # for a pre-release, whose site would offer a server that answers
           # from the latest release, not from this edition.
           CHAT_URL: ${{ steps.version.outputs.prerelease == 'false' && vars.CHAT_URL || '' }}
+          # The suggest page's address (a repository variable), once
+          # contributing is switched on (#564; after the Club agrees the
+          # contribution terms, #568): every entry gets "Suggest an edit". Not
+          # for a pre-release, whose text isn't what the server drafts
+          # suggestions against.
+          SUGGEST_URL: ${{ steps.version.outputs.prerelease == 'false' && vars.SUGGEST_URL || '' }}
         run: |
           STRICT=1 devbox run build
           # The site copies the PDFs just built rather than building them again,

@@ -223,13 +223,13 @@ def test_first_sign_in_creates_the_account_and_goes_to_the_account_page(client, 
     r = sign_in(client, fake)
     assert r.status_code == 303 and r.headers["location"] == "/contribute/account"
     cookie = r.headers["set-cookie"]
-    assert "__Secure-lc_session=" in cookie
-    for attr in ("HttpOnly", "Secure", "SameSite=lax", "Path=/contribute"):
+    assert "__Host-lc_session=" in cookie
+    for attr in ("HttpOnly", "Secure", "SameSite=lax", "Path=/;"):
         assert attr.lower() in cookie.lower()
     (row,) = db.query("SELECT * FROM accounts")
     assert (row["provider"], row["subject"], row["email"], row["name"]) == ("google", "g-1001", "ada@example.test", None)
     # The session is stored hashed, never as the cookie's token.
-    token = client.cookies.get("__Secure-lc_session")
+    token = client.cookies.get("__Host-lc_session")
     (s,) = db.query("SELECT * FROM sessions")
     assert s["token_hash"] != token and s["token_hash"] == hashlib.sha256(token.encode()).hexdigest()
     page = client.get("/contribute/account").text
@@ -618,7 +618,7 @@ def admin_sign_in(client, fake, login="committee-member", perms=None):
 def test_writers_are_admitted(client, fake, perms):
     r = admin_sign_in(client, fake, perms=perms)
     assert r.status_code == 303 and r.headers["location"] == "/contribute/admin"
-    assert "Path=/contribute/admin" in r.headers["set-cookie"]
+    assert "__Host-lc_admin=" in r.headers["set-cookie"]
     page = client.get("/contribute/admin").text
     assert "committee-member" in page and "No accounts yet" in page
 
@@ -640,8 +640,8 @@ def test_admin_wrong_state_is_refused(client, fake):
 
 def test_contributor_session_is_not_an_admin_session(client, fake, db):
     sign_in(client, fake)
-    token = client.cookies.get("__Secure-lc_session")
-    client.cookies.set("__Secure-lc_admin", token, path="/contribute/admin")
+    token = client.cookies.get("__Host-lc_session")
+    client.cookies.set("__Host-lc_admin", token, path="/")
     assert 'href="/contribute/admin/signin"' in client.get("/contribute/admin").text
 
 
@@ -745,3 +745,82 @@ def test_read_mode_loads_nothing_of_contribute():
     )
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True).stdout
     assert out.strip() == "[]"
+
+
+# --- reserve: the one gate before filing (review of #576) ---
+
+
+def ready_db_account(db, sub="g-1", name="Ada"):
+    a, _ = accounts.sign_in(db, "google", sub, f"{sub}@example.test")
+    accounts.set_name(db, a.id, name)
+    accounts.agree_terms(db, a.id, TERMS_VERSION)
+    return accounts.get(db, a.id)
+
+
+def test_reserve_needs_a_name_and_the_current_terms(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    a, _ = accounts.sign_in(db, "google", "g-1", "g@example.test")
+    sent, check = accounts.reserve(db, a, "suggestion", TERMS_VERSION)
+    assert sent is None and "choose a name" in check.reason and "agree" in check.reason
+    accounts.set_name(db, a.id, "Ada")
+    accounts.agree_terms(db, a.id, "old")
+    sent, check = accounts.reserve(db, accounts.get(db, a.id), "suggestion", TERMS_VERSION)
+    assert sent is None and "agree the current terms" in check.reason
+    accounts.agree_terms(db, a.id, TERMS_VERSION)
+    sent, check = accounts.reserve(db, accounts.get(db, a.id), "suggestion", TERMS_VERSION)
+    assert sent and check.allowed
+
+
+def test_reserve_refuses_while_the_terms_are_a_draft(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    sent, check = accounts.reserve(db, ready_db_account(db), "suggestion", TERMS_VERSION, accepting=False)
+    assert sent is None and "isn't open" in check.reason
+
+
+def test_reserve_counts_at_once_and_release_gives_it_back(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    a = ready_db_account(db)
+    limits = Limits(per_account=2, per_day=100)
+    first, _ = accounts.reserve(db, a, "suggestion", TERMS_VERSION, limits)
+    second, _ = accounts.reserve(db, a, "problem", TERMS_VERSION, limits)
+    third, check = accounts.reserve(db, a, "suggestion", TERMS_VERSION, limits)
+    assert first and second and third is None and not check.allowed
+    accounts.release(db, second)  # GitHub refused it
+    accounts.filed(db, first, 901)
+    again, _ = accounts.reserve(db, a, "suggestion", TERMS_VERSION, limits)
+    assert again
+    accounts.release(db, first)  # filed: not given back
+    assert db.one("SELECT issue_number FROM sent WHERE id = ?", (first,))["issue_number"] == 901
+
+
+def test_account_ids_are_never_reused(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    a = ready_db_account(db, "g-1", "Ada")
+    accounts.close(db, a.id)
+    b, _ = accounts.sign_in(db, "google", "g-2", "g2@example.test")
+    assert b.id != a.id
+
+
+def test_fullwidth_email_name_refused():
+    with pytest.raises(NameRefused):
+        accounts.normalise_name("ada＠example．com")
+
+
+def test_chunked_body_over_the_cap_refused(client, fake):
+    sign_in(client, fake)
+    token = client.cookies.get("__Host-lc_session")
+
+    sent = []
+
+    def chunks():
+        for _ in range(64):
+            sent.append(1)
+            yield b"x" * 1024
+
+    r = client.post(
+        "/contribute/account/name",
+        content=chunks(),
+        headers={"content-type": "application/x-www-form-urlencoded", "origin": "https://rules.example.test"},
+    )
+    assert token and r.status_code == 403
+    assert len(sent) < 64  # stopped reading past the cap

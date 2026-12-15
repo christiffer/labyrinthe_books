@@ -41,7 +41,7 @@ Both serve the same index and [sources](source_map.md#the-sources-ship-with-the-
 - **Google, through OpenID Connect** (product `sign_in`). The server keeps Google's subject id and the email address, never a password (product `sign_in` 2). The first sign-in creates the account and sends the contributor to `/contribute/account` to choose a name and agree the terms (product `contribution_terms` 1). Another provider later is another OIDC client.
 - **MCP clients** connect with the protocol's OAuth 2.1 flow: the server is both the resource server and the authorization server (the MCP SDK's auth provider), with dynamic client registration, PKCE, and Google as the upstream login. Access tokens last an hour, and refresh tokens 30 days.
 - **The browser** (suggest and account pages) gets a session cookie, `Secure`, `HttpOnly`, `SameSite=Lax`, on the server's own host. The pages live on the server, not the site, so no third-party cookie is needed.
-- **The committee's admin page** signs in with GitHub instead, and admits anyone with write access to the repository, checked through the GitHub App at each sign-in.
+- **The committee's admin page** signs in with GitHub instead (a GitHub OAuth app, separate from the filing App), and admits anyone with write access to the repository: the rules committee is the repository's writers. The check uses the person's own token at sign-in, which isn't kept, so an admin session lasts an hour.
 
 ## Accounts (SQLite)
 | Table | Columns |

@@ -9,7 +9,7 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
 - `src/labyrinthe_chat/app.py`: the web app: `/mcp` behind `McpGate` (Host and Origin checks, the concurrency cap, the tool-call metrics), `/healthz`, `/readyz` (the edition served) and Prometheus metrics on a port of their own; `MODE=contribute` serves the contribute app instead.
 - `src/labyrinthe_chat/contribute/`: the contribute mode (#561, `docs/architecture/contributing.md`), imported only when `MODE=contribute`:
   - `db.py`: the SQLite database (WAL, one writer) and its migrations, a list counted in `user_version`: a schema change is a new migration appended to it;
-  - `accounts.py`: accounts, the credited name, the terms, closing, suspension, browser sessions (stored hashed) and the limits (`can_send`, `record_sent`);
+  - `accounts.py`: accounts, the credited name, the terms, closing, suspension, browser sessions (stored hashed) and the limits (`reserve`, `filed`, `release`);
   - `auth.py`: Google sign-in through OpenID Connect (code flow with PKCE, state and nonce; the ID token checked against Google's keys: signature, issuer, audience, expiry, nonce, verified email) and GitHub OAuth for the admin page;
   - `web.py`: the pages, server-rendered HTML with no script and no request to another site;
   - `terms.md`: the contribution terms, a **draft** until The Labyrinthe Club agrees their wording (#568).
@@ -75,10 +75,10 @@ The server is public and read-only, so by default it checks neither Host nor Ori
 | `GET /healthz`, `/readyz` | As in read mode; `/readyz` also says whether the database answers. |
 
 - **Accounts:** the first Google sign-in creates one, keeping Google's subject id and the email address (updated at each sign-in), never a password. The credited name is 2 to 40 characters, not an email address, without control or invisible characters, and unique ignoring case. Closing an account deletes its row and sessions; its `sent` rows keep their issue numbers, unattributed.
-- **Sessions:** a random token in a cookie (`HttpOnly`, `Secure`, `SameSite=Lax`, `Path=/contribute`; `__Secure-lc_session`, and `__Secure-lc_admin` on `/contribute/admin`), stored as its SHA-256 only. A contributor's lasts 30 days, the committee's 8 hours. The sign-in flow's state, nonce and PKCE verifier travel in a cookie signed with `SESSION_SECRET` that lasts 10 minutes.
+- **Sessions:** a random token in a cookie (`HttpOnly`, `Secure`, `SameSite=Lax`, `Path=/`; `__Host-lc_session` and `__Host-lc_admin`, which no other subdomain can set), stored as its SHA-256 only. Account ids are never reused, so an old cookie can't open someone else's account. A contributor's lasts 30 days, the committee's an hour: GitHub access is checked at sign-in only. The sign-in flow's state, nonce and PKCE verifier travel in a cookie signed with `SESSION_SECRET` that lasts 10 minutes.
 - **CSRF:** every POST carries a token derived from its session (HMAC with `SESSION_SECRET`), and is refused with a 403 when it lacks it, or its `Origin` isn't `PUBLIC_URL`, or `Sec-Fetch-Site` says another site sent it.
 - **Pages:** `Content-Security-Policy: default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'`, `Referrer-Policy: no-referrer`, `Cache-Control: no-store`.
-- **Limits** (`accounts.can_send`, for the filing tools to come): 20 suggestions and reports per account in any 24 hours, and `MAX_REQUESTS_PER_DAY` from everyone (closed accounts' included); over either, the answer gives the time the next one frees up. A suspended account is refused with its reason. `record_sent` counts a request once it is filed.
+- **Sending** (`accounts.reserve`, for the filing tools to come): the one gate before filing. It refuses an account without a name or the current terms, everyone while `terms.md` is a draft (unless `ALLOW_DRAFT_TERMS=1`), a suspended account with its reason, and past 20 suggestions and reports per account in any 24 hours or `MAX_REQUESTS_PER_DAY` from everyone (closed accounts' included), with the time the next one frees up. It checks and counts in one transaction, so two sends at once can't both take the last place; `filed` records the issue, `release` gives the place back when GitHub refuses.
 - **Logs:** account ids and the committee's GitHub logins, never email addresses or names.
 
 ### Environment (contribute mode)
@@ -88,9 +88,9 @@ The server is public and read-only, so by default it checks neither Host nor Ori
 - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` (needed): the Google OAuth client.
 - `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`: the GitHub OAuth app for the admin page (without them, the admin page says it isn't configured). `REPO`: the repository whose writers are the committee (default `christiffer/labyrinthe_books`).
 - `DB_PATH`: the database (default `/data/contribute.sqlite`).
-- `TERMS_VERSION`: the current terms' version (default the one `web.py` ships with `terms.md`). A new version asks every contributor to agree again.
+- `ALLOW_DRAFT_TERMS`: `1` to take suggestions while `terms.md` starts with "DRAFT" (the committee's smoke test only). The terms' version is `TERMS_VERSION` in `web.py`, changed with `terms.md`: a new one asks every contributor to agree again.
 - `MAX_REQUESTS_PER_DAY`: requests from everyone per rolling 24 hours (default 200).
-- `COOKIE_SECURE`: `0` to drop `Secure` and the `__Secure-` prefix, for `http://localhost` only (an `http` `PUBLIC_URL` needs it).
+- `COOKIE_SECURE`: `0` to drop `Secure` and the `__Host-` prefix, for `http://localhost` only (an `http` `PUBLIC_URL` needs it).
 - `INDEX_DIR`, `PORT`, `METRICS_PORT` as in read mode.
 
 ## Behaviour

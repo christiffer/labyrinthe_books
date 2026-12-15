@@ -11,7 +11,8 @@ Environment (see chat/README.md):
   REPO                   the repository whose writers are the committee
                          (default christiffer/labyrinthe_books)
   DB_PATH                the database (default /data/contribute.sqlite)
-  TERMS_VERSION          the current terms' version (default: TERMS_VERSION below)
+  ALLOW_DRAFT_TERMS      1 to let contributors send while terms.md is a draft
+                         (the committee's own tests; never in production)
   MAX_REQUESTS_PER_DAY   server-wide requests per rolling 24 hours (default 200)
   COOKIE_SECURE          0 to send cookies over plain HTTP (localhost only)
 """
@@ -48,7 +49,9 @@ log = logging.getLogger("labyrinthe_chat.contribute")
 # contributors then agree again before their next suggestion.
 TERMS_VERSION = "draft-1"
 ACCOUNT_SESSION_TTL = 30 * 24 * 60 * 60
-ADMIN_SESSION_TTL = 8 * 60 * 60
+# Short: access is checked at sign-in only (the person's token isn't kept),
+# so someone who leaves the committee loses the page within the hour.
+ADMIN_SESSION_TTL = 60 * 60
 MAX_FORM = 16 * 1024
 
 ACCOUNT = "/contribute/account"
@@ -66,6 +69,7 @@ class ContributeConfig:
     repo: str = "christiffer/labyrinthe_books"
     db_path: str = "/data/contribute.sqlite"
     terms_version: str = TERMS_VERSION
+    accepting: bool = True  # False while terms.md is a draft (reserve refuses)
     max_requests_per_day: int = accounts.PER_DAY
     cookie_secure: bool = True
     oidc_issuer: str = GOOGLE_ISSUER
@@ -107,7 +111,10 @@ class ContributeConfig:
             github_client_secret=env.get("GITHUB_CLIENT_SECRET") or None,
             repo=env.get("REPO") or cls.repo,
             db_path=env.get("DB_PATH") or cls.db_path,
-            terms_version=env.get("TERMS_VERSION") or cls.terms_version,
+            # The version ships with terms.md: a new text means a new
+            # TERMS_VERSION in this file, never an environment variable.
+            accepting=not terms_text().startswith("DRAFT")
+            or env.get("ALLOW_DRAFT_TERMS", "").strip() == "1",
             max_requests_per_day=int(env.get("MAX_REQUESTS_PER_DAY") or accounts.PER_DAY),
             cookie_secure=env.get("COOKIE_SECURE", "1").strip().lower() not in ("0", "false", "no"),
         )
@@ -235,19 +242,21 @@ class Contribute:
             if config.github_client_id and config.github_client_secret
             else None
         )
-        prefix = "__Secure-" if config.cookie_secure else ""
+        # __Host-: only this host can set them (not a sibling subdomain), on
+        # path "/".
+        prefix = "__Host-" if config.cookie_secure else ""
         self.session_cookie = f"{prefix}lc_session"
         self.admin_cookie = f"{prefix}lc_admin"
         self.flow_cookie = f"{prefix}lc_flow"
 
     # --- cookies, sessions and CSRF ---
 
-    def set_cookie(self, response: Response, name: str, value: str, max_age: int, path: str = "/contribute") -> None:
+    def set_cookie(self, response: Response, name: str, value: str, max_age: int, path: str = "/") -> None:
         response.set_cookie(
             name, value, max_age=max_age, path=path, secure=self.config.cookie_secure, httponly=True, samesite="lax"
         )
 
-    def clear_cookie(self, response: Response, name: str, path: str = "/contribute") -> None:
+    def clear_cookie(self, response: Response, name: str, path: str = "/") -> None:
         response.delete_cookie(name, path=path, secure=self.config.cookie_secure, httponly=True, samesite="lax")
 
     def account_of(self, request: Request) -> tuple[Account | None, str]:
@@ -279,9 +288,11 @@ class Contribute:
             return None
         if request.headers.get("content-type", "").split(";")[0].strip() != "application/x-www-form-urlencoded":
             return None
-        body = await request.body()
-        if len(body) > MAX_FORM:
-            return None
+        body = b""
+        async for chunk in request.stream():  # a chunked body has no length
+            body += chunk
+            if len(body) > MAX_FORM:
+                return None
         fields = {k: v[0] for k, v in parse_qs(body.decode("utf-8", "replace"), keep_blank_values=True).items()}
         if not hmac.compare_digest(fields.get("csrf", ""), self.csrf(token)):
             return None
@@ -536,7 +547,7 @@ class Contribute:
         token = accounts.create_session(self.db, ADMIN_SESSION_TTL, admin_login=login)
         log.info("admin %s signed in", login)
         response = RedirectResponse(ADMIN, status_code=303)
-        self.set_cookie(response, self.admin_cookie, token, ADMIN_SESSION_TTL, path=ADMIN)
+        self.set_cookie(response, self.admin_cookie, token, ADMIN_SESSION_TTL)
         self.clear_cookie(response, self.flow_cookie)
         return response
 
@@ -595,7 +606,9 @@ class Contribute:
 
     def _account_id(self, fields: dict) -> int | None:
         value = fields.get("account", "")
-        return int(value) if value.isdigit() and accounts.get(self.db, int(value)) else None
+        if not (value.isascii() and value.isdigit() and len(value) <= 18):
+            return None
+        return int(value) if accounts.get(self.db, int(value)) else None
 
     async def suspend(self, request: Request) -> Response:
         login, token, fields = await self._admin_post(request)
@@ -628,7 +641,7 @@ class Contribute:
             return self.forbidden()
         accounts.end_session(self.db, token)
         response = RedirectResponse(ADMIN, status_code=303)
-        self.clear_cookie(response, self.admin_cookie, path=ADMIN)
+        self.clear_cookie(response, self.admin_cookie)
         return response
 
     def routes(self) -> list[Route]:

@@ -20,7 +20,7 @@ MIGRATIONS: list[str] = [
     # 1: accounts, the requests each has sent, and browser sessions.
     """
     CREATE TABLE accounts (
-        id INTEGER PRIMARY KEY,
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
         provider TEXT NOT NULL,
         subject TEXT NOT NULL,
         email TEXT NOT NULL,

@@ -91,9 +91,9 @@ def normalise_name(raw: str) -> tuple[str, str]:
         raise NameRefused("The name can't contain control or invisible characters.")
     if not NAME_MIN <= len(name) <= NAME_MAX:
         raise NameRefused(f"The name must be {NAME_MIN} to {NAME_MAX} characters long.")
-    if _EMAIL.search(name):
-        raise NameRefused("The name can't be an email address: it is printed with your suggestions.")
     key = unicodedata.normalize("NFKC", name).casefold()
+    if _EMAIL.search(name) or _EMAIL.search(key):  # "ada＠example．com" too
+        raise NameRefused("The name can't be an email address: it is printed with your suggestions.")
     return name, key
 
 
@@ -250,6 +250,55 @@ def can_send(db: Database, account: Account, limits: Limits = Limits(), at: int 
     if everyone is not None:
         return SendCheck(False, "The server has taken all the suggestions and reports it can for today.", everyone)
     return SendCheck(True)
+
+
+def reserve(
+    db: Database,
+    account: Account,
+    kind: str,
+    terms_version: str,
+    limits: Limits = Limits(),
+    accepting: bool = True,
+    at: int | None = None,
+) -> tuple[int | None, SendCheck]:
+    """The one gate before filing a request: the account has a name and has
+    agreed the current terms, contributing is open (`accepting`: not while
+    the terms are a draft), it isn't suspended and both limits have room.
+    Checks and counts the request in one transaction, so two sends at once
+    can't both take the last place; returns the `sent` row's id to pass to
+    `filed` once GitHub has the issue, or to `release` if it refused it."""
+    if kind not in KINDS:
+        raise ValueError(f"unknown kind {kind!r}")
+    if not accepting:
+        return None, SendCheck(False, "Contributing isn't open yet.")
+    at = now() if at is None else at
+    with db.tx() as c:
+        row = c.execute("SELECT * FROM accounts WHERE id = ?", (account.id,)).fetchone()
+        current = Account.from_row(row) if row else None
+        if current is None:
+            return None, SendCheck(False, "This account has been closed.")
+        missing = current.missing(terms_version)
+        if missing:
+            what = " and ".join({"name": "choose a name", "terms": "agree the current terms"}[m] for m in missing)
+            return None, SendCheck(False, f"Before sending, {what} on your account page.")
+        check = can_send(db, current, limits, at)
+        if not check.allowed:
+            return None, check
+        cur = c.execute("INSERT INTO sent (account_id, kind, at) VALUES (?, ?, ?)", (current.id, kind, at))
+        return cur.lastrowid, check
+
+
+def filed(db: Database, sent_id: int, issue_number: int) -> None:
+    """Records the issue a reserved request became."""
+    with db.tx() as c:
+        c.execute("UPDATE sent SET issue_number = ? WHERE id = ?", (issue_number, sent_id))
+
+
+def release(db: Database, sent_id: int) -> None:
+    """Gives back a reserved place: GitHub refused the request, so it doesn't
+    count."""
+    with db.tx() as c:
+        c.execute("DELETE FROM sent WHERE id = ? AND issue_number IS NULL", (sent_id,))
 
 
 def record_sent(db: Database, account_id: int, kind: str, issue_number: int | None, at: int | None = None) -> None:

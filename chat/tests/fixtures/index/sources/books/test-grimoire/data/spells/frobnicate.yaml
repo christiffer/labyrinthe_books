@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: Frobnicate
+id: grey-frobnicate
+stats:
+  Level: 3
+description: |-
+  Frobnicates the target, whose wombat count rises by one.
+  The last line matters: it lasts an hour.

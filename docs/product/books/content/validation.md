@@ -48,3 +48,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::content::entries`](entries/README.md): Structured entries
 - [`labyrinthe::books::review::checks`](../review/checks.md): Automatic checks
+- [`labyrinthe::books::suggestions::before_sending`](../suggestions/before_sending.md): Checks before sending (planned: Suggestions)

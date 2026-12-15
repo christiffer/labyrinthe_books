@@ -1,9 +1,13 @@
 # A contribute rate limit per Cf-Connecting-IP (see middleware-contribute-api.yaml).
 #
-# The browser pages (suggest, account, sign-in and Google's callback, consent,
-# admin, the stylesheet): 1 a second, bursts of 20. The suggest page checks a
-# draft when typing pauses, not on each key, so a room of players behind one
-# address at an event stays under it.
+# The browser pages (suggest and its Check, account, sign-in and Google's
+# callback, consent, admin, the stylesheet and script): 1 a second, bursts of
+# 20. A page view is one or two requests (the stylesheet and script are
+# cached for an hour), and Check is a click, so a room of players behind one
+# address at an event stays under it. The live preview, which follows typing,
+# has a budget of its own (middleware-contribute-preview.yaml), and so do
+# Send and Report (middleware-contribute-confirm.yaml). Past the limit the
+# page says to wait a minute (middleware-contribute-too-many.yaml).
 apiVersion: traefik.io/v1alpha1
 kind: Middleware
 metadata:

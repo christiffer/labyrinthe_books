@@ -50,19 +50,42 @@ spec:
       services:
         - name: labyrinthe-contribute
           port: http
+    # What files a request from a browser: the confirm page (an assistant's
+    # link), the suggest page's Send, and its Report (which drafts a report
+    # to send). One budget for the three (a router's rate limit is its own).
     - kind: Rule
-      match: Host(`rules.christiffer.com`) && PathPrefix(`/contribute/confirm/`)
+      match: >-
+        Host(`rules.christiffer.com`) && (
+        PathPrefix(`/contribute/confirm/`)
+        || Path(`/contribute/suggest/send`)
+        || Path(`/contribute/suggest/report`))
       priority: 300
       middlewares:
+        - name: contribute-too-many
         - name: contribute-confirm-rate-limit
       services:
         - name: labyrinthe-contribute
           port: http
-    # The browser pages: everything else under /contribute.
+    # The suggest page's live preview: a budget of its own, so previews
+    # never use up the pages' or Send's; its 429 is left plain (the script
+    # ignores it).
     - kind: Rule
-      match: Host(`rules.christiffer.com`) && PathPrefix(`/contribute`)
+      match: Host(`rules.christiffer.com`) && Path(`/contribute/suggest/preview`)
+      priority: 300
+      middlewares:
+        - name: contribute-preview-rate-limit
+      services:
+        - name: labyrinthe-contribute
+          port: http
+    # The browser pages: everything else under /contribute/ (not
+    # /contribute-anything, which stays reading's). contribute-too-many,
+    # listed first so that it wraps the limit, turns a 429 into a page that
+    # says when to try again.
+    - kind: Rule
+      match: Host(`rules.christiffer.com`) && (Path(`/contribute`) || PathPrefix(`/contribute/`))
       priority: 200
       middlewares:
+        - name: contribute-too-many
         - name: contribute-pages-rate-limit
       services:
         - name: labyrinthe-contribute

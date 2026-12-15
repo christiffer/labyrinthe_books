@@ -28,6 +28,8 @@ resources:
   - middleware-contribute-pages.yaml
   - middleware-contribute-register.yaml
   - middleware-contribute-confirm.yaml
+  - middleware-contribute-preview.yaml
+  - middleware-contribute-too-many.yaml
   - ingressroute-contribute.yaml
   - networkpolicy-contribute.yaml
   - servicemonitor-contribute.yaml

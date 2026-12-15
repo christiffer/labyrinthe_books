@@ -6,6 +6,9 @@
 #
 # chat_requests_filed_total{kind, outcome}: the server creates every series at
 # zero, so `increase` sees the first failure.
+#
+# Tested with promtool: chat/tests/test_alerts.py runs
+# chat/tests/alerts/contribute.test.yaml against these rules.
 apiVersion: monitoring.coreos.com/v1
 kind: PrometheusRule
 metadata:
@@ -17,19 +20,28 @@ spec:
   groups:
     - name: labyrinthe-contribute.alerts
       rules:
-        # GitHub refused or failed filings, with none filed, for 30 minutes:
-        # GitHub down, an expired or revoked key, the App uninstalled. A
-        # failure followed by a success clears it.
+        # The latest filing GitHub refused or failed, in the last 24 hours,
+        # came after the latest that succeeded (or none succeeded): GitHub
+        # down, an expired or revoked key, the App uninstalled. Suggestions
+        # are rare, so a single failure is enough: a rate or a window as
+        # short as the `for` would miss three failed sends spread over an
+        # afternoon. A success after it clears it, and so does a day with no
+        # further failure. Each side is the time of the last minute (a 1m
+        # subquery step) in which its counter rose, over 5m so that a scrape
+        # missed doesn't lose it; with no success in the day, 0.
         - alert: LabyrintheContributeFilingFailing
           expr: |
-            sum(increase(chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", outcome="github_error"}[30m])) > 0
-            unless
-            sum(increase(chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", outcome="ok"}[30m])) > 0
-          for: 30m
+            max_over_time((timestamp(sum(increase(chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", outcome="github_error"}[5m])) > 0))[24h:1m])
+            >
+            (
+              max_over_time((timestamp(sum(increase(chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", outcome="ok"}[5m])) > 0))[24h:1m])
+              or vector(0)
+            )
+          for: 5m
           labels:
             severity: warning
           annotations:
-            summary: Suggestions can't be filed on GitHub (no filing has succeeded for 30 minutes); check the filing App's key and installation.
+            summary: Suggestions can't be filed on GitHub (the latest filing failed, and none has succeeded since); check the filing App's key and installation, and the pod's log.
         # The day's total for everyone past 80% of MAX_REQUESTS_PER_DAY: a
         # flood, or a busy event. chat_requests_day_total is NaN when the
         # database can't be read, which compares false.

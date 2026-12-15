@@ -71,11 +71,22 @@ spec:
             - name: MAX_REQUESTS_PER_DAY
               value: "200"
             # "1" lets contributors send while terms.md is a draft: the
-            # committee's smoke test only, never with SUGGEST_URL set. It has
+            # committee's smoke test only, never with SUGGEST_URL set, and
+            # only for the accounts DRAFT_TERMS_ACCOUNTS names (below). It has
             # no effect once terms.md is final. Argo CD's self-heal reverts a
             # `kubectl set env`, so change it here, in a pull request.
             - name: ALLOW_DRAFT_TERMS
               value: "0"
+            # With ALLOW_DRAFT_TERMS, the email addresses (comma-separated) of
+            # the only accounts that may send under the draft terms: the
+            # committee's test accounts. Email addresses stay out of git, so
+            # it is an optional key of the Secret (runbook §3).
+            - name: DRAFT_TERMS_ACCOUNTS
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: DRAFT_TERMS_ACCOUNTS
+                  optional: true
             # SQLite's temporary files, on the writable emptyDir.
             - name: SQLITE_TMPDIR
               value: /tmp

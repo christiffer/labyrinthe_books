@@ -27,12 +27,15 @@ Each account can send only so many suggestions and reports a day, a new account 
 
 - As a member of the rules committee, I want a cap on suggestions per account, so that a runaway assistant can't send hundreds.
 - As a member of the rules committee, I want a total for everyone together, so that many new accounts can't flood the list.
+- As a player at an event, I want suggesting to keep working when many players share the venue's connection, so that we can all suggest at once.
 
 ## Business rules
 
 1. An account sends at most 20 suggestions and reports in any day; in its first week, at most 3.
-2. Suggestions and reports from everyone together stop at a total for the day, set by the rules committee.
+2. Suggestions and reports from everyone together stop at a total for any 24 hours, set by the rules committee.
 3. A contributor who reaches either limit is told which, and when they can send again.
+4. Requests from one connection to the suggesting pages are limited too, so that no one can overload the service; the limits are generous enough for a room of players sharing one connection, and the live preview never uses up what sending needs.
+5. A contributor whose connection is over those limits is shown a page that says, in plain words, to wait a minute and try again; what they typed stays on the page.
 
 ## Uses
 

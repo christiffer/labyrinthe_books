@@ -381,8 +381,9 @@ def add_tools(
     @mcp.tool(annotations=READ_ONLY)
     def my_account() -> CallToolResult:
         """The contributor's credited name, whether they have agreed the
-        current terms, how many suggestions and reports they have sent today
-        and may send, and the links of the requests they have sent."""
+        current terms, how many suggestions and reports they have sent in the
+        last 24 hours and may send, and the links of the requests they have
+        sent."""
         a = current()
         if a is None:
             return no_account()

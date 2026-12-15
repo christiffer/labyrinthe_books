@@ -1,21 +1,54 @@
 # Restores the contribute database from one of the nightly backups
-# (docs/architecture/suggestions_runbook.md §6). Run by hand, never synced:
-# kustomization.yaml doesn't list this folder.
+# (docs/architecture/suggestions_runbook.md §6, which also says what to check
+# afterwards). Run by hand, never synced: kustomization.yaml doesn't list
+# this folder.
 #
+#   # 1. Stop everything that opens the database, and keep it stopped:
 #   argocd app set labyrinthe-chat-server --sync-policy none   # else self-heal brings the pod back
+#   #    (if the homelab declares this Application in its git, with a parent
+#   #    app that self-heals it, turn automated sync off there, in a commit,
+#   #    instead: the parent would put the sync policy back within minutes)
+#   kubectl -n labyrinthe-chat patch cronjob labyrinthe-contribute-backup -p '{"spec":{"suspend":true}}'
 #   kubectl -n labyrinthe-chat scale deployment/labyrinthe-contribute --replicas=0
 #   kubectl -n labyrinthe-chat wait --for=delete pod -l app=labyrinthe-contribute --timeout=2m
-#   # set BACKUP below to the copy to restore (contribute-YYYY-MM-DD.sqlite)
+#   # 2. Set BACKUP below to the copy to restore (contribute-YYYY-MM-DD.sqlite),
+#   #    and the image to the one the Deployment runs (Image Updater pins it
+#   #    in the Application, not here): kubectl -n labyrinthe-chat get deploy
+#   #    labyrinthe-contribute -o jsonpath='{..image}'. Then:
 #   kubectl create -f chat/deploy/manual/restore-contribute.yaml
 #   kubectl -n labyrinthe-chat wait --for=condition=complete job/labyrinthe-contribute-restore
 #   kubectl -n labyrinthe-chat logs job/labyrinthe-contribute-restore
 #   kubectl -n labyrinthe-chat delete job/labyrinthe-contribute-restore
+#   # 3. Check what the log says was re-applied (runbook §6), then start again:
+#   kubectl -n labyrinthe-chat patch cronjob labyrinthe-contribute-backup -p '{"spec":{"suspend":false}}'
 #   argocd app set labyrinthe-chat-server --sync-policy automated --self-heal --auto-prune
 #
-# The contribute pod MUST be gone first: the job removes the -wal and -shm
-# files, which belong to the old database, and a running app would still be
-# writing them. It checks the copy's integrity, and keeps the database it
-# replaces as contribute.sqlite.before-restore.
+# The job refuses to run while anything has the database open (the contribute
+# pod, a backup): it first switches the database out of WAL mode, which
+# SQLite allows only to its sole user, and then holds it locked until the copy
+# is in place. Switching also folds a crashed app's -wal file into the
+# database, so nothing the app committed is lost. Then it:
+#   - checks the copy's integrity;
+#   - keeps the database it replaces as contribute.sqlite.before-restore, made
+#     with SQLite's online backup (a database too damaged to open is kept as
+#     its files, as they are);
+#   - empties the restored copy's browser sessions and its MCP clients' OAuth
+#     codes and tokens, so that no session or token signed out or revoked
+#     since the copy was taken comes back (everyone signs in again; the
+#     registered clients stay);
+#   - unless RECONCILE is "0", or the database it replaces is damaged, takes
+#     from that database what happened since the copy and must not be undone
+#     (product privacy 5): accounts closed since are closed again (deleted,
+#     as closing does), suspensions made or lifted since are made or lifted
+#     again, and the closed accounts' anonymous markers are its markers.
+#     Set RECONCILE to "0" when the restore is to undo a mistake in those;
+#   - leaves every file it writes readable by its owner only: they hold
+#     contributors' email addresses.
+# Without a readable database to take them from (a lost node, a damaged
+# database), closures and suspensions since the copy are re-applied by hand
+# (runbook §6).
+#
+# DATA_DIR and BACKUP_DIR are only for the tests (chat/tests/test_deploy_jobs.py).
 apiVersion: batch/v1
 kind: Job
 metadata:
@@ -47,26 +80,119 @@ spec:
           env:
             - name: BACKUP
               value: contribute-YYYY-MM-DD.sqlite
+            - name: RECONCILE
+              value: "1"
+            # SQLite's temporary files, on the writable emptyDir.
+            - name: SQLITE_TMPDIR
+              value: /tmp
           command:
             - python
             - -c
             - |
-              import os, shutil, sqlite3, sys
-              name = os.environ["BACKUP"]
-              src, db = f"/backup/{os.path.basename(name)}", "/data/contribute.sqlite"
+              import contextlib, os, shutil, sqlite3, sys
+              os.umask(0o077)  # the database holds email addresses: owner only
+              data, backup = os.environ.get("DATA_DIR", "/data"), os.environ.get("BACKUP_DIR", "/backup")
+              src, db = f"{backup}/{os.path.basename(os.environ['BACKUP'])}", f"{data}/contribute.sqlite"
+              before = db + ".before-restore"
               if not os.path.exists(src):
-                  sys.exit(f"{src} doesn't exist; the copies are: {sorted(os.listdir('/backup'))}")
-              check = sqlite3.connect(f"file:{src}?mode=ro", uri=True).execute("PRAGMA integrity_check").fetchone()[0]
-              if check != "ok":
-                  sys.exit(f"{src} failed its integrity check: {check}")
+                  sys.exit(f"{src} doesn't exist; the copies are: {sorted(os.listdir(backup))}")
+
+              def intact(conn):
+                  try:
+                      return conn.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
+                  except sqlite3.DatabaseError:
+                      return False
+
+              with contextlib.closing(sqlite3.connect(f"file:{src}?mode=ro", uri=True)) as c:
+                  if not intact(c):
+                      sys.exit(f"{src} failed its integrity check")
+
+              def place(path, write, check=True):
+                  # Builds path's new content beside it, then renames it into place.
+                  tmp = path + ".tmp"
+                  for leftover in (tmp, tmp + "-journal"):
+                      if os.path.exists(leftover):
+                          os.remove(leftover)
+                  with contextlib.closing(sqlite3.connect(tmp, isolation_level=None)) as out:
+                      write(out)
+                      out.execute("PRAGMA journal_mode=DELETE")
+                      if check and not intact(out):
+                          sys.exit(f"{tmp} failed its integrity check")
+                  os.chmod(tmp, 0o600)
+                  with open(tmp, "rb") as f:
+                      os.fsync(f.fileno())
+                  # A -wal or -shm left beside path belongs to what it replaces.
+                  for extra in ("-wal", "-shm", "-journal"):
+                      if os.path.exists(path + extra):
+                          os.remove(path + extra)
+                  os.replace(tmp, path)
+
+              def keep_as_is():
+                  # The database it replaces can't be read: its files, as they are.
+                  for extra in ("", "-wal", "-shm"):
+                      if os.path.exists(before + extra):
+                          os.remove(before + extra)
+                      if os.path.exists(db + extra):
+                          shutil.copyfile(db + extra, before + extra)
+
+              def restored(out):
+                  with contextlib.closing(sqlite3.connect(f"file:{src}?mode=ro", uri=True)) as c:
+                      c.backup(out)
+                  out.execute("PRAGMA foreign_keys=ON")
+                  # No session or OAuth grant signed out or revoked since the copy
+                  # may come back: everyone signs in again.
+                  out.executescript("BEGIN; DELETE FROM sessions; DELETE FROM oauth_tokens; DELETE FROM oauth_codes; COMMIT;")
+                  if not reconcile:
+                      return
+                  # What happened since the copy, from the database it replaces:
+                  # accounts closed (gone from it) are closed again, and its
+                  # suspensions and closed accounts' markers are kept.
+                  out.execute("ATTACH DATABASE ? AS old", (before,))
+                  same = "o.provider = accounts.provider AND o.subject = accounts.subject"
+                  out.execute("BEGIN")
+                  closed = out.execute(f"DELETE FROM accounts WHERE NOT EXISTS (SELECT 1 FROM old.accounts o WHERE {same})").rowcount
+                  suspensions = out.execute(
+                      "UPDATE accounts SET suspended_at = o.suspended_at, suspended_reason = o.suspended_reason FROM old.accounts o "
+                      f"WHERE {same} AND (accounts.suspended_at IS NOT o.suspended_at OR accounts.suspended_reason IS NOT o.suspended_reason)"
+                  ).rowcount
+                  columns = "identity, suspended_at, suspended_reason, sent_ids, last_at"
+                  out.execute("DELETE FROM closed")
+                  out.execute(f"INSERT INTO closed ({columns}) SELECT {columns} FROM old.closed")
+                  out.execute("COMMIT")
+                  out.execute("DETACH DATABASE old")
+                  print(f"re-applied since the copy: {closed} accounts closed again, {suspensions} suspensions made or lifted")
+
+              old, reconcile = None, False
               if os.path.exists(db):
-                  shutil.copy2(db, db + ".before-restore")
-              for extra in ("-wal", "-shm", "-journal"):
-                  if os.path.exists(db + extra):
-                      os.remove(db + extra)
-              shutil.copyfile(src, db + ".tmp")
-              os.replace(db + ".tmp", db)
-              print(f"restored {db} from {src}")
+                  old = sqlite3.connect(db, isolation_level=None, timeout=5)
+                  try:
+                      # Only the database's sole user may leave WAL mode: this fails
+                      # while the app or a backup has it open.
+                      mode = old.execute("PRAGMA journal_mode=DELETE").fetchone()[0]
+                      if mode != "delete":
+                          raise sqlite3.OperationalError(f"its journal mode stayed {mode}")
+                      place(before, old.backup, check=False)
+                      old.execute("BEGIN EXCLUSIVE")  # held until the copy is in place
+                  except sqlite3.OperationalError as e:
+                      sys.exit(
+                          f"{db} is in use ({e}): scale the contribute Deployment to 0, suspend the backup "
+                          "CronJob and pause Argo CD's auto-sync, wait for their pods to go, then try again"
+                      )
+                  except sqlite3.DatabaseError as e:
+                      print(f"{db} can't be read ({e}): kept as it is; re-apply closures and suspensions by hand")
+                      old.close()
+                      old = None
+                      keep_as_is()
+                  else:
+                      with contextlib.closing(sqlite3.connect(before)) as c:
+                          readable = intact(c)
+                      if not readable:
+                          print(f"{db} is damaged: nothing taken from it; re-apply closures and suspensions by hand")
+                      reconcile = readable and os.environ.get("RECONCILE", "1") == "1"
+              place(db, restored)
+              if old is not None:
+                  old.close()
+              print(f"restored {db} from {src}; the database it replaced is {before}")
           securityContext:
             readOnlyRootFilesystem: true
             allowPrivilegeEscalation: false
@@ -78,6 +204,8 @@ spec:
             - name: backup
               mountPath: /backup
               readOnly: true
+            - name: tmp
+              mountPath: /tmp
           resources:
             limits:
               memory: "128Mi"
@@ -89,3 +217,6 @@ spec:
         - name: backup
           persistentVolumeClaim:
             claimName: labyrinthe-contribute-backup
+        - name: tmp
+          emptyDir:
+            sizeLimit: 64Mi

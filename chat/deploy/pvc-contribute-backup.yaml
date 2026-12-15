@@ -1,6 +1,12 @@
 # Where the nightly backup (cronjob-contribute-backup.yaml) writes its dated
 # copies of the database, 14 kept.
 #
+# No copy of these may be kept longer than 14 days, wherever it goes: the
+# product promises that a closed account's details are gone from the backups
+# within 14 days (suggestions::accounts::privacy). An off-node copy must
+# mirror this directory (deleting what the job prunes) or expire its own
+# copies at 14 days; snapshots that keep them longer don't qualify.
+#
 # CHOICE (the homelab's, #567): which storage this is. As written it's the
 # default storage class, k3s local-path: a second directory, likely on the
 # same node and disk as the database. That covers a corrupted database or a

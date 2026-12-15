@@ -1,0 +1,30 @@
+# A contribute rate limit per Cf-Connecting-IP (see middleware-contribute-api.yaml).
+#
+# The suggest page's live preview (POST /contribute/suggest/preview), on a
+# router and budget of its own, so that previews never use up the pages' or
+# Send's: 5 a second, bursts of 50.
+#
+# Why those numbers: suggest.js asks for a preview 800 ms after typing
+# pauses, and only the newest answer counts, so one contributor sends at most
+# about one a second while editing, and more like one every few seconds. A
+# room of players behind one address at an event, a dozen or so editing at
+# once, stays under 5 a second; the burst covers everyone pausing together.
+# The app itself bounds the cost: a preview runs the checks in a worker
+# thread, at most drafting.MAX_CHECKS at once, and a preview past that waits
+# briefly and is then refused, so a flood from many addresses slows the
+# previews, not the pages.
+#
+# Over the limit the script ignores the 429 (the Check button still works),
+# so this router has no error page.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: contribute-preview-rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 5
+    period: 1s
+    burst: 50
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

@@ -2,7 +2,15 @@
 # Contributing): SQLite's online backup of /data/contribute.sqlite, taken while
 # the app runs, to /backup/contribute-<UTC date>.sqlite on a second volume
 # (pvc-contribute-backup.yaml, whose storage is the homelab's choice), keeping
-# the newest 14.
+# the newest 14. Keeping no more than 14 days is a product rule (privacy:
+# a closed account's details are gone from the backups after 14 days), and so
+# is the same bound on any copy the homelab takes off the node
+# (pvc-contribute-backup.yaml).
+#
+# The copies hold contributors' email addresses, so the job writes them, and
+# the directory where it may, readable by its owner only (umask 077, chmod
+# 600, and 700 on the directory unless it is root's): local-path's directories
+# are open to every user on the node.
 #
 # It runs the app's own image, whose Python has the sqlite3 module (the image
 # has no sqlite3 command): Connection.backup is SQLite's online backup API,
@@ -58,7 +66,11 @@ spec:
                 - -c
                 - |
                   import contextlib, datetime, os, sqlite3, sys
-                  SRC, DIR, KEEP = "/data/contribute.sqlite", "/backup", 14
+                  os.umask(0o077)  # the copies hold email addresses: owner only
+                  DATA, DIR, KEEP = os.environ.get("DATA_DIR", "/data"), os.environ.get("BACKUP_DIR", "/backup"), 14
+                  SRC = f"{DATA}/contribute.sqlite"
+                  with contextlib.suppress(PermissionError):
+                      os.chmod(DIR, 0o700)  # a volume's root may be root's: the files are 600 anyway
                   if not os.path.exists(SRC):
                       sys.exit(f"{SRC} doesn't exist")
                   day = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
@@ -73,13 +85,18 @@ spec:
                       check = dst.execute("PRAGMA integrity_check").fetchone()[0]
                       if check != "ok":
                           sys.exit(f"the copy failed its integrity check: {check}")
+                  os.chmod(tmp, 0o600)
                   with open(tmp, "rb") as f:
                       os.fsync(f.fileno())
                   os.replace(tmp, dest)
                   copies = sorted(n for n in os.listdir(DIR) if n.startswith("contribute-") and n.endswith(".sqlite"))
-                  for old in copies[:-KEEP]:
+                  # The newest 14, and none from 14 or more days ago, even if
+                  # nights were missed: the product's 14 days (privacy).
+                  oldest = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=KEEP - 1)).strftime("%Y-%m-%d")
+                  kept = [n for n in copies[-KEEP:] if n >= f"contribute-{oldest}.sqlite"]
+                  for old in sorted(set(copies) - set(kept)):
                       os.remove(f"{DIR}/{old}")
-                  print(f"backed up to {dest} ({os.path.getsize(dest)} bytes); {min(len(copies), KEEP)} kept")
+                  print(f"backed up to {dest} ({os.path.getsize(dest)} bytes); {len(kept)} kept")
               env:
                 - name: SQLITE_TMPDIR
                   value: /tmp

@@ -14,6 +14,9 @@ Environment (see chat/README.md):
   DB_PATH                the database (default /data/contribute.sqlite)
   ALLOW_DRAFT_TERMS      1 to let contributors send while terms.md is a draft
                          (the committee's own tests; never in production)
+  DRAFT_TERMS_ACCOUNTS   with ALLOW_DRAFT_TERMS, the email addresses of the
+                         only accounts that may send under the draft terms,
+                         comma-separated (unset: any account)
   MAX_REQUESTS_PER_DAY   server-wide requests per rolling 24 hours (default 200)
   COOKIE_SECURE          0 to send cookies over plain HTTP (localhost only)
   GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID, GITHUB_APP_PRIVATE_KEY (or
@@ -84,6 +87,11 @@ MAX_FORM = 16 * 1024
 
 ACCOUNT = "/contribute/account"
 ADMIN = "/contribute/admin"
+# The page for a request the homelab's rate limits refused, and how long it
+# says to wait (the slowest limit a page has refills in 6 seconds; a minute
+# leaves room for a busy room of players).
+TOO_MANY = "/contribute/too-many"
+TOO_MANY_RETRY = 60
 
 
 @dataclass
@@ -97,7 +105,9 @@ class ContributeConfig:
     repo: str = "christiffer/labyrinthe_books"
     db_path: str = "/data/contribute.sqlite"
     terms_version: str = TERMS_VERSION
-    accepting: bool = True  # False while terms.md is a draft (reserve refuses)
+    # Who may send (accounts.Accepting): False while terms.md is a draft
+    # (reserve refuses), or the accounts DRAFT_TERMS_ACCOUNTS names.
+    accepting: accounts.Accepting = True
     max_requests_per_day: int = accounts.PER_DAY
     cookie_secure: bool = True
     oidc_issuer: str = GOOGLE_ISSUER
@@ -157,8 +167,7 @@ class ContributeConfig:
             db_path=env.get("DB_PATH") or cls.db_path,
             # The version ships with terms.md: a new text means a new
             # TERMS_VERSION in this file, never an environment variable.
-            accepting=not terms_text().startswith("DRAFT")
-            or env.get("ALLOW_DRAFT_TERMS", "").strip() == "1",
+            accepting=accepting(env),
             max_requests_per_day=int(env.get("MAX_REQUESTS_PER_DAY") or accounts.PER_DAY),
             cookie_secure=env.get("COOKIE_SECURE", "1").strip().lower() not in ("0", "false", "no"),
             github_app_id=env.get("GITHUB_APP_ID") or None,
@@ -168,6 +177,18 @@ class ContributeConfig:
             if "TRUSTED_CLIENT_HOSTS" in env
             else oauth.TRUSTED_CLIENT_HOSTS,
         )
+
+
+def accepting(env) -> accounts.Accepting:
+    """Who may send: everyone once terms.md is final; while it is a draft, no
+    one, unless ALLOW_DRAFT_TERMS=1, and then only the accounts whose email
+    addresses DRAFT_TERMS_ACCOUNTS lists (any account if it is unset)."""
+    if not terms_text().startswith("DRAFT"):
+        return True
+    if env.get("ALLOW_DRAFT_TERMS", "").strip() != "1":
+        return False
+    named = frozenset(e.strip().lower() for e in env.get("DRAFT_TERMS_ACCOUNTS", "").split(",") if e.strip())
+    return named or True
 
 
 def private_key(env) -> str | None:
@@ -413,6 +434,24 @@ class Contribute:
 
     async def style(self, _: Request) -> Response:
         return Response(STYLE, media_type="text/css", headers={"Cache-Control": "public, max-age=3600"})
+
+    async def too_many(self, _: Request) -> Response:
+        """The page a browser gets when the homelab's rate limits refuse a
+        request (TOO_MANY: Traefik's errors middleware fetches it for a 429,
+        chat/deploy/middleware-contribute-too-many.yaml). Traefik answers
+        with its own status, 429, and this page's headers."""
+        response = page(
+            "Too many requests",
+            notice(
+                "Too many requests have come from your address in a short time. Everyone on the same "
+                "connection counts together, so at an event this can be other players."
+            )
+            + "<p>Wait a minute, then go back and try again: what you typed is still on the page.</p>",
+            429,
+        )
+        response.headers["Retry-After"] = str(TOO_MANY_RETRY)
+        response.headers["Cache-Control"] = "no-store"
+        return response
 
     # --- Google sign-in ---
 
@@ -881,6 +920,7 @@ class Contribute:
             Route("/contribute/confirm/{draft_id}", self.confirm, methods=["POST"]),
             *self.suggest.routes(),
             Route("/contribute/style.css", self.style, methods=["GET"]),
+            Route(TOO_MANY, self.too_many, methods=["GET"]),
             Route("/contribute/signin", self.signin, methods=["GET"]),
             Route("/contribute/oauth/google/callback", self.google_callback, methods=["GET"]),
             Route(ACCOUNT, self.account_page, methods=["GET"]),

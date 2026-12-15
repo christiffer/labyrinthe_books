@@ -86,9 +86,13 @@ def test_from_env_needs_only_a_local_url(tmp_path):
     assert len(c.session_secret) >= 32
     assert c.db_path == str(tmp_path / "data" / "contribute.sqlite")
     assert c.dev_filed_dir == str(tmp_path / "data" / "filed")
-    # A new secret at each start.
+    # The same secret after a restart, kept in the data folder (only its owner reads it), so
+    # sessions and open pages' forms survive; a new folder, a new secret.
     again = ContributeConfig.from_env({"DEV_NO_AUTH": "1", "PUBLIC_URL": LOCAL, "DATA_DIR": str(tmp_path / "data")})
-    assert again.session_secret != c.session_secret
+    assert again.session_secret == c.session_secret
+    assert (tmp_path / "data" / "session-secret").stat().st_mode & 0o077 == 0
+    other = ContributeConfig.from_env({"DEV_NO_AUTH": "1", "PUBLIC_URL": LOCAL, "DATA_DIR": str(tmp_path / "other")})
+    assert other.session_secret != c.session_secret
     for url in ("http://127.0.0.1:9000", "http://[::1]:8001", "https://localhost"):
         assert ContributeConfig.from_env({"DEV_NO_AUTH": "1", "PUBLIC_URL": url, "DATA_DIR": str(tmp_path)}).dev_no_auth
 
@@ -178,6 +182,32 @@ def test_the_admin_page_takes_any_signed_in_session(client):
 
 
 # --- the banner ----------------------------------------------------------------------------
+
+
+def test_another_loopback_name_is_sent_to_the_public_address(app):
+    # uvicorn logs http://127.0.0.1:8001; the forms only take PUBLIC_URL's origin.
+    with TestClient(app, base_url="http://127.0.0.1:8001") as c:
+        r = c.get("/contribute/suggest", params={"ref": "test-grimoire:spark-touch"}, follow_redirects=False)
+        assert r.status_code == 302
+        assert r.headers["location"] == LOCAL + "/contribute/suggest?ref=test-grimoire%3Aspark-touch"
+        r = c.post("/contribute/signin", data={"csrf": "x"}, follow_redirects=False)
+        assert r.status_code == 421 and LOCAL in r.text
+
+
+def test_signing_in_survives_a_restart(index, fake, tmp_path):
+    data = tmp_path / "data"
+    env = {"DEV_NO_AUTH": "1", "PUBLIC_URL": LOCAL, "DATA_DIR": str(data)}
+
+    def start():
+        http = httpx.AsyncClient(transport=httpx.MockTransport(fake.handler))
+        return create_contribute_app(index, ContributeConfig.from_env(env), CHECKER, http)
+
+    with TestClient(start(), base_url=LOCAL) as c:
+        assert dev_sign_in(c, name="Restart Tester", agree=True).status_code == 303
+        cookies = dict(c.cookies)
+    with TestClient(start(), base_url=LOCAL, cookies=cookies) as c:
+        page = c.get("/contribute/account")
+        assert page.status_code == 200 and "Close the account" in page.text  # signed in
 
 
 def test_every_page_shows_the_banner(client):

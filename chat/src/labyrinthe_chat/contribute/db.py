@@ -102,6 +102,11 @@ MIGRATIONS: list[str] = [
     CREATE INDEX oauth_tokens_expires ON oauth_tokens (expires_at);
     CREATE INDEX oauth_tokens_client ON oauth_tokens (client_id);
     """,
+    # 3: a rotated refresh token is kept, marked used, so that presenting it
+    # again revokes its grant.
+    """
+    ALTER TABLE oauth_tokens ADD COLUMN used_at INTEGER;
+    """,
 ]
 
 

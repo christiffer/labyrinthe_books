@@ -17,11 +17,19 @@ asked by the server itself, never by the assistant:
   same draft in the browser (signed in, the same account, an hour) and files
   it when the contributor confirms there (web.py).
 
+The answer to an elicitation comes from the client itself, so it is trusted
+only from a client whose redirect URIs are all on TRUSTED_CLIENT_HOSTS
+(oauth.client_trusted): anyone can register a client named "Claude" and
+send a contributor its sign-in link. Every other client gets the confirm
+link, which needs the contributor's own browser session.
+
 No `from __future__ import annotations` here: the SDK reads the resolver in
 `send_*`'s signature at run time, and it is a local name.
 """
 
+import logging
 import time
+from collections.abc import Callable
 from typing import Annotated, Any
 
 from mcp.server.auth.middleware.auth_context import get_access_token
@@ -46,6 +54,22 @@ MAX_CHANGES = 50
 MAX_HEADING = 200
 MAX_DRAFT_ID = 64
 MAX_LISTED = 50
+
+log = logging.getLogger("labyrinthe_chat.contribute")
+
+
+def plain_error(err: rq.RequestError) -> str:
+    """A request's validation error in plain words for the contributor; the
+    technical one is logged."""
+    log.info("a draft isn't a valid request: %s", err)
+    text = str(err)
+    if "control character" in text:
+        return "The text holds an invisible control character or a direction mark. Write it again in plain text."
+    if "note is longer" in text or "too big" in text:
+        return "It is too long to send. Make it shorter."
+    if "isn't valid Unicode" in text:
+        return "The text holds a character that can't be sent. Write it again in plain text."
+    return "Something in it can't be sent as it is. Write it again in plain text."
 
 DRAFTING = ToolAnnotations(read_only_hint=False, destructive_hint=False, idempotent_hint=False, open_world_hint=False)
 SENDING = ToolAnnotations(read_only_hint=False, destructive_hint=False, idempotent_hint=False, open_world_hint=True)
@@ -115,7 +139,10 @@ def add_tools(
     public_url: str,
     issues_url: str,
     limits: accounts.Limits,
+    trusted_client: Callable[[str], bool] = lambda client_id: False,
 ) -> None:
+    """`trusted_client(client_id)`: whether that client's in-chat agreement is
+    trusted (oauth.client_trusted); without it, every send gets a link."""
     account_url = f"{public_url}/contribute/account"
 
     def current() -> Account | None:
@@ -148,7 +175,7 @@ def add_tools(
     def book_title(book: str) -> str:
         return next((b["title"] for b in index.books if b["book"] == book), book)
 
-    def request_for(kind: str, e: Entry, note: str, books: set[str], changes=(), warnings=()) -> rq.Request:
+    def request_for(kind: str, e: Entry, note: str, books: set[str], changes=(), warnings=(), also=()) -> rq.Request:
         return rq.Request(
             kind=kind,
             ref=e.ref,
@@ -162,6 +189,7 @@ def add_tools(
             warnings=list(warnings),
             changes=list(changes),
             books=sorted(books - {e.book}),
+            also=[rq.Passage(x.ref, x.title, book_title(x.book), x.url) for x in also],
         )
 
     def still_to_do(a: Account) -> str:
@@ -266,7 +294,7 @@ def add_tools(
             try:
                 rq.validate(rq.Request(**{**request.__dict__, "credit": "-"}))
             except rq.RequestError as err:
-                errors.append(f"This can't be sent as a request: {err}.")
+                errors.append(plain_error(err))
         d = drafts.add(a.id, request, suggestion_summary(request, checked, ed), errors)
         if errors and not checked.errors:
             d.summary += "\n\nErrors (it can't be sent until they are fixed):\n- " + "\n- ".join(errors)
@@ -291,9 +319,17 @@ def add_tools(
             str,
             Field(min_length=1, max_length=rq.MAX_NOTE, description="What is wrong, in the contributor's words."),
         ],
+        also: Annotated[
+            list[Annotated[str, Field(max_length=MAX_REF)]] | None,
+            Field(
+                max_length=rq.MAX_ALSO,
+                description="More passages the problem is about, by ref: for two books that disagree, the other book's passage.",
+            ),
+        ] = None,
     ) -> CallToolResult:
-        """Draft a problem report on a passage, without proposing new wording:
-        returns it with a draft_id. Sends nothing."""
+        """Draft a problem report on a passage (and any others it is about),
+        without proposing new wording: returns it with a draft_id. Sends
+        nothing."""
         a = current()
         if a is None:
             return no_account()
@@ -302,31 +338,44 @@ def add_tools(
         e = find(ref)
         if isinstance(e, CallToolResult):
             return e
+        others: list[Entry] = []
+        for r in also or []:
+            x = find(r)
+            if isinstance(x, CallToolResult):
+                return x
+            if x.ref != e.ref and all(x.ref != o.ref for o in others):
+                others.append(x)
         text = description.strip()
         if not text:
             return error_result("Say what is wrong: the description is empty.")
-        books = {e.book, *e.also_in}
-        try:
-            books |= set(checker.editable_parts(e.ref).books)
-        except (UnknownTarget, SourceError):
-            pass
-        request = request_for(rq.PROBLEM, e, text, books)
+        books: set[str] = set()
+        for x in (e, *others):
+            books |= {x.book, *x.also_in}
+            try:
+                books |= set(checker.editable_parts(x.ref).books)
+            except (UnknownTarget, SourceError):
+                pass
+        request = request_for(rq.PROBLEM, e, text, books, also=others)
         try:
             rq.validate(rq.Request(**{**request.__dict__, "credit": "-"}))
         except rq.RequestError as err:
-            return error_result(f"This can't be sent as a report: {err}. Write it again in plain text.")
+            return error_result(plain_error(err))
         d = drafts.add(a.id, request, report_summary(request), [])
-        return draft_result(a, d, {"ref": e.ref, "description": text})
+        return draft_result(a, d, {"ref": e.ref, "also": [x.ref for x in others], "description": text})
 
     # --- sending ---
 
     async def ask_agreement(draft_id: str, ctx: Context) -> Elicit[Agreement] | None:
         """The question the server asks the contributor itself: the draft, and
-        yes or no. None when it can't be asked in the chat (then send_* gives
-        a confirm link) or there is nothing to ask (send_* refuses)."""
+        yes or no. None when it can't be asked in the chat, or the client's
+        answer isn't trusted (then send_* gives a confirm link), or there is
+        nothing to ask (send_* refuses)."""
         a = current()
         d = drafts.get(draft_id, a.id) if a is not None else None
         if a is None or d is None or filer.precheck(a, d) is not None or not can_elicit(ctx):
+            return None
+        token = get_access_token()
+        if token is None or not trusted_client(token.client_id):
             return None
         return Elicit(f"Send this to the Labyrinthe rules committee, credited to {a.name}?\n\n{d.summary}", Agreement)
 

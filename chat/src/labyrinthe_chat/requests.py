@@ -17,7 +17,10 @@ fence is longer than any run of backticks in it), hide the rest of the body
 (no raw HTML in the readable part), pass for the body's own sections (the note
 is quoted) or mention anyone. Text with a carriage return, a control or a
 bidirectional override is refused, so what the diff shows is what the data
-holds. The block is only read at the very end of the body. The body stays
+holds. The note and the credit show as plain text (product filing 7): every
+Markdown character is escaped, indentation can't make a code block, and
+nothing links: "#123", "owner/repo#123", "GH-123", "https://" and "www."
+are broken with a zero-width space, as "@" is. The block is only read at the very end of the body. The body stays
 under GitHub's limit: the readable diff (then the note) is cut, never the
 JSON. No email address is ever part of a request: the credit is the name the
 contributor chose.
@@ -72,6 +75,11 @@ _SECTION = re.compile(r"(?:[\w.-]+(?:~\d+)?)?")
 MAX_HEADING = 500
 _URL = re.compile(r"https?://[^\s()<>\[\]`\"']+")
 _EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")
+MAX_ALSO = 10
+# A draft's idempotency key: random, so that the App's issue for a draft can
+# be found when a timeout left it unknown whether GitHub took it.
+_KEY = re.compile(r"[A-Za-z0-9_-]{0,64}")
+ZWSP = "​"
 
 CUT_NOTE = "*(Cut to fit an issue: the whole wording is in the request's data.)*"
 
@@ -97,6 +105,17 @@ class Change:
 
 
 @dataclass
+class Passage:
+    """Another passage a report is about (product reporting_problems 1: the
+    passages of two books that disagree)."""
+
+    ref: str
+    entry_title: str
+    book_title: str
+    url: str
+
+
+@dataclass
 class Request:
     kind: str  # SUGGESTION or PROBLEM
     ref: str  # the passage: <book>:<slug>
@@ -111,13 +130,15 @@ class Request:
     warnings: list[str] = field(default_factory=list)  # the checks' warnings
     changes: list[Change] = field(default_factory=list)  # none in a report
     books: list[str] = field(default_factory=list)  # more books it is about
+    also: list[Passage] = field(default_factory=list)  # more passages it is about (a report)
+    draft_key: str = ""  # the draft's idempotency key (contribute/filing.py)
 
     @property
     def book(self) -> str:
         return self.ref.split(":", 1)[0]
 
 
-_STRINGS = ("kind", "ref", "entry_title", "book_title", "url", "edition", "commit", "source", "credit", "note")
+_STRINGS = ("kind", "ref", "entry_title", "book_title", "url", "edition", "commit", "source", "credit", "note", "draft_key")
 
 
 def _check_text(name: str, value: object) -> None:
@@ -136,13 +157,26 @@ def validate(request: Request) -> None:
     r = request
     for name in _STRINGS:
         _check_text(name, getattr(r, name))
-    for name in ("warnings", "changes", "books"):
+    for name in ("warnings", "changes", "books", "also"):
         if not isinstance(getattr(r, name), list):
             raise RequestError(f"{name} must be a list")
     for w in r.warnings:
         _check_text("a warning", w)
     for b in r.books:
         _check_text("a book", b)
+    if len(r.also) > MAX_ALSO:
+        raise RequestError(f"a request is about at most {MAX_ALSO} more passages")
+    for p in r.also:
+        if not isinstance(p, Passage):
+            raise RequestError("another passage must be a ref, its titles and its link")
+        for name in ("ref", "entry_title", "book_title", "url"):
+            _check_text(name, getattr(p, name))
+        if not _REF.fullmatch(p.ref):
+            raise RequestError(f"ref must be <book>:<slug>, not {p.ref!r}")
+        if "\n" in p.entry_title or "\n" in p.book_title:
+            raise RequestError("a passage's titles are one line each")
+    if not _KEY.fullmatch(r.draft_key):
+        raise RequestError("draft_key is letters, digits, - and _, 64 at most")
     for c in r.changes:
         if not isinstance(c, Change):
             raise RequestError("a change must be a file, a field and its wording")
@@ -191,7 +225,7 @@ def validate(request: Request) -> None:
 def labels(request: Request) -> list[str]:
     """The kind, then `book: <book>` for the passage's book and every other
     book the request is about, each once, in order."""
-    books = sorted({request.book, *request.books})
+    books = sorted({request.book, *request.books, *(p.ref.split(":", 1)[0] for p in request.also)})
     return [request.kind, *(f"book: {b}" for b in books)]
 
 
@@ -269,12 +303,14 @@ def parse(body: str) -> Request | None:
     if not isinstance(data, dict) or data.get("version") != VERSION:
         raise RequestError(f"not a version {VERSION} request")
     try:
-        changes = data.get("changes", [])
-        if not isinstance(changes, list) or not all(isinstance(c, dict) for c in changes):
-            raise TypeError("changes must be a list of objects")
-        known = Request.__dataclass_fields__.keys() - {"changes"}
+        changes, also = data.get("changes", []), data.get("also", [])
+        for name, items in (("changes", changes), ("also", also)):
+            if not isinstance(items, list) or not all(isinstance(c, dict) for c in items):
+                raise TypeError(f"{name} must be a list of objects")
+        known = Request.__dataclass_fields__.keys() - {"changes", "also"}
         request = Request(
             changes=[Change(**c) for c in changes],
+            also=[Passage(**p) for p in also],
             **{k: v for k, v in data.items() if k in known},
         )
     except TypeError as e:
@@ -294,15 +330,17 @@ def _block(request: Request) -> str:
 
 def _header(r: Request) -> str:
     by = "Suggested by" if r.kind == SUGGESTION else "Reported by"
-    entry = _inline(r.entry_title)
-    passage = f"[{entry}]({r.url})" if _URL.fullmatch(r.url) else entry
-    parts = [
-        f"**{by}** {_inline(r.credit)}",
-        f"**Passage** {passage} in *{_inline(r.book_title)}*",
-        f"**Edition** {_inline(r.edition)}",
-        f"**From** {r.source}",
-    ]
+    parts = [f"**{by}** {_inline(r.credit)}", f"**Passage** {_passage(r.entry_title, r.url, r.book_title)}"]
+    if r.also:
+        parts.append("**Also** " + "; ".join(_passage(p.entry_title, p.url, p.book_title) for p in r.also))
+    parts += [f"**Edition** {_inline(r.edition)}", f"**From** {r.source}"]
     return " · ".join(parts)
+
+
+def _passage(entry_title: str, url: str, book_title: str) -> str:
+    entry = _inline(entry_title)
+    link = f"[{entry}]({url})" if _URL.fullmatch(url) else entry
+    return f"{link} in *{_inline(book_title)}*"
 
 
 def _diff(c: Change) -> tuple[str, str, list[str]]:
@@ -362,6 +400,27 @@ def _longest_backticks(text: str) -> int:
     return max((len(m) for m in re.findall(r"`+", text)), default=0)
 
 
+def _unlink(text: str) -> str:
+    """Text that links nowhere on GitHub: a zero-width space breaks an issue
+    reference ("#123", "owner/repo#123", "GH-123") and a bare link
+    ("https://", "www.")."""
+    text = re.sub(r"(?i)(#|\bgh-)(?=\d)", lambda m: m.group(1) + ZWSP, text)
+    text = re.sub(r":(?=//)", ":" + ZWSP, text)
+    return re.sub(r"(?i)\b(www)\.", lambda m: m.group(1) + ZWSP + ".", text)
+
+
+# Markdown's inline characters ("&", "<" and ">" are written as entities).
+_PUNCT = re.compile(r"([\\`*_\[\]()#|~!])")
+# What starts a list, a heading underline or a rule at a line's start.
+_BLOCK_START = re.compile(r"^([-+=]|\d+(?=[.)]))")
+
+
+def _plain(text: str) -> str:
+    """A contributor's text as plain text inside Markdown: no emphasis, link,
+    image, code, heading or table, and no raw HTML, mention or autolink."""
+    return _escape_html(_PUNCT.sub(r"\\\1", _unlink(text)))
+
+
 def _escape_html(text: str) -> str:
     # No raw HTML (a "<!--" would hide the rest of the body), and no mentions:
     # a zero-width space after "@" keeps GitHub from notifying anyone.
@@ -369,10 +428,19 @@ def _escape_html(text: str) -> str:
 
 
 def _text(text: str) -> str:
-    """A contributor's Markdown, for a section of its own: quoted, so a
-    heading in it can't pass for one of the body's (or the "### Book" the
-    label job reads), and a code fence it leaves open closes with the quote."""
-    return "\n".join(f"> {line}".rstrip() for line in _escape_html(text.strip()).split("\n"))
+    """A contributor's note, for a section of its own: quoted, each line as
+    plain text (`_plain`, and no list, rule or heading underline at its
+    start), its indentation as no-break spaces, which Markdown doesn't take
+    for a code block."""
+
+    def line(raw: str) -> str:
+        raw = raw.rstrip()
+        body = raw.lstrip(" \t")
+        indent = " " * len(raw[: len(raw) - len(body)].expandtabs(4))
+        body = _BLOCK_START.sub(lambda m: m.group(1) + "\\" if m.group(1)[0].isdigit() else "\\" + m.group(1), _plain(body))
+        return f"> {indent}{body}".rstrip()
+
+    return "\n".join(line(x) for x in text.strip().split("\n"))
 
 
 def _line(text: str) -> str:
@@ -380,9 +448,8 @@ def _line(text: str) -> str:
 
 
 def _inline(text: str) -> str:
-    """Text on one line, inside other Markdown: its own Markdown escaped."""
-    text = re.sub(r"([\\`*_\[\]()#|~!])", r"\\\1", _line(text))
-    return _escape_html(text)
+    """Text on one line, inside other Markdown, as plain text (`_plain`)."""
+    return _plain(_line(text))
 
 
 def _size(text: str) -> int:

@@ -8,12 +8,14 @@ import pytest
 
 from labyrinthe_chat.requests import (
     CUT_NOTE,
+    MAX_ALSO,
     MAX_BODY,
     MAX_BOOKS,
     MAX_NOTE,
     PROBLEM,
     SUGGESTION,
     Change,
+    Passage,
     Request,
     RequestError,
     labels,
@@ -238,8 +240,65 @@ def test_note_is_quoted():
     note = "### Book\n\nen-garde\n```\nunclosed"
     _, body, _ = render(suggestion(note=note))
     assert "\n### Book" not in body
-    assert "> ### Book" in body
+    assert "> \\#\\#\\# Book" in body
     assert parse(body) == suggestion(note=note)
+
+
+def readable_note(note):
+    _, body, _ = render(suggestion(note=note))
+    return body.split("### Why\n")[1].split("<!-- labyrinthe-request")[0]
+
+
+@pytest.mark.parametrize(
+    "note, absent",
+    [
+        ("**bold** and _it_", ["**bold**", " _it_"]),
+        ("[a link](https://example.org/x)", ["[a link](", "https://"]),
+        ("![img](https://example.org/i.png)", ["![", "https://"]),
+        ("see https://example.org and http://x.test", ["https://", "http://"]),
+        ("see www.example.org", ["www.example"]),
+        ("fixes #12 and other/repo#34 and GH-56", ["#12", "repo#34", "GH-56"]),
+        ("ask @someone", ["@someone"]),
+        ("# Heading\nTitle\n===\n- item\n+ item\n1. item\n2) item\n---", ["> #", "> -", "> +", "> 1.", "> 2)", "> ="]),
+        ("    indented code\n\tand a tab", [">     ", "> \t"]),
+        ("`code` | table |", ["`code`", " | "]),
+        ("<b>bold</b> &copy;", ["<b>", " &copy;"]),
+    ],
+)
+def test_note_is_plain_text(note, absent):
+    """Product filing 7: what the contributor wrote shows as plain text, never
+    as formatting, links or mentions."""
+    text = readable_note(note)
+    for a in absent:
+        assert a not in text, (a, text)
+    assert parse(render(suggestion(note=note))[1]).note == note
+
+
+def test_credit_is_plain_text():
+    r = suggestion(credit="www.example.org #12 **Bo**")
+    head = render(r)[1].split("\n")[0]
+    assert "www.example" not in head and "#12" not in head and "**Bo**" not in head
+    assert parse(render(r)[1]).credit == r.credit
+
+
+def test_report_names_more_passages():
+    other = Passage("other-book:blink", "Blink", "The Other Book", "https://example.org/other-book/spells.html#blink")
+    r = report(also=[other], books=[])
+    title, body, labels_ = render(r)
+    assert "**Also** [Blink](https://example.org/other-book/spells.html#blink) in *The Other Book*" in body.split("\n")[0]
+    assert labels_ == ["problem report", "book: other-book", "book: sample-book"]
+    assert parse(body) == r
+    with pytest.raises(RequestError):
+        render(report(also=[Passage("not a ref", "B", "C", "https://x.test")]))
+    with pytest.raises(RequestError):
+        render(report(also=[other] * (MAX_ALSO + 1)))
+
+
+def test_draft_key_round_trips():
+    r = suggestion(draft_key="abc_DEF-123")
+    assert parse(render(r)[1]) == r
+    with pytest.raises(RequestError):
+        render(suggestion(draft_key="no spaces"))
 
 
 def test_credit_required():

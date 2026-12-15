@@ -95,12 +95,18 @@ rm -f "$log"
 if [[ $mode == chat-check ]]; then
   ok=0
   [[ -s "$out/chat.html" ]] && ok=1
+  links=1
+  grep -rqF "class=\"suggest\" href=\"$SUGGEST_URL?ref=" "$out" || links=0
   rm -rf "$out"
   if [[ $ok == 0 ]]; then
     echo "error: the site built without chat.html" >&2
     exit 1
   fi
-  echo "Chat page: OK"
+  if [[ $links == 0 ]]; then
+    echo "error: the site built without \"Suggest an edit\" links" >&2
+    exit 1
+  fi
+  echo "Chat page and suggest links: OK"
   exit 0
 fi
 

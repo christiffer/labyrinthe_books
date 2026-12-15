@@ -135,7 +135,7 @@ When two books print the same text, one file holds it and the other books includ
 
 Rules in chat (#509): with `CHAT_URL` (`scripts/site.sh`; in a release, the repository variable `CHAT_URL`) the site also has `chat.html`, which says how to connect a chat assistant to the books (`books/lib/site/chat.md`), linked from the sidebar and the landing page. Without it there is no such page.
 
-Suggestions (#564): with `SUGGEST_URL` (likewise; the repository variable `SUGGEST_URL`, full releases only) every target's anchor on the site holds a "Suggest an edit" link to `<SUGGEST_URL>?ref=<book>:<id>` (`books/lib/refs.typ`), which search and the rules index leave out. `devbox run check` builds it with a dummy address (`--chat-check`).
+Suggestions (#564): with `SUGGEST_URL` (likewise; the repository variable `SUGGEST_URL`, full releases only) every target's anchor on the site holds a "Suggest an edit" link to `<SUGGEST_URL>?ref=<book>:<id>&edition=<version>` (`books/lib/refs.typ`; a heading with its own label has one, on the label), named for its passage for screen readers, which search and the rules index leave out. `devbox run check` builds it with a dummy address and fails without the links (`--chat-check`).
 
 Chapter contents (#111): under the current chapter in the sidebar, each level-2 heading lists its level-3 headings in a list that opens and closes (`<details>`), as deep as the PDF's table of contents. On a narrow screen, where the sidebar is behind the menu, the same contents follow the chapter's title in a closed "Contents" box, which search ignores.
 

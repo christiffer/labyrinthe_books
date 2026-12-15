@@ -6,7 +6,7 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
 
 - `src/labyrinthe_chat/index.py`: the index in memory: entries by ref, alias or title, nearest titles, a BM25 search and an entry's full text with its sub-entries, a part at a time when it is long.
 - `src/labyrinthe_chat/server.py`: the tools (`list_books`, `table_of_contents`, `search`, `read_entry`, `references_to`, `glossary`, all read-only) and the instructions every assistant gets, the glossary included.
-- `src/labyrinthe_chat/app.py`: the web app: `/mcp` behind `McpGate` (Host and Origin checks, the concurrency cap, the tool-call metrics), `/healthz`, `/readyz` (the edition served) and Prometheus metrics on a port of their own; `MODE=contribute` serves the contribute app instead.
+- `src/labyrinthe_chat/app.py`: the web app: `/mcp` behind `McpGate` (Host and Origin checks, the concurrency cap, the tool-call metrics), and, on an internal port of its own (`health.py`, `METRICS_PORT`), `/healthz`, `/readyz` (the edition served) and Prometheus metrics: never on the app's port, which the ingress routes to; `MODE=contribute` serves the contribute app instead.
 - `src/labyrinthe_chat/contribute/`: the contribute mode (#561, `docs/architecture/contributing.md`), imported only when `MODE=contribute`:
   - `db.py`: the SQLite database (WAL, one writer) and its migrations, a list counted in `user_version`: a schema change is a new migration appended to it;
   - `accounts.py`: accounts, the credited name, the terms, closing, suspension, browser sessions (stored hashed) and the limits (`reserve`, `filed`, `release`);
@@ -84,7 +84,7 @@ The server is public and read-only, so by default it checks neither Host nor Ori
 | `GET /contribute/oauth/authorize`, `POST …/token`, `…/register`, `…/revoke` | The authorization server: the SDK's handlers. |
 | `GET`, `POST /contribute/oauth/consent` | The consent page every authorization shows: the client's name and the host it returns to; Approve or Deny. Signs in with Google first if need be. |
 | `GET`, `POST /contribute/confirm/<draft>` | Sends a draft from a chat whose client can't ask: the same draft, and a Send button. |
-| `GET /healthz`, `/readyz` | As in read mode; `/readyz` also says whether the database answers. |
+| `GET /healthz`, `/readyz` (internal port) | As in read mode; `/readyz` also says whether the database answers. |
 
 - **Accounts:** the first Google sign-in creates one, keeping Google's subject id and the email address (updated at each sign-in), never a password. The credited name is 2 to 40 characters, not an email address, without control or invisible characters, and unique ignoring case. Closing an account deletes its row and sessions; its `sent` rows keep their issue numbers, unattributed. A suspended account, or one that sent in the last 24 hours, leaves an anonymous marker (`closed`: an HMAC of provider and subject keyed from `SESSION_SECRET`, the suspension and those sends, no email or name); the same person's next sign-in takes it over, so closing ends neither.
 - **Sessions:** a random token in a cookie (`HttpOnly`, `Secure`, `SameSite=Lax`, `Path=/`; `__Host-lc_session` and `__Host-lc_admin`, which no other subdomain can set), stored as its SHA-256 only. Account ids are never reused, so an old cookie can't open someone else's account. A contributor's lasts 30 days, the committee's an hour: GitHub access is checked at sign-in only. The sign-in flow's state, nonce and PKCE verifier travel in a cookie signed with `SESSION_SECRET` that lasts 10 minutes.

@@ -96,9 +96,10 @@ Two Apps, so the key in the internet-facing pod can't push code. For each: GitHu
 3. **Routes:** nothing to add. `ingressroute-contribute.yaml` sends `/contribute` and `/.well-known/oauth-*` on `rules.christiffer.com`, on the `tunnel` entrypoint, to the contribute Service with their rate limits; reading's generated Ingress keeps everything else. Check the homelab's Traefik has the `kubernetescrd` provider on (reading's rate limit already relies on it) and that the cloudflared route for `rules.christiffer.com` goes to the `tunnel` entrypoint.
 4. Argo CD syncs `chat/deploy/`. Check:
    - the `labyrinthe-contribute` pod is Running and Ready;
-   - `curl -s https://rules.christiffer.com/readyz` still answers for reading;
+   - reading still answers: `python3 -I scripts/chat_probe.py https://rules.christiffer.com/mcp`;
+   - `curl -s -o /dev/null -w '%{http_code}' https://rules.christiffer.com/readyz` is 404: the health checks aren't public;
+   - the contribute pod's `/readyz` says the database answers: `kubectl -n labyrinthe-chat port-forward deploy/labyrinthe-contribute 9090` and `curl -s localhost:9090/readyz`;
    - `curl -s https://rules.christiffer.com/.well-known/oauth-authorization-server/contribute` answers the contribute mode's metadata (the route works);
-   - the contribute pod's `/readyz` says the database answers (`kubectl -n labyrinthe-chat port-forward svc/labyrinthe-contribute 8080:80`, then `curl -s localhost:8080/readyz`);
    - the database was created: the first start runs the migrations;
    - the backup: `kubectl -n labyrinthe-chat create job --from=cronjob/labyrinthe-contribute-backup backup-now`, then `kubectl -n labyrinthe-chat logs job/backup-now` says where it wrote; delete the job;
    - in Prometheus, the `labyrinthe-contribute` target is up and the `labyrinthe-contribute` rules are loaded.

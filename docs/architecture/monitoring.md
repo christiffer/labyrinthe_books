@@ -30,7 +30,7 @@ The probe and the monthly report run only when the repository variable `CHAT_URL
 ## Freshness
 **Indicator:** the time from a release until the server serves its index. **Target:** 24 hours, for every release except pre-releases (product `chat::freshness` 1–2).
 
-- `/readyz` (and `chat_index_info{edition, commit}` in the metrics) reports the edition being served.
+- `list_books` (and, inside the cluster, `/readyz` and `chat_index_info{edition, commit}` in the metrics) reports the edition being served. The health checks aren't public: they are on the internal port with the metrics.
 - The probe compares the served edition with the newest GitHub release that has a rules index (a release without one can't reach chat, so it isn't waited for). When they differ it records the time since the release was published, and once that time passes 1 hour it opens an issue, well before the 24-hour target. That also catches a failed image build or a stuck GitOps controller. When a new edition is served, it records the release-to-serving time against the target, if the probe just before saw the older edition; otherwise (the probe just enabled, after downtime) it records the time as unknown. A server that reports no edition fails the probe.
 
 ## Contributing

@@ -53,8 +53,9 @@ All tools are read-only (`readOnlyHint: true`) and answer from the latest releas
 - **The index is baked into the image** (`/srv/index/`) and loaded into memory at start-up: about 10–15 MB of text. The search index (BM25, titles boosted) is built in memory at start-up from `entries.jsonl`, which takes seconds, so it needs no serialised format. The readiness probe passes only once the index is loaded.
 - **Endpoints:**
   - `/mcp`: the MCP endpoint.
+  - Both on the internal port (with the metrics), never the app's port: the public address serves neither.
   - `/healthz`: liveness.
-  - `/readyz`: readiness. It returns the edition being served, for the freshness check, and 503 when the index is empty or has no edition.
+  - `/readyz`: readiness. It returns the edition being served, and 503 when the index is empty or has no edition.
   - `/metrics`: Prometheus metrics, served on a separate port that isn't exposed outside the cluster.
 - Code: `chat/` at the repository root (GPL-3.0-or-later, like the other code), with `pyproject.toml`, `src/labyrinthe_chat/`, `tests/` (pytest against a small fixture index), a `Dockerfile` and its own `README.md`. Its toolchain (uv) goes in a Devbox project of its own, `chat/devbox.json`, like `scripts/authoring/`, so the books' CI doesn't install it.
 

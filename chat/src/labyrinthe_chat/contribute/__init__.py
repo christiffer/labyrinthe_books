@@ -11,6 +11,7 @@ Imported only in contribute mode, so that the reading side loads none of it.
   tools.py     the contributor's MCP tools on /contribute/mcp
   filing.py    drafts, and filing a request (the gate, GitHub, the metrics)
   github.py    the filing GitHub App's client
+  dev.py       the test mode (DEV_NO_AUTH): no sign-in, filing to files
   web.py       the app: the MCP endpoint, the authorization server, and the
                account, consent, confirm and admin pages
 """

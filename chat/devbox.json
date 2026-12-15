@@ -19,6 +19,7 @@
     "scripts": {
       "test": "uv run --frozen pytest $@",
       "serve": "uv run --frozen labyrinthe-chat $@",
+      "dev": "bash dev.sh $@",
       "take-up": "uv run --frozen python ../scripts/take_up.py $@",
       "deploy-check": "kustomize build deploy | kubeconform -strict -summary -schema-location default -schema-location 'https://raw.githubusercontent.com/datreeio/CRDs-catalog/main/{{.Group}}/{{.ResourceKind}}_{{.ResourceAPIVersion}}.json' -"
     }

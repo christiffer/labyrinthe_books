@@ -36,7 +36,7 @@ Before a suggestion is sent, the same checks the committee relies on are run on 
 
 1. A suggestion that fails the checks isn't sent, and the contributor is told why in plain words.
 2. Changing a term the glossary says is right gives a warning, not a refusal.
-3. Renaming a heading that other text points to gives a warning that says what points to it.
+3. Renaming a section heading that other text points to gives a warning that says what points to it.
 4. Changing text that several books print says which books will change.
 
 ## Uses

@@ -32,7 +32,8 @@ A suggestion changes words: an entry's text and its parts (a spell's range, a cl
 
 1. A suggestion can change the wording of an entry, a part of an entry, or a text section, with bold and italics.
 2. A suggestion can't add, remove, move or rename a book, chapter or entry, or change how the books look.
-3. A passage set into a chapter's layout, rather than kept as text, can only be reported as a problem.
+3. A suggestion can rename a section heading within a text section, with a warning when other text points to it.
+4. A passage set into a chapter's layout, rather than kept as text, can only be reported as a problem.
 
 ## Uses
 

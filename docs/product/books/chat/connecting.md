@@ -35,7 +35,7 @@ Anyone adds the rulebooks to their chat assistant once, from a web address given
 2. Any assistant that supports the open standard for connecting to outside services can connect, not only one vendor's.
 3. The site explains how to connect, step by step for the most common assistants.
 4. The steps on the site say which assistants and plans can connect, and are checked when the assistants change them.
-5. *Planned in Suggestions:* A contributor signs in when they connect, to suggest changes from chat; reading still needs no account.
+5. *Planned in Suggestions:* To suggest changes from chat, a contributor connects a second address, which asks them to sign in; the address for reading still needs no account.
 
 ## Uses
 

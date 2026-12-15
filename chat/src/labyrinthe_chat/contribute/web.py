@@ -17,6 +17,10 @@ Environment (see chat/README.md):
   COOKIE_SECURE          0 to send cookies over plain HTTP (localhost only)
   GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID, GITHUB_APP_PRIVATE_KEY (or
   GITHUB_APP_PRIVATE_KEY_PATH)   the filing GitHub App (all or none)
+  TRUSTED_CLIENT_HOSTS   the hosts (and their subdomains) of the assistants
+                         whose in-chat agreement is trusted, comma-separated
+                         (default claude.ai,claude.com,chatgpt.com); every
+                         other client gets the confirm link
 
 Besides the pages, the app serves the contributor's MCP endpoint
 (/contribute/mcp, tools.py) and the authorization server for MCP clients
@@ -100,6 +104,7 @@ class ContributeConfig:
     github_app_id: str | None = None
     github_app_installation_id: str | None = None
     github_app_private_key: str | None = None
+    trusted_client_hosts: tuple[str, ...] = oauth.TRUSTED_CLIENT_HOSTS
 
     def __post_init__(self) -> None:
         self.public_url = self.public_url.rstrip("/")
@@ -155,6 +160,9 @@ class ContributeConfig:
             github_app_id=env.get("GITHUB_APP_ID") or None,
             github_app_installation_id=env.get("GITHUB_APP_INSTALLATION_ID") or None,
             github_app_private_key=private_key(env),
+            trusted_client_hosts=tuple(h.strip().lower() for h in env["TRUSTED_CLIENT_HOSTS"].split(",") if h.strip())
+            if "TRUSTED_CLIENT_HOSTS" in env
+            else oauth.TRUSTED_CLIENT_HOSTS,
         )
 
 
@@ -764,10 +772,17 @@ class Contribute:
         host = target.netloc
         who = account.name or account.email
         fields = f'<input type="hidden" name="request" value="{h(sealed)}">'
+        trusted = oauth.client_trusted(client, self.config.trusted_client_hosts)
+        agreeing = (
+            "and send them in your name once you agree to each one in the chat"
+            if trusted
+            else "and ask you to confirm each one on this site before it is sent"
+        )
         body = (
-            f"<p><strong>{h(name)}</strong> wants to connect to your contributor account ({h(who)}).</p>"
-            "<p>It will be able to read the rulebooks, draft suggestions and problem reports, and send them in your name "
-            "once you agree to each one. It can't change your name or the terms, or see your email address.</p>"
+            f"<p>An application at <strong>{h(host)}</strong> wants to connect to your contributor account ({h(who)}). "
+            f"It calls itself “{h(name)}” (a name it chose itself).</p>"
+            f"<p>It will be able to read the rulebooks, draft suggestions and problem reports {agreeing}. "
+            "It can't change your name or the terms, or see your email address.</p>"
             f"<p>Approving sends you back to <strong>{h(host)}</strong>. Only approve if you started connecting an assistant "
             "just now, and you recognise that address.</p>"
             f'<form method="post" action="{oauth.OAUTH}/consent"><input type="hidden" name="csrf" value="{h(self.csrf(token))}">'
@@ -832,7 +847,9 @@ class Contribute:
         if problem is not None:
             parts.insert(0, notice(problem[1]))
         else:
-            parts.append(f"<p>Sent as {h(account.name or '')}, publicly, to the rules committee's list on GitHub.</p>")
+            parts.append(
+                f"<p>It is published at once on the rules committee's public list, under your chosen name ({h(account.name or '')}).</p>"
+            )
             parts.append(form(f"/contribute/confirm/{draft.id}", self.csrf(token), "", f"Send this {what}"))
             parts.append("<p>Not sending it? Close this page: nothing is sent.</p>")
         return page(f"Send this {what}?", "".join(parts), 400 if problem else 200)
@@ -918,6 +935,7 @@ def create_contribute_app(
         public,
         f"{config.github_url}/{config.repo}/issues",
         contribute.limits,
+        trusted_client=lambda client_id: contribute.provider.client_trusted(client_id, config.trusted_client_hosts),
     )
     app = mcp.streamable_http_app(
         streamable_http_path=oauth.MCP_PATH,

@@ -21,6 +21,7 @@ English, says where, and says how to fix it.
 
 from __future__ import annotations
 
+import copy
 import difflib
 import json
 import re
@@ -89,12 +90,28 @@ def core(lines: list[str], start: int, end: int) -> tuple[int, int]:
 
 # --- Inline markup: what may change and what must stay -----------------------
 
-INCLUDE_LINE = re.compile(r"<!--\s*(?:include|power):.*?-->", re.S)
-COMMENT = re.compile(r"<!--.*?-->", re.S)
-RUNE = re.compile(r"<glyph\b[^<>]*>.*?</glyph>", re.S)
-LINK = re.compile(r"(!?)\[((?:[^\[\]\n]|\[[^\]\n]*\])*)\]\(([^()\s]*(?:\([^()\s]*\))?[^()\s]*)(?:\s+\"[^\"]*\")?\)")
-HTML = re.compile(r"</?[A-Za-z][^<>]*>")
+# Contributor text may be long (a part's text may be 60,000 characters), and
+# the regexes run while the server holds the GIL: every one here is linear.
+# Unbounded runs are possessive, and what is closed by a fixed string (a
+# comment, a rune) is found with str.find rather than a lazy `.*?`.
+INCLUDE_BODY = re.compile(r"\s*(?:include|power):")
+RUNE_OPEN = re.compile(r"<glyph\b[^<>]*+>")
+# A link or picture: [words](address "title"), [words][label] or [words][].
+# Its words may hold one level of brackets ([a [b] c](…)); a link nested in
+# them is found by markup() on a further pass.
+LINK = re.compile(
+    r"(!?)\[((?:[^\[\]\\]|\\.|\[(?:[^\[\]\\]|\\.)*+\])*+)\]"
+    r"(?:\([ \t]*+\n?[ \t]*+(<[^<>\n]*+>|[^()\s]*+(?:\([^()\s]*+\)[^()\s]*+)*+)"
+    r"(?:\s++(?:\"[^\"]*+\"|'[^']*+'|\([^()]*+\)))?\s*+\)"
+    r"|\[((?:[^\[\]\\]|\\.)*+)\])",
+    re.S,
+)
+# A link reference definition, "[label]: address", which makes [label] a link.
+DEFINITION = re.compile(r"^ {0,3}\[((?:[^\[\]\\\n]|\\.)++)\]:[ \t]*+\n?[ \t]*+(\S*)", re.M)
+HTML = re.compile(r"</?[A-Za-z][^<>]*+>")
 CODE = re.compile(r"(`+)[^`].*?\1", re.S)
+# Nesting deeper than this is never in the sources: it is refused as a new link.
+MAX_NESTING = 16
 
 
 @dataclass(frozen=True)
@@ -102,22 +119,73 @@ class Mark:
     kind: str  # include, comment, rune, image, link, html, code
     key: str  # what must stay: a link's address, else the mark as written
     shown: str  # as written
+    words: str = field(default="", compare=False)  # a link's or picture's words
+
+
+def delimited(text: str, opening: re.Pattern | str, closing: str):
+    """The spans from each opening to the first closing after it, in linear
+    time: (start, end) pairs."""
+    pos = 0
+    while True:
+        if isinstance(opening, str):
+            start = text.find(opening, pos)
+            body = start + len(opening)
+        else:
+            m = opening.search(text, pos)
+            start, body = (m.start(), m.end()) if m else (-1, -1)
+        if start < 0:
+            return
+        end = text.find(closing, body)
+        if end < 0:
+            return
+        pos = end + len(closing)
+        yield start, pos
+
+
+def cut(text: str, spans: list[tuple[int, int]]) -> str:
+    """The text with each span replaced by a space."""
+    out, pos = [], 0
+    for a, b in spans:
+        out += [text[pos:a], " "]
+        pos = b
+    return "".join(out) + text[pos:]
 
 
 def markup(text: str) -> list[Mark]:
     """The markup in a text beyond words, bold and italics. A link's own
     words are words: only its address is markup (product
-    what_can_be_changed 5)."""
+    what_can_be_changed 5). A link inside another link's words counts as a
+    link of its own, and so does a link reference definition."""
     out = []
-    for kind, pattern in (("include", INCLUDE_LINE), ("comment", COMMENT), ("rune", RUNE)):
-        out += [Mark(kind, m.group(0), m.group(0)) for m in pattern.finditer(text)]
-        text = pattern.sub(" ", text)
-    for m in LINK.finditer(text):
+    spans = list(delimited(text, "<!--", "-->"))
+    for a, b in spans:
+        kind = "include" if INCLUDE_BODY.match(text, a + 4) else "comment"
+        out.append(Mark(kind, text[a:b], text[a:b]))
+    text = cut(text, spans)
+    spans = list(delimited(text, RUNE_OPEN, "</glyph>"))
+    out += [Mark("rune", text[a:b], text[a:b]) for a, b in spans]
+    text = cut(text, spans)
+    for m in DEFINITION.finditer(text):
+        out.append(Mark("link", f"[{m.group(1).casefold()}]: {m.group(2)}", m.group(0).strip(), m.group(1)))
+    text = DEFINITION.sub(" ", text)
+
+    def link(m: re.Match) -> str:
         if m.group(1):
-            out.append(Mark("image", m.group(0), m.group(0)))
-        else:
-            out.append(Mark("link", m.group(3), m.group(0)))
-    text = LINK.sub(lambda m: " " if m.group(1) else f" {m.group(2)} ", text)
+            out.append(Mark("image", m.group(0), m.group(0), m.group(2)))
+        elif m.group(3) is not None:
+            out.append(Mark("link", m.group(3).strip("<>"), m.group(0), m.group(2)))
+        else:  # a reference: [words][label], or [words][] for the words as label
+            label = m.group(4) or m.group(2)
+            out.append(Mark("link", f"[{' '.join(label.split()).casefold()}]", m.group(0), m.group(2)))
+        return f" {m.group(2)} "  # its words, searched again for links nested in them
+
+    for _ in range(MAX_NESTING):
+        text, n = LINK.subn(link, text)
+        if not n:
+            break
+    else:
+        if LINK.search(text):
+            out.append(Mark("link", "\0nested", text[:60], "links nested in links"))
     out += [Mark("html", m.group(0), m.group(0)) for m in HTML.finditer(text)]
     text = HTML.sub(" ", text)
     out += [Mark("code", m.group(0), m.group(0)) for m in CODE.finditer(text)]
@@ -131,9 +199,13 @@ BLOCKS = [
     ("list", re.compile(r"^( {0,3})(\d{1,9}[.)])(?=[ \t]|$)"), "a numbered list"),
     ("quote", re.compile(r"^( {0,3})(>)"), "a quotation"),
     ("table", re.compile(r"^( {0,3})(\|)"), "a table"),
+    # A table's delimiter row without a leading pipe ("a | b" above "--|--"):
+    # the first pipe is escaped.
+    ("table", re.compile(r"^( {0,3}:?-++:?[ \t]*+)(\|)(?=[ \t]*+:?-++:?[ \t]*+(?:\|[ \t]*+:?-++:?[ \t]*+)*+\|?[ \t]*+$)"), "a table"),
     ("code", re.compile(r"^( {0,3})(```|~~~)"), "a block of code"),
     ("rule", re.compile(r"^( {0,3})(=+|-+|\*+|_+)[ \t]*$"), "a heading or a line across the page"),
 ]
+INDENTED = re.compile(r"^(?: {4}|[ ]{0,3}\t)[ \t]*+\S")
 
 
 def block_kind(line: str) -> tuple[str, str, str] | None:
@@ -149,6 +221,21 @@ def block_kind(line: str) -> tuple[str, str, str] | None:
                 escaped = "\\" + marker
             return kind, shows, indent + escaped + line[m.end(2) :]
     return None
+
+
+def line_kind(lines: list[str], j: int) -> tuple[str, str, str | None] | None:
+    """block_kind of a line among its lines, with what needs the line
+    before it: a line indented by four spaces or a tab after a blank line
+    (or first) is a block of code. An HTML heading is ("heading", …, None)."""
+    line = lines[j]
+    if INDENTED.match(line) and (j == 0 or not lines[j - 1].strip()):
+        bare = line.lstrip(" \t")
+        k = block_kind(bare)
+        return "code", "a block of code", k[2] if k else bare
+    k = block_kind(line)
+    if k is None and HTML_HEADING.match(line):
+        return "heading", "a heading", None
+    return k
 
 
 # --- The glossary -----------------------------------------------------------
@@ -645,11 +732,11 @@ class Checker:
                 else:
                     new = self.apply_data(original, [(parts[c.part], c) for c in chs])
             except SourceError as e:
-                err("unreadable", f"{e} Write the text in plain sentences, and try again.")
+                err("unreadable", str(e))
                 continue
             draft.files[path] = new
             if path.endswith(".yaml"):
-                self.check_schema(path, new, err)
+                self.check_schema(path, original, new, [parts[c.part] for c in chs], err)
 
         self.warn_glossary(draft, warn)
         self.warn_renamed(ed, draft, parts, warn)
@@ -678,38 +765,58 @@ class Checker:
         if not pattern.match(ch.after):
             err("not-a-number", f"“{part.label}” is {kind}, so its new value must be {kind} too, like “{part.text}”: {quote(ch.after)} isn't. To suggest other wording, report a problem instead.", part.index)
 
+    def link_name(self, part: Part, key: str, words: str) -> str:
+        """What a link is called in a message: its target's title, else its words."""
+        if key.startswith("#"):
+            ref = key[1:] if ":" in key else f"{part.file.split('/')[1]}:{key[1:]}"
+            if ref in self.titles:
+                return self.titles[ref]
+        return " ".join(words.split()) or key
+
     def check_text(self, part: Part, ch: PartChange, err) -> None:
         where = f"“{part.label}”"
         if not ch.after and ch.before:
             err("empty", f"{where} would be left empty. To remove it, report a problem instead.", part.index)
+        growth = len(ch.after) - len(ch.before)
+        if growth > MAX_GROWTH:
+            # Before anything else reads the text: it may be long.
+            err("too-long", f"{where} grows by {growth:,} characters, more than the {MAX_GROWTH:,} one suggestion may add to a part. Split it into smaller suggestions, or report a problem to propose a longer rewrite.", part.index)
+            return
         before, after = markup(ch.before), markup(ch.after)
         old = Counter((m.kind, m.key) for m in before)
         new = Counter((m.kind, m.key) for m in after)
-        shown = {(m.kind, m.key): m.shown for m in before + after}
+        shown = {(m.kind, m.key): m for m in after + before}
         removed, added = old - new, new - old
         for (kind, key), n in removed.items():
-            what = shown[(kind, key)]
+            mark = shown[(kind, key)]
+            what = quote(mark.shown, 200)
             if kind == "link":
-                msg = f"The link to “{key}” in {where} (“{what}”) was changed or removed. Its words may change, but it must still point where it did: keep it as [your words]({key}). To suggest it point elsewhere, report a problem instead."
+                msg = f"The link to “{self.link_name(part, key, mark.words)}” in {where} was changed or removed. Its words may change, but it must still point where it did: keep it as [your words]({key}). To suggest it point elsewhere, report a problem instead."
+            elif kind == "include":
+                msg = f"{where} must keep the line {what}, which prints text shared with another passage: put it back exactly as it was. To suggest a change to the shared text, report a problem instead."
             else:
-                noun = {"image": "picture", "include": "include line", "rune": "rune", "comment": "comment", "code": "code", "html": "markup"}[kind]
-                msg = f"The {noun} {quote(what, 200)} in {where} was changed or removed. It must stay exactly as it is: put it back as it was. To suggest a change to it, report a problem instead."
+                noun = {"image": "picture", "rune": "rune", "comment": "note that isn't printed", "code": "text set as code", "html": "formatting"}[kind]
+                msg = f"The {noun} {what} in {where} was changed or removed. It must stay exactly as it is: put it back as it was. To suggest a change to it, report a problem instead."
             code = {"include": "include-changed", "link": "link-changed", "image": "link-changed"}.get(kind, "html-changed")
             err(code, msg, part.index)
         changed = Counter(k for (k, _), n in removed.items() for _ in range(n))
+        only = "A suggestion can change only words, bold and italics"
         for (kind, key), n in added.items():
-            if changed[kind] > 0:
-                changed[kind] -= 1  # the other side of a changed one, reported above
+            if changed[kind] >= n:
+                changed[kind] -= n  # the other side of a changed one, reported above
                 continue
-            text = shown[(kind, key)]
+            changed[kind] = 0
+            mark = shown[(kind, key)]
+            text = quote(mark.shown)
+            words = quote(mark.words) if mark.words.strip() else text
             msg = {
-                "link": f"{where} has a new link, {quote(text)}. A suggestion can change only words, bold and italics: write the words without the link, and say in your note what it should point to.",
-                "image": f"{where} has a new picture, {quote(text)}. A suggestion can change only words, bold and italics: leave the picture out, and describe it in your note.",
-                "include": f"{where} has a new include line, {quote(text)}. Only the rules committee can share text between books: leave the line out, and say in your note what should be included.",
-                "comment": f"{where} has a new comment, {quote(text)}. Comments aren't printed: leave it out, and put what it says in your note.",
-                "rune": f"{where} has a new rune, {quote(text)}. A suggestion can change only words, bold and italics: describe the rune in your note instead.",
-                "html": f"{where} has new markup, {quote(text)}. A suggestion can change only words, bold and italics: write the words without it.",
-                "code": f"{where} has new code formatting, {quote(text)}. A suggestion can change only words, bold and italics: write the words without the backticks.",
+                "link": f"{where} has a new link, on {words}. {only}: write the words without the link, and say in your note what it should point to.",
+                "image": f"{where} has a new picture, {text}. {only}: leave the picture out, and describe it in your note.",
+                "include": f"{where} has a new line that would print text from another passage, {text}. Only the rules committee can share text between passages: leave the line out, and say in your note what should be shared.",
+                "comment": f"{where} has a note the books wouldn't print, {text}. Leave it out, and put what it says in your note.",
+                "rune": f"{where} has a new rune, {text}. {only}: describe the rune in your note instead.",
+                "html": f"{where} has new formatting, {text}. {only}: write the words without it.",
+                "code": f"{where} sets {text} as code. {only}: write the words without the ` marks around them.",
             }[kind]
             err("new-" + kind, msg, part.index)
 
@@ -717,7 +824,7 @@ class Checker:
         new_lines = [line.strip() for line in ch.after.split("\n")]
         for line in part.keep:
             if line in ch.after and new_lines.count(line) < ch.before.split("\n").count(line):
-                err("include-changed", f"The include line {quote(line, 200)} in {where} must stay on a line of its own, as it was. Put it back on its own line.", part.index)
+                err("include-changed", f"The line {quote(line, 200)} in {where} prints text shared with another passage, so it must stay on a line of its own, as it was. Put it back on its own line.", part.index)
 
         # A line that starts a block (a list item, a heading…) where the old
         # text had none: a list item already there may be reworded, but a
@@ -728,11 +835,11 @@ class Checker:
             if op == "equal":
                 continue
             for j in range(j1, j2):
-                k = block_kind(new_lines[j]) or (("heading", "a heading", None) if HTML_HEADING.match(new_lines[j]) else None)
-                old_line = old_lines[i1 + j - j1] if op == "replace" and i1 + j - j1 < i2 else None
-                was = (block_kind(old_line) or (("heading", "", None) if HTML_HEADING.match(old_line) else None)) if old_line is not None else None
+                k = line_kind(new_lines, j)
+                i = i1 + j - j1
+                was = line_kind(old_lines, i) if op == "replace" and i < i2 else None
                 if k and was and k[0] == was[0] == "heading":
-                    err("heading-in-text", f"Line {j + 1} of {where} changes the heading {quote(old_line, 60)}. To rename a heading, give its new name as the change's heading, so that what points to it keeps working; or leave it as it was.", part.index)
+                    err("heading-in-text", f"Line {j + 1} of {where} changes the heading {quote(old_lines[i], 60)}. To rename a heading, give its new name as the change's heading, so that what points to it keeps working; or leave it as it was.", part.index)
                 elif k and (was is None or was[0] != k[0]):
                     line = new_lines[j]
                     if k[2] is None:
@@ -740,7 +847,7 @@ class Checker:
                     err("trap", f"Line {j + 1} of {where} starts with {quote(line, 40)}, which the books would show as {k[1]}. Write it as {quote(k[2], 40)}.", part.index)
             if op in ("delete", "replace"):
                 for i in range(i1 + max(0, j2 - j1), i2):
-                    k = block_kind(old_lines[i]) or (("heading",) if HTML_HEADING.match(old_lines[i]) else None)
+                    k = line_kind(old_lines, i)
                     if k and k[0] == "heading":
                         err("heading-in-text", f"{where} no longer has the heading {quote(old_lines[i], 60)}. A suggestion can't remove a heading: put it back, or report a problem instead.", part.index)
 
@@ -749,11 +856,7 @@ class Checker:
             if not heading:
                 err("heading-empty", f"The new heading of {where} is empty. Give the heading its new wording, or leave it as it is.", part.index)
             elif markup(heading) or block_kind(heading):
-                err("heading-markup", f"The new heading of {where}, {quote(heading)}, has links or markup. A heading can only be words: write it as plain words.", part.index)
-
-        growth = len(ch.after) - len(ch.before)
-        if growth > MAX_GROWTH:
-            err("too-long", f"{where} grows by {growth:,} characters, more than the {MAX_GROWTH:,} one suggestion may add to a part. Split it into smaller suggestions, or report a problem to propose a longer rewrite.", part.index)
+                err("heading-markup", f"The new heading of {where}, {quote(heading)}, has links or formatting. A heading can only be words: write it as plain words.", part.index)
 
     # -- applying to the files
 
@@ -785,7 +888,7 @@ class Checker:
             root = YAML(typ="rt").compose(text)
             data = YAML(typ="safe", pure=True).load(text)
         except YAMLError as e:
-            raise SourceError(f"The source can't be read: {e}") from e
+            raise SourceError("This entry can't be changed by a suggestion just now: its source can't be read. Report a problem instead.") from e
         spans = []
         for part, ch in changes:
             keys, value = resolve(data, part.field)
@@ -798,17 +901,24 @@ class Checker:
         for node, key_node, expected, part in sorted(spans, key=lambda s: s[0].start_mark.index, reverse=True):
             a, b = node.start_mark.index, node.end_mark.index
             candidates = [str(expected)] if part.number else scalar_candidates(text, node, key_node, expected)
+            # The whole document as it must read: only this field changed.
+            keys = resolve(data, part.field)[0]
+            want = copy.deepcopy(data)
+            parent = want
+            for k in keys[:-1]:
+                parent = parent[k]
+            parent[keys[-1]] = expected
             for candidate in candidates:
                 new = text[:a] + candidate + text[b:]
                 try:
-                    got = resolve(YAML(typ="safe", pure=True).load(new), part.field)
-                except YAMLError:
+                    got = YAML(typ="safe", pure=True).load(new)
+                except (YAMLError, RecursionError):  # "[[[…" written plain is deeply nested
                     continue
-                if got is not None and got[1] == expected and type(got[1]) is type(expected):
-                    text = new
+                if same(got, want):
+                    text, data = new, got
                     break
             else:
-                raise SourceError(f"The new wording of “{part.label}” can't be written into {part.file}.")
+                raise SourceError(f"The new wording of “{part.label}” can't be saved as it is. Write it in plain sentences, and try again.")
         return text
 
     # -- the checks on the files
@@ -826,7 +936,9 @@ class Checker:
             self._validators[schema_path] = cls(schema, registry=self._registry)
         return self._validators[schema_path]
 
-    def check_schema(self, path: str, text: str, err) -> None:
+    def check_schema(self, path: str, original: str, text: str, changed: list[Part], err) -> None:
+        """The changed file still fits its schema; each misfit told as what
+        the part's value must be, by the part's label."""
         first = text.split("\n", 1)[0]
         m = re.match(r"^# yaml-language-server: \$schema=(\S+)", first)
         if not m:
@@ -835,9 +947,18 @@ class Checker:
         if not schema_path.exists():
             return
         data = YAML(typ="safe", pure=True).load(text)
+        old = YAML(typ="safe", pure=True).load(original)
         for e in sorted(self.schema_validator(schema_path).iter_errors(data), key=lambda e: list(e.absolute_path)):
-            where = "".join(f"[{p}]" if isinstance(p, int) else f".{p}" for p in e.absolute_path).lstrip(".") or "the entry"
-            err("schema", f"With this change, {path} no longer fits the form of a {schema_path.name.removesuffix('.schema.json')} entry: at {where}, {e.message}. Change the new wording so that it fits, or report a problem instead.")
+            keys = list(e.absolute_path)
+            part = next((p for p in changed if (r := resolve(data, p.field)) and r[0] == keys), None)
+            if part is None:  # inside a changed field, or around one
+                part = next((p for p in changed if (r := resolve(data, p.field)) and r[0][: len(keys)] == keys), None)
+            label = part.label if part else field_label(data, keys) if keys else "the entry"
+            try:
+                was = walk(old, keys)[-1] if keys else None
+            except (KeyError, IndexError, TypeError):
+                was = None
+            err("schema", f"With this change, “{label}” {must_be(e, was)}. Change the new wording so that it fits, or report a problem instead.", part.index if part else None)
 
     # -- what is pointed out (warnings)
 
@@ -888,6 +1009,56 @@ def walk(data: Any, keys: list[Any]) -> list[Any]:
     return out
 
 
+def same(a: Any, b: Any) -> bool:
+    """Equal, and of the same types all the way down (1, 1.0 and True differ)."""
+    if type(a) is not type(b):
+        return False
+    if isinstance(a, dict):
+        return a.keys() == b.keys() and all(same(a[k], b[k]) for k in a)
+    if isinstance(a, list):
+        return len(a) == len(b) and all(same(x, y) for x, y in zip(a, b))
+    return a == b
+
+
+KINDS = {"integer": "a whole number", "number": "a number", "string": "words", "boolean": "yes or no", "array": "a list", "object": "a set of values", "null": "empty"}
+
+
+def must_be(e: jsonschema.ValidationError, was: Any) -> str:
+    """What a value that doesn't fit its schema must be, in plain words."""
+    value = e.instance
+    isnt = f": {quote(str(value))} isn't" if isinstance(value, (str, int, float)) and not isinstance(value, bool) else ""
+    v = e.validator_value
+    if e.validator == "type":
+        kinds = [v] if isinstance(v, str) else list(v)
+        return f"must be {' or '.join(KINDS.get(k, k) for k in kinds)}{isnt}"
+    if e.validator in ("pattern", "format"):
+        like = f" like {quote(str(was))}" if isinstance(was, (str, int, float)) and not isinstance(was, bool) else " the way the books write it"
+        return f"must be written{like}{isnt}"
+    if e.validator in ("enum", "const"):
+        options = v if e.validator == "enum" else [v]
+        return f"must be one of {', '.join(quote(str(o)) for o in options)}{isnt}"
+    if e.validator == "minLength":
+        return "can't be empty"
+    if e.validator == "maxLength":
+        return f"must be at most {v} characters long"
+    if e.validator in ("minimum", "exclusiveMinimum"):
+        return f"must be {'at least' if e.validator == 'minimum' else 'more than'} {v}{isnt}"
+    if e.validator in ("maximum", "exclusiveMaximum"):
+        return f"must be {'at most' if e.validator == 'maximum' else 'less than'} {v}{isnt}"
+    return "no longer fits the form the books need"
+
+
+def could_be_plain(value: str) -> bool:
+    """Whether a value might be written as a plain scalar: one that starts
+    with a YAML indicator ("[[[…" would be read as deeply nested lists, slowly)
+    or holds ": " or " #" is quoted instead."""
+    if not value or value != value.strip() or ": " in value or " #" in value:
+        return False
+    if value[0] in "-?:":  # an indicator only before a space
+        return len(value) > 1 and not value[1].isspace()
+    return value[0] not in ",[]{}#&*!|>'\"%@`"
+
+
 def scalar_candidates(text: str, node: Any, key_node: Any, value: str):
     """Ways to write a string where a scalar was, in the scalar's own style
     first: a block stays a block, a plain or quoted value stays so if it can."""
@@ -907,7 +1078,7 @@ def scalar_candidates(text: str, node: Any, key_node: Any, value: str):
         chomp = "-" if "-" in header else "+" if "+" in header else ""
         yield block(value, indent, chomp, trailing)
     if not multiline:
-        if style is None:
+        if style is None and could_be_plain(value):
             yield value
         if style in (None, "'"):
             yield "'" + value.replace("'", "''") + "'"

@@ -27,6 +27,9 @@ PER_DAY = 200
 KINDS = ("suggestion", "problem")
 
 _EMAIL = re.compile(r"\S+@\S+\.\S+")
+# A link or a domain ("https://…", "www.…", "example.com"): printed with the
+# contributor's requests, take-up PRs and release notes, it would link there.
+_LINK = re.compile(r"://|\bwww\.|[\w-]\.[a-z]{2,}(?:\b|/)")
 
 
 def now() -> int:
@@ -123,6 +126,8 @@ def normalise_name(raw: str) -> tuple[str, str]:
     key = unicodedata.normalize("NFKC", name).casefold()
     if _EMAIL.search(name) or _EMAIL.search(key):  # "ada＠example．com" too
         raise NameRefused("The name can't be an email address: it is printed with your suggestions.")
+    if _LINK.search(key):
+        raise NameRefused("The name can't be a web address: it is printed with your suggestions.")
     return name, key
 
 
@@ -305,7 +310,7 @@ def can_send(db: Database, account: Account, limits: Limits = Limits(), at: int 
         return SendCheck(False, why, mine)
     everyone = _frees_at(db, "1 = 1", (), limits.per_day, since, limits.window)
     if everyone is not None:
-        return SendCheck(False, "The server has taken all the suggestions and reports it can for today.", everyone)
+        return SendCheck(False, "Suggestions and reports from everyone together have reached today's total.", everyone)
     return SendCheck(True)
 
 

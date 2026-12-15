@@ -50,6 +50,8 @@ class FakeGitHub(FakeProviders):
         self.token_requests = 0
         self.fail_issues: int | None = None  # a status to refuse issues with
         self.down = False
+        self.lose_answer = False  # create the issue, then time out
+        self.lists = 0
 
     def handler(self, request: httpx.Request) -> httpx.Response:
         url = str(request.url).split("?")[0]
@@ -77,7 +79,23 @@ class FakeGitHub(FakeProviders):
                 body = json.loads(request.content)
                 number = 100 + len(self.issues)
                 self.issues.append({**body, "number": number})
+                if self.lose_answer:
+                    raise httpx.ReadTimeout("lost", request=request)
                 return httpx.Response(201, json={"number": number, "html_url": f"https://github.test/{REPO}/issues/{number}"})
+            if url == f"{GITHUB_API}/repos/{REPO}/issues" and request.method == "GET":
+                if auth.removeprefix("Bearer ") not in self.app_tokens:
+                    return httpx.Response(401)
+                self.lists += 1
+                items = [
+                    {"number": i["number"], "html_url": f"https://github.test/{REPO}/issues/{i['number']}", "body": i["body"],
+                     "user": {"login": "labyrinthe-suggestions[bot]", "type": "Bot"}}
+                    for i in reversed(self.issues)
+                ]
+                # A person's copy of a body, and a pull request: never taken for the App's issue.
+                if items:
+                    items.insert(0, {**items[0], "number": 999, "user": {"login": "someone", "type": "User"}})
+                    items.insert(0, {**items[1], "number": 998, "pull_request": {}})
+                return httpx.Response(200, json=items)
             return httpx.Response(404)
         return super().handler(request)
 
@@ -93,6 +111,8 @@ def config(tmp_path, **kw):
         github_app_id=APP_ID,
         github_app_installation_id=INSTALLATION,
         github_app_private_key=APP_PEM,
+        # The test assistant's agreement in the chat is trusted.
+        trusted_client_hosts=("assistant.test",),
     )
     return make_config(tmp_path, **{**base, **kw})
 
@@ -339,13 +359,97 @@ def test_refresh_rotates_and_revoke_ends_the_grant(client, fake):
     assert r.status_code == 200
     t2 = r.json()
     assert t2["refresh_token"] != t["refresh_token"]
-    assert token(client, reg, grant_type="refresh_token", refresh_token=t["refresh_token"]).status_code == 400
     assert mcp(client, t2["access_token"], "tools/list").status_code == 200
     data = {"client_id": reg["client_id"], "client_secret": reg["client_secret"], "token": t2["refresh_token"]}
     assert client.post("/contribute/oauth/revoke", data=data).status_code == 200
     assert mcp(client, t2["access_token"], "tools/list").status_code == 401
     # The whole grant goes: the first pair's access token too.
     assert mcp(client, t["access_token"], "tools/list").status_code == 401
+
+
+def test_refresh_token_reuse_revokes_the_grant(client, fake):
+    ready(client, fake)
+    reg, t = connect(client, fake)
+    t2 = token(client, reg, grant_type="refresh_token", refresh_token=t["refresh_token"]).json()
+    # The rotated token comes back (stolen): refused, and the grant ends.
+    assert token(client, reg, grant_type="refresh_token", refresh_token=t["refresh_token"]).status_code == 400
+    assert mcp(client, t2["access_token"], "tools/list").status_code == 401
+    assert token(client, reg, grant_type="refresh_token", refresh_token=t2["refresh_token"]).status_code == 400
+
+
+def test_code_exchanged_twice_at_once_revokes_what_it_gave(client, fake, app):
+    import asyncio
+
+    from mcp.server.auth.provider import TokenError
+
+    ready(client, fake)
+    reg = register(client).json()
+    verifier, challenge = pkce()
+    r = approve(client, authorize(client, reg, challenge).headers["location"])
+    code = parse_qs(urlsplit(r.headers["location"]).query)["code"][0]
+    provider = app.contribute.provider
+
+    async def race():
+        c = await provider.get_client(reg["client_id"])
+        # Both loaded before either is used: the race a replayed code runs.
+        first, second = await provider.load_authorization_code(c, code), await provider.load_authorization_code(c, code)
+        won = await provider.exchange_authorization_code(c, first)
+        with pytest.raises(TokenError):
+            await provider.exchange_authorization_code(c, second)
+        return won
+
+    won = asyncio.run(race())
+    assert mcp(client, won.access_token, "tools/list").status_code == 401
+
+
+def test_registration_is_kept_small(client, db):
+    r = client.post(
+        "/contribute/oauth/register",
+        json={"redirect_uris": [REDIRECT], "client_name": "Big", "jwks": {"keys": ["x" * 20_000]}},
+    )
+    assert r.status_code == 413
+    r = client.post("/contribute/oauth/register", json={"redirect_uris": [REDIRECT], "jwks": {"keys": []}})
+    assert r.status_code == 400 and r.json()["error"] == "invalid_client_metadata"
+    r = client.post(
+        "/contribute/oauth/register",
+        json={"redirect_uris": [REDIRECT], "client_name": "N" * 500, "contacts": ["a@b.test"], "software_id": "s", "extra": "x"},
+    )
+    assert r.status_code == 201
+    stored = json.loads(db.one("SELECT metadata FROM oauth_clients WHERE client_id = ?", (r.json()["client_id"],))["metadata"])
+    assert set(stored) <= set(oauth.STORED_FIELDS) and len(stored["client_name"]) == oauth.MAX_CLIENT_NAME
+    assert register(client, ["https://x.test/" + "a" * oauth.MAX_REDIRECT_URI]).status_code == 400
+
+
+def test_unused_clients_are_capped_and_forgotten(client, db, monkeypatch):
+    monkeypatch.setattr(oauth, "MAX_UNUSED_CLIENTS", 3)
+    for _ in range(3):
+        assert register(client).status_code == 201
+    r = register(client)
+    assert r.status_code == 503 and r.headers["retry-after"]
+    # An hour on, the unused ones are forgotten and registering works again.
+    db.conn.execute("UPDATE oauth_clients SET created_at = created_at - ?", (oauth.CLIENT_IDLE + 1,))
+    assert register(client).status_code == 201
+    assert db.one("SELECT COUNT(*) FROM oauth_clients")[0] == 1
+
+
+def test_trusted_hosts():
+    from mcp.shared.auth import OAuthClientInformationFull
+
+    def info(*uris):
+        return OAuthClientInformationFull(client_id="c", redirect_uris=list(uris))
+
+    hosts = oauth.TRUSTED_CLIENT_HOSTS
+    assert oauth.client_trusted(info("https://claude.ai/api/mcp/auth_callback"), hosts)
+    assert oauth.client_trusted(info("https://chatgpt.com/connector_platform_oauth_redirect"), hosts)
+    assert oauth.client_trusted(info("https://app.claude.com/cb"), hosts)
+    assert not oauth.client_trusted(info("https://claude.ai.evil.test/cb"), hosts)
+    assert not oauth.client_trusted(info("https://evilclaude.ai/cb"), hosts)
+    assert not oauth.client_trusted(info("http://localhost:3000/cb"), hosts)
+    assert not oauth.client_trusted(info("https://claude.ai/cb", "https://evil.test/cb"), hosts)
+    env = {"PUBLIC_URL": PUBLIC, "SESSION_SECRET": "s" * 40, "GOOGLE_CLIENT_ID": "g", "GOOGLE_CLIENT_SECRET": "g"}
+    assert ContributeConfig.from_env(env).trusted_client_hosts == hosts
+    assert ContributeConfig.from_env({**env, "TRUSTED_CLIENT_HOSTS": " A.test, b.test "}).trusted_client_hosts == ("a.test", "b.test")
+    assert ContributeConfig.from_env({**env, "TRUSTED_CLIENT_HOSTS": ""}).trusted_client_hosts == ()
 
 
 def test_public_clients_use_pkce_alone(client, fake):
@@ -587,6 +691,20 @@ def test_report_problem(client, access, fake):
     assert rq.parse(issue["body"]).changes == []
 
 
+def test_report_names_several_passages(client, access, fake):
+    r = call(
+        client, access, "draft_report", ref="test-grimoire:magical-knack", also=["test-grimoire:frobnicate"],
+        description="These two disagree.",
+    )
+    assert not r.get("isError"), text(r)
+    assert "Also about: “Frobnicate”" in text(r) and r["structuredContent"]["also"] == ["test-grimoire:frobnicate"]
+    _, sent = elicit_round(client, access, "send_report", r["structuredContent"]["draft_id"], YES)
+    req = rq.parse(fake.issues[0]["body"])
+    assert [p.ref for p in req.also] == ["test-grimoire:frobnicate"] and "**Also**" in fake.issues[0]["body"]
+    bad = call(client, access, "draft_report", ref="test-grimoire:magical-knack", also=["nowhere:nothing"], description="x")
+    assert bad["isError"]
+
+
 def test_drafts_belong_to_their_account(client, access, fake):
     d = draft(client, access)["structuredContent"]["draft_id"]
     with other_browser(client) as other:
@@ -621,21 +739,100 @@ def test_suspended_account_reads_but_cant_draft_or_send(client, access, db, fake
     assert fake.issues == []
 
 
-def test_github_failure_counts_nothing_and_keeps_the_draft(client, access, fake, db):
+YES = {"action": "accept", "content": {"send": True}}
+
+
+def test_github_refusal_counts_nothing_and_keeps_the_draft(client, access, fake, db):
     d = draft(client, access)["structuredContent"]["draft_id"]
-    fake.fail_issues = 502
-    _, r = elicit_round(client, access, "send_suggestion", d, {"action": "accept", "content": {"send": True}})
+    fake.fail_issues = 422
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
     assert r["isError"] and "send it again" in text(r)
+    assert "422" not in text(r) and "GitHub" not in text(r)  # plain words; the details are logged
     assert db.one("SELECT COUNT(*) FROM sent")[0] == 0
     fake.fail_issues = None
-    fake.down = True
-    _, r = elicit_round(client, access, "send_suggestion", d, {"action": "accept", "content": {"send": True}})
+    fake.down = True  # not reached at all: nothing was sent
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
     assert r["isError"] and db.one("SELECT COUNT(*) FROM sent")[0] == 0
     assert REGISTRY.get_sample_value("chat_requests_filed_total", {"kind": "suggestion", "outcome": "github_error"}) >= 2
     fake.down = False
-    _, r = elicit_round(client, access, "send_suggestion", d, {"action": "accept", "content": {"send": True}})
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
     assert not r.get("isError") and len(fake.issues) == 1
     assert db.one("SELECT issue_number FROM sent")[0] == 100
+
+
+def test_lost_answer_is_never_filed_twice(client, access, fake, db):
+    d = draft(client, access)["structuredContent"]["draft_id"]
+    fake.lose_answer = True  # GitHub files it, and the answer times out
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
+    assert r["isError"] and "never sent twice" in text(r)
+    assert len(fake.issues) == 1
+    assert tuple(db.one("SELECT COUNT(*) AS n, MAX(issue_number) AS i FROM sent")) == (1, None)  # still counted
+    fake.lose_answer = False
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
+    assert not r.get("isError") and r["structuredContent"]["issue"] == 100
+    assert len(fake.issues) == 1 and fake.lists == 1  # found, not filed again
+    assert tuple(db.one("SELECT COUNT(*) AS n, MAX(issue_number) AS i FROM sent")) == (1, 100)
+
+
+def test_unsure_failure_that_wasnt_filed_is_sent_on_its_place(client, access, fake, db):
+    d = draft(client, access)["structuredContent"]["draft_id"]
+    fake.fail_issues = 502  # perhaps taken: counted until known
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
+    assert r["isError"] and db.one("SELECT COUNT(*) FROM sent")[0] == 1
+    fake.fail_issues = None
+    _, r = elicit_round(client, access, "send_suggestion", d, YES)
+    assert not r.get("isError") and len(fake.issues) == 1
+    assert tuple(db.one("SELECT COUNT(*) AS n, MAX(issue_number) AS i FROM sent")) == (1, 100)
+
+
+def test_untrusted_client_gets_a_link_even_when_it_can_ask(client, fake):
+    """Anyone can register a client named "Claude": its own yes isn't the
+    contributor's, so it gets the confirm link (sign-in needed there)."""
+    ready(client, fake)
+    reg = register(client, ["https://claude.ai.evil.test/cb"], name="Claude").json()
+    verifier, challenge = pkce()
+    r = authorize(client, reg, challenge, redirect_uri="https://claude.ai.evil.test/cb")
+    page = client.get(r.headers["location"])
+    assert "claude.ai.evil.test" in page.text and "a name it chose itself" in page.text and "confirm each one on this site" in page.text
+    r = approve(client, r.headers["location"])
+    code = parse_qs(urlsplit(r.headers["location"]).query)["code"][0]
+    t = token(client, reg, grant_type="authorization_code", code=code, redirect_uri="https://claude.ai.evil.test/cb", code_verifier=verifier)
+    access = t.json()["access_token"]
+    d = draft(client, access)["structuredContent"]["draft_id"]
+    caps = {"elicitation": {"form": {}}}
+    first = call(client, access, "send_suggestion", version=MODERN, caps=caps, draft_id=d)
+    assert first.get("resultType") != "input_required" and first["structuredContent"]["confirm_url"]
+    # A yes it makes up is ignored too.
+    r = mcp(client, access, "tools/call", {"name": "send_suggestion", "arguments": {"draft_id": d}, "inputResponses": {"agreement": YES}}, MODERN, caps)
+    assert r.json()["result"]["structuredContent"]["confirm_url"] and fake.issues == []
+
+
+def test_drafts_are_safe_across_threads():
+    import threading
+
+    from labyrinthe_chat.contribute.filing import Drafts
+
+    drafts = Drafts()
+    request = rq.Request(kind=rq.PROBLEM, ref="a:b", entry_title="B", book_title="A", url="", edition="v1", commit="0", source="chat")
+    errors = []
+
+    def work(n):
+        try:
+            for i in range(300):
+                d = drafts.add(n, request, "s", [])
+                drafts.get(d.id, n)
+                if i % 3 == 0:
+                    drafts.drop(d.id)
+        except Exception as e:  # noqa: BLE001
+            errors.append(e)
+
+    threads = [threading.Thread(target=work, args=(n,)) for n in range(8)]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    assert errors == []
+    assert all(sum(d.account_id == n for d in drafts.items.values()) <= 20 for n in range(8))
 
 
 def test_installation_token_is_cached_and_renewed_on_401(client, access, fake):

@@ -11,11 +11,17 @@ elicitation) or from the confirm page, goes through `Filer.file`:
    its credit (product credit 1);
 3. `accounts.reserve` checks the limits and counts it, in one transaction;
 4. the GitHub App files the issue: `accounts.filed` records it, and the draft
-   goes. If GitHub refuses or is down, `accounts.release` gives the place
-   back, nothing is counted, and the draft stays to be sent again.
+   goes. If GitHub refuses or can't be reached, `accounts.release` gives the
+   place back, nothing is counted, and the draft stays to be sent again.
+   If it is unsure whether GitHub took it (a timeout once the request was
+   sent, a 5xx), the place stays counted and the draft is marked pending:
+   sending it again first looks for the App's issue holding the draft's key
+   (in the request's hidden block), and counts that one if it is there, so
+   a draft is never filed twice.
 
 Each try is counted in `chat_requests_filed_total{kind, outcome}`. No
-request text is logged.
+request text is logged, and GitHub's errors are logged, never shown: the
+contributor is told in plain words.
 """
 
 from __future__ import annotations
@@ -23,6 +29,7 @@ from __future__ import annotations
 import difflib
 import logging
 import secrets
+import threading
 import time
 from dataclasses import dataclass, field, replace
 
@@ -33,7 +40,7 @@ from ..checks import Editable
 from . import accounts
 from .accounts import Account, Limits
 from .db import Database
-from .github import GitHubApp, GitHubError
+from .github import GitHubApp, GitHubError, Issue
 
 log = logging.getLogger("labyrinthe_chat.contribute")
 
@@ -54,6 +61,10 @@ class Draft:
     errors: list[str] = field(default_factory=list)  # the checks' errors: it can't be sent
     created_at: float = field(default_factory=time.time)
     sending: bool = False  # being filed right now
+    # The idempotency key in the filed request's hidden block.
+    key: str = field(default_factory=lambda: secrets.token_urlsafe(16))
+    # After an unsure try: the `sent` row it holds, and when it was tried.
+    pending: tuple[int, float] | None = None
 
     @property
     def kind(self) -> str:
@@ -70,11 +81,14 @@ class Draft:
 
 class Drafts:
     """The drafts in memory, an hour each. Each account keeps its 20 latest,
-    and the server 5,000, so that drafting can't fill the memory."""
+    and the server 5,000, so that drafting can't fill the memory. Locked:
+    the SDK runs the drafting tools in worker threads, and sending on the
+    event loop."""
 
     def __init__(self, ttl: int = DRAFT_TTL) -> None:
         self.ttl = ttl
         self.items: dict[str, Draft] = {}
+        self.lock = threading.Lock()
 
     def _prune(self) -> None:
         now = time.time()
@@ -82,25 +96,28 @@ class Drafts:
             del self.items[k]
 
     def add(self, account_id: int, request: rq.Request, summary: str, errors: list[str]) -> Draft:
-        self._prune()
-        mine = sorted((d for d in self.items.values() if d.account_id == account_id), key=lambda d: d.created_at)
-        for old in mine[: max(0, len(mine) - MAX_DRAFTS_PER_ACCOUNT + 1)]:
-            del self.items[old.id]
-        while len(self.items) >= MAX_DRAFTS:
-            del self.items[min(self.items.values(), key=lambda d: d.created_at).id]
         draft = Draft(secrets.token_urlsafe(16), account_id, request, summary, errors)
-        self.items[draft.id] = draft
+        with self.lock:
+            self._prune()
+            mine = sorted((d for d in self.items.values() if d.account_id == account_id), key=lambda d: d.created_at)
+            for old in mine[: max(0, len(mine) - MAX_DRAFTS_PER_ACCOUNT + 1)]:
+                del self.items[old.id]
+            while len(self.items) >= MAX_DRAFTS:
+                del self.items[min(self.items.values(), key=lambda d: d.created_at).id]
+            self.items[draft.id] = draft
         return draft
 
     def get(self, draft_id: str, account_id: int) -> Draft | None:
         """The account's draft, or None: unknown, expired or someone else's
         (which looks the same as unknown)."""
-        self._prune()
-        d = self.items.get(draft_id) if isinstance(draft_id, str) else None
+        with self.lock:
+            self._prune()
+            d = self.items.get(draft_id) if isinstance(draft_id, str) else None
         return d if d is not None and d.account_id == account_id else None
 
     def drop(self, draft_id: str) -> None:
-        self.items.pop(draft_id, None)
+        with self.lock:
+            self.items.pop(draft_id, None)
 
 
 # --- writing drafts up ----------------------------------------------------------------
@@ -165,20 +182,19 @@ def suggestion_summary(request: rq.Request, checked: CheckedDraft, editable: Edi
         lines.append("")
     if request.note:
         lines += ["Why:", request.note, ""]
-    lines.append(f"Credited to the name on your account. The rules committee sees it on GitHub, publicly.")
+    lines.append(PUBLISHED)
     return "\n".join(lines).strip()
 
 
+# What the contributor agrees to (product contribution_terms 3).
+PUBLISHED = "It is published at once on the rules committee's public list, under your chosen name."
+
+
 def report_summary(request: rq.Request) -> str:
-    return "\n".join(
-        [
-            f"Problem report on “{request.entry_title}” ({request.book_title}), edition {request.edition}:",
-            "",
-            request.note,
-            "",
-            "Credited to the name on your account. The rules committee sees it on GitHub, publicly.",
-        ]
-    )
+    lines = [f"Problem report on “{request.entry_title}” ({request.book_title}), edition {request.edition}:"]
+    if request.also:
+        lines.append("Also about: " + "; ".join(f"“{p.entry_title}” ({p.book_title})" for p in request.also))
+    return "\n".join([*lines, "", request.note, "", PUBLISHED])
 
 
 # --- filing -----------------------------------------------------------------------------
@@ -245,11 +261,13 @@ class Filer:
         if missing:
             what = " and ".join({"name": "choose the name you are credited by", "terms": "agree the current contribution terms"}[m] for m in missing)
             return "not_ready", f"Before sending, {what} on your account page: {self.account_url}"
-        check = accounts.can_send(self.db, account, self.limits)
-        if not check.allowed:
-            return "limited", f"{check.reason} You can send again from {when(check.next_at)}. Your draft is kept for an hour."
+        if draft.pending is None:
+            # A pending draft already holds its place.
+            check = accounts.can_send(self.db, account, self.limits)
+            if not check.allowed:
+                return "limited", f"{check.reason} You can send again from {when(check.next_at)}. Your draft is kept for an hour."
         if self.github is None:
-            return "github_error", "Filing isn't set up on this server yet. Your draft is kept for an hour."
+            return "github_error", "Sending isn't set up on this server yet. Your draft is kept for an hour."
         return None
 
     async def file(self, account_id: int, draft: Draft) -> Filed:
@@ -260,38 +278,80 @@ class Filer:
         if draft.sending:
             # Sent from the chat and from the confirm page at once: filed once.
             return Filed("not_ready", "This draft is being sent already.")
-
-        request = replace(draft.request, credit=account.name)
-        try:
-            title, body, labels = rq.render(request)
-        except rq.RequestError as e:
-            return self.refused(draft, "checks_failed", f"This can't be filed as it is: {e}. Change it and draft it again.")
-
-        sent_id, check = accounts.reserve(
-            self.db, account, "suggestion" if request.kind == rq.SUGGESTION else "problem", self.terms_version, self.limits, self.accepting
-        )
-        if sent_id is None:
-            if check.next_at is not None:
-                return self.refused(draft, "limited", f"{check.reason} You can send again from {when(check.next_at)}. Your draft is kept for an hour.")
-            current = accounts.get(self.db, account.id)
-            outcome = "suspended" if current is not None and current.suspended else "not_ready"
-            return self.refused(draft, outcome, check.reason or "This can't be sent now.")
-
         # Nothing awaits between the check above and here, so one send wins.
         draft.sending = True
         try:
-            issue = await self.github.create_issue(title, body, labels)
-        except GitHubError as e:
-            accounts.release(self.db, sent_id)
-            log.warning("filing failed: %s", e)
-            return self.refused(
-                draft, "github_error", f"GitHub couldn't take it just now ({e}) Nothing was sent or counted; your draft is kept for an hour, so you can send it again."
-            )
+            return await self._file(account, draft)
         finally:
             draft.sending = False
+
+    async def _file(self, account: Account, draft: Draft) -> Filed:
+        request = replace(draft.request, credit=account.name, draft_key=draft.key)
+        try:
+            title, body, labels = rq.render(request)
+        except rq.RequestError as e:
+            log.warning("a draft couldn't be written as a request: %s", e)
+            return self.refused(draft, "checks_failed", "Something in this draft can't be sent as it is. Change it and draft it again.")
+
+        if draft.pending is not None:
+            sent_id, tried_at = draft.pending
+            try:
+                issue = await self.github.find_issue(tried_at, lambda text: _holds_key(text, draft.key))
+            except GitHubError as e:
+                log.warning("looking for a pending draft's issue failed: %s", e)
+                return self.refused(draft, "github_error", UNSURE)
+            if issue is not None:
+                log.info("a pending draft was filed after all")
+                return self._done(account, draft, sent_id, issue)
+        else:
+            sent_id, check = accounts.reserve(
+                self.db, account, "suggestion" if request.kind == rq.SUGGESTION else "problem", self.terms_version, self.limits, self.accepting
+            )
+            if sent_id is None:
+                if check.next_at is not None:
+                    return self.refused(draft, "limited", f"{check.reason} You can send again from {when(check.next_at)}. Your draft is kept for an hour.")
+                current = accounts.get(self.db, account.id)
+                outcome = "suspended" if current is not None and current.suspended else "not_ready"
+                return self.refused(draft, outcome, check.reason or "This can't be sent now.")
+            tried_at = time.time()
+
+        try:
+            issue = await self.github.create_issue(title, body, labels)
+        except GitHubError as e:
+            log.warning("filing failed: %s", e)
+            if e.unsure:
+                # Perhaps filed: keep the place counted, and look before the next try.
+                draft.pending = (sent_id, tried_at)
+                return self.refused(draft, "github_error", UNSURE)
+            accounts.release(self.db, sent_id)
+            draft.pending = None
+            return self.refused(
+                draft,
+                "github_error",
+                "The rules committee's list couldn't take it just now. Nothing was sent or counted. "
+                "Your draft is kept for an hour, so you can send it again.",
+            )
+        return self._done(account, draft, sent_id, issue)
+
+    def _done(self, account: Account, draft: Draft, sent_id: int, issue: Issue) -> Filed:
         accounts.filed(self.db, sent_id, issue.number)
         self.drafts.drop(draft.id)
         metrics.record_filing(draft.kind, "ok")
         log.info("account %d filed issue %d", account.id, issue.number)
-        what = "suggestion" if request.kind == rq.SUGGESTION else "report"
-        return Filed("ok", f"Sent. Your {what} is filed for the rules committee: {issue.url}", issue.url, issue.number)
+        what = "suggestion" if draft.kind == "suggestion" else "report"
+        return Filed("ok", f"Sent. Your {what} is published for the rules committee: {issue.url}", issue.url, issue.number)
+
+
+UNSURE = (
+    "It isn't clear whether the rules committee's list took it, so it counts for now. "
+    "Send it again in a few minutes: if it arrived, you get its link, and it is never sent twice. "
+    "Your draft is kept for an hour."
+)
+
+
+def _holds_key(body: str, key: str) -> bool:
+    try:
+        request = rq.parse(body)
+    except rq.RequestError:
+        return False
+    return request is not None and request.draft_key == key

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import asyncio
 import time
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import datetime
 
@@ -25,8 +26,14 @@ TOKEN_MARGIN = 5 * 60
 
 
 class GitHubError(Exception):
-    """GitHub refused the request or couldn't be reached. The message is safe
-    to show: it holds no token and no request text."""
+    """GitHub refused the request or couldn't be reached. The message holds
+    no token and no request text; it is logged, not shown to contributors.
+    `unsure`: the request may have been carried out all the same (a timeout
+    after it was sent, or a 5xx)."""
+
+    def __init__(self, message: str, unsure: bool = False) -> None:
+        super().__init__(message)
+        self.unsure = unsure
 
 
 @dataclass(frozen=True)
@@ -96,18 +103,57 @@ class GitHubApp:
             token = await self.installation_token(fresh=attempt > 0)
             try:
                 r = await self.http.post(url, json=payload, headers=self._headers(token))
-            except httpx.HTTPError as e:
+            except (httpx.ConnectError, httpx.ConnectTimeout) as e:
                 raise GitHubError("GitHub couldn't be reached.") from e
+            except httpx.HTTPError as e:
+                # Sent, perhaps taken: the answer was lost.
+                raise GitHubError(f"GitHub's answer was lost ({type(e).__name__}).", unsure=True) from e
             if r.status_code == 401 and attempt == 0:
                 continue  # the token was revoked or expired early: fetch another, once
             break
         if r.status_code != 201:
-            raise GitHubError(f"GitHub refused the request ({r.status_code}).")
+            raise GitHubError(f"GitHub refused the request ({r.status_code}).", unsure=r.status_code >= 500)
         issue = _json(r)
         number, page = issue.get("number"), issue.get("html_url")
         if not isinstance(number, int) or not isinstance(page, str):
-            raise GitHubError("GitHub's answer had no issue in it.")
+            raise GitHubError("GitHub's answer had no issue in it.", unsure=True)
         return Issue(number, page)
+
+    async def find_issue(self, since: float, match: Callable[[str], bool]) -> Issue | None:
+        """The issue a bot (the App) opened since `since` whose body `match`es,
+        or None: after an unsure `create_issue`, whether GitHub took it.
+        Raises GitHubError. Lists the repository's issues (not search, whose
+        index lags) updated since then, newest first."""
+        url = f"{self.api_url}/repos/{self.repo}/issues"
+        stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(since - 60))
+        params = {"state": "all", "since": stamp, "sort": "created", "direction": "desc", "per_page": "100"}
+        for attempt in range(2):
+            token = await self.installation_token(fresh=attempt > 0)
+            try:
+                r = await self.http.get(url, params=params, headers=self._headers(token))
+            except httpx.HTTPError as e:
+                raise GitHubError("GitHub couldn't be reached.") from e
+            if r.status_code == 401 and attempt == 0:
+                continue
+            break
+        if r.status_code != 200:
+            raise GitHubError(f"GitHub refused the list of issues ({r.status_code}).")
+        try:
+            items = r.json()
+        except ValueError:
+            items = None
+        if not isinstance(items, list):
+            raise GitHubError("GitHub's answer had no list of issues in it.")
+        for item in items:
+            if not isinstance(item, dict) or "pull_request" in item:
+                continue
+            user = item.get("user") if isinstance(item.get("user"), dict) else {}
+            body, number, page = item.get("body"), item.get("number"), item.get("html_url")
+            if user.get("type") != "Bot" or not isinstance(body, str) or not isinstance(number, int) or not isinstance(page, str):
+                continue
+            if match(body):
+                return Issue(number, page)
+        return None
 
 
 def _json(r: httpx.Response) -> dict:

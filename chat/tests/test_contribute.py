@@ -364,7 +364,7 @@ def test_expired_session_is_signed_out(client, fake, db):
 
 @pytest.mark.parametrize(
     "raw, expected",
-    [("  Ada   of the Marches ", "Ada of the Marches"), ("Bo", "Bo"), ("Élise d'Arbre", "Élise d'Arbre"), ("x" * 40, "x" * 40)],
+    [("  Ada   of the Marches ", "Ada of the Marches"), ("Bo", "Bo"), ("Élise d'Arbre", "Élise d'Arbre"), ("x" * 40, "x" * 40), ("J.R. Tolkien", "J.R. Tolkien")],
 )
 def test_names_accepted(raw, expected):
     assert accounts.normalise_name(raw)[0] == expected
@@ -380,6 +380,9 @@ def test_names_accepted(raw, expected):
         ("call me ada@example.test", "email"),
         ("Ada​Lovelace", "invisible"),
         ("Ada\x07", "invisible"),
+        ("www.example.org", "web address"),
+        ("Ada of example.com", "web address"),
+        ("https://x", "web address"),
     ],
 )
 def test_names_refused(raw, why):
@@ -565,7 +568,7 @@ def test_server_wide_limit(tmp_path):
     accounts.close(db, people[0].id)
     newcomer, _ = accounts.sign_in(db, "google", "new", "new@example.test")
     check = accounts.can_send(db, newcomer, limits, at=t0 + 10)
-    assert not check.allowed and "server" in check.reason and check.next_at == t0 + 24 * 3600
+    assert not check.allowed and "everyone together" in check.reason and check.next_at == t0 + 24 * 3600
     assert not accounts.can_send(db, newcomer, limits, at=check.next_at - 1).allowed
     assert accounts.can_send(db, newcomer, limits, at=check.next_at).allowed
 

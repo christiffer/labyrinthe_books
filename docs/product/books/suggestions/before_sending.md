@@ -36,7 +36,7 @@ Before a suggestion is sent, the committee's checks that can run at once are run
 
 1. A suggestion that fails the checks isn't sent, and the contributor is told why in plain words.
 2. Changing a term the glossary says is right is pointed out to the contributor, not refused.
-3. Renaming a section heading that other text names says which text names it.
+3. Renaming a section heading that other text points to says which text points to it.
 4. Changing text that several books print says which books will change.
 5. What is pointed out goes with the suggestion to the committee. Unlike a failed check, it doesn't stop the suggestion.
 

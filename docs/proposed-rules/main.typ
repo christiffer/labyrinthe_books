@@ -1,9 +1,35 @@
 // Preview only: deliberately outside books/ and its release catalogue.
 #import "/books/lib/book.typ": book, book-index
-#import "/books/lib/components.typ": ability-table, titled-table
+#import "/books/lib/components.typ": ability-table, power-row, titled-table
 #import "/books/lib/markdown.typ": prose
 #import "/books/lib/refs.typ": book-chapter
-#import "/books/lib/theme.typ": accent, display
+#import "/books/lib/theme.typ": accent, display, header-fill
+
+// Only use the extra Table column for tables mixing multiple purchase tiers.
+#let review-ability-table(rows, title) = {
+  if not rows.any(row => "table" in row) {
+    ability-table(rows, title)
+  } else {
+    table(
+      columns: (19%, 44%, 16%, 9%, 12%),
+      fill: header-fill,
+      table.header(
+        repeat: true,
+        ..("Title", "Description", "Available To", "Table", "Cost").map(c => align(center + horizon, strong(c))),
+      ),
+      ..rows.map(row => {
+        let cells = power-row(row, title)
+        // Draft rows are scalar: exactly title, description, availability, cost.
+        assert(cells.len() == 4)
+        (
+          ..cells.slice(0, 3),
+          align(center, row.at("table", default: "—")),
+          cells.at(3),
+        )
+      }).flatten()
+    )
+  }
+}
 
 #let review = json("/build/review/data.json")
 #show: book.with(
@@ -34,9 +60,9 @@
       prose(row.text)
     } else if row.kind == "abilities" {
       if row.rows.len() <= 6 {
-        block(breakable: false, ability-table(row.rows, row.table))
+        block(breakable: false, review-ability-table(row.rows, row.table))
       } else {
-        ability-table(row.rows, row.table)
+        review-ability-table(row.rows, row.table)
       }
     } else if row.kind == "table" {
       if row.data.columns.first() == "Level" and row.data.rows.len() <= 3 {

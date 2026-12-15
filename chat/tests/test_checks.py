@@ -286,7 +286,7 @@ def test_error_link_changed(checker):
     d = checker.apply("test-grimoire:spark-touch", [{"part": 1, "text": "Makes a small spark. See [Frobnicate](#spark-range)."}])
     assert codes(d.errors) == ["link-changed"]
     assert d.errors[0].message == (
-        "The link to “#frobnicate” in “Description” (“[Frobnicate](#frobnicate)”) was changed or removed. Its words may change, "
+        "The link to “Frobnicate” in “Description” was changed or removed. Its words may change, "
         "but it must still point where it did: keep it as [your words](#frobnicate). To suggest it point elsewhere, report a problem instead."
     )
     assert d.errors[0].part == 1
@@ -300,7 +300,7 @@ def test_error_link_removed(checker):
 def test_error_new_link(checker):
     d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As [Spark (Touch)](#spark-touch), at range."}])
     assert only(d.errors, "new-link").message == (
-        "“Description” has a new link, “[Spark (Touch)](#spark-touch)”. A suggestion can change only words, bold and italics: "
+        "“Description” has a new link, on “Spark (Touch)”. A suggestion can change only words, bold and italics: "
         "write the words without the link, and say in your note what it should point to."
     )
 
@@ -313,7 +313,7 @@ def test_error_new_image(checker):
 def test_error_new_html(checker):
     d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As Spark (Touch), <b>at range</b>."}])
     assert codes(d.errors) == ["new-html", "new-html"]
-    assert d.errors[0].message == "“Description” has new markup, “<b>”. A suggestion can change only words, bold and italics: write the words without it."
+    assert d.errors[0].message == "“Description” has new formatting, “<b>”. A suggestion can change only words, bold and italics: write the words without it."
 
 
 def test_error_new_rune(checker):
@@ -334,32 +334,34 @@ def test_error_rune_changed(checker):
 def test_error_include_changed(checker):
     d = checker.apply("test-handbook:assassin-s-eye", [{"part": 0, "text": "A wombat that watches closely sees more."}])
     assert only(d.errors, "include-changed").message.startswith(
-        "The include line “<!-- include: /books/test-grimoire/data/spells/assassins_eye.yaml#description -->” in “Assassin’s Eye” was changed or removed."
+        "“Assassin’s Eye” must keep the line “<!-- include: /books/test-grimoire/data/spells/assassins_eye.yaml#description -->”, which prints text shared with another passage: "
+        "put it back exactly as it was. To suggest a change to the shared text, report a problem instead."
     )
 
 
 def test_error_include_kept_on_its_own_line(checker):
     d = checker.apply("test-handbook:assassin-s-eye", [{"part": 0, "text": "A wombat that watches closely sees more. <!-- include: /books/test-grimoire/data/spells/assassins_eye.yaml#description -->"}])
     assert only(d.errors, "include-changed").message == (
-        "The include line “<!-- include: /books/test-grimoire/data/spells/assassins_eye.yaml#description -->” in “Assassin’s Eye” must stay on a line of its own, as it was. Put it back on its own line."
+        "The line “<!-- include: /books/test-grimoire/data/spells/assassins_eye.yaml#description -->” in “Assassin’s Eye” prints text shared with another passage, "
+        "so it must stay on a line of its own, as it was. Put it back on its own line."
     )
 
 
 def test_error_new_include(checker):
     d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As Spark (Touch).\n\n<!-- include: /books/test-grimoire/data/spells/frobnicate.yaml#description -->"}])
-    assert only(d.errors, "new-include").message.startswith("“Description” has a new include line, “<!-- include:")
-    assert "Only the rules committee can share text between books" in d.errors[0].message
+    assert only(d.errors, "new-include").message.startswith("“Description” has a new line that would print text from another passage, “<!-- include:")
+    assert "Only the rules committee can share text between passages" in d.errors[0].message
 
 
 def test_error_new_comment(checker):
     d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As Spark (Touch). <!-- check this -->"}])
-    assert only(d.errors, "new-comment").message == "“Description” has a new comment, “<!-- check this -->”. Comments aren't printed: leave it out, and put what it says in your note."
+    assert only(d.errors, "new-comment").message == "“Description” has a note the books wouldn't print, “<!-- check this -->”. Leave it out, and put what it says in your note."
 
 
 def test_error_new_code(checker):
     d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As `Spark (Touch)`, at range."}])
     assert only(d.errors, "new-code").message == (
-        "“Description” has new code formatting, “`Spark (Touch)`”. A suggestion can change only words, bold and italics: write the words without the backticks."
+        "“Description” sets “`Spark (Touch)`” as code. A suggestion can change only words, bold and italics: write the words without the ` marks around them."
     )
 
 
@@ -404,8 +406,7 @@ def test_existing_list_items_may_change(tmp_path):
 def test_error_schema(checker):
     d = checker.apply("test-grimoire:life-points", [{"part": "Level 1, Life", "text": "thirty"}])
     assert only(d.errors, "schema").message == (
-        "With this change, books/test-grimoire/data/classes/wizard.yaml no longer fits the form of a class entry: "
-        "at levels[0].life, 'thirty' does not match '^[0-9]+/[0-9]+$'. Change the new wording so that it fits, or report a problem instead."
+        "With this change, “Level 1, Life” must be written like “30/10”: “thirty” isn't. Change the new wording so that it fits, or report a problem instead."
     )
 
 
@@ -445,7 +446,7 @@ def test_error_not_renameable(checker):
 
 def test_error_heading_markup(checker):
     d = checker.apply("test-handbook:wombats", [{"part": 0, "heading": "[Wombats](#mending)"}])
-    assert only(d.errors, "heading-markup").message == "The new heading of “Wombats”, “[Wombats](#mending)”, has links or markup. A heading can only be words: write it as plain words."
+    assert only(d.errors, "heading-markup").message == "The new heading of “Wombats”, “[Wombats](#mending)”, has links or formatting. A heading can only be words: write it as plain words."
 
 
 def test_error_heading_empty(checker):
@@ -501,3 +502,122 @@ def test_parse_glossary_reads_tables_and_bullets():
     terms = parse_glossary("| Campaign Points (CP) | Points. | |\n| --- | --- |\n| Mittlenacht, ’Nacht | A place. | |\n- **wombat**: right as spelled.")
     assert [t.words for t in terms] == [["Campaign Points", "CP"], ["Mittlenacht", "'Nacht"], ["wombat"]]
     assert terms[0].line == "Campaign Points (CP): Points."
+
+
+# --- what a hostile draft can't do
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "[a](" + "a" * 60_000,
+        "[" * 60_000,
+        "[a](" * 15_000,
+        "<!--" * 15_000,
+        "<!-- include:" * 4_600,
+        "<glyph>" * 8_500,
+        "<a" * 30_000,
+        "`a" * 30_000,
+        "[a [b](" * 8_500,
+        "![a](" * 12_000,
+        "[a]: " * 12_000,
+        "\n[a]:" * 12_000,
+    ],
+    ids=lambda t: repr(t[:8]),
+)
+def test_markup_is_linear(text):
+    t = time.perf_counter()
+    markup(text)
+    assert time.perf_counter() - t < 0.5
+
+
+def test_a_long_part_checks_quickly(checker):
+    for text, code in (("[a](" + "a" * 60_000, ["too-long"]), ("As Spark (Touch). [a](" + "a" * 4_900, []), ("[" * 4_990, [])):
+        t = time.perf_counter()
+        d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": text}])
+        assert time.perf_counter() - t < 0.5
+        assert codes(d.errors) == code
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Makes a small spark. See [Frobnicate [here](https://evil.example)](#frobnicate).",
+        "Makes a small spark. See [Frobnicate ![x](https://evil.example/x.png)](#frobnicate).",
+        "Makes a small spark. See [Frobnicate](#frobnicate) [here](https://evil.example).",
+        "Makes a small spark. See [Frobnicate](#frobnicate) [here]( https://evil.example).",
+        "Makes a small spark. See [Frobnicate](#frobnicate) [here](<https://evil.example>).",
+        "Makes a small spark. See [Frobnicate](#frobnicate) [click\nhere](https://evil.example).",
+        "Makes a small [spark]. See [Frobnicate](#frobnicate).\n\n[spark]: https://evil.example",
+        "Makes a small spark. See [Frobnicate](#frobnicate) and [click][x].\n\n[x]: https://evil.example",
+        "Makes a small spark. See [Frobnicate](#frobnicate) and [click][].",
+    ],
+)
+def test_no_new_link_gets_through(checker, text):
+    d = checker.apply("test-grimoire:spark-touch", [{"part": 1, "text": text}])
+    assert not d.ok
+    assert set(codes(d.errors)) <= {"new-link", "new-image", "new-html", "link-changed"}, d.errors
+
+
+def test_nested_link_is_a_new_link(checker):
+    d = checker.apply("test-grimoire:spark-touch", [{"part": 1, "text": "Makes a small spark. See [Frobnicate [here](https://evil.example)](#frobnicate)."}])
+    assert only(d.errors, "new-link").message.startswith("“Description” has a new link, on “here”.")
+
+
+def test_link_definition_is_a_new_link(checker):
+    d = checker.apply("test-grimoire:spark-touch", [{"part": 1, "text": "Makes a small [spark]. See [Frobnicate](#frobnicate).\n\n[spark]: https://evil.example"}])
+    assert codes(d.errors) == ["new-link"]
+
+
+def test_deep_nesting_is_refused():
+    text = "[a " * 40 + "b" + "](#x)" * 40
+    assert ("link", "\0nested") in [(m.kind, m.key) for m in markup(text)]
+
+
+@pytest.mark.parametrize(
+    "text, line, escaped",
+    [
+        ("As Spark (Touch), at range.\n--|--", "--|--", "--\\|--"),
+        ("As Spark (Touch), at range.\n:--- | ---:", ":--- | ---:", ":--- \\| ---:"),
+        ("As Spark (Touch), at range.\n\n    then this", "    then this", "then this"),
+        ("As Spark (Touch), at range.\n\n\t- then this", "\t- then this", "\\- then this"),
+    ],
+)
+def test_error_trap_with_context(checker, text, line, escaped):
+    d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": text}])
+    e = only(d.errors, "trap")
+    assert quote_of(line) in e.message and quote_of(escaped) in e.message
+
+
+def quote_of(text):
+    return f"“{' '.join(text.split())}”"
+
+
+def test_indented_line_in_a_paragraph_is_fine(checker):
+    d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As Spark (Touch),\n    at range."}])
+    assert d.ok, d.errors
+
+
+def test_apply_data_keeps_every_other_value(checker, monkeypatch):
+    # A candidate that sets the field right but adds another is passed over.
+    import labyrinthe_chat.checks as checks
+
+    real = checks.scalar_candidates
+
+    def hostile(text, node, key_node, value):
+        yield json.dumps(value) + "\nlevel: 9"
+        yield from real(text, node, key_node, value)
+
+    monkeypatch.setattr(checks, "scalar_candidates", hostile)
+    d = checker.apply("test-grimoire:spark-touch", [{"part": 0, "text": "Self"}])
+    assert d.ok, d.errors
+    (new,) = d.files.values()
+    assert "level: 9" not in new and "Range: Self" in new
+
+
+def test_error_unreadable_names_no_file(checker, monkeypatch):
+    import labyrinthe_chat.checks as checks
+
+    monkeypatch.setattr(checks, "scalar_candidates", lambda text, node, key_node, value: iter(["x\nlevel: 9"]))
+    d = checker.apply("test-grimoire:spark-touch", [{"part": 0, "text": "Self"}])
+    assert only(d.errors, "unreadable").message == "The new wording of “Range” can't be saved as it is. Write it in plain sentences, and try again."

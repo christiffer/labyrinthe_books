@@ -34,9 +34,10 @@ if [[ -z $site ]]; then
 fi
 
 # Each target's kind and its page in the PDF, from refs.typ's metadata, in
-# document order with the chapter markers (book-chapter).
+# document order with the chapter markers (book-chapter) and the marks of
+# shared content (shared-from).
 expr='query(metadata).filter(m => type(m.value) == dictionary
-  and ("anchor" in m.value or "chapter" in m.value))
+  and ("anchor" in m.value or "chapter" in m.value or "shared" in m.value))
   .map(m => (m.value, numbering("1", ..counter(page).at(m.location()))))'
 # As many books at once as there are processors (as compile_books does); every
 # job is waited for before a failure stops the script.

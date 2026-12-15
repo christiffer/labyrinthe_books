@@ -554,7 +554,9 @@ class Checker:
                     e = json.loads(line)
                     self.titles[e["ref"]] = e["title"]
                     self.entry_book[e["ref"]] = e["book"]
-                    self.also_in[e["ref"]] = e.get("also_in", [])
+                    # Each other book's {book, ref, pdf_page} (#555), or a
+                    # plain book id in older indexes.
+                    self.also_in[e["ref"]] = [a["book"] if isinstance(a, dict) else a for a in e.get("also_in", [])]
                     self.aliases[e["ref"]] = e.get("aliases", [])
         self.refs_in: dict[str, list[str]] = json.loads((self.dir / "refs_in.json").read_text(encoding="utf-8"))
         self.book_titles = {b["book"]: b["title"] for b in json.loads((self.dir / "books.json").read_text(encoding="utf-8"))}

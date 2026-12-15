@@ -1,0 +1,298 @@
+"""Requests: a suggestion or a problem report, filed as a GitHub issue
+(docs/architecture/requests.md, #560). The chat server writes them and Take-up
+reads them, so the format is defined here, once.
+
+An issue's body is readable without any tool: who sent it, the passage, the
+edition, the wording before and after as a diff, the checks' warnings and the
+contributor's note. It ends with a hidden block, an HTML comment holding the
+same request as JSON, which `parse` reads back:
+
+    <!-- labyrinthe-request
+    {"version": 1, "kind": "suggestion", "ref": "wizards-grimoire:teleport", ...}
+    -->
+
+Everything a contributor writes is untrusted: it can't close the comment
+(every ">" in the JSON is written "\\u003e"), leave the diff's code fence (the
+fence is longer than any run of backticks in it), hide the rest of the body
+(no raw HTML in the readable part) or mention anyone. The body stays under
+GitHub's limit: the readable diff (then the note) is cut, never the JSON. No
+email address is ever part of a request: the credit is the name the
+contributor chose.
+
+Standard library only.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import asdict, dataclass, field
+
+VERSION = 1
+SUGGESTION = "suggestion"
+PROBLEM = "problem report"
+KINDS = (SUGGESTION, PROBLEM)
+SOURCES = ("chat", "site")
+
+# GitHub refuses an issue body longer than this. Counted in UTF-16 code units,
+# which is never less than the characters GitHub counts.
+MAX_BODY = 65536
+MAX_TITLE = 256
+
+MARKER = "labyrinthe-request"
+_BLOCK = re.compile(r"<!-- " + MARKER + r"\n(.*?)\n-->", re.S)
+_BOOK = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+_REF = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*):[a-z0-9]+(?:-[a-z0-9]+)*")
+_FILE = re.compile(r"books/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+")
+_FIELD = re.compile(r"[A-Za-z0-9_.\[\]-]+")
+_URL = re.compile(r"https?://[^\s()<>\[\]`\"']+")
+_EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")
+
+CUT_NOTE = "*(Cut to fit an issue: the whole wording is in the request's data.)*"
+
+
+class RequestError(ValueError):
+    """A request that can't be written or read: invalid, or too big."""
+
+
+@dataclass
+class Change:
+    """One field of one data file, its wording before and after."""
+
+    file: str  # root-relative: books/<book>/data/….yaml (or text/….md)
+    field: str  # the field in that file: description, levels[2].description…
+    before: str
+    after: str
+
+
+@dataclass
+class Request:
+    kind: str  # SUGGESTION or PROBLEM
+    ref: str  # the passage: <book>:<slug>
+    entry_title: str
+    book_title: str
+    url: str  # the passage on the site
+    edition: str  # the release it was read in: v26.12.1
+    commit: str  # that release's commit
+    source: str  # "chat" or "site"
+    credit: str = ""  # the name the contributor chose; never an address
+    note: str = ""  # why (a suggestion) or what is wrong (a report)
+    warnings: list[str] = field(default_factory=list)  # the checks' warnings
+    changes: list[Change] = field(default_factory=list)  # none in a report
+    books: list[str] = field(default_factory=list)  # more books it is about
+
+    @property
+    def book(self) -> str:
+        return self.ref.split(":", 1)[0]
+
+
+def validate(request: Request) -> None:
+    """Raise RequestError if the request can't be filed as it is."""
+    r = request
+    if r.kind not in KINDS:
+        raise RequestError(f"kind must be one of {KINDS}, not {r.kind!r}")
+    if r.source not in SOURCES:
+        raise RequestError(f"source must be one of {SOURCES}, not {r.source!r}")
+    if not _REF.fullmatch(r.ref):
+        raise RequestError(f"ref must be <book>:<slug>, not {r.ref!r}")
+    for book in r.books:
+        if not _BOOK.fullmatch(book):
+            raise RequestError(f"not a book folder: {book!r}")
+    for name in ("entry_title", "book_title", "edition", "commit"):
+        if not getattr(r, name).strip():
+            raise RequestError(f"{name} is empty")
+    if r.kind == SUGGESTION and not r.changes:
+        raise RequestError("a suggestion changes at least one field")
+    if r.kind == PROBLEM and r.changes:
+        raise RequestError("a problem report has no changes")
+    for c in r.changes:
+        if not _FILE.fullmatch(c.file) or ".." in c.file.split("/"):
+            raise RequestError(f"not a book file: {c.file!r}")
+        if not _FIELD.fullmatch(c.field):
+            raise RequestError(f"not a field: {c.field!r}")
+    if "\n" in r.credit or _EMAIL.search(r.credit):
+        raise RequestError("the credit is a name, never an address")
+
+
+def labels(request: Request) -> list[str]:
+    """The kind, then `book: <book>` for the passage's book and every other
+    book the request is about, each once, in order."""
+    books = sorted({request.book, *request.books})
+    return [request.kind, *(f"book: {b}" for b in books)]
+
+
+def title(request: Request) -> str:
+    prefix = "Suggestion" if request.kind == SUGGESTION else "Problem"
+    entry, book = _line(request.entry_title), _line(request.book_title)
+    t = f"{prefix}: {entry} ({book})"
+    if len(t) > MAX_TITLE:
+        room = MAX_TITLE - len(f"{prefix}: … ({book})")
+        t = f"{prefix}: {entry[: max(room, 0)]}… ({book})"[:MAX_TITLE]
+    return t
+
+
+def render(request: Request) -> tuple[str, str, list[str]]:
+    """The issue's title, body and labels. Raises RequestError for an invalid
+    request, or one whose data alone wouldn't fit in an issue."""
+    validate(request)
+    block = _block(request)
+    if _size(block) + 2 > MAX_BODY:
+        raise RequestError("the request is too big to file as an issue")
+
+    head = _header(request)
+    checks = ""
+    if request.warnings:
+        checks = "### Checks\n" + "".join(f"- ⚠ {_inline(w)}\n" for w in request.warnings)
+    heading = "### Why" if request.kind == SUGGESTION else "### Problem"
+
+    def assemble(diff: str, note: str) -> str:
+        parts = [head, diff, checks, f"{heading}\n{note}" if note else "", block]
+        return "\n".join(p.rstrip("\n") + "\n" for p in parts if p)
+
+    note = _text(request.note)
+    diff = _wording(request.changes)
+    body = assemble(diff, note)
+    if _size(body) <= MAX_BODY:
+        return title(request), body, labels(request)
+
+    # Too long: cut the diff to what fits beside the note, then, if the note
+    # alone is too long, drop the diff to its notice and cut the note.
+    fixed = _size(assemble("", note))
+    if fixed + _size(CUT_NOTE) + 64 <= MAX_BODY:
+        diff = _wording(request.changes, budget=MAX_BODY - fixed - 2)
+        return title(request), assemble(diff, note), labels(request)
+    diff = "### Wording\n" + CUT_NOTE + "\n" if request.changes else ""
+    budget = MAX_BODY - _size(assemble(diff, "")) - _size(heading) - _size(CUT_NOTE) - 8
+    raw = request.note
+    while True:
+        cut = _text(raw) + "\n\n" + CUT_NOTE
+        if _size(cut) <= budget or not raw:
+            break
+        raw = raw[: max(len(raw) - (_size(cut) - budget), 0)]
+    body = assemble(diff, cut)
+    if _size(body) > MAX_BODY:  # only the header and checks are left to blame
+        raise RequestError("the request is too big to file as an issue")
+    return title(request), body, labels(request)
+
+
+def parse(body: str) -> Request | None:
+    """The request in an issue's hidden block, or None if it has none (an
+    issue filed by hand). The last block counts: the module writes it at the
+    end, after anything a contributor wrote. Raises RequestError for a block
+    that is broken or of an unknown version."""
+    blocks = _BLOCK.findall(body.replace("\r\n", "\n"))
+    if not blocks:
+        return None
+    try:
+        data = json.loads(blocks[-1])
+    except json.JSONDecodeError as e:
+        raise RequestError(f"the request's data isn't JSON: {e}") from None
+    if not isinstance(data, dict) or data.get("version") != VERSION:
+        raise RequestError(f"not a version {VERSION} request")
+    try:
+        changes = [Change(**c) for c in data.get("changes", [])]
+        known = Request.__dataclass_fields__.keys() - {"changes"}
+        request = Request(changes=changes, **{k: v for k, v in data.items() if k in known})
+    except TypeError as e:
+        raise RequestError(f"the request's data is incomplete: {e}") from None
+    validate(request)
+    return request
+
+
+def _block(request: Request) -> str:
+    data = {"version": VERSION, **asdict(request)}
+    text = json.dumps(data, ensure_ascii=False, separators=(", ", ": "))
+    # ">" only occurs inside JSON strings, where > means the same, and an
+    # HTML comment can't end without one ("-->", "--!>").
+    text = text.replace(">", "\\u003e")
+    return f"<!-- {MARKER}\n{text}\n-->"
+
+
+def _header(r: Request) -> str:
+    by = "Suggested by" if r.kind == SUGGESTION else "Reported by"
+    entry = _inline(r.entry_title)
+    passage = f"[{entry}]({r.url})" if _URL.fullmatch(r.url) else entry
+    parts = [f"**{by}** {_inline(r.credit)}"] if r.credit.strip() else []
+    parts += [
+        f"**Passage** {passage} in *{_inline(r.book_title)}*",
+        f"**Edition** {_inline(r.edition)}",
+        f"**From** {r.source}",
+    ]
+    return " · ".join(parts)
+
+
+def _diff(c: Change) -> tuple[str, str, list[str]]:
+    """A change's caption, the fence for its diff and the diff's lines. The
+    fence is longer than any run of backticks inside, and every line starts
+    with "-" or "+", so nothing a contributor wrote can close it."""
+    lines = [f"- {x}".rstrip() for x in c.before.split("\n")]
+    lines += [f"+ {x}".rstrip() for x in c.after.split("\n")]
+    fence = "`" * max(3, _longest_backticks("\n".join(lines)) + 1)
+    return f"**{_inline(c.field)}** in `{c.file}`", fence, lines
+
+
+def _wording(changes: list[Change], budget: int | None = None) -> str:
+    """The diff of each change. With a budget, as many lines as fit, then a
+    notice that the rest is cut."""
+    if not changes:
+        return ""
+    out = ["### Wording"]
+    for c in changes:
+        caption, fence, lines = _diff(c)
+        out.append("\n".join([caption, fence + "diff", *lines, fence]))
+    text = "\n".join(out) + "\n"
+    if budget is None or _size(text) <= budget:
+        return text
+
+    # Whole changes while they fit, then the lines of the one that doesn't.
+    kept = ["### Wording"]
+    room = budget - _size("### Wording\n") - _size(CUT_NOTE) - 2
+    for c in changes:
+        caption, fence, lines = _diff(c)
+        overhead = _size(caption) + 2 * _size(fence) + _size("diff") + 4
+        if overhead >= room:
+            break
+        shown, used = [], overhead
+        for line in lines:
+            if used + _size(line) + 1 > room:
+                space = room - used - 2
+                if space > 0:
+                    shown.append(line[:space])
+                break
+            shown.append(line)
+            used += _size(line) + 1
+        kept.append("\n".join([caption, fence + "diff", *shown, fence]))
+        room -= used + 1
+        if len(shown) < len(lines):
+            break
+    kept.append(CUT_NOTE)
+    return "\n".join(kept) + "\n"
+
+
+def _longest_backticks(text: str) -> int:
+    return max((len(m) for m in re.findall(r"`+", text)), default=0)
+
+
+def _escape_html(text: str) -> str:
+    # No raw HTML (a "<!--" would hide the rest of the body), and no mentions:
+    # a zero-width space after "@" keeps GitHub from notifying anyone.
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("@", "@&#8203;")
+
+
+def _text(text: str) -> str:
+    """A contributor's Markdown, for a section of its own."""
+    return _escape_html(text.strip())
+
+
+def _line(text: str) -> str:
+    return " ".join(text.split())
+
+
+def _inline(text: str) -> str:
+    """Text on one line, inside other Markdown: its own Markdown escaped."""
+    text = re.sub(r"([\\`*_\[\]()#|~!])", r"\\\1", _line(text))
+    return _escape_html(text)
+
+
+def _size(text: str) -> int:
+    return len(text.encode("utf-16-le")) // 2

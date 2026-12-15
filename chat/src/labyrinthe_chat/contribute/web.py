@@ -22,6 +22,13 @@ Environment (see chat/README.md):
                          whose in-chat agreement is trusted, comma-separated
                          (default claude.ai,claude.com,chatgpt.com); every
                          other client gets the confirm link
+  DEV_NO_AUTH            1: the test mode, for a developer's own computer
+                         (dev.py): no Google, GitHub or SESSION_SECRET needed,
+                         and without the App, requests are written to
+                         DATA_DIR/filed/. Refused unless PUBLIC_URL is on
+                         localhost. Never in production.
+  DATA_DIR               the test mode's folder: its database and filed
+                         requests (default: a new temporary folder)
 
 Besides the pages, the app serves the contributor's MCP endpoint
 (/contribute/mcp, tools.py) and the authorization server for MCP clients
@@ -39,6 +46,7 @@ import os
 import re
 import secrets
 import sqlite3
+import tempfile
 import time
 from dataclasses import dataclass
 from importlib import resources
@@ -61,7 +69,7 @@ from ..checks import Checker
 from ..health import index_ready
 from ..index import RulesIndex
 from ..server import build_server
-from . import accounts, tools
+from . import accounts, dev, tools
 from .accounts import Account, Limits, NameRefused
 from . import oauth
 from .auth import GOOGLE_ISSUER, GitHubClient, GoogleClient, Signer, SignInError, pkce_pair
@@ -109,17 +117,26 @@ class ContributeConfig:
     github_app_installation_id: str | None = None
     github_app_private_key: str | None = None
     trusted_client_hosts: tuple[str, ...] = oauth.TRUSTED_CLIENT_HOSTS
+    # The test mode (DEV_NO_AUTH, dev.py): no sign-in, and without the App,
+    # requests are written to `dev_filed_dir`.
+    dev_no_auth: bool = False
+    dev_filed_dir: str | None = None
 
     def __post_init__(self) -> None:
         self.public_url = self.public_url.rstrip("/")
         url = urlsplit(self.public_url)
         if url.scheme not in ("https", "http") or not url.netloc or url.path or url.query:
             raise ValueError("PUBLIC_URL must be a scheme and host, like https://rules.example.org")
+        if self.dev_no_auth and not dev.is_loopback_url(self.public_url):
+            raise ValueError(
+                "DEV_NO_AUTH turns sign-in off: it runs only with PUBLIC_URL on localhost, 127.0.0.1 or [::1], "
+                f"not {self.public_url}"
+            )
         if url.scheme == "http" and self.cookie_secure:
             raise ValueError("PUBLIC_URL is http: set COOKIE_SECURE=0 (for localhost only)")
         if len(self.session_secret) < 32:
             raise ValueError("SESSION_SECRET must be at least 32 characters")
-        if not (self.google_client_id and self.google_client_secret):
+        if not self.dev_no_auth and not (self.google_client_id and self.google_client_secret):
             raise ValueError("GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are needed")
         app = (self.github_app_id, self.github_app_installation_id, self.github_app_private_key)
         if any(app) and not all(app):
@@ -139,6 +156,7 @@ class ContributeConfig:
     @classmethod
     def from_env(cls, env: dict[str, str] | None = None) -> "ContributeConfig":
         env = os.environ if env is None else env
+        dev_mode = dev_no_auth(env)
 
         def need(name: str) -> str:
             value = env.get(name, "")
@@ -146,28 +164,50 @@ class ContributeConfig:
                 raise ValueError(f"{name} is needed in contribute mode")
             return value
 
+        public_url = need("PUBLIC_URL")
+        data_dir = filed_dir = None
+        if dev_mode:
+            if not dev.is_loopback_url(public_url):
+                raise ValueError(
+                    "DEV_NO_AUTH turns sign-in off: it runs only with PUBLIC_URL on localhost, 127.0.0.1 or [::1], "
+                    f"not {public_url}"
+                )
+            data_dir = env.get("DATA_DIR") or tempfile.mkdtemp(prefix="labyrinthe-contribute-dev-")
+            os.makedirs(data_dir, exist_ok=True)
+            filed_dir = os.path.join(data_dir, "filed")
         return cls(
-            public_url=need("PUBLIC_URL"),
-            session_secret=need("SESSION_SECRET"),
-            google_client_id=need("GOOGLE_CLIENT_ID"),
-            google_client_secret=need("GOOGLE_CLIENT_SECRET"),
+            public_url=public_url,
+            # The test mode makes a new one at each start.
+            session_secret=(env.get("SESSION_SECRET") or secrets.token_urlsafe(48)) if dev_mode else need("SESSION_SECRET"),
+            google_client_id=env.get("GOOGLE_CLIENT_ID", "") if dev_mode else need("GOOGLE_CLIENT_ID"),
+            google_client_secret=env.get("GOOGLE_CLIENT_SECRET", "") if dev_mode else need("GOOGLE_CLIENT_SECRET"),
             github_client_id=env.get("GITHUB_CLIENT_ID") or None,
             github_client_secret=env.get("GITHUB_CLIENT_SECRET") or None,
             repo=env.get("REPO") or cls.repo,
-            db_path=env.get("DB_PATH") or cls.db_path,
+            db_path=env.get("DB_PATH") or (os.path.join(data_dir, "contribute.sqlite") if data_dir else cls.db_path),
             # The version ships with terms.md: a new text means a new
             # TERMS_VERSION in this file, never an environment variable.
-            accepting=not terms_text().startswith("DRAFT")
+            # The test mode implies ALLOW_DRAFT_TERMS.
+            accepting=dev_mode
+            or not terms_text().startswith("DRAFT")
             or env.get("ALLOW_DRAFT_TERMS", "").strip() == "1",
             max_requests_per_day=int(env.get("MAX_REQUESTS_PER_DAY") or accounts.PER_DAY),
-            cookie_secure=env.get("COOKIE_SECURE", "1").strip().lower() not in ("0", "false", "no"),
+            cookie_secure=env.get("COOKIE_SECURE", "0" if dev_mode and public_url.startswith("http:") else "1").strip().lower()
+            not in ("0", "false", "no"),
             github_app_id=env.get("GITHUB_APP_ID") or None,
             github_app_installation_id=env.get("GITHUB_APP_INSTALLATION_ID") or None,
             github_app_private_key=private_key(env),
             trusted_client_hosts=tuple(h.strip().lower() for h in env["TRUSTED_CLIENT_HOSTS"].split(",") if h.strip())
             if "TRUSTED_CLIENT_HOSTS" in env
             else oauth.TRUSTED_CLIENT_HOSTS,
+            dev_no_auth=dev_mode,
+            dev_filed_dir=filed_dir,
         )
+
+
+def dev_no_auth(env) -> bool:
+    """Whether the environment asks for the test mode (DEV_NO_AUTH=1)."""
+    return env.get("DEV_NO_AUTH", "").strip().lower() in ("1", "true", "yes")
 
 
 def private_key(env) -> str | None:
@@ -208,6 +248,7 @@ table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid #ddd; padding: .25rem .5rem; text-align: left; vertical-align: top; }
 .terms { border: 1px solid #ddd; padding: 0 1rem; }
 pre.draft-text { white-space: pre-wrap; border: 1px solid #ddd; padding: .5rem 1rem; background: #fafafa; }
+.test-mode { margin: 0 0 1rem; padding: .5rem 1rem; background: #b00020; color: #fff; font-weight: bold; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 """
 
@@ -331,8 +372,16 @@ class Contribute:
             if config.filing
             else None
         )
+        # The test mode without the App: requests are written to files.
+        self.dry_run = (
+            dev.DryRunGitHub(
+                config.dev_filed_dir or os.path.join(os.path.dirname(os.path.abspath(config.db_path)), "filed"), config.public_url
+            )
+            if config.dev_no_auth and not config.filing
+            else None
+        )
         self.filer = Filer(
-            self.db, self.drafts, self.github_app, config.terms_version, self.limits, config.accepting, f"{config.public_url}{ACCOUNT}"
+            self.db, self.drafts, self.github_app or self.dry_run, config.terms_version, self.limits, config.accepting, f"{config.public_url}{ACCOUNT}"
         )
         # __Host-: only this host can set them (not a sibling subdomain), on
         # path "/".
@@ -340,6 +389,23 @@ class Contribute:
         self.session_cookie = f"{prefix}lc_session"
         self.admin_cookie = f"{prefix}lc_admin"
         self.flow_cookie = f"{prefix}lc_flow"
+        # The test mode's account: what /contribute/mcp acts as without a token.
+        self.dev_account_id = self.dev_account() if config.dev_no_auth else None
+
+    def dev_account(self) -> int:
+        """The test mode's account (dev.DEV_EMAIL), created with a name and
+        the current terms agreed, so that it can send at once."""
+        account, _ = accounts.sign_in(self.db, dev.DEV_PROVIDER, dev.DEV_EMAIL, dev.DEV_EMAIL, key=self.marker_key)
+        if not account.name:
+            for name in (dev.DEV_NAME, f"{dev.DEV_NAME} {account.id}"):
+                try:
+                    accounts.set_name(self.db, account.id, name)
+                    break
+                except NameRefused:
+                    continue
+        if account.terms_version != self.config.terms_version:
+            accounts.agree_terms(self.db, account.id, self.config.terms_version)
+        return account.id
 
     # --- cookies, sessions and CSRF ---
 
@@ -358,6 +424,10 @@ class Contribute:
         return account, token if account else ""
 
     def admin_of(self, request: Request) -> tuple[str | None, str]:
+        if self.config.dev_no_auth:
+            # The test mode: any signed-in session may use the admin page.
+            account, token = self.account_of(request)
+            return (f"{account.email} (test mode)", token) if account else (None, "")
         token = request.cookies.get(self.admin_cookie, "")
         row = accounts.session(self.db, token, "admin")
         return (row["admin_login"], token) if row else (None, "")
@@ -417,6 +487,8 @@ class Contribute:
     # --- Google sign-in ---
 
     async def signin(self, request: Request) -> Response:
+        if self.config.dev_no_auth:
+            return self.dev_signin_page(self.safe_next(request.query_params.get("next")))
         state, nonce = secrets.token_urlsafe(32), secrets.token_urlsafe(32)
         verifier, challenge = pkce_pair()
         try:
@@ -428,6 +500,71 @@ class Contribute:
         response = RedirectResponse(url, status_code=302)
         self.set_cookie(response, self.flow_cookie, self.signer.dumps("flow", flow), max_age=600)
         return response
+
+    # --- the test mode's sign-in (dev.py): a local form, no Google ---
+
+    def dev_signin_page(self, next: str, email: str = dev.DEV_EMAIL, error: str | None = None) -> Response:
+        # There is no session yet: the form's CSRF token is keyed to a random
+        # value in the flow cookie.
+        flow = secrets.token_urlsafe(32)
+        body = (
+            (notice(error) if error else "")
+            + "<p>This server runs in test mode: sign in as anyone, with no password. "
+            f"{h(dev.DEV_EMAIL)} is the account the MCP endpoint acts as.</p>"
+            + form(
+                "/contribute/signin",
+                self.csrf(flow),
+                f'<p><label>Sign in as <input type="text" name="email" value="{h(email)}" required maxlength="254"></label></p>'
+                "<p><label>Credited name (optional: set now if the account has none) "
+                f'<input type="text" name="name" maxlength="{accounts.NAME_MAX}"></label></p>'
+                '<p><label><input type="checkbox" name="agree" value="yes"> Agree the current terms now</label></p>'
+                f'<input type="hidden" name="next" value="{h(next)}">',
+                "Sign in",
+            )
+        )
+        response = page("Sign in (test mode)", body, 400 if error else 200)
+        self.set_cookie(response, self.flow_cookie, flow, max_age=600)
+        return response
+
+    async def dev_signin(self, request: Request) -> Response:
+        fields = await self.checked_form(request, request.cookies.get(self.flow_cookie, ""))
+        if fields is None:
+            return self.forbidden()
+        nxt = self.safe_next(fields.get("next"))
+        email = fields.get("email", "").strip().lower()
+        if not re.fullmatch(r"[^@\s]{1,64}@[^@\s]{1,189}", email):
+            return self.dev_signin_page(nxt, email, "Sign in as an email-like name, such as dev@localhost.")
+        account, created = accounts.sign_in(self.db, dev.DEV_PROVIDER, email, email, key=self.marker_key)
+        if created:
+            log.info("test mode: account %d created", account.id)
+        name = fields.get("name", "").strip()
+        if name and not account.name and not account.suspended:
+            try:
+                accounts.set_name(self.db, account.id, name)
+            except NameRefused as e:
+                return self.dev_signin_page(nxt, email, str(e))
+        if fields.get("agree") == "yes" and account.terms_version != self.config.terms_version:
+            accounts.agree_terms(self.db, account.id, self.config.terms_version)
+        account = accounts.get(self.db, account.id)
+        old = request.cookies.get(self.session_cookie)
+        if old:
+            accounts.end_session(self.db, old)
+        token = accounts.create_session(self.db, ACCOUNT_SESSION_TTL, account_id=account.id)
+        target = nxt
+        if account.missing(self.config.terms_version):
+            target = ACCOUNT if target == ACCOUNT else f"{ACCOUNT}?{urlencode({'next': target})}"
+        response = RedirectResponse(target, status_code=303)
+        self.set_cookie(response, self.session_cookie, token, ACCOUNT_SESSION_TTL)
+        self.clear_cookie(response, self.flow_cookie)
+        return response
+
+    async def dev_filed(self, request: Request) -> Response:
+        """A request the test mode wrote to a file instead of filing it."""
+        number = request.path_params["number"]
+        text = self.dry_run.read(int(number)) if self.dry_run and number.isdigit() and len(number) < 10 else None
+        if text is None:
+            return PlainTextResponse("No such request.", status_code=404)
+        return PlainTextResponse(text)
 
     def _flow(self, request: Request, provider: str) -> dict | None:
         flow = self.signer.loads("flow", request.cookies.get(self.flow_cookie))
@@ -481,7 +618,9 @@ class Contribute:
                 "Your contributor account",
                 "<p>Sign in to suggest changes to the rulebooks' wording or report a problem. "
                 "We keep your Google account's id and email address, never a password.</p>"
-                '<p><a href="/contribute/signin">Sign in with Google</a></p>',
+                '<p><a href="/contribute/signin">Sign in'
+                + (" (test mode)" if self.config.dev_no_auth else " with Google")
+                + "</a></p>",
             )
         return self.render_account(account, token, saved=request.query_params.get("saved"), next=self.next_of(request.query_params.get("next")))
 
@@ -633,6 +772,8 @@ class Contribute:
         return page("Rules committee", notice("GitHub sign-in isn't configured on this server."), 503)
 
     async def admin_signin(self, _: Request) -> Response:
+        if self.config.dev_no_auth:
+            return self.signin_first(ADMIN)
         if not self.github:
             return self._no_github()
         state = secrets.token_urlsafe(32)
@@ -665,6 +806,12 @@ class Contribute:
 
     async def admin_page(self, request: Request) -> Response:
         login, token = self.admin_of(request)
+        if not login and self.config.dev_no_auth:
+            return page(
+                "Rules committee",
+                "<p>Test mode: any signed-in account may use this page.</p>"
+                f'<p><a href="/contribute/signin?{h(urlencode({"next": ADMIN}))}">Sign in (test mode)</a></p>',
+            )
         if not login:
             return page(
                 "Rules committee",
@@ -704,7 +851,7 @@ class Contribute:
         )
         body = (
             (notice(error) if error else "")
-            + f"<p>Signed in with GitHub as {h(login)}. Email addresses are for the committee only.</p>"
+            + f"<p>Signed in {'' if self.config.dev_no_auth else 'with GitHub '}as {h(login)}. Email addresses are for the committee only.</p>"
             + "<h2>Accounts</h2>"
             + table
             + form(f"{ADMIN}/signout", csrf, "", "Sign out")
@@ -753,7 +900,7 @@ class Contribute:
             return self.forbidden()
         accounts.end_session(self.db, token)
         response = RedirectResponse(ADMIN, status_code=303)
-        self.clear_cookie(response, self.admin_cookie)
+        self.clear_cookie(response, self.session_cookie if self.config.dev_no_auth else self.admin_cookie)
         return response
 
     # --- an assistant's authorization (oauth.py): the consent page ---
@@ -873,7 +1020,16 @@ class Contribute:
         return page("Sent", notice("Sent to the rules committee. Thank you.", ok=True) + f'<p><a href="{h(filed.url)}">Follow it on GitHub</a></p>')
 
     def routes(self) -> list[Route]:
+        dev_routes = (
+            [
+                Route("/contribute/signin", self.dev_signin, methods=["POST"]),
+                Route("/contribute/dev/filed/{number}", self.dev_filed, methods=["GET"]),
+            ]
+            if self.config.dev_no_auth
+            else []
+        )
         return [
+            *dev_routes,
             *oauth.routes(self.provider),
             Route(f"{oauth.OAUTH}/consent", self.consent_page, methods=["GET"]),
             Route(f"{oauth.OAUTH}/consent", self.consent, methods=["POST"]),
@@ -897,6 +1053,24 @@ class Contribute:
         ]
 
 
+def warn_test_mode(config: ContributeConfig) -> None:
+    """The test mode's loud warning at start."""
+    rule = "!" * 72
+    filing = (
+        f"FILING FOR REAL: the GitHub App files requests on {config.repo}."
+        if config.filing
+        else f"Nothing is sent to GitHub: requests are written to {config.dev_filed_dir or 'DATA_DIR/filed/'}."
+    )
+    for line in (
+        rule,
+        "TEST MODE (DEV_NO_AUTH=1): sign-in is OFF. Anyone who reaches this server acts as any account.",
+        f"For this computer only: {config.public_url}. Never in production.",
+        filing,
+        rule,
+    ):
+        log.warning(line)
+
+
 MCP_MAX_BODY = 256 * 1024  # a draft carries a part's whole new wording, and a note
 
 
@@ -910,18 +1084,31 @@ def create_contribute_app(
     http = http or httpx.AsyncClient(timeout=10.0, follow_redirects=False)
     contribute = Contribute(index, config, http, checker)
     public = config.public_url
+    dev_mode = config.dev_no_auth
+    if dev_mode:
+        warn_test_mode(config)
 
+    # The test mode takes requests without a token (as the dev account), so
+    # the endpoint asks for none; the authorization server stays.
+    auth = (
+        {}
+        if dev_mode
+        else {
+            "token_verifier": ProviderTokenVerifier(contribute.provider),
+            "auth": AuthSettings(
+                issuer_url=oauth.issuer(public),
+                resource_server_url=oauth.resource(public),
+                required_scopes=[oauth.SCOPE],
+                validate_token_resource=True,
+            ),
+        }
+    )
     mcp = build_server(
         index,
-        more_instructions=tools.INSTRUCTIONS,
-        description="The Labyrinthe LRP rulebooks: read them, and suggest changes or report problems to the rules committee.",
-        token_verifier=ProviderTokenVerifier(contribute.provider),
-        auth=AuthSettings(
-            issuer_url=oauth.issuer(public),
-            resource_server_url=oauth.resource(public),
-            required_scopes=[oauth.SCOPE],
-            validate_token_resource=True,
-        ),
+        more_instructions=(dev.instructions(config.filing) + "\n\n" if dev_mode else "") + tools.INSTRUCTIONS,
+        description="The Labyrinthe LRP rulebooks: read them, and suggest changes or report problems to the rules committee."
+        + (" A TEST server." if dev_mode else ""),
+        **auth,
         # The input-required round trip's state, sealed with a key from
         # SESSION_SECRET (so a restart doesn't lose a question being asked)
         # and bound to the token's account.
@@ -940,6 +1127,7 @@ def create_contribute_app(
         f"{config.github_url}/{config.repo}/issues",
         contribute.limits,
         trusted_client=lambda client_id: contribute.provider.client_trusted(client_id, config.trusted_client_hosts),
+        dev_account_id=contribute.dev_account_id,
     )
     app = mcp.streamable_http_app(
         streamable_http_path=oauth.MCP_PATH,
@@ -973,7 +1161,7 @@ def create_contribute_app(
 
     metrics.precreate_filing(config.max_requests_per_day, day_total)
     gate = McpGate(app, names, path=oauth.MCP_PATH, max_body=MCP_MAX_BODY)
-    wrapped = SecurityHeaders(gate)
+    wrapped = SecurityHeaders(dev.Banner(gate, dev.BANNER_FILING if config.filing else dev.BANNER_DRY_RUN) if dev_mode else gate)
     wrapped.contribute = contribute  # type: ignore[attr-defined]
     wrapped.mcp = mcp  # type: ignore[attr-defined]
     return wrapped

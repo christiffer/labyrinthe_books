@@ -120,6 +120,8 @@ When the gates in §0 are met:
 
 ## 7. Developing locally
 
+To try it without any keys, use the test mode: `devbox run --config chat dev` serves `http://localhost:8001` with no sign-in (a local "Sign in as" form; MCP without a token) and writes each request to `build/dev-data/filed/` instead of filing it (`chat/README.md`, Running a test version locally). Point the site at it with `SUGGEST_URL=http://localhost:8001/contribute/suggest devbox run site --serve`. It runs only on localhost; never set `DEV_NO_AUTH` on the homelab. The rest of this section is for testing the real sign-in.
+
 ```sh
 devbox run rules-index                     # build/index/ with sources.json and sources/
 MODE=contribute INDEX_DIR=$PWD/build/index METRICS_PORT=0 DB_PATH=$PWD/build/contribute.sqlite \

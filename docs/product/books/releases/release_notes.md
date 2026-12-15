@@ -32,7 +32,7 @@ Each release lists what changed, grouped by book, with changes to the project it
 ## Business rules
 
 1. A proposal that changes shared text is listed under every book that prints it.
-2. *Planned in Suggestions:* A change that came from a suggestion or a report credits its contributor by the name it was sent under.
+2. *Planned in Suggestions:* A change that came from a suggestion or a report credits its contributor by the name it was sent under: "suggested by" for a suggestion, "reported by" for a report.
 
 ## Uses
 

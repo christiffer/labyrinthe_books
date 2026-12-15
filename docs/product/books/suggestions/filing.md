@@ -41,6 +41,8 @@ A sent suggestion or report is filed as a request on the rules committee's publi
 6. If the books have changed since the contributor read the passage, the committee reconciles the two when it takes the request up.
 7. A request shows what the contributor wrote as plain text, never as formatting, links or mentions.
 8. The rules committee can hide or remove a request that is spam or abuse, and deal with the open requests of an account it suspends.
+9. A suggested change can be turned into a proposal for the committee to review in one step, alone or added to another proposal that is still open. A report, or a suggestion that can no longer be applied, the committee writes up by hand.
+10. A request is published as soon as it is sent.
 
 ## Uses
 

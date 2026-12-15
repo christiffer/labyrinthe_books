@@ -276,6 +276,8 @@ def field_label(data: Any, keys: list[Any]) -> str:
                 state = "stats"
             elif k == "description" and pieces:
                 state = None  # "Level 3", not "Level 3, Description"
+            elif pieces and pieces[-1].startswith(humanise(k) + " ") and item_name(node) == pieces[-1]:
+                state = None  # "Tier Basic", not "Tier Basic, Tier"
             else:
                 pieces.append(humanise(k))
                 state = None
@@ -298,6 +300,7 @@ class Part:
     text: str  # the current wording, as Markdown
     heading: str | None  # a Markdown section's heading
     renameable: bool  # its heading may be renamed
+    books: list[str] = field(default_factory=list)  # the books that print it
 
 
 @dataclass
@@ -398,6 +401,7 @@ class Checker:
         self.map: dict[str, dict] = json.loads((self.dir / "sources.json").read_text(encoding="utf-8"))
         self.titles: dict[str, str] = {}
         self.entry_book: dict[str, str] = {}
+        self.also_in: dict[str, list[str]] = {}
         self.targets: set[str] = set()
         with open(self.dir / "entries.jsonl", encoding="utf-8") as f:
             for line in f:
@@ -405,6 +409,7 @@ class Checker:
                     e = json.loads(line)
                     self.titles[e["ref"]] = e["title"]
                     self.entry_book[e["ref"]] = e["book"]
+                    self.also_in[e["ref"]] = e.get("also_in", [])
                     self.targets.update([e["ref"], *e.get("aliases", [])])
         self.refs_in: dict[str, list[str]] = json.loads((self.dir / "refs_in.json").read_text(encoding="utf-8"))
         self.book_titles = {b["book"]: b["title"] for b in json.loads((self.dir / "books.json").read_text(encoding="utf-8"))}
@@ -412,14 +417,17 @@ class Checker:
         if not glossary.exists():
             glossary = self.dir / "glossary.md"
         self.glossary = parse_glossary(glossary.read_text(encoding="utf-8")) if glossary.exists() else []
-        # The books that print each file, and the targets of each part.
-        self.file_books: dict[str, set[str]] = defaultdict(set)
+        # The targets of each part, and the books that print it: those
+        # targets' books and the books that print the same entries (also_in).
+        # Per part, not per file: another book may print only a file's
+        # background (CLAUDE.md, Shared content).
         self.part_refs: dict[tuple[str, str | None], list[str]] = defaultdict(list)
+        self.part_books: dict[tuple[str, str | None], set[str]] = defaultdict(set)
         for ref, rec in self.map.items():
             for p in rec["parts"]:
-                self.file_books[p["file"]].update(rec["books"])
-                if "section" in p:
-                    self.part_refs[(p["file"], p["section"])].append(ref)
+                key = (p["file"], p.get("field", p.get("section")))
+                self.part_refs[key].append(ref)
+                self.part_books[key].update([self.entry_book.get(ref, ref.split(":")[0]), *self.also_in.get(ref, [])])
         self._validators: dict[Path, Any] = {}
         self._registry: referencing.Registry | None = None
 
@@ -468,6 +476,7 @@ class Checker:
         seen = Counter(part.label for part in parts)
         n: Counter = Counter()
         for part in parts:
+            part.books = sorted(self.printed_by(part))
             if seen[part.label] > 1:
                 n[part.label] += 1
                 part.label = f"{part.label} ({n[part.label]})"
@@ -564,7 +573,7 @@ class Checker:
         self.check_refs(ed, draft, parts, renames, err)
         self.warn_glossary(draft, warn)
         self.warn_renamed(ed, draft, parts, renames, warn)
-        self.warn_shared(draft, warn)
+        self.warn_shared(draft, parts, warn)
         return draft
 
     @staticmethod
@@ -726,14 +735,13 @@ class Checker:
                     continue  # a new or changed link: an error of its own
                 kept[m.group(1)] -= 1
                 target = m.group(1)
-                books = [target.split(":")[0]] if ":" in target else sorted(self.file_books.get(ch.file) or {ed.book})
+                books = [target.split(":")[0]] if ":" in target else sorted(self.printed_by(parts[ch.part]) or {ed.book})
                 for b in books:
                     ref = target if ":" in target else f"{b}:{target}"
                     if ref in targets or b not in self.book_titles:
                         continue  # a book not in the repository yet prints it as text
-                    why = ""
                     if ref in renames:
-                        why = f" This suggestion renames that heading, so its link would no longer lead anywhere. Keep the heading's wording, or report a problem to have the links changed with it."
+                        why = " This suggestion renames that heading, so its link would no longer lead anywhere. Keep the heading's wording, or report a problem to have the links changed with it."
                     else:
                         why = " Put the link back as it was."
                     err("broken-ref", f"The reference to “#{target}” in “{ch.label}” would lead nowhere in {self.book_title(b)}.{why}", ch.part)
@@ -767,11 +775,17 @@ class Checker:
             effect = "Their links would stop working until the committee updates them" if moved else "Their links still lead here, but may name the old heading"
             warn("renamed-referenced", f"Other text points to “{ch.heading_before}”, which this suggestion renames “{ch.heading_after}”: {names}. {effect}; it will be sent with this warning.", ch.part)
 
-    def warn_shared(self, draft: Draft, warn) -> None:
-        for path in draft.files:
-            books = sorted(self.file_books.get(path, ()), key=self.book_title)
+    def printed_by(self, part: Part) -> set[str]:
+        """The books that print a part."""
+        return self.part_books.get((part.file, part.field if part.field is not None else part.section), set())
+
+    def warn_shared(self, draft: Draft, parts: dict[int, Part], warn) -> None:
+        groups: dict[tuple[str, ...], list[PartChange]] = defaultdict(list)
+        for ch in draft.changes:
+            groups[tuple(sorted(self.printed_by(parts[ch.part]), key=self.book_title))].append(ch)
+        for books, chs in groups.items():
             if len(books) > 1:
-                labels = ", ".join(f"“{c.label}”" for c in draft.changes if c.file == path)
+                labels = ", ".join(f"“{c.label}”" for c in chs)
                 names = ", ".join(self.book_title(b) for b in books[:-1]) + f" and {self.book_title(books[-1])}"
                 warn("shared", f"The text of {labels} is printed in {len(books)} books: {names}. The change will appear in all of them.")
 

@@ -313,6 +313,23 @@ def test_error_broken_ref_in_the_draft(tmp_path):
     )
 
 
+def test_a_book_printing_only_the_background(tmp_path):
+    # The handbook prints Accurséd's background only: the description's
+    # same-book link needn't resolve there, and isn't shared with it.
+    root = tmp_path / "index"
+    shutil.copytree(FIXTURE, root)
+    schema = root / "sources/books/lib/schemas/power.schema.json"
+    schema.write_text(schema.read_text().replace('"title": {\n      "type": "string"\n    },', '"title": {\n      "type": "string"\n    },\n    "background": {\n      "type": "string"\n    },'))
+    spell = root / "sources/books/test-grimoire/data/spells/accursed.yaml"
+    spell.write_text(spell.read_text().replace("Curses the target.", "Curses the target, as [Frobnicate](#frobnicate).") + "background: An old curse.\n")
+    sources = root / "sources.json"
+    sources.write_text(sources.read_text().replace('"section": "assassin-s-eye"\n      }', '"section": "assassin-s-eye"\n      },\n      {\n        "file": "books/test-grimoire/data/spells/accursed.yaml",\n        "field": "background"\n      }'))
+    c = Checker.load(root)
+    assert [p.books for p in c.editable_parts("test-handbook:assassin-s-eye").parts] == [["test-handbook"], ["test-handbook"]]
+    d = c.apply("test-grimoire:accursed", [{"part": 0, "text": c.editable_parts("test-grimoire:accursed").parts[0].text + " Always."}])
+    assert d.ok and d.warnings == [], (d.errors, d.warnings)
+
+
 def test_error_too_long(checker):
     d = checker.apply("test-grimoire:spark-range", [{"part": 1, "text": "As Spark (Touch), at range. " + "Wombat words. " * 400}])
     e = only(d.errors, "too-long")

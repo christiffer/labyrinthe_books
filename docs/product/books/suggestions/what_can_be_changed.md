@@ -30,8 +30,8 @@ A suggestion changes words: an entry's text and its parts (a spell's range, a cl
 
 ## Business rules
 
-1. A suggestion can change the wording of an entry, a part of an entry, or a text section, with bold and italics.
-2. A suggestion can't add, remove, move or rename a book, chapter or entry, or change how the books look.
+1. A suggestion can change the wording of an entry, a part of an entry, or a text section, with bold and italics, and an entry's values: its costs, life, ranges and the cells of its tables.
+2. A suggestion can't add, remove, move or rename a book, chapter or entry, change a table's column headings or the fixed labels entries share, or change how the books look.
 3. A suggestion can rename a section heading within a text section. Pointers to it keep working, and when other text names it, the contributor is told which, since that wording still names the old heading.
 4. A passage set into a chapter's layout, rather than kept as text, can only be reported as a problem.
 5. Pointers to other passages, runes and text another book shares into a passage stay as they are: a suggestion changes the words around them, and a pointer's own words.

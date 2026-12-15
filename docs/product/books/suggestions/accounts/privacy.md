@@ -31,6 +31,7 @@ An account holds only what suggesting needs: who the contributor is (their email
 
 1. A contributor's email address is shown only to the rules committee.
 2. Closing an account deletes its details; suggestions and reports already sent stay on the public list, credited by the name they were sent under.
+3. When a suspended account, or one that has reached its limit, is closed, an anonymous marker is kept, without the email address or name, so that the suspension and the day's count apply again if the same person signs in again. It goes when the suspension is lifted and the day has passed.
 
 ## Uses
 

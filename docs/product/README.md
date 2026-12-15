@@ -106,7 +106,7 @@ Each page starts with a short block of facts: its name, its status, the mileston
       - [Navigation](books/site/navigation.md) `labyrinthe::books::site::navigation` (Existing)
       - [Search](books/site/search.md) `labyrinthe::books::site::search` (Existing)
       - [Speed](books/site/speed.md) `labyrinthe::books::site::speed` (Existing)
-    - [Rules in chat](books/chat/README.md) `labyrinthe::books::chat` (Planned · Rules in chat)
+    - [Rules in chat](books/chat/README.md) `labyrinthe::books::chat` (Planned · Rules in chat · changes planned in Suggestions)
       - [Connecting an assistant](books/chat/connecting.md) `labyrinthe::books::chat::connecting` (Planned · Rules in chat · changes planned in Suggestions)
       - [Finding rules](books/chat/finding.md) `labyrinthe::books::chat::finding` (Planned · Rules in chat)
       - [Reading an entry](books/chat/reading.md) `labyrinthe::books::chat::reading` (Planned · Rules in chat)

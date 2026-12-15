@@ -17,7 +17,7 @@ How to take Suggestions from merged code to contributors sending suggestions, an
 | --- | --- | --- | --- |
 | Product pages | — | #485 | what Suggestions is, rule by rule |
 | Architecture (and this runbook) | — | #558 | how it is built |
-| Request format, labels, issue forms | #560 | #569 | the issue a suggestion becomes; the `suggestion` and `problem report` labels (already created) |
+| Request format and labels | #560 | #569 | the issue a suggestion becomes; the `suggestion` and `problem report` labels (already created) |
 | Source map | #559 | #572 | which file and field each entry's words come from |
 | "Suggest an edit" links | #564 | #574 | the links on the site, behind `SUGGEST_URL` |
 | Contribute mode: accounts and sign-in | #561 | #576 | Google sign-in, accounts, terms, limits, the admin page |
@@ -58,12 +58,11 @@ Keep every secret out of the repository. Each goes into the homelab's Secret (st
 2. Generate a client secret. Keep both (`GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`).
 3. Who gets in: anyone GitHub says can push to, maintain or administer `christiffer/labyrinthe_books`, checked at each sign-in. To add or remove a committee member, change their access to the repository; an admin session lasts 8 hours at most.
 
-### 2.3 GitHub App (filing and `/take-up`) **(after #563 and #565)**
-1. GitHub → Settings → Developer settings → GitHub Apps → New: name "Labyrinthe suggestions", homepage the site, no webhook.
-2. Repository permissions: **Issues: read and write** (filing), **Contents: read and write** and **Pull requests: read and write** (`/take-up` opens branches and pull requests), Metadata: read. Nothing else, no account permissions.
-3. "Only on this account"; install it on `christiffer/labyrinthe_books` only.
-4. Generate a private key (a `.pem` file). Note the App ID and the installation ID.
-5. The homelab gets the App ID, installation ID and key (filing). The repository gets them as Actions secrets for `/take-up`, under the names #565 gives.
+### 2.3 Two GitHub Apps (filing, and `/take-up`) **(after #563 and #565)**
+Two Apps, so the key in the internet-facing pod can't push code. For each: GitHub → Settings → Developer settings → GitHub Apps → New, homepage the site, no webhook, "Only on this account", installed on `christiffer/labyrinthe_books` only, no account permissions; generate a private key (a `.pem` file) and note the App ID and installation ID.
+1. **Labyrinthe suggestions** (filing): Issues: read and write, Metadata: read. Nothing else. Its id, installation id and key go to the homelab (§3).
+2. **Labyrinthe take-up**: Contents, Pull requests and Issues: read and write, Metadata: read; no Workflows permission. Its id and key go into a GitHub environment (`take-up`) that only `main` may use, under the names #565 gives; never into the homelab.
+3. Branch protection on `main` must apply to the take-up App too (no bypass), so it can only open pull requests.
 
 ### 2.4 The session secret
 `openssl rand -hex 32`. Changing it later ends sign-ins in progress and makes open pages' forms fail once; signed-in sessions survive.
@@ -71,9 +70,9 @@ Keep every secret out of the repository. Each goes into the homelab's Secret (st
 ## 3. Homelab **(after #566 and #567)**
 
 In the homelab repository, as #567 sets out:
-1. **The Secret** `labyrinthe-contribute` in the `labyrinthe-chat` namespace, the homelab's usual way (sealed or SOPS), with: `SESSION_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, and (after #563) the GitHub App's id, installation id and private key.
+1. **The Secret** `labyrinthe-contribute` in the `labyrinthe-chat` namespace, the homelab's usual way (sealed or SOPS), with: `SESSION_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, and (after #563) the filing App's id, installation id and private key. Never the take-up App's.
 2. **Storage:** `chat/deploy/` brings a 1 Gi claim on `local-path` for `/data` (the database), so the pod stays on one node. Make sure the backup volume the nightly CronJob writes to is one the homelab's backups already cover.
-3. **Ingress:** `/contribute/` and `/.well-known/oauth-*` on `rules.christiffer.com` to the contribute Service, with its lower rate limit; everything else stays on reading.
+3. **Ingress:** `/contribute/` and `/.well-known/oauth-*` on `rules.christiffer.com` to the contribute Service, with the lower rate limit on the browser pages only (`/contribute/mcp` and `/contribute/oauth/token` keep reading's, since assistants share their vendor's addresses); everything else stays on reading.
 4. Argo CD syncs `chat/deploy/`. Check:
    - the `labyrinthe-contribute` pod is Running and Ready;
    - `curl -s https://rules.christiffer.com/readyz` still answers for reading;
@@ -101,10 +100,10 @@ When the gates in §0 are met:
 ## 6. Running it
 
 - **Spam or abuse:** suspend the account on `/contribute/admin` with a reason; close or label the issues it filed. A suspended account can still read and close its account, not suggest.
-- **A flood:** each account sends at most 20 a day, everyone together 200 (`MAX_REQUESTS_PER_DAY`). Lower it in the Deployment if needed.
+- **A flood:** each account sends at most 20 a day (3 in its first week), everyone together 200 (`MAX_REQUESTS_PER_DAY`); an alert fires at 80% of the total. Lower it in the Deployment if needed.
 - **New terms:** change `terms.md` (with the Club's agreement) and set a new `TERMS_VERSION`; every contributor agrees again before their next suggestion.
-- **Privacy requests:** a contributor closes their own account. If one asks the committee to, there is no admin button yet: delete the row with `sqlite3` in the pod (`DELETE FROM accounts WHERE id = …`) and their sessions go with it.
-- **Rotating secrets:** Google or GitHub client secrets: make a new one, update the Secret, restart the pod, delete the old one. The GitHub App key: generate a second key, update the Secret and the repository secret, delete the old key. `SESSION_SECRET`: see §2.4.
+- **Privacy requests:** a contributor closes their own account. If one asks the committee to, there is no admin button yet: don't edit the database by hand (the image has no `sqlite3`, and without the app's foreign keys a hand delete leaves sessions behind). Ask them to close it themselves, or add a "close this account" action to the admin page (it calls the same `accounts.close`).
+- **Rotating secrets:** Google or GitHub client secrets: make a new one, update the Secret, restart the pod, delete the old one. An App key: generate a second key, update the Secret (filing) or the `take-up` environment's secret, delete the old key. `SESSION_SECRET`: see §2.4.
 - **Backups and restore:** the CronJob writes a dated copy each night and keeps 14. To restore: scale the contribute Deployment to 0, copy the backup over `/data/contribute.sqlite` (and remove `-wal` and `-shm` files), scale back to 1.
 - **Alerts (after #566):** filings failing for 30 minutes (GitHub down, an expired key, the App uninstalled), or the last backup older than two days.
 - **Switching off:** unset `SUGGEST_URL` (the links go at the next release; to remove them sooner, re-run the release's site deploy), and scale the contribute Deployment to 0 (sign-in and filing stop at once; reading is unaffected).

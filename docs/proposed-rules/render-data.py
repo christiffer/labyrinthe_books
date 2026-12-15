@@ -19,11 +19,18 @@ def table_rows(lines):
 
 
 def ability(title, description, available, cost, maximum=None, table=None):
+    # A purchase cap belongs in the cost cell, on its own line. Some
+    # four-column source tables spell it out in a standalone sentence.
+    if cost.endswith("*") and not maximum:
+        match = re.search(r"\bMaximum (\d+) purchases\.", description)
+        if match:
+            maximum = match.group(1)
+            description = (description[:match.start()] + description[match.end():]).strip()
+    if maximum and maximum != "—":
+        cost = f"{cost}\n(Max {maximum})"
     stats = {"Available To": available, "Cost": cost}
     if table is not None:
         stats["Table"] = table
-    if maximum and maximum != "—":
-        stats["Max"] = maximum
     return {"title": title, "description": description, "stats": stats}
 
 

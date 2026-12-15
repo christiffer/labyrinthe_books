@@ -127,8 +127,10 @@ jobs:
     # The App's key is a secret of this environment, which only main may use.
     environment: take-up
     # One take-up of an issue at a time.
+    # Per issue; every "into:" run shares one group, so two take-ups aimed at
+    # the same pull request can't race on its branch.
     concurrency:
-      group: take-up-${{ github.event.issue.number }}
+      group: take-up-${{ contains(github.event.comment.body, 'into:') && 'into' || github.event.issue.number }}
       cancel-in-progress: false
     permissions:
       contents: read

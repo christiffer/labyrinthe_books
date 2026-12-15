@@ -102,15 +102,16 @@ spec:
           startupProbe:
             httpGet:
               path: /readyz
-              port: http
+              port: metrics
             periodSeconds: 2
             timeoutSeconds: 2
             failureThreshold: 8
-          # /readyz answers 503 when the index is empty.
+          # /readyz answers 503 when the index is empty. The health checks are on
+          # the internal port (metrics), which the ingress never routes to.
           readinessProbe:
             httpGet:
               path: /readyz
-              port: http
+              port: metrics
             periodSeconds: 10
             timeoutSeconds: 3
             failureThreshold: 3
@@ -120,7 +121,7 @@ spec:
           livenessProbe:
             httpGet:
               path: /healthz
-              port: http
+              port: metrics
             periodSeconds: 30
             timeoutSeconds: 5
             failureThreshold: 3

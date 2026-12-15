@@ -16,6 +16,7 @@ devbox run watch evolution-classes     # rebuild on change
 devbox run site                        # the web site -> build/site/ (HTML pages, PDFs, search index)
 devbox run site --serve                # build the site and serve it at http://localhost:1414
 devbox run site --watch                # rebuild the pages on change, live reload at :3000 (no search or PDFs)
+devbox run local [--no-build]          # everything on this computer: the site (:1414), Rules in chat (:8000/mcp), Suggestions in test mode (:8001)
 devbox run check                       # pre-commit on all files + build everything and the site, STRICT=1 (warnings fail)
 devbox run compare [ref]               # page-by-page diff of rendered PDFs vs ref (default origin/main)
 devbox run changes [ref] [book…]       # books with rules changes since ref highlighted -> build/changes/ (default: latest release tag)

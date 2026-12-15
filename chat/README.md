@@ -58,7 +58,14 @@ Try it with the MCP Inspector (`npx @modelcontextprotocol/inspector`, transport 
 
 ## Running a test version locally
 
-To try contributing without Google, GitHub or any keys, run the contribute mode in its **test mode** (`DEV_NO_AUTH=1`, `contribute/dev.py`):
+To try contributing without Google, GitHub or any keys, run the contribute mode in its **test mode** (`DEV_NO_AUTH=1`, `contribute/dev.py`).
+
+For everything at once, run `devbox run local` from the repository root (`scripts/local.sh`; `--no-build` serves what is already built). It serves:
+- the site at http://localhost:1414, with its "Suggest an edit" links and chat page;
+- Rules in chat at http://localhost:8000/mcp;
+- this test mode at http://localhost:8001.
+
+Ctrl-C stops them all. To run the test mode on its own:
 
 ```sh
 devbox run --config chat dev                # http://localhost:8001/contribute/account

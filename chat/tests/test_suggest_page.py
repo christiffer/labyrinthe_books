@@ -139,6 +139,11 @@ def test_a_link_cant_put_its_own_words_on_the_page(signed_in):
     # Checked again, it stays "another edition".
     r = check(signed_in, "/contribute/suggest?ref=test-grimoire:spark-touch&edition=email+us", **{"text-1": "A spark."})
     assert "You came from another edition" in r.text and "email us" not in r.text
+    # A local build's edition (git describe) is an edition, not other words.
+    r = signed_in.get("/contribute/suggest?ref=test-grimoire:spark-touch&edition=v26.12.3-14-gf965c28f-dirty")
+    assert "You came from edition v26.12.3-14-gf965c28f-dirty" in r.text
+    r = signed_in.get("/contribute/suggest?ref=test-grimoire:spark-touch&edition=v26.12.3-email-us")
+    assert "You came from another edition" in r.text and "email" not in r.text
     long = "test-grimoire:" + "a" * 70 + "-your-account-is-locked-email-us"
     r = signed_in.get(f"/contribute/suggest?ref={long}")
     assert r.status_code == 404 and "a" * 60 + "…" in r.text and "email-us" not in r.text

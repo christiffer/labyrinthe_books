@@ -4,6 +4,7 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 
 - `build.sh`: builds the books into `build/<book>.pdf` (`devbox run build`, `watch`).
 - `site.sh`: builds the web site into `build/site/` (`devbox run site`), with WebP copies of the covers and WOFF2 fonts in place of the originals (#172).
+- `local.sh`: stands everything up on this computer with one command (`devbox run local`; `--no-build` serves what is built): builds the site (its chat page and "Suggest an edit" links pointing at the local servers) and the rules index from it, then serves the site at http://localhost:1414, Rules in chat at http://localhost:8000/mcp and Suggestions in its test mode at http://localhost:8001 (`chat/dev.sh`), until Ctrl-C stops them all.
 - `env.sh`: settings and helpers `build.sh`, `site.sh` and `changes.sh` share (edition, date, font path, the book list in the order of `books/_order.yaml`, checked to be a list of groups that names every book once, and compiling several books at once).
 - `generate.sh`: writes each book's `data/_files.yaml` (`devbox run generate`).
 - `product.sh` and `product.py`: check the product architecture pages (`docs/product/`) against `docs/product/page.schema.json` and each other, and write their generated parts from their front matter (`devbox run product`; `--check` in CI and only reports).

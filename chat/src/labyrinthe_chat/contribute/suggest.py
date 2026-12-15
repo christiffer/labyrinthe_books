@@ -59,7 +59,9 @@ MAX_ALSO_LINE = 300
 MAX_ALSO_BOX = (rq.MAX_ALSO + 1) * MAX_ALSO_LINE
 # An edition as the site names it (vYY.MM.N); anything else in a link is
 # called "another edition", never echoed.
-EDITION = re.compile(r"v?[0-9]{2}\.[0-9]{2}\.[0-9]{1,4}")
+# A release tag, or a local build's `git describe` (v26.12.3-14-gf965c28f-dirty,
+# scripts/env.sh): letters, digits, dots and hyphens only, never free words.
+EDITION = re.compile(r"v?[0-9]{2}\.[0-9]{2}\.[0-9]{1,4}(?:-[0-9]{1,6}-g[0-9a-f]{4,40})?(?:-dirty)?")
 OTHER_EDITION = "other"
 # Why a passage can only be reported (product what_can_be_changed 4).
 LAYOUT = (

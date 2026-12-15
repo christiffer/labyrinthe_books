@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.4 · December 2026**
+**Working draft 0.5 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -11,7 +11,7 @@ A separate working book for proposed rules, additions, amendments and clarificat
 
 - Submit wording, screenshots, tables or notes; record the original source and retain it for verification.
 - Put each proposal under the book it belongs to. If it affects multiple books, keep one master proposal and cross-reference its ID in the other sections.
-- Preserve the proposed rules in full, including costs, levels, limits, exceptions and mechanical effects. Mark any unreadable or uncertain values for checking; never guess.
+- Preserve the proposed rules in full, including costs, levels, limits, exceptions and mechanical effects. Mark any unreadable or uncertain values for checking; never guess. Non-standard character-specific applications are evidence for proposals, not blanket approval. The photographed applications require the character to be named before use. Dashes in the transcribed tables indicate an unstated field, not unlimited purchases.
 - For amendments, identify the existing rule and specify whether the text is inserted, replaced or removed. Cite the target chapter, heading and repository path once known.
 - Check the proposal against existing rules, related abilities, terminology, duplicated/shared content and applicable data schemas.
 - Do not treat an editorial check or a GitHub pull request as rules approval. Record named Labyrinthe Club approval, date and the exact approved revision.
@@ -63,15 +63,30 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Five draft proposals await review.
+Twenty draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
 | NR-0001 | Bronze Golem | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0002 | Great Ogre | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0003 | Fire Demon | Evolution (Races) | Draft | 1 | Pending | — |
-| NR-0004 | Radiate Benefits | Evolution (Classes) — All Tables | Draft | 2 | Pending | — |
+| NR-0004 | Radiate Benefits | Evolution (Classes) — All Tables | Draft | 3 | Pending | — |
 | NR-0005 | Warrior subclasses – Lucky Dip Apps 2015 | En-Garde | Draft | 1 | Pending | — |
+| NR-0006 | Force of Destruction | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0007 | Arch-Mage | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0008 | Elder Fey | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0009 | Shadow Demon (Shadow Daimon) | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0010 | Snaga Hai | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0011 | High Elf | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0012 | Angel of War | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0013 | Winter Barbarian | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0014 | Orc Kallah — 2018 Lucky Dip | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0015 | Aligned Elf | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0016 | Rock Troll | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0017 | Iron Golem | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0018 | Stone Golem | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0019 | Ice Golem | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0020 | Ogre Magi | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -126,7 +141,7 @@ Target: `books/evolution-classes/`
 
 #### NR-0004 — Radiate Benefits
 
-**Draft · Revision 2 · Evolution (Classes) — Post-8th Abilities for All or Most.** Source: *Radiated Benefits.pdf*, p. 1, headed “2019 Xmas Lucky Dip”. The ability heading on the sheet is **Radiate Benefits**.
+**Draft · Revision 3 · Evolution (Classes) — Post-8th Abilities for All or Most.** Sources: *Radiated Benefits.pdf*, p. 1, headed “2019 Xmas Lucky Dip”, and photographed “2018 Xmas Lucky Dip” application shared 15 December 2026. Both use the heading **Radiate Benefits**. Shared abilities are listed once; the 2018 sheet adds I armour their spirit and They give me Power.
 
 Select the specific guild to which each purchase applies. These abilities function only while the purchasing character is on dungeon. The sheet states: “It is not possible to purchase the abilities multiple times, but purchases could be for different guilds.”
 
@@ -142,6 +157,7 @@ Select the specific guild to which each purchase applies. These abilities functi
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
+| I armour their spirit | All members of the chosen guild on dungeon, including the purchaser, gain +1 SAC. | ALL with a spirit | 180 |
 | I ward them from the Elements | The purchaser must be affected by magic. All members of the chosen guild on dungeon, including the purchaser, gain +1 MAC. | ALL affected by magic | 250 |
 
 ##### Table 9 (1501pts)
@@ -150,8 +166,24 @@ Select the specific guild to which each purchase applies. These abilities functi
 |---|---|---|---:|
 | They give me strength | Gain an additional 3 points of live to minus per other member of the chosen guild on dungeon. | ALL | 100 |
 | My resolve is stronger | Gain an additional level of resistance if on dungeon with another member of the chosen guild. | ALL | 100 |
+| They give me Power | Gain 1 additional power (Mana, Spirits or EP) per other member of the chosen guild on dungeon. | ALL | 100 |
 
-**Review question:** The starred innate is repeatable, to a printed maximum of 3. Does the sheet’s guild restriction require each purchase to name a different guild, or can repeats name the same guild?
+**Review question:** The starred innate is repeatable, to a printed maximum of 3. Does the sheet’s guild restriction require each purchase to name a different guild, or can repeats name the same guild? The right edge of the 2018 photograph is cropped; the four overlapping abilities retain the legible 2019 wording, including 6 points of live to minus for I will not let them die. Confirm these are identical across both years. Confirm whether the powerbase of They give me Power is chosen at purchase.
+
+#### NR-0007 — Arch-Mage
+
+**Draft · Revision 1 · Extension to Multi-Class Options.** Source: photographed non-standard abilities/class application, shared 15 December 2026. The published Arch-Mage currently ends at level 6 (edition 26.12.17, p. 44).
+
+Takes an additional multi-class slot.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Mana/innates continue. Gains +1 level of mana and casting, stacking only with published increases. Cannot leave the Wizard bracket except to Path Mancer. | 400 |
+| 8 | Mana/innates continue. Gains Advocacy in first colour (not dual colour): 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells of 13 mana or more. | +350 |
+
+**Post-8th:** May extend Advocacy to the second (or dual) colour for 150 points on Table 10; however, all spells not of the first or second colour cost +2 mana.
+
+**Review notes:** Clarify whether the +2 mana penalty applies only when extending Advocacy and how the extra slot interacts with current multi-class restrictions.
 
 ### Evolution (Races)
 
@@ -175,6 +207,8 @@ Target: `books/evolution-races/`
 | Post-8th Bronze Golem | Bronze Armour, stage 1 | The racial ¼ off solely physical now applies to any weapon blows that the golem’s own PAC applies to. | 75 | Not required | — |
 | Post-8th Bronze Golem | Bronze Armour, stage 2 | The ¼ off increases to ⅓ off. | 200 | 10 | — |
 
+**Duplicate source verified:** Additional photograph of the same application supplied 15 December 2026; no separate proposal added.
+
 **Review notes:** Richard confirmed that the level 8 threshold reads “Max AC”. Bronze Armour stage 1 does not require a table. Stage 2 retains the printed Table 10. Dashes mark fields not stated, not unlimited purchases.
 
 #### NR-0002 — Great Ogre
@@ -196,6 +230,8 @@ Target: `books/evolution-races/`
 | Ogres Feast | Once per day, lay out a small feast. It takes at least 5 minutes to consume and grants 24/24 flesh-and-blood healing. Up to 4 people may share it; divide the healing by the number taking part. | 40* | 10 | 3 |
 | Blubbery Form | Requires ½ effect blunt. Once per day for 5 minutes, the ogre is completely immune to blunt weapons (not pure). While active, its DAC is reduced to 0. | 100* | 10 | 2 |
 
+**Duplicate source verified:** Additional photograph of the same application supplied 15 December 2026; no separate proposal added.
+
 **Review notes:** Starred costs denote repeatable purchases, up to each listed maximum. The two level 8 abilities share the single +250 cost.
 
 #### NR-0003 — Fire Demon
@@ -215,7 +251,249 @@ Target: `books/evolution-races/`
 | Balrogs burn bright | Increase the Total Heal cap by 1. May only have total heals from this race or abilities related to this race. | 25 | 10 | 4 |
 | Infernal Fires | Once per day, enhance the level 4 Aura of defence: it now destroys supernatural weapons unless Master status. An opponent cannot strike the demon with unarmed combat unless completely immune to fire. Immunity to aura of defence still applies. | 100 | 11 | 1 |
 
+**Duplicate source verified:** Additional photograph of the same application supplied 15 December 2026; no separate proposal added.
+
 **Review notes:** Infernal Fires is the printed name for two distinct abilities. Confirm how to express “¼ levels”, “(100,1)” and the advanced-spell table limit before publication; the source notation has been retained.
+
+#### NR-0008 — Elder Fey
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Elder Fey application shared 15 December 2026. Published race ends at level 6 (edition 26.12.17, p. 157).
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Gains ½ effect from baneful flesh-and-blood effects. Gains an extra Minor Talent; it cannot be from an area in which a Minor Talent is already owned. | +200 |
+| 8 | Immunity to baneful flesh-and-blood effects. Gains an extra Major Talent; it cannot be from an area in which a Major Talent is already owned. | +350 |
+
+**Post-8th buy as:** May buy as many extra Minor Talents as desired at 75 points each and extra Major Talents at 125 points each. Cannot duplicate the same talent, but may buy innates of X multiple times for different innates.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Natural Talent – Magic | Must have a Minor and Major Magical Talent. Gains Utilise Magical Item if not already owned. | 40 | — | — |
+| Natural Talent – Spirit | Must have a Minor and Major Spiritual Talent. Gains Utilise Spirit Item of own alignment. | 125 | — | — |
+| Natural Talent – Earthpower | Must have a Minor and Major Earthpower Talent. Gains Utilise Earthpower Item. | 60 | — | — |
+| Natural Talent – Neuronic | Must have a Minor and Major Neuronic Talent. Gains Utilise Neuronic Item. | 60 | — | — |
+
+**Review notes:** Confirm how the additional talents interact with the published category and powerbase restrictions; no table is printed for the four Natural Talents.
+
+#### NR-0009 — Shadow Demon (Shadow Daimon)
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Shadow Demon application shared 15 December 2026. Published title is Shadow Daimon, which ends at level 6 (edition 26.12.17, p. 172).
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Mantic Shadow Strike ¼ levels (50,4). Gains magical Dark Elf innates by level of this race. | +175 |
+| 8 | Mantic Catalyptic Touch 8 levels, ¼ levels (120,2). Gains magical Drowe innates by level of this race. | +450 |
+
+**Post-8th buy as:** May buy double and triple innates for Dark Elf and Drowe innates; purchase separately for each set at published cost.
+
+**Absorb Darkness:** The Demon may draw a Darkness (Self, Range, magical or mantic) from its own racial powers. This takes 10 seconds and must start within 10 seconds of the Darkness being cast. This removes the Darkness.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Senseless Vision | As the Black Wizard Tables ability. | 100 | 10 | — |
+| Absorb Darkness – Healing | 1/day, cured 12/12 in a similar manner to Cure Serious, but the healing is of the same power as the Darkness. | 20 | 10 | 6 |
+| Absorb Darkness – Power | Must be a mana user with black as a colour and raw mana. 1/day, regains 6 mana. | 30 | — | 3 |
+| Absorb Darkness – Strength | 1/day, gains +12/4 temporary life for 5 minutes. | 20 | — | 3 |
+| Gloom | When casting a Darkness, can instead cause it to act as Twilight that only stops lights being used. If a mantic Darkness is used, the Twilight is mantic. Darkness may still freely be used in the area. | 75 | 10 | — |
+
+**Review notes:** Retain printed innate notation pending standardisation. No table is printed next to Power or Strength; confirm whether Table 10 applies to all Absorb Darkness options.
+
+#### NR-0010 — Snaga Hai
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Snaga Hai application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Disease from Blade Licks now functions as the miracle Black Death. From Sense Motion, gains Wanderer's Hunch except in daylight or supernatural light. Immunity to baneful diseases as Ratfolk. | +275 |
+| 8 | Now gains +4 DAC in darkness (from +3). Extra DAC in darkness above Max AC grants numerical reduction to a maximum of 6 points. Stacks with Combat Wary to a maximum of 12 points. Does not apply while raging or similar. | +175 |
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| +5 DAC in Darkness | From +4 DAC in darkness, now gains +5 DAC in darkness. | 50 | 9 | — |
+| +6 DAC in Darkness | From +5 DAC in darkness, now gains +6 DAC in darkness. | 50 | 9 | — |
+| Killer | Must be a base-class Pathfinder and multi-classed to 6th-level Assassin. Gains buy as 1st-class Assassin as if taking the class to 8th. If taking Assassin to 8th, can buy fully (including multi-classes) as a 1st-class Assassin. | 100 | 10 | — |
+| Sneaky | Must be a base-class Assassin and multi-classed to 6th-level Pathfinder. Gains buy as 1st-class Pathfinder as if taking the class to 8th. If taking Pathfinder to 8th, the sheet says can buy fully (including multi-classes) as a 1st-class Assassin. | 100 | 10 | — |
+| Plague Touched | While under a disease effect, regenerates 1/1 per 5 minutes. Can have one disease effect active per purchase. Always discerns as diseased. If subject to Cure Disease (even if not diseased), suffers 24/4 shock to the body per purchase (e.g. 3 purchases = 72/12). | 75 | 10 | 3 |
+
+**Review notes:** The final class in Sneaky is printed as Assassin; check whether Pathfinder was intended. Clarify interaction between baneful disease immunity and Plague Touched.
+
+#### NR-0011 — High Elf
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard High Elf application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | **Embrace the Magic:** ¼ levels. Grants complete immunity to spirits for 5 minutes (cf. Spirit Invisibility). Cannot be ended early. (50,2) | +50 |
+| 8 | **Embrace the Spiritual:** ¼ levels. Gains a full spirit for 5 minutes. Cannot be ended early. (80,1). The last point of live to minus, and life at each location before it is severed, can only be inflicted by magic OR spirit. Can still be killed by effects from other powerbases, but not damage. | +400 |
+
+**Post-8th buy as:** May buy innates of standard spells of own elven colour at 10 points per mana point. These innates are mantic.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Spiritual Heritage | Has a full spirit at all times. No longer suffers half-spirit restrictions regarding spiritual buy as/spirits. | 100 | 9 | — |
+| Understanding of Power | May buy mantic innates of advanced spells of own elven colour at 20 points per mana point, to a maximum spell level of current table × 1.5 (e.g. Table 10 allows 15 mana spells). Maximum 2 innates of each spell. For variable spells (e.g. Mass Teleport), purchase at base cost and fuel X by sacrificing base elven innates equal to the mana value. | 100 | 10 | — |
+| Elven Form | May learn Mana Form despite having a spirit. When cast it does not grant immunity to spirits; if cast mantically, the caster is only harmed by mantic effects. May be used with Understanding of Power to purchase mantic Mana Form innates. | 50 | 10 | — |
+
+**Review notes:** Check interaction of Elven Form, level 7 and 8 protections with current powerbase immunity rules.
+
+#### NR-0012 — Angel of War
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Angel of War application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Immunity to ageing. Weapons from level 6 now grant +1 Max Damage versus evil; this does not stack with Adrenal Surge, Holy Fury or similar temporary increases. | +200 |
+| 8 | Hand of Purity from Angel of War now also functions versus demonkind (using their level of resistance). Gains an innate Spirit Form as the goodly version of the miracle, including verbal, ¼ levels (100,2). | +300 |
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Light of War | 1/day, enhance a racial spiritual light so it functions as spiritual Bedazzle, but grants no SAC. | 50* | 10 | 3 |
+| Purity of the Light | Angel of War Cause Fears now affect evil of 8 levels and below. | 100 | 10 | — |
+| The Prospect of Hell | 1/day, enhance an Angel of War Cause Fear so affected targets actively seek to attack the Angel in any way they can instead of fleeing, seeing this as their only chance of survival. Immunity to fear still applies. | 40* | 9 | 2 |
+
+**Review notes:** Verify the small-print Spirit Form innate notation against a higher-resolution image before publication.
+
+#### NR-0013 — Winter Barbarian
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Winter Barbarian application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | From calculating life as an 8th-level human, now calculates it as 9th level. Gains See Through all forms of Blizzards and similar. | +100 |
+| 8 | Base life is now calculated as 10th level. Winter Elf and Winter Barbarian innates are liquidated into a mana pool equal to their total power. May cast any of the liquidated spells. Extra cold elven innates purchased also form part of this pool. | +700 |
+
+**Post-8th buy as:** Now buys as 1st-race tribal.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Adept of Cold | May buy ability to use the level 8 mana pool for published advanced cold spells not already known, costing 10 points per mana point of the spell. If in the Wizard bracket and already able to cast the spell, the cost is halved. | 75 | 10 | — |
+| Draw the Chill | 1/hour, healed by a damaging cold-based attack (not a weapon blow) equal to its damage before AC and reductions. Cannot heal fire-based damage. Each purchase increases uses per hour. | 125* | 10 | 4 |
+| Deep Freeze | 1/day, freezes self as the white spell, functioning despite normally being immune. After 5 minutes, if not harmed during that time, the Freeze ends and the user is completely healed (cf. Total Heal). Counts as a Total Heal for capping. | 80* | 10 | 3 |
+| Inner Chill | Regenerates 1/1 per 5 minutes, not from Dispels or fire. May buy double and triple regeneration as a 2nd-race Troll. | 150 | 10 | — |
+
+#### NR-0015 — Aligned Elf
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Aligned Elf application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Gains a third set of elven innates, affected by double and triple innates. Must be of the appropriate alignment and the colour may not be opposite to any held. | +175 |
+| 8 | Must have triple elven innates. Now has nine sets of elven innates, assigned across the three colours held, with at least one set in each colour (e.g. base innates in two colours and ×7 in one, or double in two and ×5 in the third). | +150 |
+
+**Post-8th buy as:** May purchase standard spell innates of own elven colours at 10 points per mana point.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Understanding of Magic | May buy advanced spell innates of own elven colours at 15 points per mana point, to maximum spell level of current table × 1.5 (e.g. Table 10 allows 15 mana spells). Maximum 2 innates of each spell. For variable spells (e.g. Mass Teleport), purchase at base cost and fuel X by sacrificing base elven innates equal to the mana value. | 100 | 10 | — |
+| Adept of Colour | Requires Understanding of Magic and Wizard bracket. May learn published advanced spells of own elven colours as specialists, from a teaching scroll. | 50 | 10 | — |
+| Attuned | As the Wizard ability My Dragon's Aid, applying to all three elven colours owned. | 100 | 9 | — |
+| Magic Embraced | 1/day for 5 minutes, gains ½ effect magic of one of own elven colours. If the Tables ½ effect is already owned, gains ¼ effect. | 60* | 9 | 3 |
+
+#### NR-0016 — Rock Troll
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Rock Troll points application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | +6 PAC (total) from Rock Troll. Innate PAC now applies versus pure weapons. May choose a second of Permanent, Fire or Spirit to regenerate; does not need to be in the relevant bracket for this choice. | +400 |
+| 8 | May now regenerate Fire, Spirit and Permanent wounds normally. Live to minus from Rock Troll now also applies to locations, increasing the amount of damage they need to take before being severed. | +200 |
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Back in the Game | While unconscious due to damage, regeneration becomes per minute, but the rate is halved. | 100 | 10 | — |
+| Enduring | Regeneration can now heal reductions in life, such as Diminish Spirit or Decrepitude. Cannot heal self-induced or voluntary life loss. | 125 | 10 | — |
+| Regen Boost | 1/day for 5 minutes, regeneration occurs per minute, not per 5 minutes. Ends if the character receives external healing. Counts as ½ a Total Heal for capping purposes. | 80 | 10 | 2 |
+| Regeneration Surge | 1/day, gains 15 minutes of regeneration instantly; cannot regenerate for an hour afterwards. Counts as ½ a Total Heal for capping purposes. | 80 | 10 | 2 |
+| Sleeping Troll | If the Troll rests for 5 minutes, then for as long as it follows the Greater Aware Med restrictions, regeneration is doubled after other calculations. | 100 | 11 | — |
+
+**Review notes:** The sheet prints no asterisk for Regen Boost or Regeneration Surge despite their stated maxima of 2. Retained as printed; confirm whether repeatable-cost notation should be added. The small-print level 7 cost appears to be +400; confirm against the original before approval.
+
+#### NR-0017 — Iron Golem
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Iron Golem application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Must have Fortitude. Worn armour partially melds with the golem and now grants innate PAC. Innate PAC (including armour via the above) now applies against all weapon blows (including pure). | +400 |
+| 8 | Cannot have any DAC. Any DAC purchased from the Tables now grants innate PAC instead. Innate PAC above Max AC now grants a numerical reduction to a maximum of 6 points. | +250 |
+
+**Post-6th Golem:** Fortitude — as the Tables ability. Cost: 150; Table 7.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Golemic Protection | Grants +1 innate PAC. | 60 | 10 | 3 |
+| Golemic Armour | The damage reduction from level 8 can now be increased to 9 points. | 200 | 12 | — |
+| Iron Fury | Gains 25% Rage at will versus magic. Once triggered, will attack anyone who casts magic at the golem. Lasts until the combat is over. | 200 | 10 | — |
+| True Iron Golem – Stage 1 | Armour is now melded with self, as per Minor Talent and weapons. | 50 | 10 | — |
+| True Iron Golem – Stage 2 | Worn armour now grants MAC equal to ¼ PAC value. | +150 | 10 | — |
+| True Iron Golem – Stage 3 | Worn armour now grants MAC equal to ½ PAC value. | +250 | 11 | — |
+
+**Review notes:** Check the precise published Minor Talent referenced by True Iron Golem Stage 1.
+
+#### NR-0018 — Stone Golem
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Stone Golem application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Must have Fortitude. Worn armour partially melds with the golem and now grants innate PAC. Innate PAC (including armour via the above) now applies against all weapon blows (including pure). | +400 |
+| 8 | Cannot have any DAC. Any DAC purchased from the Tables now grants innate PAC instead. Innate PAC above Max AC now grants a numerical reduction to a maximum of 6 points. | +250 |
+
+**Post-6th Golem:** Fortitude — as the Tables ability. Cost: 150; Table 7.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Golemic Protection | Grants +1 innate PAC. | 60 | 10 | 3 |
+| Golemic Armour | The damage reduction from level 8 can now be increased to 9 points. | 200 | 12 | — |
+| Statue Form | As published ability. | 150* | 10 | 2 |
+| Stone Form – Stage 1 | Grants ¼ off sharp. | 150 | 10 | — |
+| Stone Form – Stage 2 | Now gains ⅓ off sharp. | +150 | 11 | — |
+| Stone Form – Stage 3 | Now gains ½ off sharp. | +200 | 12 | — |
+| Stone Armour | Stone Form's reduction applies versus pure weapons that are sharp in nature (e.g. a pure sword). | 100 | 11 | — |
+
+**Review notes:** Stone Form fractions appear as ¼, ⅓ and ½; check these against higher-resolution source before publication.
+
+#### NR-0019 — Ice Golem
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Ice Golem application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Must have Fortitude. Worn armour partially melds with the golem and now grants innate PAC. Innate PAC (including armour via the above) now applies against all weapon blows (including pure). | +400 |
+| 8 | Cannot have any DAC. Any DAC purchased from the Tables now grants innate PAC instead. Innate PAC above Max AC now grants a numerical reduction to a maximum of 6 points. | +250 |
+
+**Post-6th Golem:** Fortitude — as the Tables ability. Cost: 150; Table 7.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Golemic Protection | Grants +1 innate PAC. | 60 | 10 | 3 |
+| Golemic Armour | The damage reduction from level 8 can now be increased to 9 points. | 200 | 12 | — |
+| Reflective Form | 1/day for 5 minutes, all ranged light-based attacks reflect back on their caster. Touch-range/melee blows that are purely light-based in nature have no effect on the golem. | 150* | 10 | 2 |
+| Inner Ice | Casting damage for at-will Snowball is reduced by 1 TBLP per purchase to a minimum of 0. | 30* | — | — |
+| Chilling Presence | Can cast the white spell Freeze, affecting 4 levels, at will (with full verbal) for 6 TBLP. | 75 | 10 | — |
+| Caller of Ice | Can buy innates of Glacier Field, Sheet of Ice and Boots of Ice at 10 points per mana point. | 75 | 10 | — |
+
+**Review notes:** No table or explicit maximum is printed for Inner Ice; its effect specifies a minimum of 0 TBLP.
+
+#### NR-0020 — Ogre Magi
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Ogre Magi points application shared 15 December 2026.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Shatter Magic ¼ levels (90,2). **Static Charge:** 1/hour, instead of being harmed by an electrical attack (not a weapon blow), is healed an amount equal to the damage it would inflict before AC and resistances (e.g. 24/4 for a Lightning Bolt). | +200 |
+| 8 | Static Charge can now be used twice per hour. Mass Blink 1/day (100,2). Extra mana per person must be fuelled by sacrificing other blue mana innates (e.g. a Shatter Range would allow 2 extra people to come). | +200 |
+
+**Post-8th buy as:** No longer limited in the number of standard blue spell innates that may be purchased.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Understanding of Magic | May purchase blue advanced spell innates at 15 points per mana point, to a maximum spell level of current table × 1.5 (e.g. Table 10 allows 15 mana spells). A maximum of 2 innates of each spell may be learnt. For a spell with a variable element (e.g. Mass Teleport), purchase at the base cost and fuel X by sacrificing base Ogre Magi innates equal to the mana value. | 100 | 10 | — |
+| More Magic | Understanding of Magic may now be used to purchase innates of the second colour, but only one innate of each spell may be owned. | +75 | 10 | — |
+| Static Feed | 1/day, Static Charge may be used at will for 5 minutes. Ends if the character receives any other healing, and Static Charge may not be used for 2 hours after the innate ends. | 75* | 10 | 2 |
+| Storm Conduit | 1/day for 5 minutes, all ranged lightning-based attacks targeting an individual within 20 feet of the Ogre Magi strike the Ogre Magi instead. If struck with any brown mana/earth-based damage in this time, the innate ends instantly. | 80* | 9 | 3 |
+
+**Review notes:** Preserve printed innate frequency/cost notation pending standardisation. Minor typographical errors (e.g. lighting, Ogre Magic) corrected without changing mechanics.
 
 ---
 
@@ -225,7 +503,38 @@ Target: `books/evolution-races/`
 
 Target: `books/at-the-sharp-end/`
 
-*No proposals recorded yet.*
+#### NR-0014 — Orc Kallah — 2018 Lucky Dip
+
+**Draft · Revision 1 · Kallah class variant and post-8th abilities.** Source: photographed 2018 Xmas Lucky Dip application shared 15 December 2026.
+
+Allows the player to start the following character at 4th level without the normal requirements of monster points/playing on a day, etc. Class: Kallah. Race: Orc. Life scale: as Orc Pathfinder. Notes: None.
+
+##### Table 0
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Wanderer | The character is not tied to a city, perhaps because its city spirit died or they were cast out by the other Kallah. Cannot ever have Local Lad or similar abilities. At the start of a dungeon, gains the city spirit benefits of the city closest to them; this might be a non-standard city at the referee's discretion. Must be the first ability purchased post-8th, but applies from 1st level. | Orc Kallah | 40 |
+
+##### Table 1
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Orcy Likes Biscuits | Can now eat and benefit from elven lembas (any sort, but not fairy) as an elf. Does not grant the ability to make it, only to eat it. | Orc Kallah | 60 |
+| Spare a Tribe, Mister? | Cannot belong to a tribe. At the start of a dungeon, if a tribe's Shaman, Witch Doctor, Druid or Chief is present, may beg to join (it need not be an Orc tribe) and count as a member of that tribe for the day if they agree. | Orc Kallah | 40 |
+
+##### Table 7
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Totem's Gift | Must be a Primal Scion. The character is blessed by their totem and draws more power from them than most. May multi-class to Primal Soul (1st to 6th level only), but must choose Predator or Prey, relevant to the character's tribal totem. | Orc Kallah | 50 |
+
+##### Table 8
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Power of the Gift | 1/day, may ritually destroy grulls in their begging bowl. Takes 30 seconds; for every 500 grulls destroyed gains 3/1 temporary life for 15 minutes, to a maximum of 24/8. Does not stack with supernaturally generated temporary life. Maximum 3 purchases. | Orc Kallah | 50* |
+
+**Review notes:** Confirm the title of Orcy Likes Biscuits from the small-print image, and whether the special 4th-level start is to be published as part of the class variant or treated as a Lucky Dip-only concession.
 
 ### The Druids Way
 
@@ -278,7 +587,7 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 
 **Well Equipped – Master Crafted Shield:** From the above, is now well equipped with Master status shield.
 
-**Review notes:** names and wording lightly standardised; check against current published abilities before approval.
+**Review notes:** Names and wording lightly standardised; check against current published abilities before approval. Duplicate source verified: additional photograph of the same application supplied 15 December 2026; no separate proposal added.
 
 ### Oraculum Insight
 
@@ -290,7 +599,19 @@ Target: `books/oraculum-insight/`
 
 Target: `books/wizards-grimoire/`
 
-*No proposals recorded yet.*
+#### NR-0006 — Force of Destruction
+
+**Draft · Revision 1 · Wizard Status.** Source: photographed non-standard abilities/class application shared 15 December 2026. Replaces a published Wizard Status.
+
+It is all about blowing things up, and it is never only meant to be the doors, but everyone inside as well.
+
+**Stage 1 — Cost: 60 · Table 1.** Gains 1 mana off directly damaging spells, or those spells that allow it (e.g. Chains of Fire). **Carrying On:** If casting a directly damaging spell, may cast the same spell at the same target using the spell's name as the verbal (e.g. Fire Blast). Must be cast within 2 seconds of the first casting.
+
+**Stage 2 — Cost: +80 · Table 5.** Carrying On now allows a second additional spell with the spell's name as the verbal. The spells may target the original target or anyone within 5 feet of them.
+
+**Stage 3 — Cost: +100 · Table 7.** Stage 1 mana reduction becomes Advocacy: 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells costing 13 mana or more. All other spells cost +2 mana and cantrips now cost 1 mana. Carrying On now allows a third spell using the spell's name as the verbal.
+
+**Review notes:** Confirm whether Stage 3 means a third additional spell (as implied by Stage 2), and how the two-second limit applies to subsequent castings.
 
 ### Words From Above
 

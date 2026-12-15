@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rules index: source map",
+  "description": "sources.json (scripts/source_map.py, #559): for every target (<book>:<slug>), the source files and fields its words come from.",
+  "type": "object",
+  "propertyNames": {
+    "pattern": "^[a-z0-9-]+:[^:\\s]+$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "parts",
+      "layout",
+      "renameable",
+      "books"
+    ],
+    "properties": {
+      "parts": {
+        "description": "Where the target's words are kept, in the order the book prints them.",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "file"
+          ],
+          "properties": {
+            "file": {
+              "description": "Relative to the repository root.",
+              "type": "string",
+              "pattern": "^books/[a-z0-9-]+/(data|text)/.+\\.(yaml|md)$"
+            },
+            "field": {
+              "description": "A data file's field: keys joined with dots, list items as [n].",
+              "type": "string",
+              "minLength": 1
+            },
+            "section": {
+              "description": "A Markdown file's section, by its heading's slug or id; null for the text before its first heading.",
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "field"
+              ]
+            },
+            {
+              "required": [
+                "section"
+              ]
+            }
+          ]
+        }
+      },
+      "layout": {
+        "description": "True when the target prints text but none of it comes from a data or text file: it can only be reported, not changed.",
+        "type": "boolean"
+      },
+      "renameable": {
+        "description": "True for a heading inside a Markdown file, which a suggestion may rename.",
+        "type": "boolean"
+      },
+      "books": {
+        "description": "Every book that prints one of the target's source files.",
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "uniqueItems": true
+      }
+    }
+  }
+}

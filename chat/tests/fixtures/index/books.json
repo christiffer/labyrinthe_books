@@ -1,0 +1,66 @@
+[
+  {
+    "book": "test-handbook",
+    "title": "The Test Handbook",
+    "url": "https://example.org/books/test-handbook/",
+    "pdf_url": "https://example.org/books/test-handbook/test-handbook-v99.01.1.pdf",
+    "chapters": [
+      {
+        "title": "Basics",
+        "url": "https://example.org/books/test-handbook/spells.html",
+        "sections": [
+          {
+            "ref": "test-handbook:wombats",
+            "title": "Wombats",
+            "level": 2,
+            "url": "https://example.org/books/test-handbook/spells.html#wombats"
+          },
+          {
+            "ref": "test-handbook:life-points",
+            "title": "Life Points",
+            "level": 3,
+            "url": "https://example.org/books/test-handbook/spells.html#life-points"
+          },
+          {
+            "ref": "test-handbook:mending",
+            "title": "Mending",
+            "level": 3,
+            "url": "https://example.org/books/test-handbook/spells.html#mending"
+          },
+          {
+            "ref": "test-handbook:assassin-s-eye",
+            "title": "Assassin's Eye",
+            "level": 2,
+            "url": "https://example.org/books/test-handbook/spells.html#assassin-s-eye"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "test-grimoire",
+    "title": "The Test Grimoire",
+    "url": "https://example.org/books/test-grimoire/",
+    "pdf_url": null,
+    "chapters": [
+      {
+        "title": "Spells",
+        "url": "https://example.org/books/test-grimoire/spells.html",
+        "sections": [
+          {
+            "ref": "test-grimoire:spells",
+            "title": "Spells",
+            "level": 2,
+            "url": "https://example.org/books/test-grimoire/spells.html#spells"
+          },
+          {
+            "ref": "test-grimoire:grey-spells",
+            "title": "Grey Spells",
+            "level": 3,
+            "url": "https://example.org/books/test-grimoire/spells.html#grey-spells"
+          }
+        ]
+      }
+    ]
+  }
+]

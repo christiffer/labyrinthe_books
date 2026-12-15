@@ -2,7 +2,7 @@
 fqn: labyrinthe
 title: Labyrinthe
 status: existing
-order: [books, architecture]
+order: [architecture, books]
 uses: []
 depends_on: []
 ---
@@ -16,7 +16,7 @@ depends_on: []
 | | |
 | --- | --- |
 | Status | Existing |
-| Sub-features | [`labyrinthe::books`](books/README.md)<br>[`labyrinthe::architecture`](architecture/README.md) |
+| Sub-features | [`labyrinthe::architecture`](architecture/README.md)<br>[`labyrinthe::books`](books/README.md) |
 
 ## Overview
 
@@ -65,45 +65,64 @@ Every page has the same sections:
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
 
-Each page starts with a short block of facts: its name, its status and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
+Each page starts with a short block of facts: its name, its status, the milestone that plans it (for planned work) and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
 
 ## Feature tree
 
 - [Labyrinthe](README.md) `labyrinthe` (Existing)
-  - [Labyrinthe rulebooks](books/README.md) `labyrinthe::books` (Existing)
+  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
+    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
+    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
+    - [Milestones](architecture/milestones.md) `labyrinthe::architecture::milestones` (Existing)
+    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)
+  - [Labyrinthe rulebooks](books/README.md) `labyrinthe::books` (Existing · changes planned in Rules in chat)
     - [Rules content](books/content/README.md) `labyrinthe::books::content` (Existing)
       - [Book catalogue](books/content/catalogue/README.md) `labyrinthe::books::content::catalogue` (Existing)
         - [Book groups](books/content/catalogue/groups.md) `labyrinthe::books::content::catalogue::groups` (Existing)
       - [Structured entries](books/content/entries/README.md) `labyrinthe::books::content::entries` (Existing)
         - [Entry order](books/content/entries/order.md) `labyrinthe::books::content::entries::order` (Existing)
+        - [Classes](books/content/entries/classes.md) `labyrinthe::books::content::entries::classes` (Existing)
+        - [Races](books/content/entries/races.md) `labyrinthe::books::content::entries::races` (Existing)
+        - [Powers](books/content/entries/powers.md) `labyrinthe::books::content::entries::powers` (Existing)
+        - [Post-8th abilities](books/content/entries/post_8th_abilities.md) `labyrinthe::books::content::entries::post_8th_abilities` (Existing)
+        - [Guilds, churches and factions](books/content/entries/guilds.md) `labyrinthe::books::content::entries::guilds` (Existing)
+        - [Social statuses](books/content/entries/statuses.md) `labyrinthe::books::content::entries::statuses` (Existing)
+        - [Multi-class costs](books/content/entries/cost_tables.md) `labyrinthe::books::content::entries::cost_tables` (Existing)
       - [Plain-text writing](books/content/writing.md) `labyrinthe::books::content::writing` (Existing)
       - [Content validation](books/content/validation.md) `labyrinthe::books::content::validation` (Existing)
-      - [Cross-references](books/content/cross_references/README.md) `labyrinthe::books::content::cross_references` (Existing)
+      - [Cross-references](books/content/cross_references/README.md) `labyrinthe::books::content::cross_references` (Existing · changes planned in Rules in chat)
         - [References in print](books/content/cross_references/in_print.md) `labyrinthe::books::content::cross_references::in_print` (Existing)
         - [References on the site](books/content/cross_references/on_the_site.md) `labyrinthe::books::content::cross_references::on_the_site` (Existing)
+        - [References in chat](books/content/cross_references/in_chat.md) `labyrinthe::books::content::cross_references::in_chat` (Planned · Rules in chat)
       - [Shared content](books/content/shared_content.md) `labyrinthe::books::content::shared_content` (Existing)
-      - [Glossary](books/content/glossary.md) `labyrinthe::books::content::glossary` (Existing)
+      - [Glossary](books/content/glossary.md) `labyrinthe::books::content::glossary` (Existing · changes planned in Rules in chat)
     - [Presentation](books/presentation/README.md) `labyrinthe::books::presentation` (Existing)
       - [House style](books/presentation/house_style.md) `labyrinthe::books::presentation::house_style` (Existing)
       - [Entry layouts](books/presentation/entry_layouts.md) `labyrinthe::books::presentation::entry_layouts` (Existing)
     - [Printed books](books/print/README.md) `labyrinthe::books::print` (Existing)
       - [Cover](books/print/cover.md) `labyrinthe::books::print::cover` (Existing)
       - [Index](books/print/index.md) `labyrinthe::books::print::index` (Existing)
-    - [Web site](books/site/README.md) `labyrinthe::books::site` (Existing)
+    - [Web site](books/site/README.md) `labyrinthe::books::site` (Existing · changes planned in Rules in chat)
       - [Navigation](books/site/navigation.md) `labyrinthe::books::site::navigation` (Existing)
       - [Search](books/site/search.md) `labyrinthe::books::site::search` (Existing)
       - [Speed](books/site/speed.md) `labyrinthe::books::site::speed` (Existing)
+    - [Rules in chat](books/chat/README.md) `labyrinthe::books::chat` (Planned · Rules in chat)
+      - [Connecting an assistant](books/chat/connecting.md) `labyrinthe::books::chat::connecting` (Planned · Rules in chat)
+      - [Finding rules](books/chat/finding.md) `labyrinthe::books::chat::finding` (Planned · Rules in chat)
+      - [Reading an entry](books/chat/reading.md) `labyrinthe::books::chat::reading` (Planned · Rules in chat)
+      - [Browsing the books](books/chat/browsing.md) `labyrinthe::books::chat::browsing` (Planned · Rules in chat)
+      - [Released rules](books/chat/editions.md) `labyrinthe::books::chat::editions` (Planned · Rules in chat)
+      - [Citations](books/chat/citations.md) `labyrinthe::books::chat::citations` (Planned · Rules in chat)
+      - [Fair use](books/chat/fair_use.md) `labyrinthe::books::chat::fair_use` (Planned · Rules in chat)
+      - [Availability](books/chat/availability.md) `labyrinthe::books::chat::availability` (Planned · Rules in chat)
+      - [Up to date](books/chat/freshness.md) `labyrinthe::books::chat::freshness` (Planned · Rules in chat)
     - [Change review](books/review/README.md) `labyrinthe::books::review` (Existing)
       - [Automatic checks](books/review/checks.md) `labyrinthe::books::review::checks` (Existing)
       - [Highlighted changes](books/review/highlighted_changes.md) `labyrinthe::books::review::highlighted_changes` (Existing)
       - [Preview](books/review/preview.md) `labyrinthe::books::review::preview` (Existing)
-    - [Releases](books/releases/README.md) `labyrinthe::books::releases` (Existing)
+    - [Releases](books/releases/README.md) `labyrinthe::books::releases` (Existing · changes planned in Rules in chat)
       - [Release notes](books/releases/release_notes.md) `labyrinthe::books::releases::release_notes` (Existing)
     - [Rulebook conversion](books/conversion/README.md) `labyrinthe::books::conversion` (Existing)
       - [Starting a book](books/conversion/new_book.md) `labyrinthe::books::conversion::new_book` (Existing)
       - [Transcription](books/conversion/transcription.md) `labyrinthe::books::conversion::transcription` (Existing)
       - [Proofreading](books/conversion/proofreading.md) `labyrinthe::books::conversion::proofreading` (Existing)
-  - [Product architecture](architecture/README.md) `labyrinthe::architecture` (Existing)
-    - [Feature pages](architecture/feature_pages.md) `labyrinthe::architecture::feature_pages` (Existing)
-    - [Feature map](architecture/feature_map.md) `labyrinthe::architecture::feature_map` (Existing)
-    - [Architecture audit](architecture/audit.md) `labyrinthe::architecture::audit` (Existing)

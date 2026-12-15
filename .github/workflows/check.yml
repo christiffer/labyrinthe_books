@@ -85,6 +85,14 @@ jobs:
           path: build/*.pdf
           if-no-files-found: ignore
 
+      - name: Upload the rules index
+        # What the chat server answers from (#504): build/index/.
+        uses: actions/upload-artifact@v7
+        with:
+          name: rules-index
+          path: build/index/
+          if-no-files-found: ignore
+
       - name: Upload the web site
         # Download and serve it to preview (search needs a web server):
         # unzip site.zip -d site && python3 -m http.server -d site

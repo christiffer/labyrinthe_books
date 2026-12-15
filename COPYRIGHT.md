@@ -9,13 +9,13 @@ The rules, the text and the artwork of the Labyrinthe rulebooks are © The Labyr
 - everything in each book's folder, `books/<book>/` (chapters, `text/`, `data/`, `assets/` and `book.yaml`);
 - `books/lib/assets/` (the Labyrinthe logo);
 - `GLOSSARY.md` (the setting's terms and names);
-- the PDFs and web site built from them.
+- the PDFs and web site built from them, and the rules index built from them (`rules-index-<version>.zip`, and the copy in the chat server's image).
 
 You may read them and build the books from this repository for your own use, but don't republish, sell or adapt them without the club's permission.
 
 ## Code: GNU GPL v3 or later
 
-Everything else (the build scripts in `scripts/`, the Typst template, components and helpers in `books/lib/`, the schemas, `books/site.typ`, the web site's stylesheet, CI workflows and tool configuration) is Copyright © 2025–2026 Chris Andrews and contributors, and licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).
+Everything else (the build scripts in `scripts/`, the chat server in `chat/`, the Typst template, components and helpers in `books/lib/`, the schemas, `books/site.typ`, the web site's stylesheet and its own pages' text in `books/lib/site/` (e.g. how to connect a chat assistant), CI workflows and tool configuration) is Copyright © 2025–2026 Chris Andrews and contributors, and licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).
 
 ## Third-party files
 

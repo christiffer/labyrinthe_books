@@ -1,0 +1,12 @@
+# Keeps one replica serving through node drains (the availability target,
+# product chat::availability).
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: labyrinthe-chat
+  namespace: labyrinthe-chat
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: labyrinthe-chat

@@ -2,7 +2,7 @@ The rules pertaining to the manufacture of Neuronic Shards and Crystals have bee
 
 A character can choose to either attempt to craft Focussing Crystals or Shards of neuronic power with their weekly make slot. They cannot mix and match these. Their powers are detailed below.
 
-**Neuronic Shards** are once ever innates of the bound neuronic power, in a similar manner to scrolls. These are not considered to be items for the relevant restrictions but could be considered to be wealth.
+**Neuronic Shards** are once ever innates of the bound neuronic power. These are not considered to be items for the relevant restrictions, in a similar manner to spiritual and magical scrolls, but could be considered to be wealth.
 
 When creating a Shard of neuronic power it must be one that the character gains from 1st to 8th level or forms part of the Active or Passive Trees. Obviously the character must have an innate of the power or the ability to use it ‘at will’ to bind it. The Shard may only contain a single neuronic innate.
 

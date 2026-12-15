@@ -19,21 +19,22 @@ depends_on: []
 
 ## Overview
 
-The books sorted into named groups of books that belong together, such as the core rules, the class books and the source books. Each group has a name, a short description and its books in reading order, and the groups themselves are in order, so the catalogue reads group by group.
+The books sorted into named groups of books that belong together: the core rules, the class books, the guilds and faiths, the source books and the supplements. Each group has a name and its books in reading order, and the groups themselves are in order, so the catalogue reads group by group.
 
 ## User stories
 
-- As a new player, I want the books grouped by what they are for, so that I can tell the rules I need to play from the background I can read later.
-- As a player of one kind of character, I want the class books together, so that I can find my class's book among them.
+- As a player, I want the books grouped by kind, such as the class books or the source books, so that I can find the one I need among many.
+- As a new player, I want the core rules in a group of their own, so that I can tell the books I need to play from those I can read later.
 - As a member of the rules committee, I want to decide which group a book belongs in and the order of the groups, so that the catalogue reflects how the club presents its rules.
 
 ## Business rules
 
 1. Every book belongs to exactly one group; a book in no group, or in two, is an error.
-2. A group has a name, a short description and at least one book.
-3. The groups are in a set order, and the books within a group are in a set order; together they give the catalogue's reading order.
+2. A group has a name, no two groups share one, and every group has at least one book.
+3. The groups are in a set order, and so are the books within each group; together they give the catalogue's order.
 4. Groups are one level deep: a group holds books, not other groups.
 5. Moving a book to another group, or renaming or reordering groups, changes no book's content.
+6. A new book joins the last group until a contributor moves it to the group it belongs in.
 
 ## Uses
 

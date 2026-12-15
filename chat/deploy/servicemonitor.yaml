@@ -1,0 +1,17 @@
+# Prometheus scrapes the server's metrics (docs/architecture/monitoring.md).
+# kube-prometheus-stack selects ServiceMonitors that have a `release` label.
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: labyrinthe-chat
+  namespace: labyrinthe-chat
+  labels:
+    release: kube-prometheus-stack
+spec:
+  selector:
+    matchLabels:
+      app: labyrinthe-chat
+  endpoints:
+    - port: metrics
+      path: /metrics
+      interval: 30s

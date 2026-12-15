@@ -3,7 +3,7 @@
 
 = Post-8th Abilities
 
-These abilities are available to “All” – which means any Neuronic Class, and “Racial” which means a Neuronic Race with a Neuronic Buy As, e.g. Silver Folk. No other race, even one with neuronics, may purchase these without specific written authority.
+These abilities are available to “All” – which means any Neuronic Class, and “Racial” which means a Neuronic Race with a Neuronic Buy As, e.g. Silver Folk. No other race, even one with neuronics, may purchase these without an appropriate non-standard ability stating that they can.
 
 A cost marked with an asterisk (e.g. 25pts\*) means the ability can be purchased any number of times.
 

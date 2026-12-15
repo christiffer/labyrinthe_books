@@ -1,0 +1,89 @@
+---
+fqn: labyrinthe::architecture::milestones
+title: Milestones
+status: existing
+milestones:
+  - id: rules_in_chat
+    title: Rules in chat
+    summary: Players ask their chat assistant about the rules, and it answers from the books themselves, quoting and linking them.
+uses:
+  - labyrinthe::architecture::feature_pages
+depends_on: []
+---
+
+<!-- The front matter and the Overview, User stories and Business rules sections are written by hand; the rest is generated from the front matter of every page by scripts/product.sh (devbox run product). -->
+
+# Milestones
+
+`labyrinthe::architecture::milestones`
+
+| | |
+| --- | --- |
+| Status | Existing |
+| Parent | [`labyrinthe::architecture`](README.md) |
+
+## Overview
+
+Work that is agreed but not built yet is described before it is built, in the same way as what exists, and grouped into milestones delivered in order. A planned feature names its milestone. A milestone that changes a feature which already exists, or comes in an earlier milestone, marks the rules it changes on that feature's page. This page lists the milestones, each with the features it adds and the features it changes.
+
+## User stories
+
+- As a product owner, I want planned work described before it is built, so that we agree on what it must do first.
+- As a contributor, I want to see what is coming and in what order, so that I build each piece on what is already there.
+- As a reader of the architecture, I want to tell what exists from what is planned, so that I don't rely on a feature that isn't there yet.
+
+## Business rules
+
+1. Each planned feature belongs to one milestone, and milestones are delivered in the order listed here.
+2. A feature relies only on features that exist or are planned in its own or an earlier milestone. A feature that a later milestone changes may rely on that milestone's features, for that change.
+3. A milestone's change to a feature that already exists, or comes in an earlier milestone, is written as business rules marked "Planned in" and the milestone's name, and the feature lists the milestone.
+4. A planned feature goes where it belongs in the hierarchy, under an existing feature when that is its home.
+5. When a milestone is delivered, its features become existing and its marks are removed, in the same proposal.
+
+## Uses
+
+Features it calls or builds on while it runs.
+
+- [`labyrinthe::architecture::feature_pages`](feature_pages.md): Feature pages
+
+## Depends on
+
+Features that must be delivered before it can be.
+
+None.
+
+## Used by
+
+Features that use or depend on this one.
+
+- [`labyrinthe::architecture::audit`](audit.md): Architecture audit
+
+## Milestones
+
+In delivery order, with the features each one adds and the features it changes.
+
+### Rules in chat
+
+Players ask their chat assistant about the rules, and it answers from the books themselves, quoting and linking them.
+
+Adds:
+
+- [`labyrinthe::books::content::cross_references::in_chat`](../books/content/cross_references/in_chat.md): References in chat (planned: Rules in chat)
+- [`labyrinthe::books::chat`](../books/chat/README.md): Rules in chat (planned: Rules in chat)
+- [`labyrinthe::books::chat::connecting`](../books/chat/connecting.md): Connecting an assistant (planned: Rules in chat)
+- [`labyrinthe::books::chat::finding`](../books/chat/finding.md): Finding rules (planned: Rules in chat)
+- [`labyrinthe::books::chat::reading`](../books/chat/reading.md): Reading an entry (planned: Rules in chat)
+- [`labyrinthe::books::chat::browsing`](../books/chat/browsing.md): Browsing the books (planned: Rules in chat)
+- [`labyrinthe::books::chat::editions`](../books/chat/editions.md): Released rules (planned: Rules in chat)
+- [`labyrinthe::books::chat::citations`](../books/chat/citations.md): Citations (planned: Rules in chat)
+- [`labyrinthe::books::chat::fair_use`](../books/chat/fair_use.md): Fair use (planned: Rules in chat)
+- [`labyrinthe::books::chat::availability`](../books/chat/availability.md): Availability (planned: Rules in chat)
+- [`labyrinthe::books::chat::freshness`](../books/chat/freshness.md): Up to date (planned: Rules in chat)
+
+Changes:
+
+- [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
+- [`labyrinthe::books::content::cross_references`](../books/content/cross_references/README.md): Cross-references
+- [`labyrinthe::books::content::glossary`](../books/content/glossary.md): Glossary
+- [`labyrinthe::books::site`](../books/site/README.md): Web site
+- [`labyrinthe::books::releases`](../books/releases/README.md): Releases

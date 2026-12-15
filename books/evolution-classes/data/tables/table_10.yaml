@@ -81,6 +81,24 @@
     Available To: Mancer
     Cost: "+50"
   description: Utilise solely spiritual items of own alignment [from spiritual side of mantic items].
+- title: Utilise Mantic Items (Magical)
+  index: Utilise Mantic Items (Magical)
+  stats:
+    Available To: Spiritual Mancer
+    Cost: 50
+  description: Fully utilise magical side of mantic items of own alignment
+- title: Utilise Magical Items
+  index: Utilise Magical Items
+  stats:
+    Available To: Spiritual Mancer
+    Cost: 50
+  description: Utilise solely magical items of own colour(s) [from magical side of mantic items].
+- title: Mantic Second Colour
+  index: Second Colour!Mantic
+  stats:
+    Available To: Mancer
+    Cost: 30
+  description: Make 2nd colour mantic, makes an existing second colour purchased before going mancer mantic - replaces the 130pt mantic second colour
 - title: Immunity to Power Drain
   index: Immunity!Power Drain
   stats:
@@ -98,4 +116,4 @@
   stats:
     Available To: All Power Users
     Cost: 60* (max 2)
-  description: 1/day gains the benefits of [Tempo of Battle](#en-garde:tempo-of-battle) (warrior ability) but it applies to all supernatural power ups that are active when used.
+  description: 1/day gains the benefits of [Tempo of Battle](#en-garde:tempo-of-battle) (warrior ability) but it applies to all published supernatural power ups that are active when used.

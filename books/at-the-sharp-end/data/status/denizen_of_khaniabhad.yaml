@@ -9,7 +9,7 @@ stages:
     cost: 50pts
     table: 1
     effects: |-
-      Is now Ostracised within Ishma.\
+      Is now [Ostracised](#basic-handbook:ostracised) within Ishma.\
       Pact with the Efreeti 1/day – With 30 seconds spent invoking the power can cast an Elemental spell of up to 4th level.
   - stage: "Two: Exile"
     cost: "+90pts"

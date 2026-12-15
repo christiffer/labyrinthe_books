@@ -5,7 +5,7 @@
 **Guild Founder:** Amora De’Ville & Gustav Thorenstein\
 **Centres of Religion:** Halgar
 
-**Pre-Requisites:** Priests or Lay Believers of Dead Heroes may be any alignment. Outlaws may not join without the high priest’s permission, and members who are Outlawed may not remain without his permission. No member of the church may act against the Empire of Glass as it is the current belief of the Church that this Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the High Priest. People belonging to other churches or who worship other deities may not join.
+**Pre-Requisites:** Priests or Lay Believers of Dead Heroes may be any alignment. [Outlaws](#basic-handbook:outlaw) may not join without the high priest’s permission, and members who are Outlawed may not remain without his permission. No member of the church may act against the Empire of Glass as it is the current belief of the Church that this Empire is essential and central to existence. All members must be from Primus and people from outside the Empire may only join with permission of the High Priest. People belonging to other churches or who worship other deities may not join.
 
 ### Ethos
 

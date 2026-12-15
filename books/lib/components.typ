@@ -4,13 +4,13 @@
 #import "theme.typ": accent, header-fill, retained-colour
 
 // The cells of one post-8th ability (`{title, index?, stats, description?}`,
-// post-8th-ability.schema.json) as an ability-table row: its Available To and
-// Cost stats in their columns, and its title in bold above the description,
-// with any other stat after it (e.g. Max), except T: the table number, which
-// the heading gives. A stat printed on several rows (a list, e.g. one Available
-// To and Cost per class) gives a row per item beside the one description. It
-// is indexed and a reference target under its title, or under its `index`
-// term with its table `t` and cost.
+// post-8th-ability.schema.json) as an ability-table row: its title in bold,
+// its description, with any other stat after it (e.g. Max), except T: the
+// table number, which the heading gives, then its Available To and Cost stats.
+// A stat printed on several rows (a list, e.g. one Available To and Cost per
+// class) gives a row per item beside the one title and description. It is
+// indexed and a reference target under its title, or under its `index` term
+// with its table `t` and cost.
 #let power-row(data, t) = {
   let as-list(v) = if type(v) == array { v } else { (v,) }
   let available = as-list(data.stats.at("Available To"))
@@ -20,58 +20,82 @@
     .stats
     .pairs()
     .filter(((label, _)) => label not in ("Available To", "Cost", "T"))
-  // An ability that is only a name has no description: its title alone.
   let desc = data.at("description", default: "")
-  // A description longer than about half a page may break across pages.
-  let description = block(breakable: desc.len() > 1500, {
+  // A word of the title wider than its narrow column ("[Tanashiwara]") may
+  // hyphenate; the others keep whole. (On the site, tables scroll instead.)
+  let name = context if target() == "html" { strong(data.title) } else {
+    layout(size => data
+      .title
+      .split(" ")
+      .map(w => if measure(strong(w)).width > size.width {
+        text(hyphenate: true, strong(w))
+      } else { strong(w) })
+      .join(" "))
+  }
+  let title = {
     if "index" in data {
-      anchor(data.index)
+      anchor(data.index, kind: "post-8th-ability")
       index[#data.index;; (*Table*: #t;; *Cost*: #cost.first())]
     } else {
-      anchor(data.title)
+      anchor(data.title, kind: "post-8th-ability")
       index(data.title)
     }
-    anchor-id(data)
-    strong(data.title)
-    if desc != "" {
-      linebreak()
-      prose(desc)
+    anchor-id(data, kind: "post-8th-ability")
+    name
+  }
+  // A description longer than about half a page may break across pages. An
+  // ability that is only a name has none: a dash shows the cell is empty on
+  // purpose.
+  let description = block(breakable: desc.len() > 1500, {
+    if desc != "" { prose(desc) } else if others.len() == 0 {
+      align(center)[—]
     }
     for (label, value) in others {
       parbreak()
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]
     }
   })
+  // A value may break before "(" and after "/", so that a long cost
+  // ("50pts*(Max 3)", "10pts/Spirit Point*") fits its narrow column.
+  let breakable(v) = (
+    str(v).replace("(", "\u{200B}(").replace("/", "/\u{200B}")
+  )
   // A single value beside several rows spans them all.
   let cell(values, i) = if values.len() == n {
-    (align(center, [#values.at(i)]),)
+    (align(center, breakable(values.at(i))),)
   } else if values.len() == 1 and i == 0 {
-    (table.cell(rowspan: n, align(center, [#values.first()])),)
+    (table.cell(rowspan: n, align(center, breakable(values.first()))),)
   } else if values.len() != 1 {
     panic(data.title + ": its Available To and Cost lists differ in length")
   } else { () }
   range(n)
     .map(i => (
+      ..if i == 0 {
+        (
+          table.cell(rowspan: n, title),
+          table.cell(rowspan: n, description),
+        )
+      },
       ..cell(available, i),
-      ..if i == 0 { (table.cell(rowspan: n, description),) },
       ..cell(cost, i),
     ))
     .flatten()
 }
 
-// A table of abilities to buy (a post-8th table): who may buy each, its
-// description and its cost. Each row is a post-8th ability (see power-row),
-// or the root-relative path of one's file (shared content, #161).
-// `t` is the table's name or number, for the index.
+// A table of abilities to buy (a post-8th table): each one's title, its
+// description, who may buy it and its cost. Each row is a post-8th ability
+// (see power-row), or the root-relative path of one's file (shared content,
+// #161). `t` is the table's name or number, for the index.
 #let ability-table(data, t) = {
-  let col_widths = (17%, 70%, 13%)
+  let col_widths = (19%, 53%, 16%, 12%)
   table(
     columns: col_widths,
     fill: header-fill,
     table.header(
       repeat: true,
-      align(center + horizon)[*Available To*],
+      align(center + horizon)[*Title*],
       align(center + horizon)[*Description*],
+      align(center + horizon)[*Available To*],
       align(center + horizon)[*Cost*],
     ),
     ..data
@@ -170,7 +194,7 @@
 // width and the others are as narrow as they can be. HTML keeps them upright.
 #let titled-table(data) = {
   if "title" in data {
-    heading(level: 3)[#data.title]
+    heading(level: 3, supplement: [table])[#data.title]
   }
   // The heading keeps with the next block; the note keeps with the table.
   if "note" in data {
@@ -220,8 +244,8 @@
 }
 
 #let class-entry(data) = {
-  heading(level: 2)[#data.title]
-  anchor-id(data)
+  heading(level: 2, supplement: [class])[#data.title]
+  anchor-id(data, kind: "class")
   // Background before the rules, kept apart so another book can print it on
   // its own (shared content, #161).
   if "background" in data {
@@ -362,8 +386,8 @@
 // A race or multi-race: title, alignment and life, description, level table,
 // notes and post-6th text. Every field but the title is optional.
 #let race-entry(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title]
-  anchor-id(data)
+  heading(level: heading-level, supplement: [race])[#data.title]
+  anchor-id(data, kind: "race")
   index(data.title)
   // The entry's own `###` sub-headings sit one level below it.
   let prose = prose.with(h1-level: heading-level - 1)
@@ -408,7 +432,9 @@
 // A race's post-8th ability table (`{title, prerequisite?, entries}`), headed
 // like every post-8th table: "Tribal Table 1 (0pts)".
 #let race-table(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title#if "prerequisite" in data [
+  heading(level: heading-level, supplement: [race-table])[#data.title#if (
+      "prerequisite" in data
+    ) [
       (#data.prerequisite)]]
   ability-table(data.entries, data.title)
 }
@@ -457,8 +483,8 @@
 // costs?}`), in the order the source prints it: description, rank tables or
 // stages, notes, costs. A stage's heading line gives its cost and table.
 #let status-entry(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title]
-  anchor-id(data)
+  heading(level: heading-level, supplement: [status])[#data.title]
+  anchor-id(data, kind: "status")
   index(data.title)
   let prose = prose.with(h1-level: heading-level - 1)
   prose(data.at("description", default: none))
@@ -546,8 +572,8 @@
 // or evocation, as printed: its title, its stats (Range, TBLP, Duration,
 // Immunities, … in the source's order) two to a row, then its description.
 #let power-entry(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title]
-  anchor-id(data)
+  heading(level: heading-level, supplement: [power])[#data.title]
+  anchor-id(data, kind: "power")
   index(data.title)
   // A stat printed on several rows is a list: one line per row.
   let stats = data
@@ -582,8 +608,8 @@
 // prerequisite line under its title, e.g. a Cities and Wilds archetype. The
 // prerequisite is in red italics, kept with the title and the description.
 #let feature-entry(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title]
-  anchor-id(data)
+  heading(level: heading-level, supplement: [feature])[#data.title]
+  anchor-id(data, kind: "feature")
   index(data.title)
   if "prerequisite" in data {
     block(sticky: true, below: 0.65em, text(
@@ -604,8 +630,8 @@
 // score", with any note in small type after it, then its description and its
 // stats ("Effect", "Upgrade") as labels beside their values, indented.
 #let levelled-entry(data, heading-level: 3) = {
-  heading(level: heading-level)[#data.title]
-  anchor-id(data)
+  heading(level: heading-level, supplement: [levelled])[#data.title]
+  anchor-id(data, kind: "levelled")
   index(data.title)
   let prose = prose.with(h1-level: heading-level - 1)
   let stats = data.at("stats", default: (:))
@@ -653,8 +679,8 @@
 // Output, Upkeep, …, or Crew, Starboard Flank, …, in the source's order), then
 // its description. Stat values are Markdown, so they can hold references.
 #let stat-entry(data, heading-level: 2) = {
-  heading(level: heading-level)[#data.title]
-  anchor-id(data)
+  heading(level: heading-level, supplement: [stat])[#data.title]
+  anchor-id(data, kind: "stat")
   index(data.title)
   let lines = data
     .at("stats", default: (:))
@@ -736,11 +762,11 @@
 }
 
 #let guild-entry(data, heading-level: 2) = {
-  heading(level: heading-level, retained-text(
+  heading(level: heading-level, supplement: [guild], retained-text(
     data.at("retained", default: false),
     text(data.title),
   ))
-  anchor-id(data)
+  anchor-id(data, kind: "guild")
   index(data.title)
   let prose = prose.with(h1-level: heading-level - 1)
   let label-block(body) = block(above: 1.2em, below: 0.65em, sticky: true, text(

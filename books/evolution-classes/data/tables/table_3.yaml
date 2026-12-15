@@ -101,7 +101,7 @@
     Available To: ALL
     Cost: 40*
   description: |-
-    Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master’s permission to buy this ability.\
+    Counts as a member of an open guild (chosen when purchased) that is not a Church for the purposes of guild specials. This does not allow the character to use guild items or claim guild benefits. Must have the guild master’s permission to buy this ability. You are bound by the guild's ethos and restrictions.\
     **N.B. This ability may never be set with ISP either permanent or temporary.**
 - title: 1st Resistance to Touch of Death and Suspend Life
   index: Resistance!Touch of Death/Suspend Life

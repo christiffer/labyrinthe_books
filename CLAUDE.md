@@ -26,9 +26,10 @@ devbox run magick <args>               # ImageMagick, from scripts/authoring/ (n
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
 devbox run proof <book> first-last     # build, then print the words that differ from those source pages
 devbox run targets <book> [regex]      # the reference targets (slugs) of a book; shared ones marked (×n)
+devbox run rules-index                 # the rules index for the chat server -> build/index/ (SITE_DIR: from a built site)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once). The books come in the order of `books/_order.yaml`, which must name every book: a missing or unknown one fails every build.
+`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once). The books come in the order of `books/_order.yaml`, a list of groups (`group`: its name, `books`: its books; the site lists the books under their group's name, #490), which must name every book once: a missing or unknown one fails every build.
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up. With `HEAD_DIR` it compares PDFs already built (as CI does with those of `check`) instead of building the working tree again; see its header.
 
@@ -51,7 +52,7 @@ books/
     site.css               the web site's stylesheet
     assets/labyrinthe.jpeg   the logo (labyrinthe.png: without its white ground, over cover art)
   site.typ                 the web site: every book as HTML (Typst bundle export)
-  _order.yaml              the books in order (site, full build); must list every book
+  _order.yaml              the books in groups, in order (site, full build); must list every book
   <book>/
     book.yaml              title, cover, chapter order (read by the PDF and the site)
     main.typ               `#book-pdf("<book>")`: renders book.yaml as the PDF
@@ -62,7 +63,7 @@ books/
     assets/                cover art etc.
 ```
 
-`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
+`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/`, `chat/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
 
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
@@ -87,7 +88,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - `book-index()`: the Index chapter. A book places it with `index` in its `book.yaml` chapters.
 - `load-book(name)` reads `books/<name>/book.yaml` and includes its chapters; `book-pdf(name)` renders it with `book()`, a page break between chapters.
 - `components.typ`:
-  - `ability-table(data, n)`: a post-8th ability table (Available To, Description, Cost), the one style every book's post-8th tables use. Every row is a post-8th ability (`{title, id?, index?, stats, description?}`, `post-8th-ability.schema.json`, the one schema for post-8th abilities in every book): its title (the name on the character card) goes in bold above its description (none for an ability the source gives only a name), its `Available To` and `Cost` stats are the outer columns, and a stat with a list (one Available To and Cost per class) gets a row per item beside one description. It indexes each row under its title, or its `index` term.
+  - `ability-table(data, n)`: a post-8th ability table (Title, Description, Available To, Cost), the one style every book's post-8th tables use. Every row is a post-8th ability (`{title, id?, index?, stats, description?}`, `post-8th-ability.schema.json`, the one schema for post-8th abilities in every book): its title (the name on the character card) is in bold in the first column, its description beside it (a dash for an ability the source gives only a name), then its `Available To` and `Cost` stats (a cost may break before `(` and after `/`; a title word too wide for its column hyphenates), and a stat with a list (one Available To and Cost per class) gets a row per item beside one title and description. It indexes each row under its title, or its `index` term.
   - `race-table(data)`: a race's post-8th table (`{title, prerequisite?, entries}`, entries as in `ability-table`), headed "Tribal Table 1 (0pts)".
   - `class-entry(data)`: a full class: title, `background`, description, levels, `versions` or `tables`, `notes`, `post_6th`, `post_8th` and `post_8th_tables`.
   - `titled-table(data)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
@@ -103,6 +104,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 ### References (#36)
 `books/lib/refs.typ`. Every heading, and every power or post-8th ability, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`). A post-8th ability with an `index` term is a target under that term instead of its title.
 - In Markdown prose, a reference is a link to `#<slug>` (same book) or `#<book>:<slug>` (another book): `see [*Stackable Glyphs*](#stackable-glyphs)`, `[Evaluate](#at-the-sharp-end:evaluate)`. In a chapter, `#xref("<book>:<slug>")[text]`.
+- On the site every target is also an empty `<div id="<slug>" class="anchor">` before its heading (or in its post-8th row), so a link to `<page>.html#<slug>` stays valid from one edition to the next (Typst's own `loc-n` ids change). Each target's metadata has a `kind`: `heading`, `post-8th-ability`, or the entry a component rendered, which it gives as its heading's `supplement` (`heading(level: 2, supplement: [power])`, one of `entry-kinds` in `refs.typ`). The rules index (`scripts/rules-index.sh`, #504) reads both.
 - It prints its text as written. It is a link when the target is in the document: the same book in a PDF, any book on the site. In a PDF, a reference within the book is followed by the target's page: "see *Stackable Glyphs* (p. 23)". A reference to another book in a PDF, or to a book not in the repository yet, is plain text, and becomes a link when the book arrives.
 - A reference to a book in the document with no such target fails the build (a typo, a renamed heading): a book's PDF checks its own references, and the site (so `devbox run check`) checks them all. So does a slug that two targets in one book share.
 - `scripts/changes.py` keeps a link's `](#…)` outside its change marks.
@@ -131,6 +133,8 @@ When two books print the same text, one file holds it and the other books includ
 ### Web site (#20)
 `books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books, the current book's chapters and the current chapter's sections (its level-2 headings, found between markers around the chapter's body). It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks, turn `grid` into a CSS grid and put each `table` in a `div` that scrolls it on a narrow screen (the page is one centred column, 48rem at most, and every table is as wide as the text); anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.
 
+Rules in chat (#509): with `CHAT_URL` (`scripts/site.sh`; in a release, the repository variable `CHAT_URL`) the site also has `chat.html`, which says how to connect a chat assistant to the books (`books/lib/site/chat.md`), linked from the sidebar and the landing page. Without it there is no such page.
+
 Chapter contents (#111): under the current chapter in the sidebar, each level-2 heading lists its level-3 headings in a list that opens and closes (`<details>`), as deep as the PDF's table of contents. On a narrow screen, where the sidebar is behind the menu, the same contents follow the chapter's title in a closed "Contents" box, which search ignores.
 
 Page weight (#172): Typst writes the covers and the theme's fonts at full size, and `scripts/site.sh` replaces them with WebP copies of each raster cover (`cover-300/600/900.webp`, which the pages offer as a `srcset`) and WOFF2 fonts. `site.typ` names those only when `site.sh` passes `--input cover-widths=…` and `woff2=1`; `--watch` serves the originals. The search script loads with `defer`, so it doesn't hold up the page.
@@ -157,7 +161,7 @@ Source rulebooks are PDFs outside the repository: a book's `book.yaml` names its
 
 ## Product architecture
 
-`docs/product/` is the product architecture: everything built for Labyrinthe as a hierarchy of products and features, one page each, named by FQN (`labyrinthe::<product>::<area>::<feature>…`, folders following it: the rulebooks are `labyrinthe::books` in `docs/product/books/`, the product architecture itself `labyrinthe::architecture`): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for a product's users and its product owner (for the books, players and the rules committee), and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists. Each page starts with YAML front matter (`fqn`, `title`, `status`, `uses`, `depends_on`, and `order` for a feature's sub-features), validated against `docs/product/page.schema.json`; you write it and the Overview, User stories and Business rules sections, and `devbox run product` (`scripts/product.sh`, the pre-commit hook) writes the rest: the header table, the Uses, Depends on and Used by links and the feature tree. It also checks that each `fqn` matches its page's path, that every feature named has a page, that Depends on has no cycle, and that stories ("- As a …, I want …, so that ….") and rules (numbered) keep their form. CI runs it with `--check` as a step of its own. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page.
+`docs/product/` is the product architecture: everything built for Labyrinthe as a hierarchy of products and features, one page each, named by FQN (`labyrinthe::<product>::<area>::<feature>…`, folders following it: the rulebooks are `labyrinthe::books` in `docs/product/books/`, the product architecture itself `labyrinthe::architecture`): overview, user stories, business rules, Uses, Depends on and Used by. It is non-technical, written for a product's users and its product owner (for the books, players and the rules committee), and drives the technical design: no file formats, tools, commands or code (those belong here and in the folders' READMEs). It covers what exists and what is planned. Each page starts with YAML front matter (`fqn`, `title`, `status`, `uses`, `depends_on`, and `order` for a feature's sub-features), validated against `docs/product/page.schema.json`; you write it and the Overview, User stories and Business rules sections, and `devbox run product` (`scripts/product.sh`, the pre-commit hook) writes the rest: the header table, the Uses, Depends on and Used by links and the feature tree. It also checks that each `fqn` matches its page's path, that every feature named has a page, that Depends on has no cycle, and that stories ("- As a …, I want …, so that ….") and rules (numbered) keep their form. CI runs it with `--check` as a step of its own. Planned work is grouped into milestones, listed in order in the front matter of the Milestones page (`labyrinthe::architecture::milestones`, `milestones`: `id`, `title`, `summary`), which also lists what each one adds and changes. A planned feature has `status: planned` and its `milestone`; a feature that a later milestone changes lists it in `planned_changes` and marks the changed business rules "*Planned in <milestone title>:*". The script checks that a feature relies only on what exists or is planned in its own or an earlier milestone (or one it lists in `planned_changes`), and that marks and `planned_changes` agree. When a milestone is delivered, its pages become `existing` and its marks go, in the same PR. When you add or change something a stakeholder would notice, update its feature's page, add a sub-feature rather than overloading a page.
 
 ## Task Tracking
 
@@ -166,6 +170,10 @@ Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tr
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
 - Rules-content problems (typos, wording, suspect values, `TO DO`s) go in an issue: the content pass (#14) is closed, so add them to an open issue on the same subject or open one. Don't fix them in framework PRs.
 - Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
+
+## Chat server (#505)
+
+`chat/` is Rules in chat's MCP server (Python, MCP SDK), which answers players' assistants from the rules index (`devbox run rules-index`, #504). It has its own Devbox project (`devbox run --config chat test`, `serve`), tests against a made-up index in `chat/tests/fixtures/` (never the rules' own text: `chat/` is code), and its own workflow, `chat.yml`. See `chat/README.md` and `docs/architecture/` (#503).
 
 ## Licensing
 

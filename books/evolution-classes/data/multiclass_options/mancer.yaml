@@ -33,7 +33,8 @@ levels:
     description: 5/6 total mana now mantic.
   - level: 6
     description: |-
-      All wizard's mana is now mantic - may cast all standard spells of own colour mantically
+      All wizard's mana is now mantic - may cast all standard spells of own colour mantically\
+      On reaching (and not before) any other magical power pools owned by the character become mantic, for example from [Mana Vortex](#mana-vortex).
 post_6th:
   - name: Master of “Colour”
     description: |-

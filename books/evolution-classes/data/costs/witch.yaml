@@ -31,6 +31,12 @@ options:
     costs: [90, 200, 290, 360, 470, 550]
   - class: Unholy Champion
     costs: [100, 200, 300, 450, 600, 800, 1000, 1250]
+  - class: 'VWE: General'
+    costs: [15, 50, 115, 235, 375, 525]
+  - class: 'VWE: Healing'
+    costs: [15, 75, 175, 280, 400, 560]
+  - class: 'VWE: Poison'
+    costs: [15, 65, 160, 325, 510, 650]
   - class: Warrior
     costs: [50, 75, 100, 200, 300, 450, 600, 850]
   - class: Wizard

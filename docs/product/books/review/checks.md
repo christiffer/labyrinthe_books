@@ -57,3 +57,4 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::review::preview`](preview.md): Preview
+- [`labyrinthe::books::suggestions::before_sending`](../suggestions/before_sending.md): Checks before sending (planned: Suggestions)

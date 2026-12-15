@@ -20,6 +20,10 @@
       {
         "file": "books/test-grimoire/data/spells/spark_touch.yaml",
         "field": "description"
+      },
+      {
+        "file": "books/test-grimoire/data/spells/spark_touch.yaml",
+        "field": "stats.Level"
       }
     ],
     "layout": false,
@@ -144,7 +148,10 @@
     "parts": [
       {
         "file": "books/test-handbook/text/eyes.md",
-        "section": "assassin-s-eye"
+        "section": "assassin-s-eye",
+        "keep": [
+          "<!-- include: /books/test-grimoire/data/spells/assassins_eye.yaml#description -->"
+        ]
       }
     ],
     "layout": false,

@@ -6,7 +6,7 @@ Made up for the tests.
 
 | Term | Meaning | Not |
 | --- | --- | --- |
-| Wombat | A beast that is counted, spelt so. (#1) | "Numbat" |
+| wombat | A beast that is counted, spelt so, in lower case. (#1) | "Numbat" |
 | Frobnicate, Frob | What the spell does to its target. (#2) | |
 
 ## Names

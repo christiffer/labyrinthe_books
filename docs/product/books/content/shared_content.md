@@ -55,4 +55,6 @@ Features that use or depend on this one.
 - [`labyrinthe::books::content::writing`](writing.md): Plain-text writing
 - [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry (planned: Rules in chat)
 - [`labyrinthe::books::review::highlighted_changes`](../review/highlighted_changes.md): Highlighted changes
+- [`labyrinthe::books::suggestions::before_sending`](../suggestions/before_sending.md): Checks before sending (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](../suggestions/filing.md): Filing for the committee (planned: Suggestions)
 - [`labyrinthe::books::releases::release_notes`](../releases/release_notes.md): Release notes

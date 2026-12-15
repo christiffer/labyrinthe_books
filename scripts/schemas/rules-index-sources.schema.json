@@ -32,16 +32,30 @@
               "pattern": "^books/[a-z0-9-]+/(data|text)/.+\\.(yaml|md)$"
             },
             "field": {
-              "description": "A data file's field: keys joined with dots, list items as [n].",
+              "description": "A data file's field: keys joined with dots, list items as [n] (a file that is a list starts with [n]). Prose or a value: a string or a number.",
               "type": "string",
               "minLength": 1
             },
             "section": {
-              "description": "A Markdown file's section, by its heading's slug or id; null for the text before its first heading.",
+              "description": "A Markdown file's section, by its heading's slug or id; null for the text before its first heading. A section runs to the next heading, whatever its level.",
               "type": [
                 "string",
                 "null"
               ]
+            },
+            "n": {
+              "description": "Which of the file's sections with this slug or id, for a heading the file repeats: 2 for the second, 3 for the third… Absent for the first.",
+              "type": "integer",
+              "minimum": 2
+            },
+            "keep": {
+              "description": "Lines in the part that print another file (`<!-- include: … -->`, shared content) or a power (`<!-- power: … -->`): a suggestion changes the words around them and keeps them as they are. A part that is nothing but such lines isn't listed: the included file's part carries its words.",
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^<!-- (include|power): /books/\\S+ -->$"
+              },
+              "minItems": 1
             }
           },
           "oneOf": [
@@ -63,11 +77,11 @@
         "type": "boolean"
       },
       "renameable": {
-        "description": "True for a heading inside a Markdown file, which a suggestion may rename.",
+        "description": "True for a heading target printed from a Markdown heading (in a text file or a data file's prose field), which a suggestion may rename.",
         "type": "boolean"
       },
       "books": {
-        "description": "Every book that prints one of the target's source files.",
+        "description": "Every book that prints one of the target's parts (shared content, #161, and the church essentials a Guild Directory guild prints).",
         "type": "array",
         "items": {
           "type": "string",

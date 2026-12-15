@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.4 · December 2026**  
+**Working draft 0.4 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -38,8 +38,8 @@ Copy this under the appropriate book section for each distinct proposal.
 - **Status:** Draft
 - **Revision:** 1
 - **Type:** Addition / Amendment / Clarification / Removal
-- **Submitted by / date:** 
-- **Source or evidence:** 
+- **Submitted by / date:**
+- **Source or evidence:**
 - **Target chapter / heading / repository file:**
 - **Cross-references / affected books:**
 

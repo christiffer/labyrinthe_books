@@ -4,6 +4,7 @@ title: Starting a book
 status: existing
 uses:
   - labyrinthe::books::content::catalogue
+  - labyrinthe::books::content::catalogue::groups
   - labyrinthe::books::print::cover
 depends_on: []
 ---
@@ -36,7 +37,8 @@ A new book is started from its original: it gets its title, its cover taken from
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
+- [`labyrinthe::books::content::catalogue::groups`](../content/catalogue/groups.md): Book groups
 - [`labyrinthe::books::print::cover`](../print/cover.md): Cover
 
 ## Depends on

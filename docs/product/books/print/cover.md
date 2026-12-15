@@ -35,7 +35,7 @@ A book's first page: its cover art, its title, the Labyrinthe logo, and the edit
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
 - [`labyrinthe::books::presentation::house_style`](../presentation/house_style.md): House style
 
 ## Depends on

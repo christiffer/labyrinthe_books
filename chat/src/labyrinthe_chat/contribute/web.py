@@ -58,6 +58,7 @@ from mcp.server.transport_security import TransportSecuritySettings
 from .. import metrics
 from ..app import McpGate
 from ..checks import Checker
+from ..health import index_ready
 from ..index import RulesIndex
 from ..server import build_server
 from . import accounts, tools
@@ -401,17 +402,14 @@ class Contribute:
             return default
         return target
 
-    # --- health ---
+    # --- health (served on the internal port, health.py) ---
 
-    async def healthz(self, _: Request) -> Response:
-        return PlainTextResponse("ok")
-
-    async def readyz(self, _: Request) -> Response:
-        m = self.index.manifest
+    def ready(self) -> tuple[bool, dict]:
+        """/readyz on the internal port (health.py): the index, and whether
+        the database answers."""
+        ok, body = index_ready(self.index)
         database = self.db.ping()
-        body = {"edition": m.get("edition"), "commit": m.get("commit"), "entries": len(self.index.entries), "database": database}
-        ready = database and bool(self.index.entries) and bool(m.get("edition"))
-        return JSONResponse(body, status_code=200 if ready else 503)
+        return ok and database, {**body, "database": database}
 
     async def style(self, _: Request) -> Response:
         return Response(STYLE, media_type="text/css", headers={"Cache-Control": "public, max-age=3600"})
@@ -882,8 +880,6 @@ class Contribute:
             Route("/contribute/confirm/{draft_id}", self.confirm_page, methods=["GET"]),
             Route("/contribute/confirm/{draft_id}", self.confirm, methods=["POST"]),
             *self.suggest.routes(),
-            Route("/healthz", self.healthz, methods=["GET"]),
-            Route("/readyz", self.readyz, methods=["GET"]),
             Route("/contribute/style.css", self.style, methods=["GET"]),
             Route("/contribute/signin", self.signin, methods=["GET"]),
             Route("/contribute/oauth/google/callback", self.google_callback, methods=["GET"]),

@@ -76,8 +76,9 @@ In the homelab repository, as #567 sets out:
 3. **Ingress:** `/contribute/` and `/.well-known/oauth-*` on `rules.christiffer.com` to the contribute Service, with the lower rate limit on the browser pages only (`/contribute/mcp` and `/contribute/oauth/token` keep reading's, since assistants share their vendor's addresses); everything else stays on reading.
 4. Argo CD syncs `chat/deploy/`. Check:
    - the `labyrinthe-contribute` pod is Running and Ready;
-   - `curl -s https://rules.christiffer.com/readyz` still answers for reading;
-   - the contribute pod's `/readyz` says the database answers (from inside the cluster, or `kubectl port-forward`);
+   - reading still answers: `python3 -I scripts/chat_probe.py https://rules.christiffer.com/mcp`;
+   - `curl -s -o /dev/null -w '%{http_code}' https://rules.christiffer.com/readyz` is 404: the health checks aren't public;
+   - the contribute pod's `/readyz` says the database answers: `kubectl -n labyrinthe-chat port-forward deploy/labyrinthe-contribute 9090` and `curl -s localhost:9090/readyz`;
    - the database was created: the first start runs the migrations.
 
 ## 4. Smoke test (committee only)

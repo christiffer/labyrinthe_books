@@ -48,5 +48,5 @@ Written by the [chat server](contributing.md#filing) when it files, and readable
 - **Credit** is the name chosen at the time of filing (product `credit` 1). An email address never appears (product `privacy` 1). The issue's author is the GitHub App's bot account.
 - The format is defined once, in a Python module the chat server and Take-up share (`chat/src/labyrinthe_chat/requests.py`), with tests both ways (write, then parse).
 
-## Filed by hand
-An issue form (`.github/ISSUE_TEMPLATE/suggestion.yml`, `problem.yml`) asks for the same things for anyone using GitHub directly, and applies the kind label. It has no hidden block, so Take-up treats it as a request to reword by hand. `label.yml` gains an issue job that adds `book:` labels from a "Book" dropdown.
+## Only through Suggestions
+There are no issue forms for filing a suggestion on GitHub directly: every request comes through the chat server, from an account that has agreed the terms and passed the checks and limits. The committee can still open an ordinary issue; Take-up ignores any issue the bot didn't open.

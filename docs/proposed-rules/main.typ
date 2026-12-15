@@ -24,14 +24,16 @@
   for row in review.blocks {
     if row.kind == "heading" {
       if row.level == 1 {
-        if not first { pagebreak(weak: true) }
+        if not first and row.title in ("Core", "Class books", "Guilds and faiths") {
+          pagebreak(weak: true)
+        }
         first = false
       }
       heading(level: row.level, row.title)
     } else if row.kind == "prose" {
       prose(row.text)
     } else if row.kind == "abilities" {
-      ability-table(row.rows, row.table)
+      block(breakable: false, ability-table(row.rows, row.table))
     } else if row.kind == "table" {
       titled-table(row.data)
     } else {

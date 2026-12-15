@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.5 · December 2026**
+**Working draft 0.6 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Twenty draft proposals await review.
+Twenty-one draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -87,6 +87,7 @@ Twenty draft proposals await review.
 | NR-0018 | Stone Golem | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0019 | Ice Golem | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0020 | Ogre Magi | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0021 | Hob-Goblin | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -494,6 +495,26 @@ Target: `books/evolution-races/`
 | Storm Conduit | 1/day for 5 minutes, all ranged lightning-based attacks targeting an individual within 20 feet of the Ogre Magi strike the Ogre Magi instead. If struck with any brown mana/earth-based damage in this time, the innate ends instantly. | 80* | 9 | 3 |
 
 **Review notes:** Preserve printed innate frequency/cost notation pending standardisation. Minor typographical errors (e.g. lighting, Ogre Magic) corrected without changing mechanics.
+
+#### NR-0021 — Hob-Goblin
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Hob-Goblin points application shared 15 December 2026. The form requires the character to be named on the sheet before use. No general publication sign-off recorded.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Life capping is now based on the highest life scale owned, despite normal Goblin restrictions. Can now apply Taunt after AC but still not with other reductions. | +125 |
+| 8 | Can now apply Taunt while fighting an opponent. This does not stack with the level 7 ability. | +100 |
+
+**Post-8th buy as:** May purchase extra Taunts at 80 points each, with unlimited purchases.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Professional Abuser | 1/day, can stack the level 7 and 8 enhancements to a Taunt. | 50* | 11 | Unlimited |
+| Scary Goblin | 1/day, as per the Bully Boy ability Intimidation. | 50* | 9 | 4 |
+| Poison Yum yum | 1/day, rather than suffering damage from a damaging poison, is instead cured an amount of damage equal to what it would inflict (e.g. a BV 6 cures 36 points of damage). The curing can be split over TBLP or locations as desired (e.g. a BV 6 could heal 18/18, 12/24, etc.). The poison must still “kick in”. “Death” poisons cure 72 points of damage maximum. | 40* | 10 | 3 |
+
+**Review notes:** No additional life is specified in either level's Life column. Confirm the interaction of Taunt with AC and other reductions against the published rules before approval.
+
 
 ---
 

@@ -1,0 +1,91 @@
+# Restores the contribute database from one of the nightly backups
+# (docs/architecture/suggestions_runbook.md §6). Run by hand, never synced:
+# kustomization.yaml doesn't list this folder.
+#
+#   argocd app set labyrinthe-chat-server --sync-policy none   # else self-heal brings the pod back
+#   kubectl -n labyrinthe-chat scale deployment/labyrinthe-contribute --replicas=0
+#   kubectl -n labyrinthe-chat wait --for=delete pod -l app=labyrinthe-contribute --timeout=2m
+#   # set BACKUP below to the copy to restore (contribute-YYYY-MM-DD.sqlite)
+#   kubectl create -f chat/deploy/manual/restore-contribute.yaml
+#   kubectl -n labyrinthe-chat wait --for=condition=complete job/labyrinthe-contribute-restore
+#   kubectl -n labyrinthe-chat logs job/labyrinthe-contribute-restore
+#   kubectl -n labyrinthe-chat delete job/labyrinthe-contribute-restore
+#   argocd app set labyrinthe-chat-server --sync-policy automated --self-heal --auto-prune
+#
+# The contribute pod MUST be gone first: the job removes the -wal and -shm
+# files, which belong to the old database, and a running app would still be
+# writing them. It checks the copy's integrity, and keeps the database it
+# replaces as contribute.sqlite.before-restore.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: labyrinthe-contribute-restore
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-contribute-restore
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 600
+  template:
+    metadata:
+      labels:
+        app: labyrinthe-contribute-restore
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        fsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: restore
+          image: ghcr.io/christiffer/labyrinthe-chat:latest
+          env:
+            - name: BACKUP
+              value: contribute-YYYY-MM-DD.sqlite
+          command:
+            - python
+            - -c
+            - |
+              import os, shutil, sqlite3, sys
+              name = os.environ["BACKUP"]
+              src, db = f"/backup/{os.path.basename(name)}", "/data/contribute.sqlite"
+              if not os.path.exists(src):
+                  sys.exit(f"{src} doesn't exist; the copies are: {sorted(os.listdir('/backup'))}")
+              check = sqlite3.connect(f"file:{src}?mode=ro", uri=True).execute("PRAGMA integrity_check").fetchone()[0]
+              if check != "ok":
+                  sys.exit(f"{src} failed its integrity check: {check}")
+              if os.path.exists(db):
+                  shutil.copy2(db, db + ".before-restore")
+              for extra in ("-wal", "-shm", "-journal"):
+                  if os.path.exists(db + extra):
+                      os.remove(db + extra)
+              shutil.copyfile(src, db + ".tmp")
+              os.replace(db + ".tmp", db)
+              print(f"restored {db} from {src}")
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: data
+              mountPath: /data
+            - name: backup
+              mountPath: /backup
+              readOnly: true
+          resources:
+            limits:
+              memory: "128Mi"
+              cpu: "500m"
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: labyrinthe-contribute-data
+        - name: backup
+          persistentVolumeClaim:
+            claimName: labyrinthe-contribute-backup

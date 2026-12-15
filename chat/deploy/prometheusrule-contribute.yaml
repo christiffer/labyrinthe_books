@@ -1,0 +1,61 @@
+# The contribute mode's alerts (docs/architecture/monitoring.md, Contributing).
+# Contributing has no service level, so there are no burn rates: three
+# alerts, recorded like reading's (the homelab's Alertmanager has no receivers
+# yet, so they show in Grafana). The external probe checks only that
+# /contribute/suggest answers, since it doesn't sign in.
+#
+# chat_requests_filed_total{kind, outcome}: the server creates every series at
+# zero, so `increase` sees the first failure.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: labyrinthe-contribute
+  namespace: labyrinthe-chat
+  labels:
+    release: kube-prometheus-stack
+spec:
+  groups:
+    - name: labyrinthe-contribute.alerts
+      rules:
+        # GitHub refused or failed filings, with none filed, for 30 minutes:
+        # GitHub down, an expired or revoked key, the App uninstalled. A
+        # failure followed by a success clears it.
+        - alert: LabyrintheContributeFilingFailing
+          expr: |
+            sum(increase(chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", outcome="github_error"}[30m])) > 0
+            unless
+            sum(increase(chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", outcome="ok"}[30m])) > 0
+          for: 30m
+          labels:
+            severity: warning
+          annotations:
+            summary: Suggestions can't be filed on GitHub (no filing has succeeded for 30 minutes); check the filing App's key and installation.
+        # The day's total for everyone past 80% of MAX_REQUESTS_PER_DAY: a
+        # flood, or a busy event. chat_requests_day_total is NaN when the
+        # database can't be read, which compares false.
+        - alert: LabyrintheContributeDayTotalHigh
+          expr: |
+            max(chat_requests_day_total{namespace="labyrinthe-chat", service="labyrinthe-contribute"})
+            >= 0.8 * max(chat_requests_day_limit{namespace="labyrinthe-chat", service="labyrinthe-contribute"})
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: "Suggestions sent in the last 24 hours are past 80% of the cap for everyone (MAX_REQUESTS_PER_DAY): a flood, or a busy event."
+        # The last successful backup is over two days old, or none has
+        # succeeded two days after the CronJob was created. From
+        # kube-state-metrics (kube-prometheus-stack has it).
+        - alert: LabyrintheContributeBackupStale
+          expr: |
+            (time() - max(kube_cronjob_status_last_successful_time{namespace="labyrinthe-chat", cronjob="labyrinthe-contribute-backup"}) > 2 * 86400)
+            or
+            (
+              (time() - max(kube_cronjob_created{namespace="labyrinthe-chat", cronjob="labyrinthe-contribute-backup"}) > 2 * 86400)
+              unless
+              max(kube_cronjob_status_last_successful_time{namespace="labyrinthe-chat", cronjob="labyrinthe-contribute-backup"})
+            )
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: The contribute database's last backup is over two days old.

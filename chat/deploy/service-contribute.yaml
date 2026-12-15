@@ -1,0 +1,20 @@
+# The contribute mode's Service: the IngressRoute (ingressroute-contribute.yaml)
+# sends /contribute/ and the OAuth metadata here, and Prometheus scrapes its
+# metrics port. A label of its own, so reading's Service never picks these pods.
+apiVersion: v1
+kind: Service
+metadata:
+  name: labyrinthe-contribute
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-contribute
+spec:
+  selector:
+    app: labyrinthe-contribute
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+    - name: metrics
+      port: 9090
+      targetPort: metrics

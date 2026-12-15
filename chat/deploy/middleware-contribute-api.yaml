@@ -1,0 +1,23 @@
+# The contribute mode's rate limits (docs/architecture/deployment.md,
+# Contributing), per Cf-Connecting-IP, as reading's (middleware.yaml, which
+# says why that header can be trusted), one a file (middleware-contribute-*.yaml).
+# Over a limit Traefik answers 429. ingressroute-contribute.yaml gives each
+# path its own.
+#
+# The calls hosted assistants make (/contribute/mcp, the token, revocation and
+# OAuth metadata endpoints): as high as reading's, since they come from their
+# vendor's few egress addresses, so many contributors share one. The server's
+# per-account limits (20 a day, 3 in the first week) and its total for
+# everyone (MAX_REQUESTS_PER_DAY) bound what is sent.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: contribute-api-rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 20
+    period: 1s
+    burst: 200
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

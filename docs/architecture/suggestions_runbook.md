@@ -25,8 +25,8 @@ How to take Suggestions from merged code to contributors sending suggestions, an
 | Suggesting in chat, and filing | #563 | — | `/contribute/mcp`, the GitHub App filing issues |
 | Suggest page (the editor) | #564 | — | `/contribute/suggest` |
 | `/take-up`, release-notes credit | #565 | — | the committee turning a request into a pull request |
-| Manifests and monitoring | #566 | — | `chat/deploy/` for the contribute mode |
-| Homelab side | #567 | — | secrets, backups, ingress paths |
+| Manifests and monitoring | #566 | (draft) | `chat/deploy/` for the contribute mode: Deployment, volumes, backups, routes and rate limits, alerts |
+| Homelab side | #567 | — | the Secret, where backups live |
 | Terms and privacy notice | #568 | — | the Club's agreement |
 
 **Gates before anyone outside the committee can use it:**
@@ -68,17 +68,41 @@ Two Apps, so the key in the internet-facing pod can't push code. For each: GitHu
 ### 2.4 The session secret
 `openssl rand -hex 32`. Changing it later ends sign-ins in progress and makes open pages' forms fail once; signed-in sessions survive.
 
-## 3. Homelab **(after #566 and #567)**
+## 3. Homelab **(after #567)**
 
-In the homelab repository, as #567 sets out:
-1. **The Secret** `labyrinthe-contribute` in the `labyrinthe-chat` namespace, the homelab's usual way (sealed or SOPS), with: `SESSION_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, and (after #563) the filing App's id, installation id and private key. Never the take-up App's.
-2. **Storage:** `chat/deploy/` brings a 1 Gi claim on `local-path` for `/data` (the database), so the pod stays on one node. Make sure the backup volume the nightly CronJob writes to is one the homelab's backups already cover.
-3. **Ingress:** `/contribute/` and `/.well-known/oauth-*` on `rules.christiffer.com` to the contribute Service, with the lower rate limit on the browser pages only (`/contribute/mcp` and `/contribute/oauth/token` keep reading's, since assistants share their vendor's addresses); everything else stays on reading.
+`chat/deploy/` (#566) brings the contribute Deployment, its Service, volumes, backup CronJob, routes and rate limits, network policy and alerts. In the homelab repository, as #567 sets out:
+1. **Create the Secret first:** Argo CD syncs the Deployment as soon as the manifests reach main, and the pod waits (`CreateContainerConfigError`) until the Secret exists. `labyrinthe-contribute` in the `labyrinthe-chat` namespace, with these keys (the names `deployment-contribute.yaml` reads):
+
+   | Key | From | Needed |
+   | --- | --- | --- |
+   | `SESSION_SECRET` | §2.4 | yes |
+   | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | §2.1 | yes |
+   | `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` | §2.2 | no: without them the admin page says it isn't set up |
+   | `GITHUB_APP_ID`, `GITHUB_APP_INSTALLATION_ID` | §2.3, the filing App | yes |
+   | `github-app-private-key.pem` | §2.3, the filing App's `.pem` file | yes: mounted as a file, never an environment variable |
+
+   Never the take-up App's key. Generate it without writing values to disk or shell history, and hand it to the homelab's secret tool:
+   ```sh
+   kubectl create secret generic labyrinthe-contribute -n labyrinthe-chat --dry-run=client -o yaml \
+     --from-literal=SESSION_SECRET="$(openssl rand -hex 32)" \
+     --from-file=GOOGLE_CLIENT_ID=google-client-id.txt --from-file=GOOGLE_CLIENT_SECRET=google-client-secret.txt \
+     --from-file=GITHUB_CLIENT_ID=github-client-id.txt --from-file=GITHUB_CLIENT_SECRET=github-client-secret.txt \
+     --from-literal=GITHUB_APP_ID=… --from-literal=GITHUB_APP_INSTALLATION_ID=… \
+     --from-file=github-app-private-key.pem=labyrinthe-suggestions.private-key.pem \
+     | HOMELAB_SECRET_TOOL > kubernetes/apps/labyrinthe-chat/secret-contribute.yaml
+   ```
+   `HOMELAB_SECRET_TOOL` is a placeholder for **the homelab's usual way, to be settled in #567**: `kubeseal --format yaml` (Sealed Secrets), `sops --encrypt --filename-override … /dev/stdin` (SOPS with its age key), or, with External Secrets, an `ExternalSecret` with the same keys instead. (Write each value file with `printf %s`, not `echo`, so the value has no trailing newline, and delete the files afterwards.) A plain `kubectl apply` of the output works too, but leaves the Secret outside git.
+2. **Storage:** `chat/deploy/` brings two 1 Gi claims on the default storage class (`local-path`): `labyrinthe-contribute-data` (`/data`, the database), so the pod stays on one node, and `labyrinthe-contribute-backup`, where the nightly CronJob writes its 14 copies. **Choose** (the comment in `pvc-contribute-backup.yaml`): add the backup claim's directory on its node (`kubectl get pv`, then its `hostPath`/`local` path) to what the homelab's backups copy off the node, or give the claim a storage class that lives elsewhere (NFS, Longhorn) before its first sync. As it stands, the copies survive a corrupted database or a mistake, not a lost disk.
+3. **Routes:** nothing to add. `ingressroute-contribute.yaml` sends `/contribute` and `/.well-known/oauth-*` on `rules.christiffer.com`, on the `tunnel` entrypoint, to the contribute Service with their rate limits; reading's generated Ingress keeps everything else. Check the homelab's Traefik has the `kubernetescrd` provider on (reading's rate limit already relies on it) and that the cloudflared route for `rules.christiffer.com` goes to the `tunnel` entrypoint.
 4. Argo CD syncs `chat/deploy/`. Check:
    - the `labyrinthe-contribute` pod is Running and Ready;
    - `curl -s https://rules.christiffer.com/readyz` still answers for reading;
-   - the contribute pod's `/readyz` says the database answers (from inside the cluster, or `kubectl port-forward`);
-   - the database was created: the first start runs the migrations.
+   - `curl -s https://rules.christiffer.com/.well-known/oauth-authorization-server/contribute` answers the contribute mode's metadata (the route works);
+   - the contribute pod's `/readyz` says the database answers (`kubectl -n labyrinthe-chat port-forward svc/labyrinthe-contribute 8080:80`, then `curl -s localhost:8080/readyz`);
+   - the database was created: the first start runs the migrations;
+   - the backup: `kubectl -n labyrinthe-chat create job --from=cronjob/labyrinthe-contribute-backup backup-now`, then `kubectl -n labyrinthe-chat logs job/backup-now` says where it wrote; delete the job;
+   - in Prometheus, the `labyrinthe-contribute` target is up and the `labyrinthe-contribute` rules are loaded.
+5. **The smoke test (§4) needs sending to work while `terms.md` is a draft:** set `ALLOW_DRAFT_TERMS` to `"1"` in `chat/deploy/deployment-contribute.yaml` in a pull request (Argo CD's self-heal reverts a `kubectl set env`), and back to `"0"` in another once §4 is done. Never with `SUGGEST_URL` set.
 
 ## 4. Smoke test (committee only)
 
@@ -109,9 +133,9 @@ When the gates in §0 are met:
 - **New terms:** change `terms.md` (with the Club's agreement) and set a new `TERMS_VERSION`; every contributor agrees again before their next suggestion.
 - **Privacy requests:** a contributor closes their own account. If one asks the committee to, there is no admin button yet: don't edit the database by hand (the image has no `sqlite3`, and without the app's foreign keys a hand delete leaves sessions behind). Ask them to close it themselves, or add a "close this account" action to the admin page (it calls the same `accounts.close`).
 - **Rotating secrets:** Google or GitHub client secrets: make a new one, update the Secret, restart the pod, delete the old one. An App key: generate a second key, update the Secret (filing) or the `take-up` environment's secret, delete the old key. `SESSION_SECRET`: see §2.4.
-- **Backups and restore:** the CronJob writes a dated copy each night and keeps 14. To restore: scale the contribute Deployment to 0, copy the backup over `/data/contribute.sqlite` (and remove `-wal` and `-shm` files), scale back to 1.
-- **Alerts (after #566):** filings failing for 30 minutes (GitHub down, an expired key, the App uninstalled), or the last backup older than two days.
-- **Switching off:** unset `SUGGEST_URL` (the links go at the next release; to remove them sooner, re-run the release's site deploy), and scale the contribute Deployment to 0 (sign-in and filing stop at once; reading is unaffected).
+- **Backups and restore:** the CronJob (`labyrinthe-contribute-backup`) writes `contribute-<UTC date>.sqlite` to the backup claim each night at 03:17 UTC and keeps 14. To take one now: `kubectl -n labyrinthe-chat create job --from=cronjob/labyrinthe-contribute-backup backup-now`. To restore, follow the comment at the top of `chat/deploy/manual/restore-contribute.yaml`: pause the Application's auto-sync, scale the contribute Deployment to 0 and wait for its pod to go, set `BACKUP` in the file to the copy, `kubectl create -f` it (it checks the copy, keeps the current database as `contribute.sqlite.before-restore`, removes the `-wal` and `-shm` files and copies the backup into place), then turn auto-sync back on, which brings the pod back. A lost node: the data claim is on that node, so delete the `labyrinthe-contribute-data` claim, let Argo CD create a new one on a node that is up, and restore into it from a copy that survived (only if the backup claim is off the node, §3).
+- **Alerts:** in Grafana (`prometheusrule-contribute.yaml`): `LabyrintheContributeFilingFailing`, GitHub errors and no filing for 30 minutes (GitHub down, an expired or revoked key, the App uninstalled: check the pod's log and the App); `LabyrintheContributeDayTotalHigh`, the day's total past 80% of `MAX_REQUESTS_PER_DAY` (a flood: see above); `LabyrintheContributeBackupStale`, no successful backup for two days (`kubectl -n labyrinthe-chat get jobs`, and the failed job's log: a full volume, or the pod not scheduled).
+- **Switching off:** unset `SUGGEST_URL` (the links go at the next release; to remove them sooner, re-run the release's site deploy), and set the contribute Deployment's `replicas` to 0 in `chat/deploy/deployment-contribute.yaml`, in a pull request (sign-in and filing stop once Argo CD syncs; reading is unaffected). In a hurry, pause the Application's auto-sync and `kubectl scale` it to 0 first: with auto-sync on, self-heal brings it back.
 
 ## 7. Developing locally
 

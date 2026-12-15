@@ -1,0 +1,17 @@
+# A contribute rate limit per Cf-Connecting-IP (see middleware-contribute-api.yaml).
+#
+# The confirm page (/contribute/confirm/<draft>), whose form files a request:
+# stricter than the other pages, 10 a minute, bursts of 10. A contributor
+# opens it once per suggestion, so a room at an event stays well under it.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: contribute-confirm-rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 10
+    period: 1m
+    burst: 10
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

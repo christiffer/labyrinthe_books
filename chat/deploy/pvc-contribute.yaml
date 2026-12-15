@@ -1,0 +1,19 @@
+# The contribute mode's database, /data/contribute.sqlite (accounts, sessions,
+# what each sent). 1 Gi on the cluster's default storage class (k3s
+# local-path): a directory on one node, so the pod (and the backup CronJob,
+# which mounts it too) always runs on that node. A node that's gone stops
+# contributing until it's back, or until the database is restored from a
+# backup onto a new claim (docs/architecture/suggestions_runbook.md §6).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: labyrinthe-contribute-data
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-contribute
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

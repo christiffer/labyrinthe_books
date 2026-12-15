@@ -1,0 +1,27 @@
+# Where the nightly backup (cronjob-contribute-backup.yaml) writes its dated
+# copies of the database, 14 kept.
+#
+# CHOICE (the homelab's, #567): which storage this is. As written it's the
+# default storage class, k3s local-path: a second directory, likely on the
+# same node and disk as the database. That covers a corrupted database or a
+# mistake, not a lost disk. To cover a lost disk too, either
+#   - the homelab's backups copy this volume's directory off the node (find it
+#     with `kubectl get pv`: spec.hostPath.path or spec.local.path), or
+#   - give it a storage class that lives elsewhere (NFS, Longhorn, ...): set
+#     storageClassName here in a pull request, or patch it in the Argo CD
+#     Application's kustomize patches.
+# A claim's storage class is fixed once it exists: changing it means deleting
+# the claim (and its copies) and letting Argo CD create it again.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: labyrinthe-contribute-backup
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-contribute-backup
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

@@ -1,0 +1,183 @@
+# The contribute mode (docs/architecture/contributing.md, #566): the same
+# image as reading, with MODE=contribute. Contributors' accounts, Google
+# sign-in, the suggest page, /contribute/mcp and the filing GitHub App.
+#
+# One replica, strategy Recreate: the accounts database is SQLite, which has
+# one writer, so two pods must never have it open at once (a RollingUpdate
+# would). A rollout is a short outage, which is acceptable: contributing has
+# no service level, and reading is a separate Deployment.
+#
+# The database is on a local-path volume (pvc-contribute.yaml), so the pod
+# stays on the node that holds it. No PodDisruptionBudget: with one replica,
+# minAvailable 1 would block every drain.
+#
+# Secrets come from the Secret `labyrinthe-contribute`, which the homelab
+# creates (never this repository; keys in docs/architecture/suggestions_runbook.md
+# §3). The filing App's private key is mounted as a file, never an
+# environment variable.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: labyrinthe-contribute
+  namespace: labyrinthe-chat
+  labels:
+    app: labyrinthe-contribute
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: labyrinthe-contribute
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: labyrinthe-contribute
+    spec:
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        # local-path makes its directories world-writable, so this isn't
+        # needed there; it makes a volume of another storage class writable.
+        fsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: labyrinthe-contribute
+          image: ghcr.io/christiffer/labyrinthe-chat:latest
+          ports:
+            - name: http
+              containerPort: 8000
+              protocol: TCP
+            - name: metrics
+              containerPort: 9090
+              protocol: TCP
+          env:
+            - name: MODE
+              value: contribute
+            - name: PORT
+              value: "8000"
+            - name: METRICS_PORT
+              value: "9090"
+            - name: PUBLIC_URL
+              value: https://rules.christiffer.com
+            - name: DB_PATH
+              value: /data/contribute.sqlite
+            # Requests from everyone per rolling 24 hours; an alert fires at
+            # 80% (prometheusrule-contribute.yaml). Lower it here in a flood.
+            - name: MAX_REQUESTS_PER_DAY
+              value: "200"
+            # "1" lets contributors send while terms.md is a draft: the
+            # committee's smoke test only, never with SUGGEST_URL set. It has
+            # no effect once terms.md is final. Argo CD's self-heal reverts a
+            # `kubectl set env`, so change it here, in a pull request.
+            - name: ALLOW_DRAFT_TERMS
+              value: "0"
+            # SQLite's temporary files, on the writable emptyDir.
+            - name: SQLITE_TMPDIR
+              value: /tmp
+            - name: SESSION_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: SESSION_SECRET
+            - name: GOOGLE_CLIENT_ID
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: GOOGLE_CLIENT_ID
+            - name: GOOGLE_CLIENT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: GOOGLE_CLIENT_SECRET
+            # The admin page's GitHub OAuth app. Without it the admin page
+            # says it isn't set up; everything else works.
+            - name: GITHUB_CLIENT_ID
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: GITHUB_CLIENT_ID
+                  optional: true
+            - name: GITHUB_CLIENT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: GITHUB_CLIENT_SECRET
+                  optional: true
+            # The filing App (Issues: read and write). The app needs its id,
+            # installation id and key together.
+            - name: GITHUB_APP_ID
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: GITHUB_APP_ID
+            - name: GITHUB_APP_INSTALLATION_ID
+              valueFrom:
+                secretKeyRef:
+                  name: labyrinthe-contribute
+                  key: GITHUB_APP_INSTALLATION_ID
+            - name: GITHUB_APP_PRIVATE_KEY_PATH
+              value: /secrets/github-app/private-key.pem
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: data
+              mountPath: /data
+            - name: tmp
+              mountPath: /tmp
+            - name: github-app-key
+              mountPath: /secrets/github-app
+              readOnly: true
+          resources:
+            # As reading: the index is in memory (the suggest page and the
+            # checks read it); the database is small and on disk.
+            requests:
+              memory: "256Mi"
+              cpu: "100m"
+            limits:
+              memory: "512Mi"
+              cpu: "1"
+          # The first start also creates the database (its migrations).
+          startupProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 2
+            timeoutSeconds: 2
+            failureThreshold: 15
+          # /readyz answers 503 when the database doesn't.
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 30
+            timeoutSeconds: 5
+            failureThreshold: 3
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: labyrinthe-contribute-data
+        - name: tmp
+          emptyDir:
+            sizeLimit: 64Mi
+        - name: github-app-key
+          secret:
+            secretName: labyrinthe-contribute
+            defaultMode: 0440
+            items:
+              - key: github-app-private-key.pem
+                path: private-key.pem

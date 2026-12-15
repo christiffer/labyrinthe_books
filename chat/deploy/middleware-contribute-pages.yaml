@@ -1,0 +1,18 @@
+# A contribute rate limit per Cf-Connecting-IP (see middleware-contribute-api.yaml).
+#
+# The browser pages (suggest, account, sign-in and Google's callback, consent,
+# admin, the stylesheet): 1 a second, bursts of 20. The suggest page checks a
+# draft when typing pauses, not on each key, so a room of players behind one
+# address at an event stays under it.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: contribute-pages-rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 1
+    period: 1s
+    burst: 20
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

@@ -19,6 +19,7 @@ glossary.md (from --glossary). See docs/architecture/rules_index.md.
 """
 
 import argparse
+import difflib
 import hashlib
 import html
 import json
@@ -28,7 +29,7 @@ import sys
 from html.parser import HTMLParser
 
 VOID = {"br", "img", "meta", "link", "input", "hr", "use", "path"}
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 
 class Node:
@@ -423,10 +424,78 @@ def targets(query):
     for value, page in query:
         if "chapter" in value:
             chapter = value["chapter"]
-        elif chapter != "index":
+        elif "anchor" in value and chapter != "index":
             s = value["anchor"]
             seen[s] = seen.get(s, 0) + 1
             yield s, seen[s], value.get("kind", "heading"), page
+
+
+def shared_marks(query):
+    """(path, probe, html id) of each mark of shared content in a book's
+    `typst eval` output (refs.typ's shared-from): the file at `path` is
+    printed in the entry of that target. A mark's `after` is 0 for the target
+    it is in (the last one before it), n for the nth entry after it (counting
+    only each entry's first target, not an alias)."""
+    chapter, seen, order = None, {}, []  # order: (html id, second) in document order
+    marks = []  # (path, probe, after, position in order)
+    for value, _ in query:
+        if "chapter" in value:
+            chapter = value["chapter"]
+        elif chapter == "index":
+            continue
+        elif "anchor" in value:
+            s = value["anchor"]
+            seen[s] = seen.get(s, 0) + 1
+            order.append((html_id(s, seen[s]), value.get("second", False)))
+        elif "shared" in value:
+            marks.append((value["shared"], value.get("probe"), value.get("after", 0), len(order)))
+    for path, probe, after, at in marks:
+        if after == 0:
+            if at > 0:
+                yield path, probe, order[at - 1][0], False
+            continue
+        firsts = [i for i, second in order[at:] if not second]
+        if len(firsts) >= after:
+            yield path, probe, firsts[after - 1], True
+
+
+def words(s):
+    """The words of Markdown text, lower case, without link targets, tags,
+    comments or headings' marks: to find one text in another."""
+    s = re.sub(r"<!--.*?-->", " ", s, flags=re.S)
+    s = re.sub(r"\]\([^)]*\)", "]", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.findall(r"[^\W_]+", s.lower())
+
+
+def owner_entry(path, probe, marked, entries):
+    """The entry of the file's owner (the book in `path`) that prints it,
+    among `entries` (the owner's): the one with the marked entry's slug, for a
+    whole entry rendered from the file, else the one whose text starts the
+    same as the file's (its `probe`)."""
+    if marked is not None:
+        slug = marked["ref"].split(":", 1)[1].split("~")[0]
+        same = [e for e in entries if any(r.split(":", 1)[1].split("~")[0] == slug for r in [e["ref"]] + e["aliases"])]
+        if len(same) == 1:
+            return same[0]
+        if same:
+            return max(same, key=lambda e: difflib.SequenceMatcher(None, e["text"][:500], marked["text"][:500]).ratio())
+    if probe:
+        # A file that starts with a heading: the owner's entry for it.
+        m = re.match(r"\s*(?:#{1,6} +(.+)|<h[1-6][^>]*>(.+?)</h[1-6]>)", probe)
+        if m:
+            slug = "-".join(words(m.group(1) or m.group(2)))
+            same = [e for e in entries if any(r.split(":", 1)[1].split("~")[0] == slug for r in [e["ref"]] + e["aliases"])]
+            if len(same) == 1:
+                return same[0]
+        lines = [l for l in probe.split("\n") if not re.match(r"\s*(#|<h[1-6])", l)]
+        w = words("\n".join(lines))[:12]
+        if len(w) >= 4:
+            needle = " " + " ".join(w) + " "
+            found = [e for e in entries if needle in " " + " ".join(words(e["text"])) + " "]
+            if found:
+                return min(found, key=lambda e: len(e["text"]))
+    return None
 
 
 def html_id(slug, n):
@@ -592,13 +661,46 @@ def main():
         e["refs_out"] = outs
         e["text_hash"] = hashlib.sha256(e["text"].encode()).hexdigest()[:16]
 
-    # The same text in several books: shared content.
+    # Shared content (#161): the entries in several books that print one
+    # file, from shared-from's marks, with the owner's own entry for it; and,
+    # for text copied rather than included, the entries with the same text.
+    by_id = {}  # (book, html id) → entry
+    for e in entries:
+        for ref in [e["ref"]] + e["aliases"]:
+            by_id[(e["book"], ref.split(":", 1)[1])] = e
+    groups = {}  # path → [entry], in order
+    probes, whole = {}, {}
+    for book in books:
+        for path, probe, hid, is_whole in shared_marks(queries[book]):
+            e = by_id.get((book, hid))
+            if e is None:
+                continue
+            g = groups.setdefault(path, [])
+            if e not in g:
+                g.append(e)
+            probes.setdefault(path, probe)
+            if is_whole:
+                whole.setdefault(path, e)
+    for path, g in groups.items():
+        owner = path.split("/")[2] if path.startswith("/books/") else None
+        if owner in queries and not any(e["book"] == owner for e in g):
+            o = owner_entry(path, probes.get(path), whole.get(path), [e for e in entries if e["book"] == owner])
+            if o is not None:
+                g.insert(0, o)
     by_hash = {}
     for e in entries:
         if len(e["text"]) > 80:
-            by_hash.setdefault(e["text_hash"], set()).add(e["book"])
+            by_hash.setdefault(e["text_hash"], []).append(e)
+    also = {id(e): [] for e in entries}
+    for g in list(groups.values()) + list(by_hash.values()):
+        for e in g:
+            for o in g:
+                if o["book"] != e["book"] and o not in also[id(e)]:
+                    also[id(e)].append(o)
+    order = {b: i for i, b in enumerate(books)}
     for e in entries:
-        e["also_in"] = sorted(by_hash.get(e["text_hash"], set()) - {e["book"]})
+        others = sorted(also[id(e)], key=lambda o: order.get(o["book"], len(order)))
+        e["also_in"] = [{"book": o["book"], "ref": o["ref"], "pdf_page": o["pdf_page"]} for o in others]
         e["edition"] = a.edition
 
     # Each book's table of contents: its level-2 and level-3 headings.

@@ -35,8 +35,9 @@ A contributor whose assistant is connected to the books describes the change the
 
 ## Business rules
 
-1. Nothing is sent until the contributor has seen the change and agreed to it.
+1. Nothing is sent until the contributor has seen the change and agreed to it. The service asks them itself, in the chat where their assistant allows it, or else with a link they open to confirm; the assistant can't agree for them.
 2. The assistant changes only the passages the contributor asked about.
+3. A report is shown to the contributor and agreed in the same way before it is sent.
 
 ## Uses
 

@@ -21,16 +21,18 @@ depends_on: []
 
 ## Overview
 
-Each account can send only so many suggestions and reports a day, so that a mistake or misuse can't flood the committee.
+Each account can send only so many suggestions and reports a day, a new account fewer, and there is a total for everyone together, so that a mistake or misuse can't flood the committee.
 
 ## User stories
 
 - As a member of the rules committee, I want a cap on suggestions per account, so that a runaway assistant can't send hundreds.
+- As a member of the rules committee, I want a total for everyone together, so that many new accounts can't flood the list.
 
 ## Business rules
 
-1. An account sends at most 20 suggestions and reports a day.
-2. A contributor who reaches the limit is told when they can send again.
+1. An account sends at most 20 suggestions and reports in any day; in its first week, at most 3.
+2. Suggestions and reports from everyone together stop at a total for the day, set by the rules committee.
+3. A contributor who reaches either limit is told which, and when they can send again.
 
 ## Uses
 

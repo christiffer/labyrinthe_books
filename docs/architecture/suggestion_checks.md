@@ -15,7 +15,7 @@ The checks run on a draft before it can be sent (product `before_sending`), in t
 ## Errors (the draft can't be sent)
 | Check | Same as |
 | --- | --- |
-| Only editable parts change: prose fields of a data file, text of a Markdown file; nothing is added, removed or moved, and only a heading inside Markdown is renamed (product `what_can_be_changed` 2, 3) | — |
+| Only editable parts change: the prose and value fields of a data file the source map lists (not column headings or fixed labels), text of a Markdown file; a value keeps its type (a number stays a number); nothing is added, removed or moved, and only a heading inside Markdown is renamed (product `what_can_be_changed` 1-3) | — |
 | Only words, bold and italics: no new links, headings, lists, tables, images, HTML or include lines (`what_can_be_changed` 1). Links and include lines already there must stay as they are | — |
 | Markdown traps: a line that starts with `+ `, `- `, `* `, `#` or `1. ` and would become a list or heading is refused, with the escaped form offered | CLAUDE.md, Data files |
 | The changed data file still validates against its schema | `check-schemas.sh` |

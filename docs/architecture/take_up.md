@@ -29,7 +29,7 @@ Everything in the event is untrusted (anyone can file an issue or comment):
 
 The committee then edits the branch like any other: rewords, adds other requests' changes (`/take-up` on another issue with `into: #<pr>` adds to an open pull request: combining), or closes the issue with a reason (declining).
 
-A request filed by hand (no block) gets an empty draft pull request linked to it, to be written by hand.
+On any other issue (not opened by the bot, or without a block), `/take-up` answers that it only takes up requests sent through Suggestions.
 
 ## Opening the pull request
 A pull request opened with the workflow's `GITHUB_TOKEN` doesn't trigger other workflows, so `check.yml` wouldn't run. The workflow opens it with a token of a second GitHub App, **Labyrinthe take-up** (`actions/create-github-app-token`), with Contents, Pull requests and Issues write, and no Workflows permission. Its key is a secret of a GitHub environment that only `main` can use, so a workflow on another branch can't read it, and it is never in the homelab: the filing App in the contribute pod can't push code. Branch protection on `main` applies to the App too, so it can only open pull requests.

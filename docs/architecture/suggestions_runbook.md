@@ -17,7 +17,7 @@ How to take Suggestions from merged code to contributors sending suggestions, an
 | --- | --- | --- | --- |
 | Product pages | — | #485 | what Suggestions is, rule by rule |
 | Architecture (and this runbook) | — | #558 | how it is built |
-| Request format, labels, issue forms | #560 | #569 | the issue a suggestion becomes; the `suggestion` and `problem report` labels (already created) |
+| Request format and labels | #560 | #569 | the issue a suggestion becomes; the `suggestion` and `problem report` labels (already created) |
 | Source map | #559 | #572 | which file and field each entry's words come from |
 | "Suggest an edit" links | #564 | #574 | the links on the site, behind `SUGGEST_URL` |
 | Contribute mode: accounts and sign-in | #561 | #576 | Google sign-in, accounts, terms, limits, the admin page |
@@ -100,7 +100,7 @@ When the gates in §0 are met:
 ## 6. Running it
 
 - **Spam or abuse:** suspend the account on `/contribute/admin` with a reason; close or label the issues it filed. A suspended account can still read and close its account, not suggest.
-- **A flood:** each account sends at most 20 a day, everyone together 200 (`MAX_REQUESTS_PER_DAY`). Lower it in the Deployment if needed.
+- **A flood:** each account sends at most 20 a day (3 in its first week), everyone together 200 (`MAX_REQUESTS_PER_DAY`); an alert fires at 80% of the total. Lower it in the Deployment if needed.
 - **New terms:** change `terms.md` (with the Club's agreement) and set a new `TERMS_VERSION`; every contributor agrees again before their next suggestion.
 - **Privacy requests:** a contributor closes their own account. If one asks the committee to, there is no admin button yet: don't edit the database by hand (the image has no `sqlite3`, and without the app's foreign keys a hand delete leaves sessions behind). Ask them to close it themselves, or add a "close this account" action to the admin page (it calls the same `accounts.close`).
 - **Rotating secrets:** Google or GitHub client secrets: make a new one, update the Secret, restart the pod, delete the old one. An App key: generate a second key, update the Secret (filing) or the `take-up` environment's secret, delete the old key. `SESSION_SECRET`: see §2.4.

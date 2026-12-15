@@ -882,8 +882,10 @@ class Checker:
             lines[a:b] = new
         return "\n".join(lines)
 
-    def apply_data(self, text: str, changes: list[tuple[Part, PartChange]]) -> str:
-        """Each field's value replaced in place, in its own style."""
+    @staticmethod
+    def apply_data(text: str, changes: list[tuple[Part, PartChange]]) -> str:
+        """Each field's value replaced in place, in its own style. Take-up
+        (scripts/take_up.py) writes main's files with it too."""
         try:
             root = YAML(typ="rt").compose(text)
             data = YAML(typ="safe", pure=True).load(text)

@@ -778,7 +778,13 @@
   ))
   anchor-id(data, kind: "guild")
   index(data.title)
-  let prose = prose.with(h1-level: heading-level - 1)
+  // Each piece of prose is its own paragraph: the last officer line, the
+  // description and an unlabelled section don't run into each other (#573).
+  let markdown = prose
+  let prose(..args) = {
+    markdown(h1-level: heading-level - 1, ..args)
+    parbreak()
+  }
   let label-block(body) = block(above: 1.2em, below: 0.65em, sticky: true, text(
     fill: accent,
     weight: "bold",

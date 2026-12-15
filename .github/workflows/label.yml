@@ -4,15 +4,9 @@ name: Label
 # "framework" if it changes anything else (scripts/pr-labels.sh). The release
 # notes group pull requests by these labels (scripts/release-notes.sh). Labels
 # are only added, never removed: take a wrong one off by hand.
-#
-# It also labels each suggestion or problem report filed with an issue form
-# (.github/ISSUE_TEMPLATE/, #560) with the book chosen in its Book dropdown.
-# The chat server labels the requests it files itself.
 on:
   pull_request:
     types: [opened, reopened, synchronize]
-  issues:
-    types: [opened, edited, labeled]
 
 permissions:
   contents: read
@@ -55,42 +49,3 @@ jobs:
             args+=(-f "labels[]=$label")
           done
           gh api "repos/$GITHUB_REPOSITORY/issues/$PR/labels" "${args[@]}" --jq '.[].name'
-
-  issue:
-    # A request the chat server filed (its hidden block) has its labels
-    # already: only a form's "### Book" answer is read.
-    if: >-
-      github.event_name == 'issues' &&
-      !contains(github.event.issue.body, '<!-- labyrinthe-request') &&
-      (contains(github.event.issue.labels.*.name, 'suggestion') ||
-       contains(github.event.issue.labels.*.name, 'problem report'))
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      issues: write
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          sparse-checkout: books/_order.yaml
-          sparse-checkout-cone-mode: false
-
-      - name: Label the issue with its book
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ISSUE: ${{ github.event.issue.number }}
-          BODY: ${{ github.event.issue.body }}
-        run: |
-          # A form's answer follows its label's heading: "### Book", a blank
-          # line, then the option chosen ("_No response_" for none).
-          book="$(printf '%s\n' "$BODY" | tr -d '\r' | awk 'f && NF { print; exit } /^### Book[[:space:]]*$/ { f = 1 }')"
-          book="${book//[[:space:]]/}"
-          # Only a book in books/_order.yaml: the body is anyone's text.
-          if [[ -z "$book" ]] || ! yq -r '.[].books[]' books/_order.yaml | grep -qxF -- "$book"; then
-            echo "No book chosen."
-            exit 0
-          fi
-          label="book: $book"
-          if ! gh label list --limit 1000 --json name --jq '.[].name' | grep -qxF -- "$label"; then
-            gh label create "$label" --force --color 0e8a16 --description "Changes books/$book/"
-          fi
-          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/labels" -f "labels[]=$label" --jq '.[].name'

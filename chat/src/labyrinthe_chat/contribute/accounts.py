@@ -345,6 +345,12 @@ def reserve(
         return cur.lastrowid, check
 
 
+def sent_since(db: Database, window: int = WINDOW, at: int | None = None) -> int:
+    """Requests from everyone in the last `window` seconds (closed accounts'
+    included): the day's total for chat_requests_day_total."""
+    return db.one("SELECT COUNT(*) FROM sent WHERE at > ?", ((now() if at is None else at) - window,))[0]
+
+
 def filed(db: Database, sent_id: int, issue_number: int) -> None:
     """Records the issue a reserved request became."""
     with db.tx() as c:

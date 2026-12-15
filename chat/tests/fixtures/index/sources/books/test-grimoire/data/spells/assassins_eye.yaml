@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: Assassin’s Eye
+stats:
+  Level: 2
+description: The caster sees through one wall.

@@ -9,6 +9,8 @@ dependencies = [
   "uvicorn>=0.30",
   "prometheus-client>=0.20",
   "snowballstemmer>=2.2",
+  "ruamel-yaml>=0.18",
+  "jsonschema>=4.23",
 ]
 
 [project.scripts]

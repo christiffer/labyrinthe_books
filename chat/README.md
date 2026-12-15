@@ -7,8 +7,9 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
 - `src/labyrinthe_chat/index.py`: the index in memory: entries by ref, alias or title, nearest titles, a BM25 search and an entry's full text with its sub-entries, a part at a time when it is long.
 - `src/labyrinthe_chat/server.py`: the tools (`list_books`, `table_of_contents`, `search`, `read_entry`, `references_to`, `glossary`, all read-only) and the instructions every assistant gets, the glossary included.
 - `src/labyrinthe_chat/app.py`: the web app: `/mcp` behind `McpGate` (Host and Origin checks, the concurrency cap, the tool-call metrics), `/healthz`, `/readyz` (the edition served) and Prometheus metrics on a port of their own.
+- `src/labyrinthe_chat/checks.py`: Suggestions (#562): a draft's checks before it can be sent, for the contributor's MCP tools and the suggest page (`docs/architecture/suggestion_checks.md`). Pure: no network, no database. It reads the index's source map (`sources.json`) and sources (`sources/`, #559). See [Suggestion checks](#suggestion-checks).
 - `src/labyrinthe_chat/metrics.py`: tool calls by tool and outcome, their duration, and the edition served. No arguments or addresses are recorded.
-- `tests/`: pytest against `tests/fixtures/index/`, a small made-up index. The rules' text is the Club's and stays out of this folder, which is code (GPL-3.0-or-later).
+- `tests/`: pytest against `tests/fixtures/index/`, a small made-up index, with made-up sources (`sources.json`, `sources/`) for the suggestion checks, one test per message. The rules' text is the Club's and stays out of this folder, which is code (GPL-3.0-or-later).
 - `deploy/`: its Kubernetes manifests (Kustomize) for the homelab cluster, which Argo CD syncs from here (#507, `docs/architecture/deployment.md`):
   - namespace (Pod Security restricted);
   - Deployment: 2 replicas spread over nodes, non-root, read-only root filesystem, `MAX_CONCURRENT_REQUESTS` 32 per pod. The image is public on GHCR, so it needs no pull secret;
@@ -48,3 +49,28 @@ The server is public and read-only, so by default it checks neither Host nor Ori
 - `/mcp` accepts POST only (GET is a 405: the server is stateless and offers no SSE stream) and bodies up to 64 KiB (413 past it).
 - `/readyz` is a 503 when the index has no entries or no edition.
 - Metrics (`docs/architecture/monitoring.md`): `chat_tool_calls_total{tool, outcome}` and `chat_tool_call_duration_seconds{tool, outcome}`, every `tools/call` counted once from its arrival, with outcome `ok`, `tool_error`, `invalid_args` (bad arguments, an unknown tool, a malformed call), `server_error` or `overloaded` (refused by the cap). A call to a tool that doesn't exist has the tool `unknown`. Every series exists from zero. `chat_requests_overloaded_total` counts every refused request, of any method, and `chat_requests_in_flight` those being served.
+
+## Suggestion checks
+
+`Checker.load(INDEX_DIR)` reads the source map, the sources, `entries.jsonl` (the targets), `refs_in.json`, `books.json` and the glossary (`sources/GLOSSARY.md`).
+
+- `editable_parts(ref)`: the target's parts, each with its index, an `id` (`<file>#<field>` or `<file>#<section>`), a label ("Description", "Range", "Level 3", "Level 3, Life", "Row 2, Cost", a Markdown section by its heading), its current wording as Markdown and whether its heading may be renamed; and the target's `layout`, `renameable` and `books`. An unknown ref raises `UnknownTarget`.
+- `apply(ref, changes)`: `changes` is `[{part, text?, heading?}]`, `part` an index, id or label. It returns a `Draft`: the changed files' new contents, each part's before and after, `errors` (the draft can't be sent), `warnings` (sent with it), `ok` and `diff()`. Every issue has a `code`, a plain-English `message` that says where and how to fix it, and the `part`.
+
+A changed data-file value replaces only that value's bytes, in its own style (a `|-` block stays a block, a quoted value keeps its quotes, a plain one that gains a line break becomes a `|-` block), so the rest of the file, its indentation and comments are untouched. A contributor's text is kept with Unix line ends, no spaces at line ends and no blank lines around it.
+
+| Code | | When |
+| --- | --- | --- |
+| `layout` | error | the target's words are set in a chapter's layout: report it instead |
+| `unknown-part`, `duplicate-part`, `no-change` | error | the changes don't name the target's parts, name one twice, or change nothing |
+| `link-changed`, `include-changed`, `html-changed` | error | a link, include or power line, or HTML (a rune's `<glyph>`) already there was changed or removed |
+| `new-link`, `new-image`, `new-include`, `new-comment`, `new-html`, `new-code` | error | markup beyond words, bold and italics was added |
+| `trap` | error | a line newly starts a list, heading, quote, table, code block or rule; the message gives the escaped form (`\+ 1 NAC`) |
+| `schema` | error | the changed data file no longer fits the schema its first line names |
+| `broken-ref` | error | a reference in a changed part would lead nowhere in a book that prints it (a heading renamed in the same draft) |
+| `too-long` | error | a part grows by more than 5,000 characters |
+| `not-renameable`, `heading-empty`, `heading-markup` | error | a heading renamed where it can't be (an entry's title), or to nothing, or with markup |
+| `unreadable` | error | the new wording can't be written into the file |
+| `glossary` | warning | a glossary term is removed or changed; quotes its entry |
+| `renamed-referenced` | warning | a renamed heading is the target of references (`refs_in`); lists them |
+| `shared` | warning | the file is printed by several books; names them |

@@ -1,0 +1,182 @@
+{
+  "test-grimoire:spells": {
+    "parts": [],
+    "layout": true,
+    "renameable": false,
+    "books": []
+  },
+  "test-grimoire:grey-spells": {
+    "parts": [],
+    "layout": false,
+    "renameable": false,
+    "books": []
+  },
+  "test-grimoire:spark-touch": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/spells/spark_touch.yaml",
+        "field": "stats.Range"
+      },
+      {
+        "file": "books/test-grimoire/data/spells/spark_touch.yaml",
+        "field": "description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  },
+  "test-grimoire:spark-range": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/spells/spark_range.yaml",
+        "field": "stats.Range"
+      },
+      {
+        "file": "books/test-grimoire/data/spells/spark_range.yaml",
+        "field": "description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  },
+  "test-grimoire:frobnicate": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/spells/frobnicate.yaml",
+        "field": "description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  },
+  "test-grimoire:magical-knack": {
+    "parts": [],
+    "layout": true,
+    "renameable": false,
+    "books": []
+  },
+  "test-grimoire:life-points": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/classes/wizard.yaml",
+        "field": "levels[0].life"
+      },
+      {
+        "file": "books/test-grimoire/data/classes/wizard.yaml",
+        "field": "levels[0].description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  },
+  "test-grimoire:life-points~2": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/classes/warlock.yaml",
+        "field": "levels[0].life"
+      },
+      {
+        "file": "books/test-grimoire/data/classes/warlock.yaml",
+        "field": "levels[0].description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  },
+  "test-handbook:wombats": {
+    "parts": [
+      {
+        "file": "books/test-handbook/text/wombats.md",
+        "section": "wombats"
+      }
+    ],
+    "layout": false,
+    "renameable": true,
+    "books": [
+      "test-grimoire",
+      "test-handbook"
+    ]
+  },
+  "test-handbook:life-points": {
+    "parts": [
+      {
+        "file": "books/test-handbook/text/wombats.md",
+        "section": "life-points"
+      }
+    ],
+    "layout": false,
+    "renameable": true,
+    "books": [
+      "test-grimoire",
+      "test-handbook"
+    ]
+  },
+  "test-handbook:mending": {
+    "parts": [
+      {
+        "file": "books/test-handbook/text/wombats.md",
+        "section": "mending"
+      }
+    ],
+    "layout": false,
+    "renameable": true,
+    "books": [
+      "test-grimoire",
+      "test-handbook"
+    ]
+  },
+  "test-handbook:assassin-s-eye": {
+    "parts": [
+      {
+        "file": "books/test-handbook/text/eyes.md",
+        "section": "assassin-s-eye"
+      }
+    ],
+    "layout": false,
+    "renameable": true,
+    "books": [
+      "test-handbook"
+    ]
+  },
+  "test-grimoire:assassin-s-eye": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/spells/assassins_eye.yaml",
+        "field": "description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  },
+  "test-grimoire:accursed": {
+    "parts": [
+      {
+        "file": "books/test-grimoire/data/spells/accursed.yaml",
+        "field": "description"
+      }
+    ],
+    "layout": false,
+    "renameable": false,
+    "books": [
+      "test-grimoire"
+    ]
+  }
+}

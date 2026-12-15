@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: Spark (Touch)
+stats:
+  Level: 1
+  Range: Touch
+description: |-
+  Makes a small spark. See [Frobnicate](#frobnicate).

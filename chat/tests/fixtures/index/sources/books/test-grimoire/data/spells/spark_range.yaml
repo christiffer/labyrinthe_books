@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: Spark (Range)
+stats:
+  Level: 2
+  Range: "20'"
+description: As Spark (Touch), at range.

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edition": "v99.01.1",
+  "date": "Jan 2099",
+  "commit": "0000000000000000000000000000000000000000",
+  "site_url": "https://example.org/books/",
+  "books": [
+    "test-handbook",
+    "test-grimoire"
+  ],
+  "entries": 14
+}

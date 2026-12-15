@@ -26,9 +26,10 @@ devbox run magick <args>               # ImageMagick, from scripts/authoring/ (n
 devbox run source <book> [first-last]  # the source PDF as compact text (no range: a map of its pages)
 devbox run proof <book> first-last     # build, then print the words that differ from those source pages
 devbox run targets <book> [regex]      # the reference targets (slugs) of a book; shared ones marked (×n)
+devbox run rules-index                 # the rules index for the chat server -> build/index/ (SITE_DIR: from a built site)
 VERSION=1.0.0 DATE="Jan 2027" devbox run build   # override the cover edition and date
 ```
-`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once). The books come in the order of `books/_order.yaml`, which must name every book: a missing or unknown one fails every build.
+`scripts/build.sh` does the actual work. Every `books/<book>/main.typ` is a book, and Typst runs with the repository root as `--root`. `scripts/env.sh` holds what it shares with `scripts/site.sh` and `scripts/changes.sh` (edition, date, font path, book list, and `compile_books`, which compiles several books at once). The books come in the order of `books/_order.yaml`, a list of groups (`group`: its name, `books`: its books; the site lists the books under their group's name, #490), which must name every book once: a missing or unknown one fails every build.
 
 `scripts/compare.sh` builds a base ref in a temporary worktree and compares rendered pages. Use it to confirm that a restructuring change renders identically ("No rendered changes"). If you renamed a book, set `RENAMED="old=new …"` so the old and new PDFs are paired up. With `HEAD_DIR` it compares PDFs already built (as CI does with those of `check`) instead of building the working tree again; see its header.
 
@@ -51,7 +52,7 @@ books/
     site.css               the web site's stylesheet
     assets/labyrinthe.jpeg   the logo (labyrinthe.png: without its white ground, over cover art)
   site.typ                 the web site: every book as HTML (Typst bundle export)
-  _order.yaml              the books in order (site, full build); must list every book
+  _order.yaml              the books in groups, in order (site, full build); must list every book
   <book>/
     book.yaml              title, cover, chapter order (read by the PDF and the site)
     main.typ               `#book-pdf("<book>")`: renders book.yaml as the PDF
@@ -62,7 +63,7 @@ books/
     assets/                cover art etc.
 ```
 
-`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
+`books/`, `books/lib/`, `books/lib/schemas/`, `books/lib/fonts/`, each book, `scripts/`, `chat/` and `.github/workflows/` have a short `README.md` saying what the folder is for. Update it when you add, remove or repurpose something it lists.
 
 ### Paths
 - Import the shared lib with root-relative paths: `#import "/books/lib/components.typ": class-entry`.
@@ -103,6 +104,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 ### References (#36)
 `books/lib/refs.typ`. Every heading, and every power or post-8th ability, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`). A post-8th ability with an `index` term is a target under that term instead of its title.
 - In Markdown prose, a reference is a link to `#<slug>` (same book) or `#<book>:<slug>` (another book): `see [*Stackable Glyphs*](#stackable-glyphs)`, `[Evaluate](#at-the-sharp-end:evaluate)`. In a chapter, `#xref("<book>:<slug>")[text]`.
+- On the site every target is also an empty `<div id="<slug>" class="anchor">` before its heading (or in its post-8th row), so a link to `<page>.html#<slug>` stays valid from one edition to the next (Typst's own `loc-n` ids change). Each target's metadata has a `kind`: `heading`, `post-8th-ability`, or the entry a component rendered, which it gives as its heading's `supplement` (`heading(level: 2, supplement: [power])`, one of `entry-kinds` in `refs.typ`). The rules index (`scripts/rules-index.sh`, #504) reads both.
 - It prints its text as written. It is a link when the target is in the document: the same book in a PDF, any book on the site. In a PDF, a reference within the book is followed by the target's page: "see *Stackable Glyphs* (p. 23)". A reference to another book in a PDF, or to a book not in the repository yet, is plain text, and becomes a link when the book arrives.
 - A reference to a book in the document with no such target fails the build (a typo, a renamed heading): a book's PDF checks its own references, and the site (so `devbox run check`) checks them all. So does a slug that two targets in one book share.
 - `scripts/changes.py` keeps a link's `](#…)` outside its change marks.
@@ -130,6 +132,8 @@ When two books print the same text, one file holds it and the other books includ
 
 ### Web site (#20)
 `books/site.typ` renders every book as HTML with Typst's experimental bundle export (`--features html,bundle`): `index.html`, `<book>/index.html` (cover, PDF link, chapters) and one `<book>/<chapter>.html` per chapter, with a sidebar of all books, the current book's chapters and the current chapter's sections (its level-2 headings, found between markers around the chapter's body). It goes through `load-book`, so a new book appears without changes. It doesn't use `book()`: headings stay semantic. Site-only show rules unwrap `align` and `columns`, drop page breaks, turn `grid` into a CSS grid and put each `table` in a `div` that scrolls it on a narrow screen (the page is one centred column, 48rem at most, and every table is as wide as the text); anything else HTML export can't lay out is dropped with a "was ignored during HTML export" warning, which fails `STRICT=1`. Wrap such content in `html.frame` (an SVG) behind `context if target() == "html"`, as `cipher-table` does, rather than changing the PDF. The index chapter isn't on the site: Pagefind full-text search replaces it.
+
+Rules in chat (#509): with `CHAT_URL` (`scripts/site.sh`; in a release, the repository variable `CHAT_URL`) the site also has `chat.html`, which says how to connect a chat assistant to the books (`books/lib/site/chat.md`), linked from the sidebar and the landing page. Without it there is no such page.
 
 Chapter contents (#111): under the current chapter in the sidebar, each level-2 heading lists its level-3 headings in a list that opens and closes (`<details>`), as deep as the PDF's table of contents. On a narrow screen, where the sidebar is behind the menu, the same contents follow the chapter's title in a closed "Contents" box, which search ignores.
 
@@ -166,6 +170,10 @@ Tasks live in GitHub Issues (`gh issue list`, `gh issue view <n>`). Issue #15 tr
 - Framework work (layout, data format, auto-generated chapters, CI) uses the content **as it is**. Restructuring PRs should produce page-identical PDFs.
 - Rules-content problems (typos, wording, suspect values, `TO DO`s) go in an issue: the content pass (#14) is closed, so add them to an open issue on the same subject or open one. Don't fix them in framework PRs.
 - Some data files were generated during the conversion rather than transcribed from the source rulebooks. Treat data files that no chapter references as suspect, and ask before including them.
+
+## Chat server (#505)
+
+`chat/` is Rules in chat's MCP server (Python, MCP SDK), which answers players' assistants from the rules index (`devbox run rules-index`, #504). It has its own Devbox project (`devbox run --config chat test`, `serve`), tests against a made-up index in `chat/tests/fixtures/` (never the rules' own text: `chat/` is code), and its own workflow, `chat.yml`. See `chat/README.md` and `docs/architecture/` (#503).
 
 ## Licensing
 

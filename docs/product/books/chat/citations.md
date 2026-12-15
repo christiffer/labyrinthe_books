@@ -33,6 +33,7 @@ Everything an assistant is given carries the rule's link on the site and its edi
 
 1. Every entry an assistant is given carries its link and its edition.
 2. Assistants are asked to quote and link the rules they rely on, and to say when the books don't cover a question rather than guess.
+3. When nothing matches a search, the service says so plainly, and says what it searched, so that an assistant doesn't take a narrow search as proof that a rule doesn't exist.
 
 ## Uses
 

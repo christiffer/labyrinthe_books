@@ -47,6 +47,11 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::content::entries::classes`](entries/classes.md): Classes
+- [`labyrinthe::books::content::entries::races`](entries/races.md): Races
+- [`labyrinthe::books::content::entries::powers`](entries/powers.md): Powers
+- [`labyrinthe::books::content::entries::post_8th_abilities`](entries/post_8th_abilities.md): Post-8th abilities
+- [`labyrinthe::books::content::entries::guilds`](entries/guilds.md): Guilds, churches and factions
 - [`labyrinthe::books::content::writing`](writing.md): Plain-text writing
 - [`labyrinthe::books::chat::reading`](../chat/reading.md): Reading an entry (planned: Rules in chat)
 - [`labyrinthe::books::review::highlighted_changes`](../review/highlighted_changes.md): Highlighted changes

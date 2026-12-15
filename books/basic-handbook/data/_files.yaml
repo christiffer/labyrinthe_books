@@ -2,6 +2,7 @@
 # Data files per folder, in book order. To change a folder's order, give it an _order.yaml.
 "appendices_3":
   - "/books/basic-handbook/data/appendices_3/life_cap.yaml"
+  - "/books/basic-handbook/data/appendices_3/resistance_levels_by_rage.yaml"
 "game_system_1":
   - "/books/basic-handbook/data/game_system_1/pac.yaml"
 "game_system_2":

@@ -65,6 +65,7 @@
   - "/books/evolution-races/data/multi_races/winter_barbarian.yaml"
 "races":
   - "/books/evolution-races/data/races/elysians.yaml"
+  - "/books/evolution-races/data/races/enlightened_silverfolk.yaml"
   - "/books/evolution-races/data/races/farfolk.yaml"
   - "/books/evolution-races/data/races/halflings.yaml"
   - "/books/evolution-races/data/races/silver_folk.yaml"
@@ -106,6 +107,7 @@
   - "/books/evolution-races/data/races/elves/wood_elf.yaml"
   - "/books/evolution-races/data/races/elves/drowe.yaml"
   - "/books/evolution-races/data/races/elves/seasonal_elf.yaml"
+  - "/books/evolution-races/data/races/elves/nebulaic.yaml"
 "races/faeries":
   - "/books/evolution-races/data/races/faeries/faeries.yaml"
 "races/ishmaic":
@@ -116,6 +118,8 @@
   - "/books/evolution-races/data/races/ishmaic/ishmaic_humans.yaml"
   - "/books/evolution-races/data/races/ishmaic/samila.yaml"
 "races/regional":
+  - "/books/evolution-races/data/races/regional/angelsea.yaml"
+  - "/books/evolution-races/data/races/regional/barony_of_greyshore.yaml"
   - "/books/evolution-races/data/races/regional/barony_of_tarneth.yaml"
   - "/books/evolution-races/data/races/regional/bildteve-highlands.yaml"
   - "/books/evolution-races/data/races/regional/briars_cross.yaml"
@@ -141,6 +145,10 @@
   - "/books/evolution-races/data/races/regional/torsland_dales.yaml"
   - "/books/evolution-races/data/races/regional/wraithtree.yaml"
   - "/books/evolution-races/data/races/regional/wyrm_kin.yaml"
+"races/regional/carador":
+  - "/books/evolution-races/data/races/regional/carador/netherkin.yaml"
+  - "/books/evolution-races/data/races/regional/carador/cairns.yaml"
+  - "/books/evolution-races/data/races/regional/carador/merloc.yaml"
 "races/tribals":
   - "/books/evolution-races/data/races/tribals/goblin.yaml"
   - "/books/evolution-races/data/races/tribals/orc.yaml"

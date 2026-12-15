@@ -22,8 +22,8 @@ Crimes are broken into four categories, the more serious crimes carrying the mos
 - Murder of a Senior Imperial Official
 - Killing of a Senator.
 - Murder of an Imperial Official whilst resisting arrest.
-- Repeated commitment of Felonies, a single Felony must have been committed at least 4 times, or 3 separate Felonies must have been committed.
-- Restoring a Wolfshead to life (in any way), other than at the behest of a Senior Imperial Official
+- Repeated commitment of [Felonies](#felonies), a single Felony must have been committed at least 4 times, or 3 separate Felonies must have been committed.
+- Restoring a [Wolfshead](#basic-handbook:wolfshead) to life (in any way), other than at the behest of a Senior Imperial Official
 - Impersonating the Hand of the Empress or Lord Executioner
 - Murder of a City Spirit or its Vessel
 - Reneging upon a deal when made hiring a mercenary. This includes not paying what was promised upon acceptance of such a mission. Any contract between employer and mercenary should be clearly agreed between the two to avoid confusion. Contracts do not have to be written for this law to apply.
@@ -34,7 +34,7 @@ Crimes are broken into four categories, the more serious crimes carrying the mos
 - Resisting arrest by a member of the Covenant
 - Trading in Slaves
 - Hiring a mercenary without a valid Imperial Hiring Licence
-- Abetting a Wolfshead
+- Abetting a [Wolfshead](#basic-handbook:wolfshead)
 - Impersonating an Imperial Official, member of the Covenant or member of the Nobility
 - Owning Land within the Empire when not a titled Noble (Land will be confiscated)
 - Misappropriation of Imperial Funds
@@ -76,15 +76,19 @@ Once an individual has been convicted of a crime the Magistrate must set an appr
 
 #### Declaration of Wolfshead
 
-A Wolfshead is wanted across Primus. The sentence can only be passed with the consent of all of the Nations of Primus. Those guilty of slaying a fellow Mercenary are automatically found guilty and this Sentence is passed until reviewed by a Magistrate.
+A [Wolfshead](#basic-handbook:wolfshead) is wanted across Primus. The sentence can only be passed with the consent of all of the Nations of Primus, except for those guilty of slaying a fellow Mercenary: they are automatically found guilty and this Sentence is passed until they hand themselves in for trial.
+
+For the OOC rules on Wolfsheads and their trials, see [Legal Changes](#basic-handbook:legal-changes) in the Basic Handbook.
 
 #### Ostracism
 
 An individual is stripped of legal protections while within the Empire. They are no longer protected by the law, so can be slain freely, but are still bound by the law.
 
+For the OOC rules on [Ostracism](#basic-handbook:ostracised), see [Legal Changes](#basic-handbook:legal-changes) in the Basic Handbook.
+
 #### Death and Destruction
 
-The usual punishment for Wolfsheads who are captured rather than turning themselves in. The criminal is slain, and their soul passed beyond so that they may not be restored to life.
+The usual punishment for [Wolfsheads](#basic-handbook:wolfshead) who are captured rather than turning themselves in. The criminal is slain, and their soul passed beyond so that they may not be restored to life.
 
 #### Death
 
@@ -120,7 +124,7 @@ The criminal is placed in the Stocks for a period, and assorted rotten fruit and
 
 #### Prohibition of an organisation
 
-Where an organisation is proscribed membership of the organisation becomes a criminal offence carrying the sentence of Ostracism.
+Where an organisation is proscribed membership of the organisation becomes a criminal offence carrying the sentence of [Ostracism](#basic-handbook:ostracised).
 
 In some cases an organisation has committed such crimes that the sentence is automatically passed, though this requires the assent of the Empress. It is also possible that the organisation could be declared Wolfshead with the consent of other nations.
 

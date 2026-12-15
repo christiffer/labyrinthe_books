@@ -65,7 +65,7 @@ Every page has the same sections:
 
 A feature does one thing. When a page needs "and also", that is a sub-feature.
 
-Each page starts with a short block of facts: its name, its status and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
+Each page starts with a short block of facts: its name, its status, the milestone that plans it (for planned work) and the features it uses and depends on. The header, the links and the feature tree are filled in from those, and checked, so they can't fall out of step; edit the facts and the Overview, User stories and Business rules, not the rest. A user story reads "As a …, I want …, so that ….", and business rules are numbered.
 
 ## Feature tree
 
@@ -80,6 +80,13 @@ Each page starts with a short block of facts: its name, its status and the featu
       - [Book catalogue](books/content/catalogue.md) `labyrinthe::books::content::catalogue` (Existing)
       - [Structured entries](books/content/entries/README.md) `labyrinthe::books::content::entries` (Existing)
         - [Entry order](books/content/entries/order.md) `labyrinthe::books::content::entries::order` (Existing)
+        - [Classes](books/content/entries/classes.md) `labyrinthe::books::content::entries::classes` (Existing)
+        - [Races](books/content/entries/races.md) `labyrinthe::books::content::entries::races` (Existing)
+        - [Powers](books/content/entries/powers.md) `labyrinthe::books::content::entries::powers` (Existing)
+        - [Post-8th abilities](books/content/entries/post_8th_abilities.md) `labyrinthe::books::content::entries::post_8th_abilities` (Existing)
+        - [Guilds, churches and factions](books/content/entries/guilds.md) `labyrinthe::books::content::entries::guilds` (Existing)
+        - [Social statuses](books/content/entries/statuses.md) `labyrinthe::books::content::entries::statuses` (Existing)
+        - [Multi-class costs](books/content/entries/cost_tables.md) `labyrinthe::books::content::entries::cost_tables` (Existing)
       - [Plain-text writing](books/content/writing.md) `labyrinthe::books::content::writing` (Existing)
       - [Content validation](books/content/validation.md) `labyrinthe::books::content::validation` (Existing)
       - [Cross-references](books/content/cross_references/README.md) `labyrinthe::books::content::cross_references` (Existing · changes planned in Rules in chat)

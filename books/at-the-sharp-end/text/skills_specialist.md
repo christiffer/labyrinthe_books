@@ -109,3 +109,5 @@ Must have Self-Awareness standard skill. Gains Tell Wounds on any flesh-and-bloo
 \*\*\*
 
 Skills requiring observation time, such as Assassin’s Eye and Judge Strength, require separate observation and the time is as such cumulative. The same is true for enhancements of these abilities.
+
+Recognise abilities require the user to be susceptible to that power base, so a player who is immune to spirits cannot use [Recognise Spirit](#recognise-spirit).

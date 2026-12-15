@@ -7,6 +7,11 @@
 #   scripts/site.sh --watch   # rebuild the pages on every change and serve them
 #                             # with live reload (http://localhost:3000). Only
 #                             # the pages: no search or PDFs.
+#   scripts/site.sh --chat-check  # only check that the chat page (chat.html)
+#                             # builds: the pages of the first book alone, with
+#                             # $CHAT_URL or a dummy address, into a temporary
+#                             # folder that is then removed. `devbox run check`
+#                             # runs it, as CI's site has no CHAT_URL.
 #
 # Environment:
 #   VERSION, DATE  the edition, as for build.sh
@@ -14,6 +19,8 @@
 #   PDF_DIR        take the books' PDFs from <PDF_DIR>/<book>.pdf instead of
 #                  building them. They must be built from the same tree with
 #                  the same VERSION and DATE (`devbox run check` does this).
+#   CHAT_URL       the chat server's address (Rules in chat): adds chat.html,
+#                  which says how to connect a chat assistant to the books
 #   STRICT=1       fail on Typst warnings, except the "export is experimental"
 #                  ones. A "was ignored during HTML export" warning means a
 #                  page lost content.
@@ -35,11 +42,17 @@ mode=build
 case "${1:-}" in
   --serve) mode=serve ;;
   --watch) mode=watch ;;
+  --chat-check) mode=chat-check ;;
   "") ;;
-  *) echo "usage: $0 [--serve | --watch]" >&2; exit 2 ;;
+  *) echo "usage: $0 [--serve | --watch | --chat-check]" >&2; exit 2 ;;
 esac
 
 mapfile -t books < <(list_books)
+if [[ $mode == chat-check ]]; then
+  books=("${books[0]}")
+  CHAT_URL="${CHAT_URL:-https://chat.invalid/mcp}"
+  out="$(mktemp -d)"
+fi
 # The covers' WebP widths: the landing page shows a cover about 14rem wide, a
 # book's page at most 28rem; 900 covers that at twice the pixel density.
 cover_widths=300,600,900
@@ -48,8 +61,10 @@ args=(
   --input books="$(IFS=,; echo "${books[*]}")"
   --input version="$version" --input date="$date"
 )
+# Rules in chat (#509): the chat server's address gives the site its connect page.
+[[ -n "${CHAT_URL:-}" ]] && args+=(--input chat-url="$CHAT_URL")
 
-echo "==> site ($version, $date): ${books[*]}"
+echo "==> site ($version, $date): ${books[*]}${CHAT_URL:+ (chat page: $CHAT_URL)}"
 rm -rf "$out"
 mkdir -p "$out"
 
@@ -71,6 +86,17 @@ if [[ "${STRICT:-}" == 1 ]] && grep '^warning' "$log" | grep -qv 'export is expe
   exit 1
 fi
 rm -f "$log"
+if [[ $mode == chat-check ]]; then
+  ok=0
+  [[ -s "$out/chat.html" ]] && ok=1
+  rm -rf "$out"
+  if [[ $ok == 0 ]]; then
+    echo "error: the site built without chat.html" >&2
+    exit 1
+  fi
+  echo "Chat page: OK"
+  exit 0
+fi
 
 # The web copies of the covers and fonts, in place of the originals.
 shopt -s nullglob

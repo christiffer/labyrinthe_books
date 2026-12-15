@@ -27,14 +27,15 @@ Anyone adds the rulebooks to their chat assistant once, from a web address given
 
 ## User stories
 
-- As a player, I want to connect my assistant in a minute and without an account, so that trying it costs me nothing.
+- As a player, I want to connect my assistant in a few steps and without signing up for anything new, so that trying it costs me nothing.
 
 ## Business rules
 
-1. Connecting needs only the address: no account and no payment.
+1. Connecting needs only the address: no account with the service and nothing to pay it.
 2. Any assistant that supports the open standard for connecting to outside services can connect, not only one vendor's.
 3. The site explains how to connect, step by step for the most common assistants.
-4. *Planned in Suggestions:* A contributor signs in when they connect, to suggest changes from chat; reading still needs no account.
+4. The steps on the site say which assistants and plans can connect, and are checked when the assistants change them.
+5. *Planned in Suggestions:* A contributor signs in when they connect, to suggest changes from chat; reading still needs no account.
 
 ## Uses
 

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/race.schema.json
+title: Merloc
+background: |-
+  The Merloc are a sea born race only living on land when not out hunting for ships to plunder in their giant cityships. The Merloc spend most of their time living on huge ritually built ships that are pulled by giant sea serpents that have been reared and trained since hatched from eggs found in the coastal caverns of Serpent Isles. They have a natural affinity with the seas.
+
+  They trade with both the Cairns and the Netherkin as they come across all manner of trading ships at sea and have also been known to raid in shore when the booty was plentiful.
+
+  The Merloc worship a serpent god called Keeresh, and any serpent creature is treated with respect by them, especially the sea serpents which they have a great affinity with. Keeresh is often portrayed as a humanoid serpent dressed like a Pirate King.
+
+  They were led by a King, Omac Greenscale, who gathered together a great armada of ships together when the threat of the Brocaman first arose. There was a massive sea battle which saw King Omac killed and his cityship 'The Pride of Merloc' sunk and its giant sea serpent 'The Leviathan' slain. It was said the seas were red with blood and the dead & shattered ships outnumbered the waves themselves.
+
+  As a race, they are yet to recover from that battle and now only make small forays in Brocaman waters. They do however try and provide the Netherkin and Cairns with means to battle the Brocaman as and when they can.
+description: |-
+  **LRP Notes:** Merloc have pointed ears like elves and slightly scaled skin on the sides of their faces and necks (as [Sea Alfar](#alfar) but scales replace the green skin). In game terms they are in all ways as Alfar bar +1 DAC gained at 6th level is replaced with +1 innate PAC. Due to their dealing with serpents, Merloc take half effect poisons. All must be evil or neutral in alignment and if a mana using class must be green (despite alignment restriction may play a Green Wizard). Merloc make poor priests.
+
+  All Merloc are capable of making poisons and gain [Make Poison](#en-garde:make-poison) skill as per an [Unholy Champion](#en-garde:unholy-champion-anti-paladin). If any form of make poisons is owned already, they gain the scout skill [Poison Facility](#at-the-sharp-end:poison-facility).
+
+  Merloc can only join professional and social guilds having little time or care for politics.

@@ -1,0 +1,5 @@
+# Order of the races of Carador and the Serpent Isle, as printed. Every file in this folder must be
+# listed here (scripts/generate.sh checks it). Names are file names without the extension.
+- netherkin
+- cairns
+- merloc

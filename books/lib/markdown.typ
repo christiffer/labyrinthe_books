@@ -1,7 +1,7 @@
 // The one place the cmarker package version is pinned. Render prose from data
 // files with `prose`, not with the package directly.
 #import "@preview/cmarker:0.1.10"
-#import "refs.typ": md-link
+#import "refs.typ": md-link, shared-from
 
 // `<glyph font="Spirit Runes">F</glyph>` in Markdown: its text typed in one of
 // the fonts the build ships (books/lib/fonts/), e.g. a rune in a description.
@@ -42,7 +42,32 @@
   if field == none { read(path).trim(at: end) } else { yaml(path).at(field) }
 })
 
+// Each include, marked for the rules index (shared-from) as part of the
+// entry the text is in, or of the nth heading in the text before it.
+#let heading-line = regex("(?m)^(#{1,6} |<h[1-6][ >])")
+#let mark-includes(text) = {
+  let headings = 0
+  let at = 0
+  for m in text.matches(include-marker) {
+    headings += text.slice(at, m.start).matches(heading-line).len()
+    at = m.end
+    let (path, field) = m.captures
+    shared-from(
+      if field == none { path } else { path + "#" + field },
+      after: headings,
+    )
+    // The included text's own headings come before the next include.
+    let included = if field == none { read(path) } else {
+      yaml(path).at(field)
+    }
+    if type(included) == str {
+      headings += included.matches(heading-line).len()
+    }
+  }
+}
+
 #let prose(text, h1-level: 1) = if text == none { none } else {
+  mark-includes(text)
   cmarker.render(
     expand-includes(text),
     h1-level: h1-level,
@@ -53,4 +78,11 @@
     scope: (link: md-link),
     html: (glyph: glyph),
   )
+}
+
+// Another file's text (a root-relative path), or a field of a data file, as
+// prose: shared content (#161), marked for the rules index (shared-from).
+#let prose-from(path, field: none, ..args) = {
+  shared-from(if field == none { path } else { path + "#" + field })
+  prose(if field == none { read(path) } else { yaml(path).at(field) }, ..args)
 }

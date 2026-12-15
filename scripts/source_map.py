@@ -55,8 +55,9 @@ HEADING = re.compile(r"^(#{1,6})[ \t]+(.+?)[ \t#]*$")
 HTML_HEADING = re.compile(r'^<h([1-6])(?: id="([^"]+)")?>(.*?)</h\1>\s*$')
 PATH = re.compile(r"/books/[\w./-]+?\.(?:yaml|md)")
 FAITH = re.compile(r"^faith:[ \t]*(/books/\S+?\.md)[ \t]*$", re.M)
-# A chapter's use of one field of another book's file: yaml("…").background.
-FIELD_USE = re.compile(r'"(/books/[\w./-]+?\.yaml)"\)\.(\w+)')
+# A chapter's use of one field of another book's file: yaml("…").background,
+# or prose-from("…", field: "background") (#555).
+FIELD_USE = re.compile(r'"(/books/[\w./-]+?\.yaml)"(?:\)\.(\w+)|\s*,\s*field:\s*"(\w+)")')
 # The sections of a Divine Guidance church that a guild of its faith prints
 # (faith-sections in books/lib/components.typ).
 FAITH_SECTIONS = ("prerequisites", "pre-requisites", "restrictions", "miracle list",
@@ -271,10 +272,10 @@ class Book:
             text = typ.read_text(encoding="utf-8")
             title = chapter_title(typ, folder)
             fields = defaultdict(set)
-            for path, field in FIELD_USE.findall(text):
-                fields[path].add(field)
+            for path, field, keyword in FIELD_USE.findall(text):
+                fields[path].add(field or keyword)
             for path in PATH.findall(text):
-                bare = re.search(re.escape(f'"{path}"') + r"(?!\)\.\w)", text)
+                bare = re.search(re.escape(f'"{path}"') + r"(?!\)\.\w|\s*,\s*field:)", text)
                 self.use(path, WHOLE if bare or path not in fields else fields[path])
                 if title:
                     self.chapters_naming[path].add(title)

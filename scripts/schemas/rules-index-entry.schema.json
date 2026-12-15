@@ -103,10 +103,30 @@
       }
     },
     "also_in": {
-      "description": "Other books that print the same text",
+      "description": "The entries in other books that print the same content: shared content included from one file (#161), or the same text",
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "object",
+        "required": [
+          "book",
+          "ref",
+          "pdf_page"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "book": {
+            "type": "string"
+          },
+          "ref": {
+            "type": "string"
+          },
+          "pdf_page": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
       }
     },
     "text_hash": {

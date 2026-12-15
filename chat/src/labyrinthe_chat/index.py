@@ -149,9 +149,14 @@ class Entry:
     pdf_page: str | None
     edition: str
     refs_out: list[str]
-    also_in: list[str]
+    # The entries in other books that print the same content, each
+    # {book, ref, pdf_page}. An index older than schema 2 lists books only.
+    also_in: list[dict]
     text_hash: str
     text: str
+
+    def __post_init__(self) -> None:
+        self.also_in = [{"book": a, "ref": None, "pdf_page": None} if isinstance(a, str) else a for a in self.also_in]
 
 
 @dataclass

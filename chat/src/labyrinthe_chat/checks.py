@@ -38,6 +38,13 @@ from ruamel.yaml.error import YAMLError
 # A part may grow by at most this many characters.
 MAX_GROWTH = 5_000
 
+
+def too_long(before: str, after: str) -> bool:
+    """Whether a part's new wording grows by more than a suggestion may add:
+    refused on its length alone, before anything reads the text."""
+    return len(after) - len(before) > MAX_GROWTH
+
+
 # --- Markdown, as scripts/source_map.py reads it ---------------------------
 
 HEADING = re.compile(r"^(#{1,6})[ \t]+(.+?)[ \t#]*$")
@@ -718,6 +725,9 @@ class Checker:
                 sec = next(s for s in sections(ch.after) if s.key in self.slugs(ref))
                 lines[sec.heading_line] = renamed_heading(lines[sec.heading_line], ch.heading_after, sec.key)
                 ch.after = "\n".join(lines)
+        if any(i.code == "too-long" for i in draft.errors):
+            # Refused on its length alone: the rest would read the whole text.
+            return draft
 
         # The new files (but not with a number that isn't one).
         not_numbers = {i.part for i in draft.errors if i.code == "not-a-number"}
@@ -780,7 +790,7 @@ class Checker:
         if not ch.after and ch.before:
             err("empty", f"{where} would be left empty. To remove it, report a problem instead.", part.index)
         growth = len(ch.after) - len(ch.before)
-        if growth > MAX_GROWTH:
+        if too_long(ch.before, ch.after):
             # Before anything else reads the text: it may be long.
             err("too-long", f"{where} grows by {growth:,} characters, more than the {MAX_GROWTH:,} one suggestion may add to a part. Split it into smaller suggestions, or report a problem to propose a longer rewrite.", part.index)
             return

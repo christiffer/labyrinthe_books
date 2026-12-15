@@ -36,7 +36,7 @@ from dataclasses import dataclass, field, replace
 from .. import metrics
 from .. import requests as rq
 from ..checks import Draft as CheckedDraft
-from ..checks import Editable
+from ..checks import Editable, too_long
 from . import accounts
 from .accounts import Account, Limits
 from .db import Database
@@ -47,6 +47,10 @@ log = logging.getLogger("labyrinthe_chat.contribute")
 DRAFT_TTL = 60 * 60
 MAX_DRAFTS_PER_ACCOUNT = 20
 MAX_DRAFTS = 5000
+# And by their size (about a byte a character): a draft holds the whole
+# wording of each part it changes.
+MAX_DRAFT_BYTES_PER_ACCOUNT = 2 * 1024 * 1024
+MAX_DRAFT_BYTES = 64 * 1024 * 1024
 
 # The metric's kind of each request kind.
 KIND = {rq.SUGGESTION: "suggestion", rq.PROBLEM: "problem"}
@@ -78,12 +82,20 @@ class Draft:
     def expires_at(self) -> float:
         return self.created_at + DRAFT_TTL
 
+    @property
+    def size(self) -> int:
+        """Roughly what it holds in memory, in characters."""
+        r = self.request
+        changes = sum(len(c.before) + len(c.after) for c in r.changes)
+        return len(self.summary) + len(r.note) + changes + sum(map(len, self.errors)) + sum(map(len, r.warnings))
+
 
 class Drafts:
-    """The drafts in memory, an hour each. Each account keeps its 20 latest,
-    and the server 5,000, so that drafting can't fill the memory. Locked:
-    the SDK runs the drafting tools in worker threads, and sending on the
-    event loop."""
+    """The drafts in memory, an hour each. Each account keeps its 20 latest
+    (and at most MAX_DRAFT_BYTES_PER_ACCOUNT of them), and the server 5,000
+    (MAX_DRAFT_BYTES), so that drafting can't fill the memory: the oldest go
+    first. Locked: the drafting runs in worker threads (the MCP tools, the
+    suggest page), and sending on the event loop."""
 
     def __init__(self, ttl: int = DRAFT_TTL) -> None:
         self.ttl = ttl
@@ -97,13 +109,20 @@ class Drafts:
 
     def add(self, account_id: int, request: rq.Request, summary: str, errors: list[str]) -> Draft:
         draft = Draft(secrets.token_urlsafe(16), account_id, request, summary, errors)
+        size = draft.size
         with self.lock:
             self._prune()
             mine = sorted((d for d in self.items.values() if d.account_id == account_id), key=lambda d: d.created_at)
-            for old in mine[: max(0, len(mine) - MAX_DRAFTS_PER_ACCOUNT + 1)]:
+            mine_bytes = sum(d.size for d in mine)
+            while mine and (len(mine) >= MAX_DRAFTS_PER_ACCOUNT or mine_bytes + size > MAX_DRAFT_BYTES_PER_ACCOUNT):
+                old = mine.pop(0)
+                mine_bytes -= old.size
                 del self.items[old.id]
-            while len(self.items) >= MAX_DRAFTS:
-                del self.items[min(self.items.values(), key=lambda d: d.created_at).id]
+            total = sum(d.size for d in self.items.values())
+            while self.items and (len(self.items) >= MAX_DRAFTS or total + size > MAX_DRAFT_BYTES):
+                old = min(self.items.values(), key=lambda d: d.created_at)
+                total -= old.size
+                del self.items[old.id]
             self.items[draft.id] = draft
         return draft
 
@@ -169,7 +188,9 @@ def suggestion_summary(request: rq.Request, checked: CheckedDraft, editable: Edi
         lines.append(f"{labels.get(ch.part, ch.label)}:")
         if ch.heading_after is not None:
             lines.append(f"  heading: “{ch.heading_before}” → “{ch.heading_after}”")
-        if ch.after != ch.before:
+        if too_long(ch.before, ch.after):
+            lines.append(f"  (grows by {len(ch.after) - len(ch.before):,} characters: too long to show)")
+        elif ch.after != ch.before:
             lines += [f"  {ln}" for ln in diff_text(ch.before, ch.after)]
         lines.append("")
     if checked.warnings:
@@ -249,25 +270,35 @@ class Filer:
         """Why the draft can't be sent now, as (outcome, message), or None.
         Asked before the contributor is asked to agree, so that they aren't
         asked for something that would be refused; counts nothing."""
+        if account is None or account.suspended:
+            return self.account_problem(account)
+        if not draft.ok:
+            return "checks_failed", "This draft failed its checks, so it can't be sent. Fix it and draft it again:\n- " + "\n- ".join(draft.errors)
+        # A pending draft already holds its place.
+        return self.account_problem(account, limited=draft.pending is None)
+
+    def account_problem(self, account: Account | None, limited: bool = True, drafted: bool = True) -> tuple[str, str] | None:
+        """Why this account can't send anything now, as (outcome, message), or
+        None: closed, suspended, contributing not open, no name or terms,
+        (with `limited`) over a limit, or filing not set up. `drafted`: the
+        message says the draft is kept."""
+        kept = " Your draft is kept for an hour." if drafted else ""
         if account is None:
             return "not_ready", "This account has been closed."
         if account.suspended:
             return "suspended", f"This account is suspended: {account.suspended_reason}"
-        if not draft.ok:
-            return "checks_failed", "This draft failed its checks, so it can't be sent. Fix it and draft it again:\n- " + "\n- ".join(draft.errors)
         if not self.accepting:
             return "not_ready", "Contributing isn't open yet: the contribution terms are still a draft."
         missing = account.missing(self.terms_version)
         if missing:
             what = " and ".join({"name": "choose the name you are credited by", "terms": "agree the current contribution terms"}[m] for m in missing)
             return "not_ready", f"Before sending, {what} on your account page: {self.account_url}"
-        if draft.pending is None:
-            # A pending draft already holds its place.
+        if limited:
             check = accounts.can_send(self.db, account, self.limits)
             if not check.allowed:
-                return "limited", f"{check.reason} You can send again from {when(check.next_at)}. Your draft is kept for an hour."
+                return "limited", f"{check.reason} You can send again from {when(check.next_at)}.{kept}"
         if self.github is None:
-            return "github_error", "Sending isn't set up on this server yet. Your draft is kept for an hour."
+            return "github_error", f"Sending isn't set up on this server yet.{kept}"
         return None
 
     async def file(self, account_id: int, draft: Draft) -> Filed:

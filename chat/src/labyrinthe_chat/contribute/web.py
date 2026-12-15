@@ -76,11 +76,6 @@ class ContributeConfig:
     oidc_issuer: str = GOOGLE_ISSUER
     github_url: str = "https://github.com"
     github_api_url: str = "https://api.github.com"
-    # The filing App (Issues: read and write). Without it, sending says
-    # filing isn't set up.
-    github_app_id: str | None = None
-    github_app_installation_id: str | None = None
-    github_app_private_key: str | None = None
 
     def __post_init__(self) -> None:
         self.public_url = self.public_url.rstrip("/")
@@ -93,16 +88,6 @@ class ContributeConfig:
             raise ValueError("SESSION_SECRET must be at least 32 characters")
         if not (self.google_client_id and self.google_client_secret):
             raise ValueError("GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are needed")
-        app = (self.github_app_id, self.github_app_installation_id, self.github_app_private_key)
-        if any(app) and not all(app):
-            raise ValueError(
-                "GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID and GITHUB_APP_PRIVATE_KEY (or GITHUB_APP_PRIVATE_KEY_PATH) go together"
-            )
-
-    @property
-    def filing(self) -> bool:
-        """Whether the filing App is configured."""
-        return bool(self.github_app_id)
 
     @property
     def origin(self) -> str:
@@ -133,27 +118,7 @@ class ContributeConfig:
             or env.get("ALLOW_DRAFT_TERMS", "").strip() == "1",
             max_requests_per_day=int(env.get("MAX_REQUESTS_PER_DAY") or accounts.PER_DAY),
             cookie_secure=env.get("COOKIE_SECURE", "1").strip().lower() not in ("0", "false", "no"),
-            github_app_id=env.get("GITHUB_APP_ID") or None,
-            github_app_installation_id=env.get("GITHUB_APP_INSTALLATION_ID") or None,
-            github_app_private_key=private_key(env),
         )
-
-
-def private_key(env) -> str | None:
-    """The filing App's private key: GITHUB_APP_PRIVATE_KEY (the PEM), or the
-    file GITHUB_APP_PRIVATE_KEY_PATH names (a mounted Secret)."""
-    key = env.get("GITHUB_APP_PRIVATE_KEY") or ""
-    path = env.get("GITHUB_APP_PRIVATE_KEY_PATH") or ""
-    if key and path:
-        raise ValueError("Set GITHUB_APP_PRIVATE_KEY or GITHUB_APP_PRIVATE_KEY_PATH, not both")
-    if path:
-        try:
-            with open(path, encoding="utf-8") as f:
-                key = f.read()
-        except OSError as e:
-            raise ValueError(f"GITHUB_APP_PRIVATE_KEY_PATH can't be read: {e.strerror}") from None
-    # A PEM pasted into one line of an environment variable keeps "\n" escaped.
-    return key.replace("\\n", "\n").strip() + "\n" if key.strip() else None
 
 
 def terms_text() -> str:

@@ -64,44 +64,8 @@ MIGRATIONS: list[str] = [
         last_at INTEGER NOT NULL
     );
     """,
-    # 2 (#563): the MCP clients' OAuth: registered clients, authorization
-    # codes and tokens. Secrets, codes and tokens are stored as SHA-256
-    # hashes only. Closing an account deletes its codes and tokens.
-    """
-    CREATE TABLE oauth_clients (
-        client_id TEXT PRIMARY KEY,
-        secret_hash TEXT,
-        metadata TEXT NOT NULL,
-        created_at INTEGER NOT NULL
-    );
-    CREATE TABLE oauth_codes (
-        code_hash TEXT PRIMARY KEY,
-        client_id TEXT NOT NULL REFERENCES oauth_clients (client_id) ON DELETE CASCADE,
-        account_id INTEGER NOT NULL REFERENCES accounts (id) ON DELETE CASCADE,
-        grant_id TEXT NOT NULL,
-        redirect_uri TEXT NOT NULL,
-        redirect_explicit INTEGER NOT NULL,
-        challenge TEXT NOT NULL,
-        resource TEXT NOT NULL,
-        scopes TEXT NOT NULL,
-        expires_at INTEGER NOT NULL,
-        used_at INTEGER
-    );
-    CREATE INDEX oauth_codes_expires ON oauth_codes (expires_at);
-    CREATE TABLE oauth_tokens (
-        token_hash TEXT PRIMARY KEY,
-        kind TEXT NOT NULL CHECK (kind IN ('access', 'refresh')),
-        client_id TEXT NOT NULL REFERENCES oauth_clients (client_id) ON DELETE CASCADE,
-        account_id INTEGER NOT NULL REFERENCES accounts (id) ON DELETE CASCADE,
-        grant_id TEXT NOT NULL,
-        resource TEXT NOT NULL,
-        scopes TEXT NOT NULL,
-        expires_at INTEGER NOT NULL
-    );
-    CREATE INDEX oauth_tokens_grant ON oauth_tokens (grant_id);
-    CREATE INDEX oauth_tokens_expires ON oauth_tokens (expires_at);
-    CREATE INDEX oauth_tokens_client ON oauth_tokens (client_id);
-    """,
+    # 2 (#563): the MCP clients' OAuth tables (oauth_clients, oauth_codes,
+    # oauth_tokens) go here.
 ]
 
 

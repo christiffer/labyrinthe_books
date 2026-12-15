@@ -1,6 +1,6 @@
 """The contribute mode's web app (MODE=contribute): Google sign-in, the
-contributor's account page, the committee's admin page, and the health
-checks. The pages are server-rendered HTML, with no script and no request to
+contributor's account page, the committee's admin page, the consent and
+confirm pages, and the health checks. The pages are server-rendered HTML, with no script and no request to
 any other site.
 
 Environment (see chat/README.md):
@@ -15,6 +15,16 @@ Environment (see chat/README.md):
                          (the committee's own tests; never in production)
   MAX_REQUESTS_PER_DAY   server-wide requests per rolling 24 hours (default 200)
   COOKIE_SECURE          0 to send cookies over plain HTTP (localhost only)
+  GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID, GITHUB_APP_PRIVATE_KEY (or
+  GITHUB_APP_PRIVATE_KEY_PATH)   the filing GitHub App (all or none)
+  TRUSTED_CLIENT_HOSTS   the hosts (and their subdomains) of the assistants
+                         whose in-chat agreement is trusted, comma-separated
+                         (default claude.ai,claude.com,chatgpt.com); every
+                         other client gets the confirm link
+
+Besides the pages, the app serves the contributor's MCP endpoint
+(/contribute/mcp, tools.py) and the authorization server for MCP clients
+(oauth.py), with the consent and confirm pages here.
 """
 
 from __future__ import annotations
@@ -25,24 +35,37 @@ import hmac
 import html
 import logging
 import os
+import re
 import secrets
+import sqlite3
 import time
 from dataclasses import dataclass
 from importlib import resources
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, quote, urlencode, urlsplit
 
 import httpx
-from starlette.applications import Starlette
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse, PlainTextResponse, RedirectResponse, Response
 from starlette.routing import Route
 from starlette.types import ASGIApp, Receive, Scope, Send
 
+from mcp.server.auth.provider import ProviderTokenVerifier
+from mcp.server.auth.settings import AuthSettings
+from mcp.server.request_state import RequestStateSecurity
+from mcp.server.transport_security import TransportSecuritySettings
+
+from .. import metrics
+from ..app import McpGate
+from ..checks import Checker
 from ..index import RulesIndex
-from . import accounts
+from ..server import build_server
+from . import accounts, tools
 from .accounts import Account, Limits, NameRefused
+from . import oauth
 from .auth import GOOGLE_ISSUER, GitHubClient, GoogleClient, Signer, SignInError, pkce_pair
 from .db import Database
+from .filing import Draft, Drafts, Filer
+from .github import GitHubApp
 
 log = logging.getLogger("labyrinthe_chat.contribute")
 
@@ -76,6 +99,12 @@ class ContributeConfig:
     oidc_issuer: str = GOOGLE_ISSUER
     github_url: str = "https://github.com"
     github_api_url: str = "https://api.github.com"
+    # The filing App (Issues: read and write). Without it, sending says
+    # filing isn't set up.
+    github_app_id: str | None = None
+    github_app_installation_id: str | None = None
+    github_app_private_key: str | None = None
+    trusted_client_hosts: tuple[str, ...] = oauth.TRUSTED_CLIENT_HOSTS
 
     def __post_init__(self) -> None:
         self.public_url = self.public_url.rstrip("/")
@@ -88,6 +117,16 @@ class ContributeConfig:
             raise ValueError("SESSION_SECRET must be at least 32 characters")
         if not (self.google_client_id and self.google_client_secret):
             raise ValueError("GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are needed")
+        app = (self.github_app_id, self.github_app_installation_id, self.github_app_private_key)
+        if any(app) and not all(app):
+            raise ValueError(
+                "GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID and GITHUB_APP_PRIVATE_KEY (or GITHUB_APP_PRIVATE_KEY_PATH) go together"
+            )
+
+    @property
+    def filing(self) -> bool:
+        """Whether the filing App is configured."""
+        return bool(self.github_app_id)
 
     @property
     def origin(self) -> str:
@@ -118,7 +157,30 @@ class ContributeConfig:
             or env.get("ALLOW_DRAFT_TERMS", "").strip() == "1",
             max_requests_per_day=int(env.get("MAX_REQUESTS_PER_DAY") or accounts.PER_DAY),
             cookie_secure=env.get("COOKIE_SECURE", "1").strip().lower() not in ("0", "false", "no"),
+            github_app_id=env.get("GITHUB_APP_ID") or None,
+            github_app_installation_id=env.get("GITHUB_APP_INSTALLATION_ID") or None,
+            github_app_private_key=private_key(env),
+            trusted_client_hosts=tuple(h.strip().lower() for h in env["TRUSTED_CLIENT_HOSTS"].split(",") if h.strip())
+            if "TRUSTED_CLIENT_HOSTS" in env
+            else oauth.TRUSTED_CLIENT_HOSTS,
         )
+
+
+def private_key(env) -> str | None:
+    """The filing App's private key: GITHUB_APP_PRIVATE_KEY (the PEM), or the
+    file GITHUB_APP_PRIVATE_KEY_PATH names (a mounted Secret)."""
+    key = env.get("GITHUB_APP_PRIVATE_KEY") or ""
+    path = env.get("GITHUB_APP_PRIVATE_KEY_PATH") or ""
+    if key and path:
+        raise ValueError("Set GITHUB_APP_PRIVATE_KEY or GITHUB_APP_PRIVATE_KEY_PATH, not both")
+    if path:
+        try:
+            with open(path, encoding="utf-8") as f:
+                key = f.read()
+        except OSError as e:
+            raise ValueError(f"GITHUB_APP_PRIVATE_KEY_PATH can't be read: {e.strerror}") from None
+    # A PEM pasted into one line of an environment variable keeps "\n" escaped.
+    return key.replace("\\n", "\n").strip() + "\n" if key.strip() else None
 
 
 def terms_text() -> str:
@@ -141,6 +203,7 @@ input[type=text] { width: 20rem; max-width: 100%; }
 table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid #ddd; padding: .25rem .5rem; text-align: left; vertical-align: top; }
 .terms { border: 1px solid #ddd; padding: 0 1rem; }
+pre.draft-text { white-space: pre-wrap; border: 1px solid #ddd; padding: .5rem 1rem; background: #fafafa; }
 """
 
 SECURITY_HEADERS = {
@@ -245,6 +308,23 @@ class Contribute:
             )
             if config.github_client_id and config.github_client_secret
             else None
+        )
+        self.provider = oauth.Provider(self.db, self.signer, config.public_url)
+        self.drafts = Drafts()
+        self.github_app = (
+            GitHubApp(
+                config.github_app_id,
+                config.github_app_installation_id,
+                config.github_app_private_key,
+                config.repo,
+                http,
+                api_url=config.github_api_url,
+            )
+            if config.filing
+            else None
+        )
+        self.filer = Filer(
+            self.db, self.drafts, self.github_app, config.terms_version, self.limits, config.accepting, f"{config.public_url}{ACCOUNT}"
         )
         # __Host-: only this host can set them (not a sibling subdomain), on
         # path "/".
@@ -372,7 +452,11 @@ class Contribute:
         token = accounts.create_session(self.db, ACCOUNT_SESSION_TTL, account_id=account.id)
         # A new account, or one without a name or the current terms, goes to
         # the account page before anything else.
-        target = ACCOUNT if account.missing(self.config.terms_version) else flow["next"]
+        target = flow["next"]
+        if account.missing(self.config.terms_version):
+            # The account page first, then back to where sign-in started (an
+            # assistant's consent page, say).
+            target = ACCOUNT if target == ACCOUNT else f"{ACCOUNT}?{urlencode({'next': target})}"
         response = RedirectResponse(target, status_code=303)
         self.set_cookie(response, self.session_cookie, token, ACCOUNT_SESSION_TTL)
         self.clear_cookie(response, self.flow_cookie)
@@ -394,18 +478,35 @@ class Contribute:
                 "We keep your Google account's id and email address, never a password.</p>"
                 '<p><a href="/contribute/signin">Sign in with Google</a></p>',
             )
-        return self.render_account(account, token, saved=request.query_params.get("saved"))
+        return self.render_account(account, token, saved=request.query_params.get("saved"), next=self.next_of(request.query_params.get("next")))
 
     SAVED = {"name": "Your name is saved.", "terms": "Thank you for agreeing the terms."}
 
-    def render_account(self, account: Account, token: str, error: str | None = None, saved: str | None = None) -> Response:
+    def next_of(self, target: str | None) -> str:
+        """A page to continue to after the account page, or ""."""
+        target = self.safe_next(target, "")
+        return "" if target == ACCOUNT else target
+
+    def after_account(self, saved: str, next: str) -> str:
+        return f"{ACCOUNT}?{urlencode({'saved': saved, **({'next': next} if next else {})})}"
+
+    def render_account(
+        self, account: Account, token: str, error: str | None = None, saved: str | None = None, next: str = ""
+    ) -> Response:
         csrf = self.csrf(token)
         missing = account.missing(self.config.terms_version)
+        keep = f'<input type="hidden" name="next" value="{h(next)}">' if next else ""
         parts = []
         if error:
             parts.append(notice(error))
         elif saved in self.SAVED:
             parts.append(notice(self.SAVED[saved], ok=True))
+        if next:
+            parts.append(
+                '<p class="notice ok" role="status">'
+                + ("When your name and the terms are done, " if missing else "")
+                + f'<a href="{h(next)}">continue where you were</a> (connecting an assistant, or a suggestion).</p>'
+            )
         if account.suspended:
             parts.append(notice(f"This account is suspended: {account.suspended_reason}"))
         elif missing:
@@ -428,7 +529,7 @@ class Contribute:
                     "/contribute/account/name",
                     csrf,
                     f'<label>Name <input type="text" name="name" value="{value}" required '
-                    f'minlength="{accounts.NAME_MIN}" maxlength="{accounts.NAME_MAX}" autocomplete="nickname"></label> ',
+                    f'minlength="{accounts.NAME_MIN}" maxlength="{accounts.NAME_MAX}" autocomplete="nickname"></label> {keep}',
                     "Save the name",
                 )
             )
@@ -447,7 +548,7 @@ class Contribute:
                     "/contribute/account/terms",
                     csrf,
                     f'<input type="hidden" name="version" value="{h(self.config.terms_version)}">'
-                    '<label><input type="checkbox" name="agree" value="yes" required> I agree these terms</label> ',
+                    '<label><input type="checkbox" name="agree" value="yes" required> I agree these terms</label> ' + keep,
                     "Agree",
                 )
             )
@@ -478,25 +579,27 @@ class Contribute:
         account, token, fields = await self._account_post(request)
         if fields is None:
             return self.forbidden()
+        nxt = self.next_of(fields.get("next"))
         if account.suspended:
-            return self.render_account(account, token, error=f"This account is suspended: {account.suspended_reason}")
+            return self.render_account(account, token, error=f"This account is suspended: {account.suspended_reason}", next=nxt)
         try:
             accounts.set_name(self.db, account.id, fields.get("name", ""))
         except NameRefused as e:
-            return self.render_account(account, token, error=str(e))
-        return RedirectResponse(f"{ACCOUNT}?saved=name", status_code=303)
+            return self.render_account(account, token, error=str(e), next=nxt)
+        return RedirectResponse(self.after_account("name", nxt), status_code=303)
 
     async def agree_terms(self, request: Request) -> Response:
         account, token, fields = await self._account_post(request)
         if fields is None:
             return self.forbidden()
+        nxt = self.next_of(fields.get("next"))
         if fields.get("agree") != "yes":
-            return self.render_account(account, token, error="Tick the box to agree the terms.")
+            return self.render_account(account, token, error="Tick the box to agree the terms.", next=nxt)
         if fields.get("version") != self.config.terms_version:
             # The terms changed while the page was open: show the new ones.
-            return self.render_account(account, token, error="The terms have changed. Please read them again.")
+            return self.render_account(account, token, error="The terms have changed. Please read them again.", next=nxt)
         accounts.agree_terms(self.db, account.id, self.config.terms_version)
-        return RedirectResponse(f"{ACCOUNT}?saved=terms", status_code=303)
+        return RedirectResponse(self.after_account("terms", nxt), status_code=303)
 
     async def close_account(self, request: Request) -> Response:
         account, token, fields = await self._account_post(request)
@@ -648,8 +751,129 @@ class Contribute:
         self.clear_cookie(response, self.admin_cookie)
         return response
 
+    # --- an assistant's authorization (oauth.py): the consent page ---
+
+    def signin_first(self, target: str) -> Response:
+        return RedirectResponse(f"/contribute/signin?{urlencode({'next': target})}", status_code=303)
+
+    async def consent_page(self, request: Request) -> Response:
+        sealed = request.query_params.get("request", "")
+        req = self.provider.consent_request(sealed)
+        if req is None:
+            return page("Connect an assistant", notice("This sign-in link has expired or isn't valid. Start connecting again from your assistant."), 400)
+        account, token = self.account_of(request)
+        if not account:
+            return self.signin_first(f"{oauth.OAUTH}/consent?{urlencode({'request': sealed})}")
+        client = await self.provider.get_client(req["client"])
+        if client is None:
+            return page("Connect an assistant", notice("That application is no longer registered. Start connecting again from your assistant."), 400)
+        name = oauth.client_name(client)
+        target = urlsplit(req["redirect_uri"])
+        host = target.netloc
+        who = account.name or account.email
+        fields = f'<input type="hidden" name="request" value="{h(sealed)}">'
+        trusted = oauth.client_trusted(client, self.config.trusted_client_hosts)
+        agreeing = (
+            "and send them in your name once you agree to each one in the chat"
+            if trusted
+            else "and ask you to confirm each one on this site before it is sent"
+        )
+        body = (
+            f"<p>An application at <strong>{h(host)}</strong> wants to connect to your contributor account ({h(who)}). "
+            f"It calls itself “{h(name)}” (a name it chose itself).</p>"
+            f"<p>It will be able to read the rulebooks, draft suggestions and problem reports {agreeing}. "
+            "It can't change your name or the terms, or see your email address.</p>"
+            f"<p>Approving sends you back to <strong>{h(host)}</strong>. Only approve if you started connecting an assistant "
+            "just now, and you recognise that address.</p>"
+            f'<form method="post" action="{oauth.OAUTH}/consent"><input type="hidden" name="csrf" value="{h(self.csrf(token))}">'
+            f'{fields}<button type="submit" name="decision" value="approve">Approve</button> '
+            '<button type="submit" name="decision" value="deny">Deny</button></form>'
+            "<p>You can disconnect it at any time by removing the connector in your assistant.</p>"
+        )
+        response = page("Connect an assistant", body)
+        # The form's answer redirects to the client: CSP's form-action must
+        # allow its origin, or browsers stop the redirect.
+        origin = f"{target.scheme}://{host}"
+        extra = f" {origin}" if re.fullmatch(r"https?://[A-Za-z0-9.\-\[\]:]+", origin) else ""
+        response.headers["Content-Security-Policy"] = SECURITY_HEADERS["Content-Security-Policy"].replace(
+            "form-action 'self'", f"form-action 'self'{extra}"
+        )
+        return response
+
+    async def consent(self, request: Request) -> Response:
+        account, token = self.account_of(request)
+        fields = await self.checked_form(request, token) if account else None
+        if fields is None:
+            return self.forbidden()
+        req = self.provider.consent_request(fields.get("request"))
+        if req is None:
+            return page("Connect an assistant", notice("This sign-in link has expired. Start connecting again from your assistant."), 400)
+        client = await self.provider.get_client(req["client"])
+        if client is None or req["redirect_uri"] not in [str(u) for u in client.redirect_uris or []]:
+            return page("Connect an assistant", notice("That application is no longer registered. Start connecting again from your assistant."), 400)
+        if fields.get("decision") != "approve":
+            log.info("account %d denied a client", account.id)
+            return RedirectResponse(oauth.redirect_target(req, error="access_denied", state=req.get("state")), status_code=303)
+        code = self.provider.issue_code(req, account.id)
+        log.info("account %d approved a client", account.id)
+        return RedirectResponse(oauth.redirect_target(req, code=code, state=req.get("state")), status_code=303)
+
+    # --- the confirm page: sending a draft from a chat that can't ask ---
+
+    def _confirm_draft(self, account: Account, draft_id: str) -> Draft | None:
+        if not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", draft_id):
+            return None
+        return self.drafts.get(draft_id, account.id)
+
+    @staticmethod
+    def no_draft() -> Response:
+        return page(
+            "Nothing to confirm",
+            notice("There is no such draft for your account. Drafts are kept for an hour, and only the account that drafted one can send it. Ask your assistant to draft it again."),
+            404,
+        )
+
+    async def confirm_page(self, request: Request) -> Response:
+        draft_id = request.path_params["draft_id"]
+        account, token = self.account_of(request)
+        if not account:
+            return self.signin_first(f"/contribute/confirm/{quote(draft_id, safe='')}")
+        draft = self._confirm_draft(account, draft_id)
+        if draft is None:
+            return self.no_draft()
+        what = "suggestion" if draft.kind == "suggestion" else "problem report"
+        parts = [f'<pre class="draft-text">{h(draft.summary)}</pre>']
+        problem = self.filer.precheck(account, draft)
+        if problem is not None:
+            parts.insert(0, notice(problem[1]))
+        else:
+            parts.append(
+                f"<p>It is published at once on the rules committee's public list, under your chosen name ({h(account.name or '')}).</p>"
+            )
+            parts.append(form(f"/contribute/confirm/{draft.id}", self.csrf(token), "", f"Send this {what}"))
+            parts.append("<p>Not sending it? Close this page: nothing is sent.</p>")
+        return page(f"Send this {what}?", "".join(parts), 400 if problem else 200)
+
+    async def confirm(self, request: Request) -> Response:
+        account, token = self.account_of(request)
+        fields = await self.checked_form(request, token) if account else None
+        if fields is None:
+            return self.forbidden()
+        draft = self._confirm_draft(account, request.path_params["draft_id"])
+        if draft is None:
+            return self.no_draft()
+        filed = await self.filer.file(account.id, draft)
+        if not filed.ok:
+            return page("Not sent", notice(filed.message), 409 if filed.outcome == "github_error" else 400)
+        return page("Sent", notice("Sent to the rules committee. Thank you.", ok=True) + f'<p><a href="{h(filed.url)}">Follow it on GitHub</a></p>')
+
     def routes(self) -> list[Route]:
         return [
+            *oauth.routes(self.provider),
+            Route(f"{oauth.OAUTH}/consent", self.consent_page, methods=["GET"]),
+            Route(f"{oauth.OAUTH}/consent", self.consent, methods=["POST"]),
+            Route("/contribute/confirm/{draft_id}", self.confirm_page, methods=["GET"]),
+            Route("/contribute/confirm/{draft_id}", self.confirm, methods=["POST"]),
             Route("/healthz", self.healthz, methods=["GET"]),
             Route("/readyz", self.readyz, methods=["GET"]),
             Route("/contribute/style.css", self.style, methods=["GET"]),
@@ -669,19 +893,83 @@ class Contribute:
         ]
 
 
-def create_contribute_app(index: RulesIndex, config: ContributeConfig, http: httpx.AsyncClient | None = None) -> ASGIApp:
-    """The contribute mode's app. `http` is the client for Google and GitHub
-    (tests pass one with a mock transport)."""
+MCP_MAX_BODY = 256 * 1024  # a draft carries a part's whole new wording, and a note
+
+
+def create_contribute_app(
+    index: RulesIndex, config: ContributeConfig, checker: Checker, http: httpx.AsyncClient | None = None
+) -> ASGIApp:
+    """The contribute mode's app: the contributor's MCP endpoint at
+    /contribute/mcp (OAuth required), the authorization server, and the
+    pages. `http` is the client for Google and GitHub (tests pass one with a
+    mock transport)."""
     http = http or httpx.AsyncClient(timeout=10.0, follow_redirects=False)
     contribute = Contribute(index, config, http)
+    public = config.public_url
+
+    mcp = build_server(
+        index,
+        more_instructions=tools.INSTRUCTIONS,
+        description="The Labyrinthe LRP rulebooks: read them, and suggest changes or report problems to the rules committee.",
+        token_verifier=ProviderTokenVerifier(contribute.provider),
+        auth=AuthSettings(
+            issuer_url=oauth.issuer(public),
+            resource_server_url=oauth.resource(public),
+            required_scopes=[oauth.SCOPE],
+            validate_token_resource=True,
+        ),
+        # The input-required round trip's state, sealed with a key from
+        # SESSION_SECRET (so a restart doesn't lose a question being asked)
+        # and bound to the token's account.
+        request_state_security=RequestStateSecurity(
+            keys=[hashlib.sha256(b"request-state:" + config.session_secret.encode()).digest()], ttl=3600
+        ),
+    )
+    tools.add_tools(
+        mcp,
+        index,
+        checker,
+        contribute.db,
+        contribute.drafts,
+        contribute.filer,
+        public,
+        f"{config.github_url}/{config.repo}/issues",
+        contribute.limits,
+        trusted_client=lambda client_id: contribute.provider.client_trusted(client_id, config.trusted_client_hosts),
+    )
+    app = mcp.streamable_http_app(
+        streamable_http_path=oauth.MCP_PATH,
+        stateless_http=True,
+        json_response=True,
+        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
+        max_request_body_size=MCP_MAX_BODY,
+        host="0.0.0.0",
+    )
+    # The pages and the authorization server beside the MCP endpoint, in the
+    # same app (its lifespan runs the MCP session manager).
+    app.router.routes.extend(contribute.routes())
+    inner = app.router.lifespan_context
 
     @contextlib.asynccontextmanager
-    async def lifespan(_app):
-        yield
+    async def lifespan(a):
+        async with inner(a):
+            yield
         await http.aclose()
 
-    app = Starlette(routes=contribute.routes(), lifespan=lifespan)
+    app.router.lifespan_context = lifespan
     app.state.contribute = contribute
-    wrapped = SecurityHeaders(app)
+
+    names = [t.name for t in mcp._tool_manager.list_tools()]
+    metrics.precreate(names)
+    def day_total() -> float:
+        try:
+            return accounts.sent_since(contribute.db)
+        except sqlite3.Error:
+            return float("nan")
+
+    metrics.precreate_filing(config.max_requests_per_day, day_total)
+    gate = McpGate(app, names, path=oauth.MCP_PATH, max_body=MCP_MAX_BODY)
+    wrapped = SecurityHeaders(gate)
     wrapped.contribute = contribute  # type: ignore[attr-defined]
+    wrapped.mcp = mcp  # type: ignore[attr-defined]
     return wrapped

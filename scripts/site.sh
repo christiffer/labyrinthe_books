@@ -97,9 +97,16 @@ if [[ $mode == chat-check ]]; then
   [[ -s "$out/chat.html" ]] && ok=1
   links=1
   grep -rqF "class=\"suggest\" href=\"$SUGGEST_URL?ref=" "$out" || links=0
+  # The connect page's contributor section (#563): the contribute mode's MCP address.
+  contribute=1
+  grep -qF "${SUGGEST_URL%/contribute/suggest}/contribute/mcp" "$out/chat.html" 2>/dev/null || contribute=0
   rm -rf "$out"
   if [[ $ok == 0 ]]; then
     echo "error: the site built without chat.html" >&2
+    exit 1
+  fi
+  if [[ $contribute == 0 ]]; then
+    echo "error: chat.html has no contributor address" >&2
     exit 1
   fi
   if [[ $links == 0 ]]; then

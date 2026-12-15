@@ -130,14 +130,24 @@ def also_printed(a: dict, index: RulesIndex) -> str:
     return f"*{book}*{page}{ref}"
 
 
-def build_server(index: RulesIndex) -> MCPServer:
+def build_server(index: RulesIndex, *, more_instructions: str = "", **settings: Any) -> MCPServer:
+    """The server with the reading tools. The contribute mode adds its own
+    tools to it, with `more_instructions` and its auth `settings`."""
+    instructions = INSTRUCTIONS.format(edition=index.edition, glossary=index.glossary.strip())
+    if more_instructions:
+        # Before the glossary, which is long.
+        head, sep, glossary = instructions.partition("\n\nGlossary:")
+        instructions = f"{head}\n\n{more_instructions.strip()}{sep}{glossary}"
     mcp = LabyrintheServer(
-        name="labyrinthe-rules",
-        title="Labyrinthe rules",
-        description="The Labyrinthe LRP rulebooks, read-only.",
-        instructions=INSTRUCTIONS.format(edition=index.edition, glossary=index.glossary.strip()),
-        version=index.edition,
-        website_url=index.manifest.get("site_url"),
+        **{
+            "name": "labyrinthe-rules",
+            "title": "Labyrinthe rules",
+            "description": "The Labyrinthe LRP rulebooks, read-only.",
+            "instructions": instructions,
+            "version": index.edition,
+            "website_url": index.manifest.get("site_url"),
+            **settings,
+        }
     )
     book_ids = index.book_ids
 

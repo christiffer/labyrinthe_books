@@ -103,8 +103,12 @@ class McpGate:
         max_concurrent: int = DEFAULT_MAX_CONCURRENT,
         allowed_hosts: list[str] | None = None,
         allowed_origins: list[str] | None = None,
+        path: str = MCP_PATH,
+        max_body: int = MAX_BODY,
     ) -> None:
         self.app = app
+        self.path = path
+        self.max_body = max_body
         self.tools = set(tools)
         self.max_concurrent = max_concurrent
         self.allowed_hosts = allowed_hosts or []
@@ -112,7 +116,7 @@ class McpGate:
         self.in_flight = 0
 
     async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
-        if scope["type"] != "http" or scope["path"].rstrip("/") != MCP_PATH:
+        if scope["type"] != "http" or scope["path"].rstrip("/") != self.path:
             await self.app(scope, receive, send)
             return
         start = time.perf_counter()
@@ -132,7 +136,7 @@ class McpGate:
             return
 
         declared = headers.get("content-length", "")
-        body = None if declared.isdigit() and int(declared) > MAX_BODY else await _read_body(receive, MAX_BODY)
+        body = None if declared.isdigit() and int(declared) > self.max_body else await _read_body(receive, self.max_body)
         if body is None:
             await Response("Request body too large", status_code=413)(scope, receive, send)
             return
@@ -269,7 +273,9 @@ def main() -> None:
             config = ContributeConfig.from_env()
         except ValueError as e:
             raise SystemExit(str(e)) from None
-        app = create_contribute_app(index, config)
+        from .checks import Checker
+
+        app = create_contribute_app(index, config, Checker.load(index_dir))
         metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
     metrics_port = int(os.environ.get("METRICS_PORT", "9090"))
     if metrics_port:

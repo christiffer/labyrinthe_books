@@ -47,7 +47,8 @@ from ..index import Entry, RulesIndex
 from ..server import MAX_REF, READ_ONLY, error_result, located, quoted, text_result
 from . import accounts
 from .accounts import Account
-from .filing import Draft, Drafts, Filer, changes_of, report_summary, suggestion_summary
+from .drafting import Drafting
+from .filing import Draft, Filer
 
 MAX_TEXT = 60_000
 MAX_CHANGES = 50
@@ -57,19 +58,6 @@ MAX_LISTED = 50
 
 log = logging.getLogger("labyrinthe_chat.contribute")
 
-
-def plain_error(err: rq.RequestError) -> str:
-    """A request's validation error in plain words for the contributor; the
-    technical one is logged."""
-    log.info("a draft isn't a valid request: %s", err)
-    text = str(err)
-    if "control character" in text:
-        return "The text holds an invisible control character or a direction mark. Write it again in plain text."
-    if "note is longer" in text or "too big" in text:
-        return "It is too long to send. Make it shorter."
-    if "isn't valid Unicode" in text:
-        return "The text holds a character that can't be sent. Write it again in plain text."
-    return "Something in it can't be sent as it is. Write it again in plain text."
 
 DRAFTING = ToolAnnotations(read_only_hint=False, destructive_hint=False, idempotent_hint=False, open_world_hint=False)
 SENDING = ToolAnnotations(read_only_hint=False, destructive_hint=False, idempotent_hint=False, open_world_hint=True)
@@ -134,7 +122,7 @@ def add_tools(
     index: RulesIndex,
     checker: Checker,
     db,
-    drafts: Drafts,
+    drafting: Drafting,
     filer: Filer,
     public_url: str,
     issues_url: str,
@@ -144,6 +132,8 @@ def add_tools(
     """`trusted_client(client_id)`: whether that client's in-chat agreement is
     trusted (oauth.client_trusted); without it, every send gets a link."""
     account_url = f"{public_url}/contribute/account"
+    drafts = drafting.drafts
+    book_title = drafting.book_title
 
     def current() -> Account | None:
         token = get_access_token()
@@ -171,26 +161,6 @@ def add_tools(
         if near:
             lines += ["The closest are:", ""] + [f"- **{x.title}** (`{x.ref}`, {located(x, index)})" for x in near]
         return error_result("\n".join(lines))
-
-    def book_title(book: str) -> str:
-        return next((b["title"] for b in index.books if b["book"] == book), book)
-
-    def request_for(kind: str, e: Entry, note: str, books: set[str], changes=(), warnings=(), also=()) -> rq.Request:
-        return rq.Request(
-            kind=kind,
-            ref=e.ref,
-            entry_title=e.title,
-            book_title=book_title(e.book),
-            url=e.url,
-            edition=index.edition,
-            commit=index.manifest.get("commit") or "",
-            source="chat",
-            note=note,
-            warnings=list(warnings),
-            changes=list(changes),
-            books=sorted(books - {e.book}),
-            also=[rq.Passage(x.ref, x.title, book_title(x.book), x.url) for x in also],
-        )
 
     def still_to_do(a: Account) -> str:
         missing = a.missing(filer.terms_version)
@@ -278,29 +248,15 @@ def add_tools(
         if isinstance(e, CallToolResult):
             return e
         try:
-            ed = checker.editable_parts(e.ref)
-            checked = checker.apply(e.ref, [c.model_dump() for c in changes])
+            d, c = drafting.suggestion(a.id, e, [ch.model_dump() for ch in changes], note or "", "chat")
         except UnknownTarget:
             return error_result(f"The wording of **{e.title}** can't be suggested from here. Report a problem instead, with draft_report.")
         except SourceError as err:
             return error_result(f"The sources of **{e.title}** couldn't be read ({err}). Report a problem instead, with draft_report.")
-        parts = {p.index: p for p in ed.parts}
-        books = {b for ch in checked.changes for b in parts[ch.part].books} | {e.book}
-        request = request_for(
-            rq.SUGGESTION, e, (note or "").strip(), books, changes_of(ed, checked) if checked.ok else [], [w.message for w in checked.warnings]
-        )
-        errors = [x.message for x in checked.errors]
-        if not errors:
-            try:
-                rq.validate(rq.Request(**{**request.__dict__, "credit": "-"}))
-            except rq.RequestError as err:
-                errors.append(plain_error(err))
-        d = drafts.add(a.id, request, suggestion_summary(request, checked, ed), errors)
-        if errors and not checked.errors:
-            d.summary += "\n\nErrors (it can't be sent until they are fixed):\n- " + "\n- ".join(errors)
+        checked, errors = c.checked, c.errors
         structured = {
             "ref": e.ref,
-            "changes": [c.__dict__ for c in checked.changes],
+            "changes": [x.__dict__ for x in checked.changes],
             "warnings": [w.message for w in checked.warnings],
             "errors": errors,
             "diff": checked.diff(),
@@ -345,22 +301,10 @@ def add_tools(
                 return x
             if x.ref != e.ref and all(x.ref != o.ref for o in others):
                 others.append(x)
-        text = description.strip()
-        if not text:
-            return error_result("Say what is wrong: the description is empty.")
-        books: set[str] = set()
-        for x in (e, *others):
-            books |= {x.book, *x.also_in}
-            try:
-                books |= set(checker.editable_parts(x.ref).books)
-            except (UnknownTarget, SourceError):
-                pass
-        request = request_for(rq.PROBLEM, e, text, books, also=others)
-        try:
-            rq.validate(rq.Request(**{**request.__dict__, "credit": "-"}))
-        except rq.RequestError as err:
-            return error_result(plain_error(err))
-        d = drafts.add(a.id, request, report_summary(request), [])
+        d = drafting.report(a.id, e, others, description, "chat")
+        if isinstance(d, str):
+            return error_result(d)
+        text = d.request.note
         return draft_result(a, d, {"ref": e.ref, "also": [x.ref for x in others], "description": text})
 
     # --- sending ---

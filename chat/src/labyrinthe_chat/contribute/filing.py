@@ -249,25 +249,35 @@ class Filer:
         """Why the draft can't be sent now, as (outcome, message), or None.
         Asked before the contributor is asked to agree, so that they aren't
         asked for something that would be refused; counts nothing."""
+        if account is None or account.suspended:
+            return self.account_problem(account)
+        if not draft.ok:
+            return "checks_failed", "This draft failed its checks, so it can't be sent. Fix it and draft it again:\n- " + "\n- ".join(draft.errors)
+        # A pending draft already holds its place.
+        return self.account_problem(account, limited=draft.pending is None)
+
+    def account_problem(self, account: Account | None, limited: bool = True, drafted: bool = True) -> tuple[str, str] | None:
+        """Why this account can't send anything now, as (outcome, message), or
+        None: closed, suspended, contributing not open, no name or terms,
+        (with `limited`) over a limit, or filing not set up. `drafted`: the
+        message says the draft is kept."""
+        kept = " Your draft is kept for an hour." if drafted else ""
         if account is None:
             return "not_ready", "This account has been closed."
         if account.suspended:
             return "suspended", f"This account is suspended: {account.suspended_reason}"
-        if not draft.ok:
-            return "checks_failed", "This draft failed its checks, so it can't be sent. Fix it and draft it again:\n- " + "\n- ".join(draft.errors)
         if not self.accepting:
             return "not_ready", "Contributing isn't open yet: the contribution terms are still a draft."
         missing = account.missing(self.terms_version)
         if missing:
             what = " and ".join({"name": "choose the name you are credited by", "terms": "agree the current contribution terms"}[m] for m in missing)
             return "not_ready", f"Before sending, {what} on your account page: {self.account_url}"
-        if draft.pending is None:
-            # A pending draft already holds its place.
+        if limited:
             check = accounts.can_send(self.db, account, self.limits)
             if not check.allowed:
-                return "limited", f"{check.reason} You can send again from {when(check.next_at)}. Your draft is kept for an hour."
+                return "limited", f"{check.reason} You can send again from {when(check.next_at)}.{kept}"
         if self.github is None:
-            return "github_error", "Sending isn't set up on this server yet. Your draft is kept for an hour."
+            return "github_error", f"Sending isn't set up on this server yet.{kept}"
         return None
 
     async def file(self, account_id: int, draft: Draft) -> Filed:

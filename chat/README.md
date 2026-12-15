@@ -70,7 +70,8 @@ It serves `http://localhost:8001` (`PORT` to change it), listening on 127.0.0.1 
 - **Sign-in:** `/contribute/signin` is a local form, "Sign in as" any email-like name (default `dev@localhost`), with an optional credited name and the terms, then back to where you were. The admin page takes any signed-in session.
 - **MCP:** `/contribute/mcp` needs no OAuth: a request without a token acts as `dev@localhost` ("Test Contributor", the current terms agreed), so it can send at once. In-chat agreement is asked of any client that can; otherwise the confirm link works with a browser signed in as `dev@localhost`.
 - **Filing:** nothing reaches GitHub. Each request is written to `build/dev-data/filed/<n>.md` (title, labels, body), the log says where, and its link is `http://localhost:8001/contribute/dev/filed/<n>`. With the filing App's variables set it files for real, and says so in the log and on every page.
-- Drafts of the terms are accepted (`ALLOW_DRAFT_TERMS` implied); a new `SESSION_SECRET` is made at each start.
+- Drafts of the terms are accepted (`ALLOW_DRAFT_TERMS` implied). Its `SESSION_SECRET` is made once and kept in `DATA_DIR` (`session-secret`), so a restart keeps you signed in and pages left open still work.
+- **One address:** open it at `http://localhost:8001`, the address it prints, not the `127.0.0.1` one uvicorn logs: a page there is sent to `localhost`, since its forms accept only their own address.
 - **Safety:** it refuses to start unless `PUBLIC_URL` is `http(s)://localhost`, `127.0.0.1` or `[::1]` (any port) and `HOST` is a loopback address; it logs a loud warning at start; every page shows a red "Test mode" banner; and the MCP server's instructions say it is a test server. `deploy/` never sets it (a test checks).
 
 Beside it, read mode on port 8000:

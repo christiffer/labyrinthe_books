@@ -50,6 +50,8 @@ Both serve the same index and [sources](source_map.md#the-sources-ship-with-the-
 - **The browser** (suggest and account pages) gets a session cookie, `Secure`, `HttpOnly`, `SameSite=Lax`, on the server's own host. The pages live on the server, not the site, so no third-party cookie is needed.
 - **The committee's admin page** signs in with GitHub instead (a GitHub OAuth app, separate from the filing App), and admits anyone with write access to the repository: the rules committee is the repository's writers. The check uses the person's own token at sign-in, which isn't kept, so an admin session lasts an hour.
 
+**Test mode.** For trying it on a developer's own computer, `DEV_NO_AUTH=1` (`chat/src/labyrinthe_chat/contribute/dev.py`; `devbox run --config chat dev`) turns sign-in off: the browser signs in as any name through a local form, the admin page takes any session, and `/contribute/mcp` takes requests without a token as one test account that can send at once, with in-chat agreement asked of any client. Without the filing App, requests are written to files rather than filed. It refuses to start unless `PUBLIC_URL` is on localhost and the server listens on a loopback address, warns at start, marks every page with a banner and tells assistants it is a test server; the manifests never set it, which a test checks. See `chat/README.md`, Running a test version locally.
+
 ## Accounts (SQLite)
 | Table | Columns |
 | --- | --- |

@@ -4,6 +4,9 @@ metrics are on an internal port of their own (health.py), never the app's.
 Environment:
   INDEX_DIR                the rules index (default /srv/index)
   PORT                     the app's port (default 8000)
+  HOST                     the address it listens on (default 0.0.0.0; in
+                           contribute mode's test mode, DEV_NO_AUTH, 127.0.0.1
+                           and only a loopback address)
   METRICS_PORT             the internal port: health checks and metrics
                            (default 9090; 0 for none)
   ALLOWED_HOSTS            comma-separated Host headers /mcp accepts (default:
@@ -245,6 +248,19 @@ def _list(name: str) -> list[str] | None:
     return items or None
 
 
+def bind_host(env, dev_no_auth: bool) -> str:
+    """The address to listen on: HOST, or 0.0.0.0. The contribute mode's
+    test mode (DEV_NO_AUTH) listens on 127.0.0.1 by default, and refuses any
+    address but a loopback one."""
+    host = (env.get("HOST") or "").strip() or ("127.0.0.1" if dev_no_auth else "0.0.0.0")
+    if dev_no_auth:
+        from .contribute.dev import is_loopback_host
+
+        if not is_loopback_host(host):
+            raise SystemExit(f"DEV_NO_AUTH turns sign-in off: it listens on a loopback address only (HOST=127.0.0.1), not {host}")
+    return host
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     index_dir = Path(os.environ.get("INDEX_DIR", "/srv/index"))
@@ -268,6 +284,7 @@ def main() -> None:
         metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
     else:
         ready = lambda: index_ready(index)  # noqa: E731
+    host = bind_host(os.environ, config.dev_no_auth if mode == "contribute" else False)
     metrics_port = int(os.environ.get("METRICS_PORT", "9090"))
     if metrics_port:
         serve_internal(metrics_port, ready)
@@ -279,7 +296,7 @@ def main() -> None:
             int(os.environ.get("MAX_CONCURRENT_REQUESTS", str(DEFAULT_MAX_CONCURRENT))),
         )
     # No access log: it would record clients' addresses (fair_use 3).
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), access_log=False, proxy_headers=True)
+    uvicorn.run(app, host=host, port=int(os.environ.get("PORT", "8000")), access_log=False, proxy_headers=True)
 
 
 if __name__ == "__main__":

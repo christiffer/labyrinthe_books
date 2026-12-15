@@ -18,11 +18,13 @@ Python 3.12 with the MCP Python SDK (`MCPServer`, stateless Streamable HTTP with
   - `github.py`: the filing GitHub App's client: a JWT for an installation token (cached), then the issue;
   - `web.py`: the app (the MCP endpoint, the authorization server and the pages together) and the pages, server-rendered HTML with no request to another site and no script but the suggest page's;
   - `suggest.py`: the suggest page (#564), the editor the site's "Suggest an edit" links open, with its one script and stylesheet;
+  - `dev.py`: the test mode (`DEV_NO_AUTH=1`, [Running a test version locally](#running-a-test-version-locally)): the loopback checks, the dry-run filer that writes requests to files, and the pages' banner;
   - `preview.py`: the suggest page's preview, a part's Markdown as HTML by the books' rules (bold, italics, breaks, escapes; links, runes and shared-text lines as they read), every character escaped, in linear time;
   - `terms.md`: the contribution terms, a **draft** until The Labyrinthe Club agrees their wording (#568).
 - `src/labyrinthe_chat/checks.py`: Suggestions (#562): a draft's checks before it can be sent, for the contributor's MCP tools and the suggest page (`docs/architecture/suggestion_checks.md`). Pure: no network, no database. It reads the index's source map (`sources.json`) and sources (`sources/`, #559). See [Suggestion checks](#suggestion-checks).
 - `src/labyrinthe_chat/metrics.py`: tool calls by tool and outcome, their duration, and the edition served. No arguments or addresses are recorded.
 - `src/labyrinthe_chat/requests.py`: the request format (#560, `docs/architecture/requests.md`): a suggestion or problem report as an issue's title, labels (the kind and `book: <book>` for each book) and body, readable (passage, credit, edition, a diff of each change, the checks' warnings, the note) with the same data in a hidden, versioned `labyrinthe-request` JSON block, which `parse` reads back for Take-up. Standard library only. Nothing a contributor writes can close the block, leave the diff's fence, hide text or mention anyone; the readable diff (then the note) is cut to keep the body within GitHub's limit, never the data, and a request whose data alone is too big is refused. It holds a chosen name for credit, never an address.
+- `dev.sh`: `devbox run --config chat dev`, the contribute mode's test mode on `http://localhost:8001` (below).
 - `tests/`: pytest against `tests/fixtures/index/`, a small made-up index, with made-up sources (`sources.json`, `sources/`) for the suggestion checks, one test per message, and for the contribute mode a fake OpenID Connect provider and a fake GitHub (`test_contribute.py`; with the GitHub App's API, `test_contribute_mcp.py`, which drives the OAuth flow and the tools as an assistant would, and `test_suggest_page.py`, the suggest page as a browser uses it), with made-up people. The rules' text is the Club's and stays out of this folder, which is code (GPL-3.0-or-later).
 - `deploy/`: its Kubernetes manifests (Kustomize) for the homelab cluster, which Argo CD syncs from here (#507, `docs/architecture/deployment.md`):
   - namespace (Pod Security restricted);
@@ -54,6 +56,37 @@ MODE=contribute INDEX_DIR=$PWD/build/index METRICS_PORT=0 DB_PATH=$PWD/build/con
 ```
 
 Try it with the MCP Inspector (`npx @modelcontextprotocol/inspector`, transport "Streamable HTTP", URL `http://localhost:8000/mcp`, or `http://localhost:8000/contribute/mcp` in contribute mode, which signs in through the Inspector's OAuth flow). Without the GitHub App's variables, contribute mode drafts but says filing isn't set up.
+
+## Running a test version locally
+
+To try contributing without Google, GitHub or any keys, run the contribute mode in its **test mode** (`DEV_NO_AUTH=1`, `contribute/dev.py`):
+
+```sh
+devbox run --config chat dev                # http://localhost:8001/contribute/account
+devbox run --config chat dev build/index    # a given index (default: build/index/ if built, else the tests' fixture index)
+```
+
+It serves `http://localhost:8001` (`PORT` to change it), listening on 127.0.0.1 only, with its database and filed requests in `build/dev-data/` (`DATA_DIR`; delete it to start afresh). In test mode:
+
+- **Sign-in:** `/contribute/signin` is a local form, "Sign in as" any email-like name (default `dev@localhost`), with an optional credited name and the terms, then back to where you were. The admin page takes any signed-in session.
+- **MCP:** `/contribute/mcp` needs no OAuth: a request without a token acts as `dev@localhost` ("Test Contributor", the current terms agreed), so it can send at once. In-chat agreement is asked of any client that can; otherwise the confirm link works with a browser signed in as `dev@localhost`.
+- **Filing:** nothing reaches GitHub. Each request is written to `build/dev-data/filed/<n>.md` (title, labels, body), the log says where, and its link is `http://localhost:8001/contribute/dev/filed/<n>`. With the filing App's variables set it files for real, and says so in the log and on every page.
+- Drafts of the terms are accepted (`ALLOW_DRAFT_TERMS` implied); a new `SESSION_SECRET` is made at each start.
+- **Safety:** it refuses to start unless `PUBLIC_URL` is `http(s)://localhost`, `127.0.0.1` or `[::1]` (any port) and `HOST` is a loopback address; it logs a loud warning at start; every page shows a red "Test mode" banner; and the MCP server's instructions say it is a test server. `deploy/` never sets it (a test checks).
+
+Beside it, read mode on port 8000:
+
+```sh
+HOST=127.0.0.1 INDEX_DIR=$PWD/build/index METRICS_PORT=0 devbox run --config chat serve   # http://localhost:8000/mcp
+```
+
+The site's "Suggest an edit" links, pointed at it (with an index built from the same books, `devbox run rules-index`, so that their refs resolve):
+
+```sh
+SUGGEST_URL=http://localhost:8001/contribute/suggest devbox run site --serve   # http://localhost:1414
+```
+
+An assistant, with no sign-in: Claude Code `claude mcp add --transport http labyrinthe-test http://localhost:8001/contribute/mcp`; Claude Desktop, a custom connector at `http://localhost:8001/contribute/mcp`; or the MCP Inspector at that URL.
 
 ## Environment
 
@@ -124,7 +157,8 @@ The server is public and read-only, so by default it checks neither Host nor Ori
 - `COOKIE_SECURE`: `0` to drop `Secure` and the `__Host-` prefix, for `http://localhost` only (an `http` `PUBLIC_URL` needs it).
 - `GITHUB_APP_ID`, `GITHUB_APP_INSTALLATION_ID`, and `GITHUB_APP_PRIVATE_KEY` (the PEM; `\n` escapes are read as line breaks) or `GITHUB_APP_PRIVATE_KEY_PATH` (a file, e.g. a mounted Secret): the filing App "Labyrinthe suggestions" (Issues: read and write), all three or none. Without them, drafting works and sending says filing isn't set up. A key that can't sign stops the server at start.
 - `TRUSTED_CLIENT_HOSTS`: the hosts of the assistants whose agreement in the chat is trusted, comma-separated, each with its subdomains (default `claude.ai,claude.com,chatgpt.com`; empty: none, so every send gets the confirm link).
-- `INDEX_DIR`, `PORT`, `METRICS_PORT` as in read mode.
+- `INDEX_DIR`, `PORT`, `METRICS_PORT` as in read mode. `HOST`: the address to listen on (default `0.0.0.0`).
+- `DEV_NO_AUTH`: `1` for the test mode ([Running a test version locally](#running-a-test-version-locally)): none of the above needed but `PUBLIC_URL`, which must be on localhost. `DATA_DIR`: its database and filed requests (default: a new temporary folder; `dev.sh` uses `build/dev-data/`). Never in production.
 
 ## Behaviour
 

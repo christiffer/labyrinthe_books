@@ -96,6 +96,7 @@ flowchart LR
 | Suggest page | [suggest_page.md](suggest_page.md) | on the site, web site |
 | Take-up | [take_up.md](take_up.md) | filing, credit, release notes |
 | Deployment, Monitoring | [deployment.md](deployment.md#contributing), [monitoring.md](monitoring.md#contributing) | the contribute mode's hosting |
+| Runbook | [suggestions_runbook.md](suggestions_runbook.md) | getting it going and running it: keys, homelab, smoke test, switching on and off |
 
 ### Principles
 1. **A suggestion is an issue, never a pull request.** Contributors file requests; only the committee opens pull requests, which go through the checks, preview and review that exist.

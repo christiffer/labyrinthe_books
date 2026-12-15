@@ -34,7 +34,7 @@ None beyond its parent's.
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
 
 ## Depends on
 

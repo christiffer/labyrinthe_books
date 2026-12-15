@@ -44,7 +44,7 @@ Every book online, readable on a phone, updated with each release.
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
 - [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
 - [`labyrinthe::books::content::writing`](../content/writing.md): Plain-text writing
 - [`labyrinthe::books::content::cross_references::on_the_site`](../content/cross_references/on_the_site.md): References on the site

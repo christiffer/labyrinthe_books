@@ -41,7 +41,7 @@ Each book as a PDF to download, print and read offline, with its cover, contents
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
 - [`labyrinthe::books::presentation::entry_layouts`](../presentation/entry_layouts.md): Entry layouts
 - [`labyrinthe::books::content::writing`](../content/writing.md): Plain-text writing
 - [`labyrinthe::books::content::cross_references::in_print`](../content/cross_references/in_print.md): References in print

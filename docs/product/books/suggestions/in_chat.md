@@ -38,6 +38,8 @@ A contributor whose assistant is connected to the books describes the change the
 1. Nothing is sent until the contributor has seen the change and agreed to it. The service asks them itself, in the chat where their assistant allows it, or else with a link they open to confirm; the assistant can't agree for them.
 2. The assistant changes only the passages the contributor asked about.
 3. A report is shown to the contributor and agreed in the same way before it is sent.
+4. A suggestion or report that isn't sent is forgotten after an hour.
+5. The service asks in the chat only through assistants it knows; with any other, the contributor confirms with the link.
 
 ## Uses
 

@@ -486,5 +486,16 @@
       #el("span", id: "chat-copied", class: "copied", aria-live: "polite")[]
     ]
     #prose(read("/books/lib/site/chat.md").replace("{{CHAT_URL}}", chat-url))
+    // Suggestions (#563): with contributing switched on (`suggest-url`, the
+    // contribute mode's suggest page), its MCP address beside it.
+    #let suggest = sys.inputs.at("suggest-url", default: "")
+    #if suggest.contains("/contribute/suggest") {
+      prose(
+        read("/books/lib/site/chat-contribute.md").replace(
+          "{{CONTRIBUTE_URL}}",
+          suggest.split("/contribute/suggest").first() + "/contribute/mcp",
+        ),
+      )
+    }
   ] #chat-label
 ]

@@ -25,9 +25,11 @@ from labyrinthe_chat.contribute.accounts import Limits, NameRefused
 from labyrinthe_chat.contribute.auth import Signer
 from labyrinthe_chat.contribute.db import MIGRATIONS, Database
 from labyrinthe_chat.contribute.web import TERMS_VERSION, ContributeConfig, create_contribute_app
+from labyrinthe_chat.checks import Checker
 from labyrinthe_chat.index import RulesIndex
 
 FIXTURE = Path(__file__).parent / "fixtures" / "index"
+CHECKER = Checker.load(FIXTURE)
 PUBLIC = "https://testserver"
 IDP = "https://idp.test"
 GITHUB = "https://github.test"
@@ -156,7 +158,7 @@ def make_config(tmp_path, **overrides):
 @pytest.fixture
 def app(index, fake, tmp_path):
     http = httpx.AsyncClient(transport=httpx.MockTransport(fake.handler))
-    return create_contribute_app(index, make_config(tmp_path), http)
+    return create_contribute_app(index, make_config(tmp_path), CHECKER, http)
 
 
 @pytest.fixture
@@ -685,7 +687,7 @@ def test_admin_sign_out(client, fake, db):
 
 def test_admin_without_github_configured(index, fake, tmp_path):
     http = httpx.AsyncClient(transport=httpx.MockTransport(fake.handler))
-    app = create_contribute_app(index, make_config(tmp_path, github_client_id=None), http)
+    app = create_contribute_app(index, make_config(tmp_path, github_client_id=None), CHECKER, http)
     with TestClient(app, base_url=PUBLIC) as c:
         assert c.get("/contribute/admin/signin").status_code == 503
 
@@ -701,7 +703,7 @@ def test_health_and_readiness(client, app):
     assert client.get("/readyz").status_code == 503
 
 
-def test_contribute_mode_has_no_mcp_endpoint_yet(client):
+def test_contribute_mode_serves_mcp_under_contribute_only(client):
     assert client.post("/mcp", json={}).status_code == 404
 
 
@@ -729,7 +731,7 @@ def test_config_from_env(tmp_path):
 def test_insecure_cookies_for_localhost(index, fake, tmp_path):
     http = httpx.AsyncClient(transport=httpx.MockTransport(fake.handler))
     config = make_config(tmp_path, public_url="http://localhost:8000", cookie_secure=False)
-    with TestClient(create_contribute_app(index, config, http), base_url="http://localhost:8000") as c:
+    with TestClient(create_contribute_app(index, config, CHECKER, http), base_url="http://localhost:8000") as c:
         r = sign_in(c, fake)
         assert r.status_code == 303 and "lc_session=" in r.headers["set-cookie"]
         assert "__Secure-" not in r.headers["set-cookie"] and "secure" not in r.headers["set-cookie"].lower()

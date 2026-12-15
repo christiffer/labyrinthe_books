@@ -62,7 +62,14 @@ _BAD = re.compile(r"[\x00-\x08\x0b-\x1f\x7f\u202a-\u202e\u2066-\u2069]")
 MAX_BOOKS = 40
 MAX_NOTE = 20000
 _FILE = re.compile(r"books/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+")
-_FIELD = re.compile(r"[A-Za-z0-9_.\[\]-]+")
+# A data file's field: keys joined by "." and list items as "[n]"; a key may
+# hold single spaces ("stats.Available To").
+_FIELD = re.compile(r"[A-Za-z0-9_.\[\]-]+(?: [A-Za-z0-9_.\[\]-]+)*")
+# A Markdown file's section, as the source map names it: its heading's id or
+# slug (letters other than ASCII kept), "~n" for the nth of a repeated
+# heading, or "" for the text before the first heading.
+_SECTION = re.compile(r"(?:[\w.-]+(?:~\d+)?)?")
+MAX_HEADING = 500
 _URL = re.compile(r"https?://[^\s()<>\[\]`\"']+")
 _EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")
 
@@ -75,12 +82,18 @@ class RequestError(ValueError):
 
 @dataclass
 class Change:
-    """One field of one data file, its wording before and after."""
+    """One field of a data file, or one section of a Markdown file, its
+    wording before and after; and, for a renamed heading (a Markdown
+    section's, or one inside a data field's prose), the heading before and
+    after (both or neither). A data field's `before`/`after` already hold a
+    heading renamed inside it; a Markdown section's are its body only."""
 
     file: str  # root-relative: books/<book>/data/….yaml (or text/….md)
-    field: str  # the field in that file: description, levels[2].description…
+    field: str  # a data file's field (description, levels[2].description…); a Markdown section's key, key~n, or ""
     before: str
     after: str
+    heading_before: str | None = None
+    heading_after: str | None = None
 
 
 @dataclass
@@ -135,6 +148,14 @@ def validate(request: Request) -> None:
             raise RequestError("a change must be a file, a field and its wording")
         for name in ("file", "field", "before", "after"):
             _check_text(name, getattr(c, name))
+        if (c.heading_before is None) != (c.heading_after is None):
+            raise RequestError("a renamed heading has its wording before and after, or neither")
+        for name in ("heading_before", "heading_after"):
+            value = getattr(c, name)
+            if value is not None:
+                _check_text(name, value)
+                if "\n" in value or len(value) > MAX_HEADING:
+                    raise RequestError(f"{name} must be one line of at most {MAX_HEADING} characters")
     if len(r.books) > MAX_BOOKS:
         raise RequestError(f"a request is about at most {MAX_BOOKS} books")
     if len(r.note) > MAX_NOTE:
@@ -158,7 +179,10 @@ def validate(request: Request) -> None:
     for c in r.changes:
         if not _FILE.fullmatch(c.file) or ".." in c.file.split("/"):
             raise RequestError(f"not a book file: {c.file!r}")
-        if not _FIELD.fullmatch(c.field):
+        if c.file.endswith(".md"):
+            if not _SECTION.fullmatch(c.field):
+                raise RequestError(f"not a section: {c.field!r}")
+        elif not _FIELD.fullmatch(c.field):
             raise RequestError(f"not a field: {c.field!r}")
     if "\n" in r.credit or _EMAIL.search(r.credit):
         raise RequestError("the credit is a name, never an address")
@@ -285,10 +309,15 @@ def _diff(c: Change) -> tuple[str, str, list[str]]:
     """A change's caption, the fence for its diff and the diff's lines. The
     fence is longer than any run of backticks inside, and every line starts
     with "-" or "+", so nothing a contributor wrote can close it."""
-    lines = [f"- {x}".rstrip() for x in c.before.split("\n")]
-    lines += [f"+ {x}".rstrip() for x in c.after.split("\n")]
+    lines = []
+    if c.heading_before is not None:
+        lines += [f"- Heading: {c.heading_before}".rstrip(), f"+ Heading: {c.heading_after}".rstrip()]
+    if c.before != c.after or c.heading_before is None:
+        lines += [f"- {x}".rstrip() for x in c.before.split("\n")]
+        lines += [f"+ {x}".rstrip() for x in c.after.split("\n")]
     fence = "`" * max(3, _longest_backticks("\n".join(lines)) + 1)
-    return f"**{_inline(c.field)}** in `{c.file}`", fence, lines
+    where = _inline(c.field) if c.field else "The text before the first heading"
+    return f"**{where}** in `{c.file}`", fence, lines
 
 
 def _wording(changes: list[Change], budget: int | None = None) -> str:

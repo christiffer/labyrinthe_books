@@ -37,7 +37,7 @@ Both serve the same index and [sources](source_map.md#the-sources-ship-with-the-
 | `/contribute/account` | Choose or change the credited name, agree the terms, close the account. |
 | `/contribute/admin` | The committee's page: accounts, email addresses, suspend and lift. |
 | `/contribute/oauth/*` | The authorization server for MCP clients (`authorize`, `consent`, `token`, `register`, `revoke`), and Google's callback. |
-| `/.well-known/oauth-authorization-server/contribute`, `/.well-known/oauth-protected-resource/contribute/mcp` | Their metadata, at the URLs RFC 8414 and RFC 9728 derive from the issuer `https://<host>/contribute` and the resource `…/contribute/mcp`. |
+| `/.well-known/oauth-authorization-server/contribute`, `/.well-known/oauth-protected-resource/contribute/mcp` | Their metadata, at the URLs RFC 8414 and RFC 9728 derive from the issuer `https://<host>/contribute` and the resource `…/contribute/mcp`. The authorization server's is also at `/.well-known/oauth-authorization-server`, for clients that look only at the root (the Ingress already sends `/.well-known/oauth-*` here). |
 
 ## Sign-in
 - **Google, through OpenID Connect** (product `sign_in`). The server keeps Google's subject id and the email address, never a password (product `sign_in` 2). The first sign-in creates the account and sends the contributor to `/contribute/account` to choose a name and agree the terms (product `contribution_terms` 1). Another provider later is another OIDC client.
@@ -75,7 +75,7 @@ Both serve the same index and [sources](source_map.md#the-sources-ship-with-the-
 | `my_account` | — | Name, terms, today's count, and the links of the contributor's requests. |
 
 - **Nothing is sent without agreement** (product `in_chat` 1, 3): the server asks the contributor itself; the assistant can't agree for them.
-  - Where the client supports MCP **elicitation**, `send_*` asks through it, showing the diff (or the report) and a yes/no; only "yes" files it.
+  - Where the client supports MCP **elicitation**, `send_*` asks through it, showing the diff (or the report) and a yes/no; only "yes" files it. The endpoint is stateless, so a client can be asked only on protocol 2026-07-28, whose input-required round trip carries the question in the call itself (its state sealed with a key from `SESSION_SECRET` and bound to the account); a client on an older protocol gets the confirm link. Nobody is asked to agree to a send that would be refused anyway (suspended, failed checks, no name or terms, over a limit).
   - Otherwise `send_*` files nothing and returns a **confirm link**, `/contribute/confirm/<id>`, valid for an hour and only for the account that drafted it. The contributor opens it in the browser (signed in), sees the same diff and confirms with a form (CSRF-protected); the draft is filed then.
   - The tools stay annotated as not read-only, and the server instructions still tell the assistant to show the diff first.
 - **Only the passages asked about** (product `in_chat` 2): a draft changes only the parts it names, and the diff shows each one.
@@ -85,4 +85,5 @@ Both serve the same index and [sources](source_map.md#the-sources-ship-with-the-
 ## Filing
 - A **GitHub App** (`Labyrinthe suggestions`), installed on the repository with Issues: read and write only, files each request through the REST API, with its labels ([Requests](requests.md)). Its private key is a Kubernetes Secret. It can't push code: [Take-up](take_up.md) uses a second App whose key never leaves GitHub Actions, so a compromise of this internet-facing pod can't reach the books.
 - If GitHub refuses or is down, the tool says so and nothing is counted; the draft stays, so the contributor can send it again.
+- **Sign-in for MCP clients reuses the account page's Google callback**: the consent page sends a contributor who isn't signed in through `/contribute/signin` and back, and a new account by the account page, which keeps the way back. So Google needs no second redirect URI.
 - The server logs no suggestion text and no addresses; it counts filings by kind and outcome ([Monitoring](monitoring.md)).

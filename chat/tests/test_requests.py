@@ -158,7 +158,18 @@ def test_labels_deduplicated_and_sorted():
         dict(credit="ana@example.org"),
         dict(changes=[Change("../etc/passwd", "description", "a", "b")]),
         dict(changes=[Change("books/sample-book/../../x", "description", "a", "b")]),
-        dict(changes=[Change("books/sample-book/data/a.yaml", "a b", "a", "b")]),
+        dict(changes=[Change("books/sample-book/data/a.yaml", "a;b", "a", "b")]),
+        dict(changes=[Change("books/sample-book/data/a.yaml", "a  b", "a", "b")]),
+        dict(changes=[Change("books/sample-book/data/a.yaml", " a", "a", "b")]),
+        # An empty field and "~n" are for Markdown sections only.
+        dict(changes=[Change("books/sample-book/data/a.yaml", "", "a", "b")]),
+        dict(changes=[Change("books/sample-book/data/a.yaml", "description~2", "a", "b")]),
+        dict(changes=[Change("books/sample-book/text/a.md", "a b", "a", "b")]),
+        dict(changes=[Change("books/sample-book/text/a.md", "intro~x", "a", "b")]),
+        # A renamed heading has both its wordings, on one line each.
+        dict(changes=[Change("books/sample-book/text/a.md", "intro", "a", "a", "Old", None)]),
+        dict(changes=[Change("books/sample-book/text/a.md", "intro", "a", "a", None, "New")]),
+        dict(changes=[Change("books/sample-book/text/a.md", "intro", "a", "a", "Old", "New\nLine")]),
     ],
 )
 def test_invalid_refused(kw):
@@ -292,3 +303,37 @@ def test_parse_tolerates_crlf():
 def test_long_title_cut():
     title, _, _ = render(suggestion(entry_title="Blink " * 100))
     assert len(title) <= 256 and title.endswith("… (The Sample Book)")
+
+
+def test_data_field_with_spaces():
+    c = Change("books/sample-book/data/post_8th/a.yaml", "stats.Available To", "Wizards", "Wizards and Sorcerers")
+    _, body, _ = render(suggestion(changes=[c]))
+    assert parse(body).changes == [c]
+    assert "**stats.Available To** in `books/sample-book/data/post_8th/a.yaml`" in body
+
+
+@pytest.mark.parametrize("field", ["intro", "life-points~2", "", "½-power", "cold-rage-skill"])
+def test_markdown_sections(field):
+    c = Change("books/sample-book/text/a.md", field, "Old words.", "New words.")
+    _, body, _ = render(suggestion(changes=[c]))
+    assert parse(body).changes == [c]
+    if not field:
+        assert "**The text before the first heading** in `books/sample-book/text/a.md`" in body
+
+
+def test_renamed_heading_travels_and_shows():
+    c = Change("books/sample-book/text/a.md", "life-points", "Body.", "Body.", "Life Points", "Hit Points")
+    _, body, _ = render(suggestion(changes=[c]))
+    assert parse(body).changes == [c]
+    assert "```diff\n- Heading: Life Points\n+ Heading: Hit Points\n```" in body
+    # With new words too, both show.
+    c2 = Change("books/sample-book/text/a.md", "life-points", "Old.", "New.", "Life Points", "Hit Points")
+    _, body, _ = render(suggestion(changes=[c2]))
+    assert "- Heading: Life Points\n+ Heading: Hit Points\n- Old.\n+ New.\n" in body
+    assert parse(body).changes == [c2]
+
+
+def test_unrenamed_change_has_no_heading_in_data():
+    _, body, _ = render(suggestion())
+    data = json.loads(hidden(body))
+    assert data["changes"][0]["heading_before"] is None and data["changes"][0]["heading_after"] is None

@@ -254,7 +254,11 @@ pre.draft-text { white-space: pre-wrap; border: 1px solid #ddd; padding: .5rem 1
 
 SECURITY_HEADERS = {
     "Content-Security-Policy": "default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
-    "Referrer-Policy": "no-referrer",
+    # same-origin, not no-referrer: under no-referrer a browser sends
+    # "Origin: null" with a form's POST, and checked_form, which wants this
+    # site's origin, would refuse every form. same-origin still sends nothing
+    # to other sites (Google, GitHub, the books' site).
+    "Referrer-Policy": "same-origin",
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
     "Cache-Control": "no-store",

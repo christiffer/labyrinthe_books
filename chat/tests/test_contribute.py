@@ -523,7 +523,7 @@ def test_signed_out_posts_are_refused(client):
 def test_pages_send_security_headers(client):
     r = client.get("/contribute/account")
     assert "default-src 'none'" in r.headers["content-security-policy"]
-    assert r.headers["x-frame-options"] == "DENY" and r.headers["referrer-policy"] == "no-referrer"
+    assert r.headers["x-frame-options"] == "DENY" and r.headers["referrer-policy"] == "same-origin"
     assert r.headers["cache-control"] == "no-store"
     assert "<script" not in r.text and "http" not in r.text.replace('href="/contribute', "")
 

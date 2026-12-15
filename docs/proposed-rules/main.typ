@@ -24,7 +24,7 @@
   for row in review.blocks {
     if row.kind == "heading" {
       if row.level == 1 {
-        if not first and row.title in ("Core", "Class books", "Guilds and faiths") {
+        if not first and row.title in ("Core", "Class books") {
           pagebreak(weak: true)
         }
         first = false
@@ -33,9 +33,17 @@
     } else if row.kind == "prose" {
       prose(row.text)
     } else if row.kind == "abilities" {
-      block(breakable: false, ability-table(row.rows, row.table))
+      if row.rows.len() <= 6 {
+        block(breakable: false, ability-table(row.rows, row.table))
+      } else {
+        ability-table(row.rows, row.table)
+      }
     } else if row.kind == "table" {
-      titled-table(row.data)
+      if row.data.columns.first() == "Level" and row.data.rows.len() <= 3 {
+        block(breakable: false, titled-table(row.data))
+      } else {
+        titled-table(row.data)
+      }
     } else {
       panic("Unknown review block: " + row.kind)
     }

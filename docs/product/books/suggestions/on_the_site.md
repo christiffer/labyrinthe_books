@@ -35,8 +35,9 @@ Each entry and text section on the site has a "Suggest an edit" link. It opens t
 ## Business rules
 
 1. The editor offers only what a suggestion can change: words, bold and italics.
-2. The preview shows the passage as the site shows it.
+2. The preview shows the new wording with its paragraphs, bold and italics, close to how the site prints it. Pointers to other passages and text shared from another passage are marked in it rather than live.
 3. Where a passage can't be edited, the link offers a report instead.
+4. A passage opened from an older release of the site opens as the current release prints it, and says so, asking the contributor to check it is the passage they meant.
 
 ## Uses
 

@@ -4,6 +4,7 @@ title: Navigation
 status: existing
 uses:
   - labyrinthe::books::content::catalogue
+  - labyrinthe::books::content::catalogue::groups
   - labyrinthe::books::print::cover
 depends_on: []
 ---
@@ -37,7 +38,8 @@ A list of the books under the names of their groups, a page per book with its co
 
 Features it calls or builds on while it runs.
 
-- [`labyrinthe::books::content::catalogue`](../content/catalogue.md): Book catalogue
+- [`labyrinthe::books::content::catalogue`](../content/catalogue/README.md): Book catalogue
+- [`labyrinthe::books::content::catalogue::groups`](../content/catalogue/groups.md): Book groups
 - [`labyrinthe::books::print::cover`](../print/cover.md): Cover
 
 ## Depends on

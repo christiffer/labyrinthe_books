@@ -29,9 +29,10 @@ def ability(title, description, available, cost, maximum=None, table=None):
     if maximum and maximum != "—":
         cost = f"{cost}\n(Max {maximum})"
     stats = {"Available To": available, "Cost": cost}
+    row = {"title": title, "description": description, "stats": stats}
     if table is not None:
-        stats["Table"] = table
-    return {"title": title, "description": description, "stats": stats}
+        row["table"] = table
+    return row
 
 
 def blocks(source):

@@ -1,7 +1,8 @@
 """The contribute mode's web app (MODE=contribute): Google sign-in, the
 contributor's account page, the committee's admin page, the consent and
-confirm pages, and the health checks. The pages are server-rendered HTML, with no script and no request to
-any other site.
+confirm pages, the suggest page (suggest.py) and the health checks. The
+pages are server-rendered HTML with no request to any other site, and no
+script but the suggest page's own (/contribute/suggest.js).
 
 Environment (see chat/README.md):
   PUBLIC_URL             the server's public address, e.g. https://rules.example.org
@@ -64,8 +65,10 @@ from .accounts import Account, Limits, NameRefused
 from . import oauth
 from .auth import GOOGLE_ISSUER, GitHubClient, GoogleClient, Signer, SignInError, pkce_pair
 from .db import Database
+from .drafting import Drafting
 from .filing import Draft, Drafts, Filer
 from .github import GitHubApp
+from .suggest import SuggestPage
 
 log = logging.getLogger("labyrinthe_chat.contribute")
 
@@ -204,6 +207,7 @@ table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid #ddd; padding: .25rem .5rem; text-align: left; vertical-align: top; }
 .terms { border: 1px solid #ddd; padding: 0 1rem; }
 pre.draft-text { white-space: pre-wrap; border: 1px solid #ddd; padding: .5rem 1rem; background: #fafafa; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 """
 
 SECURITY_HEADERS = {
@@ -215,11 +219,11 @@ SECURITY_HEADERS = {
 }
 
 
-def page(title: str, body: str, status: int = 200) -> HTMLResponse:
+def page(title: str, body: str, status: int = 200, head: str = "") -> HTMLResponse:
     doc = (
         '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        f'<title>{h(title)} - Labyrinthe rules</title><link rel="stylesheet" href="/contribute/style.css">'
+        f'<title>{h(title)} - Labyrinthe rules</title><link rel="stylesheet" href="/contribute/style.css">{head}'
         f"</head><body><h1>{h(title)}</h1>{body}</body></html>"
     )
     return HTMLResponse(doc, status_code=status)
@@ -278,8 +282,9 @@ class Contribute:
     """The handlers, with what they share: the database, the signer, the
     sign-in clients and the limits."""
 
-    def __init__(self, index: RulesIndex, config: ContributeConfig, http: httpx.AsyncClient) -> None:
+    def __init__(self, index: RulesIndex, config: ContributeConfig, http: httpx.AsyncClient, checker: Checker) -> None:
         self.index = index
+        self.checker = checker
         self.config = config
         self.http = http
         self.db = Database(config.db_path)
@@ -311,6 +316,8 @@ class Contribute:
         )
         self.provider = oauth.Provider(self.db, self.signer, config.public_url)
         self.drafts = Drafts()
+        self.drafting = Drafting(index, checker, self.drafts)
+        self.suggest = SuggestPage(self)
         self.github_app = (
             GitHubApp(
                 config.github_app_id,
@@ -357,9 +364,9 @@ class Contribute:
     def csrf(self, token: str) -> str:
         return self.signer.mac("csrf", accounts.session_hash(token))
 
-    async def checked_form(self, request: Request, token: str) -> dict[str, str] | None:
-        """The POSTed form when it carries the session's CSRF token and comes
-        from this site, else None."""
+    async def checked_form(self, request: Request, token: str, limit: int = MAX_FORM) -> dict[str, str] | None:
+        """The POSTed form when it carries the session's CSRF token, comes
+        from this site and is at most `limit` bytes, else None."""
         if not token:
             return None
         origin = request.headers.get("origin")
@@ -368,14 +375,14 @@ class Contribute:
         if request.headers.get("sec-fetch-site") not in (None, "same-origin", "none"):
             return None
         declared = request.headers.get("content-length", "")
-        if declared.isdigit() and int(declared) > MAX_FORM:
+        if declared.isdigit() and int(declared) > limit:
             return None
         if request.headers.get("content-type", "").split(";")[0].strip() != "application/x-www-form-urlencoded":
             return None
         body = b""
         async for chunk in request.stream():  # a chunked body has no length
             body += chunk
-            if len(body) > MAX_FORM:
+            if len(body) > limit:
                 return None
         fields = {k: v[0] for k, v in parse_qs(body.decode("utf-8", "replace"), keep_blank_values=True).items()}
         if not hmac.compare_digest(fields.get("csrf", ""), self.csrf(token)):
@@ -874,6 +881,7 @@ class Contribute:
             Route(f"{oauth.OAUTH}/consent", self.consent, methods=["POST"]),
             Route("/contribute/confirm/{draft_id}", self.confirm_page, methods=["GET"]),
             Route("/contribute/confirm/{draft_id}", self.confirm, methods=["POST"]),
+            *self.suggest.routes(),
             Route("/healthz", self.healthz, methods=["GET"]),
             Route("/readyz", self.readyz, methods=["GET"]),
             Route("/contribute/style.css", self.style, methods=["GET"]),
@@ -904,7 +912,7 @@ def create_contribute_app(
     pages. `http` is the client for Google and GitHub (tests pass one with a
     mock transport)."""
     http = http or httpx.AsyncClient(timeout=10.0, follow_redirects=False)
-    contribute = Contribute(index, config, http)
+    contribute = Contribute(index, config, http, checker)
     public = config.public_url
 
     mcp = build_server(
@@ -930,7 +938,7 @@ def create_contribute_app(
         index,
         checker,
         contribute.db,
-        contribute.drafts,
+        contribute.drafting,
         contribute.filer,
         public,
         f"{config.github_url}/{config.repo}/issues",

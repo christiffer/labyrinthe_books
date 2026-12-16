@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.11 · December 2026**
+**Working draft 0.12 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Forty-one draft proposals await review.
+Forty-two draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -108,6 +108,7 @@ Forty-one draft proposals await review.
 | NR-0039 | Uruk-Hai | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0040 | Servant of the Spirits | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0041 | Undead – Wraith | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0042 | Angel of Mercy | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -699,6 +700,23 @@ Target: `books/evolution-races/`
 | Aged Touched | 1/day for 5 minutes, may inflict Ageing by touch as per Blade of Decrepitude. The effect is spiritual in nature. | 100* | — | 2 |
 
 **Review notes:** The sheet specifies no additional life at either level, no table numbers for the four extra powers and no purchase maximum for Wraith Form. “Aged Touched” is the name printed on the sheet.
+
+#### NR-0042 — Angel of Mercy
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Angel of Mercy multi-race points application shared 16 December 2026. The character must be named on the sheet before use.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Gains Immunity to Ageing. Within 2 seconds of suffering an attack, may use racial Shield of the Angels and count as having it active for that attack. When used this way, the shield lasts only 30 seconds. This use is limited to once every 15 minutes. | +150 |
+| 8 | May also remove Emotion attacks for 9 TBLP or Insanities for 12 TBLP by touching a target with a spirit. | +150 |
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Light Within | 1/day, may enhance a racial Spiritual Light so that it acts as Fear against Demonkind and Undead of 5th level or below. Use the Undead’s dismiss level for this effect. | 40* | 9 | 3 |
+| Touched by the Light of Mercy | 1/day, may cast a racial Spiritual Light on a non-evil target with a spirit. The light’s duration is reduced to 30 seconds. If the recipient remains in the light for those 30 seconds, one ongoing effect with an evil spiritual component is removed. | 80* | 10 | 1 |
+| Light of Mercy | 1/day, acts as the Pure Force miracle, except that it is goodly in nature and only functions against evil spiritual effects. The verbal must be the same length as the Pure Force verbal. | 80* | 9 | 2 |
+
+**Review notes:** Neither level specifies additional life. Glare partly obscures the start of “Light Within” and “Touched by the Light of Mercy”. Touched by the Light of Mercy is printed as 80* with a maximum of 1.
 
 ---
 

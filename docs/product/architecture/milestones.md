@@ -9,6 +9,9 @@ milestones:
   - id: suggestions
     title: Suggestions
     summary: Anyone suggests a change to the wording of the rules, from chat or from the site, without learning the tools the rules committee uses; each suggestion is filed for the committee, marked with the books it is about, for it to take up or decline.
+  - id: draft_rules
+    title: Draft rules and review documents
+    summary: The rules committee drafts new rules in the books' own form, with their status and approval kept on each draft, and shares what it is considering (draft rules and suggestions) as documents with the changes in place, before anything is approved.
 uses:
   - labyrinthe::architecture::feature_pages
 depends_on: []
@@ -119,3 +122,23 @@ Changes:
 - [`labyrinthe::books::chat`](../books/chat/README.md): Rules in chat
 - [`labyrinthe::books::chat::connecting`](../books/chat/connecting.md): Connecting an assistant
 - [`labyrinthe::books::releases::release_notes`](../books/releases/release_notes.md): Release notes
+
+### Draft rules and review documents
+
+The rules committee drafts new rules in the books' own form, with their status and approval kept on each draft, and shares what it is considering (draft rules and suggestions) as documents with the changes in place, before anything is approved.
+
+Adds:
+
+- [`labyrinthe::books::review::documents`](../books/review/documents/README.md): Review documents (planned: Draft rules and review documents)
+- [`labyrinthe::books::review::documents::one_page`](../books/review/documents/one_page.md): One-page summary (planned: Draft rules and review documents)
+- [`labyrinthe::books::review::documents::collated`](../books/review/documents/collated.md): Collated draft (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules`](../books/draft_rules/README.md): Draft rules (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::drafting`](../books/draft_rules/drafting.md): Drafting a rule (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::approval`](../books/draft_rules/approval.md): Status and approval (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::integration`](../books/draft_rules/integration.md): Integrating an approved rule (planned: Draft rules and review documents)
+
+Changes:
+
+- [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
+- [`labyrinthe::books::review`](../books/review/README.md): Change review
+- [`labyrinthe::books::suggestions::filing`](../books/suggestions/filing.md): Filing for the committee

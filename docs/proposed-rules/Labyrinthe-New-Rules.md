@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.7 · December 2026**
+**Working draft 0.8 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Twenty-two draft proposals await review.
+Twenty-three draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -89,6 +89,7 @@ Twenty-two draft proposals await review.
 | NR-0020 | Ogre Magi | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0021 | Hob-Goblin | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0022 | First-class goodly priest — Lucky Dip 2015 | Words From Above | Draft | 1 | Pending | — |
+| NR-0023 | Scout subclasses — Xmas Points App 2014 | At the Sharp End | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -557,6 +558,47 @@ Allows the player to start the following character at 4th level without the norm
 | Power of the Gift | 1/day, may ritually destroy grulls in their begging bowl. Takes 30 seconds; for every 500 grulls destroyed gains 3/1 temporary life for 15 minutes, to a maximum of 24/8. Does not stack with supernaturally generated temporary life. Maximum 3 purchases. | Orc Kallah | 50* |
 
 **Review notes:** Confirm the title of Orcy Likes Biscuits from the small-print image, and whether the special 4th-level start is to be published as part of the class variant or treated as a Lucky Dip-only concession.
+
+#### NR-0023 — Scout subclasses — Xmas Points App 2014
+
+**Draft · Revision 1 · Addition to Scout subclass post-8th abilities.** Source: photographed Xmas Points App 2014 supplied 16 December 2026.
+
+**Availability: First-class Scout subclasses only.**
+
+##### Table 1
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Danger Sense | As Tomb Robber ability. | 1st class Scout subclass | 50 |
+| Well Equipped Armour | Is well equipped with a suit of standard armour. This [damaged text] master crafted, and no cards are issued. | 1st class Scout subclass | 20 |
+| Well Equipped Potions | The character's standard imperial potion allowance is [damaged text]. If the allowance is being provided by the brief then they gain an additional five 6-point [damaged text]. | 1st class Scout subclass | 40 |
+
+##### Table 2
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| A Back Ally Dealer | Gains an additional 20% to the grull value of any treasure gained from adventures. Must have the Evaluate skill. | 1st class Scout subclass | 60 |
+
+##### Table 4
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Enhanced Trap Wary | From Trap Wary. As Tomb Robber ability. | 1st class Scout subclass | 60 |
+
+##### Table 5
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Evasion | Allows the Scout to apply Combat Wary to a single blow. Must be declared within 2 seconds of suffering the blow. Does not suffer the normal time restrictions on Combat Wary. Maximum 4 purchases. | 1st class Scout subclass | 20* |
+| Truly Sharp | Blade sharpening now grants a grade of base damage. | 1st class Scout subclass | 40 |
+
+##### Table 7
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Scrimp and Save | The Scout manages to find ways to reduce the herbs they need to make potions. The final cost of manufacturing standard (basic) potions is reduced by 5% (rounded to the nearest 10 grulls). Not stacking with any other cost reductions. | 1st class Scout subclass | 50 |
+
+**Review notes:** The photograph is torn across Well Equipped Armour and Well Equipped Potions. The armour wording appears to say “This can't be master crafted”, but the missing text must be confirmed. The first sentence of the potion allowance and the end of its second sentence are incomplete; do not infer an allowance amount or potion type. Evasion has minor abrasion but the surrounding wording supports the transcription. “A Back Ally Dealer” is retained as printed; confirm whether “Alley” was intended. Check existing published abilities for duplication before approval.
 
 ### The Druids Way
 

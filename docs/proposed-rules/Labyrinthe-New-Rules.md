@@ -73,7 +73,7 @@ Twenty-three draft proposals await review.
 | NR-0004 | Radiate Benefits | Evolution (Classes) — All Tables | Draft | 3 | Pending | — |
 | NR-0005 | Warrior subclasses – Lucky Dip Apps 2015 | En-Garde | Draft | 1 | Pending | — |
 | NR-0006 | Force of Destruction | The Wizards Grimoire | Draft | 1 | Pending | — |
-| NR-0007 | Arch-Mage | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0007 | Arch-Mage | Evolution (Classes) | Draft | 2 | Pending | — |
 | NR-0008 | Elder Fey | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0009 | Shadow Demon (Shadow Daimon) | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0010 | Snaga Hai | Evolution (Races) | Draft | 1 | Pending | — |
@@ -175,18 +175,24 @@ Select the specific guild to which each purchase applies. These abilities functi
 
 #### NR-0007 — Arch-Mage
 
-**Draft · Revision 1 · Extension to Multi-Class Options.** Source: photographed non-standard abilities/class application, shared 15 December 2026. The published Arch-Mage currently ends at level 6 (edition 26.12.17, p. 44).
+**Draft · Revision 2 · Extension to Multi-Class Options.** Sources: photographed non-standard abilities/class application, shared 15 December 2026; revised proposal supplied 16 December 2026. The published Arch-Mage currently ends at level 6.
 
-Takes an additional multi-class slot.
+Mana and innates progress as per levels 1–6.
 
 | Level | Abilities | Cost |
 |---|---|---:|
-| 7 | Mana/innates continue. Gains +1 level of mana and casting, stacking only with published increases. Cannot leave the Wizard bracket except to Path Mancer. | 400 |
-| 8 | Mana/innates continue. Gains Advocacy in first colour (not dual colour): 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells of 13 mana or more. | +350 |
+| 7 | Gains an additional level of mana and casting. May learn spells at Thaumaturge cost. | 400 |
+| 8 | Gains Advocacy in all spells known. Gains a second additional level of mana and casting, stacking fully with all other increases except those granted by items. | +350 |
 
-**Post-8th:** May extend Advocacy to the second (or dual) colour for 150 points on Table 10; however, all spells not of the first or second colour cost +2 mana.
+**Post-8th Arch-Mage development**
 
-**Review notes:** Clarify whether the +2 mana penalty applies only when extending Advocacy and how the extra slot interacts with current multi-class restrictions.
+| Ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---|
+| Innate spells | May buy innates of all published spells of the first colour, including applicable dual-colour spells. | Advocacy cost | — | — |
+| Arch-Mage mana rebuy | May rebuy 34 mana for Arch-Mage. | — | — | — |
+
+**Review notes:** This revision replaces the previous proposed level 7–8 abilities and post-8th Advocacy extension. The original level costs are retained provisionally. Confirm whether the original additional multi-class slot requirement and restriction on leaving the Wizard bracket except to Path Mancer are intended to remain; neither is specified in the revised submission. Confirm the mana rebuy cost and applicable table, if any. No new costs or purchase limits have been inferred.
+
 
 ### Evolution (Races)
 

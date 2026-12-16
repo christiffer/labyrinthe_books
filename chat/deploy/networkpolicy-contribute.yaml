@@ -1,0 +1,68 @@
+# The contribute pods (beside default-deny): Traefik in on the app port and
+# Prometheus on the metrics port, as reading (networkpolicy.yaml); and out,
+# DNS to the cluster's CoreDNS and HTTPS (443) to the internet, for Google's
+# OAuth endpoints, GitHub's sign-in and api.github.com. A NetworkPolicy can't
+# name hosts, so it's any public address on 443: private, link-local and
+# carrier-grade NAT ranges (the cluster, the LAN) are left out. Reading's pods
+# and the restore job keep no egress at all.
+# Ports are the container ports: policies match after kube-proxy's DNAT.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-labyrinthe-contribute
+  namespace: labyrinthe-chat
+spec:
+  podSelector:
+    matchLabels:
+      app: labyrinthe-contribute
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: traefik
+      ports:
+        - port: 8000
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: monitoring
+      ports:
+        - port: 9090
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - port: 53
+          protocol: UDP
+        - port: 53
+          protocol: TCP
+    - to:
+        - ipBlock:
+            cidr: 0.0.0.0/0
+            except:
+              - 10.0.0.0/8
+              - 172.16.0.0/12
+              - 192.168.0.0/16
+              - 100.64.0.0/10
+              - 169.254.0.0/16
+              - 127.0.0.0/8
+        - ipBlock:
+            cidr: ::/0
+            except:
+              - fc00::/7
+              - fe80::/10
+              - ::1/128
+      ports:
+        - port: 443
+          protocol: TCP

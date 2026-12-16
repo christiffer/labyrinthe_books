@@ -1,7 +1,10 @@
 # The chat server on the homelab cluster (docs/architecture/deployment.md):
 # synced by Argo CD from this folder (#508). Argo CD Image Updater pins the
 # image below to the digest of its `latest` tag, in the Application (not in
-# git), so this file only names the tag.
+# git), so this file only names the tag. Reading and the contribute mode
+# (#566) run the same image, so both follow it.
+#
+# manual/ isn't listed: it holds a Job run by hand (a restore), never synced.
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
@@ -15,6 +18,20 @@ resources:
   - networkpolicy.yaml
   - servicemonitor.yaml
   - prometheusrule.yaml
+  # The contribute mode (Suggestions, #566).
+  - deployment-contribute.yaml
+  - service-contribute.yaml
+  - pvc-contribute.yaml
+  - middleware-contribute-api.yaml
+  - middleware-contribute-pages.yaml
+  - middleware-contribute-register.yaml
+  - middleware-contribute-confirm.yaml
+  - middleware-contribute-preview.yaml
+  - middleware-contribute-too-many.yaml
+  - ingressroute-contribute.yaml
+  - networkpolicy-contribute.yaml
+  - servicemonitor-contribute.yaml
+  - prometheusrule-contribute.yaml
 
 images:
   - name: ghcr.io/christiffer/labyrinthe-chat

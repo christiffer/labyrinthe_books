@@ -784,6 +784,44 @@ def test_reserve_refuses_while_the_terms_are_a_draft(tmp_path):
     assert sent is None and "isn't open" in check.reason
 
 
+def test_reserve_under_draft_terms_only_for_the_named_accounts(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    named, other = ready_db_account(db, "g-1"), ready_db_account(db, "g-2", "Bea")
+    accepting = frozenset({"g-1@example.test"})
+    sent, check = accounts.reserve(db, other, "suggestion", TERMS_VERSION, accepting=accepting)
+    assert sent is None and "isn't open" in check.reason
+    sent, check = accounts.reserve(db, named, "suggestion", TERMS_VERSION, accepting=accepting)
+    assert sent and check.allowed
+
+
+def test_draft_terms_accounts_from_env(monkeypatch):
+    from labyrinthe_chat.contribute import web
+
+    monkeypatch.setattr(web, "terms_text", lambda: "DRAFT: placeholder")
+    assert web.accepting({}) is False
+    assert web.accepting({"ALLOW_DRAFT_TERMS": "1"}) is True
+    assert web.accepting({"DRAFT_TERMS_ACCOUNTS": "a@example.test"}) is False
+    assert web.accepting({"ALLOW_DRAFT_TERMS": "1", "DRAFT_TERMS_ACCOUNTS": " A@Example.test, ,b@example.test"}) == frozenset(
+        {"a@example.test", "b@example.test"}
+    )
+    monkeypatch.setattr(web, "terms_text", lambda: "1. Final terms.")
+    assert web.accepting({"ALLOW_DRAFT_TERMS": "1", "DRAFT_TERMS_ACCOUNTS": "a@example.test"}) is True
+
+
+def test_the_everyone_total_says_the_last_24_hours(tmp_path):
+    db = Database(tmp_path / "x.sqlite")
+    a = ready_db_account(db)
+    accounts.reserve(db, a, "suggestion", TERMS_VERSION, Limits(per_day=1))
+    check = accounts.can_send(db, ready_db_account(db, "g-2", "Bea"), Limits(per_day=1))
+    assert check.reason == "Suggestions and reports from everyone together have reached the total for the last 24 hours."
+
+
+def test_the_too_many_requests_page(client):
+    r = client.get("/contribute/too-many")
+    assert r.status_code == 429 and r.headers["retry-after"] == "60" and r.headers["cache-control"] == "no-store"
+    assert "Wait a minute, then go back and try again" in r.text
+
+
 def test_reserve_counts_at_once_and_release_gives_it_back(tmp_path):
     db = Database(tmp_path / "x.sqlite")
     a = ready_db_account(db)

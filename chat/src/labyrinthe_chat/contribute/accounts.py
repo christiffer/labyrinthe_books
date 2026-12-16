@@ -310,8 +310,21 @@ def can_send(db: Database, account: Account, limits: Limits = Limits(), at: int 
         return SendCheck(False, why, mine)
     everyone = _frees_at(db, "1 = 1", (), limits.per_day, since, limits.window)
     if everyone is not None:
-        return SendCheck(False, "Suggestions and reports from everyone together have reached today's total.", everyone)
+        return SendCheck(False, "Suggestions and reports from everyone together have reached the total for the last 24 hours.", everyone)
     return SendCheck(True)
+
+
+Accepting = bool | frozenset[str]
+"""Who may send: True everyone, False no one (the terms are a draft), or the
+email addresses (lower case) of the accounts that may send under draft terms
+(ALLOW_DRAFT_TERMS with DRAFT_TERMS_ACCOUNTS: the committee's smoke test)."""
+
+
+def accepts(accepting: Accepting, account: Account) -> bool:
+    """Whether `accepting` lets this account send."""
+    if isinstance(accepting, frozenset):
+        return account.email.strip().lower() in accepting
+    return bool(accepting)
 
 
 def reserve(
@@ -320,12 +333,12 @@ def reserve(
     kind: str,
     terms_version: str,
     limits: Limits = Limits(),
-    accepting: bool = True,
+    accepting: Accepting = True,
     at: int | None = None,
 ) -> tuple[int | None, SendCheck]:
     """The one gate before filing a request: the account has a name and has
-    agreed the current terms, contributing is open (`accepting`: not while
-    the terms are a draft), it isn't suspended and both limits have room.
+    agreed the current terms, contributing is open to it (`accepting`: not
+    while the terms are a draft, except for the accounts it names), it isn't suspended and both limits have room.
     Checks and counts the request in one transaction, so two sends at once
     can't both take the last place; returns the `sent` row's id to pass to
     `filed` once GitHub has the issue, or to `release` if it refused it."""
@@ -339,6 +352,8 @@ def reserve(
         current = Account.from_row(row) if row else None
         if current is None:
             return None, SendCheck(False, "This account has been closed.")
+        if not accepts(accepting, current):
+            return None, SendCheck(False, "Contributing isn't open yet.")
         missing = current.missing(terms_version)
         if missing:
             what = " and ".join({"name": "choose a name", "terms": "agree the current terms"}[m] for m in missing)

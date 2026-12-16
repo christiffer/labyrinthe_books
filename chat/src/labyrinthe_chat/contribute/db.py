@@ -10,6 +10,8 @@ Times are whole seconds since the Unix epoch, UTC.
 
 from __future__ import annotations
 
+import contextlib
+import os
 import sqlite3
 import threading
 from collections.abc import Iterator
@@ -124,6 +126,10 @@ class Database:
         self.conn.execute("PRAGMA foreign_keys = ON")
         self.conn.execute("PRAGMA busy_timeout = 5000")
         if str(path) != ":memory:":
+            # It holds email addresses: its owner's only, and SQLite gives its
+            # -wal and -shm files the same mode.
+            with contextlib.suppress(OSError):
+                os.chmod(path, 0o600)
             self.conn.execute("PRAGMA journal_mode = WAL")
         self.migrate()
 

@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Twenty-three draft proposals await review.
+Twenty-four draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -90,6 +90,7 @@ Twenty-three draft proposals await review.
 | NR-0021 | Hob-Goblin | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0022 | First-class goodly priest — Lucky Dip 2015 | Words From Above | Draft | 1 | Pending | — |
 | NR-0023 | Scout subclasses — Xmas Points App 2014 | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0024 | Devout Priest | Evolution (Classes) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -192,6 +193,22 @@ Mana and innates progress as per levels 1–6.
 | Arch-Mage mana rebuy | May rebuy 34 mana for Arch-Mage. | — | — | — |
 
 **Review notes:** This revision replaces the previous proposed level 7–8 abilities and post-8th Advocacy extension. The original level costs are retained provisionally. Confirm whether the original additional multi-class slot requirement and restriction on leaving the Wizard bracket except to Path Mancer are intended to remain; neither is specified in the revised submission. Confirm the mana rebuy cost and applicable table, if any. No new costs or purchase limits have been inferred.
+
+
+#### NR-0024 — Devout Priest
+
+**Draft · Revision 1 · Alternative extension to Multi-Class Options.** Source: proposal supplied 16 December 2026. Target: `books/evolution-classes/data/multiclass_options/devout_priest.yaml`. This is an additional option for review, not a replacement for existing rules or other proposals.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Spirits gained per level of Devout Priest increase from 3 to 4. Gains 1 additional spirit per level of the base priest class. | — |
+| 8 | Spirits gained per level of Devout Priest increase from 4 to 5. Is now a 9th-level priest for all purposes. | — |
+
+**Post-8th Devout Priest development**
+
+May rebuy extra levels of spirits for Devout Priest.
+
+**Review notes:** Level costs, rebuy cost and table are not specified. Existing rules and other options are retained.
 
 
 ### Evolution (Races)

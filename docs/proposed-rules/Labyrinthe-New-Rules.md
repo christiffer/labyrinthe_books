@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.9 · December 2026**
+**Working draft 0.10 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Thirty-nine draft proposals await review.
+Forty draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -106,6 +106,7 @@ Thirty-nine draft proposals await review.
 | NR-0037 | Pure Meditation | The Druids Way | Draft | 1 | Pending | — |
 | NR-0038 | ×3 Meditation Rate | The Druids Way | Draft | 1 | Pending | — |
 | NR-0039 | Uruk-Hai | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0040 | Servant of the Spirits | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -522,7 +523,7 @@ Target: `books/evolution-races/`
 | Regeneration Surge | 1/day, gains 15 minutes of regeneration instantly; cannot regenerate for an hour afterwards. Counts as ½ a Total Heal for capping purposes. | 80 | 10 | 2 |
 | Sleeping Troll | If the Troll rests for 5 minutes, then for as long as it follows the Greater Aware Med restrictions, regeneration is doubled after other calculations. | 100 | 11 | — |
 
-**Review notes:** The sheet prints no asterisk for Regen Boost or Regeneration Surge despite their stated maxima of 2. Retained as printed; confirm whether repeatable-cost notation should be added. The small-print level 7 cost appears to be +400; confirm against the original before approval.
+**Review notes:** The sheet prints no asterisk for Regen Boost or Regeneration Surge despite their stated maxima of 2. Retained as printed; confirm whether repeatable-cost notation should be added. The photograph supplied on 16 December 2026 confirms the level 7 cost of +400.
 
 #### NR-0017 — Iron Golem
 
@@ -650,6 +651,24 @@ Target: `books/evolution-races/`
 | Fearsome Orc | Gains Intimidation (as Bully Boy) 1 level at will. May target multiple people at once. This increases to 4 levels when in a tavern or similar. | 75 | 10 | — |
 
 **Review notes:** Extend the existing Uruk-Hai levels 1–6 in `books/evolution-races/data/multi_races/uruk_hai.yaml` and include the incremental level costs in the Uruk-Hai cost table upon approval. The sheet's “33% of greater rage” is corrected to “33% or greater rage”; the prerequisite “From above” is made explicit as Orcen Fury. No purchase maxima are specified.
+
+#### NR-0040 — Servant of the Spirits
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Servant of the Spirits multi-race points application shared 16 December 2026. The character must be named on the sheet before use.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Gains Immunity to Ageing. Detect Lie now costs no life to use. Spiritual Psi-Scan may now be used at a range of 20 ft for 3 TBLP per use. | +150 |
+| 8 | Gains Spirit Form ¼ levels, as the miracle, including the verbal (100, 2). Only spiritual means can take the last point of live to minus or the last point of life in each location before it is severed. Non-spiritual effects can still kill the character. | +300 |
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Inner Spirit | 1/day, may trigger a racial Spirit Form in response to an attack and count as being in Spirit Form for that attack. Must be declared within 2 seconds of the attack. When used this way, Spirit Form lasts only 30 seconds. | 50 | 10 | 2 |
+| Greater Insight | Enhances one Insight of the Spirits so that it may be used to learn a miracle of any alignment, including Neutral. | 25* | 10 | 2 |
+| Spiritual Soul | Only spiritual means can take the last point of positive TBLP or the last point of positive life in each location. While TBLP or any location is at this stage, the character is immune to beneficial effects that are non-spiritual in nature and can inflict only spiritual damage. | 200 | 10 | — |
+| Phase | Gains spiritual Passwall at will. This allows passage through spiritual walls. Costs 9 TBLP per use. | 100 | 10 | — |
+
+**Review notes:** Neither level specifies additional life. Inner Spirit has a maximum of 2 with no asterisk on the sheet. Greater Insight is printed as 25* with a maximum of 2.
 
 ---
 

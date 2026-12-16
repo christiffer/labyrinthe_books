@@ -53,3 +53,4 @@ Features that use or depend on this one.
 - [`labyrinthe::books::print`](../print/README.md): Printed books
 - [`labyrinthe::books::site`](../site/README.md): Web site
 - [`labyrinthe::books::suggestions::what_can_be_changed`](../suggestions/what_can_be_changed.md): What can be changed (planned: Suggestions)
+- [`labyrinthe::books::draft_rules::drafting`](../draft_rules/drafting.md): Drafting a rule (planned: Draft rules and review documents)

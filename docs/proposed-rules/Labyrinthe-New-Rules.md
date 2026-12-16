@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Thirty-eight draft proposals await review.
+Thirty-nine draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -105,6 +105,7 @@ Thirty-eight draft proposals await review.
 | NR-0036 | Extended Trapwary | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0037 | Pure Meditation | The Druids Way | Draft | 1 | Pending | — |
 | NR-0038 | ×3 Meditation Rate | The Druids Way | Draft | 1 | Pending | — |
+| NR-0039 | Uruk-Hai | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -629,6 +630,26 @@ Target: `books/evolution-races/`
 
 **Review notes:** No additional life is specified in either level's Life column. Confirm the interaction of Taunt with AC and other reductions against the published rules before approval.
 
+
+#### NR-0039 — Uruk-Hai
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Uruk-Hai multi-race points application shared 16 December 2026. The form requires the character to be named on the sheet before use. No general publication sign-off recorded.
+
+| Level | Life | Abilities | Cost |
+|---|---:|---|---:|
+| 7 | 75/25 | Gains Senseless Vision (as the Black Wizard tables ability). Innate PAC now applies against pure weapons and touch effects (e.g. Foul Touch), but not spells or miracles. | +200 |
+| 8 | 82/27 | Immunity to strength drain. Immunity to Diminish Spirit and effects that reduce maximum life (not damage), unless self-induced or willing. | +200 |
+
+**Post-8th buy as:** May purchase Immunity to Disease at half cost.
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Resilient Orc | From Sleep off Perm. Permanent wounds may now be healed normally. | 100 | 10 | — |
+| Orcen Fury | From Determination. While in a 50% or greater rage, Determination costs no life. | 75 | 10 | — |
+| Furious Orc | From Orcen Fury. Determination now costs no life while in a 33% or greater rage. | +150 | 11 | — |
+| Fearsome Orc | Gains Intimidation (as Bully Boy) 1 level at will. May target multiple people at once. This increases to 4 levels when in a tavern or similar. | 75 | 10 | — |
+
+**Review notes:** Extend the existing Uruk-Hai levels 1–6 in `books/evolution-races/data/multi_races/uruk_hai.yaml` and include the incremental level costs in the Uruk-Hai cost table upon approval. The sheet's “33% of greater rage” is corrected to “33% or greater rage”; the prerequisite “From above” is made explicit as Orcen Fury. No purchase maxima are specified.
 
 ---
 

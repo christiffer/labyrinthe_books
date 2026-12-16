@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.6 · December 2026**
+**Working draft 0.7 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Twenty-one draft proposals await review.
+Twenty-two draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -88,6 +88,7 @@ Twenty-one draft proposals await review.
 | NR-0019 | Ice Golem | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0020 | Ogre Magi | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0021 | Hob-Goblin | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0022 | First-class goodly priest — Lucky Dip 2015 | Words From Above | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -638,7 +639,36 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 Target: `books/words-from-above/`
 
-*No proposals recorded yet.*
+#### NR-0022 — First-class goodly priest — Lucky Dip 2015
+
+**Draft · Revision 1 · New miracle and post-8th abilities.** Source: photographed Lucky Dip 2015 application supplied 16 December 2026.
+
+**Availability: First-class goodly priests only. This restriction applies to the miracle and every ability below.**
+
+##### Armour of the Innocence (Major Healing)
+
+**Alignment:** Goodly. **Power:** 8th (12). **Range:** Self. **Duration:** 5 minutes.
+
+**Description & effect:** Enfolds the caster in the spirits of light, which tend to all wounds they suffer. This instantly heals all damage the caster suffers unless it is from a causing miracle. The miracle ends if the caster inflicts harm on any other being.
+
+**Verbal:** I call the spirits of light to watch over me and grant me thy protect. I go forth in peace and don the armour of the innocence.
+
+##### Table 5
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Gauge Spirit – enhancement | Gauge Spirit now reveals the alignment of spirits present. | 1st class goodly priest only | 50 |
+| Well Equipped Scrolls | Begins the dungeon with 10 spirits of handbook spiritual scrolls. These are adventure temporary and no cards are issued. | 1st class goodly priest only | 80 |
+| Knowledge of the Dead | Acts as a Major Prayer about the Undead. 1/day. Maximum 3 purchases. | 1st class goodly priest only | 30* |
+
+##### Table 7
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Devout Faith | Must be in a church. Gains an innate True Believer, as per the Paladin ability, 1/day. | 1st class goodly priest only | 70 |
+| Unbind the Knowledge | 1/day, may destroy a permanent (on a card) Scripture of the Faith. This grants the priest advocacy in that miracle for the day (1 spirit off 1st–4th, 2 off 5th–7th, 3 off 8th+), to a minimum of 1 spirit and not stacking with any other reduction. Maximum 2 purchases. | 1st class goodly priest only | 30* |
+
+**Review notes:** The source verbal reads “grant me thy protect”; retained verbatim pending confirmation. The source has no separate title for the Gauge Spirit enhancement; editorial title supplied. “Adventure temporary” and “off” correct apparent source typos without changing mechanics. Power notation 8th (12) retained as printed. No specific gesture is supplied. Confirm the miracle's publication and learning arrangements before approval.
 
 ---
 

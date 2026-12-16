@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.8 · December 2026**
+**Working draft 0.9 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Thirty-six draft proposals await review.
+Thirty-eight draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -103,6 +103,8 @@ Thirty-six draft proposals await review.
 | NR-0034 | Master of Celerity | En-Garde | Draft | 1 | Pending | — |
 | NR-0035 | DAC conversion to worn armour | Evolution (Classes) | Draft | 1 | Pending | — |
 | NR-0036 | Extended Trapwary | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0037 | Pure Meditation | The Druids Way | Draft | 1 | Pending | — |
+| NR-0038 | ×3 Meditation Rate | The Druids Way | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -725,7 +727,25 @@ Allows the player to start the following character at 4th level without the norm
 
 Target: `books/druids-way/`
 
-*No proposals recorded yet.*
+#### NR-0037 — Pure Meditation
+
+**Draft · Revision 1 · Addition to post-8th abilities (Table 8, 1,001pts).** Source: proposal supplied 16 December 2026; based on priestly Pure Meditation.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Pure Meditation | When meditating for Earthpower, the base amount gained for a full hour is increased to 7 Earthpower. | ALL | 30 |
+
+**Review notes:** Add to Table 8. Mirrors the priest ability in Words From Above. Existing meditation system limits apply.
+
+#### NR-0038 — ×3 Meditation Rate
+
+**Draft · Revision 1 · Amendment to existing post-8th ability (Table 10, 3,001pts).** Source: proposal supplied 16 December 2026; based on priestly Tripled Meditation Rate.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| ×3 Meditation Rate | From ×2 Meditation Rate for Earthpower: Now regains 3 Earthpower per 15 minutes of meditation. | 1st-class Druids only | +100 |
+
+**Review notes:** Replace the incomplete existing description in `books/druids-way/data/post_8th/table_10/x3_meditation_rate.yaml`; retain the Table 10 threshold and cost. Availability mirrors the priestly equivalent. Existing meditation system limits apply.
 
 ### En-Garde
 

@@ -141,6 +141,7 @@ def blocks(source):
                 ("Status", "Meaning"): [1, 3],
                 ("ID", "Title", "Target book", "Status", "Revision", "Approval reference", "Integration reference"): [1.25, 2.5, 2.05, 1.0, 0.75, 1.3, 1.15],
                 ("Level", "Abilities", "Cost"): [1, 7, 1.4],
+                ("Level", "Life", "Abilities", "Cost"): [1, 1.2, 6, 1.4],
                 ("Availability", "Ability", "Effect", "Cost", "Table", "Max purchases"): [1.5, 1.7, 3.5, 0.8, 1.0, 0.9],
                 ("Ability", "Effect", "Cost", "Table", "Max purchases"): [2, 4.8, 0.9, 0.9, 1],
                 ("Post-8th ability", "Effect", "Cost", "Table", "Max"): [2, 4.8, 0.9, 0.9, 1],

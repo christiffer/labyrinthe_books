@@ -187,8 +187,8 @@ class ContributeConfig:
             filed_dir = os.path.join(data_dir, "filed")
         return cls(
             public_url=public_url,
-            # The test mode makes a new one at each start.
-            session_secret=(env.get("SESSION_SECRET") or secrets.token_urlsafe(48)) if dev_mode else need("SESSION_SECRET"),
+            # The test mode keeps one in its data folder.
+            session_secret=(env.get("SESSION_SECRET") or dev.session_secret(data_dir)) if dev_mode else need("SESSION_SECRET"),
             google_client_id=env.get("GOOGLE_CLIENT_ID", "") if dev_mode else need("GOOGLE_CLIENT_ID"),
             google_client_secret=env.get("GOOGLE_CLIENT_SECRET", "") if dev_mode else need("GOOGLE_CLIENT_SECRET"),
             github_client_id=env.get("GITHUB_CLIENT_ID") or None,
@@ -274,7 +274,11 @@ pre.draft-text { white-space: pre-wrap; border: 1px solid #ddd; padding: .5rem 1
 
 SECURITY_HEADERS = {
     "Content-Security-Policy": "default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
-    "Referrer-Policy": "no-referrer",
+    # same-origin, not no-referrer: under no-referrer a browser sends
+    # "Origin: null" with a form's POST, and checked_form, which wants this
+    # site's origin, would refuse every form. same-origin still sends nothing
+    # to other sites (Google, GitHub, the books' site).
+    "Referrer-Policy": "same-origin",
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
     "Cache-Control": "no-store",
@@ -1200,7 +1204,11 @@ def create_contribute_app(
 
     metrics.precreate_filing(config.max_requests_per_day, day_total)
     gate = McpGate(app, names, path=oauth.MCP_PATH, max_body=MCP_MAX_BODY)
-    wrapped = SecurityHeaders(dev.Banner(gate, dev.BANNER_FILING if config.filing else dev.BANNER_DRY_RUN) if dev_mode else gate)
+    wrapped = SecurityHeaders(
+        dev.OneAddress(dev.Banner(gate, dev.BANNER_FILING if config.filing else dev.BANNER_DRY_RUN), config.public_url)
+        if dev_mode
+        else gate
+    )
     wrapped.contribute = contribute  # type: ignore[attr-defined]
     wrapped.mcp = mcp  # type: ignore[attr-defined]
     return wrapped

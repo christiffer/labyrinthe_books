@@ -59,7 +59,14 @@ Try it with the MCP Inspector (`npx @modelcontextprotocol/inspector`, transport 
 
 ## Running a test version locally
 
-To try contributing without Google, GitHub or any keys, run the contribute mode in its **test mode** (`DEV_NO_AUTH=1`, `contribute/dev.py`):
+To try contributing without Google, GitHub or any keys, run the contribute mode in its **test mode** (`DEV_NO_AUTH=1`, `contribute/dev.py`).
+
+For everything at once, run `devbox run local` from the repository root (`scripts/local.sh`; `--no-build` serves what is already built). It serves:
+- the site at http://localhost:1414, with its "Suggest an edit" links and chat page;
+- Rules in chat at http://localhost:8000/mcp;
+- this test mode at http://localhost:8001.
+
+Ctrl-C stops them all. To run the test mode on its own:
 
 ```sh
 devbox run --config chat dev                # http://localhost:8001/contribute/account
@@ -71,7 +78,8 @@ It serves `http://localhost:8001` (`PORT` to change it), listening on 127.0.0.1 
 - **Sign-in:** `/contribute/signin` is a local form, "Sign in as" any email-like name (default `dev@localhost`), with an optional credited name and the terms, then back to where you were. The admin page takes any signed-in session.
 - **MCP:** `/contribute/mcp` needs no OAuth: a request without a token acts as `dev@localhost` ("Test Contributor", the current terms agreed), so it can send at once. In-chat agreement is asked of any client that can; otherwise the confirm link works with a browser signed in as `dev@localhost`.
 - **Filing:** nothing reaches GitHub. Each request is written to `build/dev-data/filed/<n>.md` (title, labels, body), the log says where, and its link is `http://localhost:8001/contribute/dev/filed/<n>`. With the filing App's variables set it files for real, and says so in the log and on every page.
-- Drafts of the terms are accepted (`ALLOW_DRAFT_TERMS` implied); a new `SESSION_SECRET` is made at each start.
+- Drafts of the terms are accepted (`ALLOW_DRAFT_TERMS` implied). Its `SESSION_SECRET` is made once and kept in `DATA_DIR` (`session-secret`), so a restart keeps you signed in and pages left open still work.
+- **One address:** open it at `http://localhost:8001`, the address it prints, not the `127.0.0.1` one uvicorn logs: a page there is sent to `localhost`, since its forms accept only their own address.
 - **Safety:** it refuses to start unless `PUBLIC_URL` is `http(s)://localhost`, `127.0.0.1` or `[::1]` (any port) and `HOST` is a loopback address; it logs a loud warning at start; every page shows a red "Test mode" banner; and the MCP server's instructions say it is a test server. `deploy/` never sets it (a test checks).
 
 Beside it, read mode on port 8000:
@@ -129,7 +137,7 @@ The server is public and read-only, so by default it checks neither Host nor Ori
 - **Accounts:** the first Google sign-in creates one, keeping Google's subject id and the email address (updated at each sign-in), never a password. The credited name is 2 to 40 characters, not an email address, without control or invisible characters, and unique ignoring case. Closing an account deletes its row and sessions; its `sent` rows keep their issue numbers, unattributed. A suspended account, or one that sent in the last 24 hours, leaves an anonymous marker (`closed`: an HMAC of provider and subject keyed from `SESSION_SECRET`, the suspension and those sends, no email or name); the same person's next sign-in takes it over, so closing ends neither.
 - **Sessions:** a random token in a cookie (`HttpOnly`, `Secure`, `SameSite=Lax`, `Path=/`; `__Host-lc_session` and `__Host-lc_admin`, which no other subdomain can set), stored as its SHA-256 only. Account ids are never reused, so an old cookie can't open someone else's account. A contributor's lasts 30 days, the committee's an hour: GitHub access is checked at sign-in only. The sign-in flow's state, nonce and PKCE verifier travel in a cookie signed with `SESSION_SECRET` that lasts 10 minutes.
 - **CSRF:** every POST carries a token derived from its session (HMAC with `SESSION_SECRET`), and is refused with a 403 when it lacks it, or its `Origin` isn't `PUBLIC_URL`, or `Sec-Fetch-Site` says another site sent it.
-- **Pages:** `Content-Security-Policy: default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'`, `Referrer-Policy: no-referrer`, `Cache-Control: no-store`. The suggest page's editor adds `script-src 'self'; connect-src 'self'` for its own script; its forms take up to 256 KB (every part's wording), the others 16 KB.
+- **Pages:** `Content-Security-Policy: default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'`, `Referrer-Policy: same-origin` (not `no-referrer`, under which a browser sends `Origin: null` with a form and every form would be refused), `Cache-Control: no-store`. The suggest page's editor adds `script-src 'self'; connect-src 'self'` for its own script; its forms take up to 256 KB (every part's wording), the others 16 KB.
 - **MCP sign-in** (`oauth.py`, #563): the server is the authorization server and the resource server. A client registers itself (redirect URIs `https`, or `http` on a loopback address), sends the contributor to `/contribute/oauth/authorize` with PKCE (S256) and the resource `<PUBLIC_URL>/contribute/mcp`, which seals the request into the consent page's address (10 minutes). The consent page signs them in with Google (the same callback as the account page, so no other redirect URI) and, for a new account, goes by the account page, which keeps the way back. Approving gives a code bound to the client, the redirect URI, the PKCE challenge and the account, for five minutes and one use: a second use, even at the same moment, revokes what the first gave. Access tokens last an hour and refresh tokens 30 days, bound to the resource (RFC 8707); a refresh rotates the pair, keeping the old refresh token marked used, and presenting it again revokes the grant, as revoking either token does. Client secrets, codes and tokens are stored as SHA-256 hashes; closing an account deletes its codes and tokens. Registration takes a 16 KB body, refuses `jwks` and `jwks_uri`, and stores only the redirect URIs (10 at most, 2,000 characters each), the name (cut to 80), the auth method, grant and response types and scope. Clients with no code an hour after registering, or whose tokens have all expired, are forgotten at the next registration; past 500 unused clients, registering answers 503. The consent page leads with the host the client returns to and gives its name as one it chose itself. The consent page's CSP allows its form to redirect to the client's origin only (`form-action 'self' <origin>`), and `frame-ancestors 'none'`.
 - **Tools** (`/contribute/mcp`): the reading tools, and
   - `editable_parts(ref)`: the entry's parts (number, label, id, current wording, whether its heading can be renamed), or that it is set in the layout and can only be reported;

@@ -45,7 +45,8 @@
       "source": "scripts/source.sh $@",
       "proof": "scripts/proof.sh $@",
       "targets": "scripts/targets.sh $@",
-      "rules-index": "scripts/rules-index.sh $@"
+      "rules-index": "scripts/rules-index.sh $@",
+      "local": "scripts/local.sh $@"
     }
   }
 }

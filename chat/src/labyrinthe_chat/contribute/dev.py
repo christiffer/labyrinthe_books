@@ -23,11 +23,14 @@ import asyncio
 import ipaddress
 import logging
 import re
+import secrets
 from collections.abc import Callable
+from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from starlette.datastructures import MutableHeaders
+from starlette.responses import HTMLResponse, RedirectResponse, Response
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from .github import Issue
@@ -121,6 +124,55 @@ class DryRunGitHub:
             if sep and match(body.rstrip("\n")):
                 return Issue(number, self.url(number))
         return None
+
+
+def session_secret(data_dir: str) -> str:
+    """The test mode's session secret, kept in the data folder so that a
+    restart doesn't sign everyone out or spoil the forms of pages left open."""
+    path = Path(data_dir) / "session-secret"
+    try:
+        secret = path.read_text(encoding="utf-8").strip()
+        if len(secret) >= 32:
+            return secret
+    except FileNotFoundError:
+        pass
+    secret = secrets.token_urlsafe(48)
+    path.write_text(secret, encoding="utf-8")
+    path.chmod(0o600)
+    return secret
+
+
+class OneAddress:
+    """Sends a browser that reached the test mode by another loopback name
+    (http://127.0.0.1:8001, the address uvicorn logs) to PUBLIC_URL's: the
+    forms only accept their own origin, and cookies belong to one name."""
+
+    def __init__(self, app: ASGIApp, public_url: str) -> None:
+        self.app = app
+        url = urlsplit(public_url)
+        self.base = f"{url.scheme}://{url.netloc}"
+        self.netloc = url.netloc.lower()
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] != "http":
+            await self.app(scope, receive, send)
+            return
+        host = dict(scope.get("headers") or []).get(b"host", b"").decode("latin-1").lower()
+        if not host or host == self.netloc or not scope["path"].startswith("/contribute"):
+            await self.app(scope, receive, send)
+            return
+        target = self.base + scope.get("root_path", "") + scope["path"]
+        if scope.get("query_string"):
+            target += "?" + scope["query_string"].decode("latin-1")
+        if scope["method"] in ("GET", "HEAD"):
+            response: Response = RedirectResponse(target, status_code=302)
+        else:
+            response = HTMLResponse(
+                f'<!doctype html><p>This test server is at <a href="{escape(self.base)}/contribute/account">'
+                f"{escape(self.base)}</a>: open it there and try again.</p>",
+                status_code=421,
+            )
+        await response(scope, receive, send)
 
 
 class Banner:

@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Twenty-four draft proposals await review.
+Thirty-six draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -91,6 +91,18 @@ Twenty-four draft proposals await review.
 | NR-0022 | First-class goodly priest — Lucky Dip 2015 | Words From Above | Draft | 1 | Pending | — |
 | NR-0023 | Scout subclasses — Xmas Points App 2014 | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0024 | Devout Priest | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0025 | One-handed B class | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0026 | Head armour calculation | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0027 | Learning using a make slot | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0028 | Woven Robes | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0029 | Rebirth — retained teaching materials | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0030 | Spell Reduction | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0031 | Miracle Reduction | Words From Above | Draft | 1 | Pending | — |
+| NR-0032 | Miracles retained on death | Words From Above | Draft | 1 | Pending | — |
+| NR-0033 | Fury Within — enhanced timed rage | En-Garde | Draft | 1 | Pending | — |
+| NR-0034 | Master of Celerity | En-Garde | Draft | 1 | Pending | — |
+| NR-0035 | DAC conversion to worn armour | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0036 | Extended Trapwary | At the Sharp End | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -178,6 +190,21 @@ Select the specific guild to which each purchase applies. These abilities functi
 
 **Draft · Revision 2 · Extension to Multi-Class Options.** Sources: photographed non-standard abilities/class application, shared 15 December 2026; revised proposal supplied 16 December 2026. The published Arch-Mage currently ends at level 6.
 
+##### Option A — Original photographed proposal
+
+Takes an additional multi-class slot.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | Mana/innates continue. Gains +1 level of mana and casting, stacking only with published increases. Cannot leave the Wizard bracket except to Path Mancer. | 400 |
+| 8 | Mana/innates continue. Gains Advocacy in first colour (not dual colour): 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells of 13 mana or more. | +350 |
+
+**Post-8th:** May extend Advocacy to the second (or dual) colour for 150 points on Table 10; however, all spells not of the first or second colour cost +2 mana.
+
+**Review notes (Option A):** Clarify whether the +2 mana penalty applies only when extending Advocacy and how the extra slot interacts with current multi-class restrictions.
+
+##### Option B — Alternative proposal
+
 Mana and innates progress as per levels 1–6.
 
 | Level | Abilities | Cost |
@@ -192,7 +219,7 @@ Mana and innates progress as per levels 1–6.
 | Innate spells | May buy innates of all published spells of the first colour, including applicable dual-colour spells. | Advocacy cost | — | — |
 | Arch-Mage mana rebuy | May rebuy 34 mana for Arch-Mage. | — | — | — |
 
-**Review notes:** This revision replaces the previous proposed level 7–8 abilities and post-8th Advocacy extension. The original level costs are retained provisionally. Confirm whether the original additional multi-class slot requirement and restriction on leaving the Wizard bracket except to Path Mancer are intended to remain; neither is specified in the revised submission. Confirm the mana rebuy cost and applicable table, if any. No new costs or purchase limits have been inferred.
+**Review notes:** Option B is an alternative to Option A, not an additional cumulative purchase. The original level costs are retained provisionally. Confirm whether the original additional multi-class slot requirement and restriction on leaving the Wizard bracket except to Path Mancer are intended to remain; neither is specified in the revised submission. Confirm the mana rebuy cost and applicable table, if any. No new costs or purchase limits have been inferred.
 
 
 #### NR-0024 — Devout Priest
@@ -209,6 +236,66 @@ Mana and innates progress as per levels 1–6.
 May rebuy extra levels of spirits for Devout Priest.
 
 **Review notes:** Level costs, rebuy cost and table are not specified. Existing rules and other options are retained.
+
+#### NR-0025 — One-handed B class
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| One-handed B class | Whilst wielding a weapon in one hand and nothing system-relevant in the other, the weapon counts as B class. | — | 40 |
+
+**Review notes:** Confirm availability and table.
+
+#### NR-0026 — Head armour calculation
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Head armour calculation | Head armour is now calculated as armour worn to the chest. | — | 40 |
+
+**Review notes:** Alternative preferred by proposer: make this a free general rule rather than a purchased ability. Confirm which approach and target rule.
+
+#### NR-0027 — Learning using a make slot
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Learning using a make slot | May use a make slot to learn a spell, miracle or evocation using the Thaumaturgy cost reduction. | — | 40 |
+
+**Review notes:** Confirm eligible classes and table.
+
+#### NR-0028 — Woven Robes
+
+**Draft · Revision 1 · Relocation of existing ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Woven Robes | Move the existing Woven Robes ability from The Druids Way to the All Tables, retaining its existing wording. | — | 60 |
+
+**Review notes:** Relocation, not an additional duplicate ability. Cross-reference The Druids Way; confirm destination table and availability.
+
+#### NR-0029 — Rebirth — retained teaching materials
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Rebirth — retained teaching materials | Teaching scrolls, scriptures and recipe books are no longer lost on rebirth. | — | 30 |
+
+**Review notes:** Cost is paid from rebirth. Confirm placement in rebirth rules.
+
+#### NR-0035 — DAC conversion to worn armour
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| DAC conversion to worn armour | May not own DAC. All DAC purchased from Tables abilities instead increases worn armour PAC. | — | 50 |
+
+**Review notes:** Confirm availability, table and interaction with armour caps.
 
 
 ### Evolution (Races)
@@ -623,6 +710,17 @@ Allows the player to start the following character at 4th level without the norm
 
 **Review notes:** The photograph is torn across Well Equipped Armour and Well Equipped Potions. The armour wording appears to say “This can't be master crafted”, but the missing text must be confirmed. The first sentence of the potion allowance and the end of its second sentence are incomplete; do not infer an allowance amount or potion type. Evasion has minor abrasion but the surrounding wording supports the transcription. “A Back Ally Dealer” is retained as printed; confirm whether “Alley” was intended. Check existing published abilities for duplication before approval.
 
+#### NR-0036 — Extended Trapwary
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Extended Trapwary | May use Trapwary (including Enhanced Trapwary) with any one-word, instant or snap-cast effect rather than only Jumps. | — | 75 |
+
+**Review notes:** Confirm availability and table.
+
+
 ### The Druids Way
 
 Target: `books/druids-way/`
@@ -676,6 +774,27 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 
 **Review notes:** Names and wording lightly standardised; check against current published abilities before approval. Duplicate source verified: additional photograph of the same application supplied 15 December 2026; no separate proposal added.
 
+#### NR-0033 — Fury Within — enhanced timed rage
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Fury Within — enhanced timed rage | The timed rage from Fury Within increases to a 33% rage. May stack a Cold Rage for a 50% rage or a Berserk Rage for a 66% rage. | — | 150 |
+
+**Review notes:** Confirm availability and table.
+
+#### NR-0034 — Master of Celerity
+
+**Draft · Revision 1 · Amendment to existing ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Master of Celerity | Change the availability of Master of Celerity from 1st class Warrior to 1st class Warrior subclass. | 1st class Warrior subclass | 200 |
+
+**Review notes:** Amend existing ability; retain other wording. Confirm exact availability interpretation.
+
+
 ### Oraculum Insight
 
 Target: `books/oraculum-insight/`
@@ -699,6 +818,17 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 **Stage 3 — Cost: +100 · Table 7.** Stage 1 mana reduction becomes Advocacy: 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells costing 13 mana or more. All other spells cost +2 mana and cantrips now cost 1 mana. Carrying On now allows a third spell using the spell's name as the verbal.
 
 **Review notes:** Confirm whether Stage 3 means a third additional spell (as implied by Stage 2), and how the two-second limit applies to subsequent castings.
+
+#### NR-0030 — Spell Reduction
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Spell Reduction | Gains 1 mana off all spells. This stacks with Expertise. | — | 100 |
+
+**Review notes:** Confirm availability, minimum casting cost and table.
+
 
 ### Words From Above
 
@@ -736,6 +866,27 @@ Target: `books/words-from-above/`
 **Review notes:** The source verbal reads “grant me thy protect”; retained verbatim pending confirmation. The source has no separate title for the Gauge Spirit enhancement; editorial title supplied. “Adventure temporary” and “off” correct apparent source typos without changing mechanics. Power notation 8th (12) retained as printed. No specific gesture is supplied. Confirm the miracle's publication and learning arrangements before approval.
 
 ---
+
+#### NR-0031 — Miracle Reduction
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Miracle Reduction | Gains 1 spirit off all miracles. This stacks with the reduction gained from Spiritual X classes on miracles costing 5 or more spirits. | — | 100 |
+
+**Review notes:** Confirm availability, minimum casting cost and table.
+
+#### NR-0032 — Miracles retained on death
+
+**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Miracles retained on death | Miracles are no longer released on death. | — | 30 |
+
+**Review notes:** Confirm scope and table.
+
 
 ## Guilds and faiths
 

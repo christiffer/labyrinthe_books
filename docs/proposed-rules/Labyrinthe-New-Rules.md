@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.10 · December 2026**
+**Working draft 0.11 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Forty draft proposals await review.
+Forty-one draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -107,6 +107,7 @@ Forty draft proposals await review.
 | NR-0038 | ×3 Meditation Rate | The Druids Way | Draft | 1 | Pending | — |
 | NR-0039 | Uruk-Hai | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0040 | Servant of the Spirits | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0041 | Undead – Wraith | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -669,6 +670,35 @@ Target: `books/evolution-races/`
 | Phase | Gains spiritual Passwall at will. This allows passage through spiritual walls. Costs 9 TBLP per use. | 100 | 10 | — |
 
 **Review notes:** Neither level specifies additional life. Inner Spirit has a maximum of 2 with no asterisk on the sheet. Greater Insight is printed as 25* with a maximum of 2.
+
+#### NR-0041 — Undead – Wraith
+
+**Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Undead – Wraith multi-race points application shared 16 December 2026. The character must be named on the sheet before use.
+
+| Level | Abilities | Cost |
+|---|---|---:|
+| 7 | +1 Undead Level (maximum 8). Self Will grants immunity to Control Undead miracles and related effects for 6 TBLP per use. These include Command Undead, Vampire’s Gaze and other effects that dominate the character solely because they are undead. | +300 |
+| 8 | +1 Undead Level (maximum 9). Self Will now costs 3 TBLP per use. | +150 |
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Greater Dead | Requires a 9th-level Undead. The character becomes a 10th-level Undead. | 100 | 10 | — |
+| True Will | Self Will no longer costs life. | 50 | 10 | — |
+| Undead Eyes | Gains Passive Spirit Sight as the priest ability. | 150 | 10 | — |
+| Undead Gaze | Requires Passive Spirit Sight. 1/day, gains Active Spirit Sight as the priest ability for 5 minutes. | 50* | 10 | Unlimited |
+| Wraith Recalled | If slain, the Wraith may be restored to life on the dungeon on which they died. This requires two castings of Summon Wraith and an appropriate 5-minute ritual, all within a Prot Good. This costs 20% res chance. The Wraith gains immunity to all other forms of Restore Life. | 100 | 10 | — |
+| Spectral Form | Gains spiritual Passwall at will for 9 TBLP per use. | 90 | 9 | — |
+
+**Extra Undead touch effects/powers (post-8th)**
+
+| Post-8th ability | Effect | Cost | Table | Max |
+|---|---|---:|---:|---:|
+| Ghostly Flicker | 1/day, counts as being in Spirit Form against one effect. Must be declared within 2 seconds of the effect. | 80* | — | 2 |
+| Wraith Form | 1/day, as Spirit Form, including the full verbal. The verbal may be adjusted slightly. | 100* | — | — |
+| Devour | Requires at least four Level Drain innates. 1/day, gains Level Drain at will for 5 minutes. | 100* | — | 2 |
+| Aged Touched | 1/day for 5 minutes, may inflict Ageing by touch as per Blade of Decrepitude. The effect is spiritual in nature. | 100* | — | 2 |
+
+**Review notes:** The sheet specifies no additional life at either level, no table numbers for the four extra powers and no purchase maximum for Wraith Form. “Aged Touched” is the name printed on the sheet.
 
 ---
 

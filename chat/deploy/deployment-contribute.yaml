@@ -7,9 +7,9 @@
 # would). A rollout is a short outage, which is acceptable: contributing has
 # no service level, and reading is a separate Deployment.
 #
-# The database is on a local-path volume (pvc-contribute.yaml), so the pod
-# stays on the node that holds it. No PodDisruptionBudget: with one replica,
-# minAvailable 1 would block every drain.
+# The database is on a Longhorn volume (pvc-contribute.yaml) with a replica
+# on two nodes, so the pod can run on either. No PodDisruptionBudget: with one
+# replica, minAvailable 1 would block every drain.
 #
 # Secrets come from the Secret `labyrinthe-contribute`, which the homelab
 # creates (never this repository; keys in docs/architecture/suggestions_runbook.md
@@ -40,8 +40,7 @@ spec:
         runAsNonRoot: true
         runAsUser: 65532
         runAsGroup: 65532
-        # local-path makes its directories world-writable, so this isn't
-        # needed there; it makes a volume of another storage class writable.
+        # Makes the Longhorn volume writable by the app's user.
         fsGroup: 65532
         seccompProfile:
           type: RuntimeDefault

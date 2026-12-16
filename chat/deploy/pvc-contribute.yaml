@@ -1,9 +1,18 @@
 # The contribute mode's database, /data/contribute.sqlite (accounts, sessions,
-# what each sent). 1 Gi on the cluster's default storage class (k3s
-# local-path): a directory on one node, so the pod (and the backup CronJob,
-# which mounts it too) always runs on that node. A node that's gone stops
-# contributing until it's back, or until the database is restored from a
-# backup onto a new claim (docs/architecture/suggestions_runbook.md §6).
+# what each sent). 1 Gi on the homelab's `longhorn-critical` storage class:
+# two replicas on different nodes, so the pod can run on either, and in the
+# homelab's `critical` backup tier, which is the backup (no CronJob of our
+# own): a snapshot every 6 hours (4 kept) and a nightly backup to S3 (7
+# kept, and the bucket keeps deleted ones 10 more days as old versions). So a
+# closed account's details are gone from every copy within 3 weeks, as the
+# product promises (suggestions::accounts::privacy 5). Never give this volume
+# longer retention, or copy it anywhere that keeps it longer.
+#
+# A Longhorn snapshot is crash-consistent: the database and its -wal as they
+# were at that moment, which SQLite opens like after a crash. Restoring one is
+# docs/architecture/suggestions_runbook.md §6 (manual/restore-contribute.yaml).
+# The class keeps its volume when the claim goes (reclaimPolicy Retain): a
+# claim deleted by mistake can be bound again to its volume.
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
@@ -12,6 +21,7 @@ metadata:
   labels:
     app: labyrinthe-contribute
 spec:
+  storageClassName: longhorn-critical
   accessModes:
     - ReadWriteOnce
   resources:

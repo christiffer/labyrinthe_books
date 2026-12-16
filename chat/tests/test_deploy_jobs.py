@@ -1,11 +1,13 @@
-"""The contribute database's backup CronJob and restore Job
-(chat/deploy/cronjob-contribute-backup.yaml, chat/deploy/manual/restore-contribute.yaml):
-their scripts, run as written in the manifests, on temporary directories."""
+"""The contribute database's restore Job (chat/deploy/manual/restore-contribute.yaml):
+its script, run as written in the manifest, on temporary directories. The
+backups themselves are the homelab's Longhorn snapshots and backups of the
+volume (chat/deploy/pvc-contribute.yaml); here a copy of the data directory's
+files stands in for one."""
 
 from __future__ import annotations
 
-import datetime
 import os
+import shutil
 import sqlite3
 import stat
 import subprocess
@@ -33,17 +35,28 @@ def script(manifest: str) -> str:
 def run(manifest: str, data: Path, backup: Path, **env: str) -> subprocess.CompletedProcess:
     return subprocess.run(
         [sys.executable, "-c", script(manifest)],
-        env={**os.environ, "DATA_DIR": str(data), "BACKUP_DIR": str(backup), **env},
+        env={
+            **os.environ,
+            "DATA_DIR": str(data),
+            "BACKUP_DIR": str(backup),
+            "STAGE_DIR": str(backup.parent / "stage"),
+            **env,
+        },
         capture_output=True,
         text=True,
     )
 
 
 def backup(data: Path, backups: Path) -> str:
-    done = run("cronjob-contribute-backup.yaml", data, backups)
-    assert done.returncode == 0, done.stderr
-    (name,) = [n for n in os.listdir(backups) if n.endswith(".sqlite")]
-    return name
+    """What a Longhorn snapshot of the volume holds: the database's files as
+    they are at that moment (crash-consistent), restored to a volume of its
+    own."""
+    for name in os.listdir(backups):
+        os.remove(backups / name)
+    for name in os.listdir(data):
+        if name.startswith("contribute.sqlite") and not name.endswith("-shm"):
+            shutil.copyfile(data / name, backups / name)
+    return "contribute.sqlite"
 
 
 def restore(data: Path, backups: Path, name: str) -> subprocess.CompletedProcess:
@@ -79,38 +92,6 @@ def dirs(tmp_path: Path) -> tuple[Path, Path]:
     data.mkdir()
     backups.mkdir()
     return data, backups
-
-
-def test_backup_is_owner_only(dirs):
-    data, backups = dirs
-    populate(data / "contribute.sqlite", "a@example.org")
-    name = backup(data, backups)
-    assert mode(backups / name) == 0o600
-    assert mode(backups) == 0o700
-    with sqlite3.connect(backups / name) as c:
-        assert c.execute("SELECT email FROM accounts").fetchall() == [("a@example.org",)]
-
-
-def test_backup_keeps_nothing_14_days_old(dirs):
-    data, backups = dirs
-    populate(data / "contribute.sqlite", "a@example.org")
-    today = datetime.datetime.now(datetime.timezone.utc).date()
-    for days in (1, 13, 14, 30):
-        (backups / f"contribute-{today - datetime.timedelta(days=days)}.sqlite").write_bytes(b"")
-    run("cronjob-contribute-backup.yaml", data, backups).check_returncode()
-    ages = sorted((today - datetime.date.fromisoformat(n[11:21])).days for n in os.listdir(backups))
-    assert ages == [0, 1, 13]
-
-
-def test_backup_keeps_the_newest_14(dirs):
-    data, backups = dirs
-    populate(data / "contribute.sqlite", "a@example.org")
-    today = datetime.datetime.now(datetime.timezone.utc).date()
-    for days in range(1, 14):
-        (backups / f"contribute-{today - datetime.timedelta(days=days)}.sqlite").write_bytes(b"")
-    (backups / f"contribute-{today + datetime.timedelta(days=1)}.sqlite").write_bytes(b"")  # a clock that went back
-    run("cronjob-contribute-backup.yaml", data, backups).check_returncode()
-    assert len(os.listdir(backups)) == 14 and f"contribute-{today - datetime.timedelta(days=13)}.sqlite" not in os.listdir(backups)
 
 
 def test_the_app_database_is_owner_only(tmp_path):
@@ -231,3 +212,41 @@ def test_restore_into_an_empty_volume(dirs):
     assert done.returncode == 0, done.stderr
     with sqlite3.connect(data / "contribute.sqlite") as c:
         assert c.execute("SELECT COUNT(*) FROM accounts").fetchone()[0] == 1
+
+
+def test_restore_keeps_what_the_snapshot_had_only_in_its_wal(dirs):
+    # A snapshot taken while the app runs: its last writes are only in the -wal.
+    data, backups = dirs
+    db = data / "contribute.sqlite"
+    populate(db, "a@example.org")
+    code = f"""
+import os, sqlite3
+c = sqlite3.connect({str(db)!r}, isolation_level=None)
+c.execute("PRAGMA journal_mode=WAL")
+c.execute("PRAGMA wal_autocheckpoint=0")
+c.execute("INSERT INTO accounts (provider, subject, email, created_at) VALUES ('google', 'b', 'b@example.org', 2)")
+os._exit(9)
+"""
+    subprocess.run([sys.executable, "-c", code], check=False)
+    assert (data / "contribute.sqlite-wal").exists()
+    name = backup(data, backups)
+    assert (backups / "contribute.sqlite-wal").exists()
+    os.remove(db)
+    os.remove(data / "contribute.sqlite-wal")
+    (data / "contribute.sqlite-shm").unlink(missing_ok=True)
+    backups.chmod(0o500)  # mounted read-only
+    try:
+        done = restore(data, backups, name)
+    finally:
+        backups.chmod(0o700)
+    assert done.returncode == 0, done.stderr
+    with sqlite3.connect(db) as c:
+        assert sorted(r[0] for r in c.execute("SELECT email FROM accounts")) == ["a@example.org", "b@example.org"]
+    assert sorted(os.listdir(backups)) == ["contribute.sqlite", "contribute.sqlite-wal"]  # untouched
+
+
+def test_restore_names_what_the_volume_holds_when_the_database_isnt_there(dirs):
+    data, backups = dirs
+    (backups / "lost+found").mkdir()
+    done = restore(data, backups, "contribute.sqlite")
+    assert done.returncode != 0 and "lost+found" in done.stderr

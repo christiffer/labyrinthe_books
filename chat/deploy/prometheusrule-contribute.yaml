@@ -54,20 +54,3 @@ spec:
             severity: warning
           annotations:
             summary: "Suggestions sent in the last 24 hours are past 80% of the cap for everyone (MAX_REQUESTS_PER_DAY): a flood, or a busy event."
-        # The last successful backup is over two days old, or none has
-        # succeeded two days after the CronJob was created. From
-        # kube-state-metrics (kube-prometheus-stack has it).
-        - alert: LabyrintheContributeBackupStale
-          expr: |
-            (time() - max(kube_cronjob_status_last_successful_time{namespace="labyrinthe-chat", cronjob="labyrinthe-contribute-backup"}) > 2 * 86400)
-            or
-            (
-              (time() - max(kube_cronjob_created{namespace="labyrinthe-chat", cronjob="labyrinthe-contribute-backup"}) > 2 * 86400)
-              unless
-              max(kube_cronjob_status_last_successful_time{namespace="labyrinthe-chat", cronjob="labyrinthe-contribute-backup"})
-            )
-          for: 10m
-          labels:
-            severity: warning
-          annotations:
-            summary: The contribute database's last backup is over two days old.

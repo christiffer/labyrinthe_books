@@ -4,7 +4,7 @@
 # OAuth endpoints, GitHub's sign-in and api.github.com. A NetworkPolicy can't
 # name hosts, so it's any public address on 443: private, link-local and
 # carrier-grade NAT ranges (the cluster, the LAN) are left out. Reading's pods
-# and the backup job keep no egress at all.
+# and the restore job keep no egress at all.
 # Ports are the container ports: policies match after kube-proxy's DNAT.
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy

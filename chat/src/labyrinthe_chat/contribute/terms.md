@@ -8,6 +8,6 @@ DRAFT: these terms are a placeholder. Their wording awaits The Labyrinthe Club's
 
 4. You are credited by the name you choose, never by your email address. The rules committee may decline or change a suggestion as it sees fit.
 
-5. Your email address is seen only by the rules committee. You can close your account at any time: its details are deleted, and suggestions already made stay, credited by name. The service keeps backup copies for up to 14 days, so your details can remain in those for up to 14 days after you close your account; then they are gone.
+5. Your email address is seen only by the rules committee. You can close your account at any time: its details are deleted, and suggestions already made stay, credited by name. The service keeps backup copies for up to 3 weeks, so your details can remain in those for up to 3 weeks after you close your account; then they are gone.
 
 6. The rules committee may suspend an account that sends spam or abuse.

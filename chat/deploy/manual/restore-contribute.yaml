@@ -1,34 +1,42 @@
-# Restores the contribute database from one of the nightly backups
-# (docs/architecture/suggestions_runbook.md §6, which also says what to check
-# afterwards). Run by hand, never synced: kustomization.yaml doesn't list
+# Restores the contribute database from a Longhorn backup or snapshot of its
+# volume (docs/architecture/suggestions_runbook.md §6, which also says what to
+# check afterwards). Run by hand, never synced: kustomization.yaml doesn't list
 # this folder.
 #
-#   # 1. Stop everything that opens the database, and keep it stopped:
+#   # 1. In the Longhorn UI, restore the backup (or a snapshot) of the volume
+#   #    bound to labyrinthe-contribute-data to a new volume, and create its
+#   #    PV and PVC: namespace labyrinthe-chat, claim
+#   #    labyrinthe-contribute-restored. It holds the database as it was then,
+#   #    contribute.sqlite (and its -wal, if the app had one).
+#   # 2. Stop everything that opens the database, and keep it stopped:
 #   argocd app set labyrinthe-chat-server --sync-policy none   # else self-heal brings the pod back
 #   #    (if the homelab declares this Application in its git, with a parent
 #   #    app that self-heals it, turn automated sync off there, in a commit,
 #   #    instead: the parent would put the sync policy back within minutes)
-#   kubectl -n labyrinthe-chat patch cronjob labyrinthe-contribute-backup -p '{"spec":{"suspend":true}}'
 #   kubectl -n labyrinthe-chat scale deployment/labyrinthe-contribute --replicas=0
 #   kubectl -n labyrinthe-chat wait --for=delete pod -l app=labyrinthe-contribute --timeout=2m
-#   # 2. Set BACKUP below to the copy to restore (contribute-YYYY-MM-DD.sqlite),
-#   #    and the image to the one the Deployment runs (Image Updater pins it
-#   #    in the Application, not here): kubectl -n labyrinthe-chat get deploy
-#   #    labyrinthe-contribute -o jsonpath='{..image}'. Then:
+#   # 3. Set the image below to the one the Deployment runs (Image Updater pins
+#   #    it in the Application, not here): kubectl -n labyrinthe-chat get
+#   #    deploy labyrinthe-contribute -o jsonpath='{..image}'. Then:
 #   kubectl create -f chat/deploy/manual/restore-contribute.yaml
 #   kubectl -n labyrinthe-chat wait --for=condition=complete job/labyrinthe-contribute-restore
 #   kubectl -n labyrinthe-chat logs job/labyrinthe-contribute-restore
 #   kubectl -n labyrinthe-chat delete job/labyrinthe-contribute-restore
-#   # 3. Check what the log says was re-applied (runbook §6), then start again:
-#   kubectl -n labyrinthe-chat patch cronjob labyrinthe-contribute-backup -p '{"spec":{"suspend":false}}'
+#   # 4. Delete the restored copy: it holds contributors' email addresses, and
+#   #    no copy may outlast the backups' 3 weeks (product privacy 5). Delete
+#   #    the claim, then its volume in the Longhorn UI (the class keeps it):
+#   kubectl -n labyrinthe-chat delete pvc labyrinthe-contribute-restored
+#   # 5. Check what the log says was re-applied (runbook §6), then start again:
 #   argocd app set labyrinthe-chat-server --sync-policy automated --self-heal --auto-prune
 #
 # The job refuses to run while anything has the database open (the contribute
-# pod, a backup): it first switches the database out of WAL mode, which
-# SQLite allows only to its sole user, and then holds it locked until the copy
-# is in place. Switching also folds a crashed app's -wal file into the
-# database, so nothing the app committed is lost. Then it:
-#   - checks the copy's integrity;
+# pod): it first switches the database out of WAL mode, which SQLite allows
+# only to its sole user, and then holds it locked until the copy is in place.
+# Switching also folds a crashed app's -wal file into the database, so nothing
+# the app committed is lost. Then it:
+#   - copies the restored database, with its -wal, to /tmp and opens it there,
+#     so the writes in its -wal are kept (the restored volume is mounted
+#     read-only), and checks its integrity;
 #   - keeps the database it replaces as contribute.sqlite.before-restore, made
 #     with SQLite's online backup (a database too damaged to open is kept as
 #     its files, as they are);
@@ -44,9 +52,9 @@
 #     Set RECONCILE to "0" when the restore is to undo a mistake in those;
 #   - leaves every file it writes readable by its owner only: they hold
 #     contributors' email addresses.
-# Without a readable database to take them from (a lost node, a damaged
-# database), closures and suspensions since the copy are re-applied by hand
-# (runbook §6).
+# Without a readable database to take them from (a damaged database, a volume
+# lost with its replicas), closures and suspensions since the copy are
+# re-applied by hand (runbook §6).
 #
 # DATA_DIR and BACKUP_DIR are only for the tests (chat/tests/test_deploy_jobs.py).
 apiVersion: batch/v1
@@ -78,8 +86,9 @@ spec:
         - name: restore
           image: ghcr.io/christiffer/labyrinthe-chat:latest
           env:
+            # The database in the restored volume (step 1).
             - name: BACKUP
-              value: contribute-YYYY-MM-DD.sqlite
+              value: contribute.sqlite
             - name: RECONCILE
               value: "1"
             # SQLite's temporary files, on the writable emptyDir.
@@ -92,10 +101,20 @@ spec:
               import contextlib, os, shutil, sqlite3, sys
               os.umask(0o077)  # the database holds email addresses: owner only
               data, backup = os.environ.get("DATA_DIR", "/data"), os.environ.get("BACKUP_DIR", "/backup")
-              src, db = f"{backup}/{os.path.basename(os.environ['BACKUP'])}", f"{data}/contribute.sqlite"
+              found, db = f"{backup}/{os.path.basename(os.environ['BACKUP'])}", f"{data}/contribute.sqlite"
               before = db + ".before-restore"
-              if not os.path.exists(src):
-                  sys.exit(f"{src} doesn't exist; the copies are: {sorted(os.listdir(backup))}")
+              if not os.path.exists(found):
+                  sys.exit(f"{found} doesn't exist; the restored volume holds: {sorted(os.listdir(backup))}")
+              # A snapshot is crash-consistent: what was committed may be only in
+              # its -wal. Copied (with it) to /tmp, where SQLite can open it and
+              # read the -wal; the restored volume itself is mounted read-only.
+              stage = os.environ.get("STAGE_DIR", "/tmp/restore")
+              shutil.rmtree(stage, ignore_errors=True)
+              os.makedirs(stage)
+              src = f"{stage}/contribute.sqlite"
+              for extra in ("", "-wal"):
+                  if os.path.exists(found + extra):
+                      shutil.copyfile(found + extra, src + extra)
 
               def intact(conn):
                   try:
@@ -103,7 +122,7 @@ spec:
                   except sqlite3.DatabaseError:
                       return False
 
-              with contextlib.closing(sqlite3.connect(f"file:{src}?mode=ro", uri=True)) as c:
+              with contextlib.closing(sqlite3.connect(src)) as c:
                   if not intact(c):
                       sys.exit(f"{src} failed its integrity check")
 
@@ -136,7 +155,7 @@ spec:
                           shutil.copyfile(db + extra, before + extra)
 
               def restored(out):
-                  with contextlib.closing(sqlite3.connect(f"file:{src}?mode=ro", uri=True)) as c:
+                  with contextlib.closing(sqlite3.connect(src)) as c:
                       c.backup(out)
                   out.execute("PRAGMA foreign_keys=ON")
                   # No session or OAuth grant signed out or revoked since the copy
@@ -175,8 +194,8 @@ spec:
                       old.execute("BEGIN EXCLUSIVE")  # held until the copy is in place
                   except sqlite3.OperationalError as e:
                       sys.exit(
-                          f"{db} is in use ({e}): scale the contribute Deployment to 0, suspend the backup "
-                          "CronJob and pause Argo CD's auto-sync, wait for their pods to go, then try again"
+                          f"{db} is in use ({e}): scale the contribute Deployment to 0 "
+                          "and pause Argo CD's auto-sync, wait for its pod to go, then try again"
                       )
                   except sqlite3.DatabaseError as e:
                       print(f"{db} can't be read ({e}): kept as it is; re-apply closures and suspensions by hand")
@@ -216,7 +235,7 @@ spec:
             claimName: labyrinthe-contribute-data
         - name: backup
           persistentVolumeClaim:
-            claimName: labyrinthe-contribute-backup
+            claimName: labyrinthe-contribute-restored
         - name: tmp
           emptyDir:
-            sizeLimit: 64Mi
+            sizeLimit: 512Mi # the copy of the restored database

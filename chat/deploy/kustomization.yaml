@@ -22,8 +22,6 @@ resources:
   - deployment-contribute.yaml
   - service-contribute.yaml
   - pvc-contribute.yaml
-  - pvc-contribute-backup.yaml
-  - cronjob-contribute-backup.yaml
   - middleware-contribute-api.yaml
   - middleware-contribute-pages.yaml
   - middleware-contribute-register.yaml

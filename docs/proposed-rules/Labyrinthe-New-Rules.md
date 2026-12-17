@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.19 · December 2026**
+**Working draft 0.20 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -136,7 +136,7 @@ Seventy-seven draft proposals await review.
 | NR-0067 | Touch of Death — corpse and permanent death clarification | Basic Handbook | Draft | 1 | Pending | — |
 | NR-0068 | Cure Disease — common effect | Words From Above | Draft | 1 | Pending | — |
 | NR-0069 | Stoneskin — innate PAC | The Wizards Grimoire | Draft | 1 | Pending | — |
-| NR-0070 | Armoured Defence — rename to Armoured Defender | En-Garde | Draft | 1 | Pending | — |
+| NR-0070 | Armoured Defence — rename to Armoured Defender | En-Garde | Draft | 2 | Pending | — |
 | NR-0071 | Forget — instant duration | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0072 | Shower of Flame — rename to Flame Shower | The Druids Way | Draft | 1 | Pending | — |
 | NR-0073 | Hand of Purity — life cost only on success | En-Garde | Draft | 1 | Pending | — |
@@ -1211,13 +1211,19 @@ The existing Recovery abilities remain unchanged. The following are proposed fol
 
 #### NR-0070 — Armoured Defence — rename to Armoured Defender
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
 **Proposed title:** Armoured Defender.
 
 **Existing effect retained:** Published Armour Masteries will now stack with published Distancing abilities to a maximum of 9 points off (not Knight’s Armour at this stage).
 
 **Integration:** Rename the En-Garde Table 10 ability (200 points, Post 6th Battlemaster or Armour Master) and update all references to this ability, including Knight’s Armour and Champion’s Armour. Leave the distinct Armour Master level 5 class benefit named Armoured Defence; its five-minute, once-per-day Rockskin-style weapon-blow reduction remains unchanged. No change to the En-Garde purchase's mechanics, eligibility, cost or activation rules.
+
+**Knight’s Armour — revised wording (Table 9, 300 points):** If wearing Heavy Armour then gains an additional 3 points of Armour Mastery vs. all blows, may not be used with Armoured Defender at this stage.
+
+**Champion’s Armour — revised wording (Table 12, 50 points):** Knight’s Armour may now be used in conjunction with Armoured Defender.
+
+Only the name reference changes in these two descriptions, confirmed by reviewer 17 December 2026.
 
 #### NR-0073 — Hand of Purity — life cost only on success
 

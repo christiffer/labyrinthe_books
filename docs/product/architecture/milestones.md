@@ -12,6 +12,9 @@ milestones:
   - id: draft_rules
     title: Draft rules and review documents
     summary: The rules committee drafts new rules in the books' own form, with their status and approval kept on each draft, and shares what it is considering (draft rules and suggestions) as documents with the changes in place, before anything is approved.
+  - id: one_site
+    title: One site
+    summary: The web site, Rules in chat and Suggestions are served together from one address, so that a reader signs in once for the whole site and earlier editions of the rules stay readable.
 uses:
   - labyrinthe::architecture::feature_pages
 depends_on: []
@@ -142,3 +145,18 @@ Changes:
 - [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
 - [`labyrinthe::books::review`](../books/review/README.md): Change review
 - [`labyrinthe::books::suggestions::filing`](../books/suggestions/filing.md): Filing for the committee
+
+### One site
+
+The web site, Rules in chat and Suggestions are served together from one address, so that a reader signs in once for the whole site and earlier editions of the rules stay readable.
+
+Adds:
+
+- [`labyrinthe::books::site::signed_in`](../books/site/signed_in.md): Signed in across the site (planned: One site)
+- [`labyrinthe::books::site::editions`](../books/site/editions.md): Earlier editions (planned: One site)
+
+Changes:
+
+- [`labyrinthe::books::site`](../books/site/README.md): Web site
+- [`labyrinthe::books::chat::availability`](../books/chat/availability.md): Availability
+- [`labyrinthe::books::suggestions::on_the_site`](../books/suggestions/on_the_site.md): Suggesting on the site

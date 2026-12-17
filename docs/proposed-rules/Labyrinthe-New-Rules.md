@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.17 · December 2026**
+**Working draft 0.18 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Sixty-six draft proposals await review.
+Sixty-seven draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -133,6 +133,7 @@ Sixty-six draft proposals await review.
 | NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
 | NR-0066 | Telekinesis — weapon restriction | Oraculum Insight | Draft | 1 | Pending | — |
+| NR-0067 | Touch of Death — corpse and permanent death clarification | Basic Handbook | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -196,6 +197,18 @@ Target: `books/basic-handbook/`
 **Proposed clarification — Appendix IV: Definitions, Durations:** Unless a different duration is specifically stated, all durational abilities last 5 minutes. If a durational ability has no duration listed in its description, its duration is therefore 5 minutes from activation. A durational ability includes any and all effects which the character must activate. Explicitly instant, permanent, passive or at-will effects which do not have a limited duration are not converted into five-minute effects merely because they have no duration listed.
 
 **Integration:** The Basic Handbook already has this rule (“Unless specifically stated, all durational abilities last 5 minutes”); clarify that an omitted duration defaults to five minutes rather than adding a duplicate rule. Specific durations and exceptions take precedence.
+
+#### NR-0067 — Touch of Death — corpse and permanent death clarification
+
+**Draft · Revision 1 · Amendment to Basic Handbook, Appendix IV: Definitions — Dead Bodies and Death.** Source: reviewer decision supplied 17 December 2026; reconciles the Basic Handbook (p30) with Words From Above (p56), edition 26.12.17. Final review and Club sign-off pending.
+
+**Proposed replacement:**
+
+If a person is slain outright by a Touch of Death miracle cast with its full verbal, or by another effect which utterly destroys the spirit, there is no spirit remaining above the body and the body is not considered recently-dead. The victim cannot be restored to life.
+
+If Touch of Death is cast using a snap-cast innate or any other method which shortens or omits the full verbal, any death caused by the miracle is treated as a normal death and the victim may be restored to life. Similarly, if post-8th resistances reduce Touch of Death to a damaging effect and that damage kills the victim, the death is treated as a normal death, even if the full verbal was used. In either case the normal recently-dead rules apply, subject to any other effect which independently destroys the spirit or prevents restoration to life.
+
+**Integration:** Replace the unconditional Touch of Death sentence in `books/basic-handbook/text/appendices/2.md` under Dead Bodies and Death. Keep all other corpse definitions and rules intact. The full miracle description in Words From Above is unchanged; its rules governing casting, resistance, chance of success, Suspend Life fallback and costs continue to apply.
 
 ### Evolution (Classes)
 
@@ -1327,6 +1340,8 @@ Target: `books/words-from-above/`
 **Integration:** The Priest and scout descriptions match. Paladin Recognise Spirit retains its reference to the priestly ability. Alignment-specific Recognise Good/Evil Spirit are separate powers with their own range and verbal; retain these, subject to the common susceptibility rule.
 
 **Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0058 Wither — common immunity (The Wizards Grimoire).
+
+**Additional audit cross-reference:** NR-0067 Touch of Death — corpse and permanent death clarification (Basic Handbook). The miracle itself is unchanged.
 
 ## Guilds and faiths
 

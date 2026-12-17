@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.15 · December 2026**
+**Working draft 0.16 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Sixty-two draft proposals await review.
+Sixty-five draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ Sixty-two draft proposals await review.
 | NR-0044 | Damage Reductions: Changes for 2027 | En-Garde | Draft | 1 | Pending | — |
 | NR-0045 | Upper Arm Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0046 | Foreleg Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
-| NR-0047 | Accuracy | En-Garde | Draft | 1 | Pending | — |
+| NR-0047 | Accuracy | En-Garde | Draft | 2 | Pending | — |
 | NR-0048 | Shadowing and Tracking | En-Garde | Draft | 1 | Pending | — |
 | NR-0049 | Perception and Supernatural Perception | En-Garde | Draft | 1 | Pending | — |
 | NR-0050 | Recognise abilities — susceptibility | Basic Handbook | Draft | 1 | Pending | — |
@@ -129,6 +129,9 @@ Sixty-two draft proposals await review.
 | NR-0060 | Enhanced Reflexes | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0061 | Facility with Armour | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0062 | Cold Rage | En-Garde | Draft | 1 | Pending | — |
+| NR-0063 | Salmon Leap — Jump (Self) wording | The Druids Way | Draft | 1 | Pending | — |
+| NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -184,6 +187,14 @@ Target: `books/basic-handbook/`
 **Integration:** Apply to all Recognise abilities, including mana, spirit, Earthpower, neuronics and alignment-specific Recognise Spirit abilities. Add to the common rules and include the same condition in class-specific descriptions or explicit cross-references. This extends the existing scout specialist rule universally; retain all existing ranges, gestures, results and costs except where amended separately.
 
 **Cross-references — ability consistency audit:** NR-0051 Recognise Mana (The Wizards Grimoire); NR-0052 Recognise Spirit (Words From Above); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0062 Cold Rage (En-Garde).
+
+#### NR-0065 — Default ability duration — 5 minutes
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed clarification — Appendix IV: Definitions, Durations:** Unless a different duration is specifically stated, all durational abilities last 5 minutes. If a durational ability has no duration listed in its description, its duration is therefore 5 minutes from activation. A durational ability includes any and all effects which the character must activate. Explicitly instant, permanent, passive or at-will effects which do not have a limited duration are not converted into five-minute effects merely because they have no duration listed.
+
+**Integration:** The Basic Handbook already has this rule (“Unless specifically stated, all durational abilities last 5 minutes”); clarify that an omitted duration defaults to five minutes rather than adding a duplicate rule. Specific durations and exceptions take precedence.
 
 ### Evolution (Classes)
 
@@ -765,6 +776,8 @@ Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses t
 
 **Cross-references — ability consistency audit:** NR-0049 Perception and Supernatural Perception (En-Garde).
 
+**Additional audit cross-references:** NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
+
 ---
 
 ## Class books
@@ -885,6 +898,8 @@ Allows the player to start the following character at 4th level without the norm
 
 **Cross-references — ability consistency audit:** NR-0047 Accuracy (En-Garde); NR-0048 Shadowing and Tracking (En-Garde); NR-0049 Perception and Supernatural Perception (En-Garde); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0051 Recognise Mana (The Wizards Grimoire); NR-0052 Recognise Spirit (Words From Above); NR-0057 Recovery — ×2 and ×3 rates (En-Garde).
 
+**Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
+
 ### The Druids Way
 
 Target: `books/druids-way/`
@@ -927,6 +942,16 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 **Integration:** Replace the Druid Breeze reference to Gust of Wind's displacement (30 feet, reduced to 15 feet by strength), with this wording. Use identical displacement in the Blue spell; retain its existing Immunity to Repels note. Retain existing spell/evocation levels, range, verbal, duration, fields and prerequisites. Gust of Wind itself is not changed. Druid Repel immunity was not specified by the reviewer and is left unchanged for final review.
 
 **Cross-references — ability consistency audit:** NR-0049 Perception and Supernatural Perception (En-Garde); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0053 Tell Wounds (At the Sharp End); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0058 Wither — common immunity (The Wizards Grimoire); NR-0060 Enhanced Reflexes (At the Sharp End).
+
+#### NR-0063 — Salmon Leap — Jump (Self) wording
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared effect (Jump (Self), Wizard's Grimoire):** This ability allows the character to jump 20 feet forwards, 10 feet backwards or 15 feet upwards. It nominally takes two seconds to complete the jump, and Time Stop should generally be called. Jumping will generally allow those involved (bar the jumper) to perform one simple action such as a single blow, or use another instant ability which needs no verbal (just one ability — not a string of Neuronic Penetrations!), including speaking a single word. Complex actions will be disallowed by the referee.
+
+**Integration:** Use the Jump (Self) description for every Salmon Leap version and ordinary Jump-equivalent innate. The Druid Salmon Leap (Level 3, Self, Rivers, no gesture or prerequisite) retains its verbal and Earthpower nature; align its duration to almost instant (nominally two seconds). The Warrior Salmon Leap remains a physical innate 1/day, Table 7, 25 points; its second daily innate and all frequency and purchase restrictions remain unchanged. Align the description of Athletic Training and refer from Scout Athlete and Neuronic Leap to the same shared effect. Keep their existing usage, costs and power bases. Specific explicit modifiers (e.g. Giant Leap's doubled distance and Combat Agility's protection) still apply; do not remove their special rules.
+
+**Additional audit cross-references:** NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
 
 ### En-Garde
 
@@ -1051,11 +1076,13 @@ Pre-Table 10 (3,001 points) characters can only use permanent numerical damage r
 
 #### NR-0047 — Accuracy
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer clarification supplied 17 December 2026. Both versions remain distinct; Immunity to Accuracy applies to both. Final review and Club sign-off pending.
 
-**Proposed replacement (Version A with immunity):** This skill allows the character to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through), but requires 5 seconds' concentration to perform. Immunity to Accuracy applies.
+**Version A — Archer specialist skill:** This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through), but it requires 5 seconds' concentration to perform. Immunity to Accuracy applies.
 
-**Integration:** Archer specialist skill, Warrior/Monk/Duellist Table 7 (50 points) and Pathfinder/Assassin Table 9 (70 points). Retain costs and availability. As directed, Version A replaces the first-blow-of-combat mechanic of Version B. **Final-review check:** this literally limits the revised post-8th versions to arrows, rather than other weapon types; confirm this is also intended for non-archer purchasers and check dependent Keen Eye and Supernatural Accuracy.
+**Version B — post-8th ability:** The first blow of combat negates the foe's PAC. Immunity to Accuracy applies.
+
+**Integration:** Add the immunity clause to Version A in En-Garde. Retain the existing Version B wording in En-Garde (Warrior, Monk, Duellist; Table 7, 50 points) and At the Sharp End (Pathfinder, Assassin; Table 9, 70 points). Neither the first-blow condition nor the five-second concentration/arrow-only requirements are transferred between versions. Costs, availability and dependent abilities remain unchanged.
 
 #### NR-0048 — Shadowing and Tracking
 
@@ -1104,11 +1131,15 @@ The existing Recovery abilities remain unchanged. The following are proposed fol
 
 **Cross-references — ability consistency audit:** NR-0045 Upper Arm Parry (The Wizards Grimoire); NR-0046 Foreleg Parry (The Wizards Grimoire); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0052 Recognise Spirit (Words From Above); NR-0060 Enhanced Reflexes (At the Sharp End).
 
+**Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
+
 ### Oraculum Insight
 
 Target: `books/oraculum-insight/`
 
 **Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0056 Detect Possible Neuronic Activity (At the Sharp End).
+
+**Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
 
 ### The Wizards Grimoire
 
@@ -1204,6 +1235,18 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 **Integration:** Wizard/Warlock Table 4 (75 points; 1st Class Wizard or 1st Class Warlock). This replaces the restriction to magical master-crafted plate; no master-crafted requirement is included in the revised wording. The separate scout Facility with Armour remains as published.
 
 **Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0059 Breeze (The Druids Way); NR-0062 Cold Rage (En-Garde).
+
+#### NR-0064 — Chameleon (Self) — duration and termination
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared effect:** Chameleon (Self) lasts 5 minutes in all variations. The user blends into the background they stand against and cannot be seen by normal sight. The user must be standing against something for the ability to function. The effect ends immediately if the user moves or casts another power. The user remains physically present and may still be attacked by someone who observed them activate the ability and knows their location.
+
+**Integration:** State the five-minute duration and movement/casting termination explicitly in the Grey spell, the scout non-supernatural Chameleon and Stealth, the Oraculum Chameleon (12 TBLP) and other Chameleon (Self) variants, including racial and environmental variants. Keep all variant-specific costs, frequencies, power bases, environmental restrictions and detection rules (for instance, the magical version can be located by Detect Magic, and immunity to neuronics alone does not reveal a neuronic Chameleon). Apply the same duration and termination to Chameleon (Other) through its reference to Chameleon (Self); subject movement or casting ends it, and its stone/earth surroundings restriction remains.
+
+**Review notes:** Explicit enhancements such as Greater Stealth that allow movement remain specific overrides to the normal rule; separate abilities based on Chameleon retain stated exceptions (e.g. Fade does not require a surface). Casting is understood as spells, miracles and evocations; the equivalent use of active psychic powers is proposed to end neuronic Chameleon as well, subject to final review. No universal magical detection rule for non-magical forms is introduced.
+
+**Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way).
 
 ### Words From Above
 
@@ -1340,7 +1383,7 @@ Target: `books/cities-and-wilds/`
 
 ## Integration notes
 
-**Ability consistency audit — reviewer decisions requiring no mechanical amendment (17 December 2026):** Stop Bleeding; Magical Empower Weapon and Spiritual Empower Weapon; existing Recovery variants (only add the two rate upgrades in NR-0057); Defensive Technique; Displacement; Chosen of the Faithful. Retain these as printed. The review decisions in NR-0045–NR-0062 remain draft proposals for final review, not publication approval.
+**Ability consistency audit — reviewer decisions requiring no mechanical amendment (17 December 2026):** Stop Bleeding; Magical Empower Weapon and Spiritual Empower Weapon; existing Recovery variants (only add the two rate upgrades in NR-0057); Defensive Technique; Displacement; Chosen of the Faithful. Combatant; Force Majeure; Awareness; Specialist Skill are also retained without amendment. Retain these as printed. The review decisions in NR-0045–NR-0065 remain draft proposals for final review, not publication approval.
 
 Repository: https://github.com/christiffer/labyrinthe_books
 

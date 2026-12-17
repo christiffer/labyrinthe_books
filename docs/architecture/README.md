@@ -151,6 +151,5 @@ flowchart LR
 ### Decisions
 - **Host:** the homelab, accepting that a homelab outage takes reading the site down too. The PDFs stay on each GitHub release. When the service is official, it moves to a hosted VPS or similar.
 - **The old address** keeps a redirect site on GitHub Pages, which keeps each page and anchor.
-
-### Open questions
-- **Switch order:** before or with the Club's formal agreement for chat ([Site hosting](site_hosting.md#switching-over)).
+- **The site switches first.** The hostname goes public for the site alone, before the Club's formal agreement for chat. `/mcp` and `/contribute/` are routed only when each service goes public ([Site hosting](site_hosting.md#switching-over)).
+- **Earlier editions' PDFs** link to each release's assets on GitHub, not copies in the image.

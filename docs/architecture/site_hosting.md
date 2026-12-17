@@ -20,7 +20,7 @@ GitHub Pages is a free CDN that never goes down with the homelab. After this mov
 
 ## The site image
 `ghcr.io/christiffer/labyrinthe-site`, a public package like the chat image, built by a new job in `release.yml` for full releases only:
-- **Contents:** the latest release's site at `/`, and every earlier full release's site at `/vYY.MM.N/` (product `site::editions` 1–2). The job downloads the `site-<version>.zip` of each earlier full release from GitHub (they are already attached), so no state lives on the homelab. Earlier editions' PDFs are left out of the image and link to the release asset instead, which keeps it to roughly the size of one site per edition (to be measured; pruning editions is a later option if it grows).
+- **Contents:** the latest release's site at `/`, and every earlier full release's site at `/vYY.MM.N/` (product `site::editions` 1–2). The job downloads the `site-<version>.zip` of each earlier full release from GitHub (they are already attached), so no state lives on the homelab. Earlier editions' PDFs are left out of the image: their PDF links point at that release's asset on GitHub (`<book>-<version>.pdf`), which keeps the image to roughly the size of one site per edition (to be measured; pruning editions is a later option if it grows). The latest edition keeps its PDFs in the site, as now.
 - **Earlier editions' pages:** `scripts/site.sh` gains an `--edition-banner` input. A page built for `/vYY.MM.N/` carries a notice naming its edition and a link to `/<same path>#<same anchor>`. The link is checked against the latest edition's anchor list when the image is assembled, and dropped when the anchor is gone (product `site::editions` 3). Each edition keeps its own Pagefind index under its own path (rule 4).
 - **Server:** a static file server (`static-web-server` or `nginx-unprivileged`, whichever is smaller), non-root, with a read-only root filesystem, no service-account token and no egress. It sets the site's headers, which Pages couldn't: a CSP (`script-src 'self'` plus the hash of the one inline Pagefind script in `books/site.typ`, or that script moved to a file), `X-Content-Type-Options`, `Referrer-Policy: same-origin`, and `Cache-Control` (below). HSTS is set at Cloudflare.
 - **Tags:** `sha-<commit>-<edition>` and `latest`, followed by Argo CD Image Updater with the `digest` strategy, exactly as the chat image is ([Deployment](deployment.md#rolling-out-a-new-image)). The pull model holds: CI pushes images and never touches the cluster.
@@ -61,15 +61,16 @@ Today the site and the contribute pages are separate origins, so nothing on the 
 `christiffer.github.io/labyrinthe_books/` keeps a GitHub Pages deployment, but of a **redirect site** that `release.yml` builds from the page list: each page holds `<link rel="canonical">`, a `<meta http-equiv="refresh">` and a two-line script that keeps the `#anchor`. So shared links land on the same passage (product `site` 6). Pages can't send a real 301. The redirect site is deployed once at the switch and again only if pages are added before the old address is retired.
 
 ## Switching over
-The address is `rules.christiffer.com`, still `public: false` ([Deployment](deployment.md#exposure-and-tls)) until the Club's formal agreement for chat. The site is already public on Pages, so there are two ways to switch:
-1. **Wait** for the agreement, and make the move part of going public; or
-2. **Switch the site first:** set `public: true`, and have the Ingress route `/mcp` and `/contribute/` only once `CHAT_URL` and `SUGGEST_URL` are set, which is the existing switch for each service. Until then, those paths answer 404 at the edge.
+The site switches **first**, before the Club's formal agreement for chat. `rules.christiffer.com` becomes public for the site alone, and `/mcp` and `/contribute/` stay closed until their own switches are set.
+- **Routes follow the switches.** The homelab's Ingress for the hostname starts with the site's route only. The `/mcp` route is added when Rules in chat goes public (`CHAT_URL`), and the `/contribute/` and `/.well-known/oauth-*` routes when Suggestions does (`SUGGEST_URL`). Until then those paths fall through to the site, which answers 404. A closed service is unreachable from outside, not just unlinked, so the agreement still gates chat (product `chat` 5).
+- The chat server's own test hostname, or `kubectl port-forward`, is how it is tried before then, as it is today.
 
-The order, either way:
+The order:
 1. Build and push the site image. Deploy it to the namespace, and check it over the tunnel with a test hostname.
-2. Turn on the Cloudflare Cache Rules, then make the hostname public.
+2. In the homelab repository, the hostname's Ingress gets the site route only. Turn on the Cloudflare Cache Rules, then set `public: true` and apply the DNS record.
 3. Deploy the redirect site to Pages. Point the README, the release notes' links and `site_url` in the rules index at the new address.
 4. Remove the `pages` job's real-site upload from `release.yml`.
+5. Later, at each service's going-public step: add its routes, then set its repository variable.
 
 Rolling back is redeploying the real site to Pages, which keeps working the whole time (step 4 is last).
 
@@ -80,6 +81,4 @@ The external probe ([Monitoring](monitoring.md)) gains one check: `GET /` and on
 `devbox run local` serves the site (`:1414`) and Suggestions (`:8001`) on separate origins. It gains a small reverse proxy on `:1414` with the same routing table, so the signed-in line and same-origin suggest links can be tried locally against the test mode.
 
 ## Open questions
-- **Switch order:** wait for the Club's agreement, or switch the site first (above).
-- **Earlier editions' PDFs:** in the image, or links to the release assets (proposed)?
 - **Pre-releases and pull-request previews** at `/preview/…`, behind the committee's GitHub sign-in: possible on this host, but left for a later milestone.

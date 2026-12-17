@@ -73,6 +73,10 @@ def blocks(source):
             flush()
             output.append({"kind": "heading", "level": 4, "title": "Post-8th Great Ogre abilities"})
             continue
+        if re.match(r"^\*\*(?:Existing rule|Proposed rule|Existing Recovery|Proposed additions)[^*]*\*\*", line) and (i == len(lines) or not lines[i].strip()):
+            flush()
+            output.append({"kind": "review-label", "text": line})
+            continue
         if line == "<!-- review-power -->":
             flush()
             stats = {}

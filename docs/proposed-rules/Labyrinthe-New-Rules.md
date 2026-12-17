@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.21 · December 2026**
+**Working draft 0.22 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -2234,9 +2234,9 @@ Target: `books/wizards-grimoire/`
 
 #### NR-0006 — Force of Destruction
 
-**Draft · Revision 1 · Wizard Status.** Source: photographed non-standard abilities/class application shared 15 December 2026. Replaces a published Wizard Status.
+**Draft · Revision 1 · Wizard Status.** Source: photographed non-standard abilities/class application shared 15 December 2026. New Wizard Status; no existing entry is replaced.
 
-**Existing rule — not located in the published source; comparison pending.**
+**Existing rule:** New addition; no existing entry to replace.
 
 **Proposed rule**
 

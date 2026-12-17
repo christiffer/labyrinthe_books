@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.22 · December 2026**
+**Working draft 0.23 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Seventy-seven draft proposals await review.
+Seventy-eight draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -148,6 +148,7 @@ Seventy-seven draft proposals await review.
 | NR-0075 | Immunity to Level Drain | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0076 | Protection from Spirits — Strongholds immunity upgrade | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0077 | Immunity to Bar Spirit — Spiritless | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0078 | Minor Precognition — consistent naming | Evolution (Classes) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -249,6 +250,25 @@ If Touch of Death is cast using a snap-cast innate or any other method which sho
 ### Evolution (Classes)
 
 Target: `books/evolution-classes/`
+
+#### NR-0078 — Minor Precognition — consistent naming
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Reviewer decision 17 December 2026.
+
+**Existing rule — Clairvoyant, level 4** ([Evolution (Classes), p57](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#clairvoyant))
+
+| Level | Description |
+|---|---|
+| 4 | Minor Precognition x1/2 levels. |
+
+**Proposed rule**
+
+| Level | Description |
+|---|---|
+| 4 | Precognition x1/2 levels. |
+
+**Integration:** Rename Minor Precognition in the Clairvoyant multi-class to match the published [Precognition](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#precognition) ability in Oraculum Insight, p58. No separate Minor Precognition definition was found. Retain the innate progression and the published 9 TBLP cost, 30-second concentration and three Yes/No questions. Major Precognition at level 6 remains unchanged. No mechanical change proposed.
+
 
 #### NR-0004 — Radiate Benefits
 

@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.23 · December 2026**
+**Working draft 0.24 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -134,7 +134,7 @@ Seventy-eight draft proposals await review.
 | NR-0061 | Facility with Armour | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0062 | Cold Rage | En-Garde | Draft | 1 | Pending | — |
 | NR-0063 | Salmon Leap — Jump (Self) wording | The Druids Way | Draft | 1 | Pending | — |
-| NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 2 | Pending | — |
 | NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
 | NR-0066 | Telekinesis — weapon restriction | Oraculum Insight | Draft | 1 | Pending | — |
 | NR-0067 | Touch of Death — corpse and permanent death clarification | Basic Handbook | Draft | 1 | Pending | — |
@@ -2552,7 +2552,7 @@ Causes the target limb to become withered and unusable for the duration. The lim
 
 #### NR-0064 — Chameleon (Self) — duration and termination
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
 **Chameleon (Self) — The Wizards Grimoire, p29**
 
@@ -2662,9 +2662,16 @@ The Pathfinder is naturally inclined to stealth and concealment. By dint of long
 
 **Stealth**
 
-The Pathfinder is naturally inclined to stealth and concealment. By dint of long practice, they may hide themselves as per a non-magical [Chameleon(s)](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self), once per day for each four skill levels or fraction thereof (so that with 5th level skill the user gains 2 innate Chameleons). Each innate lasts 5 minutes and is broken by movement or casting, unless explicitly modified by an enhancement.
+The Pathfinder may use Stealth once per day for each four skill levels or fraction thereof (e.g. at 5th skill level, two innates per day). Each innate lasts 5 minutes and is non-supernatural.
 
-**Integration:** State the five-minute duration and movement/casting termination explicitly in the Grey spell, the scout non-supernatural Chameleon and Stealth, the Oraculum Chameleon (12 TBLP) and other Chameleon (Self) variants, including racial and environmental variants. Keep all variant-specific costs, frequencies, power bases, environmental restrictions and detection rules (for instance, the magical version can be located by Detect Magic, and immunity to neuronics alone does not reveal a neuronic Chameleon). Apply the same duration and termination to Chameleon (Other) through its reference to Chameleon (Self); subject movement or casting ends it, and its stone/earth surroundings restriction remains.
+The character must be in front of a wall and put one hand in the air to show that they are no longer visible. If someone declares Supernatural Perception, or another ability capable of detecting Stealth, the character must respond that they are there.
+
+Any movement, including talking and teleporting, with the exception of autonomic activities (e.g. blinking and breathing), breaks Stealth. Any external damage breaks Stealth. The character may use nonverbal abilities, such as silent casting, discerns, neuronics and sight-based abilities, without breaking Stealth.
+
+
+**Integration:** State the five-minute duration and movement/casting termination explicitly in the Grey spell, the scout non-supernatural Chameleon, the Oraculum Chameleon (12 TBLP) and other Chameleon (Self) variants, including racial and environmental variants. Keep all variant-specific costs, frequencies, power bases, environmental restrictions and detection rules (for instance, the magical version can be located by Detect Magic, and immunity to neuronics alone does not reveal a neuronic Chameleon). Apply the same duration and termination to Chameleon (Other) through its reference to Chameleon (Self); subject movement or casting ends it, and its stone/earth surroundings restriction remains.
+
+**Stealth integration:** Replace the Scout Stealth description with the standalone wording above. Stealth's specific termination and nonverbal-use rules override the general Chameleon rules; the other Chameleon variants are unchanged by this revision. Supernatural Perception is the detection ability under NR-0049.
 
 **Review notes:** Explicit enhancements such as Greater Stealth that allow movement remain specific overrides to the normal rule; separate abilities based on Chameleon retain stated exceptions (e.g. Fade does not require a surface). Casting is understood as spells, miracles and evocations; the equivalent use of active psychic powers is proposed to end neuronic Chameleon as well, subject to final review. No universal magical detection rule for non-magical forms is introduced.
 

@@ -12,7 +12,7 @@ from pathlib import Path
 def table_rows(lines):
     rows = [[cell.strip() for cell in line.strip().strip("|").split("|")] for line in lines]
     if len(rows) < 3 or any(len(row) != len(rows[0]) for row in rows):
-        raise ValueError("Malformed review table")
+        raise ValueError("Malformed review table: " + str(lines)[:600])
     if not all(re.fullmatch(r":?-{3,}:?", cell) for cell in rows[1]):
         raise ValueError("Expected Markdown table separator")
     return rows[0], rows[2:]
@@ -72,6 +72,24 @@ def blocks(source):
         if line == "**Post-8th Great Ogre abilities**":
             flush()
             output.append({"kind": "heading", "level": 4, "title": "Post-8th Great Ogre abilities"})
+            continue
+        if line == "<!-- review-power -->":
+            flush()
+            stats = {}
+            while i < len(lines):
+                match = re.fullmatch(r"\*\*([^*]+):\*\*\s*(.*)", lines[i])
+                if not match:
+                    break
+                stats[match.group(1)] = match.group(2)
+                i += 1
+            body = []
+            while i < len(lines) and lines[i] != "<!-- /review-power -->":
+                body.append(lines[i])
+                i += 1
+            if i == len(lines) or not stats:
+                raise ValueError("Malformed power comparison")
+            i += 1
+            output.append({"kind": "review-power", "stats": stats, "description": "\n".join(body).strip()})
             continue
         if not line.startswith("|"):
             pending.append(line)

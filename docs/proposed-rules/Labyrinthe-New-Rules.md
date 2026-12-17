@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.12 · December 2026**
+**Working draft 0.13 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Forty-two draft proposals await review.
+Forty-three draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -109,6 +109,7 @@ Forty-two draft proposals await review.
 | NR-0040 | Servant of the Spirits | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0041 | Undead – Wraith | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0042 | Angel of Mercy | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0043 | Ancient Folk Druid | Evolution (Races) / The Druids Way | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -718,6 +719,22 @@ Target: `books/evolution-races/`
 
 **Review notes:** Neither level specifies additional life. Glare partly obscures the start of “Light Within” and “Touched by the Light of Mercy”. Touched by the Light of Mercy is printed as 80* with a maximum of 1.
 
+#### NR-0043 — Ancient Folk Druid
+
+**Draft · Revision 1 · Addition to Standard Races — Ancient Folk and post-8th abilities.** Source: *Ancient Folk Druid.pdf*, p. 1, 2018 Xmas Lucky Dip, supplied 17 December 2026.
+
+Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses the Ancient Folk Warrior Priest life scale.
+
+**Ward Pacts — Evolution (Races)**
+
+| Post-8th ability | Effect | Cost | Table |
+|---|---|---:|---:|
+| Diverse Religion | Treat Lay Believer as an asterisk (*) ability. To buy Lay Believer for a religion, the character must have a Ward Pact with supernatural minions of that deity. The character cannot buy Devout Believer. If they multi-class as a Priest, they must be a Hermit Priest. | 40 | 1 |
+| Depth of Religion | Requires Diverse Religion. The sheet reads “May not buy True believer innates at 80 points each” for religions in which the character is a Lay Believer. It then limits purchases to one innate per religion. Each innate takes up one Ward Pact slot. See review note below. | 40 | 8 |
+| Call to the Pacts of Nature | Requires Talisman – Child of Nature. With a Ward Pact with supernatural minions of an aspect of nature (e.g. Mother Nature), the character may buy the corresponding Druidic Status as if they had Chosen of that field. Each status takes up one pact slot. | 50 | 8 |
+
+**Review notes:** Confirm whether “may not buy” should read “may now buy” before approving Depth of Religion. The sheet spells Lay Believer “Ley Believer”. The original award allowed the player to start at 4th level without the usual monster point or attendance requirements. That concession applies only to the award. The five abilities are recorded for Ancient Folk Druids pending confirmation of any wider availability. See NR-0043 in The Druids Way for the two Druid abilities.
+
 ---
 
 ## Class books
@@ -814,6 +831,15 @@ Allows the player to start the following character at 4th level without the norm
 ### The Druids Way
 
 Target: `books/druids-way/`
+
+**NR-0043 — Ancient Folk Druid · Druid post-8th abilities**
+
+See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pacts. Call to the Pacts of Nature requires Talisman – Child of Nature.
+
+| Post-8th ability | Effect | Cost | Table |
+|---|---|---:|---:|
+| Talisman – Child of Nature | The Druid cannot have any Chosen fields and can never reduce the EP cost of casting. For the sole purpose of learning evocations, the Druid counts as Chosen in every field. | 60 | 1 |
+| Life Within | When taking any damage, the Druid may spend 1 EP from their main Earthpower pool for every 2 points of damage absorbed. This also covers an equal amount of locational damage. For Blasts, it instead covers 1 point of locational damage for every 6 TBLP absorbed using EP. | 40 | 7 |
 
 #### NR-0037 — Pure Meditation
 

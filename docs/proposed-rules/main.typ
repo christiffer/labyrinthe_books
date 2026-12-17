@@ -58,6 +58,8 @@
       heading(level: row.level, row.title)
     } else if row.kind == "prose" {
       prose(row.text)
+    } else if row.kind == "review-label" {
+      block(sticky: true, prose(row.text))
     } else if row.kind == "review-power" {
       let stats = row.stats.pairs().map(((label, value)) => [*#label:* #prose(value)])
       if calc.odd(stats.len()) {

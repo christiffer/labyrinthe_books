@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.14 · December 2026**
+**Working draft 0.15 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Forty-four draft proposals await review.
+Sixty-two draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -111,6 +111,24 @@ Forty-four draft proposals await review.
 | NR-0042 | Angel of Mercy | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0043 | Ancient Folk Druid | Evolution (Races) / The Druids Way | Draft | 1 | Pending | — |
 | NR-0044 | Damage Reductions: Changes for 2027 | En-Garde | Draft | 1 | Pending | — |
+| NR-0045 | Upper Arm Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0046 | Foreleg Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0047 | Accuracy | En-Garde | Draft | 1 | Pending | — |
+| NR-0048 | Shadowing and Tracking | En-Garde | Draft | 1 | Pending | — |
+| NR-0049 | Perception and Supernatural Perception | En-Garde | Draft | 1 | Pending | — |
+| NR-0050 | Recognise abilities — susceptibility | Basic Handbook | Draft | 1 | Pending | — |
+| NR-0051 | Recognise Mana | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0052 | Recognise Spirit | Words From Above | Draft | 1 | Pending | — |
+| NR-0053 | Tell Wounds | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0054 | Greater Aware Meditation | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0055 | Aware Meditation | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0056 | Detect Possible Neuronic Activity | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0057 | Recovery — ×2 and ×3 rates | En-Garde | Draft | 1 | Pending | — |
+| NR-0058 | Wither — common immunity | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0059 | Breeze | The Druids Way | Draft | 1 | Pending | — |
+| NR-0060 | Enhanced Reflexes | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0061 | Facility with Armour | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0062 | Cold Rage | En-Garde | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -157,7 +175,15 @@ The following sections match all 18 book folders in the repository's current boo
 
 Target: `books/basic-handbook/`
 
-*No proposals recorded yet.*
+#### NR-0050 — Recognise abilities — susceptibility
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Shared rule:** Recognise abilities are supernatural abilities of their relevant power base. A character must be susceptible to the relevant power base to use a Recognise ability of that type. For example, a character immune to spirits cannot use Recognise Spirit.
+
+**Integration:** Apply to all Recognise abilities, including mana, spirit, Earthpower, neuronics and alignment-specific Recognise Spirit abilities. Add to the common rules and include the same condition in class-specific descriptions or explicit cross-references. This extends the existing scout specialist rule universally; retain all existing ranges, gestures, results and costs except where amended separately.
+
+**Cross-references — ability consistency audit:** NR-0051 Recognise Mana (The Wizards Grimoire); NR-0052 Recognise Spirit (Words From Above); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0062 Cold Rage (En-Garde).
 
 ### Evolution (Classes)
 
@@ -305,6 +331,7 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Review notes:** Confirm availability, table and interaction with armour caps.
 
+**Cross-references — ability consistency audit:** NR-0058 Wither — common immunity (The Wizards Grimoire); NR-0062 Cold Rage (En-Garde).
 
 ### Evolution (Races)
 
@@ -736,6 +763,8 @@ Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses t
 
 **Review notes:** Confirm whether “may not buy” should read “may now buy” before approving Depth of Religion. The sheet spells Lay Believer “Ley Believer”. The original award allowed the player to start at 4th level without the usual monster point or attendance requirements. That concession applies only to the award. The five abilities are recorded for Ancient Folk Druids pending confirmation of any wider availability. See NR-0043 in The Druids Way for the two Druid abilities.
 
+**Cross-references — ability consistency audit:** NR-0049 Perception and Supernatural Perception (En-Garde).
+
 ---
 
 ## Class books
@@ -828,6 +857,33 @@ Allows the player to start the following character at 4th level without the norm
 
 **Review notes:** Confirm availability and table.
 
+#### NR-0053 — Tell Wounds
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Shared wording:** Requires 10 seconds' examination of a target at 1 inch range or less. Only works on flesh-and-blood targets (this does not include elvenkind). Reveals the extent of any injury currently suffered by the target, to the degree where the numerical amount of damage will be ascertained, and the user will be able to identify which locations are broken (below zero life points).
+
+**Integration:** Use in the scout and druid skills. The scout retains the Self-Awareness standard skill prerequisite; the druid requires no new prerequisite. Retain the existing flesh-and-blood restriction and clarify elvenkind as in the druid wording. The distinct Silver magical spell Tell Wounds is unaffected.
+
+#### NR-0056 — Detect Possible Neuronic Activity
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (Version B):** Range 60-foot radius. TBLP cost 1. Duration instant. Immunities: Neuronic Informational FX. The user can sense whether there is any source of neuronic power within 60 feet. They are not aware of the location, or how many such sources there are; only a Yes or No answer is received.
+
+**Scout progression:** If this skill is taken, it may be skipped when buying the Passive Neuronics Tree.
+
+**Integration:** Match the Oraculum Insight wording, including cost in TBLP, immunity, range, duration and any-source scope; keep the scout-specific tree credit.
+
+#### NR-0060 — Enhanced Reflexes
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (Warrior wording):** By means of rigorous training, the scout may learn greater agility in combat, thus giving them a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of Dexterity Armour Class available post-8th on Table 1 and may only be taken once. If the scout is a class which naturally gains innate DAC, this extra DAC will stack with the DAC that they already have. This skill is sometimes referred to as Dexterity Training.
+
+**Integration:** Use the identical description in the Warrior version with “warrior” in place of “scout”; the existing Forest Guardian version shares the Warrior source. State that the skill may only be taken once across versions/classes (the scout's existing non-stacking restriction). Retain acquisition and other DAC progressions.
+
+**Cross-references — ability consistency audit:** NR-0047 Accuracy (En-Garde); NR-0048 Shadowing and Tracking (En-Garde); NR-0049 Perception and Supernatural Perception (En-Garde); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0051 Recognise Mana (The Wizards Grimoire); NR-0052 Recognise Spirit (Words From Above); NR-0057 Recovery — ×2 and ×3 rates (En-Garde).
 
 ### The Druids Way
 
@@ -861,6 +917,16 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 | ×3 Meditation Rate | From ×2 Meditation Rate for Earthpower: Now regains 3 Earthpower per 15 minutes of meditation. | 1st-class Druids only | +100 |
 
 **Review notes:** Replace the incomplete existing description in `books/druids-way/data/post_8th/table_10/x3_meditation_rate.yaml`; retain the Table 10 threshold and cost. Availability mirrors the priestly equivalent. Existing meditation system limits apply.
+
+#### NR-0059 — Breeze
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Common displacement wording:** One target within 20 feet of the caster is pushed back 20 feet by the force of wind. Strength does not alter the distance pushed.
+
+**Integration:** Replace the Druid Breeze reference to Gust of Wind's displacement (30 feet, reduced to 15 feet by strength), with this wording. Use identical displacement in the Blue spell; retain its existing Immunity to Repels note. Retain existing spell/evocation levels, range, verbal, duration, fields and prerequisites. Gust of Wind itself is not changed. Druid Repel immunity was not specified by the reviewer and is left unchanged for final review.
+
+**Cross-references — ability consistency audit:** NR-0049 Perception and Supernatural Perception (En-Garde); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0053 Tell Wounds (At the Sharp End); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0058 Wither — common immunity (The Wizards Grimoire); NR-0060 Enhanced Reflexes (At the Sharp End).
 
 ### En-Garde
 
@@ -983,11 +1049,66 @@ Pre-Table 10 (3,001 points) characters can only use permanent numerical damage r
 
 **Review notes:** Wording retained from V3, with minor punctuation, spelling and number-formatting adjustments. The empty Notes column and blank final table row have been omitted; no additional cap above 10,001 points was specified. Confirm the fourth-reduction rule at exactly 3,001 points (the source says below/above), how the numerical cap bands apply at their boundaries and above 10,001 points, and retain the distinct eligibility terms (buy as a warrior subclass, warrior bracket, bracket-locked warrior) pending approval. The existing damage-reduction order and other rules remain in force except where explicitly amended. En-Garde's appendix is sourced from the Basic Handbook (`books/basic-handbook/text/game_system/damage_reduction_order.md` and `books/basic-handbook/text/appendices/damage_reductions.md`, referenced by `books/en-garde/chapters/appendices.typ`); integrate the approved revision in the relevant shared source and cross-check the affected books, including racial physical immunity and the Scout Combat Wary exception.
 
+#### NR-0047 — Accuracy
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (Version A with immunity):** This skill allows the character to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through), but requires 5 seconds' concentration to perform. Immunity to Accuracy applies.
+
+**Integration:** Archer specialist skill, Warrior/Monk/Duellist Table 7 (50 points) and Pathfinder/Assassin Table 9 (70 points). Retain costs and availability. As directed, Version A replaces the first-blow-of-combat mechanic of Version B. **Final-review check:** this literally limits the revised post-8th versions to arrows, rather than other weapon types; confirm this is also intended for non-archer purchasers and check dependent Keen Eye and Supernatural Accuracy.
+
+#### NR-0048 — Shadowing and Tracking
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Tracking:** The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in natural environments, not towns and cities.
+
+**Shadowing:** The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in urban or built-up environments, including tunnels and buildings, not natural environments.
+
+**Integration:** Replace both skills wherever described in the warrior and scout books with these parallel descriptions based on Ranger Tracking. No change to acquisition, costs or other named abilities.
+
+#### NR-0049 — Perception and Supernatural Perception
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Perception (Ranger):** Due to the Ranger's heightened senses, they can spot all forms of supernaturally hidden or chameleoned creatures, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+
+**Perception (Scout):** Due to the character's heightened senses, they can spot all forms of supernaturally hidden or chameleoned creatures, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+
+**Supernatural Perception (Ranger):** Enables the Ranger to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon).
+
+**Supernatural Perception (Scout):** Enables the character to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon).
+
+**Integration:** Retain existing costs, tables and acquisition (Ranger T1 +50*; scout T8 +60, from Perception). The ability wording is the same apart from Ranger/character. Druid and Samila references to Ranger Perception retain their natural-environment restriction. **Final-review check:** clarify whether physical hiding includes a genuinely out-of-sight phys-rep target, or only physical concealment abilities; no ability to see through walls is expressly granted.
+
+#### NR-0057 — Recovery — ×2 and ×3 rates
+
+**Draft · Revision 1 · Ability consistency audit amendment and additions.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+The existing Recovery abilities remain unchanged. The following are proposed follow-on purchases and do not introduce new types of recoverable innate.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| ×2 Recovery Rate | From Recovery: doubles the rate of Recovery. May regain one eligible used innate with 30 minutes' rest instead of one hour. All other Recovery rules and restrictions remain unchanged. | As the relevant book's Recovery ability | 50 |
+| ×3 Recovery Rate | From ×2 Recovery Rate: triples the original Recovery rate. May regain one eligible used innate with 20 minutes' rest instead of one hour. All other Recovery rules and restrictions remain unchanged. | As the relevant book's Recovery ability | +100 |
+
+**Integration:** Add to both warrior and scout post-8th tables. Suggested Table 8 for ×2 and Table 10 for ×3; proposed costs and tables require final confirmation (not specified in the review). Existing Recovery is T7, 60 points. Warrior availability remains 1st-class Warrior subclass; scout availability remains Any 1st Class. Scout Flesh Mending recovery increases from 6 per hour to 12 or 18 per hour respectively; the Spy neuronic restriction and prohibition on simultaneous meditation remain. These are Recovery rates, not additional power meditation.
+
+#### NR-0062 — Cold Rage
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement:** This ability allows the character to enter a Cold Rage once per day. For the next 5 minutes the character gains a 25% reduction in all damage suffered, including magical damage (including pure magical weapon blows and spells), after all other damage calculations. In a Cold Rage the character is able to distinguish friend from foe and is not required to attack allies unless they threaten the character directly. They may use offensive powers such as Knock Back, but not other powers such as Monk Locational Curing or using a magical ring to Blink away.
+
+**Integration:** Update the Warrior Specialist description, the Warlock post-8th description and any purchases referencing Cold Rage; retain their original costs, availability and additional innate purchases. Replace the Basic Handbook Rages racial exception (Elves, faeries and Draves only) with the universal rule. Mystical Rages continues to extend other eligible rages to magic, but no longer provides that benefit specifically to Cold Rage, which already applies to magic. Preserve stacking and the revised 2027 rage caps (NR-0044); other rages are unchanged.
+
+**Cross-references — ability consistency audit:** NR-0045 Upper Arm Parry (The Wizards Grimoire); NR-0046 Foreleg Parry (The Wizards Grimoire); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0052 Recognise Spirit (Words From Above); NR-0060 Enhanced Reflexes (At the Sharp End).
+
 ### Oraculum Insight
 
 Target: `books/oraculum-insight/`
 
-*No proposals recorded yet.*
+**Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0056 Detect Possible Neuronic Activity (At the Sharp End).
 
 ### The Wizards Grimoire
 
@@ -1017,6 +1138,72 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Review notes:** Confirm availability, minimum casting cost and table.
 
+#### NR-0045 — Upper Arm Parry
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (Version A):** Reduces damage taken to upper arms from weapon blows with a physical component by 50% after Armour Class is counted. Does not stack with any other percentile damage reductions; otherwise as per Forearm Parry.
+
+**Integration:** Apply to Power Master, Table 10 (150 points); Monk (Table 7, 125 points) and Budoka (Table 8, 125 points) retain the En-Garde rule and its parent restrictions, including equipment, free movement and attached effects. No activation timer is added. The restriction on stacking with all damage reductions in the wizard version is replaced by the restriction on other percentile reductions only.
+
+#### NR-0046 — Foreleg Parry
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (Version A):** As per the Forearm Parry skill but operates from toes to knee. The character must be able to freely move their legs to use this skill, e.g. not under the effects of a Bind spell or similar.
+
+**Integration:** Power Master, Table 10 (160 points); retain Monk (Table 7, 120 points) and Budoka (Table 8, 150 points) as the reference versions. The inherited weapon-blow, physical-component, equipment and attached-effect restrictions continue to apply. No timer added.
+
+#### NR-0051 — Recognise Mana
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement:** This ability allows the user to identify magic in any creature or object at 1 inch range. If the target has a specific spell or spells present upon it, an exact mana level will be given in reply, and whether the magic is currently active or not. Innately magical creatures or objects, such as a wizard or magical sword, return “Artefact Level”, indicating that their magic is strong but not a fixed quantity as a spell is. The user must be susceptible to magic to use this ability.
+
+**Integration:** Use the same wording in wizard and scout entries; Power Master continues to reference the ordinary Wizard ability. Remove the scout “10+ mana” answer.
+
+#### NR-0054 — Greater Aware Meditation
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Shared description:** From Aware Meditation: May now choose to be active during meditation. However, the meditation will end if the character [uses their power as specified below], moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities in this state. In addition, the character may not leave the location in which the ability was triggered without breaking the meditation. A location in this case would be a 30-foot radius from the meditation point. Power regained may not exceed the system limit of 4 meditation increases (otherwise seen as ×5 meditation rate).
+
+| Book | Power-use termination clause | Table | Cost | Availability |
+|---|---|---:|---:|---|
+| The Wizards Grimoire | Casts a spell | 7 | +80 | Any 1st Class |
+| Words From Above | Casts a miracle | 7 | +80 | All 1st Class |
+| Oraculum Insight | Uses a psychic power | 8 | +80 | All 1st Class |
+| The Druids Way | Casts an evocation | 8 | +70 | Any |
+
+**Integration:** Substitute the indicated clause into the shared wording in each book. Read Glyphs remains an example of an allowed passive ability for wizards. A Druid version already exists under Greater Aware Med; rename to the full title and update it instead of adding a duplicate. No cost, eligibility or system-limit change.
+
+#### NR-0055 — Aware Meditation
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (wizard wording):** May perceive from eyes, make small movements, such as reading, eating and similar, and may elect to end meditation early. May not actively move around, use any in-game ability or speak without breaking the meditation.
+
+**Integration:** Use the identical wording for all four books. Preserve 60-point cost and existing tables and availability (Wizard/Priest T5, Neuronicist/Druid T7; any/all). Rename the Druid Aware Med entry to Aware Meditation; it already exists. The review instruction “Active med” is interpreted as Aware Meditation, the ability immediately following Greater Aware Meditation in the audit. Separate Basic Handbook travelling/active meditation system limit is unchanged.
+
+#### NR-0058 — Wither — common immunity
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed Onyx Wither description:** Causes the target limb to become withered and unusable for the duration. The limb is still present and as such can suffer damage. Immunity to Wither applies.
+
+**Shared immunity rule:** Immunity to Wither applies to all forms of Wither, irrespective of power base (spell, miracle, evocation or other Wither effect).
+
+**Integration:** The existing spirit and druid Wither already specify immunity. Add explicitly to the Onyx spell and the general Immunity to Wither table entry; derived effects such as The Limbs Fail inherit it. Other ranges, durations, target restrictions, cures and acquisition are unchanged.
+
+#### NR-0061 — Facility with Armour
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement:** May wear any magical heavy armour.
+
+**Integration:** Wizard/Warlock Table 4 (75 points; 1st Class Wizard or 1st Class Warlock). This replaces the restriction to magical master-crafted plate; no master-crafted requirement is included in the revised wording. The separate scout Facility with Armour remains as published.
+
+**Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0059 Breeze (The Druids Way); NR-0062 Cold Rage (En-Garde).
 
 ### Words From Above
 
@@ -1075,6 +1262,15 @@ Target: `books/words-from-above/`
 
 **Review notes:** Confirm scope and table.
 
+#### NR-0052 — Recognise Spirit
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Proposed replacement (priest wording):** This ability enables the user to discern if an object, item or creature is of a spiritual nature. The user does this by passing their empty weapon hand within one inch of the target. This ability can be used to determine whether a weapon is spiritual, or if a Rune of Power is still charged, etc. The only information gained by use of this ability at this stage is Yes or No, as to whether there is a spirit within 1 inch. If there is more than one spirit, this information is not revealed and there is still only a Yes answer. The user must be susceptible to spirits to use this ability.
+
+**Integration:** The Priest and scout descriptions match. Paladin Recognise Spirit retains its reference to the priestly ability. Alignment-specific Recognise Good/Evil Spirit are separate powers with their own range and verbal; retain these, subject to the common susceptibility rule.
+
+**Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0058 Wither — common immunity (The Wizards Grimoire).
 
 ## Guilds and faiths
 
@@ -1143,6 +1339,8 @@ Target: `books/cities-and-wilds/`
 ---
 
 ## Integration notes
+
+**Ability consistency audit — reviewer decisions requiring no mechanical amendment (17 December 2026):** Stop Bleeding; Magical Empower Weapon and Spiritual Empower Weapon; existing Recovery variants (only add the two rate upgrades in NR-0057); Defensive Technique; Displacement; Chosen of the Faithful. Retain these as printed. The review decisions in NR-0045–NR-0062 remain draft proposals for final review, not publication approval.
 
 Repository: https://github.com/christiffer/labyrinthe_books
 

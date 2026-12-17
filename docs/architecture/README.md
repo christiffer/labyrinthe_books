@@ -117,3 +117,39 @@ flowchart LR
 - **Contribution terms:** their wording needs The Labyrinthe Club's agreement before contributing is switched on (`SUGGEST_URL`).
 - **Privacy notice:** what the published notice says, and who answers requests about it.
 - **Depends on Rules in chat going live** (#508).
+
+## One site
+
+Milestone `one_site` ([product](../product/architecture/milestones.md#one-site)). The web site moves from GitHub Pages to the homelab, on the same origin as Rules in chat and Suggestions, so that a reader signs in once for the whole site and earlier editions stay online.
+
+```mermaid
+flowchart LR
+  subgraph CI["CI (GitHub Actions)"]
+    rel["release.yml"] --> zips["site-&lt;version&gt;.zip<br>(every full release)"]
+    zips --> img["Site image<br>latest at /, earlier at /vYY.MM.N/"]
+  end
+  img --> ghcr["GHCR"]
+  subgraph Homelab["Homelab Kubernetes (namespace labyrinthe)"]
+    ing["Traefik"] -- "/mcp" --> read["Chat server<br>MODE=read"]
+    ing -- "/contribute/" --> contrib["Chat server<br>MODE=contribute"]
+    ing -- "everything else" --> site["Site<br>(static file server)"]
+  end
+  ghcr --> site & read & contrib
+  reader["Reader's browser"] --> cf["Cloudflare<br>(TLS, cache)"] --> ing
+  pages["GitHub Pages<br>(redirects only)"] -. "same page and anchor" .-> cf
+```
+
+| Component | Page | Serves |
+| --- | --- | --- |
+| Site hosting | [site_hosting.md](site_hosting.md) | web site, signed in across the site, earlier editions, suggesting on the site, availability |
+
+### Principles
+1. **One origin.** The site, `/mcp` and `/contribute/` share `rules.christiffer.com`, so the session reaches every page and the contribute pages use the site's own styles.
+2. **Pages stay static and the same for everyone.** Who is signed in comes from one small, uncached call, so every page can be cached at the edge.
+3. **Still pulled, never pushed.** The site ships as an image, rolled out like the chat server's.
+
+### Decisions
+- **Host:** the homelab, accepting that a homelab outage takes reading the site down too. The PDFs stay on each GitHub release. When the service is official, it moves to a hosted VPS or similar.
+- **The old address** keeps a redirect site on GitHub Pages, which keeps each page and anchor.
+- **The site switches first.** The hostname goes public for the site alone, before the Club's formal agreement for chat. `/mcp` and `/contribute/` are routed only when each service goes public ([Site hosting](site_hosting.md#switching-over)).
+- **Earlier editions' PDFs** link to each release's assets on GitHub, not copies in the image.

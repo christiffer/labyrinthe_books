@@ -47,4 +47,5 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::site::signed_in`](../../site/signed_in.md): Signed in across the site (planned: One site)
 - [`labyrinthe::books::chat::connecting`](../../chat/connecting.md): Connecting an assistant (planned: Rules in chat)

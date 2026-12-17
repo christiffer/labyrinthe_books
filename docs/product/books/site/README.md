@@ -2,8 +2,8 @@
 fqn: labyrinthe::books::site
 title: Web site
 status: existing
-planned_changes: [rules_in_chat, suggestions]
-order: [navigation, search, speed]
+planned_changes: [rules_in_chat, suggestions, one_site]
+order: [navigation, search, speed, signed_in, editions]
 uses:
   - labyrinthe::books::content::catalogue
   - labyrinthe::books::presentation::entry_layouts
@@ -21,9 +21,9 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing · changes planned in Rules in chat · changes planned in Suggestions |
+| Status | Existing · changes planned in Rules in chat · changes planned in Suggestions · changes planned in One site |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::site::navigation`](navigation.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::speed`](speed.md) |
+| Sub-features | [`labyrinthe::books::site::navigation`](navigation.md)<br>[`labyrinthe::books::site::search`](search.md)<br>[`labyrinthe::books::site::speed`](speed.md)<br>[`labyrinthe::books::site::signed_in`](signed_in.md)<br>[`labyrinthe::books::site::editions`](editions.md) |
 
 ## Overview
 
@@ -39,6 +39,8 @@ Every book online, readable on a phone, updated with each release.
 2. A new book appears on the site with no extra work.
 3. *Planned in Rules in chat:* The site explains how to connect a chat assistant to the rules.
 4. *Planned in Suggestions:* Each entry and text section offers "Suggest an edit".
+5. *Planned in One site:* The site, Rules in chat and Suggestions share one address, and the place that serves them. When that place is down, all three are down together; each release's printed books stay downloadable from the release itself.
+6. *Planned in One site:* The site's address moves once, and its old address sends every page, and every link to a passage, to the same page and passage at the new one.
 
 ## Uses
 

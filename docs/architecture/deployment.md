@@ -50,6 +50,8 @@ The image's package is **public**, like the repository, the site and the PDFs, w
 - Going public is then `public: true` in `network.yaml` and a `tofu apply` for the proxied DNS record.
 
 ## Exposure and TLS
+*Planned in One site:* the web site moves here too, on the same hostname, with its own Deployment beside the server's, in the namespace renamed `labyrinthe`. The hostname then goes public for the site before the Club's agreement, and the `/mcp` and `/contribute/` routes are added only when each service goes public. See [Site hosting](site_hosting.md#switching-over).
+
 Through the existing **Cloudflare Tunnel**: player's assistant → Cloudflare (TLS, DDoS protection) → cloudflared → Traefik (an HTTP entrypoint only cloudflared can reach) → the server. TLS ends at Cloudflare's edge, as for the homelab's other public services, so the server needs no certificate. The hostname is **`rules.christiffer.com`**, one level under `christiffer.com`, which Cloudflare's Universal SSL covers. It moves to a domain of the Club's later: a second hostname on the same tunnel, with the old one kept as an alias so connected assistants keep working. It is proxied, so the home IP isn't exposed.
 
 Cloudflare's own rate limiting or WAF rules could later move the fair-use limits to the edge. The Traefik middleware is enough to start.

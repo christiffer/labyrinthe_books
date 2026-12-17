@@ -3,6 +3,7 @@ fqn: labyrinthe::books::suggestions::on_the_site
 title: Suggesting on the site
 status: planned
 milestone: suggestions
+planned_changes: [one_site]
 uses:
   - labyrinthe::books::site
   - labyrinthe::books::suggestions::accounts
@@ -21,7 +22,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Suggestions |
+| Status | Planned · Suggestions · changes planned in One site |
 | Parent | [`labyrinthe::books::suggestions`](README.md) |
 
 ## Overview
@@ -38,6 +39,8 @@ Each entry and text section on the site has a "Suggest an edit" link. It opens t
 2. The preview shows the new wording with its paragraphs, bold and italics, close to how the site prints it. Pointers to other passages and text shared from another passage are marked in it rather than live.
 3. Where a passage can't be edited, the link offers a report instead.
 4. A passage opened from an older release of the site opens as the current release prints it, and says so, asking the contributor to check it is the passage they meant.
+5. *Planned in One site:* A passage opened from an earlier edition that is still online is matched in the latest release by that edition, and only a passage the latest release no longer has asks the contributor to check.
+6. *Planned in One site:* The editor and its preview look like the site: the same lettering, colours and layout.
 
 ## Uses
 
@@ -60,4 +63,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::site::signed_in`](../site/signed_in.md): Signed in across the site (planned: One site)

@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.20 · December 2026**
+**Working draft 0.21 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -12,7 +12,7 @@ A separate working book for proposed rules, additions, amendments and clarificat
 - Submit wording, screenshots, tables or notes; record the original source and retain it for verification.
 - Put each proposal under the book it belongs to. If it affects multiple books, keep one master proposal and cross-reference its ID in the other sections.
 - Preserve the proposed rules in full, including costs, levels, limits, exceptions and mechanical effects. Mark any unreadable or uncertain values for checking; never guess. Non-standard character-specific applications are evidence for proposals, not blanket approval. The photographed applications require the character to be named before use. Dashes in the transcribed tables indicate an unstated field, not unlimited purchases.
-- For amendments, identify the existing rule and specify whether the text is inserted, replaced or removed. Cite the target chapter, heading and repository path once known.
+- Show the existing published rule immediately before the complete proposed rule, using the destination book's own format (including ability tables, power statistics, costs and availability). Repeat the comparison for each affected book. For a genuinely new entry, label it as an addition; do not invent existing wording. Cite the published source and keep implementation notes separate.
 - Check the proposal against existing rules, related abilities, terminology, duplicated/shared content and applicable data schemas.
 - Do not treat an editorial check or a GitHub pull request as rules approval. Record named Labyrinthe Club approval, date and the exact approved revision.
 - Once approved, prepare a separate integration pull request against the current official source, validate the build, and record the merged commit and release when published.
@@ -43,13 +43,17 @@ Copy this under the appropriate book section for each distinct proposal.
 - **Target chapter / heading / repository file:**
 - **Cross-references / affected books:**
 
-**Proposed rule wording**
+**Existing rule**
 
-[Insert the complete rule, using the target book's normal terminology and table structure.]
+[Reproduce the published entry in its normal book format, including metadata, and cite the source. For additions, state that there is no replacement wording.]
 
-**Existing wording and integration instruction (if applicable)**
+**Proposed rule**
 
-[Specify what is new, replaced or removed, and exactly where.]
+[Show the complete proposed entry in the same book format. Repeat for each affected variant.]
+
+**Integration instruction**
+
+[Specify exactly where the rule is inserted, replaced or removed.]
 
 **Questions / consistency checks / reviewer comments**
 
@@ -194,7 +198,13 @@ Target: `books/basic-handbook/`
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Shared rule:** Recognise abilities are supernatural abilities of their relevant power base. A character must be susceptible to the relevant power base to use a Recognise ability of that type. For example, a character immune to spirits cannot use Recognise Spirit.
+**Existing rule — At the Sharp End, Specialist Scout Skills** ([source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#specialist-scout-skills))
+
+Recognise abilities require the user to be susceptible to that power base, so a player who is immune to spirits cannot use [Recognise Spirit](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#recognise-spirit).
+
+**Proposed rule — Basic Handbook, shared Recognise rules**
+
+Recognise abilities are supernatural abilities of their relevant power base. A character must be susceptible to the relevant power base to use a Recognise ability of that type. For example, a character immune to spirits cannot use Recognise Spirit.
 
 **Integration:** Apply to all Recognise abilities, including mana, spirit, Earthpower, neuronics and alignment-specific Recognise Spirit abilities. Add to the common rules and include the same condition in class-specific descriptions or explicit cross-references. This extends the existing scout specialist rule universally; retain all existing ranges, gestures, results and costs except where amended separately.
 
@@ -204,7 +214,19 @@ Target: `books/basic-handbook/`
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Proposed clarification — Appendix IV: Definitions, Durations:** Unless a different duration is specifically stated, all durational abilities last 5 minutes. If a durational ability has no duration listed in its description, its duration is therefore 5 minutes from activation. A durational ability includes any and all effects which the character must activate. Explicitly instant, permanent, passive or at-will effects which do not have a limited duration are not converted into five-minute effects merely because they have no duration listed.
+**Durations — Basic Handbook, p30**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#durations))
+
+**Durations**
+
+Unless specifically stated, all durational abilities last 5 minutes. A durational ability includes any and all effects that the character must ‘activate’.
+
+**Proposed rule**
+
+**Durations**
+
+Unless a different duration is specifically stated, all durational abilities last 5 minutes. If a durational ability has no duration listed in its description, its duration is therefore 5 minutes from activation. A durational ability includes any and all effects which the character must activate. Explicitly instant, permanent, passive or at-will effects which do not have a limited duration are not converted into five-minute effects merely because they have no duration listed.
 
 **Integration:** The Basic Handbook already has this rule (“Unless specifically stated, all durational abilities last 5 minutes”); clarify that an omitted duration defaults to five minutes rather than adding a duplicate rule. Specific durations and exceptions take precedence.
 
@@ -212,7 +234,11 @@ Target: `books/basic-handbook/`
 
 **Draft · Revision 1 · Amendment to Basic Handbook, Appendix IV: Definitions — Dead Bodies and Death.** Source: reviewer decision supplied 17 December 2026; reconciles the Basic Handbook (p30) with Words From Above (p56), edition 26.12.17. Final review and Club sign-off pending.
 
-**Proposed replacement:**
+**Existing rule — Dead Bodies and Death** ([Basic Handbook p30](https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#dead-bodies-and-death))
+
+If a person was slain by Touch of Death or some other non-standard effect which utterly destroys the spirit, there is no spirit remaining above the body and it is not recently-dead.
+
+**Proposed rule — Dead Bodies and Death**
 
 If a person is slain outright by a Touch of Death miracle cast with its full verbal, or by another effect which utterly destroys the spirit, there is no spirit remaining above the body and the body is not considered recently-dead. The victim cannot be restored to life.
 
@@ -227,6 +253,10 @@ Target: `books/evolution-classes/`
 #### NR-0004 — Radiate Benefits
 
 **Draft · Revision 3 · Evolution (Classes) — Post-8th Abilities for All or Most.** Sources: *Radiated Benefits.pdf*, p. 1, headed “2019 Xmas Lucky Dip”, and photographed “2018 Xmas Lucky Dip” application shared 15 December 2026. Both use the heading **Radiate Benefits**. Shared abilities are listed once; the 2018 sheet adds I armour their spirit and They give me Power.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 Select the specific guild to which each purchase applies. These abilities function only while the purchasing character is on dungeon. The sheet states: “It is not possible to purchase the abilities multiple times, but purchases could be for different guilds.”
 
@@ -258,6 +288,21 @@ Select the specific guild to which each purchase applies. These abilities functi
 #### NR-0007 — Arch-Mage
 
 **Draft · Revision 2 · Extension to Multi-Class Options.** Sources: photographed non-standard abilities/class application, shared 15 December 2026; revised proposal supplied 16 December 2026. The published Arch-Mage currently ends at level 6.
+
+**Existing rule — levels 1–6 (unchanged)** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#arch-mage))
+
+The Archmage class is a simple progression along the path of magical power, as wizards train their minds to bend greater amounts of power to their will. The mana gained from this class is not cumulative with mana gained from any other multi-class. This class may be purchased by any Wizard, including High Wizard.
+
+| Level | Description |
+|---|---|
+| 1 | +6 mana, or 8 mana of innates |
+| 2 | +12 mana (total), or 16 mana of innates. |
+| 3 | +18 mana (total), or 24 mana of innates. +1 level for casting spells. |
+| 4 | +24 mana (total), or 32 Mana of innates. |
+| 5 | +30 mana (total), or 40 Mana of innates. |
+| 6 | +36 mana (total), or 48 mana of innates. +2 levels for casting spells (total). |
+
+**Proposed additions / wording**
 
 ##### Option A — Original photographed proposal
 
@@ -295,6 +340,27 @@ Mana and innates progress as per levels 1–6.
 
 **Draft · Revision 1 · Alternative extension to Multi-Class Options.** Source: proposal supplied 16 December 2026. Target: `books/evolution-classes/data/multiclass_options/devout_priest.yaml`. This is an additional option for review, not a replacement for existing rules or other proposals.
 
+**Existing rule — levels 1–6 (unchanged)** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#devout-priest))
+
+Priests, like other groups, have varying degrees of dedication to their beliefs. By entering deep meditation and reflection on the cause of their faith a few priests will start to form a stronger link with their patron, the strongest links being formed by the most devout followers. Those who are most devout in their beliefs are called Devout Priests, and are favoured by their gods - their spiritual power is greater than others.
+
+This class is available to any 1st class priest bar Spirit Warriors or Wayfinders.
+
+| Level | Description |
+|---|---|
+| 1 | +3 spirits (these spirits do not stack with those granted by any other multi-class), or 4 spirits worth of innates. |
+| 2 | +6 spirits total, or 8 spirits worth of innates total. |
+| 3 | +9 spirits total, or 12 spirits worth of innates total. |
+| 4 | +12 spirits total, or 16 spirits worth of innates total. |
+| 5 | +15 spirits total, or 20 spirits worth of innates total. |
+| 6 | +18 spirits total, or 24 spirits worth of innates total. +1 stacking grade of meditation. |
+
+**Post 6th:**
+
+May buy innates of published Advanced Miracles at 10 points per spirit point.
+
+**Proposed additions / wording**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Spirits gained per level of Devout Priest increase from 3 to 4. Gains 1 additional spirit per level of the base priest class. | — |
@@ -310,6 +376,10 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | One-handed B class | Whilst wielding a weapon in one hand and nothing system-relevant in the other, the weapon counts as B class. | — | 40 |
@@ -319,6 +389,10 @@ May rebuy extra levels of spirits for Devout Priest.
 #### NR-0026 — Head armour calculation
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
@@ -330,6 +404,10 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Learning using a make slot | May use a make slot to learn a spell, miracle or evocation using the Thaumaturgy cost reduction. | — | 40 |
@@ -340,15 +418,29 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Draft · Revision 1 · Relocation of existing ability.** Source: proposal supplied 16 December 2026.
 
+**Woven Robes — The Druids Way, Table 1, p85**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#woven-robes))
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Woven Robes | Move the existing Woven Robes ability from The Druids Way to the All Tables, retaining its existing wording. | — | 60 |
+| Woven Robes | If wearing thick long robes has PAC 1, non stacking with any armour. Specifically this ability is useable by High Druids & Samila, who can not normally wear armour. If these robes are of sufficiently high quality and visually impressive, they may count as Master Crafted (thus granting an extra +2 PAC), at the referee’s discretion. Armour cards for these robes must be purchased as normal armour, but they have only 3 adventure uses, 6 if master crafted. | Any | 60pts |
+
+**Proposed rule** — Evolution (Classes), destination table to confirm
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Woven Robes | If wearing thick long robes has PAC 1, non stacking with any armour. Specifically this ability is useable by High Druids & Samila, who can not normally wear armour. If these robes are of sufficiently high quality and visually impressive, they may count as Master Crafted (thus granting an extra +2 PAC), at the referee’s discretion. Armour cards for these robes must be purchased as normal armour, but they have only 3 adventure uses, 6 if master crafted. | Any (proposed All Tables) | 60pts |
 
 **Review notes:** Relocation, not an additional duplicate ability. Cross-reference The Druids Way; confirm destination table and availability.
 
 #### NR-0029 — Rebirth — retained teaching materials
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
@@ -359,6 +451,10 @@ May rebuy extra levels of spirits for Devout Priest.
 #### NR-0035 — DAC conversion to worn armour
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
@@ -377,6 +473,10 @@ Target: `books/evolution-races/`
 #### NR-0001 — Bronze Golem
 
 **Draft · Revision 1 · Addition to Multi-Race Options.** Source: *7+8 Bronze Golem.pdf*, p. 1, non-standard multi-race points application. The form requires the character to be named on the sheet before use. No general publication sign-off recorded.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -399,6 +499,10 @@ Target: `books/evolution-races/`
 #### NR-0002 — Great Ogre
 
 **Draft · Revision 1 · Addition to Multi-Race Options.** Source: *7+8 Great Ogre.pdf*, p. 1, non-standard multi-race points application. The form requires the character to be named on the sheet before use. No general publication sign-off recorded.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -423,6 +527,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Addition to Multi-Race Options.** Source: *7+8 Fire Demon.pdf*, p. 1. Non-standard points application; the character must be noted on the sheet before use.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | **Infernal Fires:** May convert racial Fire Demon innates into a pool of mantic power equal to their total mana cost. The level 4 Aura does not convert. Use this pool to cast standard red spells mantically without casting damage. **Embrace the Fire:** “¼ levels” — as the Red Power master ability Self Heal, including the need for fire. (100,1) | +500 |
@@ -444,6 +552,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Elder Fey application shared 15 December 2026. Published race ends at level 6 (edition 26.12.17, p. 157).
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Gains ½ effect from baneful flesh-and-blood effects. Gains an extra Minor Talent; it cannot be from an area in which a Minor Talent is already owned. | +200 |
@@ -463,6 +575,10 @@ Target: `books/evolution-races/`
 #### NR-0009 — Shadow Demon (Shadow Daimon)
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Shadow Demon application shared 15 December 2026. Published title is Shadow Daimon, which ends at level 6 (edition 26.12.17, p. 172).
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -487,6 +603,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Snaga Hai application shared 15 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Disease from Blade Licks now functions as the miracle Black Death. From Sense Motion, gains Wanderer's Hunch except in daylight or supernatural light. Immunity to baneful diseases as Ratfolk. | +275 |
@@ -505,6 +625,10 @@ Target: `books/evolution-races/`
 #### NR-0011 — High Elf
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard High Elf application shared 15 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -525,6 +649,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Angel of War application shared 15 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Immunity to ageing. Weapons from level 6 now grant +1 Max Damage versus evil; this does not stack with Adrenal Surge, Holy Fury or similar temporary increases. | +200 |
@@ -541,6 +669,10 @@ Target: `books/evolution-races/`
 #### NR-0013 — Winter Barbarian
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Winter Barbarian application shared 15 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -560,6 +692,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Aligned Elf application shared 15 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Gains a third set of elven innates, affected by double and triple innates. Must be of the appropriate alignment and the colour may not be opposite to any held. | +175 |
@@ -577,6 +713,10 @@ Target: `books/evolution-races/`
 #### NR-0016 — Rock Troll
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Rock Troll points application shared 15 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -596,6 +736,10 @@ Target: `books/evolution-races/`
 #### NR-0017 — Iron Golem
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Iron Golem application shared 15 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -618,6 +762,10 @@ Target: `books/evolution-races/`
 #### NR-0018 — Stone Golem
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Stone Golem application shared 15 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -642,6 +790,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Ice Golem application shared 15 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Must have Fortitude. Worn armour partially melds with the golem and now grants innate PAC. Innate PAC (including armour via the above) now applies against all weapon blows (including pure). | +400 |
@@ -664,6 +816,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Ogre Magi points application shared 15 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Shatter Magic ¼ levels (90,2). **Static Charge:** 1/hour, instead of being harmed by an electrical attack (not a weapon blow), is healed an amount equal to the damage it would inflict before AC and resistances (e.g. 24/4 for a Lightning Bolt). | +200 |
@@ -683,6 +839,10 @@ Target: `books/evolution-races/`
 #### NR-0021 — Hob-Goblin
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Hob-Goblin points application shared 15 December 2026. The form requires the character to be named on the sheet before use. No general publication sign-off recorded.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -704,6 +864,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Uruk-Hai multi-race points application shared 16 December 2026. The form requires the character to be named on the sheet before use. No general publication sign-off recorded.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Life | Abilities | Cost |
 |---|---:|---|---:|
 | 7 | 75/25 | Gains Senseless Vision (as the Black Wizard tables ability). Innate PAC now applies against pure weapons and touch effects (e.g. Foul Touch), but not spells or miracles. | +200 |
@@ -724,6 +888,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Servant of the Spirits multi-race points application shared 16 December 2026. The character must be named on the sheet before use.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Gains Immunity to Ageing. Detect Lie now costs no life to use. Spiritual Psi-Scan may now be used at a range of 20 ft for 3 TBLP per use. | +150 |
@@ -741,6 +909,10 @@ Target: `books/evolution-races/`
 #### NR-0041 — Undead – Wraith
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Undead – Wraith multi-race points application shared 16 December 2026. The character must be named on the sheet before use.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -771,6 +943,10 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Extension to Multi-Race Options.** Source: photographed non-standard Angel of Mercy multi-race points application shared 16 December 2026. The character must be named on the sheet before use.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Gains Immunity to Ageing. Within 2 seconds of suffering an attack, may use racial Shield of the Angels and count as having it active for that attack. When used this way, the shield lasts only 30 seconds. This use is limited to once every 15 minutes. | +150 |
@@ -788,7 +964,15 @@ Target: `books/evolution-races/`
 
 **Draft · Revision 1 · Addition to Standard Races — Ancient Folk and post-8th abilities.** Source: *Ancient Folk Druid.pdf*, p. 1, 2018 Xmas Lucky Dip, supplied 17 December 2026.
 
-Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses the Ancient Folk Warrior Priest life scale.
+**Existing rule — Ancient Folk, class eligibility** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html#ancient-folk))
+
+Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Priests, Pure Priests or Sorcerers. They generally function in the same way as their Human equivalents except where described below – Ancient Folk have certain racial powers, and have lower life points than Humans. Ancient Folk priests may choose to join a Church or be a Hermit Priest as they wish. Ancient Folk must be C/N or Evil in alignment.
+
+**Proposed rule — Ancient Folk, class eligibility**
+
+Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Priests, Pure Priests, Sorcerers or Druids. They generally function in the same way as their Human equivalents except where described below – Ancient Folk have certain racial powers, and have lower life points than Humans. Ancient Folk priests may choose to join a Church or be a Hermit Priest as they wish. Ancient Folk must be C/N or Evil in alignment. An Ancient Folk Druid uses the Ancient Folk Warrior Priest life scale.
+
+**Proposed additions / wording**
 
 **Ward Pacts — Evolution (Races)**
 
@@ -808,7 +992,33 @@ Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses t
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared effect:** Instead of being slain by Avenging Spirit, the character is knocked unconscious for 5 minutes.
+**Resistance to Avenging Spirit — Evolution (Classes), Table 8, p21**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#resistance-avenging-spirit))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Resistance to Avenging Spirit | Instead of being slain you are only knocked unconscious for 5 minutes | ALL | 50 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Resistance to Avenging Spirit | Instead of being slain by Avenging Spirit, the character is knocked unconscious for 5 minutes. | ALL | 50 |
+
+**Resistance to Avenging Spirit — Evolution (Races), Table 8, p131**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html#resistance-to-avenging-spirit))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Resistance to Avenging Spirit | — | ALL Spiritless | 30 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Resistance to Avenging Spirit | Instead of being slain by Avenging Spirit, the character is knocked unconscious for 5 minutes. | ALL Spiritless | 30 |
 
 **Integration:** Add this description to the blank Spiritless Table 8 entry in Evolution (Races), using the effect already printed in Evolution (Classes). Retain different costs and availability: ALL 50 points; ALL Spiritless 30 points. Retain the Spiritless purchase rules, including loss of use without refund upon acquiring a spirit. Enhanced Avenging Spirit's separately stated effects are unchanged.
 
@@ -816,7 +1026,33 @@ Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses t
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared description:** Grants immunity to Level Drain, except from the character's own casting.
+**Immunity to Level Drain — Evolution (Classes), Table 3, p15**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#immunity-level-drain))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Level Drain | Except from own casting | ALL | 100 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Level Drain | Grants immunity to Level Drain, except from the character's own casting. | ALL | 100 |
+
+**Immunity to Level Drain — Evolution (Races), Table 3, p127**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html#immunity-to-level-drain))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Level Drain | — | ALL Spiritless | 80 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Level Drain | Grants immunity to Level Drain, except from the character's own casting. | ALL Spiritless | 80 |
 
 **Integration:** Amend the empty Spiritless Table 3 description to match the general Table 3 purchase, explicitly retaining the own-casting exception. Preserve costs (ALL 100 points; ALL Spiritless 80 points) and existing Spiritless restrictions. No change to the normal recovery of lost levels.
 
@@ -824,15 +1060,49 @@ Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses t
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared upgrade title:** Immunity to Stronghold of Good/Hatred.
+**Immunity to Stronghold of Good/Hatred — Evolution (Classes), Table 3, p13**
 
-**Shared description:** From Immunity to Protection from Spirits, gains immunity to Stronghold of Good/Hatred.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#immunity-stronghold-hatred))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Stronghold of Good/Hatred | From Immunity to Protection from Spirits | ALL | +30 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Stronghold of Good/Hatred. | From Immunity to Protection from Spirits, gains immunity to Stronghold of Good/Hatred. | ALL | +30 |
+
+**Immunity to Strongholds from Protections — Evolution (Races), Table 3, p127**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html#immunity-to-strongholds-from-protections))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Strongholds from Protections | — | ALL Spiritless | +20 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Stronghold of Good/Hatred. | From Immunity to Protection from Spirits, gains immunity to Stronghold of Good/Hatred. | ALL Spiritless | +20 |
 
 **Integration:** Replace the Spiritless Table 3 title “Immunity to Strongholds from Protections” and its empty description with the same wording as the general upgrade. Retain base Protection from Spirits immunity prices (ALL 60 points; ALL Spiritless 40 points) and upgrade prices (ALL +30 points; ALL Spiritless +20 points). No change to the base protection immunity or acquisition prerequisites.
 
 #### NR-0077 — Immunity to Bar Spirit — Spiritless
 
 **Draft · Revision 1 · Ability consistency audit amendment and addition.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Existing rule — Evolution (Races), Spiritless Table 3**
+
+No existing Spiritless purchase. The general purchase is shown for comparison.
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Bar Spirit | From Immunity to Strongholds gains immunity to Bar Spirit | ALL | +100 |
+
+**Proposed additions / wording**
 
 **Proposed new Spiritless Table 3 ability:**
 
@@ -853,6 +1123,10 @@ Target: `books/at-the-sharp-end/`
 #### NR-0014 — Orc Kallah — 2018 Lucky Dip
 
 **Draft · Revision 1 · Kallah class variant and post-8th abilities.** Source: photographed 2018 Xmas Lucky Dip application shared 15 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 Allows the player to start the following character at 4th level without the normal requirements of monster points/playing on a day, etc. Class: Kallah. Race: Orc. Life scale: as Orc Pathfinder. Notes: None.
 
@@ -886,6 +1160,10 @@ Allows the player to start the following character at 4th level without the norm
 #### NR-0023 — Scout subclasses — Xmas Points App 2014
 
 **Draft · Revision 1 · Addition to Scout subclass post-8th abilities.** Source: photographed Xmas Points App 2014 supplied 16 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 **Availability: First-class Scout subclasses only.**
 
@@ -928,6 +1206,10 @@ Allows the player to start the following character at 4th level without the norm
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Extended Trapwary | May use Trapwary (including Enhanced Trapwary) with any one-word, instant or snap-cast effect rather than only Jumps. | — | 75 |
@@ -938,7 +1220,45 @@ Allows the player to start the following character at 4th level without the norm
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Shared wording:** Requires 10 seconds' examination of a target at 1 inch range or less. Only works on flesh-and-blood targets (this does not include elvenkind). Reveals the extent of any injury currently suffered by the target, to the degree where the numerical amount of damage will be ascertained, and the user will be able to identify which locations are broken (below zero life points).
+**Tell Wounds — At the Sharp End, p32**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#tell-wounds))
+
+**Tell Wounds**
+
+Must have Self-Awareness standard skill. Gains Tell Wounds on any flesh-and-blood creature after 10 seconds inspection at 1” range.
+
+\*\*\*
+
+Skills requiring observation time, such as Assassin’s Eye and Judge Strength, require separate observation and the time is as such cumulative. The same is true for enhancements of these abilities.
+
+Recognise abilities require the user to be susceptible to that power base, so a player who is immune to spirits cannot use [Recognise Spirit](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#recognise-spirit).
+
+**Proposed rule**
+
+**Tell Wounds**
+
+Must have Self-Awareness standard skill. Requires 10 seconds' examination of a target at 1 inch range or less. Only works on flesh-and-blood targets (this does not include elvenkind). Reveals the extent of any injury currently suffered by the target, to the degree where the numerical amount of damage will be ascertained, and the user will be able to identify which locations are broken (below zero life points).
+
+\*\*\*
+
+Skills requiring observation time, such as Assassin’s Eye and Judge Strength, require separate observation and the time is as such cumulative. The same is true for enhancements of these abilities.
+
+Recognise abilities require the user to be susceptible to that power base, so a player who is immune to spirits cannot use [Recognise Spirit](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#recognise-spirit).
+
+**Tell Wounds — The Druids Way, p18**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/druid_skills.html#tell-wounds))
+
+**Tell Wounds**
+
+Requires 10 seconds examination of a target at 2” range or less. Only works on Flesh & Blood targets – this does not include elvenkind. Reveals the extent of any injury currently suffered by the target, to the degree where the numerical amount of damage will be ascertained, and the user will be able to identify which locations are “broken” (below zero life points).
+
+**Proposed rule**
+
+**Tell Wounds**
+
+Requires 10 seconds' examination of a target at 1 inch range or less. Only works on flesh-and-blood targets (this does not include elvenkind). Reveals the extent of any injury currently suffered by the target, to the degree where the numerical amount of damage will be ascertained, and the user will be able to identify which locations are broken (below zero life points).
 
 **Integration:** Use in the scout and druid skills. The scout retains the Self-Awareness standard skill prerequisite; the druid requires no new prerequisite. Retain the existing flesh-and-blood restriction and clarify elvenkind as in the druid wording. The distinct Silver magical spell Tell Wounds is unaffected.
 
@@ -946,9 +1266,32 @@ Allows the player to start the following character at 4th level without the norm
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement (Version B):** Range 60-foot radius. TBLP cost 1. Duration instant. Immunities: Neuronic Informational FX. The user can sense whether there is any source of neuronic power within 60 feet. They are not aware of the location, or how many such sources there are; only a Yes or No answer is received.
+**Detect Possible Neuronic Activity — At the Sharp End, p30**
 
-**Scout progression:** If this skill is taken, it may be skipped when buying the Passive Neuronics Tree.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#detect-possible-neuronic-activity))
+
+**Detect Possible Neuronic Activity**
+
+This neuronic skill allows the pathfinder to sense whether there is any creature with psionic or neuronic abilities within a 60-foot radius. This will not tell him in which direction the creatures are or their number. The referee will only answer yes or no; they will not indicate a direction or distance. If this skill is taken, it may be skipped when buying the [Passive Neuronics Tree](https://christiffer.github.io/labyrinthe_books/oraculum-insight/trees.html#active-passive-neuronic-trees) (see Oraculum Insight for details).
+
+**Proposed rule**
+
+**Detect Possible Neuronic Activity**
+
+Range 60-foot radius. TBLP cost 1. Duration instant. Immunities: Neuronic Informational FX. The user can sense whether there is any source of neuronic power within 60 feet. They are not aware of the location, or how many such sources there are; only a Yes or No answer is received.
+
+If this skill is taken, it may be skipped when buying the Passive Neuronics Tree.
+
+**Reference — unchanged Oraculum Insight version**
+
+<!-- review-power -->
+**Range:** 60’ radius
+**TBLP:** 1
+**Duration:** Instant
+**Immunities:** Neuronic Informational FX
+
+The user can sense whether there is any source of neuronic power within 60’. They are not aware of the location, or how many such sources there are; only a Yes or No answer is received
+<!-- /review-power -->
 
 **Integration:** Match the Oraculum Insight wording, including cost in TBLP, immunity, range, duration and any-source scope; keep the scout-specific tree credit.
 
@@ -956,7 +1299,33 @@ Allows the player to start the following character at 4th level without the norm
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement (Warrior wording):** By means of rigorous training, the scout may learn greater agility in combat, thus giving them a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of Dexterity Armour Class available post-8th on Table 1 and may only be taken once. If the scout is a class which naturally gains innate DAC, this extra DAC will stack with the DAC that they already have. This skill is sometimes referred to as Dexterity Training.
+**Enhanced Reflexes — At the Sharp End, p30**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#enhanced-reflexes))
+
+**Enhanced Reflexes**
+
+As the Warrior specialist skill, granting +1 DAC. This is not cumulative with the Warrior skill if both are possessed, and it replaces the first point of Dexterity Armour Class available post-8th, negating the need to buy it.
+
+**Proposed rule**
+
+**Enhanced Reflexes**
+
+By means of rigorous training, the scout may learn greater agility in combat, thus giving them a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of Dexterity Armour Class available post-8th on Table 1 and may only be taken once. If the scout is a class which naturally gains innate DAC, this extra DAC will stack with the DAC that they already have. This skill is sometimes referred to as Dexterity Training. May only be taken once across versions/classes.
+
+**Enhanced Reflexes — En-Garde, p33**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#enhanced-reflexes))
+
+**Enhanced Reflexes**
+
+By means of rigorous training, the character may learn greater agility in combat, thus giving them a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of Dexterity Armour Class available post eighth on table one and may only be taken once. Note: If you are a class which naturally gains innate DAC, this extra DAC will stack with the DAC that you already have. This skill is sometimes referred to as Dexterity Training.
+
+**Proposed rule**
+
+**Enhanced Reflexes**
+
+By means of rigorous training, the warrior may learn greater agility in combat, thus giving them a bonus of +1 Dexterity Armour Class (DAC). This replaces the first point of Dexterity Armour Class available post-8th on Table 1 and may only be taken once. If the warrior is a class which naturally gains innate DAC, this extra DAC will stack with the DAC that they already have. This skill is sometimes referred to as Dexterity Training. May only be taken once across versions/classes.
 
 **Integration:** Use the identical description in the Warrior version with “warrior” in place of “scout”; the existing Forest Guardian version shares the Warrior source. State that the skill may only be taken once across versions/classes (the scout's existing non-stacking restriction). Retain acquisition and other DAC progressions.
 
@@ -981,6 +1350,10 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 
 **Draft · Revision 1 · Addition to post-8th abilities (Table 8, 1,001pts).** Source: proposal supplied 16 December 2026; based on priestly Pure Meditation.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Pure Meditation | When meditating for Earthpower, the base amount gained for a full hour is increased to 7 Earthpower. | ALL | 30 |
@@ -991,9 +1364,19 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 
 **Draft · Revision 1 · Amendment to existing post-8th ability (Table 10, 3,001pts).** Source: proposal supplied 16 December 2026; based on priestly Tripled Meditation Rate.
 
+**x3 Meditation Rate — The Druids Way, Table 10, p103**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#x3-meditation-rate))
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| ×3 Meditation Rate | From ×2 Meditation Rate for Earthpower: Now regains 3 Earthpower per 15 minutes of meditation. | 1st-class Druids only | +100 |
+| x3 Meditation Rate | From x2 meditation rate. | Any First Class | +100pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| x3 Meditation Rate | From ×2 Meditation Rate for Earthpower: Now regains 3 Earthpower per 15 minutes of meditation. | 1st-class Druids only | +100pts |
 
 **Review notes:** Replace the incomplete existing description in `books/druids-way/data/post_8th/table_10/x3_meditation_rate.yaml`; retain the Table 10 threshold and cost. Availability mirrors the priestly equivalent. Existing meditation system limits apply.
 
@@ -1001,7 +1384,65 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Common displacement wording:** One target within 20 feet of the caster is pushed back 20 feet by the force of wind. Strength does not alter the distance pushed.
+**Breeze — The Druids Way, p38**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#breeze))
+
+<!-- review-power -->
+**Level:** 3
+**Range:** 20’
+**Gesture:** Indicate target
+**Duration:** Instant
+**Pre Requisites:** Gust of Wind
+**Fields:** Spring, Skies, Keeper of the Winds
+**Verbal:** “Breeze”
+
+**Notes:** Causes one chosen target to suffer the effects of a Gust of Wind evocation.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3
+**Range:** 20’
+**Gesture:** Indicate target
+**Duration:** Instant
+**Pre Requisites:** Gust of Wind
+**Fields:** Spring, Skies, Keeper of the Winds
+**Verbal:** “Breeze”
+
+One target within 20 feet of the caster is pushed back 20 feet by the force of wind. Strength does not alter the distance pushed.
+<!-- /review-power -->
+
+**Breeze — The Wizards Grimoire, p129**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/advanced_grimoire.html#breeze))
+
+<!-- review-power -->
+**Level:** 3
+**Colour:** Blue
+**Range:** 20’
+**Duration:** Special
+**Verbal:** “By the Sylphs of Air… Breeze”
+
+**Description:** One target within 20’ of the caster is pushed back 20’ by the force of wind.
+
+**Note:** Immunity to Repels grants immunity to this effect.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3
+**Colour:** Blue
+**Range:** 20’
+**Duration:** Special
+**Verbal:** “By the Sylphs of Air… Breeze”
+
+One target within 20 feet of the caster is pushed back 20 feet by the force of wind. Strength does not alter the distance pushed.
+
+**Note:** Immunity to Repels grants immunity to this effect.
+<!-- /review-power -->
 
 **Integration:** Replace the Druid Breeze reference to Gust of Wind's displacement (30 feet, reduced to 15 feet by strength), with this wording. Use identical displacement in the Blue spell; retain its existing Immunity to Repels note. Retain existing spell/evocation levels, range, verbal, duration, fields and prerequisites. Gust of Wind itself is not changed. Druid Repel immunity was not specified by the reviewer and is left unchanged for final review.
 
@@ -1011,7 +1452,75 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared effect (Jump (Self), Wizard's Grimoire):** This ability allows the character to jump 20 feet forwards, 10 feet backwards or 15 feet upwards. It nominally takes two seconds to complete the jump, and Time Stop should generally be called. Jumping will generally allow those involved (bar the jumper) to perform one simple action such as a single blow, or use another instant ability which needs no verbal (just one ability — not a string of Neuronic Penetrations!), including speaking a single word. Complex actions will be disallowed by the referee.
+**Salmon Leap — The Druids Way, p39**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#salmon-leap))
+
+<!-- review-power -->
+**Level:** 3
+**Range:** Self
+**Gesture:** None
+**Duration:** Instant
+**Pre Requisites:** None
+**Fields:** Rivers
+**Verbal:** “With the powers of nature may I leap as a Salmon”
+
+**Notes:** This allows the caster to jump 20’ forward, 10’ backwards or 15’ upwards in Time Stop. Generally passing within reach of another character allows them to take one simple action.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3
+**Range:** Self
+**Gesture:** None
+**Duration:** Almost instant (nominally two seconds)
+**Pre Requisites:** None
+**Fields:** Rivers
+**Verbal:** “With the powers of nature may I leap as a Salmon”
+
+This ability allows the character to jump 20 feet forwards, 10 feet backwards or 15 feet upwards. It nominally takes two seconds to complete the jump, and Time Stop should generally be called. Jumping will generally allow those involved (bar the jumper) to perform one simple action such as a single blow, or use another instant ability which needs no verbal (just one ability — not a string of Neuronic Penetrations!), including speaking a single word. Complex actions will be disallowed by the referee.
+<!-- /review-power -->
+
+**Salmon Leap — En-Garde, Table 7, p57**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#salmon-leap))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Salmon Leap | 1/day. Effect as Jump (self) spell, but is a physical innate. | Warrior | 25pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Salmon Leap | 1/day. Physical innate. This ability allows the character to jump 20 feet forwards, 10 feet backwards or 15 feet upwards. It nominally takes two seconds to complete the jump, and Time Stop should generally be called. Jumping will generally allow those involved (bar the jumper) to perform one simple action such as a single blow, or use another instant ability which needs no verbal (just one ability — not a string of Neuronic Penetrations!), including speaking a single word. Complex actions will be disallowed by the referee. | Warrior | 25pts |
+
+**Athletic Training — En-Garde, p34**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#athletic-training))
+
+**Athletic Training**
+
+This skill grants the Warrior the ability to jump a large distance. Also found listed under the spell [Jump](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#jump-self), or [Salmon Leap](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#salmon-leap), the distance jumped cannot be more than 20’ forwards, 10’ backwards, or 15’ upwards. Jumping past a person will enable that person to take one swing at the jumper; simple actions or other ‘instant’ abilities which need no verbal can be used (just one ability – not a string of Neuronic Penetrations!) instead of a weapon swing, including speaking a single word. This ability is usable 2/day.
+
+**Proposed rule**
+
+**Athletic Training**
+
+This ability allows the character to jump 20 feet forwards, 10 feet backwards or 15 feet upwards. It nominally takes two seconds to complete the jump, and Time Stop should generally be called. Jumping will generally allow those involved (bar the jumper) to perform one simple action such as a single blow, or use another instant ability which needs no verbal (just one ability — not a string of Neuronic Penetrations!), including speaking a single word. Complex actions will be disallowed by the referee. This ability is usable 2/day.
+
+**Reference — Jump (Self), unchanged**
+
+<!-- review-power -->
+**Level:** 2
+**Colour:** Blue
+**Range:** Caster
+**Duration:** Almost Instant
+**Verbal:** “Sylphs of air take me there”
+
+**Description:** This spell allows the spell caster to jump 20' forwards, 10' backwards or 15' upwards. It nominally takes two seconds to complete the jump, and Time Stop should generally be called. “Jumping” will generally allow those involved (bar the Jumper) to perform one simple action such as a single blow or other 'instant' abilities which need no verbal can be used (just one ability - not a string of Neuronic Penetrations!), including speaking a single word. Complex actions will be disallowed by the ref!
+<!-- /review-power -->
 
 **Integration:** Use the Jump (Self) description for every Salmon Leap version and ordinary Jump-equivalent innate. The Druid Salmon Leap (Level 3, Self, Rivers, no gesture or prerequisite) retains its verbal and Earthpower nature; align its duration to almost instant (nominally two seconds). The Warrior Salmon Leap remains a physical innate 1/day, Table 7, 25 points; its second daily innate and all frequency and purchase restrictions remain unchanged. Align the description of Athletic Training and refer from Scout Athlete and Neuronic Leap to the same shared effect. Keep their existing usage, costs and power bases. Specific explicit modifiers (e.g. Giant Leap's doubled distance and Combat Agility's protection) still apply; do not remove their special rules.
 
@@ -1021,9 +1530,35 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Proposed title:** Flame Shower.
+**Shower of Flame — The Druids Way, p40**
 
-**Existing effect retained:** This evocation inflicts 18/3 natural fire damage (6 HTK). Innate PAC applies at 6/1 per point although the damage is physical fire only.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#shower-of-flame))
+
+<!-- review-power -->
+**Level:** 3
+**Range:** 20’
+**Gesture:** Point
+**Duration:** Instant
+**Pre Requisites:** Searing Flame
+**Fields:** Summer, Deserts
+**Verbal:** “Flames kindled by my call lash out now and strike this fool!”
+
+**Notes:** This evocation inflicts 18/3 natural fire damage (6 HTK). Innate PAC applies at 6/1 per point although the damage is physical fire only.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3
+**Range:** 20’
+**Gesture:** Point
+**Duration:** Instant
+**Pre Requisites:** Searing Flame
+**Fields:** Summer, Deserts
+**Verbal:** “Flames kindled by my call lash out now and strike this fool!”
+
+**Notes:** This evocation inflicts 18/3 natural fire damage (6 HTK). Innate PAC applies at 6/1 per point although the damage is physical fire only.
+<!-- /review-power -->
 
 **Integration:** Rename the Druid level 3 evocation and all references in field lists, aspects and other Druid abilities. Retain its 20-foot range, instant duration, Point gesture, Searing Flame prerequisite, Summer and Deserts fields and verbal. The Red advanced spell remains Shower of Flame, with its distinct multiple Fire Dart mechanic unchanged.
 
@@ -1036,6 +1571,10 @@ Target: `books/en-garde/`
 #### NR-0005 — Warrior subclasses – Lucky Dip Apps 2015
 
 **Draft · Revision 1 · Addition to warrior subclass post-8th abilities.**
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a repeatable purchase.
 
@@ -1080,6 +1619,10 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Fury Within — enhanced timed rage | The timed rage from Fury Within increases to a 33% rage. May stack a Cold Rage for a 50% rage or a Berserk Rage for a 66% rage. | — | 150 |
@@ -1090,9 +1633,19 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 
 **Draft · Revision 1 · Amendment to existing ability.** Source: proposal supplied 16 December 2026.
 
+**Master of Celerity — En-Garde, Table 3, p51**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#master-of-celerity~2))
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Master of Celerity | Change the availability of Master of Celerity from 1st class Warrior to 1st class Warrior subclass. | 1st class Warrior subclass | 200 |
+| Master of Celerity | All AC always applies vs. relevant weapons blows if the character is able to move his body by his own free will | 1st Class Warrior | 200pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Master of Celerity | All AC always applies vs. relevant weapons blows if the character is able to move his body by his own free will | 1st Class Warrior subclass | 200pts |
 
 **Review notes:** Amend existing ability; retain other wording. Confirm exact availability interpretation.
 
@@ -1100,6 +1653,20 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 #### NR-0044 — Damage Reductions: Changes for 2027
 
 **Draft · Revision 1 · Amendment to Damage Reductions and Resistance Levels.** Source: *Damage Reductions V3.docx*, supplied 17 December 2026. Proposed target: En-Garde, Appendix Three — Damage Reductions and Resistance Levels.
+
+**Existing rule — En-Garde, Appendix Three: Damage Reductions** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#damage-reductions))
+
+Apply relevant AC first, then numerical reductions, then fractional reductions, then percentile reductions.
+
+Multiple reductions of the same type do not stack unless explicitly stated.
+
+Resistances are distinct from damage reductions and may stack where applicable: for example, ½ effect magic and ½ effect fire can both apply to a magical fire blow, but ½ effect weapon blows does not stack with ½ effect fire.
+
+A reduction to weapon blows reduces only the blow’s damage; resolve any spell or effect delivered by the blow separately, using the relevant resistances.
+
+The only exception to this is the racial half effect of [Dwarves](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html#dwarves) and [Half-Elves](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html#half-elves-and-draves), which may provide an additional ½ effect to a pure weapon blow of the matching power base: the Dwarves' ½ effect from magic to a pure magical weapon blow, and the Half-Elves' ½ effect from spirits to a pure spiritual weapon blow.
+
+**Proposed additions / wording**
 
 ##### Background
 
@@ -1154,9 +1721,47 @@ Pre-Table 10 (3,001 points) characters can only use permanent numerical damage r
 
 **Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer clarification supplied 17 December 2026. Both versions remain distinct; Immunity to Accuracy applies to both. Final review and Club sign-off pending.
 
-**Version A — Archer specialist skill:** This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through), but it requires 5 seconds' concentration to perform. Immunity to Accuracy applies.
+**Accuracy — En-Garde, p34**
 
-**Version B — post-8th ability:** The first blow of combat negates the foe's PAC. Immunity to Accuracy applies.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#accuracy))
+
+**Accuracy**
+
+This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through) but it requires 5 seconds concentration to perform.
+
+**Proposed rule**
+
+**Accuracy**
+
+This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through), but it requires 5 seconds' concentration to perform. Immunity to Accuracy applies.
+
+**Accuracy — En-Garde, Table 7, p58**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#accuracy~2))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Accuracy | 1st blow of combat negates foes PAC. Immunity to Accuracy applies. | Warrior, Monk, Duellist | 50pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Accuracy | The first blow of combat negates the foe's PAC. Immunity to Accuracy applies. | Warrior, Monk, Duellist | 50pts |
+
+**Accuracy — At the Sharp End, Table 9, p82**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#accuracy))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Accuracy | 1st blow of combat negates foes PAC. Immunity to Accuracy applies. | Pathfinder, Assassin | 70pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Accuracy | The first blow of combat negates the foe's PAC. Immunity to Accuracy applies. | Pathfinder, Assassin | 70pts |
 
 **Integration:** Add the immunity clause to Version A in En-Garde. Retain the existing Version B wording in En-Garde (Warrior, Monk, Duellist; Table 7, 50 points) and At the Sharp End (Pathfinder, Assassin; Table 9, 70 points). Neither the first-blow condition nor the five-second concentration/arrow-only requirements are transferred between versions. Costs, availability and dependent abilities remain unchanged.
 
@@ -1164,9 +1769,61 @@ Pre-Table 10 (3,001 points) characters can only use permanent numerical damage r
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Tracking:** The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in natural environments, not towns and cities.
+**Tracking — En-Garde, p8**
 
-**Shadowing:** The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in urban or built-up environments, including tunnels and buildings, not natural environments.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#tracking))
+
+**Tracking**
+
+The Ranger can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at referee’s discretion, this skill can be used to provide further details, such as following a specific target’s trail. Its use requires slow and careful inspection of surrounding terrain, and will only work in ‘natural environments’ – not towns and cities for example.
+
+**Proposed rule**
+
+**Tracking**
+
+The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in natural environments, not towns and cities.
+
+**Tracking — At the Sharp End, p32**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#tracking))
+
+**Tracking**
+
+Allows the user to follow the tracks of creatures in outdoors, non-city environments. It is assumed that the owner of this skill will be able to recognise most common tracks automatically – unique and rare creatures will be identified at the ref’s discretion. This works as per the [ranger ability](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#tracking), although it can only be used in rural, outdoor environments.
+
+**Proposed rule**
+
+**Tracking**
+
+The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in natural environments, not towns and cities.
+
+**Shadowing — En-Garde, p34**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#shadowing))
+
+**Shadowing**
+
+This allows the user to follow the tracks of creatures in urban, built up environments or in tunnels or buildings. The user can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at referee’s discretion, this skill can be used to provide further details, such as following a specific target’s trail. Its use requires slow and careful inspection of surrounding area.
+
+**Proposed rule**
+
+**Shadowing**
+
+The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in urban or built-up environments, including tunnels and buildings, not natural environments.
+
+**Shadowing — At the Sharp End, p31**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#shadowing))
+
+**Shadowing**
+
+Allows the user to follow the tracks of creatures in urban, built-up environments or in tunnels or buildings. It is assumed that the owner of this skill will be able to recognise most common tracks automatically – unique and rare creatures will be identified at the ref’s discretion. This works as per the [Ranger ability](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#tracking), although it can only be used in urban or indoor environments.
+
+**Proposed rule**
+
+**Shadowing**
+
+The character can determine what kind of creatures frequent an area by the tracks that they have left behind. In some circumstances, at the referee's discretion, this skill can be used to provide further details, such as following a specific target's trail. Its use requires slow and careful inspection of the surrounding terrain, and will only work in urban or built-up environments, including tunnels and buildings, not natural environments.
 
 **Integration:** Replace both skills wherever described in the warrior and scout books with these parallel descriptions based on Ranger Tracking. No change to acquisition, costs or other named abilities.
 
@@ -1174,19 +1831,81 @@ Pre-Table 10 (3,001 points) characters can only use permanent numerical damage r
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Perception (Ranger):** Due to the Ranger's heightened senses, they can spot all forms of supernaturally hidden or chameleoned creatures, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+**Perception — En-Garde, p8**
 
-**Perception (Scout):** Due to the character's heightened senses, they can spot all forms of supernaturally hidden or chameleoned creatures, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#perception))
 
-**Supernatural Perception (Ranger):** Enables the Ranger to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon).
+**Perception**
 
-**Supernatural Perception (Scout):** Enables the character to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon).
+Due to the Ranger’s heightened senses they can spot all forms of supernaturally hidden / chameleoned targets, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+
+**Proposed rule**
+
+**Perception**
+
+Due to the Ranger's heightened senses, they can spot all forms of supernaturally hidden or chameleoned creatures, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+
+**Perception — At the Sharp End, p31**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#perception))
+
+**Perception**
+
+Allows the user to spot supernaturally hidden or chameleoned targets, including those using Invisibility, etc. This does not work on creatures that are actually ‘phys-rep’ hidden from sight! Nor does it work on non-supernaturally hidden creatures.
+
+**Proposed rule**
+
+**Perception**
+
+Due to the character's heightened senses, they can spot all forms of supernaturally hidden or chameleoned creatures, including those using Invisibility and similar. This does not work on normally concealed creatures, such as those actually physically hidden from sight or using physical powers.
+
+**Supernatural Perception — En-Garde, Table 1, p49**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#supernatural-perception))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Supernatural Perception | Enables Ranger to see creatures hiding by use of physical effects which mimic magical ones (e.g. non magical chameleon). | Ranger | +50pts* |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Supernatural Perception | Enables the Ranger to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon). | Ranger | +50pts* |
+
+**Supernatural Perception — At the Sharp End, Table 8, p80**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#supernatural-perception))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Supernatural Perception | From Perception specialist skill, is now able to use Perception versus any target, whether hidden supernaturally or physically from sight. | Any | +60pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Supernatural Perception | Enables the character to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon). | Any | +60pts |
 
 **Integration:** Retain existing costs, tables and acquisition (Ranger T1 +50*; scout T8 +60, from Perception). The ability wording is the same apart from Ranger/character. Druid and Samila references to Ranger Perception retain their natural-environment restriction. **Final-review check:** clarify whether physical hiding includes a genuinely out-of-sight phys-rep target, or only physical concealment abilities; no ability to see through walls is expressly granted.
 
 #### NR-0057 — Recovery — ×2 and ×3 rates
 
 **Draft · Revision 1 · Ability consistency audit amendment and additions.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+
+**Existing Recovery — En-Garde, Table 7** ([source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#recovery))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Recovery | With one hour’s rest may regain a used innate that is available as a standard specialist skill (e.g. Cold Rage War Cry, Salmon Leap). May not be done at the same time as any other med. | 1st Class Warrior Subclass | 60pts |
+
+**Existing Recovery — At the Sharp End, Table 7** ([source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#recovery))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Recovery | With one hour’s rest may regain a used innate that is available as a standard or specialist skill (e.g. Stealth or Salmon leap). May not be done at the same time as any other med. May not be used by Spies to regain neuronic innates. In the case of Flesh Mending, 6 points is regained in an hour. | Any 1st Class | 60pts |
+
+**Proposed additions / wording**
 
 The existing Recovery abilities remain unchanged. The following are proposed follow-on purchases and do not introduce new types of recoverable innate.
 
@@ -1201,7 +1920,69 @@ The existing Recovery abilities remain unchanged. The following are proposed fol
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement:** This ability allows the character to enter a Cold Rage once per day. For the next 5 minutes the character gains a 25% reduction in all damage suffered, including magical damage (including pure magical weapon blows and spells), after all other damage calculations. In a Cold Rage the character is able to distinguish friend from foe and is not required to attack allies unless they threaten the character directly. They may use offensive powers such as Knock Back, but not other powers such as Monk Locational Curing or using a magical ring to Blink away.
+**Cold Rage — En-Garde, p34**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#cold-rage-skill))
+
+**Cold Rage**
+
+This ability allows the Warrior to enter a Rage – such that for the next 5 minutes, the Warrior takes 25% less from any damage suffered – bar that suffered from purely magic weapons and magical spells. In a Cold Rage the Warrior is able to distinguish friend from foe and as such is not required to attack them. In a Cold Rage you may use ‘offensive powers’ such as Knock Back, but not other powers like Monk Locational Curing or using your magical ring to Blink away. This ability is usable 1/day.
+
+**Proposed rule**
+
+**Cold Rage**
+
+This ability allows the character to enter a Cold Rage once per day. For the next 5 minutes the character gains a 25% reduction in all damage suffered, including magical damage (including pure magical weapon blows and spells), after all other damage calculations. In a Cold Rage the character is able to distinguish friend from foe and is not required to attack allies unless they threaten the character directly. They may use offensive powers such as Knock Back, but not other powers such as Monk Locational Curing or using a magical ring to Blink away.
+
+**Cold Rage — The Wizards Grimoire, Table 7, p96**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/post_8th.html#cold-rage))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Cold Rage | As per the warrior ability: Gains a 25% reduction in damage suffered, after all other calculations. Cold Rages as standard do not apply against damage suffered from magic. | Warlock | 65pts* |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Cold Rage | As per the Warrior Cold Rage ability: 25% reduction in all damage suffered, including magical damage, after all other calculations. Lasts 5 minutes, 1/day per innate. | Warlock | 65pts* |
+
+**Rages — Basic Handbook, p38**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#rages))
+
+**Rages**
+
+Elves (and faeries & Draves) may apply Cold Rages to magical damage.
+
+In a Cold Rage, you are not required to attack allies unless they threaten you directly.
+
+In a Cold Rage, you may use 'offensive' powers, such as Plasmabolt or Hand of Purity. You may not use other powers, such as casting healing miracles, or Blinking away.
+
+**Proposed rule**
+
+**Rages**
+
+Cold Rages apply to all damage, including magical damage, for all races.
+
+In a Cold Rage, you are not required to attack allies unless they threaten you directly.
+
+In a Cold Rage, you may use 'offensive' powers, such as Plasmabolt or Hand of Purity. You may not use other powers, such as casting healing miracles, or Blinking away.
+
+**Mystical Rages — En-Garde, Table 9, p70**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#mystical-rages))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Mystical Rages | Any form of Rage, e.g. Cold, Berserk etc, that offers a % reduction, now applies versus magic. | Warrior Subclass | 60 pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Mystical Rages | Any form of Rage, e.g. Cold, Berserk etc, that offers a % reduction, now applies versus magic. Cold Rage already applies against magic without this purchase. | Warrior Subclass | 60 pts |
 
 **Integration:** Update the Warrior Specialist description, the Warlock post-8th description and any purchases referencing Cold Rage; retain their original costs, availability and additional innate purchases. Replace the Basic Handbook Rages racial exception (Elves, faeries and Draves only) with the universal rule. Mystical Rages continues to extend other eligible rages to magic, but no longer provides that benefit specifically to Cold Rage, which already applies to magic. Preserve stacking and the revised 2027 rage caps (NR-0044); other rages are unchanged.
 
@@ -1213,15 +1994,49 @@ The existing Recovery abilities remain unchanged. The following are proposed fol
 
 **Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Proposed title:** Armoured Defender.
+**Armoured Defence — En-Garde, Table 10, p73**
 
-**Existing effect retained:** Published Armour Masteries will now stack with published Distancing abilities to a maximum of 9 points off (not Knight’s Armour at this stage).
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#armoured-defence))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Armoured Defence | Published Armour Masteries will now stack with published Distancing abilities to a max of 9 points off (Not Knight’s Armour at this stage). | Post 6th Battlemaster or Armour Master | 200pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Armoured Defender | Published Armour Masteries will now stack with published Distancing abilities to a maximum of 9 points off (not Knight’s Armour at this stage). | Post 6th Battlemaster or Armour Master | 200pts |
+
+**Knight's Armour — En-Garde, Table 9, p70**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#knight-s-armour))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Knight's Armour | If wearing Heavy Armour then gains an additional 3 points of Armour Mastery vs. all blows, may not be used with Armoured Defence at this stage. | Battlemaster, 1st Class Warrior or 1st Class Cavalier | 300pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Knight's Armour | If wearing Heavy Armour then gains an additional 3 points of Armour Mastery vs. all blows, may not be used with Armoured Defender at this stage. | Battlemaster, 1st Class Warrior or 1st Class Cavalier | 300pts |
+
+**Champion’s Armour — En-Garde, Table 12, p77**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#champion-s-armour))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Champion’s Armour | Knight’s Armour may now be used in conjunction with Armoured Defence. | 6th Level Battlemaster | 50pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Champion’s Armour | Knight’s Armour may now be used in conjunction with Armoured Defender. | 6th Level Battlemaster | 50pts |
 
 **Integration:** Rename the En-Garde Table 10 ability (200 points, Post 6th Battlemaster or Armour Master) and update all references to this ability, including Knight’s Armour and Champion’s Armour. Leave the distinct Armour Master level 5 class benefit named Armoured Defence; its five-minute, once-per-day Rockskin-style weapon-blow reduction remains unchanged. No change to the En-Garde purchase's mechanics, eligibility, cost or activation rules.
-
-**Knight’s Armour — revised wording (Table 9, 300 points):** If wearing Heavy Armour then gains an additional 3 points of Armour Mastery vs. all blows, may not be used with Armoured Defender at this stage.
-
-**Champion’s Armour — revised wording (Table 12, 50 points):** Knight’s Armour may now be used in conjunction with Armoured Defender.
 
 Only the name reference changes in these two descriptions, confirmed by reviewer 17 December 2026.
 
@@ -1229,9 +2044,67 @@ Only the name reference changes in these two descriptions, confirmed by reviewer
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Proposed Paladin table ability:** Destroys one undead by touch. Only if the target is successfully destroyed does the user suffer 10 TBLP per level of the undead. If this damage kills the user, they die permanently. This damage may not be reduced by use of No Damage Casting abilities.
+**Hand of Purity — En-Garde, Table 8, p64**
 
-**Proposed miracle amendment:** The Hand of Purity miracle follows the table ability with the same success condition: the additional life cost is incurred only if the undead is successfully destroyed. Normal casting damage for spirits expended may still be resisted as normal and is payable under the normal casting rules. Retain the 30-second touch window and Dismiss Level 10 prerequisite.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#hand-of-purity))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Hand of Purity | Destroys 1 undead by touch with the user suffering 10 tblp per level of the undead. If the user dies, they die perm. This damage may not be reduced by use of “No Damage Casting” abilities. | Paladin | 75pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Hand of Purity | Destroys one undead by touch. Only if the target is successfully destroyed does the user suffer 10 TBLP per level of the undead. If this damage kills the user, they die permanently. This damage may not be reduced by use of No Damage Casting abilities. | Paladin | 75pts |
+
+**Hand Of Purity — Words From Above, p77**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#hand-of-purity))
+
+<!-- review-power -->
+**Level:** 6sp
+**Alignment:** Good
+**Sphere:** Major Dismissal
+**Range:** Touch
+**Duration:** 30 seconds
+**Gesture:** Touch Undead
+**Verbal:** “Undead spirit feel now the touch of (Priest’s Deity)... Hand of Purity.”
+
+This miracle functions in all manners as per the [Tables ability Hand of Purity](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#hand-of-purity):
+
+Destroys 1 undead by touch with the user suffering 10 tblp per level of the undead. If the user dies, they die perm. This damage may not be reduced by use of “No Damage Casting” abilities.
+
+The normal casting damage for spirits expended may be resisted as normal. Once the verbal is incanted the caster has 30 seconds to touch an undead.
+
+In order to acquire this miracle, the priest must first possess Dismiss Level 10.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 6sp
+**Alignment:** Good
+**Sphere:** Major Dismissal
+**Range:** Touch
+**Duration:** 30 seconds
+**Gesture:** Touch Undead
+**Verbal:** “Undead spirit feel now the touch of (Priest’s Deity)... Hand of Purity.”
+
+This miracle functions in all manners as per the [Tables ability Hand of Purity](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#hand-of-purity):
+
+Destroys one undead by touch. Only if the target is successfully destroyed does the user suffer 10 TBLP per level of the undead. If the user dies, they die perm. This damage may not be reduced by use of “No Damage Casting” abilities.
+
+The normal casting damage for spirits expended may be resisted as normal. Once the verbal is incanted the caster has 30 seconds to touch an undead.
+
+In order to acquire this miracle, the priest must first possess Dismiss Level 10.
+<!-- /review-power -->
+
+**Reference — Hand of Purification, unchanged**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Hand of Purification | Destroys one Undead by touch per day, costing the user 10 tblp per dismiss level of the undead. Should this damage kill the user, they die permanently and can only Rebirth. Damage is only suffered if the target dies. | ALL Goodly | 75pts* |
 
 **Integration:** Hand of Purification already expressly incurs its additional life cost only when the target dies; preserve that clause. Preserve each version's existing level measure (undead level vs dismiss level), frequency, acquisition, other restrictions and costs. The Paladin ability remains Table 8, 75 points; the miracle remains 6 spirits.
 
@@ -1249,7 +2122,105 @@ Target: `books/oraculum-insight/`
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: reviewer decision supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Proposed shared restriction:** Telekinesis cannot be used to wield a weapon.
+**Telekinesis — The Wizards Grimoire, p36**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#telekinesis))
+
+<!-- review-power -->
+**Level:** 3
+**Colour:** Blue
+**Range:** 20'
+**Duration:** 5 Minutes or until movement completed, whichever shorter
+**Verbal:** “Sylphs of air I conjure thee telekinesise that... to there”
+
+**Description:** This spell will move one object as directed by the caster. The force of the telekinesis equals the force the referee can exert with one hand. It cannot be used to wield a weapon effectively. It cannot pick up objects that contain a spirit. Only one Telekinesis may be cast upon one object or by a wizard at any one time.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3
+**Colour:** Blue
+**Range:** 20'
+**Duration:** 5 Minutes or until movement completed, whichever shorter
+**Verbal:** “Sylphs of air I conjure thee telekinesise that... to there”
+
+**Description:** This spell will move one object as directed by the caster. The force of the telekinesis equals the force the referee can exert with one hand. Telekinesis cannot be used to wield a weapon. It cannot pick up objects that contain a spirit. Only one Telekinesis may be cast upon one object or by a wizard at any one time.
+<!-- /review-power -->
+
+**Telekinesis — Oraculum Insight, p63**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#telekinesis))
+
+<!-- review-power -->
+**Range:** 20’
+**TBLP:** 9
+**Duration:** 5 Minutes
+**Immunities:** 
+
+One inanimate object within range is moved by the power of the user’s mind. The force of the telekinesis cannot exceed the amount of force the referee can exert with one hand, so some objects will be too heavy to move. The caster can move the target object as desired for the duration. Only one Telekinesis may be used at a time.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Range:** 20’
+**TBLP:** 9
+**Duration:** 5 Minutes
+**Immunities:** 
+
+One inanimate object within range is moved by the power of the user’s mind. The force of the telekinesis cannot exceed the amount of force the referee can exert with one hand, so some objects will be too heavy to move. The caster can move the target object as desired for the duration. Only one Telekinesis may be used at a time. Telekinesis cannot be used to wield a weapon.
+<!-- /review-power -->
+
+**Greater Telekinesis — The Wizards Grimoire, p129**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/advanced_grimoire.html#greater-telekinesis))
+
+<!-- review-power -->
+**Level:** 6
+**Colour:** Blue
+**Range:** Line Of Sight
+**Duration:** 5 Minutes
+**Verbal:** “By the powers of the princes of air, I telekinesise that ... to there!”
+
+**Description:** As Telekinesis, but is considered to have 2 grades of strength for moving objects. Can only be used on inanimate objects, or completely motionless animate targets.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 6
+**Colour:** Blue
+**Range:** Line Of Sight
+**Duration:** 5 Minutes
+**Verbal:** “By the powers of the princes of air, I telekinesise that ... to there!”
+
+**Description:** As Telekinesis, but is considered to have 2 grades of strength for moving objects. Can only be used on inanimate objects, or completely motionless animate targets. It cannot be used to wield a weapon.
+<!-- /review-power -->
+
+**Greater Telekinesis — Oraculum Insight, p48**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#greater-telekinesis))
+
+<!-- review-power -->
+**Range:** 20’
+**TBLP:** 12
+**Duration:** 5 Minutes
+**Immunities:** 
+
+Works in the same way as Telekinesis, allowing the user to move one object around within range. However the force is much stronger, allowing the user to exert two grades of strength on the object. It may be used to move creatures giving no resistance – either willing or unconscious/dead only.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Range:** 20’
+**TBLP:** 12
+**Duration:** 5 Minutes
+**Immunities:** 
+
+Works in the same way as Telekinesis, allowing the user to move one object around within range. However the force is much stronger, allowing the user to exert two grades of strength on the object. It may be used to move creatures giving no resistance – either willing or unconscious/dead only. It cannot be used to wield a weapon.
+<!-- /review-power -->
 
 **Integration:** Add the restriction explicitly to the neuronic Telekinesis description (Oraculum Insight, 9 TBLP, 20-foot range, 5 minutes). Replace “It cannot be used to wield a weapon effectively” in the Blue Telekinesis spell (Level 3, 20-foot range, 5 minutes or until movement completed, whichever is shorter) with the identical prohibition. Both Greater Telekinesis variants inherit this restriction, and Unseen Servant remains unable to fight. Moving or carrying an object is not the same as wielding it as a weapon; preserve existing object movement, strength, duration, target, concentration and purchase rules.
 
@@ -1265,6 +2236,10 @@ Target: `books/wizards-grimoire/`
 
 **Draft · Revision 1 · Wizard Status.** Source: photographed non-standard abilities/class application shared 15 December 2026. Replaces a published Wizard Status.
 
+**Existing rule — not located in the published source; comparison pending.**
+
+**Proposed rule**
+
 It is all about blowing things up, and it is never only meant to be the doors, but everyone inside as well.
 
 **Stage 1 — Cost: 60 · Table 1.** Gains 1 mana off directly damaging spells, or those spells that allow it (e.g. Chains of Fire). **Carrying On:** If casting a directly damaging spell, may cast the same spell at the same target using the spell's name as the verbal (e.g. Fire Blast). Must be cast within 2 seconds of the first casting.
@@ -1279,6 +2254,10 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Spell Reduction | Gains 1 mana off all spells. This stacks with Expertise. | — | 100 |
@@ -1289,7 +2268,19 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement (Version A):** Reduces damage taken to upper arms from weapon blows with a physical component by 50% after Armour Class is counted. Does not stack with any other percentile damage reductions; otherwise as per Forearm Parry.
+**Upper Arm Parry — The Wizards Grimoire, Table 10, p106**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/post_8th.html#upper-arm-parry))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Upper Arm Parry | This skill reduces damage taken to upper arms by 50% after armour class is counted. Does not stack with any other damage reductions; otherwise as per [Forearm Parry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#forearm-parry). | 1st Class Power Master | 150pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Upper Arm Parry | Reduces damage taken to upper arms from weapon blows with a physical component by 50% after Armour Class is counted. Does not stack with any other percentile damage reductions; otherwise as per Forearm Parry. | 1st Class Power Master | 150pts |
 
 **Integration:** Apply to Power Master, Table 10 (150 points); Monk (Table 7, 125 points) and Budoka (Table 8, 125 points) retain the En-Garde rule and its parent restrictions, including equipment, free movement and attached effects. No activation timer is added. The restriction on stacking with all damage reductions in the wizard version is replaced by the restriction on other percentile reductions only.
 
@@ -1297,7 +2288,19 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement (Version A):** As per the Forearm Parry skill but operates from toes to knee. The character must be able to freely move their legs to use this skill, e.g. not under the effects of a Bind spell or similar.
+**Foreleg Parry — The Wizards Grimoire, Table 10, p106**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/post_8th.html#foreleg-parry))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Foreleg Parry | As per [Forearm Parry](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#forearm-parry), the Monk skill, but allows weapon blows to be parried from toes to knee. | 1st Class Power Master | 160pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Foreleg Parry | As per the Forearm Parry skill but operates from toes to knee. The character must be able to freely move their legs to use this skill, e.g. not under the effects of a Bind spell or similar. | 1st Class Power Master | 160pts |
 
 **Integration:** Power Master, Table 10 (160 points); retain Monk (Table 7, 120 points) and Budoka (Table 8, 150 points) as the reference versions. The inherited weapon-blow, physical-component, equipment and attached-effect restrictions continue to apply. No timer added.
 
@@ -1305,7 +2308,33 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement:** This ability allows the user to identify magic in any creature or object at 1 inch range. If the target has a specific spell or spells present upon it, an exact mana level will be given in reply, and whether the magic is currently active or not. Innately magical creatures or objects, such as a wizard or magical sword, return “Artefact Level”, indicating that their magic is strong but not a fixed quantity as a spell is. The user must be susceptible to magic to use this ability.
+**Recognise Mana — The Wizards Grimoire, p17**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/intro.html#recognise-mana-ability))
+
+**Recognise Mana**
+
+This allows the wizard to discern if an item is magical or not. It has a 1" range, and allows the user to identify magic in any creature or object. If the target has a specific spell or spells present upon it, an exact mana level will be given in reply, and whether the magic is currently active or not. In the case of innately magical objects, such as a magical sword or a wizard, these are considered to be “Artefact Level”, indicating that their magic is strong but not a fixed quantity as a spell is.
+
+**Proposed rule**
+
+**Recognise Mana**
+
+This ability allows the user to identify magic in any creature or object at 1 inch range. If the target has a specific spell or spells present upon it, an exact mana level will be given in reply, and whether the magic is currently active or not. Innately magical creatures or objects, such as a wizard or magical sword, return “Artefact Level”, indicating that their magic is strong but not a fixed quantity as a spell is. The user must be susceptible to magic to use this ability.
+
+**Recognise Mana — At the Sharp End, p31**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#recognise-mana))
+
+**Recognise Mana**
+
+This skill is the same as the innate Wizard ability. It has a 1” range, and allows the user to identify magic in any creature or object. If the target has a specific spell or spells present upon it an exact mana level will be given in reply, and whether the magic is currently active or not. In the case of innately magical creatures or objects, such as a magical sword or a wizard, these are considered to be “10+” mana, indicating that their magic is strong but not a fixed quantity as a spell is.
+
+**Proposed rule**
+
+**Recognise Mana**
+
+This ability allows the user to identify magic in any creature or object at 1 inch range. If the target has a specific spell or spells present upon it, an exact mana level will be given in reply, and whether the magic is currently active or not. Innately magical creatures or objects, such as a wizard or magical sword, return “Artefact Level”, indicating that their magic is strong but not a fixed quantity as a spell is. The user must be susceptible to magic to use this ability.
 
 **Integration:** Use the same wording in wizard and scout entries; Power Master continues to reference the ordinary Wizard ability. Remove the scout “10+ mana” answer.
 
@@ -1313,14 +2342,61 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Shared description:** From Aware Meditation: May now choose to be active during meditation. However, the meditation will end if the character [uses their power as specified below], moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities in this state. In addition, the character may not leave the location in which the ability was triggered without breaking the meditation. A location in this case would be a 30-foot radius from the meditation point. Power regained may not exceed the system limit of 4 meditation increases (otherwise seen as ×5 meditation rate).
+**Greater Aware Meditation — The Wizards Grimoire, Table 7, p94**
 
-| Book | Power-use termination clause | Table | Cost | Availability |
-|---|---|---:|---:|---|
-| The Wizards Grimoire | Casts a spell | 7 | +80 | Any 1st Class |
-| Words From Above | Casts a miracle | 7 | +80 | All 1st Class |
-| Oraculum Insight | Uses a psychic power | 8 | +80 | All 1st Class |
-| The Druids Way | Casts an evocation | 8 | +70 | Any |
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/post_8th.html#greater-aware-meditation))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during meditation. However the meditation will end if the wizard casts another spell, moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities such as Read Glyphs in this state. In addition the Wizard may not leave the location in which the ability was triggered, without breaking the meditation. A location in this case would be a 30' radius from the meditation point. Mana gained may not exceed the system limit of 4 meditation increases (otherwise seen as x5 meditation rate). | 1st Class Any | +80pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during meditation. However, the meditation will end if the character casts a spell, moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities such as Read Glyphs in this state. In addition, the character may not leave the location in which the ability was triggered without breaking the meditation. A location in this case would be a 30-foot radius from the meditation point. Power regained may not exceed the system limit of 4 meditation increases (otherwise seen as ×5 meditation rate). | 1st Class Any | +80pts |
+
+**Greater Aware Meditation — Words From Above, Table 7, p154**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#greater-aware-meditation))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during spiritual mediation – However the meditation will end if the Priest casts another miracle, moves faster than a slow walk, makes an attack, uses any ability, or suffers any damage. In addition the Priest may not leave the location in which the ability was triggered, without breaking the meditation. A location in this case would be a 30’ radius from the mediation point. At any rate the meditation gained in this manner may not exceed x5 [+4 Increases]. | ALL 1st Class | +80pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during meditation. However, the meditation will end if the character casts a miracle, moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities in this state. In addition, the character may not leave the location in which the ability was triggered without breaking the meditation. A location in this case would be a 30-foot radius from the meditation point. Power regained may not exceed the system limit of 4 meditation increases (otherwise seen as ×5 meditation rate). | ALL 1st Class | +80pts |
+
+**Greater Aware Meditation — Oraculum Insight, Table 8, p72**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#greater-aware-meditation))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during meditation. However the meditation will end if the neuronicist casts another spell, moves faster than a slow walk, makes an attack, uses any ability, or suffers any damage. In addition the neuronicist may not leave the location in which the ability was triggered, without breaking the meditation. A location in this case would be a 30' radius from the meditation point. At any rate the meditation gained in this manner may not exceed x5 rate. | All 1st Class | +80pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during meditation. However, the meditation will end if the character uses a psychic power, moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities in this state. In addition, the character may not leave the location in which the ability was triggered without breaking the meditation. A location in this case would be a 30-foot radius from the meditation point. Power regained may not exceed the system limit of 4 meditation increases (otherwise seen as ×5 meditation rate). | All 1st Class | +80pts |
+
+**Greater Aware Med — The Druids Way, Table 8, p98**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#greater-aware-med))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Med | From [Aware Meditation](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#aware-med): The Druid may now move, talk, and perform mundane (not using any system ability) tasks while meditating. They may not move more than 30ft from where they began meditation. Any form of casting, combat, or use of a system ability breaks this. As per system limits no more than 4 increases may be applied when using Greater Aware meditation. | Any | +70pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Aware Meditation | From Aware Meditation: May now choose to be active during meditation. However, the meditation will end if the character casts an evocation, moves faster than a slow walk, makes an attack, or suffers any damage. They may talk and use passive abilities in this state. In addition, the character may not leave the location in which the ability was triggered without breaking the meditation. A location in this case would be a 30-foot radius from the meditation point. Power regained may not exceed the system limit of 4 meditation increases (otherwise seen as ×5 meditation rate). | Any | +70pts |
 
 **Integration:** Substitute the indicated clause into the shared wording in each book. Read Glyphs remains an example of an allowed passive ability for wizards. A Druid version already exists under Greater Aware Med; rename to the full title and update it instead of adding a duplicate. No cost, eligibility or system-limit change.
 
@@ -1328,7 +2404,61 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement (wizard wording):** May perceive from eyes, make small movements, such as reading, eating and similar, and may elect to end meditation early. May not actively move around, use any in-game ability or speak without breaking the meditation.
+**Aware Meditation — The Wizards Grimoire, Table 5, p90**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/post_8th.html#aware-meditation))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes, make small movements, such as reading, eating and similar and may elect to end meditation early. May not actively move around, use any in game ability or speak without breaking the meditation. | Any | 60pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes, make small movements, such as reading, eating and similar, and may elect to end meditation early. May not actively move around, use any in-game ability or speak without breaking the meditation. | Any | 60pts |
+
+**Aware Meditation — Words From Above, Table 5, p151**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#aware-meditation))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes and may elect to end meditation early. May perform simple tasks in this time that do not involve significant movement (Eat dinner, read etc.) but may not talk or move. | ALL | 60pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes, make small movements, such as reading, eating and similar, and may elect to end meditation early. May not actively move around, use any in-game ability or speak without breaking the meditation. | ALL | 60pts |
+
+**Aware Meditation — Oraculum Insight, Table 7, p71**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#aware-meditation))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes and may elect to end meditation early. May not actively move during meditation so make sure you are facing the right way at the beginning! | All | 60pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes, make small movements, such as reading, eating and similar, and may elect to end meditation early. May not actively move around, use any in-game ability or speak without breaking the meditation. | All | 60pts |
+
+**Aware Med — The Druids Way, Table 7, p97**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#aware-med))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Med | While meditating the Druid may keep their eyes open, and perform simple actions such as eating or reading, providing they remain broadly stationary. This does not allow speech or similar. | Any | 60pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Aware Meditation | May perceive from eyes, make small movements, such as reading, eating and similar, and may elect to end meditation early. May not actively move around, use any in-game ability or speak without breaking the meditation. | Any | 60pts |
 
 **Integration:** Use the identical wording for all four books. Preserve 60-point cost and existing tables and availability (Wizard/Priest T5, Neuronicist/Druid T7; any/all). Rename the Druid Aware Med entry to Aware Meditation; it already exists. The review instruction “Active med” is interpreted as Aware Meditation, the ability immediately following Greater Aware Meditation in the audit. Separate Basic Handbook travelling/active meditation system limit is unchanged.
 
@@ -1336,9 +2466,45 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed Onyx Wither description:** Causes the target limb to become withered and unusable for the duration. The limb is still present and as such can suffer damage. Immunity to Wither applies.
+**Wither — The Wizards Grimoire, p84**
 
-**Shared immunity rule:** Immunity to Wither applies to all forms of Wither, irrespective of power base (spell, miracle, evocation or other Wither effect).
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/new_colours.html#wither))
+
+<!-- review-power -->
+**Level:** 10
+**Colour:** Onyx
+**Range:** 20ft
+**Duration:** 5 minutes
+**Verbal:** “The onyx drake grips your …. let bones crumble and flesh wither”
+
+**Description:** Causes the target limb to become withered and unusable for the duration. The limb is still present and as such can suffer damage.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 10
+**Colour:** Onyx
+**Range:** 20ft
+**Duration:** 5 minutes
+**Verbal:** “The onyx drake grips your …. let bones crumble and flesh wither”
+
+Causes the target limb to become withered and unusable for the duration. The limb is still present and as such can suffer damage. Immunity to Wither applies.
+<!-- /review-power -->
+
+**Immunity to Wither — Evolution (Classes), Table 3, p14**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#immunity-wither))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Wither | — | ALL | 80 |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Wither | Immunity to Wither applies to all forms of Wither, irrespective of power base (spell, miracle, evocation or other Wither effect). | ALL | 80 |
 
 **Integration:** The existing spirit and druid Wither already specify immunity. Add explicitly to the Onyx spell and the general Immunity to Wither table entry; derived effects such as The Limbs Fail inherit it. Other ranges, durations, target restrictions, cures and acquisition are unchanged.
 
@@ -1346,7 +2512,19 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement:** May wear any magical heavy armour.
+**Facility with Armour — The Wizards Grimoire, Table 4, p89**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/post_8th.html#facility-with-armour))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Facility with Armour | May wear any magical master crafted plate armour. | 1st Class Wizard, 1st Class Warlock | 75pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Facility with Armour | May wear any magical heavy armour. | 1st Class Wizard, 1st Class Warlock | 75pts |
 
 **Integration:** Wizard/Warlock Table 4 (75 points; 1st Class Wizard or 1st Class Warlock). This replaces the restriction to magical master-crafted plate; no master-crafted requirement is included in the revised wording. The separate scout Facility with Armour remains as published.
 
@@ -1356,7 +2534,115 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared effect:** Chameleon (Self) lasts 5 minutes in all variations. The user blends into the background they stand against and cannot be seen by normal sight. The user must be standing against something for the ability to function. The effect ends immediately if the user moves or casts another power. The user remains physically present and may still be attacked by someone who observed them activate the ability and knows their location.
+**Chameleon (Self) — The Wizards Grimoire, p29**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self))
+
+<!-- review-power -->
+**Level:** 3
+**Colour:** Grey
+**Range:** Caster
+**Duration:** 5 Minutes
+**Verbal:** “May the elements grant me the power of chameleon.”
+
+**Description:** When cast the wizard blends into the background he stands against so that he cannot be seen by normal sight. He can however, be located by use of the Detect Magic spell etc.
+
+**Note:** The caster must be standing against something for the spell to function and the spell is broken if the wizard moves or casts another spell. It should be noted that the wizard is still there, however. Should he be observed casting the spell, he can still be attacked by a person who saw him cast the spell, as that person would know where they are...
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3
+**Colour:** Grey
+**Range:** Caster
+**Duration:** 5 Minutes
+**Verbal:** “May the elements grant me the power of chameleon.”
+
+Chameleon (Self) lasts 5 minutes in all variations. The user blends into the background they stand against and cannot be seen by normal sight. The user must be standing against something for the ability to function. The effect ends immediately if the user moves or casts another power. The user remains physically present and may still be attacked by someone who observed them activate the ability and knows their location. The user may be located by Detect Magic and similar.
+<!-- /review-power -->
+
+**Chameleon (Other) — The Wizards Grimoire, p43**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-other))
+
+<!-- review-power -->
+**Level:** 4
+**Colour:** Brown
+**Range:** Touch
+**Duration:** 5 Minutes
+**Verbal:** “May the gnomes of earth grant this person the powers of chameleon”
+
+**Description:** See grey spell [Chameleon (Self)](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self), except subject can only be hidden when surroundings are of stone, earth, etc.
+
+**Expertise:** This glyph may be cast for 3 mana when used on self.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 4
+**Colour:** Brown
+**Range:** Touch
+**Duration:** 5 Minutes
+**Verbal:** “May the gnomes of earth grant this person the powers of chameleon”
+
+As Chameleon (Self), except the subject can only be hidden when surroundings are of stone, earth, etc. The subject's movement or casting breaks the effect.
+
+**Expertise:** This glyph may be cast for 3 mana when used on self.
+<!-- /review-power -->
+
+**Chameleon — At the Sharp End, Table 9, p81**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#chameleon))
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Chameleon | Grants a non-supernatural Chameleon (self) once per day. | Any | 50pts* |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Chameleon | Grants a non-supernatural Chameleon (Self) once per day. Chameleon (Self) lasts 5 minutes in all variations. The user blends into the background they stand against and cannot be seen by normal sight. The user must be standing against something for the ability to function. The effect ends immediately if the user moves or casts another power. The user remains physically present and may still be attacked by someone who observed them activate the ability and knows their location. | Any | 50pts* |
+
+**Chameleon — Oraculum Insight, p46**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#chameleon))
+
+<!-- review-power -->
+**Range:** Self
+**TBLP:** 12
+**Duration:** 5 minutes
+**Immunities:** 
+
+The skill allows the neuronicist to alter his physical appearance such that he gains the benefits of a [Chameleon](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self), as per the 3mp grey spell. Since the user is altering himself, those unaffected by neuronics still cannot see the user.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Range:** Self
+**TBLP:** 12
+**Duration:** 5 minutes
+**Immunities:** 
+
+Chameleon (Self) lasts 5 minutes in all variations. The user blends into the background they stand against and cannot be seen by normal sight. The user must be standing against something for the ability to function. The effect ends immediately if the user moves or casts another power. The user remains physically present and may still be attacked by someone who observed them activate the ability and knows their location. The user is altering their physical appearance, so those unaffected by neuronics still cannot see the user.
+<!-- /review-power -->
+
+**Stealth — At the Sharp End, p27**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#stealth))
+
+**Stealth**
+
+The Pathfinder is naturally inclined to stealth and concealment. By dint of long practice, they may hide themselves as per a non-magical [Chameleon(s)](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self), once per day for each four skill levels or fraction thereof (so that with 5th level skill the user gains 2 innate Chameleons).
+
+**Proposed rule**
+
+**Stealth**
+
+The Pathfinder is naturally inclined to stealth and concealment. By dint of long practice, they may hide themselves as per a non-magical [Chameleon(s)](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self), once per day for each four skill levels or fraction thereof (so that with 5th level skill the user gains 2 innate Chameleons). Each innate lasts 5 minutes and is broken by movement or casting, unless explicitly modified by an enhancement.
 
 **Integration:** State the five-minute duration and movement/casting termination explicitly in the Grey spell, the scout non-supernatural Chameleon and Stealth, the Oraculum Chameleon (12 TBLP) and other Chameleon (Self) variants, including racial and environmental variants. Keep all variant-specific costs, frequencies, power bases, environmental restrictions and detection rules (for instance, the magical version can be located by Detect Magic, and immunity to neuronics alone does not reveal a neuronic Chameleon). Apply the same duration and termination to Chameleon (Other) through its reference to Chameleon (Self); subject movement or casting ends it, and its stone/earth surroundings restriction remains.
 
@@ -1370,7 +2656,61 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Proposed common effect (Self):** Confers PAC 6 on the caster for the duration. This PAC counts as innate PAC and is non-stacking with all other Armour Class.
+**Stoneskin (Self) — The Wizards Grimoire, p40**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#stoneskin-self))
+
+<!-- review-power -->
+**Level:** 2
+**Colour:** Brown
+**Range:** Caster
+**Duration:** 5 Minutes
+**Verbal:** “I call upon the gnomes of earth to imbue my skin with the strength of stone”
+
+**Description:** Confers PAC 6 on the spell caster, non-stacking with all other AC.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 2
+**Colour:** Brown
+**Range:** Caster
+**Duration:** 5 Minutes
+**Verbal:** “I call upon the gnomes of earth to imbue my skin with the strength of stone”
+
+Confers PAC 6 on the caster for the duration. This PAC counts as innate PAC and is non-stacking with all other Armour Class.
+<!-- /review-power -->
+
+**Stoneskin (Self) — The Druids Way, p37**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#stoneskin-self))
+
+<!-- review-power -->
+**Level:** 2
+**Range:** Self
+**Gesture:** Clench fists
+**Duration:** 5 minutes
+**Pre Requisites:** Barkskin
+**Fields:** Mountains, Father of the World
+**Verbal:** “May the strength of the mountains be mine”
+
+**Notes:** The caster gain PAC 6 for the duration. This PAC non-stacking with any other armour class, as per [Plate(s)](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#plate-self). However the armour class counts as innate PAC.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 2
+**Range:** Self
+**Gesture:** Clench fists
+**Duration:** 5 minutes
+**Pre Requisites:** Barkskin
+**Fields:** Mountains, Father of the World
+**Verbal:** “May the strength of the mountains be mine”
+
+Confers PAC 6 on the caster for the duration. This PAC counts as innate PAC and is non-stacking with all other Armour Class.
+<!-- /review-power -->
 
 **Integration:** Add the innate PAC classification to the Brown Stoneskin (Self) spell. Use the same effect in the Druid evocation, which already grants innate PAC. Stoneskin (Other) in each book inherits the effect, while retaining its own range, targeting and requirements. Greater Stone Skin retains its separately specified improvements and inherits the underlying innate PAC classification. No costs, timing, prerequisites or stacking limits are changed.
 
@@ -1378,11 +2718,55 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared duration:** Instant.
+**Forget — The Wizards Grimoire, p149**
 
-**Common effect:** The target instantly forgets the events of the preceding 30 seconds. This memory loss is permanent. Immunity to Forget applies.
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/advanced_grimoire.html#forget))
 
-**Magical variant:** Resistance to Ebony Mana reduces the amount of memory lost.
+<!-- review-power -->
+**Level:** 5
+**Colour:** Ebony
+**Range:** 20'
+**Duration:** 30 seconds – memory loss is permanent
+**Verbal:** “Let mist cloud thy thoughts... Forget!”
+
+**Description:** The target instantly forgets the events of the last 30 seconds, as per the neuronic power of the same name. Immunity to Forget applies and Resistance to Ebony Mana reduces the amount of memory lost.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 5
+**Colour:** Ebony
+**Range:** 20'
+**Duration:** Instant
+**Verbal:** “Let mist cloud thy thoughts... Forget!”
+
+The target instantly forgets the events of the preceding 30 seconds. This memory loss is permanent. Immunity to Forget applies. Resistance to Ebony Mana reduces the amount of memory lost.
+<!-- /review-power -->
+
+**Forget — Oraculum Insight, p47**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#forget))
+
+<!-- review-power -->
+**Range:** Line-of-sight
+**TBLP:** 9
+**Duration:** Instant
+**Immunities:** Forget
+
+One target forgets everything that has occurred in the last 30 seconds. This memory loss is permanent.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Range:** Line-of-sight
+**TBLP:** 9
+**Duration:** Instant
+**Immunities:** Forget
+
+The target instantly forgets the events of the preceding 30 seconds. This memory loss is permanent. Immunity to Forget applies.
+<!-- /review-power -->
 
 **Integration:** Amend the Ebony spell's duration header from “30 seconds – memory loss is permanent” to “Instant”. The neuronic power already specifies Instant; retain its line-of-sight range, 9 TBLP cost and immunities. Retain the spell's level 5 mana cost, 20-foot range, verbal and power-base resistance. The 30 seconds is a lookback window, not the effect's duration.
 
@@ -1396,15 +2780,23 @@ Target: `books/words-from-above/`
 
 **Draft · Revision 1 · New miracle and post-8th abilities.** Source: photographed Lucky Dip 2015 application supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 **Availability: First-class goodly priests only. This restriction applies to the miracle and every ability below.**
 
 ##### Armour of the Innocence (Major Healing)
 
-**Alignment:** Goodly. **Power:** 8th (12). **Range:** Self. **Duration:** 5 minutes.
-
-**Description & effect:** Enfolds the caster in the spirits of light, which tend to all wounds they suffer. This instantly heals all damage the caster suffers unless it is from a causing miracle. The miracle ends if the caster inflicts harm on any other being.
-
+<!-- review-power -->
+**Alignment:** Goodly
+**Power:** 8th (12)
+**Range:** Self
+**Duration:** 5 minutes
 **Verbal:** I call the spirits of light to watch over me and grant me thy protect. I go forth in peace and don the armour of the innocence.
+
+Enfolds the caster in the spirits of light, which tend to all wounds they suffer. This instantly heals all damage the caster suffers unless it is from a causing miracle. The miracle ends if the caster inflicts harm on any other being.
+<!-- /review-power -->
 
 ##### Table 5
 
@@ -1429,6 +2821,10 @@ Target: `books/words-from-above/`
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Miracle Reduction | Gains 1 spirit off all miracles. This stacks with the reduction gained from Spiritual X classes on miracles costing 5 or more spirits. | — | 100 |
@@ -1438,6 +2834,10 @@ Target: `books/words-from-above/`
 #### NR-0032 — Miracles retained on death
 
 **Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+
+**Existing rule:** New addition or extension; no replacement wording proposed.
+
+**Proposed rule**
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
@@ -1449,7 +2849,33 @@ Target: `books/words-from-above/`
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
 
-**Proposed replacement (priest wording):** This ability enables the user to discern if an object, item or creature is of a spiritual nature. The user does this by passing their empty weapon hand within one inch of the target. This ability can be used to determine whether a weapon is spiritual, or if a Rune of Power is still charged, etc. The only information gained by use of this ability at this stage is Yes or No, as to whether there is a spirit within 1 inch. If there is more than one spirit, this information is not revealed and there is still only a Yes answer. The user must be susceptible to spirits to use this ability.
+**Recognise Spirit — Words From Above, p14**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/words-from-above/innates.html#recognise-spirit))
+
+**Recognise Spirit**
+
+This ability enables a priest to discern if an object or item is of a spiritual nature. The priest does this by passing his empty weapon hand within one inch of the object or item. This ability can be used to determine whether a weapon is spiritual, or if a rune of power is still charged etc. The only information gained by use of this ability at this stage is Yes or No – as to whether there is a spirit within 1”. If there is more than one spirit, this information is not revealed and there is still only a Yes answer.
+
+**Proposed rule**
+
+**Recognise Spirit**
+
+This ability enables the user to discern if an object, item or creature is of a spiritual nature. The user does this by passing their empty weapon hand within one inch of the target. This ability can be used to determine whether a weapon is spiritual, or if a Rune of Power is still charged, etc. The only information gained by use of this ability at this stage is Yes or No, as to whether there is a spirit within 1 inch. If there is more than one spirit, this information is not revealed and there is still only a Yes answer. The user must be susceptible to spirits to use this ability.
+
+**Recognise Spirit — At the Sharp End, p31**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#recognise-spirit))
+
+**Recognise Spirit**
+
+This skill is the same as the innate Priest ability. It has a 1” range, and allows the user to identify whether any creature or object within range has a spirit. Unlike the Recognise Mana ability, only a Yes or No answer is gained from this ability without further enhancements.
+
+**Proposed rule**
+
+**Recognise Spirit**
+
+This ability enables the user to discern if an object, item or creature is of a spiritual nature. The user does this by passing their empty weapon hand within one inch of the target. This ability can be used to determine whether a weapon is spiritual, or if a Rune of Power is still charged, etc. The only information gained by use of this ability at this stage is Yes or No, as to whether there is a spirit within 1 inch. If there is more than one spirit, this information is not revealed and there is still only a Yes answer. The user must be susceptible to spirits to use this ability.
 
 **Integration:** The Priest and scout descriptions match. Paladin Recognise Spirit retains its reference to the priestly ability. Alignment-specific Recognise Good/Evil Spirit are separate powers with their own range and verbal; retain these, subject to the common susceptibility rule.
 
@@ -1461,7 +2887,87 @@ Target: `books/words-from-above/`
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
-**Shared wording:** Cures all diseases currently active within or upon one target or object. The effect is applied to the disease itself, rather than the target. The user does not catch a disease through touching the target or object if they successfully remove that disease. Inform the referee and recipient when the disease is cured.
+**Cure Disease — Words From Above, p24**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#cure-disease))
+
+<!-- review-power -->
+**Level:** 3sp
+**Alignment:** Good
+**Sphere:** Universal
+**Range:** Touch
+**Duration:** Instant
+**Gesture:** Touch target
+**Verbal:** "By the spirits at my command, I bid this pestilence begone!"
+
+This miracle cures all physical or spiritual diseases whether they occur naturally or are inflicted by a miracle or an undead. It does not, however, cure diseases that have been magically inflicted. It is important that the referee and the recipient are informed when this miracle is performed.
+
+Note: Diseased items may have the disease removed by means of this miracle. The priest will not catch the disease when touching the item, (provided he successfully removes the disease).
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 3sp
+**Alignment:** Good
+**Sphere:** Universal
+**Range:** Touch
+**Duration:** Instant
+**Gesture:** Touch target
+**Verbal:** "By the spirits at my command, I bid this pestilence begone!"
+
+Cures all diseases currently active within or upon one target or object. The effect is applied to the disease itself, rather than the target. The user does not catch a disease through touching the target or object if they successfully remove that disease. Inform the referee and recipient when the disease is cured.
+<!-- /review-power -->
+
+**Cure Disease — The Druids Way, p30**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#cure-disease))
+
+<!-- review-power -->
+**Level:** 5
+**Range:** Touch
+**Gesture:** Touch recipient
+**Duration:** Instant
+**Pre Requisites:** None
+**Fields:** Spring, Rivers, Mother Nature
+**Verbal:** “Purifying flame destroy this infection”
+
+**Notes:** Cures all diseases within/upon one target/object, it works upon the disease not the person and thus will banish disease from any target if it is capable – e.g. elves can be cured with this and it will function on supernatural diseases.
+<!-- /review-power -->
+
+**Proposed rule**
+
+<!-- review-power -->
+**Level:** 5
+**Range:** Touch
+**Gesture:** Touch recipient
+**Duration:** Instant
+**Pre Requisites:** None
+**Fields:** Spring, Rivers, Mother Nature
+**Verbal:** “Purifying flame destroy this infection”
+
+Cures all diseases currently active within or upon one target or object. The effect is applied to the disease itself, rather than the target. The user does not catch a disease through touching the target or object if they successfully remove that disease. Inform the referee and recipient when the disease is cured.
+<!-- /review-power -->
+
+**Cure Disease — En-Garde, p16**
+
+**Existing rule** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#cure-disease))
+
+**Cure Disease**
+
+**Verbal**: “By the powers of light I bid this pestilence be gone.”\
+**Gesture**: Touch target on head
+
+- This ability works as the priestly miracle – i.e.: It will spiritually remove one disease on a target.
+
+**Proposed rule**
+
+**Cure Disease**
+
+**Verbal**: “By the powers of light I bid this pestilence be gone.”\
+**Gesture**: Touch target on head
+
+Cures all diseases currently active within or upon one target or object. The effect is applied to the disease itself, rather than the target. The user does not catch a disease through touching the target or object if they successfully remove that disease. Inform the referee and recipient when the disease is cured.
 
 **Integration:** Replace the Priest miracle's exclusion of magically inflicted diseases and the Paladin's one-disease limit with the shared effect. The Druid evocation already cures all diseases, including supernatural diseases; add the successful-removal safety and notification clauses. Retain each version's own cost, power base, range, gestures, verbal and duration. This includes physical, spiritual and magical diseases; independent named potions and disease-suppression effects are unchanged.
 

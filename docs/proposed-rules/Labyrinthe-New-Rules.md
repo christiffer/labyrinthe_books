@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.24 · December 2026**
+**Working draft 0.25 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Seventy-eight draft proposals await review.
+Seventy-nine draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -149,6 +149,7 @@ Seventy-eight draft proposals await review.
 | NR-0076 | Protection from Spirits — Strongholds immunity upgrade | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0077 | Immunity to Bar Spirit — Spiritless | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0078 | Minor Precognition — consistent naming | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0079 | Attack from the Shadows | At the Sharp End | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -1139,6 +1140,25 @@ No existing Spiritless purchase. The general purchase is shown for comparison.
 ### At the Sharp End
 
 Target: `books/at-the-sharp-end/`
+
+#### NR-0079 — Attack from the Shadows
+
+**Draft · Revision 1 · New Scout post-8th ability.** Source: reviewer proposal supplied 17 December 2026.
+
+**Existing rule:** New addition; no existing entry to replace. Requires a Stealth innate (see NR-0064).
+
+**Proposed rule**
+
+##### Table 9 (1501pts)
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Attack from the Shadows | 1/day per purchase, may enhance one Stealth innate so that it functions as the neuronic Invisibility ability for 60 seconds, except that it applies to all targets present when the innate is activated, rather than a single target. Attacking an opponent does not break the effect. Maximum 3 purchases. | 1st Class Scout | 100* |
+
+**Integration:** Add to At the Sharp End, Table 9. Each purchase provides one daily enhancement of an existing Stealth innate, not an additional Stealth innate. Reference [Invisibility](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#invisibility) in Oraculum Insight, p49. Targets arriving after activation are not affected.
+
+**Review notes:** The reference Invisibility permits movement and attacks, is defeated by Perception, does not conceal noise or smell, and ends if other neuronic powers are used. These rules are inherited unless expressly overridden. Confirm at final review whether the enhanced Stealth remains non-supernatural for detection purposes, whether ordinary Stealth activation requirements and external-damage termination apply, and whether its nonverbal-use allowance should override the neuronic Invisibility restriction. No separate 15 TBLP casting cost is proposed for the enhancement.
+
 
 #### NR-0014 — Orc Kallah — 2018 Lucky Dip
 

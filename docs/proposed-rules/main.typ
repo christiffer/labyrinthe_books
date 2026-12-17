@@ -58,6 +58,16 @@
       heading(level: row.level, row.title)
     } else if row.kind == "prose" {
       prose(row.text)
+    } else if row.kind == "review-power" {
+      let stats = row.stats.pairs().map(((label, value)) => [*#label:* #prose(value)])
+      if calc.odd(stats.len()) {
+        stats.push(table.cell(colspan: 2, stats.pop()))
+      }
+      table(
+        columns: (1fr, 1fr),
+        table.header(repeat: false, ..stats),
+        table.cell(colspan: 2, breakable: row.description.len() > 3000, prose(row.description)),
+      )
     } else if row.kind == "abilities" {
       if row.rows.len() <= 6 {
         block(breakable: false, review-ability-table(row.rows, row.table))

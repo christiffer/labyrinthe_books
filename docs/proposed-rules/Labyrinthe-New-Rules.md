@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.16 · December 2026**
+**Working draft 0.17 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Sixty-five draft proposals await review.
+Sixty-six draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -132,6 +132,7 @@ Sixty-five draft proposals await review.
 | NR-0063 | Salmon Leap — Jump (Self) wording | The Druids Way | Draft | 1 | Pending | — |
 | NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
+| NR-0066 | Telekinesis — weapon restriction | Oraculum Insight | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -1141,6 +1142,16 @@ Target: `books/oraculum-insight/`
 
 **Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
 
+#### NR-0066 — Telekinesis — weapon restriction
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: reviewer decision supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed shared restriction:** Telekinesis cannot be used to wield a weapon.
+
+**Integration:** Add the restriction explicitly to the neuronic Telekinesis description (Oraculum Insight, 9 TBLP, 20-foot range, 5 minutes). Replace “It cannot be used to wield a weapon effectively” in the Blue Telekinesis spell (Level 3, 20-foot range, 5 minutes or until movement completed, whichever is shorter) with the identical prohibition. Both Greater Telekinesis variants inherit this restriction, and Unseen Servant remains unable to fight. Moving or carrying an object is not the same as wielding it as a weapon; preserve existing object movement, strength, duration, target, concentration and purchase rules.
+
+**Review notes:** Telekinetic Finesse is a separately named specialist neuronic power that expressly grants telekinetic weapon wielding. This amendment restricts ordinary and Greater Telekinesis, without removing the specific exception granted by Telekinetic Finesse. Confirm separately if that specialist power is also intended to change.
+
 ### The Wizards Grimoire
 
 Target: `books/wizards-grimoire/`
@@ -1247,6 +1258,8 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 **Review notes:** Explicit enhancements such as Greater Stealth that allow movement remain specific overrides to the normal rule; separate abilities based on Chameleon retain stated exceptions (e.g. Fade does not require a surface). Casting is understood as spells, miracles and evocations; the equivalent use of active psychic powers is proposed to end neuronic Chameleon as well, subject to final review. No universal magical detection rule for non-magical forms is introduced.
 
 **Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way).
+
+**Additional audit cross-reference:** NR-0066 Telekinesis — weapon restriction (Oraculum Insight).
 
 ### Words From Above
 

@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.18 · December 2026**
+**Working draft 0.19 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -63,7 +63,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Sixty-seven draft proposals await review.
+Seventy-seven draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -134,6 +134,16 @@ Sixty-seven draft proposals await review.
 | NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
 | NR-0066 | Telekinesis — weapon restriction | Oraculum Insight | Draft | 1 | Pending | — |
 | NR-0067 | Touch of Death — corpse and permanent death clarification | Basic Handbook | Draft | 1 | Pending | — |
+| NR-0068 | Cure Disease — common effect | Words From Above | Draft | 1 | Pending | — |
+| NR-0069 | Stoneskin — innate PAC | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0070 | Armoured Defence — rename to Armoured Defender | En-Garde | Draft | 1 | Pending | — |
+| NR-0071 | Forget — instant duration | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0072 | Shower of Flame — rename to Flame Shower | The Druids Way | Draft | 1 | Pending | — |
+| NR-0073 | Hand of Purity — life cost only on success | En-Garde | Draft | 1 | Pending | — |
+| NR-0074 | Resistance to Avenging Spirit | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0075 | Immunity to Level Drain | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0076 | Protection from Spirits — Strongholds immunity upgrade | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0077 | Immunity to Bar Spirit — Spiritless | Evolution (Races) | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -357,6 +367,8 @@ May rebuy extra levels of spirits for Devout Priest.
 **Review notes:** Confirm availability, table and interaction with armour caps.
 
 **Cross-references — ability consistency audit:** NR-0058 Wither — common immunity (The Wizards Grimoire); NR-0062 Cold Rage (En-Garde).
+
+**Additional audit cross-references:** NR-0070 Armoured Defence — rename to Armoured Defender (En-Garde); NR-0074 Resistance to Avenging Spirit (Evolution (Races)); NR-0075 Immunity to Level Drain (Evolution (Races)); NR-0076 Protection from Spirits — Strongholds immunity upgrade (Evolution (Races)); NR-0077 Immunity to Bar Spirit — Spiritless (Evolution (Races)).
 
 ### Evolution (Races)
 
@@ -792,6 +804,44 @@ Add Druid to the classes available to Ancient Folk. An Ancient Folk Druid uses t
 
 **Additional audit cross-references:** NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
 
+#### NR-0074 — Resistance to Avenging Spirit
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared effect:** Instead of being slain by Avenging Spirit, the character is knocked unconscious for 5 minutes.
+
+**Integration:** Add this description to the blank Spiritless Table 8 entry in Evolution (Races), using the effect already printed in Evolution (Classes). Retain different costs and availability: ALL 50 points; ALL Spiritless 30 points. Retain the Spiritless purchase rules, including loss of use without refund upon acquiring a spirit. Enhanced Avenging Spirit's separately stated effects are unchanged.
+
+#### NR-0075 — Immunity to Level Drain
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared description:** Grants immunity to Level Drain, except from the character's own casting.
+
+**Integration:** Amend the empty Spiritless Table 3 description to match the general Table 3 purchase, explicitly retaining the own-casting exception. Preserve costs (ALL 100 points; ALL Spiritless 80 points) and existing Spiritless restrictions. No change to the normal recovery of lost levels.
+
+#### NR-0076 — Protection from Spirits — Strongholds immunity upgrade
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared upgrade title:** Immunity to Stronghold of Good/Hatred.
+
+**Shared description:** From Immunity to Protection from Spirits, gains immunity to Stronghold of Good/Hatred.
+
+**Integration:** Replace the Spiritless Table 3 title “Immunity to Strongholds from Protections” and its empty description with the same wording as the general upgrade. Retain base Protection from Spirits immunity prices (ALL 60 points; ALL Spiritless 40 points) and upgrade prices (ALL +30 points; ALL Spiritless +20 points). No change to the base protection immunity or acquisition prerequisites.
+
+#### NR-0077 — Immunity to Bar Spirit — Spiritless
+
+**Draft · Revision 1 · Ability consistency audit amendment and addition.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed new Spiritless Table 3 ability:**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Immunity to Bar Spirit | From Immunity to Strongholds, gains immunity to Bar Spirit. | ALL Spiritless | +50 |
+
+**Integration:** Add the new purchase to Spiritless Table 3 (251 points). The description and prerequisite match the general Table 3 upgrade (ALL, +100 points). The quoted 50-point price is treated as an additional upgrade cost, consistent with the existing chain; confirm this at final review. Spiritless purchase restrictions remain applicable.
+
 ---
 
 ## Class books
@@ -966,6 +1016,18 @@ See NR-0043 in Evolution (Races) for class eligibility, life scale and Ward Pact
 **Integration:** Use the Jump (Self) description for every Salmon Leap version and ordinary Jump-equivalent innate. The Druid Salmon Leap (Level 3, Self, Rivers, no gesture or prerequisite) retains its verbal and Earthpower nature; align its duration to almost instant (nominally two seconds). The Warrior Salmon Leap remains a physical innate 1/day, Table 7, 25 points; its second daily innate and all frequency and purchase restrictions remain unchanged. Align the description of Athletic Training and refer from Scout Athlete and Neuronic Leap to the same shared effect. Keep their existing usage, costs and power bases. Specific explicit modifiers (e.g. Giant Leap's doubled distance and Combat Agility's protection) still apply; do not remove their special rules.
 
 **Additional audit cross-references:** NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
+
+#### NR-0072 — Shower of Flame — rename to Flame Shower
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed title:** Flame Shower.
+
+**Existing effect retained:** This evocation inflicts 18/3 natural fire damage (6 HTK). Innate PAC applies at 6/1 per point although the damage is physical fire only.
+
+**Integration:** Rename the Druid level 3 evocation and all references in field lists, aspects and other Druid abilities. Retain its 20-foot range, instant duration, Point gesture, Searing Flame prerequisite, Summer and Deserts fields and verbal. The Red advanced spell remains Shower of Flame, with its distinct multiple Fire Dart mechanic unchanged.
+
+**Additional audit cross-references:** NR-0068 Cure Disease — common effect (Words From Above); NR-0069 Stoneskin — innate PAC (The Wizards Grimoire).
 
 ### En-Garde
 
@@ -1147,6 +1209,28 @@ The existing Recovery abilities remain unchanged. The following are proposed fol
 
 **Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
 
+#### NR-0070 — Armoured Defence — rename to Armoured Defender
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed title:** Armoured Defender.
+
+**Existing effect retained:** Published Armour Masteries will now stack with published Distancing abilities to a maximum of 9 points off (not Knight’s Armour at this stage).
+
+**Integration:** Rename the En-Garde Table 10 ability (200 points, Post 6th Battlemaster or Armour Master) and update all references to this ability, including Knight’s Armour and Champion’s Armour. Leave the distinct Armour Master level 5 class benefit named Armoured Defence; its five-minute, once-per-day Rockskin-style weapon-blow reduction remains unchanged. No change to the En-Garde purchase's mechanics, eligibility, cost or activation rules.
+
+#### NR-0073 — Hand of Purity — life cost only on success
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed Paladin table ability:** Destroys one undead by touch. Only if the target is successfully destroyed does the user suffer 10 TBLP per level of the undead. If this damage kills the user, they die permanently. This damage may not be reduced by use of No Damage Casting abilities.
+
+**Proposed miracle amendment:** The Hand of Purity miracle follows the table ability with the same success condition: the additional life cost is incurred only if the undead is successfully destroyed. Normal casting damage for spirits expended may still be resisted as normal and is payable under the normal casting rules. Retain the 30-second touch window and Dismiss Level 10 prerequisite.
+
+**Integration:** Hand of Purification already expressly incurs its additional life cost only when the target dies; preserve that clause. Preserve each version's existing level measure (undead level vs dismiss level), frequency, acquisition, other restrictions and costs. The Paladin ability remains Table 8, 75 points; the miracle remains 6 spirits.
+
+**Additional audit cross-references:** NR-0068 Cure Disease — common effect (Words From Above).
+
 ### Oraculum Insight
 
 Target: `books/oraculum-insight/`
@@ -1164,6 +1248,8 @@ Target: `books/oraculum-insight/`
 **Integration:** Add the restriction explicitly to the neuronic Telekinesis description (Oraculum Insight, 9 TBLP, 20-foot range, 5 minutes). Replace “It cannot be used to wield a weapon effectively” in the Blue Telekinesis spell (Level 3, 20-foot range, 5 minutes or until movement completed, whichever is shorter) with the identical prohibition. Both Greater Telekinesis variants inherit this restriction, and Unseen Servant remains unable to fight. Moving or carrying an object is not the same as wielding it as a weapon; preserve existing object movement, strength, duration, target, concentration and purchase rules.
 
 **Review notes:** Telekinetic Finesse is a separately named specialist neuronic power that expressly grants telekinetic weapon wielding. This amendment restricts ordinary and Greater Telekinesis, without removing the specific exception granted by Telekinetic Finesse. Confirm separately if that specialist power is also intended to change.
+
+**Additional audit cross-references:** NR-0071 Forget — instant duration (The Wizards Grimoire).
 
 ### The Wizards Grimoire
 
@@ -1274,6 +1360,28 @@ It is all about blowing things up, and it is never only meant to be the doors, b
 
 **Additional audit cross-reference:** NR-0066 Telekinesis — weapon restriction (Oraculum Insight).
 
+#### NR-0069 — Stoneskin — innate PAC
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Proposed common effect (Self):** Confers PAC 6 on the caster for the duration. This PAC counts as innate PAC and is non-stacking with all other Armour Class.
+
+**Integration:** Add the innate PAC classification to the Brown Stoneskin (Self) spell. Use the same effect in the Druid evocation, which already grants innate PAC. Stoneskin (Other) in each book inherits the effect, while retaining its own range, targeting and requirements. Greater Stone Skin retains its separately specified improvements and inherits the underlying innate PAC classification. No costs, timing, prerequisites or stacking limits are changed.
+
+#### NR-0071 — Forget — instant duration
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared duration:** Instant.
+
+**Common effect:** The target instantly forgets the events of the preceding 30 seconds. This memory loss is permanent. Immunity to Forget applies.
+
+**Magical variant:** Resistance to Ebony Mana reduces the amount of memory lost.
+
+**Integration:** Amend the Ebony spell's duration header from “30 seconds – memory loss is permanent” to “Instant”. The neuronic power already specifies Instant; retain its line-of-sight range, 9 TBLP cost and immunities. Retain the spell's level 5 mana cost, 20-foot range, verbal and power-base resistance. The 30 seconds is a lookback window, not the effect's duration.
+
+**Additional audit cross-references:** NR-0072 Shower of Flame — rename to Flame Shower (The Druids Way).
+
 ### Words From Above
 
 Target: `books/words-from-above/`
@@ -1342,6 +1450,18 @@ Target: `books/words-from-above/`
 **Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0058 Wither — common immunity (The Wizards Grimoire).
 
 **Additional audit cross-reference:** NR-0067 Touch of Death — corpse and permanent death clarification (Basic Handbook). The miracle itself is unchanged.
+
+#### NR-0068 — Cure Disease — common effect
+
+**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+
+**Shared wording:** Cures all diseases currently active within or upon one target or object. The effect is applied to the disease itself, rather than the target. The user does not catch a disease through touching the target or object if they successfully remove that disease. Inform the referee and recipient when the disease is cured.
+
+**Integration:** Replace the Priest miracle's exclusion of magically inflicted diseases and the Paladin's one-disease limit with the shared effect. The Druid evocation already cures all diseases, including supernatural diseases; add the successful-removal safety and notification clauses. Retain each version's own cost, power base, range, gestures, verbal and duration. This includes physical, spiritual and magical diseases; independent named potions and disease-suppression effects are unchanged.
+
+**Review notes:** “All diseases” is taken literally across power bases, including magically inflicted diseases, which were formerly excluded from the priest miracle. Confirm this wider coverage at final review.
+
+**Additional audit cross-references:** NR-0073 Hand of Purity — life cost only on success (En-Garde).
 
 ## Guilds and faiths
 

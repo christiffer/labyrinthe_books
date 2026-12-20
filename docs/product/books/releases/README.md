@@ -58,3 +58,4 @@ Features that use or depend on this one.
 
 - [`labyrinthe::books::chat::editions`](../chat/editions.md): Released rules (planned: Rules in chat)
 - [`labyrinthe::books::chat::freshness`](../chat/freshness.md): Up to date (planned: Rules in chat)
+- [`labyrinthe::books::draft_rules::integration`](../draft_rules/integration.md): Integrating an approved rule (planned: Draft rules and review documents)

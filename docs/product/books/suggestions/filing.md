@@ -3,6 +3,7 @@ fqn: labyrinthe::books::suggestions::filing
 title: Filing for the committee
 status: planned
 milestone: suggestions
+planned_changes: [draft_rules]
 uses:
   - labyrinthe::books::suggestions::accounts::credit
   - labyrinthe::books::suggestions::before_sending
@@ -18,7 +19,7 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Planned · Suggestions |
+| Status | Planned · Suggestions · changes planned in Draft rules and review documents |
 | Parent | [`labyrinthe::books::suggestions`](README.md) |
 
 ## Overview
@@ -43,6 +44,7 @@ A sent suggestion or report is filed as a request on the rules committee's publi
 8. The rules committee can hide or remove a request that is spam or abuse, and deal with the open requests of an account it suspends.
 9. A suggested change can be turned into a proposal for the committee to review in one step, alone or added to another proposal that is still open. A report, or a suggestion that can no longer be applied, the committee writes up by hand.
 10. A request is published as soon as it is sent.
+11. *Planned in Draft rules and review documents:* The rules committee can mark a request as under review, which puts it in the review documents; the mark shows on the request.
 
 ## Uses
 
@@ -62,6 +64,7 @@ None.
 
 Features that use or depend on this one.
 
+- [`labyrinthe::books::review::documents`](../review/documents/README.md): Review documents (planned: Draft rules and review documents)
 - [`labyrinthe::books::suggestions::in_chat`](in_chat.md): Suggesting in chat (planned: Suggestions)
 - [`labyrinthe::books::suggestions::on_the_site`](on_the_site.md): Suggesting on the site (planned: Suggestions)
 - [`labyrinthe::books::suggestions::reporting_problems`](reporting_problems.md): Reporting a problem (planned: Suggestions)

@@ -62,3 +62,48 @@ def record(tool: str, outcome: str, seconds: float) -> None:
 def set_index(edition: str, commit: str, entries: int) -> None:
     INDEX_INFO.labels(edition, commit).set(1)
     INDEX_ENTRIES.set(entries)
+
+
+# --- contribute mode (docs/architecture/monitoring.md, Contributing) -------------
+#
+# Each try at filing a request, by kind ("suggestion" or "problem") and outcome:
+#
+#   ok             filed: the issue exists
+#   github_error   GitHub refused it or couldn't be reached (nothing counted;
+#                  the draft stays, to send again)
+#   limited        over the account's or everyone's daily limit
+#   suspended      the account is suspended
+#   not_ready      the account has no name or hasn't agreed the current terms,
+#                  or contributing isn't open (the terms are still a draft)
+#   checks_failed  the draft failed its checks, or can't be written as a request
+#   not_agreed     the contributor said no, or dismissed the question
+#
+# No suggestion text, name or address is ever a label.
+
+FILING_KINDS = ("suggestion", "problem")
+FILING_OUTCOMES = ("ok", "github_error", "limited", "suspended", "not_ready", "checks_failed", "not_agreed")
+
+REQUESTS_FILED = Counter(
+    "chat_requests_filed",
+    "Tries at filing a suggestion or problem report, by kind and outcome (" + ", ".join(FILING_OUTCOMES) + ").",
+    ["kind", "outcome"],
+)
+REQUESTS_DAY = Gauge(
+    "chat_requests_day_total",
+    "Requests filed by everyone in the last 24 hours (against chat_requests_day_limit).",
+)
+REQUESTS_DAY_LIMIT = Gauge("chat_requests_day_limit", "MAX_REQUESTS_PER_DAY: requests from everyone per rolling 24 hours.")
+
+
+def precreate_filing(limit: int, day_total) -> None:
+    """Create every filing series at zero, and read the day's total at each
+    scrape (`day_total`: a function that counts it)."""
+    for kind in FILING_KINDS:
+        for outcome in FILING_OUTCOMES:
+            REQUESTS_FILED.labels(kind, outcome)
+    REQUESTS_DAY_LIMIT.set(limit)
+    REQUESTS_DAY.set_function(day_total)
+
+
+def record_filing(kind: str, outcome: str) -> None:
+    REQUESTS_FILED.labels(kind, outcome).inc()

@@ -6,6 +6,12 @@ milestones:
   - id: rules_in_chat
     title: Rules in chat
     summary: Players ask their chat assistant about the rules, and it answers from the books themselves, quoting and linking them.
+  - id: suggestions
+    title: Suggestions
+    summary: Anyone suggests a change to the wording of the rules, from chat or from the site, without learning the tools the rules committee uses; each suggestion is filed for the committee, marked with the books it is about, for it to take up or decline.
+  - id: draft_rules
+    title: Draft rules and review documents
+    summary: The rules committee drafts new rules in the books' own form, with their status and approval kept on each draft, and shares what it is considering (draft rules and suggestions) as documents with the changes in place, before anything is approved.
 uses:
   - labyrinthe::architecture::feature_pages
 depends_on: []
@@ -87,3 +93,52 @@ Changes:
 - [`labyrinthe::books::content::glossary`](../books/content/glossary.md): Glossary
 - [`labyrinthe::books::site`](../books/site/README.md): Web site
 - [`labyrinthe::books::releases`](../books/releases/README.md): Releases
+
+### Suggestions
+
+Anyone suggests a change to the wording of the rules, from chat or from the site, without learning the tools the rules committee uses; each suggestion is filed for the committee, marked with the books it is about, for it to take up or decline.
+
+Adds:
+
+- [`labyrinthe::books::suggestions`](../books/suggestions/README.md): Suggestions (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts`](../books/suggestions/accounts/README.md): Contributor accounts (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::sign_in`](../books/suggestions/accounts/sign_in.md): Signing in (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::contribution_terms`](../books/suggestions/accounts/contribution_terms.md): Contribution terms (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::credit`](../books/suggestions/accounts/credit.md): Credit (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::privacy`](../books/suggestions/accounts/privacy.md): Privacy (planned: Suggestions)
+- [`labyrinthe::books::suggestions::accounts::suspension`](../books/suggestions/accounts/suspension.md): Suspension (planned: Suggestions)
+- [`labyrinthe::books::suggestions::what_can_be_changed`](../books/suggestions/what_can_be_changed.md): What can be changed (planned: Suggestions)
+- [`labyrinthe::books::suggestions::before_sending`](../books/suggestions/before_sending.md): Checks before sending (planned: Suggestions)
+- [`labyrinthe::books::suggestions::in_chat`](../books/suggestions/in_chat.md): Suggesting in chat (planned: Suggestions)
+- [`labyrinthe::books::suggestions::on_the_site`](../books/suggestions/on_the_site.md): Suggesting on the site (planned: Suggestions)
+- [`labyrinthe::books::suggestions::reporting_problems`](../books/suggestions/reporting_problems.md): Reporting a problem (planned: Suggestions)
+- [`labyrinthe::books::suggestions::filing`](../books/suggestions/filing.md): Filing for the committee (planned: Suggestions)
+- [`labyrinthe::books::suggestions::limits`](../books/suggestions/limits.md): Limits (planned: Suggestions)
+
+Changes:
+
+- [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
+- [`labyrinthe::books::site`](../books/site/README.md): Web site
+- [`labyrinthe::books::chat`](../books/chat/README.md): Rules in chat
+- [`labyrinthe::books::chat::connecting`](../books/chat/connecting.md): Connecting an assistant
+- [`labyrinthe::books::releases::release_notes`](../books/releases/release_notes.md): Release notes
+
+### Draft rules and review documents
+
+The rules committee drafts new rules in the books' own form, with their status and approval kept on each draft, and shares what it is considering (draft rules and suggestions) as documents with the changes in place, before anything is approved.
+
+Adds:
+
+- [`labyrinthe::books::review::documents`](../books/review/documents/README.md): Review documents (planned: Draft rules and review documents)
+- [`labyrinthe::books::review::documents::one_page`](../books/review/documents/one_page.md): One-page summary (planned: Draft rules and review documents)
+- [`labyrinthe::books::review::documents::collated`](../books/review/documents/collated.md): Collated draft (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules`](../books/draft_rules/README.md): Draft rules (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::drafting`](../books/draft_rules/drafting.md): Drafting a rule (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::approval`](../books/draft_rules/approval.md): Status and approval (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::integration`](../books/draft_rules/integration.md): Integrating an approved rule (planned: Draft rules and review documents)
+
+Changes:
+
+- [`labyrinthe::books`](../books/README.md): Labyrinthe rulebooks
+- [`labyrinthe::books::review`](../books/review/README.md): Change review
+- [`labyrinthe::books::suggestions::filing`](../books/suggestions/filing.md): Filing for the committee

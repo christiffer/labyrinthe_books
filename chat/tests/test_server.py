@@ -10,6 +10,8 @@ import time
 from pathlib import Path
 
 import pytest
+
+from labyrinthe_chat.health import index_ready, internal_app
 from prometheus_client import REGISTRY
 from starlette.testclient import TestClient
 
@@ -266,7 +268,8 @@ def test_read_entry_in_full_with_citation(client):
 
 def test_read_entry_shared_and_refs(client):
     text, data, _ = call(client, "read_entry", ref="test-handbook:wombats")
-    assert data["also_in"] == ["test-grimoire"]
+    assert data["also_in"] == [{"book": "test-grimoire", "ref": "test-grimoire:spells", "pdf_page": "1"}]
+    assert "Also printed in *The Test Grimoire*, p. 1 (`test-grimoire:spells`)." in text
     text, data, _ = call(client, "read_entry", ref="test-grimoire:spark-touch")
     assert data["refs_out"] == ["test-grimoire:frobnicate"]
 
@@ -311,11 +314,23 @@ def test_glossary(client):
     assert "wombat" in text
 
 
-def test_health(client):
-    assert client.get("/healthz").text == "ok"
-    r = client.get("/readyz")
-    assert r.status_code == 200
-    assert r.json() == {"edition": "v99.01.1", "commit": "0" * 40, "entries": 14}
+def internal_get(ready, path):
+    """A GET on the internal port's WSGI app: (status, body)."""
+    got = {}
+    body = b"".join(internal_app(ready)({"PATH_INFO": path, "REQUEST_METHOD": "GET", "QUERY_STRING": ""}, lambda s, h: got.update(status=s)))
+    return int(got["status"].split()[0]), body
+
+
+def test_health_on_the_internal_port_only(client):
+    index = RulesIndex.load(FIXTURE)
+    assert internal_get(lambda: index_ready(index), "/healthz") == (200, b"ok")
+    status, body = internal_get(lambda: index_ready(index), "/readyz")
+    assert status == 200 and json.loads(body) == {"edition": "v99.01.1", "commit": "0" * 40, "entries": 14}
+    status, body = internal_get(lambda: index_ready(index), "/metrics")
+    assert status == 200 and b"chat_" in body
+    # The app's port, which the ingress routes to, serves neither.
+    assert client.get("/healthz").status_code == 404
+    assert client.get("/readyz").status_code == 404
 
 
 @pytest.mark.parametrize("empty", ["entries", "edition"])
@@ -327,8 +342,8 @@ def test_not_ready_without_entries_or_edition(tmp_path, empty):
         manifest = json.loads((tmp_path / "manifest.json").read_text())
         manifest["edition"] = ""
         (tmp_path / "manifest.json").write_text(json.dumps(manifest))
-    with TestClient(create_app(RulesIndex.load(tmp_path))) as c:
-        assert c.get("/readyz").status_code == 503
+    index = RulesIndex.load(tmp_path)
+    assert internal_get(lambda: index_ready(index), "/readyz")[0] == 503
 
 
 def test_get_mcp_is_405(client):

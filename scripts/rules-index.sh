@@ -34,9 +34,10 @@ if [[ -z $site ]]; then
 fi
 
 # Each target's kind and its page in the PDF, from refs.typ's metadata, in
-# document order with the chapter markers (book-chapter).
+# document order with the chapter markers (book-chapter) and the marks of
+# shared content (shared-from).
 expr='query(metadata).filter(m => type(m.value) == dictionary
-  and ("anchor" in m.value or "chapter" in m.value))
+  and ("anchor" in m.value or "chapter" in m.value or "shared" in m.value))
   .map(m => (m.value, numbering("1", ..counter(page).at(m.location()))))'
 # As many books at once as there are processors (as compile_books does); every
 # job is waited for before a failure stops the script.
@@ -69,6 +70,15 @@ python3 -I "$root/scripts/rules_index.py" \
   --commit "$(git -C "$root" rev-parse HEAD 2>/dev/null || true)" \
   --site-url "$site_url" --glossary "$root/GLOSSARY.md" \
   ${STRICT:+--strict}
+
+# The source map (#559): each target's source files and fields, and the
+# sources themselves, for suggestions. The data files go in as JSON Lines,
+# since the script is standard library only.
+find "$root/books" -path '*/data/*' -name '*.yaml' ! -name '_*' -print0 |
+  xargs -0 -n 300 yq ea -o=json -I0 '{"file": filename, "data": .}' >"$work/data.jsonl"
+python3 -I "$root/scripts/source_map.py" --root "$root" --index "$out" --data "$work/data.jsonl"
+check-jsonschema --schemafile "$root/scripts/schemas/rules-index-sources.schema.json" \
+  "$out/sources.json" >/dev/null
 
 # Every entry against its schema (check-jsonschema reads JSON, not JSON Lines).
 python3 -I -c 'import json, sys; json.dump([json.loads(l) for l in open(sys.argv[1])], open(sys.argv[2], "w"))' \

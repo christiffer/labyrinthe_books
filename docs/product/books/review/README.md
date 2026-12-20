@@ -2,7 +2,8 @@
 fqn: labyrinthe::books::review
 title: Change review
 status: existing
-order: [checks, highlighted_changes, preview]
+planned_changes: [draft_rules]
+order: [checks, highlighted_changes, preview, documents]
 uses: []
 depends_on: []
 ---
@@ -15,9 +16,9 @@ depends_on: []
 
 | | |
 | --- | --- |
-| Status | Existing |
+| Status | Existing · changes planned in Draft rules and review documents |
 | Parent | [`labyrinthe::books`](../README.md) |
-| Sub-features | [`labyrinthe::books::review::checks`](checks.md)<br>[`labyrinthe::books::review::highlighted_changes`](highlighted_changes.md)<br>[`labyrinthe::books::review::preview`](preview.md) |
+| Sub-features | [`labyrinthe::books::review::checks`](checks.md)<br>[`labyrinthe::books::review::highlighted_changes`](highlighted_changes.md)<br>[`labyrinthe::books::review::preview`](preview.md)<br>[`labyrinthe::books::review::documents`](documents/README.md) |
 
 ## Overview
 
@@ -30,6 +31,7 @@ How a proposed change is checked and shown to the rules committee before it is a
 ## Business rules
 
 1. No change is accepted until it has passed the checks and its preview is available.
+2. *Planned in Draft rules and review documents:* What the rules committee is considering can be shared as documents with the changes in place, before anything is proposed.
 
 ## Uses
 
@@ -47,4 +49,5 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions`](../suggestions/README.md): Suggestions (planned: Suggestions)
+- [`labyrinthe::books::draft_rules::integration`](../draft_rules/integration.md): Integrating an approved rule (planned: Draft rules and review documents)

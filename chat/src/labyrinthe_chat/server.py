@@ -121,14 +121,33 @@ def heading_line(e: Entry, index: RulesIndex) -> str:
     return f"{book} ({e.edition}{page}), {e.chapter or ''}".rstrip(", ")
 
 
-def build_server(index: RulesIndex) -> MCPServer:
+def also_printed(a: dict, index: RulesIndex) -> str:
+    """Another book that prints an entry: "*Dominion of the Circle*, p. 62
+    (`dominion-of-the-circle:blauz~3`)"."""
+    book = next((b["title"] for b in index.books if b["book"] == a["book"]), a["book"])
+    page = f", p. {a['pdf_page']}" if a.get("pdf_page") else ""
+    ref = f" (`{a['ref']}`)" if a.get("ref") else ""
+    return f"*{book}*{page}{ref}"
+
+
+def build_server(index: RulesIndex, *, more_instructions: str = "", **settings: Any) -> MCPServer:
+    """The server with the reading tools. The contribute mode adds its own
+    tools to it, with `more_instructions` and its auth `settings`."""
+    instructions = INSTRUCTIONS.format(edition=index.edition, glossary=index.glossary.strip())
+    if more_instructions:
+        # Before the glossary, which is long.
+        head, sep, glossary = instructions.partition("\n\nGlossary:")
+        instructions = f"{head}\n\n{more_instructions.strip()}{sep}{glossary}"
     mcp = LabyrintheServer(
-        name="labyrinthe-rules",
-        title="Labyrinthe rules",
-        description="The Labyrinthe LRP rulebooks, read-only.",
-        instructions=INSTRUCTIONS.format(edition=index.edition, glossary=index.glossary.strip()),
-        version=index.edition,
-        website_url=index.manifest.get("site_url"),
+        **{
+            "name": "labyrinthe-rules",
+            "title": "Labyrinthe rules",
+            "description": "The Labyrinthe LRP rulebooks, read-only.",
+            "instructions": instructions,
+            "version": index.edition,
+            "website_url": index.manifest.get("site_url"),
+            **settings,
+        }
     )
     book_ids = index.book_ids
 
@@ -268,7 +287,7 @@ def build_server(index: RulesIndex) -> MCPServer:
             lines += ["", "This entry is long: its parts, each to read with read_entry:", ""]
             lines += [f"- {c.title} (`{c.ref}`)" for c in left_out]
         if e.also_in:
-            lines += ["", "Also printed in: " + ", ".join(f"`{b}`" for b in e.also_in)]
+            lines += ["", "Also printed in " + "; ".join(also_printed(a, index) for a in e.also_in) + "."]
         if e.refs_out:
             lines += ["", "It refers to: " + ", ".join(f"`{r}`" for r in e.refs_out)]
         structured = {

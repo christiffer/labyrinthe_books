@@ -1,10 +1,14 @@
-"""The web app: the MCP endpoint at /mcp, health checks, and Prometheus
-metrics on a port of their own.
+"""The web app: the MCP endpoint at /mcp; the health checks and Prometheus
+metrics are on an internal port of their own (health.py), never the app's.
 
 Environment:
   INDEX_DIR                the rules index (default /srv/index)
   PORT                     the app's port (default 8000)
-  METRICS_PORT             the metrics port (default 9090; 0 for none)
+  HOST                     the address it listens on (default 0.0.0.0; in
+                           contribute mode's test mode, DEV_NO_AUTH, 127.0.0.1
+                           and only a loopback address)
+  METRICS_PORT             the internal port: health checks and metrics
+                           (default 9090; 0 for none)
   ALLOWED_HOSTS            comma-separated Host headers /mcp accepts (default:
                            any). A name matches with any port or none
                            ("localhost" matches "localhost:8000"); "name:port"
@@ -15,6 +19,9 @@ Environment:
   MAX_CONCURRENT_REQUESTS  requests to /mcp served at once (default 32); past
                            it, a request is refused at once with a 503 and
                            Retry-After: 1.
+  MODE                     "read" (default): the public MCP endpoint above;
+                           "contribute": contributors' accounts and sign-in
+                           (contribute/web.py lists its environment).
 
 The server is public and read-only, so by default it checks neither Host nor
 Origin: behind Cloudflare and Traefik the Host is the public name, and on a
@@ -32,13 +39,13 @@ from pathlib import Path
 
 import uvicorn
 from mcp.server.transport_security import TransportSecuritySettings
-from prometheus_client import start_http_server
 from starlette.datastructures import Headers
 from starlette.requests import Request
 from starlette.responses import JSONResponse, PlainTextResponse, Response
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from . import metrics
+from .health import index_ready, serve_internal
 from .index import RulesIndex
 from .server import CALL_OUTCOME, CallOutcome, build_server
 
@@ -100,8 +107,12 @@ class McpGate:
         max_concurrent: int = DEFAULT_MAX_CONCURRENT,
         allowed_hosts: list[str] | None = None,
         allowed_origins: list[str] | None = None,
+        path: str = MCP_PATH,
+        max_body: int = MAX_BODY,
     ) -> None:
         self.app = app
+        self.path = path
+        self.max_body = max_body
         self.tools = set(tools)
         self.max_concurrent = max_concurrent
         self.allowed_hosts = allowed_hosts or []
@@ -109,7 +120,7 @@ class McpGate:
         self.in_flight = 0
 
     async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
-        if scope["type"] != "http" or scope["path"].rstrip("/") != MCP_PATH:
+        if scope["type"] != "http" or scope["path"].rstrip("/") != self.path:
             await self.app(scope, receive, send)
             return
         start = time.perf_counter()
@@ -129,7 +140,7 @@ class McpGate:
             return
 
         declared = headers.get("content-length", "")
-        body = None if declared.isdigit() and int(declared) > MAX_BODY else await _read_body(receive, MAX_BODY)
+        body = None if declared.isdigit() and int(declared) > self.max_body else await _read_body(receive, self.max_body)
         if body is None:
             await Response("Request body too large", status_code=413)(scope, receive, send)
             return
@@ -218,19 +229,6 @@ def create_app(
 ):
     mcp = build_server(index)
 
-    @mcp.custom_route("/healthz", methods=["GET"], include_in_schema=False)
-    async def healthz(_: Request):
-        return PlainTextResponse("ok")
-
-    @mcp.custom_route("/readyz", methods=["GET"], include_in_schema=False)
-    async def readyz(_: Request):
-        # The index is loaded before the app starts, so ready means serving
-        # it: an index with no entries or no edition is not one to serve.
-        m = index.manifest
-        body = {"edition": m.get("edition"), "commit": m.get("commit"), "entries": len(index.entries)}
-        ready = bool(index.entries) and bool(m.get("edition"))
-        return JSONResponse(body, status_code=200 if ready else 503)
-
     tools = [t.name for t in mcp._tool_manager.list_tools()]
     metrics.precreate(tools)
     metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
@@ -250,22 +248,55 @@ def _list(name: str) -> list[str] | None:
     return items or None
 
 
+def bind_host(env, dev_no_auth: bool) -> str:
+    """The address to listen on: HOST, or 0.0.0.0. The contribute mode's
+    test mode (DEV_NO_AUTH) listens on 127.0.0.1 by default, and refuses any
+    address but a loopback one."""
+    host = (env.get("HOST") or "").strip() or ("127.0.0.1" if dev_no_auth else "0.0.0.0")
+    if dev_no_auth:
+        from .contribute.dev import is_loopback_host
+
+        if not is_loopback_host(host):
+            raise SystemExit(f"DEV_NO_AUTH turns sign-in off: it listens on a loopback address only (HOST=127.0.0.1), not {host}")
+    return host
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     index_dir = Path(os.environ.get("INDEX_DIR", "/srv/index"))
     index = RulesIndex.load(index_dir)
     log.info("loaded %d entries, edition %s", len(index.entries), index.edition)
+    mode = os.environ.get("MODE", "read").strip() or "read"
+    if mode not in ("read", "contribute"):
+        raise SystemExit(f"MODE must be read or contribute, not {mode!r}")
+    if mode == "contribute":
+        # Imported only here: the reading side loads none of it.
+        from .contribute.web import ContributeConfig, create_contribute_app
+
+        try:
+            config = ContributeConfig.from_env()
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+        from .checks import Checker
+
+        app = create_contribute_app(index, config, Checker.load(index_dir))
+        ready = app.contribute.ready  # type: ignore[attr-defined]
+        metrics.set_index(index.edition, index.manifest.get("commit", ""), len(index.entries))
+    else:
+        ready = lambda: index_ready(index)  # noqa: E731
+    host = bind_host(os.environ, config.dev_no_auth if mode == "contribute" else False)
     metrics_port = int(os.environ.get("METRICS_PORT", "9090"))
     if metrics_port:
-        start_http_server(metrics_port)
-    app = create_app(
-        index,
-        _list("ALLOWED_HOSTS"),
-        _list("ALLOWED_ORIGINS"),
-        int(os.environ.get("MAX_CONCURRENT_REQUESTS", str(DEFAULT_MAX_CONCURRENT))),
-    )
+        serve_internal(metrics_port, ready)
+    if mode == "read":
+        app = create_app(
+            index,
+            _list("ALLOWED_HOSTS"),
+            _list("ALLOWED_ORIGINS"),
+            int(os.environ.get("MAX_CONCURRENT_REQUESTS", str(DEFAULT_MAX_CONCURRENT))),
+        )
     # No access log: it would record clients' addresses (fair_use 3).
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), access_log=False, proxy_headers=True)
+    uvicorn.run(app, host=host, port=int(os.environ.get("PORT", "8000")), access_log=False, proxy_headers=True)
 
 
 if __name__ == "__main__":

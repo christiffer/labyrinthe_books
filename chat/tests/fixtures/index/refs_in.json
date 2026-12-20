@@ -1,5 +1,11 @@
 {
   "test-grimoire:frobnicate": [
     "test-grimoire:spark-touch"
+  ],
+  "test-handbook:life-points": [
+    "test-handbook:mending"
+  ],
+  "test-handbook:assassin-s-eye": [
+    "test-grimoire:accursed"
   ]
 }

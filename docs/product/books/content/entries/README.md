@@ -56,3 +56,6 @@ Features that use or depend on this one.
 - [`labyrinthe::books::presentation::entry_layouts`](../../presentation/entry_layouts.md): Entry layouts
 - [`labyrinthe::books::chat::finding`](../../chat/finding.md): Finding rules (planned: Rules in chat)
 - [`labyrinthe::books::chat::reading`](../../chat/reading.md): Reading an entry (planned: Rules in chat)
+- [`labyrinthe::books::suggestions::what_can_be_changed`](../../suggestions/what_can_be_changed.md): What can be changed (planned: Suggestions)
+- [`labyrinthe::books::draft_rules`](../../draft_rules/README.md): Draft rules (planned: Draft rules and review documents)
+- [`labyrinthe::books::draft_rules::drafting`](../../draft_rules/drafting.md): Drafting a rule (planned: Draft rules and review documents)

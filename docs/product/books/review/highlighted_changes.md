@@ -52,4 +52,7 @@ None.
 Features that use or depend on this one.
 
 - [`labyrinthe::books::review::preview`](preview.md): Preview
+- [`labyrinthe::books::review::documents`](documents/README.md): Review documents (planned: Draft rules and review documents)
+- [`labyrinthe::books::review::documents::one_page`](documents/one_page.md): One-page summary (planned: Draft rules and review documents)
+- [`labyrinthe::books::review::documents::collated`](documents/collated.md): Collated draft (planned: Draft rules and review documents)
 - [`labyrinthe::books::releases`](../releases/README.md): Releases

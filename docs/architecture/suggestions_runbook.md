@@ -1,0 +1,135 @@
+---
+component: suggestions_runbook
+title: Runbook: Suggestions
+status: planned
+milestone: suggestions
+serves:
+  - labyrinthe::books::suggestions
+---
+
+# Runbook: Suggestions
+
+How to take Suggestions from merged code to contributors sending suggestions, and how to run it afterwards. Follow the sections in order. A step marked **(after #n)** needs that issue's work first; until then, skip it and come back.
+
+## 0. Where things stand
+
+| Piece | Issue | PR | What it gives |
+| --- | --- | --- | --- |
+| Product pages | — | #485 | what Suggestions is, rule by rule |
+| Architecture (and this runbook) | — | #558 | how it is built |
+| Request format and labels | #560 | #569 | the issue a suggestion becomes; the `suggestion` and `problem report` labels (already created) |
+| Source map | #559 | #572 | which file and field each entry's words come from |
+| "Suggest an edit" links | #564 | #574 | the links on the site, behind `SUGGEST_URL` |
+| Contribute mode: accounts and sign-in | #561 | #576 | Google sign-in, accounts, terms, limits, the admin page |
+| Checks before sending | #562 | (in progress) | what a draft must pass |
+| Suggesting in chat, and filing | #563 | — | `/contribute/mcp`, the GitHub App filing issues |
+| Suggest page (the editor) | #564 | #583 | `/contribute/suggest` |
+| `/take-up`, release-notes credit | #565 | — | the committee turning a request into a pull request |
+| Manifests and monitoring | #566 | — | `chat/deploy/` for the contribute mode |
+| Homelab side | #567 | — | secrets, backups, ingress paths |
+| Terms and privacy notice | #568 | — | the Club's agreement |
+
+**Gates before anyone outside the committee can use it:**
+1. Rules in chat is live: the reading server is deployed (#508) and `CHAT_URL` is set.
+2. The Labyrinthe Club has agreed the contribution terms (#568). Until then `terms.md` is a draft, and `SUGGEST_URL` stays unset.
+
+## 1. Merge the stack
+
+The PRs are one GitHub stack (https://github.com/christiffer/labyrinthe_books/stack/575). Merge it bottom up, on GitHub or with `gh stack merge`, once each PR's checks pass. Merging changes nothing for players: the links need `SUGGEST_URL`, and the contribute mode needs a Deployment.
+
+After merging, check:
+- `devbox run check` passes on main (the rules index now has `sources.json` and `sources/`);
+- the next chat image (`chat-image.yml`) builds: it carries the contribute code and the sources.
+
+## 2. Accounts and keys (one time)
+
+Keep every secret out of the repository. Each goes into the homelab's Secret (step 3) or a repository secret, nowhere else.
+
+### 2.1 Google sign-in (contributors)
+1. In the Google Cloud console, create a project (e.g. "Labyrinthe rules").
+2. **OAuth consent screen:** External; app name "Labyrinthe rules"; support email and developer contact the committee's; scopes `openid` and `email` only (no sensitive scopes, so no Google verification). Add the privacy notice's URL (#568) when it exists.
+3. **Publish the app** ("In production"). In "Testing", only listed test users can sign in, and their sign-ins expire after 7 days.
+4. **Credentials → OAuth client ID → Web application**, with the authorised redirect URI `https://rules.christiffer.com/contribute/oauth/google/callback`. Add `http://localhost:8000/contribute/oauth/google/callback` to a second client for local testing, not this one.
+5. Keep the client ID and secret for step 3 (`GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`).
+6. The MCP sign-in (#563) uses the same redirect URI: no second one is needed.
+
+### 2.2 GitHub sign-in (the committee's admin page)
+1. GitHub → Settings → Developer settings → OAuth Apps → New: name "Labyrinthe rules admin", homepage `https://rules.christiffer.com/`, callback `https://rules.christiffer.com/contribute/admin/callback`.
+2. Generate a client secret. Keep both (`GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`).
+3. Who gets in: anyone GitHub says can push to, maintain or administer `christiffer/labyrinthe_books`, checked at each sign-in. To add or remove a committee member, change their access to the repository; an admin session lasts 8 hours at most.
+
+### 2.3 Two GitHub Apps (filing, and `/take-up`) **(after #563 and #565)**
+Two Apps, so the key in the internet-facing pod can't push code. For each: GitHub → Settings → Developer settings → GitHub Apps → New, homepage the site, no webhook, "Only on this account", installed on `christiffer/labyrinthe_books` only, no account permissions; generate a private key (a `.pem` file) and note the App ID and installation ID.
+1. **Labyrinthe suggestions** (filing): Issues: read and write, Metadata: read. Nothing else. Its id, installation id and key go to the homelab (§3), as `GITHUB_APP_ID`, `GITHUB_APP_INSTALLATION_ID` and the key file mounted at `GITHUB_APP_PRIVATE_KEY_PATH` (or its text in `GITHUB_APP_PRIVATE_KEY`). Create the labels `suggestion` and `problem report` in the repository first; the `book:` labels exist already.
+2. **Labyrinthe take-up**: Contents, Pull requests and Issues: read and write, Metadata: read; no Workflows permission. Its id and key go into a GitHub environment (`take-up`) that only `main` may use: Settings → Environments → New environment `take-up`, Deployment branches and tags: "Selected branches", `main` only; environment secrets `TAKE_UP_APP_ID` (the App ID) and `TAKE_UP_APP_PRIVATE_KEY` (the whole `.pem` file). Never into the homelab. (`take-up.yml` mints its token with only those three permissions, and runs nothing from the branch it pushes to.)
+   If the filing App's bot isn't `labyrinthe-suggestions[bot]` (its slug, then `[bot]`), set the repository variable `SUGGESTIONS_BOT` to its login: Take-up and the release notes trust requests only from issues it opened.
+3. Branch protection on `main` must apply to the take-up App too (no bypass), so it can only open pull requests.
+
+### 2.4 The session secret
+`openssl rand -hex 32`. Changing it later ends sign-ins in progress and makes open pages' forms fail once; signed-in sessions survive.
+
+## 3. Homelab **(after #566 and #567)**
+
+In the homelab repository, as #567 sets out:
+1. **The Secret** `labyrinthe-contribute` in the `labyrinthe-chat` namespace, the homelab's usual way (sealed or SOPS), with: `SESSION_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, and (after #563) the filing App's id, installation id and private key. Never the take-up App's.
+2. **Storage:** `chat/deploy/` brings a 1 Gi claim on `local-path` for `/data` (the database), so the pod stays on one node. Make sure the backup volume the nightly CronJob writes to is one the homelab's backups already cover.
+3. **Ingress:** `/contribute/` and `/.well-known/oauth-*` on `rules.christiffer.com` to the contribute Service, with the lower rate limit on the browser pages only (`/contribute/mcp` and `/contribute/oauth/token` keep reading's, since assistants share their vendor's addresses); everything else stays on reading.
+4. Argo CD syncs `chat/deploy/`. Check:
+   - the `labyrinthe-contribute` pod is Running and Ready;
+   - reading still answers: `python3 -I scripts/chat_probe.py https://rules.christiffer.com/mcp`;
+   - `curl -s -o /dev/null -w '%{http_code}' https://rules.christiffer.com/readyz` is 404: the health checks aren't public;
+   - the contribute pod's `/readyz` says the database answers: `kubectl -n labyrinthe-chat port-forward deploy/labyrinthe-contribute 9090` and `curl -s localhost:9090/readyz`;
+   - the database was created: the first start runs the migrations.
+
+## 4. Smoke test (committee only)
+
+Do these with `SUGGEST_URL` still unset, so no player sees links.
+1. **Sign in:** open `https://rules.christiffer.com/contribute/account`, sign in with Google, choose a name, agree the (draft) terms.
+2. **Admin:** open `/contribute/admin`, sign in with GitHub; your test account is listed with its email address. Suspend it with a reason; the account page now shows the reason. Lift it.
+3. **(after #563)** In Claude, add a custom connector with `https://rules.christiffer.com/contribute/mcp`, sign in with Google, approve "Claude" on the consent page (it names the client and `claude.ai`), ask it to fix a word in a passage you choose, check the diff, agree (in the chat, or on the confirm page the link opens). An issue appears, by the Labyrinthe suggestions bot, labelled `suggestion` and `book: <book>` (and every book that prints the passage), with a link back. Report a problem the same way: `problem report`.
+4. **(after #564)** Open `https://rules.christiffer.com/contribute/suggest?ref=<book>:<slug>&edition=<the release>` for the same passage (signed out first: it signs you in and comes back). Change a word, press Check: the diff and a preview of the new wording show, with anything pointed out. Send: the page shows the issue's link, and the issue says `From site`. Then:
+   - put a line starting with `+ 1` in a box and Check: it is refused in plain words, with the escaped form, and there is no Send;
+   - add `&edition=v00.01.1` to the address: the page asks you to make sure it is the passage you meant;
+   - open a passage set into a chapter's layout (a chapter's own heading, say; the page says so): only "Report a problem" is offered. Report one, naming a second passage by its link from the site, and send it: `problem report`, with both passages;
+   - with JavaScript on, Bold and Italic wrap the selection, and the preview and checks follow your typing after a pause; with it off, Check does the same.
+5. **(after #565)** Comment `/take-up` on the test issue: the issue gets the link to a draft pull request on `suggestion/<issue>`, opened by the take-up App, with the change, `Closes #<issue>` and "Suggested by <name>"; `check.yml` and `label.yml` run on it. Check too:
+   - `/take-up` from an account without write access does nothing, and `/take-up` on an issue you opened by hand answers that only requests sent through Suggestions are taken up;
+   - change the same words on a branch and `/take-up into: #<that pull request>` on a second test request for the passage: the pull request gets a "needs reconciling" comment and label, and main's wording stays;
+   - edit a third test request's text (any word) and `/take-up` it: it answers that the issue's text was edited and opens nothing.
+   Close the pull requests and issues, and delete the `suggestion/<issue>` branches.
+6. **Limits:** not worth exhausting by hand; the tests cover them.
+7. **Close** the test account on its account page, and check it has gone from the admin page.
+
+## 5. Switch on
+
+When the gates in §0 are met:
+1. **(after #563)** the connect page explains the contribute address; it goes out with the next release.
+2. Set the repository variable `SUGGEST_URL` to `https://rules.christiffer.com/contribute/suggest`. The next **full** release puts "Suggest an edit" on every entry of the site (pre-releases never do).
+3. Tell players (the forums, the next event).
+
+## 6. Running it
+
+- **Spam or abuse:** suspend the account on `/contribute/admin` with a reason; close or label the issues it filed. A suspended account can still read and close its account, not suggest.
+- **A flood:** each account sends at most 20 a day (3 in its first week), everyone together 200 (`MAX_REQUESTS_PER_DAY`); an alert fires at 80% of the total. Lower it in the Deployment if needed.
+- **New terms:** change `terms.md` (with the Club's agreement) and set a new `TERMS_VERSION`; every contributor agrees again before their next suggestion.
+- **Privacy requests:** a contributor closes their own account. If one asks the committee to, there is no admin button yet: don't edit the database by hand (the image has no `sqlite3`, and without the app's foreign keys a hand delete leaves sessions behind). Ask them to close it themselves, or add a "close this account" action to the admin page (it calls the same `accounts.close`).
+- **Rotating secrets:** Google or GitHub client secrets: make a new one, update the Secret, restart the pod, delete the old one. An App key: generate a second key, update the Secret (filing) or the `take-up` environment's secret, delete the old key. `SESSION_SECRET`: see §2.4.
+- **Backups and restore:** the CronJob writes a dated copy each night and keeps 14. To restore: scale the contribute Deployment to 0, copy the backup over `/data/contribute.sqlite` (and remove `-wal` and `-shm` files), scale back to 1.
+- **Alerts (after #566):** filings failing for 30 minutes (GitHub down, an expired key, the App uninstalled), or the last backup older than two days.
+- **Switching off:** unset `SUGGEST_URL` (the links go at the next release; to remove them sooner, re-run the release's site deploy), and scale the contribute Deployment to 0 (sign-in and filing stop at once; reading is unaffected).
+
+## 7. Developing locally
+
+To try it without any keys, use the test mode: `devbox run --config chat dev` serves `http://localhost:8001` with no sign-in (a local "Sign in as" form; MCP without a token) and writes each request to `build/dev-data/filed/` instead of filing it (`chat/README.md`, Running a test version locally). Point the site at it with `SUGGEST_URL=http://localhost:8001/contribute/suggest devbox run site --serve`. It runs only on localhost; never set `DEV_NO_AUTH` on the homelab. The rest of this section is for testing the real sign-in.
+
+```sh
+devbox run rules-index                     # build/index/ with sources.json and sources/
+MODE=contribute INDEX_DIR=$PWD/build/index METRICS_PORT=0 DB_PATH=$PWD/build/contribute.sqlite \
+  PUBLIC_URL=http://localhost:8000 COOKIE_SECURE=0 SESSION_SECRET=$(openssl rand -hex 32) \
+  GOOGLE_CLIENT_ID=… GOOGLE_CLIENT_SECRET=… GITHUB_CLIENT_ID=… GITHUB_CLIENT_SECRET=… \
+  devbox run --config chat serve          # http://localhost:8000/contribute/account
+SUGGEST_URL=http://localhost:8000/contribute/suggest devbox run site --serve   # the site with the links
+devbox run --config chat test             # the tests (fake Google and GitHub; no keys needed)
+```
+
+Use a separate Google OAuth client for local testing, with the redirect URI `http://localhost:8000/contribute/oauth/google/callback`, and a separate GitHub OAuth app with `http://localhost:8000/contribute/admin/callback`.

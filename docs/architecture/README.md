@@ -63,3 +63,57 @@ flowchart LR
 ### Open questions
 - **Going live:** the Club's formal agreement (see Decisions).
 - **The Club's domain:** when it has one, it is added as a second hostname ([Deployment](deployment.md#exposure-and-tls)).
+
+## Suggestions
+
+Milestone `suggestions` ([product](../product/books/suggestions/README.md)). Contributors sign in and suggest changes to the wording, from chat or from the site. Each one is filed as a labelled GitHub issue (a *request*), and the committee turns the ones it takes up into pull requests with `/take-up`.
+
+```mermaid
+flowchart LR
+  subgraph CI["CI (GitHub Actions)"]
+    src["books/ sources"] --> idx["Rules index<br>+ source map + sources"]
+    takeup["take-up.yml"] -- "draft PR" --> pr["Pull request<br>(checks, preview)"]
+  end
+  idx -- "image" --> ghcr["GHCR"]
+  subgraph Homelab["Homelab Kubernetes"]
+    read["Chat server<br>MODE=read (2 replicas)"]
+    contrib["Chat server<br>MODE=contribute (1 replica)"] --- db[("SQLite<br>accounts")]
+  end
+  ghcr --> read & contrib
+  asst["Contributor's assistant"] -- "/contribute/mcp (OAuth)" --> contrib
+  site["Web site"] -- "Suggest an edit" --> page["/contribute/suggest"] --> contrib
+  contrib -- "sign in" --> google["Google"]
+  contrib -- "GitHub App:<br>issue + labels" --> issue["Request<br>(issue)"]
+  committee["Committee"] -- "/take-up" --> issue --> takeup
+```
+
+| Component | Page | Serves |
+| --- | --- | --- |
+| Source map | [source_map.md](source_map.md) | what can be changed, checks before sending, filing |
+| Requests (issues) | [requests.md](requests.md) | filing, reporting a problem, credit |
+| Contributing (chat server) | [contributing.md](contributing.md) | accounts, sign-in, terms, credit, privacy, suspension, in chat, reporting, filing, limits, connecting |
+| Suggestion checks | [suggestion_checks.md](suggestion_checks.md) | checks before sending, what can be changed |
+| Suggest page | [suggest_page.md](suggest_page.md) | on the site, web site |
+| Take-up | [take_up.md](take_up.md) | filing, credit, release notes |
+| Deployment, Monitoring | [deployment.md](deployment.md#contributing), [monitoring.md](monitoring.md#contributing) | the contribute mode's hosting |
+| Runbook | [suggestions_runbook.md](suggestions_runbook.md) | getting it going and running it: keys, homelab, smoke test, switching on and off |
+
+### Principles
+1. **A suggestion is an issue, never a pull request.** Contributors file requests; only the committee opens pull requests, which go through the checks, preview and review that exist.
+2. **Reading stays as it is.** The contribute side is a second mode of the same image, in its own Deployment. The reading side keeps no accounts, no database and no egress, so the Rules in chat principles still hold for it.
+3. **Personal data in one place.** Email addresses live only in the contribute mode's database and on the committee's admin page; requests carry the chosen name.
+4. **Suggestions are against the edition read.** The server drafts against the released sources it ships with; Take-up merges the change into main and leaves overlaps to the committee.
+5. **Cheap checks first, the full build after.** The server runs the checks that take under a second; the full build runs on the committee's pull request.
+
+### Decisions
+- **Issues, labelled** `suggestion` or `problem report` and `book: <book>`, filed by a GitHub App, not a pull request per suggestion.
+- **Chat:** a second connector address, `/contribute/mcp`, that requires sign-in; the reading address stays open.
+- **Where:** the chat server, extended with a contribute mode (same code and image), rather than a new service.
+- **Storage:** SQLite, on a volume, backed up nightly.
+- **Taking up:** a `/take-up` command on the request opens the pull request.
+- **Sign-in:** Google first.
+
+### Open questions
+- **Contribution terms:** their wording needs The Labyrinthe Club's agreement before contributing is switched on (`SUGGEST_URL`).
+- **Privacy notice:** what the published notice says, and who answers requests about it.
+- **Depends on Rules in chat going live** (#508).

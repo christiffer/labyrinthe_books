@@ -1,6 +1,6 @@
 #import "index.typ": index
 #import "markdown.typ": prose
-#import "refs.typ": anchor, anchor-id, slug, xref
+#import "refs.typ": anchor, anchor-id, shared-from, slug, xref
 #import "theme.typ": accent, header-fill, retained-colour
 
 // The cells of one post-8th ability (`{title, index?, stats, description?}`,
@@ -10,8 +10,9 @@
 // A stat printed on several rows (a list, e.g. one Available To and Cost per
 // class) gives a row per item beside the one title and description. It is
 // indexed and a reference target under its title, or under its `index` term
-// with its table `t` and cost.
-#let power-row(data, t) = {
+// with its table `t` and cost. `source` is the root-relative path of its
+// file when it is another book's (shared content, marked for the rules index).
+#let power-row(data, t, source: none) = {
   let as-list(v) = if type(v) == array { v } else { (v,) }
   let available = as-list(data.stats.at("Available To"))
   let cost = as-list(data.stats.at("Cost"))
@@ -33,6 +34,7 @@
       .join(" "))
   }
   let title = {
+    if source != none { shared-from(source, after: 1) }
     if "index" in data {
       anchor(data.index, kind: "post-8th-ability")
       index[#data.index;; (*Table*: #t;; *Cost*: #cost.first())]
@@ -55,10 +57,14 @@
       [*#label:* #as-list(value).map(v => [#v]).join([, ])]
     }
   })
-  // A value may break before "(" and after "/", so that a long cost
-  // ("50pts*(Max 3)", "10pts/Spirit Point*") fits its narrow column.
-  let breakable(v) = (
-    str(v).replace("(", "\u{200B}(").replace("/", "/\u{200B}")
+  // A value is Markdown, as a description is, so that it may hold a
+  // reference (#554). It may break before "(" and after "/", so that a long
+  // cost ("50pts*(Max 3)", "10pts/Spirit Point*") fits its narrow column
+  // (not the "(" of a link's "](").
+  let breakable(v) = prose(
+    str(v)
+      .replace(regex("(^|[^\]])\("), m => m.captures.at(0) + "\u{200B}(")
+      .replace("/", "/\u{200B}"),
   )
   // A single value beside several rows spans them all.
   let cell(values, i) = if values.len() == n {
@@ -99,7 +105,9 @@
       align(center + horizon)[*Cost*],
     ),
     ..data
-      .map(row => power-row(if type(row) == str { yaml(row) } else { row }, t))
+      .map(row => if type(row) == str {
+        power-row(yaml(row), t, source: row)
+      } else { power-row(row, t) })
       .flatten()
   )
 }
@@ -722,6 +730,7 @@
   let at = 0
   for m in text.matches(marker) {
     prose(text.slice(at, m.start), ..args)
+    shared-from(m.captures.at(0), after: 1)
     power-entry(yaml(m.captures.at(0)), heading-level: heading-level)
     at = m.end
   }
@@ -745,6 +754,7 @@
 // `faith-sections`, each under a red label, then a pointer to the whole
 // church in Divine Guidance.
 #let faith-essentials(path, label-block, heading-level: 3, ..args) = {
+  shared-from(path, heading: false) // its title isn't printed
   let lines = read(path).split("\n")
   let title = lines.at(0).trim("#").trim()
   let parts = lines.slice(1).join("\n").split(regex("(?m)^### "))
@@ -768,7 +778,13 @@
   ))
   anchor-id(data, kind: "guild")
   index(data.title)
-  let prose = prose.with(h1-level: heading-level - 1)
+  // Each piece of prose is its own paragraph: the last officer line, the
+  // description and an unlabelled section don't run into each other (#573).
+  let markdown = prose
+  let prose(..args) = {
+    markdown(h1-level: heading-level - 1, ..args)
+    parbreak()
+  }
   let label-block(body) = block(above: 1.2em, below: 0.65em, sticky: true, text(
     fill: accent,
     weight: "bold",
@@ -821,7 +837,10 @@
         // A power is inline, or the root-relative path of another book's
         // power file (shared content).
         for p in s.at("powers", default: ()) {
-          if type(p) == str { p = yaml(p) }
+          if type(p) == str {
+            shared-from(p, after: 1)
+            p = yaml(p)
+          }
           power-entry(p, heading-level: heading-level + 1)
         }
       })

@@ -33,9 +33,9 @@ The assistant reads any heading, spell, ability or other entry in full, as the b
 ## Business rules
 
 1. An entry is given in full, never cut short.
-2. An entry that several books print says which books print it. *So far, only where they print it word for word the same.*
+2. An entry that several books print says which books print it.
 3. A name that doesn't match an entry exactly offers the closest ones.
-4. Every entry carries its page in each printed book that has it. *So far, only its page in its own book.*
+4. Every entry carries its page in each printed book that has it.
 
 ## Uses
 
@@ -56,4 +56,4 @@ None.
 
 Features that use or depend on this one.
 
-None.
+- [`labyrinthe::books::suggestions::in_chat`](../suggestions/in_chat.md): Suggesting in chat (planned: Suggestions)

@@ -25,7 +25,8 @@ name: Release
 #
 # The notes list the pull requests merged since the previous release under each
 # book they change and under Framework (scripts/release-notes.sh, from the labels
-# the Label workflow puts on pull requests).
+# the Label workflow puts on pull requests), crediting the contributor of each
+# request filed through Suggestions that a pull request closes.
 #
 # Pushing a tag by hand also works (git tag v26.12.3 && git push origin v26.12.3).
 # The tag must be vYY.MM.N. A suffix such as -rc1 makes it a pre-release.
@@ -95,6 +96,12 @@ jobs:
           # for a pre-release, whose site would offer a server that answers
           # from the latest release, not from this edition.
           CHAT_URL: ${{ steps.version.outputs.prerelease == 'false' && vars.CHAT_URL || '' }}
+          # The suggest page's address (a repository variable), once
+          # contributing is switched on (#564; after the Club agrees the
+          # contribution terms, #568): every entry gets "Suggest an edit". Not
+          # for a pre-release, whose text isn't what the server drafts
+          # suggestions against.
+          SUGGEST_URL: ${{ steps.version.outputs.prerelease == 'false' && vars.SUGGEST_URL || '' }}
         run: |
           STRICT=1 devbox run build
           # The site copies the PDFs just built rather than building them again,
@@ -151,6 +158,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.version.outputs.tag }}
           PREV: ${{ steps.version.outputs.previous }}
+          SUGGESTIONS_BOT: ${{ vars.SUGGESTIONS_BOT }} # whose requests the notes credit (#565)
         run: |
           shopt -s nullglob
           files=(build/*.pdf build/site-*.zip build/rules-index-*.zip)

@@ -27,13 +27,13 @@ The image's package is **public**, like the repository, the site and the PDFs, w
 - **Write-back `argocd`**: it changes the Application in the cluster, not git. It needs no credential for this repository, and CI makes no commits.
 - The root app's self-heal would revert that change, so the `labyrinthe-chat` Application is listed in the root app's `ignoreDifferences` for `/spec/source/kustomize/images`.
 - The image registry is polled every 2 minutes (Image Updater's default), so a release is served a few minutes after its image is pushed.
-- The version being served is visible in Argo CD and on `/readyz`, and the probe checks it ([Monitoring](monitoring.md)). Rolling back means pointing `latest` at the previous image (re-tagging the previous `sha-<code commit>-<edition>`), or pausing the updater and setting the image by hand.
+- The version being served is visible in Argo CD, on `/readyz` (internal port) and in `list_books`, and the probe checks it ([Monitoring](monitoring.md)). Rolling back means pointing `latest` at the previous image (re-tagging the previous `sha-<code commit>-<edition>`), or pausing the updater and setting the image by hand.
 
 ## Split between the two repositories
 
 **In this repository, `chat/deploy/`** (Kustomize; modelled on the homelab's `apps/headlamp/`):
 - `namespace.yaml`: `labyrinthe-chat`, with Pod Security `restricted` (`warn`/`audit`, as the homelab does, and `enforce`, since the server needs nothing more).
-- `deployment.yaml`: 2 replicas, label `app: labyrinthe-chat`, non-root, read-only root filesystem, no service-account token, and no pull secret (the image is public). Requests 100m CPU / 256 Mi, limit 512 Mi (to be measured). It uses `RollingUpdate` with `maxUnavailable: 0` and the `/readyz` readiness probe, so a bad image never replaces a working one. Replicas are spread across nodes.
+- `deployment.yaml`: 2 replicas, label `app: labyrinthe-chat`, non-root, read-only root filesystem, no service-account token, and no pull secret (the image is public). Requests 100m CPU / 256 Mi, limit 512 Mi (to be measured). It uses `RollingUpdate` with `maxUnavailable: 0` and the `/readyz` readiness probe (on the internal port, beside the metrics, which the ingress never routes to), so a bad image never replaces a working one. Replicas are spread across nodes.
 - `pdb.yaml`: `minAvailable: 1`. It is new to the homelab (no app has one), but it is what keeps lookups up through node drains, which the availability target relies on.
 - `service.yaml`: ClusterIP, with the app port and a `metrics` port.
 - `middleware.yaml`: a Traefik `Middleware` with `rateLimit` (`average: 20`, `period: 1s`, `burst: 200`). It is high because players' assistants reach the server from their vendor's few egress addresses, so many players share one client address; it only stops one source from taking the whole server, and the server's cap on requests in flight (`MAX_CONCURRENT_REQUESTS`, 503 beyond it) protects the host. It is keyed on **`sourceCriterion.requestHeaderName: Cf-Connecting-IP`**: every request reaches Traefik from a cloudflared pod, so the default key would put all players in one bucket. The header can be trusted only because the route can be reached only through cloudflared (below).
@@ -57,3 +57,16 @@ Cloudflare's own rate limiting or WAF rules could later move the fair-use limits
 ## Notes
 - Alertmanager in the homelab has no receivers yet, so the burn-rate alerts are recorded but page nobody. The external probe's issues (see [Monitoring](monitoring.md)) are what actually notifies.
 - Argo CD already has egress to github.com on 443.
+
+## Contributing
+*Planned in Suggestions.* The [contribute mode](contributing.md) of the same image runs beside the reading Deployment, in the same namespace, from `chat/deploy/`:
+- `deployment-contribute.yaml`: **1 replica** with `MODE=contribute` and the `Recreate` strategy, since SQLite allows one writer. Same security context; the root filesystem stays read-only and the database is on the volume. A short outage at each rollout is acceptable: contributing isn't covered by the availability target, and reading is a separate Deployment.
+- `pvc-contribute.yaml`: 1 Gi on the cluster's default storage class (k3s `local-path`), for `/data/contribute.sqlite`.
+- **Backups:** a CronJob runs SQLite's online `.backup` every night to a second volume the homelab's backups already cover, keeping 14 days. Restoring is copying a file back. (Litestream to object storage can replace it if the homelab gets an S3-compatible store.)
+- **Secrets** (a `Secret` the homelab creates, never in this repository): the Google OAuth client, the GitHub OAuth app for the admin page, the filing App's id, installation id and private key, and `SESSION_SECRET` (it signs the sign-in flow and the CSRF tokens; sessions are stored hashed). The take-up App's key isn't here: it stays in GitHub Actions ([Take-up](take_up.md)).
+- `networkpolicy.yaml`: the contribute pods get **egress on 443** (Google's OAuth endpoints and `api.github.com`; a vanilla NetworkPolicy can't name hosts) and **DNS**. The reading pods keep no egress at all.
+- **Routing:** the Ingress sends `/contribute/` and `/.well-known/oauth-*` to the contribute Service, everything else to reading, on the same hostname, so the site links one address. Rate limits per `Cf-Connecting-IP`:
+  - the browser pages (`/contribute/suggest`, `/contribute/account`, sign-in): 1 request a second, bursts of 20;
+  - `/contribute/mcp` and `/contribute/oauth/token`: as high as reading's, since hosted assistants call from their vendor's few egress addresses, so many contributors share one. The server's per-account limits bound what each can send.
+  - The suggest page runs its checks when typing pauses, not on each key, so a room of players behind one address at an event stays under the browser limit.
+- In the homelab repository: the Secret, the backup target and the extra Ingress path.

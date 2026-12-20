@@ -15,18 +15,22 @@
       fill: header-fill,
       table.header(
         repeat: true,
-        ..("Title", "Description", "Available To", "Table", "Cost").map(c => align(center + horizon, strong(c))),
+        ..("Title", "Description", "Available To", "Table", "Cost").map(
+          c => align(center + horizon, strong(c)),
+        ),
       ),
-      ..rows.map(row => {
-        let cells = power-row(row, title)
-        // Draft rows are scalar: exactly title, description, availability, cost.
-        assert(cells.len() == 4)
-        (
-          ..cells.slice(0, 3),
-          align(center, row.at("table", default: "—")),
-          cells.at(3),
-        )
-      }).flatten()
+      ..rows
+        .map(row => {
+          let cells = power-row(row, title)
+          // Draft rows are scalar: exactly title, description, availability, cost.
+          assert(cells.len() == 4)
+          (
+            ..cells.slice(0, 3),
+            align(center, row.at("table", default: "—")),
+            cells.at(3),
+          )
+        })
+        .flatten(),
     )
   }
 }
@@ -61,14 +65,22 @@
     } else if row.kind == "review-label" {
       block(sticky: true, prose(row.text))
     } else if row.kind == "review-power" {
-      let stats = row.stats.pairs().map(((label, value)) => [*#label:* #prose(value)])
+      let stats = row
+        .stats
+        .pairs()
+        .map(((label, value)) => [*#label:* #prose(value)])
       if calc.odd(stats.len()) {
         stats.push(table.cell(colspan: 2, stats.pop()))
       }
       table(
         columns: (1fr, 1fr),
-        table.header(repeat: false, ..stats),
-        table.cell(colspan: 2, breakable: row.description.len() > 3000, prose(row.description)),
+        table.header(
+          repeat: false,
+          ..stats,
+        ),
+        table.cell(colspan: 2, breakable: row.description.len() > 3000, prose(
+          row.description,
+        )),
       )
     } else if row.kind == "abilities" {
       if row.rows.len() <= 6 {

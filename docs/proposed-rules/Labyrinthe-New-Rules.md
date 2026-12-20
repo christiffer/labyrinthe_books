@@ -2196,7 +2196,7 @@ Target: `books/oraculum-insight/`
 **Range:** 20’
 **TBLP:** 9
 **Duration:** 5 Minutes
-**Immunities:** 
+**Immunities:**
 
 One inanimate object within range is moved by the power of the user’s mind. The force of the telekinesis cannot exceed the amount of force the referee can exert with one hand, so some objects will be too heavy to move. The caster can move the target object as desired for the duration. Only one Telekinesis may be used at a time.
 <!-- /review-power -->
@@ -2207,7 +2207,7 @@ One inanimate object within range is moved by the power of the user’s mind. Th
 **Range:** 20’
 **TBLP:** 9
 **Duration:** 5 Minutes
-**Immunities:** 
+**Immunities:**
 
 One inanimate object within range is moved by the power of the user’s mind. The force of the telekinesis cannot exceed the amount of force the referee can exert with one hand, so some objects will be too heavy to move. The caster can move the target object as desired for the duration. Only one Telekinesis may be used at a time. Telekinesis cannot be used to wield a weapon.
 <!-- /review-power -->
@@ -2246,7 +2246,7 @@ One inanimate object within range is moved by the power of the user’s mind. Th
 **Range:** 20’
 **TBLP:** 12
 **Duration:** 5 Minutes
-**Immunities:** 
+**Immunities:**
 
 Works in the same way as Telekinesis, allowing the user to move one object around within range. However the force is much stronger, allowing the user to exert two grades of strength on the object. It may be used to move creatures giving no resistance – either willing or unconscious/dead only.
 <!-- /review-power -->
@@ -2257,7 +2257,7 @@ Works in the same way as Telekinesis, allowing the user to move one object aroun
 **Range:** 20’
 **TBLP:** 12
 **Duration:** 5 Minutes
-**Immunities:** 
+**Immunities:**
 
 Works in the same way as Telekinesis, allowing the user to move one object around within range. However the force is much stronger, allowing the user to exert two grades of strength on the object. It may be used to move creatures giving no resistance – either willing or unconscious/dead only. It cannot be used to wield a weapon.
 <!-- /review-power -->
@@ -2654,7 +2654,7 @@ As Chameleon (Self), except the subject can only be hidden when surroundings are
 **Range:** Self
 **TBLP:** 12
 **Duration:** 5 minutes
-**Immunities:** 
+**Immunities:**
 
 The skill allows the neuronicist to alter his physical appearance such that he gains the benefits of a [Chameleon](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#chameleon-self), as per the 3mp grey spell. Since the user is altering himself, those unaffected by neuronics still cannot see the user.
 <!-- /review-power -->
@@ -2665,7 +2665,7 @@ The skill allows the neuronicist to alter his physical appearance such that he g
 **Range:** Self
 **TBLP:** 12
 **Duration:** 5 minutes
-**Immunities:** 
+**Immunities:**
 
 Chameleon (Self) lasts 5 minutes in all variations. The user blends into the background they stand against and cannot be seen by normal sight. The user must be standing against something for the ability to function. The effect ends immediately if the user moves or casts another power. The user remains physically present and may still be attacked by someone who observed them activate the ability and knows their location. The user is altering their physical appearance, so those unaffected by neuronics still cannot see the user.
 <!-- /review-power -->

@@ -1,0 +1,19 @@
+# Prometheus scrapes the contribute mode's metrics (docs/architecture/monitoring.md,
+# Contributing): filings by kind and outcome, the day's total and its cap.
+# Its series carry service="labyrinthe-contribute", which keeps them out of
+# reading's availability indicator (prometheusrule.yaml).
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: labyrinthe-contribute
+  namespace: labyrinthe-chat
+  labels:
+    release: kube-prometheus-stack
+spec:
+  selector:
+    matchLabels:
+      app: labyrinthe-contribute
+  endpoints:
+    - port: metrics
+      path: /metrics
+      interval: 30s

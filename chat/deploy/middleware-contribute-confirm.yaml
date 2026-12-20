@@ -1,0 +1,27 @@
+# A contribute rate limit per Cf-Connecting-IP (see middleware-contribute-api.yaml).
+#
+# What files a request from a browser (ingressroute-contribute.yaml): the
+# confirm page (/contribute/confirm/<draft>, whose form files one), the
+# suggest page's Send (/contribute/suggest/send) and Report
+# (/contribute/suggest/report, which drafts a report for Send): stricter than
+# the other pages, 10 a minute, bursts of 10, shared by the three.
+#
+# Why those numbers: a suggestion takes one or two of these (a report and its
+# Send; a confirm page's view and its form), and an account sends at most 20
+# a day anyway, so a dozen players behind one address each sending in the
+# same minute is the most an event sees, and the burst covers it. Past it the
+# page says to wait a minute (middleware-contribute-too-many.yaml); a token
+# frees every 6 seconds. The live preview has its own budget
+# (middleware-contribute-preview.yaml), so it never uses up this one.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: contribute-confirm-rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 10
+    period: 1m
+    burst: 10
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

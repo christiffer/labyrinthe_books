@@ -248,7 +248,7 @@ class Filer:
         github: GitHubApp | None,
         terms_version: str,
         limits: Limits,
-        accepting: bool,
+        accepting: accounts.Accepting,
         account_url: str,
     ) -> None:
         self.db = db
@@ -287,7 +287,7 @@ class Filer:
             return "not_ready", "This account has been closed."
         if account.suspended:
             return "suspended", f"This account is suspended: {account.suspended_reason}"
-        if not self.accepting:
+        if not accounts.accepts(self.accepting, account):
             return "not_ready", "Contributing isn't open yet: the contribution terms are still a draft."
         missing = account.missing(self.terms_version)
         if missing:

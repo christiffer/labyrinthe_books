@@ -1,0 +1,92 @@
+# The contribute mode's routes (docs/architecture/deployment.md, Contributing):
+# on the same hostname as reading, so the site links one address, the paths
+# below go to the contribute Service, each with its rate limit
+# (middleware-contribute-*.yaml); everything else stays on reading's Ingress,
+# which the homelab generates (network.yaml, #508).
+#
+# A Traefik IngressRoute, here rather than in the homelab's generated Ingress:
+# each rate limit needs a router of its own, and an IngressRoute holds them in
+# one object beside the middlewares it names. Explicit priorities put every
+# route here above reading's catch-all (an Ingress rule's priority is its
+# length, a few dozen), and the specific paths above the /contribute prefix.
+#
+# Only the `tunnel` entrypoint, as reading's Ingress: only cloudflared reaches
+# it, which is what makes Cf-Connecting-IP trustworthy (middleware.yaml).
+# Changing the hostname (a domain of the Club's later) means changing it here
+# and PUBLIC_URL in deployment-contribute.yaml.
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: labyrinthe-contribute
+  namespace: labyrinthe-chat
+spec:
+  entryPoints:
+    - tunnel
+  routes:
+    # What assistants call: the MCP endpoint, tokens, revocation, and the
+    # OAuth metadata (RFC 8414's path for the issuer <PUBLIC_URL>/contribute,
+    # the root one older clients look at, and RFC 9728's for the resource
+    # <PUBLIC_URL>/contribute/mcp).
+    - kind: Rule
+      match: >-
+        Host(`rules.christiffer.com`) && (
+        PathPrefix(`/contribute/mcp`)
+        || Path(`/contribute/oauth/token`)
+        || Path(`/contribute/oauth/revoke`)
+        || Path(`/.well-known/oauth-authorization-server`)
+        || PathPrefix(`/.well-known/oauth-authorization-server/contribute`)
+        || PathPrefix(`/.well-known/oauth-protected-resource/contribute`))
+      priority: 300
+      middlewares:
+        - name: contribute-api-rate-limit
+      services:
+        - name: labyrinthe-contribute
+          port: http
+    - kind: Rule
+      match: Host(`rules.christiffer.com`) && Path(`/contribute/oauth/register`)
+      priority: 300
+      middlewares:
+        - name: contribute-register-rate-limit
+      services:
+        - name: labyrinthe-contribute
+          port: http
+    # What files a request from a browser: the confirm page (an assistant's
+    # link), the suggest page's Send, and its Report (which drafts a report
+    # to send). One budget for the three (a router's rate limit is its own).
+    - kind: Rule
+      match: >-
+        Host(`rules.christiffer.com`) && (
+        PathPrefix(`/contribute/confirm/`)
+        || Path(`/contribute/suggest/send`)
+        || Path(`/contribute/suggest/report`))
+      priority: 300
+      middlewares:
+        - name: contribute-too-many
+        - name: contribute-confirm-rate-limit
+      services:
+        - name: labyrinthe-contribute
+          port: http
+    # The suggest page's live preview: a budget of its own, so previews
+    # never use up the pages' or Send's; its 429 is left plain (the script
+    # ignores it).
+    - kind: Rule
+      match: Host(`rules.christiffer.com`) && Path(`/contribute/suggest/preview`)
+      priority: 300
+      middlewares:
+        - name: contribute-preview-rate-limit
+      services:
+        - name: labyrinthe-contribute
+          port: http
+    # The browser pages: everything else under /contribute/ (not
+    # /contribute-anything, which stays reading's). contribute-too-many,
+    # listed first so that it wraps the limit, turns a 429 into a page that
+    # says when to try again.
+    - kind: Rule
+      match: Host(`rules.christiffer.com`) && (Path(`/contribute`) || PathPrefix(`/contribute/`))
+      priority: 200
+      middlewares:
+        - name: contribute-too-many
+        - name: contribute-pages-rate-limit
+      services:
+        - name: labyrinthe-contribute
+          port: http

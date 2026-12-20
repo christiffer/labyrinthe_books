@@ -345,6 +345,18 @@ def test_not_open_while_the_terms_are_a_draft(index, fake, tmp_path):
         assert 'action="/contribute/suggest/send"' not in r.text
 
 
+def test_draft_terms_only_for_the_named_accounts(index, fake, tmp_path):
+    app = make_app(index, fake, tmp_path, accepting=frozenset({"g-2001@example.test"}))
+    with TestClient(app, base_url=PUBLIC) as c:
+        ready(c, fake, name="Dee of the Dales", sub="g-3003")
+        r = check(c, SPARK, **{"text-0": "Short"})
+        assert "Contributing isn't open yet" in unescape(r.text) and 'action="/contribute/suggest/send"' not in r.text
+        c.cookies.clear()
+        ready(c, fake)  # g-2001, named
+        r = check(c, SPARK, **{"text-0": "Short"})
+        assert send(c, r.text).status_code == 200 and len(fake.issues) == 1
+
+
 def test_github_refusing_keeps_the_draft(signed_in, fake):
     r = check(signed_in, SPARK, **{"text-0": "Short"})
     fake.fail_issues = 422

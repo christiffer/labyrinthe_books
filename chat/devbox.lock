@@ -81,6 +81,68 @@
         }
       }
     },
+    "prometheus@latest": {
+      "last_modified": "2026-12-11T21:24:11Z",
+      "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#prometheus",
+      "source": "devbox-search",
+      "version": "3.16.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1pdk7p8cjz1pn36ypvphig7isc427c4k-prometheus-3.16.0",
+              "default": true
+            },
+            {
+              "name": "cli",
+              "path": "/nix/store/7fkjykw64hif620xadh6zqg03zqypmhr-prometheus-3.16.0-cli"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/g4dljbyrbgxx835y9dsf8lih01rcjmym-prometheus-3.16.0-doc"
+            }
+          ],
+          "store_path": "/nix/store/1pdk7p8cjz1pn36ypvphig7isc427c4k-prometheus-3.16.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4m9yhs46yd8p8c74qnhv23rgy8hq502q-prometheus-3.16.0",
+              "default": true
+            },
+            {
+              "name": "cli",
+              "path": "/nix/store/vkxqbdfy8blbpwasp1rx4mwzrjj8cvj3-prometheus-3.16.0-cli"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/adcw7ad83dpxaappnxdp03vbxhmihzax-prometheus-3.16.0-doc"
+            }
+          ],
+          "store_path": "/nix/store/4m9yhs46yd8p8c74qnhv23rgy8hq502q-prometheus-3.16.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/mr0f5ipsm7h8assqyda88sva0jb1pzpf-prometheus-3.16.0",
+              "default": true
+            },
+            {
+              "name": "cli",
+              "path": "/nix/store/0ba3kjc1rkk1dwnpl2vl2ndan8qix7wm-prometheus-3.16.0-cli"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/xfybcycq9ls9nqc0yb3lncsmaqrayfy4-prometheus-3.16.0-doc"
+            }
+          ],
+          "store_path": "/nix/store/mr0f5ipsm7h8assqyda88sva0jb1pzpf-prometheus-3.16.0"
+        }
+      }
+    },
     "python@3.12": {
       "last_modified": "2026-12-11T21:24:11Z",
       "plugin_version": "0.0.5",

@@ -1,0 +1,19 @@
+# A contribute rate limit per Cf-Connecting-IP (see middleware-contribute-api.yaml).
+#
+# Client registration (/contribute/oauth/register): open to anyone and stored,
+# so stricter: 10 a minute, bursts of 10. A registration is one per connector
+# a contributor adds, and the server forgets a client that got no code within
+# the hour and refuses past 500 such. Assistants register from their vendor's
+# addresses, so this is per vendor: raise it if connecting gets 429s.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: contribute-register-rate-limit
+  namespace: labyrinthe-chat
+spec:
+  rateLimit:
+    average: 10
+    period: 1m
+    burst: 10
+    sourceCriterion:
+      requestHeaderName: Cf-Connecting-IP

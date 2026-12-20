@@ -1,0 +1,116 @@
+# promtool unit tests for the contribute mode's alerts
+# (chat/deploy/prometheusrule-contribute.yaml), run by chat/tests/test_alerts.py,
+# which writes the PrometheusRule's spec to contribute.rules.yaml beside a copy
+# of this file. Series are scraped every minute; "0x10 1x1600" is 0 for
+# minutes 0-10, then 1.
+rule_files:
+  - contribute.rules.yaml
+
+evaluation_interval: 1m
+
+tests:
+  # A single failed filing, and nothing since (a revoked key on a quiet
+  # afternoon): fires after 5 minutes, and stays until a day has passed.
+  - interval: 1m
+    input_series:
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="github_error"}'
+        values: "0x10 1x1600"
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="ok"}'
+        values: "0x1610"
+    alert_rule_test:
+      - eval_time: 9m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: []
+      - eval_time: 20m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: &failing
+          - exp_labels:
+              severity: warning
+            exp_annotations:
+              summary: Suggestions can't be filed on GitHub (the latest filing failed, and none has succeeded since); check the filing App's key and installation, and the pod's log.
+      - eval_time: 23h
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: *failing
+      - eval_time: 25h
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: []
+
+  # Failures spread over an afternoon, an hour or more apart: fires on the
+  # first and stays.
+  - interval: 1m
+    input_series:
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="github_error"}'
+        values: "0x10 1x80 2x80 3x200"
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="ok"}'
+        values: "3x370"
+    alert_rule_test:
+      - eval_time: 60m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: *failing
+      - eval_time: 150m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: *failing
+      - eval_time: 360m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: *failing
+
+  # A failure, then a success: it clears.
+  - interval: 1m
+    input_series:
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="problem", outcome="github_error"}'
+        values: "0x10 1x100"
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="ok"}'
+        values: "0x30 1x80"
+    alert_rule_test:
+      - eval_time: 25m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: *failing
+      - eval_time: 40m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: []
+
+  # A success, and a failure later: fires.
+  - interval: 1m
+    input_series:
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="github_error"}'
+        values: "0x60 1x60"
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="ok"}'
+        values: "0x10 1x110"
+    alert_rule_test:
+      - eval_time: 50m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: []
+      - eval_time: 75m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: *failing
+
+  # Only successes, and another service's failures: nothing.
+  - interval: 1m
+    input_series:
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-contribute", kind="suggestion", outcome="ok"}'
+        values: "0+1x120"
+      - series: 'chat_requests_filed_total{namespace="labyrinthe-chat", service="labyrinthe-chat", kind="suggestion", outcome="github_error"}'
+        values: "0+1x120"
+    alert_rule_test:
+      - eval_time: 100m
+        alertname: LabyrintheContributeFilingFailing
+        exp_alerts: []
+
+  # The day's total past 80% of the cap.
+  - interval: 1m
+    input_series:
+      - series: 'chat_requests_day_total{namespace="labyrinthe-chat", service="labyrinthe-contribute"}'
+        values: "100x10 160x20"
+      - series: 'chat_requests_day_limit{namespace="labyrinthe-chat", service="labyrinthe-contribute"}'
+        values: "200x30"
+    alert_rule_test:
+      - eval_time: 10m
+        alertname: LabyrintheContributeDayTotalHigh
+        exp_alerts: []
+      - eval_time: 20m
+        alertname: LabyrintheContributeDayTotalHigh
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+            exp_annotations:
+              summary: "Suggestions sent in the last 24 hours are past 80% of the cap for everyone (MAX_REQUESTS_PER_DAY): a flood, or a busy event."

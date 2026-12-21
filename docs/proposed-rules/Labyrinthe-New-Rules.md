@@ -2873,15 +2873,27 @@ Enfolds the caster in the spirits of light, which tend to all wounds they suffer
 
 **Proposed rule**
 
-| Availability | Ability | Effect | Cost | Table | Max purchases |
-|---|---|---|---:|---:|---:|
-| 1st class priest subclass | Diversity of Spirits | The priest may own either type of Devotion and may buy a single innate of each handbook miracle on their list at half cost. | 80 | 4 | — |
-| 1st class priest subclass | Morality of the Spirit | Gauge Spirit reveals alignment as well as size. | 30 | 5 | — |
-| 1st class priest subclass | Prayer to the Spirits | With 30 seconds of prayer or preparation, the priest may add one published miracle they could normally learn to their miracle list for 5 minutes. | 80* | 5 | 2 |
-| 1st class priest subclass | Power Recalled | Once per day, if a miracle the priest casts fails (for example, because the target is immune or uses a War Cry), the priest regains the power spent on that miracle. | 30* | 7 | 3 |
-| 1st class priest subclass | Understanding of the Spirits | Once per day, acts as a Major Prayer about spiritual matters. | 40* | 7 | 3 |
-| 1st class priest subclass | Understanding of the Dead | Once per day, acts as a Major Prayer concerning the undead. | 30* | 7 | 3 |
-| 1st class priest subclass | Spiritual Reserves | Once per day for 5 minutes, the priest may continue casting after running out of spirits. Each spirit overspent reduces their maximum TBLP by 3 until they have had a good night’s sleep, as for a Thaumaturge. | 60 | 7 | — |
+##### Table 4
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Diversity of Spirits | The priest may own either type of Devotion and may buy a single innate of each handbook miracle on their list at half cost. | 1st class priest subclass | 80 |
+
+##### Table 5
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Morality of the Spirit | Gauge Spirit reveals alignment as well as size. | 1st class priest subclass | 30 |
+| Prayer to the Spirits | With 30 seconds of prayer or preparation, the priest may add one published miracle they could normally learn to their miracle list for 5 minutes. Maximum 2 purchases. | 1st class priest subclass | 80* |
+
+##### Table 7
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Power Recalled | Once per day, if a miracle the priest casts fails (for example, because the target is immune or uses a War Cry), the priest regains the power spent on that miracle. Maximum 3 purchases. | 1st class priest subclass | 30* |
+| Understanding of the Spirits | Once per day, acts as a Major Prayer about spiritual matters. Maximum 3 purchases. | 1st class priest subclass | 40* |
+| Understanding of the Dead | Once per day, acts as a Major Prayer concerning the undead. Maximum 3 purchases. | 1st class priest subclass | 30* |
+| Spiritual Reserves | Once per day for 5 minutes, the priest may continue casting after running out of spirits. Each spirit overspent reduces their maximum TBLP by 3 until they have had a good night’s sleep, as for a Thaumaturge. | 1st class priest subclass | 60 |
 
 **Review notes:** NR-0022 offers goodly priests the Gauge Spirit alignment enhancement for 50 points on Table 5, and Knowledge of the Dead for 30* points (Max 3) on Table 5. This application lists Morality of the Spirit at 30 points on Table 5 and Understanding of the Dead on Table 7. Confirm how the two proposals should apply to eligible goodly priests before approval.
 

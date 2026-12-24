@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.26 · December 2026**
+**Working draft 0.27 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty draft proposals await review.
+Eighty-one draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -132,7 +132,7 @@ Eighty draft proposals await review.
 | NR-0059 | Breeze | The Druids Way | Draft | 1 | Pending | — |
 | NR-0060 | Enhanced Reflexes | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0061 | Facility with Armour | The Wizards Grimoire | Draft | 1 | Pending | — |
-| NR-0062 | Cold Rage | En-Garde | Draft | 1 | Pending | — |
+| NR-0062 | Rages — magical damage | En-Garde | Draft | 2 | Pending | — |
 | NR-0063 | Salmon Leap — Jump (Self) wording | The Druids Way | Draft | 1 | Pending | — |
 | NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 2 | Pending | — |
 | NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
@@ -141,7 +141,7 @@ Eighty draft proposals await review.
 | NR-0068 | Cure Disease — common effect | Words From Above | Draft | 1 | Pending | — |
 | NR-0069 | Stoneskin — innate PAC | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0070 | Armoured Defence — rename to Armoured Defender | En-Garde | Draft | 2 | Pending | — |
-| NR-0071 | Forget — instant duration | The Wizards Grimoire | Draft | 1 | Pending | — |
+| NR-0071 | Forget — instant duration | The Wizards Grimoire | Draft | 2 | Pending | — |
 | NR-0072 | Shower of Flame — rename to Flame Shower | The Druids Way | Draft | 1 | Pending | — |
 | NR-0073 | Hand of Purity — life cost only on success | En-Garde | Draft | 1 | Pending | — |
 | NR-0074 | Resistance to Avenging Spirit | Evolution (Races) | Draft | 1 | Pending | — |
@@ -151,6 +151,7 @@ Eighty draft proposals await review.
 | NR-0078 | Minor Precognition — consistent naming | Evolution (Classes) | Draft | 1 | Pending | — |
 | NR-0079 | Attack from the Shadows | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0080 | First-class priest subclasses — Xmas Points App 2014 | Words From Above | Draft | 1 | Pending | — |
+| NR-0081 | Wizards Grimoire review (23–24 December) | The Wizards Grimoire; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -1957,9 +1958,9 @@ The existing Recovery abilities remain unchanged. The following are proposed fol
 
 **Integration:** Add to both warrior and scout post-8th tables. Suggested Table 8 for ×2 and Table 10 for ×3; proposed costs and tables require final confirmation (not specified in the review). Existing Recovery is T7, 60 points. Warrior availability remains 1st-class Warrior subclass; scout availability remains Any 1st Class. Scout Flesh Mending recovery increases from 6 per hour to 12 or 18 per hour respectively; the Spy neuronic restriction and prohibition on simultaneous meditation remain. These are Recovery rates, not additional power meditation.
 
-#### NR-0062 — Cold Rage
+#### NR-0062 — Rages — magical damage
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Updated following the 24 December Wizards Grimoire review, point 79 (NR-0081); final Club sign-off pending.
 
 **Cold Rage — En-Garde, p34**
 
@@ -2005,7 +2006,7 @@ In a Cold Rage, you may use 'offensive' powers, such as Plasmabolt or Hand of Pu
 
 **Rages**
 
-Cold Rages apply to all damage, including magical damage, for all races.
+All standard rages apply to magical damage, including pure magical weapons and magical spells, for all races.
 
 In a Cold Rage, you are not required to attack allies unless they threaten you directly.
 
@@ -2021,11 +2022,21 @@ In a Cold Rage, you may use 'offensive' powers, such as Plasmabolt or Hand of Pu
 
 **Proposed rule**
 
+Remove this 60-point purchase: all standard rages now apply against magic without this additional ability.
+
+**Mana Rage — The Wizards Grimoire, Table 7**
+
+**Existing rule**
+
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Mystical Rages | Any form of Rage, e.g. Cold, Berserk etc, that offers a % reduction, now applies versus magic. Cold Rage already applies against magic without this purchase. | Warrior Subclass | 60 pts |
+| Mana Rage | Any rage possessed now additionally applies against magic. | Warlock | 40pts |
 
-**Integration:** Update the Warrior Specialist description, the Warlock post-8th description and any purchases referencing Cold Rage; retain their original costs, availability and additional innate purchases. Replace the Basic Handbook Rages racial exception (Elves, faeries and Draves only) with the universal rule. Mystical Rages continues to extend other eligible rages to magic, but no longer provides that benefit specifically to Cold Rage, which already applies to magic. Preserve stacking and the revised 2027 rage caps (NR-0044); other rages are unchanged.
+**Proposed rule**
+
+Remove this redundant 40-point purchase.
+
+**Integration:** Update all standard rage descriptions across the affected books, including the Warrior Specialist and Warlock Cold Rage entries. Retain original costs, availability, activation, stacking, caps and other rules for the rages themselves. Replace the Basic Handbook racial exception with the universal rule. Remove Mystical Rages (60 points) and Mana Rage (40 points). Preserve stacking and the revised 2027 rage caps (NR-0044). No refund or character-conversion policy is specified in the review; handle separately at integration.
 
 **Cross-references — ability consistency audit:** NR-0045 Upper Arm Parry (The Wizards Grimoire); NR-0046 Foreleg Parry (The Wizards Grimoire); NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0052 Recognise Spirit (Words From Above); NR-0060 Enhanced Reflexes (At the Sharp End).
 
@@ -2764,7 +2775,7 @@ Confers PAC 6 on the caster for the duration. This PAC counts as innate PAC and 
 
 #### NR-0071 — Forget — instant duration
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Updated following points 75 and NR-0081 from the 24 December review; final Club sign-off pending.
 
 **Forget — The Wizards Grimoire, p149**
 
@@ -2786,7 +2797,7 @@ Confers PAC 6 on the caster for the duration. This PAC counts as innate PAC and 
 **Level:** 5
 **Colour:** Ebony
 **Range:** 20'
-**Duration:** Instant
+**Duration:** Instant / Permanent
 **Verbal:** “Let mist cloud thy thoughts... Forget!”
 
 The target instantly forgets the events of the preceding 30 seconds. This memory loss is permanent. Immunity to Forget applies. Resistance to Ebony Mana reduces the amount of memory lost.
@@ -2816,9 +2827,682 @@ One target forgets everything that has occurred in the last 30 seconds. This mem
 The target instantly forgets the events of the preceding 30 seconds. This memory loss is permanent. Immunity to Forget applies.
 <!-- /review-power -->
 
-**Integration:** Amend the Ebony spell's duration header from “30 seconds – memory loss is permanent” to “Instant”. The neuronic power already specifies Instant; retain its line-of-sight range, 9 TBLP cost and immunities. Retain the spell's level 5 mana cost, 20-foot range, verbal and power-base resistance. The 30 seconds is a lookback window, not the effect's duration.
+**Integration:** Amend the Ebony spell's duration header from “30 seconds – memory loss is permanent” to “Instant / Permanent”. The neuronic power already specifies Instant; retain its line-of-sight range, 9 TBLP cost and immunities. Retain the spell's level 5 mana cost, 20-foot range, verbal and power-base resistance. The 30 seconds is a lookback window, not the effect's duration.
 
 **Additional audit cross-references:** NR-0072 Shower of Flame — rename to Flame Shower (The Druids Way).
+
+
+#### NR-0081 — Wizards Grimoire review (23–24 December 2026)
+
+**Draft · Revision 1 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 24 December 2026, and the recorded 23 December review discussion. Source: *Wizards-Grimoire-Review-Notes.docx*, final decision register (82 numbered points plus 2a); source comparison pinned to repository commit 059fbbd387a92d0ba2f7d168591f4643f8d37671 and edition 26.12.17. Reviewer directions are not formal Club approval.
+
+The affected existing wording or metadata is shown before each agreed replacement or implementation direction. Unquoted instructions describe the changes to apply; all unaffected parts of the source entries remain unchanged. The final decision register takes precedence over earlier proposed options. Cross-book amendments also affect Evolution (Classes), Basic Handbook and En-Garde where applicable.
+
+##### Review point 1 — Opposite colours
+
+**Existing rule (affected wording or field)**
+
+- **1. Opposite colours:** 4. Wizards may not learn spells of the colour opposite to their own. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md); [Opposites](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_stackable.md))
+
+**Proposed rule / implementation direction**
+
+“Wizards may not learn or cast spells of the colour opposite to their own, unless specifically permitted by another ability or rule.” Align both the spell-learning and casting restrictions; retain explicit exceptions.
+
+**Reason for change:** Make learning and casting restrictions consistent; preserve explicit exceptions.
+
+##### Review point 2, 2a and 3 — Starting glyphs and automatic progression
+
+**Existing rule (affected wording or field)**
+
+- **2. Starting glyphs:** Wizards automatically start their adventuring career with all spells of their colour and grey up to 4th level. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+- **2a. Starting level for automatic glyphs:** up to 4th level. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+- **3. Glyphs gained as casting level increases:** As they progress in casting levels they automatically gain their own plus grey glyphs of that level. Such that a 6th level Red Wizard would possess all Grey and Red spells to 6th level. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+
+**Proposed rule / implementation direction**
+
+Richard (23 Dec, 08:11) confirmed his preference for starting standard glyphs to starting level: 8th for first-class wizards, 6th if a multiclass. Own colour and Grey only, subject to class restrictions. Subsequent automatic glyphs: standard spells to casting level, not advanced spells (Chris and Owen, 12 Dec). Automatic acquisition is free of learning damage. Clarify any edge case where starting level and casting level differ before publication.
+
+**Reason for change:** Align initial spell access with the current starting levels and subsequent automatic progression.
+
+**Review provenance:** Working instruction.
+
+##### Review point 4–5 — Wizard specialist slots / Warlock specialist slots
+
+**Existing rule (affected wording or field)**
+
+- **4. Wizard specialist slots:** 3. A maximum of five spells total of other standard spells from other colours, called 'specialist glyphs'. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+- **5. Warlock specialist slots:** Warlocks are able to learn up to 3 specialist spells, all of which must be combat related, and could be grey. If a Grey Warlock, then they may learn 1 offensive specialist of each Elemental colour. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_warlock.md))
+
+**Proposed rule / implementation direction**
+
+Specialist glyph slots for Wizards and Warlocks are standard spells only. Retain five standard specialist glyphs of other permitted colours for Wizards; three combat-related standard specialist glyphs (including Grey) for Warlocks; one standard offensive specialist glyph of each elemental colour for Grey Warlocks. Advanced spells must be learnt separately under normal class and colour restrictions.
+
+**Reason for change:** Resolve whether specialist slots include advanced spells; retain class-specific restrictions.
+
+##### Review point 6 — Warlock automatic progression
+
+**Existing rule (affected wording or field)**
+
+- **6. Warlock automatic progression:** Warlocks take damage from casting their spells as per Wizard, and gain access to all standard spells of their own colour. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_warlock.md))
+
+**Proposed rule / implementation direction**
+
+Align Warlock automatic progression wording with Wizard: “Warlocks take casting damage as per Wizards and automatically gain all standard glyphs of their own colour up to their casting level. As their casting level increases, they automatically gain the standard glyphs of their own colour of that level. Advanced glyphs must be learnt separately.” Retain the Warlock own-colour restriction and specialist allowances. No automatic acquisition above casting level, as confirmed by Owen and Ryan’s 12 December discussion.
+
+**Reason for change:** Align automatic Warlock progression with Wizard wording without changing colour access.
+
+##### Review point 7–8 — Learning damage and external aids — ruling required / Advanced learning — apply the agreed test
+
+**Existing rule (affected wording or field)**
+
+- **7. Learning damage and external aids — ruling required:** Wizards take x2 casting damage for learning a spell, and may not use non-permanent casting levels (such as a Magical Focus or an innate) or life-points to achieve it. You can use any casting level which would be on your battleboard. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+- **8. Advanced learning — apply the agreed test:** In order to acquire a new spell you need to have a high enough casting level able to suffer twice the normal casting damage of the spell and remain conscious, without using temporary methods of increasing your life points or reducing the casting damage. Due to the involved nature of such mystical learning processes the use of external aids, such as artefacts or guilds, may not be employed when calculating casting damage, e.g. items of +X casting levels cannot be factored in, nor the standard Magical Focus ability. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_grimoire_1.md); [Learning Spells](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+
+**Proposed rule / implementation direction**
+
+For both standard and advanced spell learning, a wizard may use any permanent casting levels, casting stamina or life points, including qualifying item bonuses. No benefit derived from an innate, a cast spell or a similar effect may be used. Temporary benefits are excluded. This supersedes both original draft options; apply the same test to Ivory casters. Retain the normal requirement to survive and remain conscious after double casting damage.
+
+**Reason for change:** Use one permanent-benefit test for normal and advanced learning and avoid temporary enhancements.
+
+##### Review point 9 — Runes gained on purchasing a stackable glyph
+
+**Existing rule (affected wording or field)**
+
+- **9. Runes gained on purchasing a stackable glyph:** Multiple runes (see Stackable Glyphs) of the same spell only fill one specialist slot. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md))
+
+**Proposed rule / implementation direction**
+
+Buying a stackable glyph with points grants five runes; a teaching scroll grants one rune; five teaching scrolls of the same glyph may occupy one specialist/teaching-scroll slot (Adam and Ryan, 23 Dec, 20:06). When a wizard automatically acquires any standard stackable glyph of their own colour or Grey, they gain ten runes. For a normal level-based stackable glyph, ten runes can affect up to 13 levels of resistance before modifiers. Pay the usual mana and casting damage for every rune used. This does not alter acquisition through points or teaching scrolls.
+
+**Reason for change:** Clarify how runes are acquired and how multiple runes occupy slots.
+
+##### Review point 10–12 — Casting-damage formula — choose the offset / Casting damage — worked example / Casting damage — reference table
+
+**Existing rule (affected wording or field)**
+
+- **10. Casting-damage formula — choose the offset:** Wizards take damage from casting spells dependant on the level of the spell and their own casting level. This includes casting spells from scrolls. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_wizard.md); [Damage table](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/classes/spell_casting_damage.yaml))
+- **11. Casting damage — worked example:** For Example: If a 5th level wizard casts a 7th level spell he suffers 25 points of damage (and would suffer 50 points of damage when learning it, almost certainly killing him). ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_casting.md))
+- **12. Casting damage — reference table:** Existing casting damage reference table (see linked source); the current example for a level-5 caster casting a level-7 spell is 25 TBLP. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/classes/spell_casting_damage.yaml))
+
+**Proposed rule / implementation direction**
+
+Owen (20:04) says use the existing damage formula: square spell level minus casting level plus 3, with a minimum of 1 TBLP (apply the floor before squaring). Keep an indicative table, not a cap. A 5th-level wizard casting a 7th-level spell takes 25 TBLP; learning it costs 50 TBLP. At equal level damage is 9. No contrary view in this exchange.
+
+**Reason for change:** Preserve the current casting damage mechanics and published example; remove ambiguity over the formula and its maximum.
+
+**Review provenance:** Reviewer direction: A.
+
+##### Review point 13 — Dispels — remove the repeated sentence in point 3
+
+**Existing rule (affected wording or field)**
+
+- **13. Dispels — remove the repeated sentence in point 3:** If the incoming spell is of greater mana than the passive Dispel then the spell takes full effect and the passive Dispel is also dissipated. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_rules.md))
+
+**Proposed rule / implementation direction**
+
+Remove the duplicate sentence in Dispel point 3, retaining the substantive rule in point 4.
+
+**Reason for change:** Remove duplication only.
+
+##### Review point 14 — Dispels — no spell named or wrong spell named
+
+**Existing rule (affected wording or field)**
+
+- **14. Dispels — no spell named or wrong spell named:** When casting Dispel Magic a wizard must include at the end of the verbal the name of the spell it is to affect, otherwise the target selects which is affected. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_rules.md))
+
+**Proposed rule / implementation direction**
+
+When casting Dispel Magic, name the spell to be affected at the end of the verbal. If no spell is named, the recipient chooses an eligible spell to be dispelled. If the named spell is not active on the target, the Dispel is wasted. A passive Dispel still intercepts the incoming Dispel as usual. Reject the original proposal allowing redirection when the named spell is absent.
+
+**Reason for change:** Clarify failed naming and target choice.
+
+##### Review point 15 — Passive Dispel — beneficial and self-only spells
+
+**Existing rule (affected wording or field)**
+
+- **15. Passive Dispel — beneficial and self-only spells:** A passive Dispel Magic goes down if any non-cantrip spell is cast at the individual with the passive Dispel, even if the spell is Dispel Magic. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_rules.md))
+
+**Proposed rule / implementation direction**
+
+A passive Dispel is triggered by any non-cantrip spell cast at or on its bearer, including beneficial spells cast by another and self-only spells cast by the bearer. Apply normal spell-level comparison; cantrips do not trigger it. Retain the existing elf exception for placing a passive Dispel on themselves.
+
+**Reason for change:** Make passive trigger rules explicit, including self-cast and beneficial effects.
+
+##### Review point 16 — Flying — time to move between heights
+
+**Existing rule (affected wording or field)**
+
+- **16. Flying — time to move between heights:** Moving between heights takes 5 seconds to do so. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_rules.md))
+
+**Proposed rule / implementation direction**
+
+Retain the published five seconds per adjacent height. Moving Ground to High takes ten seconds by ordinary flight; all existing Jump, Lightstep, shift, Relaxed Fall and Snowflake exceptions remain unchanged. Retain the ability to move and defend/parry, but not cast or similar while changing height.
+
+**Reason for change:** Clarify adjacent heights without changing the existing timing.
+
+##### Review point 17 — Elysian Vivomancer — automatic glyphs
+
+**Existing rule (affected wording or field)**
+
+- **17. Elysian Vivomancer — automatic glyphs:** They must choose from White, Jade or Gold as a primary magical colour and they need not learn glyphs of that colour from the Desk, but acquire them automatically. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_wizardry_vivomancer.md))
+
+**Proposed rule / implementation direction**
+
+Elysian Vivomancers automatically acquire only standard glyphs of their chosen primary colour (White, Jade or Gold) as their casting level increases. Advanced glyphs must be learnt separately; the current restriction on specialist glyphs remains.
+
+**Reason for change:** Align automatic progression with standard-only acquisition.
+
+##### Review point 18 — Elysian Vivomancer — spiritual abilities by level
+
+**Existing rule (affected wording or field)**
+
+- **18. Elysian Vivomancer — spiritual abilities by level:** They gain Recognise Mana from 1st level, and spiritual discerns, plus ‘release own miracle’ at the same levels as a Pure Priest. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_wizardry_vivomancer.md); [Priestly innate table](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/words-from-above/data/innates/innate_abilities.yaml))
+
+**Proposed rule / implementation direction**
+
+Elysian Vivomancer spiritual discerns: 1st — Recognise Mana, Recognise Spirit, Discern Nature of Undead and Discern Nature of Wounds; 3rd — Discern Type of Disease and Remove Own Miracle; 5th — Discern Curse or Bless; 6th — Discern Spiritual Mastery. Use Remove Own Miracle to match Words from Above. No additional priestly manufacturing or runic abilities are granted; existing item-use rules remain unchanged.
+
+**Reason for change:** Make the existing Pure Priest cross-reference explicit.
+
+##### Review point 19 — High Wizard — combat and points awards
+
+**Existing rule (affected wording or field)**
+
+- **19. High Wizard — combat and points awards:** High Wizards regard combat as being the last resort of the incompetent; it must be avoided if at all possible. So when a referee is assessing points and levels a combat orientated high Wizard will be judged very harshly. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_wizardry_high_wizard.md))
+
+**Proposed rule / implementation direction**
+
+Replace the points and levels penalty with: “High Wizards regard melee combat as a last resort. This includes the summoning of melee weapons through magic. A High Wizard who consistently engages in melee combat when it is not a last resort will revert to being an ordinary Wizard until they have completed three adventures adhering to these restrictions, at which point their High Wizard status will be restored.” Applies to High Wizards generally; no Ivory exception specified.
+
+**Reason for change:** Replace referee points-award penalty with a defined High Wizard conduct and restoration rule.
+
+##### Review point 20 — High Wizard — capitalisation
+
+**Existing rule (affected wording or field)**
+
+- **20. High Wizard — capitalisation:** In addition, fluency in mana glyphs is essential, if it is proven that a high Wizard cannot translate glyphs quickly and perfectly then the High Wizard 'irreversibly' becomes an ordinary wizard, but no weapon skills may ever be learnt. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_wizardry_high_wizard.md))
+
+**Proposed rule / implementation direction**
+
+Use “High Wizard” consistently throughout the class entry. Retain all other glyph-fluency mechanics.
+
+**Reason for change:** Consistent capitalisation only.
+
+##### Review point 21 — Sorcerer — automatic glyph list
+
+**Existing rule (affected wording or field)**
+
+- **21. Sorcerer — automatic glyph list:** These glyphs are learnt automatically as each casting level is acquired. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_wizardry_sorcerer_2.md))
+
+**Proposed rule / implementation direction**
+
+The standard glyphs on the Sorcerer’s glyph list are learnt automatically as each casting level is acquired. Advanced glyphs must be learnt separately. Retain the existing list and normal acquisition by casting level, in line with Wizards and Warlocks.
+
+**Reason for change:** Clearly distinguish standard and advanced glyphs.
+
+##### Review point 22 — Chapter order and alphabetical spell lists
+
+**Existing rule (affected wording or field)**
+
+- **22. Chapter order and alphabetical spell lists:** intro → elemental_spells → advanced_wizardry → new_colours → post_8th → advanced_grimoire ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/book.yaml))
+
+**Proposed rule / implementation direction**
+
+Owen (20:08) proposes: Introduction → Advanced Wizardry → Standard Grimoire (all colours) → Advanced Grimoire → Post-8th. Retain the proposed alphabetical standard-spell organisation. No contrary view in the exchange.
+
+**Reason for change:** Improve navigation; use reviewer-agreed sequence.
+
+**Review provenance:** Reviewer direction.
+
+##### Review point 23 — “New Colours” as a historical name
+
+**Existing rule (affected wording or field)**
+
+- **23. “New Colours” as a historical name:** Before going into any great detail with these new colours of magic it should be made clear that these glyphs may now be acquired as specialist glyphs. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/new_colours_1_intro.md))
+
+**Proposed rule / implementation direction**
+
+Retain “New Colours” as the defined category, including named abilities and existing mechanical distinctions. Do not rename it to Non-Elemental Colours. Clarify that their standard glyphs may be acquired as specialist glyphs, subject to normal restrictions; explicit advanced-slot exceptions remain. Retain historical context.
+
+**Reason for change:** Retain the established defined term and make specialist access clear.
+
+##### Review point 24–26 — Detect Inanimate — eligible objects / Talk to Inanimate — use the same definition / Detect Animate — moving creatures, living creatures and fluids
+
+**Existing rule (affected wording or field)**
+
+- **24. Detect Inanimate — eligible objects:** As Detect Magic except that any ONE type of inanimate (non fluids) object (e.g. swords, shields, etc) is detected. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/detect_inanimate.yaml))
+- **25. Talk to Inanimate — use the same definition:** This spell empowers the wizard to talk to a specific non-living and non-fluid item. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/talk_to_inanimate.yaml))
+- **26. Detect Animate — moving creatures, living creatures and fluids:** As Detect Magic except that moving, living creatures (this includes fluids) are detected. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/detect_animate.yaml))
+
+**Proposed rule / implementation direction**
+
+Use consistent definitions in Detect Animate, Detect Inanimate and Talk to Inanimate. Animate: any living creature, any animated non-living creature or object, or any fluid (whether moving or stationary). Inanimate: any non-living, non-animated, non-fluid object. Living people, undead creatures, animated statues and golems are animate; ordinary statues, swords and unanimated corpses are inanimate. Retain the individual spells’ targeting restrictions.
+
+**Reason for change:** Use a single animate/inanimate definition for linked spells.
+
+##### Review point 27 — Chameleon (Self) — “Should”
+
+**Existing rule (affected wording or field)**
+
+- **27. Chameleon (Self) — “Should”:** Should he be observed casting the spell, he can still be attacked by a person who saw him cast the spell, as that person would know where they are... ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/chameleon_self.yaml))
+
+**Proposed rule / implementation direction**
+
+Chameleon (Self): “Anyone who saw the wizard cast the spell can still attack the wizard, because they know where the wizard is.” No mechanical change.
+
+**Reason for change:** Clarify the existing observer exception; see NR-0064 for the wider consistency review.
+
+##### Review point 28 — Dispel Magic 6–10 — prerequisites
+
+**Existing rule (affected wording or field)**
+
+- **28. Dispel Magic 6–10 — prerequisites:** For further details on dispels please consult the relevant section, Dispels, and Dispel Magic 1 – 5. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/dispel_magic_6_10.yaml); [Levels 1–5](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/dispel_magic_1_5.yaml))
+
+**Proposed rule / implementation direction**
+
+All levels of Dispel Magic must be learnt sequentially. Explicitly state in Dispel Magic 6–10 that the preceding level must be known before learning the next level. Retain automatic Grey spell progression and the existing 125-point package for Dispel 11–15, requiring Dispel 10.
+
+**Reason for change:** Specify prerequisites consistently through the higher-level dispels.
+
+##### Review point 29 — Blackblade — eligible weapons
+
+**Existing rule (affected wording or field)**
+
+- **29. Blackblade — eligible weapons:** This spell coats a non-magical or spiritual edged weapon with venom. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/black/blackblade.yaml))
+
+**Proposed rule / implementation direction**
+
+Blackblade may only target a purely physical edged weapon. Replace the ambiguous first sentence with “This spell coats an edged weapon that is neither magical nor spiritual with venom.” All other mechanics remain unchanged.
+
+**Reason for change:** Remove ambiguous eligibility wording and preserve the no-combination restriction.
+
+##### Review point 30 — Illusions of Grandeur — who can receive the spell?
+
+**Existing rule (affected wording or field)**
+
+- **30. Illusions of Grandeur — who can receive the spell?:** It may not be cast on any person capable of casting the glyph themselves, as the deeper understanding of the glyph precludes the needed subconscious belief. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/illusions_of_grandeur.yaml))
+
+**Proposed rule / implementation direction**
+
+Adam and Ivan (20:12): a person who knows Illusions of Grandeur cannot benefit, including through a specialist glyph. Someone who could learn it but does not know it can benefit. Merely having access through an item is not knowing the spell. Replace the ambiguous “capable of casting” language.
+
+**Reason for change:** Distinguish knowing a glyph from being capable of learning it.
+
+**Review provenance:** Agreed interpretation: A.
+
+##### Review point 31 — Programmed Illusion — when the duration starts
+
+**Existing rule (affected wording or field)**
+
+- **31. Programmed Illusion — when the duration starts:** As Passive Illusion (3 mana spell) except that the illusion can be programmed to appear from 1 second to 5 mins after the verbal is completed, and follow a set of instructions, rather than be directed by the caster at the time. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/programmed_illusion.yaml))
+
+**Proposed rule / implementation direction**
+
+Programmed Illusion: the five-minute duration begins when the illusion appears, not when the verbal is completed. Retain the delay of one second to five minutes and the existing Passive Illusion restrictions.
+
+**Reason for change:** Distinguish the delay before appearance from the effect duration.
+
+##### Review point 32 — Summon Undine — fighting without a weapon
+
+**Existing rule (affected wording or field)**
+
+- **32. Summon Undine — fighting without a weapon:** Summons an Undine with 6 hits that inflicts 4pt Single with O or E class weapons, and is dissipated by contact with any other elemental. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/summon_undine.yaml); [Elementals](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_warlock_skills.md); [Undine Child](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/summon_undine_child.yaml))
+
+**Proposed rule / implementation direction**
+
+General Elementals rule: “Elementals have overlong arms, represented by O-class weapons. Damage from these attacks may still be reduced by Distancing, unless the elemental is under the effects of Arm Elemental.” These are representations, not wielded weapons. Remove O/E weapon references from all six element types’ standard summons and replace references to damage inflicted with hands in all three Champion versions (elemental, Grey and Sorcery) with damage inflicted with their overlong arms. Explicitly cross-reference Distancing in each Champion description. The level-4 Undine inflicts 3 points of damage per blow. Align both Arm Elemental entries with the overlong-arm terminology, retaining their current transformation, +6 damage (maximum 24), and physical representation requirement; ordinary armed attacks do not receive the unarmed-creature reduction from Distancing. Other damage values and damage-grade calls are unchanged pending any separate decision.
+
+**Reason for change:** Resolve the apparent conflict with elementals not picking up objects and standardise damage calls.
+
+**Elemental damage and representation audit:** All six element types: level 6 Child, 10 hits, 6-point Single; level 8 Prince, 15 hits, 9-point Bastard Double; level 10 Lord, 25 hits, 12-point Double. Only Undine has a level-4 summon (6 hits; now 3 points per blow). All three Champion versions: 40 hits, 15-point Bastard Triple. Damage calls standardised by Richard (24 Dec, option A) in line with Basic Handbook damage grades. Do not use the old 9-point Double call. Other numerical damage values unchanged; retain the agreed Distancing and overlong-arm rules.
+
+##### Review point 33 — Unseen Servant — giving instructions
+
+**Existing rule (affected wording or field)**
+
+- **33. Unseen Servant — giving instructions:** As Blue spell Telekinesis except that once instructed the unseen servant will not require the continued concentration of the wizard unless he wishes to give it further instructions. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/unseen_servant.yaml))
+
+**Proposed rule / implementation direction**
+
+Retain the Telekinesis cross-reference and its existing restrictions, with the Unseen Servant exceptions. Approved wording: “As Telekinesis, except that the caster summons an unseen servant to fetch and carry. Once given an instruction, the servant carries it out without the caster’s continued concentration. The caster must concentrate again to give it a new instruction. The servant cannot pick up an item with a spiritual component. An unseen servant cannot fight, but is destroyed by 4 hits of damage.”
+
+**Reason for change:** Clarify concentration without dropping the Telekinesis restrictions.
+
+##### Review point 34 — Melt — damage to the holder or wearer
+
+**Existing rule (affected wording or field)**
+
+- **34. Melt — damage to the holder or wearer:** If used on metal armour or on a metal object that is being held then the wielder takes 6/6 damage to that location, exactly as per Shock. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/red/melt.yaml))
+
+**Proposed rule / implementation direction**
+
+Remove the Shock cross-reference because Melt damage ignores MAC. Proposed wording: “If the spell melts worn metal armour or a held metal object, the wearer or holder takes 6/6 damage to the affected location. MAC does not apply to this damage.” Do not import Shock’s MAC reduction or its monster damage conversion; no new monster hit value was specifically agreed. Other Melt rules remain unchanged.
+
+**Reason for change:** The existing damage ignores MAC; Shock is a misleading comparison.
+
+##### Review point 35 — Snowball — throwing the spell
+
+**Existing rule (affected wording or field)**
+
+- **35. Snowball — throwing the spell:** As Magic Missile except that this spell does double damage versus fire based creatures and does not need a pebble to be cast on. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/white/snowball.yaml))
+
+**Proposed rule / implementation direction**
+
+Snowball: “As Magic Missile, except that this spell does double damage against fire-based creatures and creates its own snowball. A safe physical representation must be thrown at the target within five seconds of completing the verbal. This spell does not gain the Expertise benefits of Magic Missile.” Retain the usual damage, MAC protection and hit requirements.
+
+**Reason for change:** Clarify safe physical delivery and the existing throw window.
+
+##### Review point 36–41 — Stackable verbals — proposed general rule and linked entries
+
+**Existing rule (affected wording or field)**
+
+- **36. Stackable verbals — proposed general rule:** Certain spells may be described as Stackable Glyphs. Stackable glyphs, regardless of their effect, all work in the following similar way. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/intro_warlock_skills.md); [Thrall precedent](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/bronze/thrall.yaml))
+- **37. Silence — level call:** “By the power of the elements I strike thee dumb!” ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/silence.yaml))
+- **38. Slow — level call:** “With the power of the undines of water... Slow!” ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/slow.yaml))
+- **39. Freeze — level call:** “With the might of ice I freeze thee still!” ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/white/freeze.yaml))
+- **40. Confusion — level call:** “Be thou filled with doubt and confusion” ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/ebony/confusion.yaml))
+- **41. Induce Spasm — level call:** “By Ebony power, let thy body wrack and spasm” ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/ebony/induce_spasm.yaml))
+
+**Proposed rule / implementation direction**
+
+Standardise all level-based stackable glyph verbals: “When casting a stackable glyph that affects a number of levels, the verbal must end with the spell name followed by the number of levels affected.” Retain introductory wording and append or replace the final call as appropriate: Silence X levels, Slow X levels, Freeze X levels, Confusion X levels, Induce Spasm X levels. No change to stackable mechanics; apply to all level-based stackable glyphs.
+
+**Reason for change:** Make level-based calls consistent for players and recipients.
+
+##### Review point 42–44 — Shatter (Range) — cross-reference / Stoneskin (Other) — cross-reference / Walk on Light (Other) — cross-reference
+
+**Existing rule (affected wording or field)**
+
+- **42. Shatter (Range) — cross-reference:** As Shatter (Touch), bar range. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/blue/shatter_range.yaml))
+- **43. Stoneskin (Other) — cross-reference:** As Stoneskin (Self), bar range. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/brown/stoneskin_other.yaml))
+- **44. Walk on Light (Other) — cross-reference:** As Walk on Light (Self). ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/white/walk_on_light_other.yaml))
+
+**Proposed rule / implementation direction**
+
+Add working cross-references from Shatter (Range) to Shatter (Touch), Stoneskin (Other) to Stoneskin (Self), and Walk on Light (Other) to Walk on Light (Self). Retain wording and mechanics.
+
+**Reason for change:** Navigation correction; mechanics unchanged.
+
+##### Review point 45 — Ivory Warrior — maximum runes
+
+**Existing rule (affected wording or field)**
+
+- **45. Ivory Warrior — maximum runes:** Not more than 6 runes may be benefited from at any one time. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/ivory/ivory_warrior.yaml))
+
+**Proposed rule / implementation direction**
+
+Ivory Warrior: “A character may benefit from no more than six runes at a time.” No change to the cap.
+
+**Reason for change:** Clarify the existing six-rune cap.
+
+##### Review point 46 — Advanced Grimoire — chapter terminology
+
+**Existing rule (affected wording or field)**
+
+- **46. Advanced Grimoire — chapter terminology:** E.g. A Grey wizard may only acquire Grey spells from this supplement. An Ivory or Gold wizard may only acquire Ivory or Gold spells from this supplement. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/text/advanced_grimoire_1.md))
+
+**Proposed rule / implementation direction**
+
+Advanced Grimoire: replace “this supplement” with “this chapter”. No change to eligibility.
+
+**Reason for change:** Use the correct structural term; eligibility unchanged.
+
+##### Review point 47–48 — Sithantis’ Ebon Tendrils — interaction with Bedazzle / Bedazzle — reciprocal wording
+
+**Existing rule (affected wording or field)**
+
+- **47. Sithantis’ Ebon Tendrils — interaction with Bedazzle:** These have the effect of turning blows away from the caster, granting him +4 PAC and complete immunity to weapon blows from wielders using no weapon masteries, as they are too clumsy to penetrate the tendrils' defence. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/black/sithantis_ebon_tendrils.yaml))
+- **48. Bedazzle — reciprocal wording:** 1: The assailant loses all weapon masteries (including backstabs) ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/white/bedazzle.yaml))
+
+**Proposed rule / implementation direction**
+
+Owen initially preferred B, then accepted A (20:14) after Adam clarified that both spells can be active together. Ignore weapon-mastery loss caused by Bedazzle for the Ebon Tendrils immunity test. Tendrils still work against genuinely mastery-free opponents. The same rule must be stated in both entries.
+
+**Reason for change:** Resolve the interaction between two simultaneous spells without removing either spell’s normal effect.
+
+**Review provenance:** Agreed interpretation: A.
+
+##### Review point 49 — The Malevolent Dynamo — learning level
+
+**Existing rule (affected wording or field)**
+
+- **49. The Malevolent Dynamo — learning level:** This spell costs 60pts post 8th to buy. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/blue/the_malevolent_dynamo.yaml))
+
+**Proposed rule / implementation direction**
+
+The Malevolent Dynamo is treated as a 10th-level spell for learning and teaching scroll purposes. Retain the 60-point post-8th purchase cost and the variable casting-damage calculation (one irreducible point per bolt plus ordinary casting damage at level equal to number of bolts plus five). No further change was agreed; any unclear additional consequence from the original dictation is not implemented.
+
+**Reason for change:** Give variable-level spells an explicit learning level, without changing the casting calculation.
+
+##### Review point 50 — Meld with Stone — one-way observation
+
+**Existing rule (affected wording or field)**
+
+- **50. Meld with Stone — one-way observation:** This spell draws the wizard into the earth upon which he is standing and, for the duration of the spell, the wizard is deemed not to exist except for any purpose bar observation. The wizard may perceive during this time but cannot prematurely end the spell, nor take any other actions. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/brown/meld_with_stone.yaml))
+
+**Proposed rule / implementation direction**
+
+Meld with Stone: “The wizard melds into the earth on which they are standing. While melded, the wizard can observe their surroundings, but others cannot perceive the wizard directly. For all other purposes, the wizard is deemed not to exist. The wizard cannot end the spell early or take any other action.” Retain the magical trace on the ground, external Dispel ejection, and pause of all beneficial and detrimental timed effects.
+
+**Reason for change:** Clarify that observation is one-way and retain the other effects.
+
+##### Review point 51 — Gravity Well — remove the Magnetise comparison
+
+**Existing rule (affected wording or field)**
+
+- **51. Gravity Well — remove the Magnetise comparison:** This spell acts similarly to a Magnetise spell on an animate target with legs. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/brown/gravity_well.yaml))
+
+**Proposed rule / implementation direction**
+
+Gravity Well: remove the Magnetise comparison and the requirement for legs. Any animate target in contact with the ground is eligible, regardless of metal carried. Proposed wording to accommodate legless targets: “This spell affects an animate target in contact with the ground. Once affected, the target cannot leave contact with the earth and is forced to their knees if they have them.” Retain existing DAC and half-effect Brown mana rules, including the exemption from being forced to their knees.
+
+**Reason for change:** Remove the misleading Magnetise cross-reference and allow animate targets without legs.
+
+##### Review point 52–53 — Thomasss’s Lesser Earthern Warding — possessive / Jaynus’s Juddering — possessive
+
+**Existing rule (affected wording or field)**
+
+- **52. Thomasss’s Lesser Earthern Warding — possessive:** Thomasss' Lesser Earthern Warding ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/brown/thomasss_lesser_earthern_warding.yaml))
+- **53. Jaynus’s Juddering — possessive:** Jaynus' Juddering ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/brown/jaynus_juddering.yaml))
+
+**Proposed rule / implementation direction**
+
+Correct spell titles to “Thomasss’s Lesser Earthern Warding” and “Jaynus’s Juddering”. Update links/index consistently.
+
+**Reason for change:** Correct possessive spelling only.
+
+##### Review point 54–55 — Summon Elemental Champion — level-12 general entry / Summon Elemental Champion — level-15 Grey entry
+
+**Existing rule (affected wording or field)**
+
+- **54. Summon Elemental Champion — level-12 general entry:** The grey version may be used to summon any non-opposite colour elemental of the wizard’s choice at time of casting. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/general/summon_elemental_champion.yaml); [Grey version](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/grey/summon_elemental_champion.yaml))
+- **55. Summon Elemental Champion — level-15 Grey entry:** This spell conjures an elemental '12' to be commanded. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/grey/summon_elemental_champion.yaml))
+
+**Proposed rule / implementation direction**
+
+Move the non-opposite colour choice from the level-12 Elemental Champion entry to the level-15 Grey entry. Elemental (12): own colour; Grey (15): any non-opposite colour chosen at casting; Sorcery (15): any colour. Explicitly add 10th-level Resistances to the Grey Champion, matching the Elemental and Sorcery versions. All three retain 40 hits, 15 points of damage per blow and follow the overlong-arm and Distancing decision at point 32.
+
+**Reason for change:** Locate the Grey option in the correct variant and align resistance levels and damage calls.
+
+##### Review point 56 — See Through Magical Darkness (Self)
+
+**Existing rule (affected wording or field)**
+
+- **56. See Through Magical Darkness (Self):** Duration: Instant ([See Through Magical Darkness (Self)](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/grey/see_through_magical_darkness_self.yaml))
+
+**Proposed rule / implementation direction**
+
+See Through Magical Darkness (Self): change duration from Instant to 5 Minutes, matching the Other version. Retain all other mechanics.
+
+**Reason for change:** Match the continuing effect and the Other version’s duration.
+
+##### Review point 57–58 — Reshape (Touch) / Reshape (Range)
+
+**Existing rule (affected wording or field)**
+
+- **57. Reshape (Touch):** Duration: 5 Minutes ([Reshape (Touch)](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/brown/reshape_touch.yaml))
+- **58. Reshape (Range):** Duration: 5 Minutes ([Reshape (Range)](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/brown/reshape_range.yaml))
+
+**Proposed rule / implementation direction**
+
+Reshape (Touch) and Reshape (Range): change duration from 5 Minutes to Instant. The physical alteration is lasting and cannot be reversed by Dispel Magic after completion. Retain all size, material and manufacturing restrictions and the ability to reverse Warp.
+
+**Reason for change:** The physical alteration is a completed effect rather than a continuing enchantment.
+
+##### Review point 59 — Create Water
+
+**Existing rule (affected wording or field)**
+
+- **59. Create Water:** Duration: Infinite ([Create Water](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/create_water.yaml))
+
+**Proposed rule / implementation direction**
+
+Create Water: duration Permanent (was Infinite). Created water is real.
+
+**Reason for change:** Use Permanent for the created water.
+
+##### Review point 60–71 — Spell duration corrections
+
+**Existing rule (affected wording or field)**
+
+- **60. Unlock (Range):** Duration: 5 Minutes ([Unlock (Range)](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/green/unlock_range.yaml))
+- **61. Breeze:** Duration: Special ([Breeze](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/blue/breeze.yaml))
+- **62. Gust of Wind:** Duration: 5 Minutes ([Gust of Wind](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/blue/gust_of_wind.yaml))
+- **63. Involuntary Gesture:** Duration: 5 Minutes ([Involuntary Gesture](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/bronze/involuntary_gesture.yaml))
+- **64. Power Word "Trip":** Duration: 5 Minutes ([Power Word "Trip"](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/bronze/power_word_trip.yaml))
+- **65. Magnetic Repulsion:** Duration: 5 Minutes ([Magnetic Repulsion](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/brown/magnetic_repulsion.yaml))
+- **66. Linear Accelerator:** Duration: 5 Minutes ([Linear Accelerator](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/brown/linear_accelerator.yaml))
+- **67. Mass Repulsion:** Duration: 5 Minutes ([Mass Repulsion](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/gold/mass_repulsion.yaml))
+- **68. Collection:** Duration: N/A ([Collection](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/green/collection.yaml))
+- **69. Dessication:** Duration: 5 Minutes ([Dessication](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/green/dessication.yaml))
+- **70. Tempest’s Depths of the Ocean:** Duration: N/A ([Tempest’s Depths of the Ocean](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/green/tempests_depths_of_the_ocean.yaml))
+- **71. Heart of Ice:** Duration: N/A ([Heart of Ice](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/white/heart_of_ice.yaml))
+
+**Proposed rule / implementation direction**
+
+Change durations to Instant for Unlock (Range), Breeze, Gust of Wind, Involuntary Gesture, Power Word “Trip”, Magnetic Repulsion, Linear Accelerator, Mass Repulsion, Collection, Dessication, Tempest’s Depths of the Ocean and Heart of Ice. Retain their existing effects; specifically retain the two-second inability to rise after Power Word “Trip”.
+
+**Reason for change:** The listed spells perform one event; preserve any explicitly stated after-effects.
+
+##### Review point 72–73 — Extinguish (Touch) / Empower Weapon
+
+**Existing rule (affected wording or field)**
+
+- **72. Extinguish (Touch):** Range: 10' ([Extinguish (Touch)](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/spells/black/extinguish_touch.yaml))
+- **73. Empower Weapon:** Range: Self ([Empower Weapon](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/general/empower_weapon.yaml))
+
+**Proposed rule / implementation direction**
+
+Extinguish (Touch): change range from 10 feet to Touch; Extinguish (Range) retains its 20-foot range. Empower Weapon: change range from Self to Touch, retaining the existing restriction that the weapon is only magical while in the caster’s hands. All other spell mechanics unchanged.
+
+**Reason for change:** Correct the range metadata to match delivery requirements.
+
+##### Review point 74 — Commune With The Silver Drake
+
+**Existing rule (affected wording or field)**
+
+- **74. Commune With The Silver Drake:** Range: N/A ([Commune With The Silver Drake](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/silver/commune_with_the_silver_drake.yaml))
+
+**Proposed rule / implementation direction**
+
+Commune With The Silver Drake: range Self (was N/A); no change to the five-minute duration or questioning rules.
+
+**Reason for change:** The spell provides answers to the caster.
+
+##### Review point 75 — Forget — duration
+
+**Existing rule (affected wording or field)**
+
+- **75. Forget — duration:** 30 seconds – memory loss is permanent ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/ebony/forget.yaml))
+
+**Proposed rule / implementation direction**
+
+Forget: duration Instant / Permanent (was 30 seconds – memory loss is permanent). The preceding 30 seconds is the memory lookback, not the duration. Retain immunities and resistance.
+
+**Reason for change:** Distinguish the memory lookback from duration; align NR-0071.
+
+##### Review point 76–77 — The Ebon Claw — touch window and discharge / The Shattered Form — duration
+
+**Existing rule (affected wording or field)**
+
+- **76. The Ebon Claw — touch window and discharge:** Instant ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/ebony/the_ebon_claw.yaml))
+- **77. The Shattered Form — duration:** N/A ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/grimoire/onyx/the_shattered_form.yaml))
+
+**Proposed rule / implementation direction**
+
+For touch spells with a delivery window, show both the time available to discharge the spell and its effect duration in the duration field. Ebon Claw: up to 5 seconds or until discharged / instant damage, 10-second stasis. Shattered Form: up to 10 seconds or until discharged / instant effect. Apply this convention consistently across the Grimoire; retain individual spell mechanics and descriptions.
+
+**Reason for change:** Show delivery windows and effect duration separately.
+
+##### Review point 78 — Ivory Soldier — extended Ivory Warrior runes
+
+**Existing rule (affected wording or field)**
+
+- **78. Ivory Soldier — extended Ivory Warrior runes:** This does not apply if the duration of the Ivory Warrior runes has been extended. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/post_8th/table_6/ivory_soldier.yaml))
+
+**Proposed rule / implementation direction**
+
+Adam (20:19) and Owen (20:20) agreed that extended Ivory Warrior runes do not prevent use of Ivory Soldier or remove its cap. Proposed wording: “The Enhanced Weapon will last as long as the Ivory Warriors subject to a maximum time of 30 minutes.” The 30-minute cap applies even if the runes last hours; the effect also ends when the runes expire.
+
+**Reason for change:** Clarify the cap when Ivory Warrior runes have extended duration.
+
+**Review provenance:** Agreed alternative: C.
+
+##### Review point 79 — Mana Rage — proposed deletion of Table 7 entry
+
+**Existing rule (affected wording or field)**
+
+- **79. Mana Rage — proposed deletion of Table 7 entry:** Mana Rage Available to: Warlock Cost: 40pts Any rage possessed now additionally applies against magic. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/post_8th/table_7/mana_rage.yaml); [Mystical Rages](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/en-garde/data/post_8th/table_9/mystical_rages.yaml))
+
+**Proposed rule / implementation direction**
+
+All standard rages now apply against magical damage, without an additional purchase. Delete the Warlock Mana Rage (40 points, Grimoire Table 7) and Warrior Subclass Mystical Rages (60 points, En Garde Table 9). Update rage descriptions consistently across the books, including the Warlock Cold Rage and Warrior Specialist Cold Rage exclusions, and the Basic Handbook’s racial permission, which is no longer required for ordinary rages. Preserve other rage rules.
+
+**Reason for change:** All ordinary rages now apply against magic; both additional purchases are redundant. Supersedes conflicting wording in NR-0062.
+
+##### Review point 80 — Elemental Master — half damage when learning
+
+**Existing rule (affected wording or field)**
+
+- **80. Elemental Master — half damage when learning:** May have no specialist glyphs and takes 1/2 damage from casting own colour glyphs (minimum damage is still 1pt, unless no-damage abilities are used). ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/post_8th/table_9/elemental_master.yaml))
+
+**Proposed rule / implementation direction**
+
+Owen and Adam (20:17–20:23) support applying Elemental Master’s own-colour half casting damage to the learning calculation as well. The normal minimum and learning multiplier still apply, subject to the applicable learning-aids ruling.
+
+**Reason for change:** Apply the own-colour casting damage rule consistently to learning.
+
+**Review provenance:** Agreed direction: A.
+
+##### Review point 81 — The Dragon’s Gift — Facility after sacrificing levels
+
+**Existing rule (affected wording or field)**
+
+- **81. The Dragon’s Gift — Facility after sacrificing levels:** If facility (or similar no damage casting abilities) is owned and the wizard’s casting level drops lower than the point the spell would cost 1 life without them then casting damage is suffered without the benefits of facility. ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/data/post_8th/table_10/the_dragons_gift.yaml))
+
+**Proposed rule / implementation direction**
+
+Retain an explicit reminder: “Casting damage is calculated using the wizard’s reduced casting level. Facility and similar abilities only apply if the spell would otherwise inflict 1 TBLP of casting damage.” Owen, Adam and Ryan (23 Dec, 20:17–20:42) agreed this underlying mechanic. Do not preserve the pre-sacrifice casting level for this calculation.
+
+**Reason for change:** Clarify the threshold using the reduced casting level.
+
+##### Review point 82 — Mana Glyphs — reported distortion in Microsoft Edge
+
+**Existing rule (affected wording or field)**
+
+- **82. Mana Glyphs — reported distortion in Microsoft Edge:** columns: 2, gutter: 2em, image("../assets/mana_glyphs/a-m.jpeg", height: 10cm), image("../assets/mana_glyphs/n-z.jpeg", height: 10cm), ([GitHub](https://github.com/christiffer/labyrinthe_books/blob/059fbbd387a92d0ba2f7d168591f4643f8d37671/books/wizards-grimoire/chapters/mana_glyphs.typ))
+
+**Proposed rule / implementation direction**
+
+Approve proportional mana glyph image sizing subject to testing. Keep two columns; reproduce reported Edge distortion, verify web and PDF output, all glyphs including TH and vowels, and determine cause before closing technical issue.
+
+**Reason for change:** Prevent image stretching; validate display and PDF before implementation.
+
+**Cross-book integration:** Apply point 79 consistently across the Wizards Grimoire, Basic Handbook and En-Garde (NR-0062 revised accordingly). Coordinate point 27 with NR-0064, point 75 with NR-0071, and use the established rage limits in NR-0044. Review all related spell and class entries, links, tables, index and terminology.
+
+**Remaining implementation checks:** Confirm starting level versus casting level edge cases; reproduce the glyph layout issue before closing point 82; verify all related data and rendered output. The unclear secondary dictation for the Malevolent Dynamo is not implemented. No official rule is amended until Club approval and a separate integration PR.
+
+**Sign-off and integration:** Reviewer decisions recorded 24 December 2026. Formal Club approval, integration commit and published release pending.
 
 ### Words From Above
 

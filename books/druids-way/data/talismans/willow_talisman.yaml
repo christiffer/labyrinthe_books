@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Willow Talisman"
+stats:
+  Cost: "80 pts"
+  Available to: "Any"
+description: |-
+  When in an out-door, non-city natural environment the Druid’s link to nature is stronger granting them a cumulative +1 med rate for Earthpower to a maximum x5 rate ever.

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Magical Baffle Salve
+stats:
+  Difficulty Level: 5
+  Cost per dose: 90G
+  Ingredients: Star-Iron Filings, Giant Spider’s Web
+description: |-
+  This salve uses the unusual properties of star-iron to dampen the magical radiance of an
+  object. When applied by a scout subclass to a magical object of less than 27 cubic feet,
+  it prevents the object being recognised as magical by detection spells, mana sight or
+  similar. This lasts until the magic of the object is triggered (e.g. using an innate of
+  Disruption), a blow is struck (if item is a weapon), or after 8 hours otherwise. It is
+  possible to use Solitaire while carrying an object so treated. Rogues, Elves, Draves and
+  Faeries gain +1 skill level when manufacturing this recipe only (so that Elven Rogues
+  would get +2 skill levels).

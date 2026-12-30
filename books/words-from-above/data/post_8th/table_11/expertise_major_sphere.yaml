@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise (Major Sphere)"
+stats:
+  Available To: "ALL 1st Class"
+  Cost: "20pts"
+description: |-
+  Post purchasing this ability may acquire the Second Major Sphere specific ability from Table 8. For example a Major Sphere Healing priest could acquire Wise Healer and Prayer for Aid.

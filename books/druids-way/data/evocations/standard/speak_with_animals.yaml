@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Speak With Animals
+stats:
+  Level: 3
+  Range: Self
+  Gesture: None
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Forests, Father of the World
+  Verbal: “Powers of Nature allow me to converse with animals”
+description: |-
+  **Notes:** Allows the caster to speak to all animals for the duration. It does not however imbue those animals with extra intelligence or make them friendly although they will understand the caster’s words and he their responses.

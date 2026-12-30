@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dedicated Power"
+stats:
+  Available To: "1st-class Pure and Armoured Priests in priest guild only"
+  Cost: "125pts"
+description: |-
+  Base spirits per level are now increased by one, from 5 to 6 or 4 to 5. If the character is ever excommunicated they die permanently.

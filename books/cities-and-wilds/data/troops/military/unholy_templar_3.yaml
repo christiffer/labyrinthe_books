@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Unholy Templar (3)
+subtitle: "2/2 - Spiritual"
+description: If a troop is on half or more wear after combat with an Unholy Templar, it is killed

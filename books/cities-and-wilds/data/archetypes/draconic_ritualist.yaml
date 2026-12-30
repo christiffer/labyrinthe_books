@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Draconic Ritualist
+prerequisite: You are in the Wizard bracket.
+description: |-
+  When you generate a Magic Ritual from a building, you generate that many Magic Rituals plus an additional amount equal to the level of the building squared.

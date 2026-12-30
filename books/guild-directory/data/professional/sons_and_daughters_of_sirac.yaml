@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Sons and Daughters of Sirac
+officers:
+  - Guild Head Una
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a gold and/or ivory mana user or creature to join, must be in the wizard bracket, but could be a gold drave brown wizard for example.
+  - label: ETHOS
+    description: |-
+      Not all are actual children of Sirac, though many in the guild are. When Sirac was first created he was commanded to go forth and spread his parents magic far and wide. He took this instruction quite…literally. But the guild is open to all who feel friendship or a family bond to Sirac, all his apprentices, and all those who are willing to serve and protect the interests of both the ivory and gold dragons, and indeed protect magic across Primus. The guild ethos is to protect and empower the gold and/or ivory dragon and spread their magic far and wide. To generally respect and not deliberately seek to harm any mana dragon. Mocking your opposite, and even fighting their followers with sufficient cause is fine, but deliberately seeking out and trying to harm any mana drake/dragon without very good cause can be grounds to be cast out.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          At the start of the day can choose to align to either Harmony (Gold) or Purpose (Ivory).\
+          Harmony:
+
+          - Gains + 3 Gold mana and + 1 Level of Casting for Gold spells.
+          - At the start of the day can add a standard Gold spell to list without taking a specialist slot. If has Gold as a colour can choose to add a published gold spell up to 10th level to list for the day.
+          - 1/day can cast a published Ivory spell that can normally be cast as a gold spell not ivory.
+
+          Purpose:
+
+          - Purpose – Gains + 3 Ivory mana and + 1 Level of Casting for Ivory spells.
+          - At the start of the day can add a standard Ivory spell to list without taking a specialist slot. If has Ivory as a colour can choose to add a published Ivory spell up to 10th level to list for the day.
+          - 1/day can cast a published Gold spell that can normally be cast as an Ivory spell not Gold.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Family Strength: 1/day can enhance a published Ivory or Gold spell (without any non-standard enhancements) to have + 50% effect if numerical (e.g. Ivory Warriors) or + 50% duration if not (e.g. Ivory armour) when cast on self or a fellow guild member.
+          - Those aligned to Harmony can cast a published self only Gold spell on a fellow guild member 1/day.
+          - Those aligned to Purpose gain an innate discipline but it can only be used on fellow guild members not self.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Gains a second family strength.
+          - The basic tier benefits to learn a Gold or Ivory spell at the start of the day can instead be used at any time, but take 1 minute of prep to use.
+          - The mana and casting levels gained as a basic tier benefit can now be used on Gold or Ivory mana, not just a specific colour.
+  - label: Guild Statuses
+  - label: SADOS Guild Status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75pts / T5
+          - "**Rank 1**"
+          - When claiming guild benefits, gains both Harmony and Purpose benefits (mana & casting levels don't stack)
+        - - 100pts / T7
+          - "**Rank 2**"
+          - |-
+            Gains a 3rd Family Strength
+
+            Embrace the Mother/Father 1/day - Grants either 12 points resilience vs Ivory and Gold mana, or 1/2 effect baneful magic of Ivory and Gold mana lasts 5 minutes.
+        - - 100pts / T9
+          - "**Rank 3**"
+          - |-
+            Embrace the Mother/Father now grants immunity to baneful gold/ivory mana AND 12 points of resilience vs gold & ivory.
+
+            Protection of the Mother/Father - the first time needed each day, gains LTM6 for 5 minutes that can't be inflicted by anything with a gold or ivory component - can't be active in this LTM.

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Buggledexters
+officers:
+  - Guild Sire Vacant
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Members must not be outlawed and incapable of summoning any form of Undead or demon-kind (creatures originating from planes of evil, unnaturally powered, and usually ‘irrevocably’ evil without chance of redemption), except by the use of scrolls & items, the use of which will be strongly discouraged.
+  - label: ETHOS
+    description: |-
+      Everyone, regardless of their racial or professional background is entitled to support and security. However, the creators of Undead and daemonkind, responsible for so much of the unnecessary suffering in Labyrinthia, and known for their use of unwilling sacrifices, should be re-educated. Undead, especially the mindless creations, and daemonkind themselves should be pitied rather than reviled, and every effort spent to release them from their bondage thus allowing them to either continue their journey in peace or return to their rightful plane. Controlling of these creatures is viewed as acceptable only if it is the most efficient method of removing them.
+  - label: RESTRICTIONS
+    description: |-
+      It is expected that the spirit of the guild restrictions are adhered to, not just the letter: The 'wilful' killing of living creatures from this world or any other should be regarded as a last resort and to attack a truly defenceless creature, unless that creature is Undead or similarly irrevocably evil, without due compassion is to be avoided. Similarly, members are discouraged from 'wilfully' striking any helpless target unless that creature is Undead or similarly irrevocably evil or still posing a threat. Any member that does so of their own volition without due cause will suffer a perm -2 pt curse of conscience to which Immunity to Curses does not apply. Guild members will be ready to lend aid and assistance to their fellow members. Any disagreements should be resolved as peaceably as possible and never with bloodshed. To wilfully attack another fully sworn guild member will result in the offender being struck from the roles and a perm -2pt curse of conscience to which Immunity to Curses does not apply (These curses will stack with each other should multiple offences be committed by the same guild member).
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Shield of the Meek: No normal non-evil peon will attack the guild member, as they are supernaturally guided away from doing so by the forces of Light. Guild members are aware of these peons, and should they strike or injure one they are immediately cast out from the guild.
+          - Inspiration: Guild member may grant one non-evil person an additional live to minus 6, which will stack with their own live to minus (but not guild abilities). This may be the guild member themselves if desired. If it not self, requires 30 seconds of friendly or inspiring conversation with the beneficiary.
+          - Turn Away the Evil: 1st Innate of a mantic Repel Supernatural Evil – as per the paladinic ability to repel evil – but will only work on evil supernatural creatures such as demons and Undead.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Words of Comfort 1/day – May touch a single target and act as a Mantic Hearten and Pacification on the target for as long as the guild member remains touching them and focussing on them. This ends if the recipient or the guild member take any damage or use any powers.
+          - Words of Harmony 1/day – Acts as per the Hospitaller ability Voice of Reason.
+          - Gain a second Turn Away the Evil. May use both innates at the same time to act as a mantic warding (the gold spell) vs one supernatural evil creature.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Wisdom in the Words of Light – Until the next dawn any person that has been affected by at least 60 seconds of “Words of Harmony” gains benefits as per Inspiration (basic tier) unless evil. If that person is a non-evil peon, then the live to minus is doubled. The user of this innate also gains death link to all those affected – revealing the location, time and nature of their death (is a mantic information effect).
+          - Words of Harmony 1/day – Acts as per the Hospitaller ability Voice of Reason.
+          - Gains a third Turn Away the Evil. May use all three innates at the same time to act as a Hand of Banishment style effect which specifically only works on supernatural evil creatures which could in general terms affect the user – so an Elf could not banish a Wight – but a human could. If this ability is successful then they suffer 10TBLP per resistance level that the creature had.

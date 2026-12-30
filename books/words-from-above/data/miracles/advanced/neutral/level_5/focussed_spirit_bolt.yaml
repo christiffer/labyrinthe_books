@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Focussed Spirit Bolt"
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Major Forces"
+  Range: "20ft"
+  Duration: "Instant"
+  Gesture: "Indicate target"
+  Verbal: "“By all my power let thy [location] be smitten, Focussed spirit bolt”"
+description: |-
+  Acts as per a spirit bolt but also inflicts damage to one chosen location.

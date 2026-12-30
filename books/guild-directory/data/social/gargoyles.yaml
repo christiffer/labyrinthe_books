@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Gargoyles
+officers:
+  - "Chieftain: Snagletooth"
+  - "Witchdoctor: Zada Stonetalon"
+  - "Shaman: Benny Balms"
+  - "Druid: Gibbles"
+sections:
+  - label: PRE-REQUISITES
+    description: Be Goblin (or hobgoblin)
+  - label: ETHOS
+    description: |-
+      The Gargoyles are a small tribe of Goblins with ancestral lands (or turf) in the Eartholme underworld. Well-adjusted to the underbelly of city life, the Gargoyles run racquets, and protection for and from the peons of Eartholme. Careful to stay beneath the notice of the D’Treals the Gargoyles follow a long established set of rules that are intended to keep them safe and keep them rich.
+  - label: RESTRICTIONS
+    description: |-
+      Snitches get murdered… You don’t squeal on The Tribe, on pain of death. Once you have made a Deal (for money) you hold up your end of the deal. You don’t kill other members of the Eartholme families (or Mercenaries) without the families (or the laws) consent… If you get black balled (or outlawed) you are a problem for The Tribe. You don’t kill peons at random, these folks pay the bills, you murder a bunch and the D’Treals notice… if they notice you become a problem for The Tribe. The Tribe deals with its problems
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Gains Immunity to Torture mastery and similar abilities that would require them to answer questions truthfully, or at all. Can still choose to snitch or answer if they want.
+          - Gargoyles Protection 1/day – Gaines Elemental Resistance to Earth (as Brown Power master) for 5 minutes.
+          - Proceeds of “Hard Work” – starts day with one of:
+
+          10 mana of handbook magical scrolls (not Blue) 10 Spirits of handbook spiritual scrolls. 600 grulls of immediately available potions (at perm make cost).
+
+          These are dungeon temp, and if multiple tribe members are done dungeon the totals can be combined.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: Not listed
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

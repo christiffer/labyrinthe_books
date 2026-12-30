@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Assassin (2)
+subtitle: "2/1"
+description: Deals and receives wear to and from the rightmost troop in the combat queue

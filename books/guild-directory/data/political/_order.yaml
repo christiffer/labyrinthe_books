@@ -1,0 +1,22 @@
+# The source's order (its contents). Every file in this folder must be
+# listed here (scripts/generate.sh checks it).
+- apothecary_society
+- brightest_light
+- brood
+- claws_of_the_circle
+- deci_gentlemans_club
+- department_of_recoveries_and_collections
+- dukes_head
+- enclave
+- hell_company
+- in_purity
+- knights_of_legend
+- knights_of_the_risen_phoenix
+- obsidian_cabal
+- of_the_north
+- sakura
+- sorcerers_circle
+- white_lotus_society
+- totemic_guardians
+- wahadamune
+- yeoman_of_the_empire

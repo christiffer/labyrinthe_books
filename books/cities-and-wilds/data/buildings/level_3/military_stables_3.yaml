@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Military Stables 3
+note: Billets up to 60
+stats:
+  Creation Cost: '+150s, +10 Steel, +10 Wood from Garrison 2'
+  Special Output: 30 Cavalry
+  Upkeep: 80s, 15 Food, 5 Steel, 1 Wood, 2 Clothing, 1 Oil
+  Special Costs: 200s, 30 Steel, 15 Food, 5 Wood
+  Toughness: 7
+  Repair Cost: 250s, 15 Food

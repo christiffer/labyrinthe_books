@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Militant"
+stats:
+  Cost: "40pts*"
+  T: 0
+  Available To: "Forest Guardian"
+description: |-
+  Buys additionally as Warrior Subclass, is within the Warrior Bracket, but does not gain a tradition.
+
+  May now wear any armour/use any weapons.
+
+  All Druid abilities are now considered to be on 2 tables higher.
+
+  Casts EP in a similar manner to a Leywalker (requirement to find Ley-Lines etc).

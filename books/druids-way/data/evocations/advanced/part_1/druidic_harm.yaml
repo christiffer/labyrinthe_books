@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Druidic Harm
+stats:
+  Level: 3
+  Range: Touch
+  Gesture: Touch target
+  Duration: Hangs on hands for 30 secs
+  Pre Requisites: Lesser Druidic Harm
+  Fields: Winter, Deserts, Shadow of the Dawn
+  Verbal: “May the world turn its hand against you and may you suffer”
+description: |-
+  **Notes:** This evocation inflicts 6 points of damage with each hand to a target flesh and blood creature. 2 HTK with each hand vs. monsters. Innate PAC applies to this damage (thus a target with innate PAC 6 is immune to this evocation).

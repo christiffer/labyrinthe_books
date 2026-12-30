@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Two Isn’t as Good as One"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  If using a B class weapon then Surprise/Greater Surprise Blows abilities now apply to the first two blows, rather than first blow with E class weapons.

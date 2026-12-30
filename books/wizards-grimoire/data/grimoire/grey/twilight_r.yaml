@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Twilight (R)
+stats:
+  Level: 4
+  Colour: Grey
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“May the elements throw light and dark in confusion over there.”"
+description: |-
+  **Description:** As Twilight (Self) but the caster may choose to focus it on themselves so that it moves with them (cf. Light Range).
+
+  **Note:** May learn both Twilight [S] and Twilight [R] for the reduced cost of 40pts.

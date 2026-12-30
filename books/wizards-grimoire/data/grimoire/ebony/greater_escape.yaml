@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Greater Escape"
+stats:
+  Level: 14
+  Colour: "Ebony"
+  Range: "Unlimited"
+  Duration: "Instant"
+  Verbal: "“Ebony Drake, take me home!”"
+description: |-
+  **Description:** This spell has two subtly different variants, the first returning the caster to their home in a manner similar to Word of Recall, whether across planes or similar, or otherwise prevented from normally shifting. The second, however, functions in all ways bar casting cost as the glyph Escape, but uses the above verbal.

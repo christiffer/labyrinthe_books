@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Regrowth
+stats:
+  Level: 7
+  Range: Touch
+  Gesture: Attach severed limb
+  Duration: 5 minutes
+  Pre Requisites: Greater Druidic or Slow Heal
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Water purify this severed stump, earth form bone and flesh anew”
+description: |-
+  **Notes:** This evocation will re-attach a severed body part to the recipient. The part is held back in its original location and after 5 minutes full use is returned. This evocation only works on Flesh and Blood targets.

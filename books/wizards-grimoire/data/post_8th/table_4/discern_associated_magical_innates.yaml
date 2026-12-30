@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Magical Innates"
+stats:
+  Available To: "Any"
+  Cost: "30pts"
+description: |-
+  This ability reveals to the user all of their remaining Magical Innate powers.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "True Sight"
+stats:
+  Level: 6
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Silver Dragon, remove all deceptions from my sight”"
+description: |-
+  **Description:** The caster is no longer affected by illusions and can see them for what they are. The wizard can see magically or physically chameleoned, invisible or otherwise hidden objects – they are immune to all visual magic or physical deceptions, seeing through disguises instantly and so on. This spell is however an Informational spell – and Immunity to Informational Spells stops it working on that individual.

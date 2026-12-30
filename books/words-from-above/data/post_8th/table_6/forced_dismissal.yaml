@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Forced Dismissal"
+stats:
+  Available To: "Minor Dismissal Sphere"
+  Cost: "20pts"
+description: |-
+  No longer requires a solid object to back the undead up against when casting dismissal miracles. Before the “Spirit of Evil begone!” part of the verbal the use of this ability is declared with the phrase “Spirit of Evil fly from this Place!”. Note the priest must still close within 9ft to complete the miracle.

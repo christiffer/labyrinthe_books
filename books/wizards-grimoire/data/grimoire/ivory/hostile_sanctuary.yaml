@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Hostile Sanctuary
+stats:
+  Level: 15
+  Colour: Ivory
+  Range: Special
+  Duration: 15 Minutes
+  Verbal: "“The Ivory Drake offers battle to all those that seek conflict and resolution. We go forth to take the battle to the Enemy.”"
+description: |-
+  **Description:** As per Sanctuary but the spell moves with the caster, maintaining a 30' radius around them at all times. Please note the greatly reduced duration. This may be empowered via Sanctuary-enhancing spells.

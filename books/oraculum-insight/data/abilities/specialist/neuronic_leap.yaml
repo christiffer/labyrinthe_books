@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Leap"
+stats:
+  Range: "Self"
+  TBLP: "6"
+  Duration: "Instant / 2 seconds"
+  Immunities: ""
+description: |-
+  The caster propels themselves with a brief jolt of telekinetic energy, functioning in all ways as a Jump or Salmon Leap.

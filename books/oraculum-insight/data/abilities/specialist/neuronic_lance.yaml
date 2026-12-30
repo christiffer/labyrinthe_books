@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Lance"
+stats:
+  Range: "20’"
+  TBLP: "15"
+  Duration: "Instant"
+  Immunities: "Repels"
+description: |-
+  One target is hurled back 40’ by a sudden spear of mental energy; they also suffer 12 tblp and 12 loc damage to the head, to which only NAC applies (4 hits to monsters). It is not possible to use more than one Lance within a one minute period, or the second backfires.

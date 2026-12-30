@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Veteran Fighter"
+stats:
+  Cost: "50pts"
+  Available To: "Warrior Subclass"
+description: |-
+  +6pts of damage (i.e. +1 damage grade (base damage not max)), must have +1 Weapon Mastery and +1 Strength. This does not stack with the scout ability ‘Dirty Fighter’.

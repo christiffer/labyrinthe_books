@@ -1,0 +1,14 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- greater_aware_med
+- rites_of_nature
+- suppress_the_ley
+- at_one_with_the_land
+- seasons_gift
+- offering_to_nature
+- field_devotion
+- barkskin_permanence
+- perception
+- bound_cudgel
+- affinity_with_nature
+- guidance_with_nature

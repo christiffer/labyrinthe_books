@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Goodly Wayfinder, Cost, Evil Wayfinder, Cost]
+rows:
+  - [Angel Shift/Spirit Shift, 50\*, Spirit Shift, 50\*]
+  - [Repel Evil, 35\*, Repel Good, 20\*]
+  - [Cure Poison, 40\*, Repel Life, 35\*]
+  - [Repel Undead, 20\*, Remove Rune Of Power, 10\*]
+  - [Remove Rune Of Power, 10\*, Paralysing Touch, 55\*]
+  - [Calming Trance, 85\*, Freezing Touch, 65\*]

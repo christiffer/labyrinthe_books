@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Communication
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Neutral", "Milly’s Detect Spirits"]
+  - ["2sp", "Neutral", "Minor Prayer"]
+  - ["4sp", "Neutral", "Major Prayer"]
+  - ["4sp", "Neutral", "Reveal Undead name"]
+  - ["5sp", "Good / Evil", "Reveal Undead name"]
+  - ["6sp", "Neutral", "Questioning Spirits"]

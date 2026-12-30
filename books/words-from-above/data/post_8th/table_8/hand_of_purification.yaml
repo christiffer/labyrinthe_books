@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hand of Purification"
+stats:
+  Available To: "ALL Goodly"
+  Cost: "75pts*"
+description: |-
+  Destroys one Undead by touch per day, costing the user 10 tblp per dismiss level of the undead. Should this damage kill the user, they die permanently and can only Rebirth. Damage is only suffered if the target dies.

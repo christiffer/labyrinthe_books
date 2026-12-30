@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spirit Storm"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "20’ radius"
+  Duration: "Instant"
+  Gesture: "Arms upraised"
+  Verbal: "“By all my powers let the spirits fly free and all be smitten…Spirit Storm!”"
+description: |-
+  All within the area excluding the caster receive a Spirit Bolt.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Colour"
+stats:
+  Level: 1
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“The Silver Dragon desires knowledge of your colour”"
+description: |-
+  **Description:** This tells the caster the colour of either a spell that they can see the ongoing effects of, or the colour of another Wizard, Warlock, Power Master (or any other type of spellcaster who uses either innate power points or innate spells). If the target possesses more than one colour, knowledge is granted of all colours.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ferowwl's Lesser Ashes"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "20'"
+  Duration: "Instant / Special"
+  Verbal: "“Mighty flames sweep forth and consume that wooden ...”"
+description: |-
+  **Description:** One non-supernatural wooden object bursts into magical flames, which cannot be extinguished except by complete submersion in water. If the object is less than 27' cubic feet it is completely consumed in 2 seconds, otherwise it is destroyed at the rate of 27' cubic feet every 2 seconds until nothing is left but ashes. The flames from this spell may ignite other combustibles touching the target object, but any such other fires started are non-magical and burn or go out as normal.

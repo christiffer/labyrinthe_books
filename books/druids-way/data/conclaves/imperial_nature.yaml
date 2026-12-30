@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Name, Level, Name, Level]
+rows:
+  - ["Control Animal", 1, "Invisibility to Plants", 3]
+  - ["Create Water", 1, "Quickening", 4]
+  - ["Life’s Memories", 2, "Cudgel", 4]
+  - ["Trip", 2, "Stout Branches", 5]
+  - ["Barkskin", 2, "Toughened Hide", 6]
+  - ["Neutrality to Plants", 3, "Greater Ensnare", 6]
+  - ["Neutrality to Animals", 3, "Stumbling Tread", 7]
+  - ["Invisibility to Animals", 3, "Animate Large Tree", 8]

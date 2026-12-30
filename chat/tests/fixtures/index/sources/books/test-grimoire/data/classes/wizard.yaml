@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Wizard
+levels:
+  - level: 1
+    life: 30/10
+    description: Wizards have few life points.

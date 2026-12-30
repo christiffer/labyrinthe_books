@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Phase Barrier
+stats:
+  Level: 10
+  Colour: Grey
+  Range: Special
+  Duration: 5 Minutes
+  Verbal: "“May the lords of the elements deny passage to all.”"
+description: |-
+  **Description:** Similar to Phase Trap (above), this glyph allows the caster to draw a line of up to 15' in length, or a 6' radius circle, which cannot be crossed in either direction by any shifting using magical means, instead appearing just outside the line on the route they were taking. Additionally, if an elemental of mana level 6 or lower touches the line, the elemental is dissipated as if touched by another elemental.

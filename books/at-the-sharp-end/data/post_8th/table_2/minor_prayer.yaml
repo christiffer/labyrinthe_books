@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Minor Prayer"
+stats:
+  Cost: "15pts*"
+  T: 2
+  Available To: "Wayfinder"
+description: |-
+  Takes 10secs and acts as one question from a Communication I miracle.

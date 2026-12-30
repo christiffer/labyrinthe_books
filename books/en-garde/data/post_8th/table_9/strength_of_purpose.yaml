@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strength of Purpose"
+stats:
+  Cost: "30pts*"
+  Available To: "Warrior Subclass"
+description: |-
+  This ability will enhance a War Cry [innate is also used up] when it is used such that it will apply against any one effect of the following, as required. Bind, Entangle, Repels, Gravity Well, and effects that mimic any of those effects, e.g. Binding Webs.

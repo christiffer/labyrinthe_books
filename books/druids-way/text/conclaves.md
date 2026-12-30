@@ -1,0 +1,1 @@
+Below are a small number of Conclaves (as detailed earlier) with their associated lists. Hopefully these simple ideas will provide a basis for others to start and build on their own. Players are free to join these Conclaves as they would any that start in the future.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: An Eye to a Kill
+stats:
+  Cost: '50*pts'
+  T: 9
+  Max: 4
+  Available To: 1st Class Pathfinder/Assassin/Kallah
+description: |-
+  If successfully uses Judge Strength, Judge Profession and Assassin’s Eye on a target, gains + 3 Backstab (stacks with published grades) on the first blow vs. them (which can increase Greater Surprise Blows’ max damage) within the next 30 seconds. If the person is unaffected by any of these discerns then the extra backstab is not gained. Usable x1/day.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Calming Trance (Self)"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Minor Benediction"
+  Range: "Self only"
+  Duration: "15 mins"
+  Gesture: "Touch palms to head"
+  Verbal: "“Spirits of light guard me with thy calming influence!”"
+description: |-
+  This miracle causes goodly spirits to surround and calm the caster’s mind and spirit thus making him immune to the effects of spiritual Beguiles, Befriends, Spiritual Masteries, Fear and Voice of Powers. It is a releasable miracle, and does not affect the undead. This miracle and the (Other) version can be bought together by a Major Benediction Sphere priest for 50 points.

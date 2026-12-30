@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Dismiss Vampire
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Until completed"
+  Gesture: "Open palm towards undead"
+  Verbal: "\"Spirit of vampire, I dismiss thee hence!\""
+description: |-
+  The details of this miracle are as in the Dismiss Wraith miracle except that 1 vampire can be affected. It could instead be used on any one undead of dismiss level 6 or less e.g. zombie, skeleton, ghoul, mummy, wraith or wight.

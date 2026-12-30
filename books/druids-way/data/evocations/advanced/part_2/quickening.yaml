@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Quickening
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch tree
+  Duration: 5 minutes
+  Pre Requisites: Animate Large Tree
+  Fields: Spring, Forest, Father of the World
+  Verbal: “May the sap rise, the bark flow and your branches be stout!”
+description: |-
+  **Notes:** Target animated tree can now move at full speed and gains an additional 10 HTK.

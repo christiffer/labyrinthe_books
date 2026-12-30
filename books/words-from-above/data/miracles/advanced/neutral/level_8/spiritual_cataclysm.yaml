@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spiritual Cataclysm"
+stats:
+  Level: "8th (16 spirits)"
+  Alignment: "Neutral"
+  Sphere: "Major Forces"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Clench fists during casting"
+  Verbal: "“Spirits of power I invoke thee and call your anger here. Lay waste to my foes as I strike them down with a Spiritual Cataclysm!”"
+description: |-
+  Acts as per a 144 tblp spirit bolt (48 HTK). Note the range of touch. After completing the verbal the caster has 30 seconds to touch the target. To learn this miracle the priest must be on table 11.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Personal Research"
+stats:
+  Available To: "Any"
+  Cost: "special*"
+description: |-
+  May fill a specialist slot with a Standard glyph of choice. 5pts + 1pt / spell level and spell level squared x 10 in grulls. E.g. Learning Blink as a Specialist spell would cost 11pts and 360 grulls.

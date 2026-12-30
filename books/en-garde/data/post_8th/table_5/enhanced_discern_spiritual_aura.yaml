@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Discern Spiritual Aura"
+stats:
+  Cost: "+30pts"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  The discerns granted by Discern Spiritual Aura now have a range as per the equivalent priestly discern

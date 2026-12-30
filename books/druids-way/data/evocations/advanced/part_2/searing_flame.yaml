@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Searing Flame
+stats:
+  Level: 3
+  Range: 10’
+  Gesture: Indicate target(s)
+  Duration: Instant
+  Pre Requisites: Handfire
+  Fields: Summer, Deserts
+  Verbal: “Flames kindled by my call gather here and sear [this/these] fools!”
+description: |-
+  **Notes:** Target Suffers 6/6 (2 HTK) physical fire to two locations chosen by the caster, Innate PAC applies at 1:1 to each strike separately, the caster must target different locations on 1 target, or may choose to separate the damage between 2 different targets, though these must then be standing within 3’ of each other.

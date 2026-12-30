@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Archer
+description: |-
+  Playing an Archer is fun, you can hit the monsters without being hit yourself, which is always a good thing. It is also hard as you will have to learn to shoot a bow and arrow. Unlike hitting with a sword, which is easy to pick up, shooting a bow takes some learning. Members of your party will not think much of you if you miss the monsters and hit them.
+
+  All bows need to be checked by the referee and the desk staff, and either can refuse to permit its use. Bows are not usable in the caves or any indoor site for safety reasons.
+
+  Archers, unlike other character classes, are not limited to a maximum damage of Quad with their shots. Instead, they have a maximum damage of Quin when shooting at a target within 10’, and no maximum damage at all when firing at targets at a greater distance. This represents the increased skill necessary to make such shots.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills]
+    rows:
+      - [1, 30, 10, MP & O]
+      - [2, 33, 11, H & E]
+      - [3, 36, 12, Weapon Mastery (Bows) +1]
+      - [4, 39, 13, ""]
+      - [5, 42, 14, ""]
+      - [6, 45, 15, Weapon Mastery (Bows) +2]
+      - [7, 48, 16, Specialist Skill]
+      - [8, 51, 17, Specialist Skill]
+    after: |-
+      Maximum Armour Class is 8. Archers may wear light and medium armour, they may not acquire the ability to wear heavy armour and they may not use a shield.
+
+      The above life scale is for Humans, ½ Elves, Barbarians, Dwarves and Elves may also be Archers and their life scales are detailed in the appendix.
+  - title: Archer Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [3rd Weapon Mastery (Bows), Accuracy]
+      - [+6/2 Stamina, Enhanced Reflexes]
+    after: |-
+      ### Archer Weapon Masteries (Bow)
+
+      Please note that for Archers Weapon Mastery Bow applies to all bow types (e.g. Crossbow, Long Bow, Short Bow). This is not the case for Warriors or other classes which must choose which bow type when acquiring Weapon Mastery Bow.
+post_8th: |-
+  Archers may buy abilities as per Archer.\
+  Archers may buy abilities as per Warrior Subclass.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Puissant d'Armes"
+stats:
+  Cost: "40pts"
+  Available To: "Warrior Subclass"
+description: |-
+  When fighting an opponent who is benefiting from any sort of Rage ability (Cold Rage, Berserk etc.) then the rage modifier is negated by 25% due to skill at arms. To use this requires +2 weapon mastery in weapon used.

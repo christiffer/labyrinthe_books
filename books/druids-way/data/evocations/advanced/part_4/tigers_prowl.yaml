@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Tiger’s Prowl
+stats:
+  Level: "8/8"
+  Range: Caster
+  Gesture: None
+  Duration: 5 minutes
+  Pre Requisites: Camouflage
+  Fields: Forest, Horned Man
+  Verbal: “May the world grant me the guise of the Prowling Tiger”
+description: |-
+  **Notes:** Whilst in a natural/woodland environment the caster becomes invisible, he can move at a normal walk, or talk quietly and still maintain this evocation. This evocation will go down if the caster runs, fights, casts or suffers harm.

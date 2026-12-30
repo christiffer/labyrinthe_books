@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Cavalier
+description: |-
+  Cavaliers are the ultra-lawful followers of the chivalric code. As such they can be any lawful alignment and must be Human. Even an evil Cavalier follows the code to the letter and the spirit. They are a sub-class of the Warrior.
+
+  ***The Cavalier Code:***
+
+  - Always wear your Family’s coat of arms proudly displayed
+  - Always wear an impressive costume
+  - Never attack or hurt a defenceless Peon
+  - Never show fear (unless supernaturally feared)
+  - Never use a dagger or ranged attack
+  - Never attack from behind
+  - Always fight the most powerful enemy present
+  - Never advocate un-chivalrous behaviour in others
+  - Never let an insult go un-avenged
+  - Never break an oath
+  - Always be true to your word
+
+  Breaking this code irrevocably turns the Cavalier into a normal Warrior but retaining their lower life scale. The Cavalier also becomes permanently cursed losing 2 from his Dexterity AC. This is a curse of the conscience and is not removable. All Cavaliers should have a clear idea of their family, history, and similar, for role-play purposes - including the need for a coat of arms, above.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
+    rows:
+      - [1, 28, 9, O & U, ""]
+      - [2, 33, 11, E, Immunity to Halt]
+      - [3, 38, 13, B, Immunity to all Fear]
+      - [4, 43, 14, "", Perm +2 DAC Bless of Conscience]
+      - [5, 48, 16, "", Immunity to Alignment Change]
+      - [6, 53, 18, "", "Immunity to Beguile, Befriend, Spiritual Mastery"]
+      - [7, 58, 19, Specialist Skill, Immunity to all Domination Effects]
+      - [8, 63, 21, Specialist Skill, Cold Rage 1/day]
+    after: |-
+      Cavalier’s maximum armour class is 9. Cavaliers may only ever wear metal armour, which must be of master crafted quality. They may use any shield, with these often bearing their coat of arms! A Cavalier does not die as easily as other characters. At negative total body life points of up to twice his level, he is unconscious, not dead. This is commonly known as Live to Minus. Thus at 8th level the Cavalier has “Live to -16 tblp”.
+  - title: Cavalier Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [+6/2 Stamina, Weapon Mastery]
+      - [Unarmed Combat, Enhanced Reflexes]
+      - [War Cry, Cold Rage]
+post_8th: |-
+  Cavaliers may buy abilities as per Cavalier.\
+  Cavaliers may buy abilities as per Warrior Subclass

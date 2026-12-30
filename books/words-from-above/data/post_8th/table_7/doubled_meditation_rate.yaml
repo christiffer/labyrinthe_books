@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Doubled Meditation Rate"
+stats:
+  Available To: "ALL"
+  Cost: "50pts"
+description: |-
+  When meditating for spirits, the character regains 2 per 15 minutes rather than 1.

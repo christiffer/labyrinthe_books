@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Terror"
+stats:
+  Range: "10’"
+  TBLP: "18"
+  Duration: "5 Minutes"
+  Immunities: "Fear"
+description: |-
+  All targets within range except the caster are affected by a Neuronic Whip, becoming filled with fear of the user.

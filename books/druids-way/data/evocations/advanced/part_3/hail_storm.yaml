@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Hail Storm
+stats:
+  Level: 5
+  Range: As Gust of wind
+  Gesture: Form arms into a cone
+  Duration: Instant
+  Pre Requisites: Predict Weather, Resist Fire
+  Fields: Winter, Skies, Keeper of the Winds
+  Verbal: “Hail come and assail my foes”
+description: |-
+  **Notes:** Affects all targets within a 20’ 60° cone (cf. Neuronic Flare). All suffer 6/1 (2 HTK) natural cold damage (innate PAC 1 grants immunity) and are knocked back to the edge of the effect. Immunity to Natural Cold grants complete immunity to this evocation, Immunity to Repels to the knockback. A creature that suffers baneful effects for being in a cold environment will suffer from those effects for 5 minutes after being affected by this evocation.

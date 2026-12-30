@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Hebsia
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - 2/day, for 5 mins, gains neutrality to undead (1st-5th level only) req. calling on their faith to use. Create Ghoul 1/day

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "The Blood Sacrificed Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Members of the Blood Sacrificed Conclave"
+description: |-
+  May spend thirty seconds spilling six TBLP of own blood before casting an evocation. This grants 1 EP off which stacks with Chosen Field to a minimum of 1 EP. Usable once per 5 minutes.

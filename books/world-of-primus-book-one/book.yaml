@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "The World of Primus: Book One — The Realm of Glass"
+cover: assets/cover.jpeg
+source: World of Primus/World of Primus Vol 1 - Realm of Glass.pdf
+chapters:
+  - intro
+  - physics
+  - primal_spirits
+  - calendar
+  - history
+  - races
+  - castes
+  - power_structure
+  - senate
+  - bureaucracy
+  - law
+  - convention
+  - noble_houses
+  - noble_titles
+  - legions
+  - merchants
+  - craft_guilds
+  - gobball
+  - appendix_terms
+  - appendix_ooc
+  - appendix_tithes
+  - appendix_masters
+  - appendix_final_dawns
+  - index
+  - acknowledgement

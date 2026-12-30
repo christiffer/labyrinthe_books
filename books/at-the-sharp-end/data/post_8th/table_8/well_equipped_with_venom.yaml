@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Well-Equipped with Venom"
+stats:
+  Cost: "15pts*"
+  T: 8
+  Available To: "Assassin, Thug, Kallah Beggar, Herbalist Tendency"
+description: |-
+  Begins adventure with 3 doses of adventure-temporary BV 6 potions.

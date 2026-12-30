@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Lembas"
+stats:
+  Difficulty Level: "3"
+  Cost per dose: "90G"
+  Ingredients: "None"
+description: |-
+  This recipe is only available to a character that can make Lembas racially. This manufactures that type of Lembas as normal. This may be done in addition to making that character’s normal allowance of Lembas – but not in combination with any other making attempt.

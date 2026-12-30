@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Valdstayn
+description: |-
+  Bodyguards to the Circle, the Valdstayn are loyal guardians that have proved themselves willing to risk life and limb to protect those within the secretive order. As reward they are enchanted with powerful rites during their training, lacing their body with a deep vibrancy which deflects or 'earths' magic which assaults them. However the nature of these rites are that should the Valdstayn kill a member of the Circle or be deemed by the referee of the adventure to have been severely negligent in their protection of a Circle member then the elements which form their body instantaneously separate. The Valdstayn dies as a consequence of this, leaving no body for a restore to life to be cast upon and inflicting 12 tblp and 2 Loc. damage to all within 20 feet. Negligence in this case could include willingly leaving a Circle member alone in a place to wander off alone or with non-circle members or fleeing a combat location leaving a Circle member in the combat. Refusal to “shield” a master is also negligent (unless the master requested such).
+
+  The Circle member in question is always free to deny this negligence at the point the Valdstayn would explode and spare the bodyguard’s life.
+
+  Hedge Valdstayn are possible, however do not gain the abilities of Defend the Master, Shield the Master or Stand by the Master. Such Hedge Valdstayn are deemed to serve some cult within one of the smaller baronies who do maintain the rites which create the magical shielding (armour class). A Hedge Valdstayn may spend 50 points post eight to name another Hedge character (not a Valdstayn) as their master, and thus gain the abilities lost for not being a member of the Circle. Obviously the disadvantages for the death of a Circle member above now apply to the death of the new Master.
+
+  For details on Hedge, the Circle, and Baronial Characters see Evolution: Races
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
+    rows:
+      - [1, 27, 9, O & U, ""]
+      - [2, 31, 11, "", ""]
+      - [3, 35, 12, E & H, I Shall Defend the Master 1/2 levels]
+      - [4, 39, 13, "", Innate MAC1]
+      - [5, 43, 15, B, I Shall Shield the Master @will]
+      - [6, 47, 16, "", ""]
+      - [7, 51, 17, Specialist Skill, "I Shall Stand by the Master 1/4 levels\\\nInnate MAC2"]
+      - [8, 55, 18, Specialist Skill, ""]
+    after: |-
+      A Valdstayn’s maximum armour class is 8. They may wear any sort of armour and use shields as desired. Valdstayns must be Baronial and Human.
+
+      ### I Shall Defend the Master
+
+      Negates one listed magical stopping effect and grants immunity to that effect for the following five minutes x 1/day. There must be another member of the Circle on the adventure for this to work.
+
+      ### I Shall Shield the Master
+
+      Should a Circle member lay a hand upon the shoulder of this Valdstayn, then all ranged magical spells and effects which target the Circle member, instead target this Valdstayn. While using this ability the Valdstayn gains 2 additional MAC. Note that it is possible for two Valdstayn to use this power on each other! In which case each takes attacks destined for the other, and both gain the additional magical AC.
+
+      ### I Shall Stand by the Master
+
+      Negates one listed magical domination effect and grants immunity to that effect for the following five minutes. There must be another member of the Circle on the adventure for this to work.
+  - title: Valdstayn Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [+6/2 Stamina, Weapon Mastery]
+      - [Athletic Training, Enhanced Reflexes]
+      - [Unarmed Combat, War Cry]
+post_8th: |-
+  Valdstayn may buy abilities as per Warrior Subclass.

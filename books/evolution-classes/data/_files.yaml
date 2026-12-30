@@ -161,3 +161,5 @@
   - "/books/evolution-classes/data/tables/table_10.yaml"
   - "/books/evolution-classes/data/tables/table_11.yaml"
   - "/books/evolution-classes/data/tables/table_12.yaml"
+"thresholds":
+  - "/books/evolution-classes/data/thresholds/post_8th.yaml"

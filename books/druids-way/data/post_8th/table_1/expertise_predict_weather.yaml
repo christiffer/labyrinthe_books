@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Predict Weather"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Keeper of the Winds"
+description: |-
+  1/day After casting a Predict Weather outdoors the sky counts as “cloudy” (for Call Lightning and similar) for the next 5 minutes. May buy a second innate on table 8.

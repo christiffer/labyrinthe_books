@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Piker (3)
+subtitle: "2/1"
+description: Takes no wear from mounted troops

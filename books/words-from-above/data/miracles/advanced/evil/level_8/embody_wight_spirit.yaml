@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Embody Wight Spirit"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Self"
+  Duration: "15 minutes"
+  Gesture: "Touch wight with both Hands"
+  Verbal: "\"Spirit of evil that is mine to command, let now our spirits mingle and carry me on your dark travels.\""
+description: |-
+  May only be cast on a standard level 5 undead Wight which is currently under the priest's control. The wight vanishes to mingle with the caster's spirit, allowing the caster to 'Planeshift' at will as per Wight. This is instantaneous outgoing, and has a 2-second period of disorientation on arrival. Planeshift allows the user either to travel 20' or line-of-sight, as per Blink, or to travel to the corresponding point on another plane - not to just any point desired on that plane. While on other planes, the caster is not aware of events occurring on original plane. However while so embodied the caster's spirit is linked to the wight's - so that if the wight is controlled by another source the caster is also controlled, and if the wight is somehow destroyed or dismissed the caster dies instantly.
+
+  While this miracle is active, if the casting priest has the Spiritform miracle it may be cast at 7th level instead of 8th - however the Spiritform expires at the same moment as the Embody miracle should it end before the Spirit Form miracle’s duration. This miracle affects the undead, and priests who have taken the published Undead (Wight) multi-race to 6th level and thus are 'Greater Wights' themselves may acquire a 7th level (8sp) version of this miracle.

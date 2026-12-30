@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neutrality to Plants
+stats:
+  Level: 4
+  Range: Self
+  Gesture: None
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Winter, Forests, Father of the World
+  Verbal: “Let the trust of the plants be upon me”
+description: |-
+  **Notes:** For the duration no plant will attack the caster for any reason. If the caster attacks any plant while under the effects the spell is broken and cannot be recast for 1 year real-time.
+
+  Any character that has permanent Neutrality to Plants due to a post-8th level ability (be it their own or another’s) must be able to cast this evocation.

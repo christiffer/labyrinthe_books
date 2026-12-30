@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Dedication to the Art
+stats:
+  Cost: "+40pts"
+  T: 5
+  Available To: "1st Class Special*"
+description: |-
+  From Dedication to the Art on Table 1 – May not leave the neuronic bracket, nor buy any abilities from outside of it bar racial ones and ALL abilities, but may buy all relevant published innates 2 tables earlier than listed.

@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Arcanum
+officers:
+  - Guild Sire Lucius D’treal
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      1st Class Wizards and High Wizards may join freely. All other 1st or 2nd class wizard subclasses (including 2nd class Wizard, Warlock, Rogue, Power Master, Sorcerer, Vivomancer / Necromancer) may join with the Principal's (Guild Sire's) permission. This must be signed onto their character card. No one who is outlawed for party killing may join or remain a member of the Arcanum without the direct permission of the guild master.
+  - label: ETHOS
+    description: |-
+      The Arcanum is an independent college teaching the magical arts, closely linked to the Enclave. It is devoted to encouraging study in all aspects of magic, and seeks to produce mages who are well-rounded in their knowledge of the art in all its forms.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Meta-Magic: Any member who would not normally be able to do so (e.g. if pathed or cannot cast grey) is now capable of casting the Dispel 1, 2, and 3 glyphs. Members who can cast these glyphs may spend 30 seconds in calm, quiet observation before casting a Detect Magic, at which point it functions as per the advanced grey glyph [Improved Detect Magic](#wizards-grimoire:improved-detect-magic-glyph) instead.
+
+          - Scholarly Interest: 1/Day a member may examine a source of magic identified by Rec Mana, at 1” range. For every 30 seconds they examine the source of mana they gain a Magical Major Prayer about this source i.e. may use a Major Prayer about the source, examine it for another 30 seconds and then use another and so on. During the 30 seconds concentration conversation may be held as long as it is about the source in question.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Scholarly Interest: Additional use of the innate as above.
+
+          - Learned Knowledge: Gains 3 extra Specialist Slots. These may be filled with any glyph that could normally be learnt as a handbook specialist by that character, chosen at the start of the day.
+
+          - Understanding of Magic: May cast touch-range Dispels of up to 5th level for one mana less than their standard cost, to a minimum of 1 mana-point. Non-cumulative with any other cost reduction.
+
+          - Elemental Awareness: Whilst using Recognise Mana at 1” range it may after 10 secs concentration reveal the colour of magic.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Greater Awareness: Elemental Awareness now reveals the broad type of magic present (Warding, Offensive, Defensive etc.). It will also reveal if another powerbase is combined with the magic but not what it is (e.g. a mantic effect would reveal as magical and something else).
+
+          - Greater Understanding of Magic: Understanding of Magic now applies to dispels up to 10th level.
+
+          - The Towers Training: Members gain + 1 level of casting and + 3 mana of their own colour. If they hold multiple colours they must choose which colour this applies too.
+  - label: Guild Statuses
+  - label: Student of the Towers - Guild status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Initiate of the Towers**\\\n— Stage One"
+          - |-
+            - The 3 Mana and plus one casting level gained from advanced tier now applies to all published colours the wizard holds (2nd Colour/Dual/Tri etc.) If not able to claim advanced tier then the benefit is gained upon buying this.
+
+            - Call the strength of the Tower; 1/day can call on the strength of their tower to gain 4 casting levels for the next spell they cast of their 1st Colour (Either if Dual).
+        - - +60 / T7
+          - "**Apprentice of the Towers** — Stage Two"
+          - |-
+            - The Dragon is my own; 1/Day grants the user complete immunity to one Glyph targeted on them of their primary colour (Either if Dual). Must be used within 2 seconds as per Warcry.
+        - - +100 / T8
+          - "**Master of the Towers** — Stage Three"
+          - |-
+            - Gains 1 mana (only stacking with expertise) off the first spell cast in each 5 minute period.
+
+            - Gains a fourth additional specialist slot (total).
+
+            - Gain an Innate Deny Dragon 1/day. This acts as Deny power vs the wizards opposite colour (includes opposites to Dual, 2nd Colour, etc.). Verbal “My Dragon Denies thee power!”
+              - For 1st Colour Grey Wizards a Full Deny power as Disenchanter is gained.
+              - Those with Silver as a Colour can instead gain an innate Foretold.
+
+            - Elemental Knowledge now reveals the name of the spell that is present.
+  - label: Additional Purchasable Abilities
+    description: |-
+      May buy Extra Deny Dragons at 80 points each, max 1, and extra The Dragon is my own for 60 points each, max 2.
+  - label: "Su's Gift:"
+    description: |-
+      At the start of the day each member battleboarding Arcanum choses Offensive or Defensive, they gain the follow benefits on the appropriate table they've achieved.
+    table:
+      columns: [Choice, Benefits]
+      widths: [1, 4]
+      rows:
+        - - Offensive
+          - |-
+            Table 5 (450 points) - Gain +1 casting level and +12 casting stamina, both for offensive only spells.
+
+            Table 9 (1500 points) - May cast an offensive spell of their colour(s) up to 3 mana 1/15 minutes for 0 mana, 0 casting life.
+
+            Table 11 (5250 points) - Tier 3 Arcanum specialists can now be used to collect any 3 published offensive spells that the character is able to cast, chosed at the start of the day.
+        - - Defensive
+          - |-
+            Table 5 (450 points) - Defensive spells that would usually cost 1 TBLP now cost 0 TBLP.
+
+            Table 7 (650 points) - Regardless of colour choices or other restrictions, may always cast [Plate (S)](#wizards-grimoire:plate-self) as a 3 mana grey spell. If can, then Plate (S) now grants 6 PAC, 6 MAC (not with any other enhancements, still doesn't stack with other AC, only on self by self.)
+
+            Table 10 (3000 points) - 1/3 hours may snapcast a defensive spell (as published tables ability).

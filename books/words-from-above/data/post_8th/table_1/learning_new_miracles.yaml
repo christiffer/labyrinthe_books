@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Learning New Miracles"
+stats:
+  Available To: "ALL (but see Friar and Grey Warden class restrictions)"
+  Cost: "10pts + (5 / spirit point)"
+description: |-
+  For the above cost, a character may add standard or advanced miracles to their personal miracle list. Each miracle must be purchased separately, and there is no limit to how many may be acquired. Non-standard miracles, if researched, are the same cost.

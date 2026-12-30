@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: See through Mists (Other)
+stats:
+  Level: 4
+  Colour: Ivory
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“Mighty drake let the mist part before this ally's eyes!”"
+description: |-
+  **Description:** One Marked Ally may see through the Ebony spell Mists for the duration. This spell may be cast on self at a base cost of 3 mana.

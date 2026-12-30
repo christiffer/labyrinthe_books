@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Guardianship"
+stats:
+  Cost: "60pts"
+  T: 5
+  Available To: "Ranger"
+description: |-
+  The player chooses one Druid [or High Druid], that must be recorded, whom he is the guardian of. Whilst on adventure with that [High] Druid the Guardian gains sixth sense within 20’, and the Druid a cumulative live to minus 6. Should the Druid die the Ranger gains 1/2 points from the adventure.

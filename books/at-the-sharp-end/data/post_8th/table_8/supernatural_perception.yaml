@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Supernatural Perception"
+stats:
+  Cost: "+60pts"
+  T: 8
+  Available To: "Any"
+description: |-
+  From Perception specialist skill, is now able to use Perception versus any target, whether hidden supernaturally or physically from sight.

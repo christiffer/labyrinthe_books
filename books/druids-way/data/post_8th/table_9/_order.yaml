@@ -1,0 +1,10 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- natures_rage
+- favoured_of_the_horned_man
+- favoured_of_mother_nature
+- second_weapon_mastery_staff
+- fourth_extra_level_of_earthpower
+- no_damage_casting_earthpower_evocations_of_8th_level
+- advocate_of_field
+- gift_to_nature

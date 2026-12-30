@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Lesser Water of Spite
+stats:
+  Level: 1
+  Range: 2”
+  Gesture: Pass hand over liquid
+  Duration: 1 minute
+  Pre Requisites: None
+  Fields: Rivers, Horned Man
+  Verbal: “May this water be your undoing!”
+description: |-
+  **Notes:** Turns 50 ml of normal liquid into a single dose of BV 1 or IV 2, which lasts for 1 minute. These poisons cannot ever heal damage or grant any other system benefit, unless their target has an ability that specifically mentions this evocation ~ this means that if a target would normally be healed by poison they are not healed by this evocation.

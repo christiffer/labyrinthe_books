@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Tempest’s Depths of the Ocean
+stats:
+  Level: 17
+  Colour: Green
+  Range: 20ft
+  Duration: N/A
+  Verbal: "“Feel as the crushing depths of the ocean surround your form. Let the weight of the ancient seas and oceans be upon thee and bring you low.”"
+description: |-
+  **Description:** Causes the targets chest to be crushed by water pressure. This acts as a Location to Zero to the chest. Resistances to Sever applies, and resistances to Green mana provide a stacking resistance to sever. Walk through water (or an Aquatic Elves unimpeded by water ability) means the target is unaffected. This spell only effects those with a physical presence.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Haberdashery
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Worked Stone
+  Output: 1 Clothing
+  Special Output: '[X] Clothing'
+  Upkeep: 10s, 1 Textile
+  Special Costs: '[X] Textile, 10s'
+  Toughness: 3
+  Repair Cost: 80s

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Clairaudiency
+stats:
+  Level: 3
+  Colour: Green
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“May the power of illusions twist that which passes between the real and unreal - and grant me the power of Clairaudiency.”"
+description: |-
+  **Description:** This spell allows the caster to hear and speak through an illusion he has control of. Only one illusion may be empowered at a time in this manner. This spell will last for the duration of the illusion, to a maximum of 5 minutes.

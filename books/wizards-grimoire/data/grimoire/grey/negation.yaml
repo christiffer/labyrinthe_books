@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Negation
+stats:
+  Level: 18
+  Colour: Grey
+  Range: 20'
+  Duration: Perm
+  Verbal: "“May magic be banished from that ...”"
+description: |-
+  **Description:** This spell permanently removes the magical enchantment from any one magical object (this spell does not affect animate objects or objects which contain a non-magical supernatural component).
+
+  E.g. A +3 Magical Bastard Sword which cast Lightning Bolt 6 times a day, +5 magical armour class and permanent See Through Magical Darkness can be destroyed. A +0 spiritual hand mace or a +0 magical / +0 spiritual sword would not be.

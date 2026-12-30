@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: 4th Backstab
+stats:
+  Cost: '+150pts'
+  T: 11
+  Available To: (1st Class Only) Assassin, Kallah Beggars
+description: |-
+  From 3rd Backstab: Now adds +4 grades of damage to attacks from behind in the same way as basic Backstab.

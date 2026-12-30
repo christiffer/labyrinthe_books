@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "x2 Meditation Rate for Earthpower"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Now receives Earthpower back at 2 per 15 minutes.

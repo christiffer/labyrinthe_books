@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Forced Offence
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Mystic/Psycher"
+description: |-
+  When using a ranged damaging neuronic [Neuronic Penetration or greater] may choose to add any one of the following effects to the damage, costing an additional 6 tblp – which is treated separately for the application of Neural Foci etc. This ability is useable at will – but at most 1 per 15minutes.
+
+  Neuronic Stun [as published]\
+  Neuronic Push [as published]\
+  Neuronic Dart [as published].

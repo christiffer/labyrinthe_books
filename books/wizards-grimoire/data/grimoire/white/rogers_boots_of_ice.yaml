@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Roger's Boots of Ice"
+stats:
+  Level: 8
+  Colour: "White"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the might of Ice I bid thee slip for a while, Boots of Ice!”"
+description: |-
+  **Description:** The target's feet are surrounded in slippery ice for the duration, such that whenever in contact with a solid surface they are affected as if by a Slip, as above. The application of any magical fire of 2 mana or above to the feet will remove the ice (e.g. holding a Fireblade near, a Fire Blast or Shock spell, or similar).

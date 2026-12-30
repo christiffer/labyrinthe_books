@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Obsidian Cabal
+officers:
+  - Guild Head Abbad
+  - "Notes: Abbad has a magical spirit link with all guild members. As such you may notify him OOC if you are dead."
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      All members must be evil or have guild heads permission to join.
+  - label: ETHOS
+    description: |-
+      The Obsidian Cabal are a collection of dark hearted mercenaries who put politics aside to get the less than pleasant jobs done. The Cabal know that through working together they can achieve more than those who let morals weigh them down.
+  - label: RESTRICTIONS
+    description: |-
+      Any guild member who kills another member of the Cabal is kicked out. This can be over ridden by the guild head.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Gains Kin with other guild members on dungeon.
+          - If guild members have a restriction that would require them to attack other guild members it does not apply (e.g. a Silverfolk and a non-silverfolk neuronicist).
+          - Heart of Evil - Members cannot be forced to attack other guild members, e.g. spiritually mastered with orders to kill someone. Additionally when raging they are able to identify fellow guild members and do not have to attack them. None of this means they can’t attack fellow guild members, just they don’t have to.
+          - Members gain Monk Loc skill. If monk loc is already owned this stacks with it.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Gains True Kin with all other guild members on dungeon.
+          - Draw on the Inner Evil 1/day – Acts as a True Believer for any Evil religion, but can only be used for evil miracles. Alternatively it may be used to cast a standard Black or Onyx spell with 30 seconds prep.
+          - Strength of Evil – Gains + 3/1 life if on dungeon with another guild member.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Strength of Evil now grants 3/1 per other guild member on dungeon, to a max of +9/3.
+          - Gains a Mantic Avenging spirit the 1st time the character dies each day.
+  - label: Guild Statuses
+  - label: MASTER OF DARKNESS - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "75\\\nTable 5"
+          - "**Night Caller**\\\nStage One"
+          - |-
+            - Destroy the Light 1/day – Acts as a Mantic steal life essence but can only be used on goodly individuals.
+            - Draw on Inner Evil can now be used on any Handbook Evil miracle.
+        - - "+50\\\nTable 8"
+          - "**Dark Walker**\\\nStage Two"
+          - |-
+            - Strength of Evil can now grant a maximum of 12/4 life.
+            - Draw on Inner Evil can now be used to cast any published Black or Onyx spell up to 10th level.
+            - Evil Villains find a way - Can sacrifice monk loc gained at basic tier and instead gain recuperation (as Adventurer Tradition) 1/day.
+        - - "+100\\\nTable 9"
+          - "**Master of Shadows**\\\nStage Three"
+          - |-
+            - Gains a second Draw on Inner Evil.
+            - Vengeance is best served alive – Instead of using Mantic Avenging spirit can choose to gain a stacking live to minus 6 that is mantic only and applies to crits.
+            - If using Evil Villains find a way the regeneration from the recuperation will continue as long as the individual meets greater aware met conditions, for a maximum of an hour.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Mountains
+columns: ["", ""]
+rows:
+  - ["Cat’s Grace (3)", "Endurance of the Mountains (7)"]
+  - ["Iron Skin (8)", "Meld with Earth (7)"]
+  - ["Petrification (6)", "Quake (4)"]
+  - ["Remus’ Tremors (10)", "Spider’s Silk (4)"]
+  - ["Stoneskin (Other) (3)", "Stoneskin (Self) (2)"]
+  - ["Walk through Earth (10)"]

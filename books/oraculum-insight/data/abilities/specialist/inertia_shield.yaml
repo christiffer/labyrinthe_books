@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Inertia Shield"
+stats:
+  Range: "Self"
+  TBLP: 9
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  The air around the user thickens imperceptibly, granting them resistance to physical injury. For the duration they gain +6 PAC.

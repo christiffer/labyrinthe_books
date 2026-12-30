@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Deception"
+stats:
+  Cost: "40pts*"
+  Available To: "Unholy Champion"
+description: |-
+  1/day permits the Unholy Champion to lie to any single spiritual power used upon them (e.g. could reply Neutral to Detect Spirits Nature).

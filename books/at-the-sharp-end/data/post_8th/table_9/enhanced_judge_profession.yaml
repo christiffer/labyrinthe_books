@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enhanced Judge Profession
+stats:
+  Cost: '+75'
+  T: 9
+  Available To: 1st Class Any, 2nd Class Spy
+description: |-
+  From Judge Profession. Judge Profession now becomes an informational effect of any power base for which a rec is owned, not just physical.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Channel Spirits of Harm"
+stats:
+  Available To: "Major Sphere Causing (May not acquire Wound Weaver)"
+  Cost: "60pts"
+description: |-
+  If the Priest is using a spiritual weapon, they may treat that weapon as one hand (if O class) or 2 hands (if B Class) for the purpose of touching a target of their causing Sphere and tree miracles.

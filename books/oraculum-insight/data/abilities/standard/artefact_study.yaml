@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Artefact Study
+stats:
+  Range: "Touch"
+  TBLP: 6
+  Duration: "5 Minutes"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  This allows the user to wake a certain sentience in any inanimate object (including liquids). The user may converse with the target object for the duration while touching it. Supernatural objects, including those with minds, may answer as they see fit, while normal objects must tell the truth only. It should be noted that often an object will not know much of its surroundings or events occurring – they have no sensory apparatus! However, supernatural objects will often (at the ref’s discretion) be aware of events relating to them.

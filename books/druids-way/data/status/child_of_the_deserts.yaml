@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Child of the Deserts
+description: |-
+  Born, or living, in the Plains, Deserts or Savannahs of Primus. From the harsh heat of the Ishmaic Desert, to the open cracked plains of the Brokenlands, these are open lands often subject to brutal heat and sometimes devoid of life.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      Gains Survival skill in Deserts/Plains. If Survival is already owned then the Druid can provide sufficient food for 3 additional people.\
+      Gains +1 Innate PAC.
+  - stage: Two
+    cost: "+60"
+    table: 5
+    effects: |-
+      Tracking skill when used in Deserts/Plains is upgraded to Enhanced Tracking, so they can distinguish individual tracks and follow specific people.\
+      While in a Desert/Open Plain may cast a Camouflage against any surface.\
+      1/day when in a Desert/Open Plain may enhance a Camouflage so they may travel at ½ speed and it remains active.
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      May now buy innates of advanced Desert Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      Gains a 2nd point of innate PAC.\
+      1/day while in a Desert/Open Plain may enhance a Camouflage so they instead sink into the world around them, acting as per an Earthmeld.

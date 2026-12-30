@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Wayfinder
+description: |-
+  The Wayfinder is a spiritual Pathfinder. They have limited priestly talents in a similar way to a Spirit Warrior, and skills in various Pathfinder activities.
+
+  As with all other classes in the priest bracket Wayfinders do not naturally gain the ability to utilise magic items.
+
+  Wayfinders are Human.
+
+  Wayfinders are no longer required to be able to read spirit runes.
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 24, 8, 0]
+      - [2, 27, 9, 0]
+      - [3, 29, 10, 1]
+      - [4, 32, 11, 1]
+      - [5, 35, 12, 1]
+      - [6, 37, 13, 1]
+      - [7, 40, 14, 2]
+      - [8, 42, 15, 2]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O skill, "Rec Spirit, Discern Nature of Wounds, Discern nature of Undead"]
+      - [2, H skill, "Read Runes, one standard skill"]
+      - [3, E skill, "Discern Curse/Bless, Use Spirit Items"]
+      - [4, '\-', Discern Disease]
+      - [5, '\-', One standard skill]
+      - [6, '\-', Discern Spiritual Mastery]
+      - [7, '\-', One standard skill]
+      - [8, "1st weapon mastery O-class weapon", One specialist skill]
+levels_note: |-
+  The maximum AC of a Wayfinder is 7. They may wear light and medium armour and may never acquire the ability to wear heavy armour. They do not possess the skill to use shields.
+
+  They may never acquire the ability to read magical scrolls.
+post_8th: |-
+  - Wayfinders may progress as (non-1st class) Pathfinders.
+  - Wayfinders may learn spiritual abilities as per (non-1st class) Spiritual Warrior.
+  - They are considered to be in both the Scout and the Priest brackets.

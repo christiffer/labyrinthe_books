@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Twilight
+stats:
+  Level: 3
+  Colour: Grey
+  Range: 10’ Radius
+  Duration: 5 Minutes
+  Verbal: "“May the elements throw light and dark in confusion.”"
+description: |-
+  **Description:** Causes the area within 10ft of where the spell is cast to be filled with twilight. This negates any magical darkness or light as it appears.

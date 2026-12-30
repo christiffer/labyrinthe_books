@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Light Of Purity"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Minor Dismissal"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "“Spirits of light blaze your glorious radiance upon this undead spirit and let it be consumed in your divine brilliance... Light of Purity!”"
+description: |-
+  This miracle inflicts 12 spiritual hits on an undead, it has no effect on any other creature. On a Player Character undead it inflicts 36pts of damage as per Spiritbolt. However Resistance to Spirit-Bolt does not apply, although SAC does.

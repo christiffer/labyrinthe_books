@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Truly Determined"
+stats:
+  Cost: "50pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Post ‘Determination’ ability. May now use war cry innates, immunities and appropriate temporary ‘power ups’ to override Determination damage as appropriate.
+
+  For example, a Warrior with Determination, could use a War Cry in a ghoul fight to make him immune to Paralysis and thus not suffer damage from each Paralysis for that time. Or the same warrior if he acquired Immunity to Paralysis permanently would not take damage from Determination versus the Ghoul’s Paralysis.

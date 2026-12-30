@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Learn Innates"
+stats:
+  Cost: "10pts/EP"
+  T: 1
+  Available To: "Any"
+description: |-
+  Druids may buy innate Earthpower evocations in the same way as a priest buys innate miracles. They may purchase innates of any evocation that is on their base list.

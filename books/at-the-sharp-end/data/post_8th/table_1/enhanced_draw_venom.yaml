@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Draw Venom"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Artificer"
+description: |-
+  Draw Venom skill may now be used on any individual regardless of their race.

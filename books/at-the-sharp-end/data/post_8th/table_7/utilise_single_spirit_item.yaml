@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Single Spirit Item"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Pathfinder, Thug, Assassin"
+description: |-
+  May use one spirit item, which must be personalised to you. If the item is destroyed you may choose another item to use with this ability. This may be any spirit item but may not be personalised to another and must be of the appropriate alignment as per a Priest. This means when buying this ability as a neutral character you must decide if you are aligning to good or evil spirits.

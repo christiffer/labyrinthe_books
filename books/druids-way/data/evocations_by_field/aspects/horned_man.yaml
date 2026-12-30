@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Horned Man
+columns: ["", ""]
+rows:
+  - ["Animate Large Tree (8)", "Animate Medium Tree (6)"]
+  - ["Animate Small Tree (5)", "Barkskin (2)"]
+  - ["Bear’s Rage (6)", "Bramble’s Touch (2)"]
+  - ["Camouflage (3)", "Cat’s Grace (3)"]
+  - ["Cobra Strike (6)", "Cudgel (4)"]
+  - ["Ears of the Wolf (4)", "Ensnare (2)"]
+  - ["Envenom (7)", "Eyes of the Eagle (2)"]
+  - ["Forest Shift (7)", "Grand Howl (7)"]
+  - ["Greater Cudgel (7)", "Greater Ensnare (6)"]
+  - ["Greater Water of Spite (3)", "Hasten Venom (1)"]
+  - ["Invisibility to Animals (3)", "Iron Skin (8)"]
+  - ["Lesser Water of Spite (1)", "Oak Nature (6)"]
+  - ["Oaken Spear (6)", "Owl’s Vision (4)"]
+  - ["Petrification (6)", "Puma’s Speed (6)"]
+  - ["Swarm of Flies (10)", "Tiger’s Prowl (8)"]
+  - ["Toughened Hide (6)", "Weasel’s Agility (2)"]
+  - ["Weathered Bark (3)", "Wolf Howl (4)"]

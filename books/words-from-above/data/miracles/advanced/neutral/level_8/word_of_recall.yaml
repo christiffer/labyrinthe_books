@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Word of Recall"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Self only"
+  Duration: "Instant"
+  Gesture: "Raise arms above head"
+  Verbal: "“Word of Recall!”"
+description: |-
+  This miracle returns the Priest to his temple across any distance or barrier including time, whilst travelling the Priest is safe from any attack. It is impossible to prevent this miracle from working if it is successfully cast by a priest with sufficient remaining spirits.
+
+  A Good or Evil version of this miracle is available also as a 8th (10sp) miracle.

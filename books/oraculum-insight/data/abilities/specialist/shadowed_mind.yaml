@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shadowed Mind"
+stats:
+  Range: "Self"
+  TBLP: "12"
+  Duration: "5 minutes"
+  Immunities: ""
+description: |-
+  This skill allows the neuronicist to create a mental shadow that smothers his own mind. For the duration the user is immune to neuronic informational effects, and the Shadowed Mind will filter any damaging neuronics granting a 50% reduction from them.

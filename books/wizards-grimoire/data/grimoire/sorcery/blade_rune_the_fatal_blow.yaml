@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade Rune: The Fatal Blow"
+stats:
+  Level: 18
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“As I inscribe this rune let it strike deep and sharp, let mortal armour offer no defence to this power.”"
+description: |-
+  **Description:** Castable on a Bastard Sword, Bastard Axe, or large sword/axe. It causes the next blow delivered to be a sever. If the blow is parried then the rune is wasted. Resistance to Sever applies as normal, and damage is based on the current life of the location, not its maximum.

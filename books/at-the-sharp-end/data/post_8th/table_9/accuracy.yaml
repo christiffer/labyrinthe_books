@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Accuracy
+stats:
+  Cost: 70pts
+  T: 9
+  Available To: Pathfinder, Assassin
+description: |-
+  1st blow of combat cuts through PAC.

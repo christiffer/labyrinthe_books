@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Silver Link"
+stats:
+  Available To: "1st Colour Silver Wizard, 1st Colour Silver Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: Lasts 5 minutes. This ability strengthens the link to the Silver Dragon. Any Silver informational spell cast within the duration of this ability is deemed a magical Informational Effect rather than a spell. Immunity to Informational Magical Effects applies against it rather than Immunity to Informational spells.

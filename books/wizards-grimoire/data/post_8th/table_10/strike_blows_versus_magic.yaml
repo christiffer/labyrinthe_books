@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strike Blows Versus Magic"
+stats:
+  Available To: "Wizard & Warlock"
+  Cost: "40pts"
+description: |-
+  Allows the mage to strike blows against any creature summoned or created by magic.

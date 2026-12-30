@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Second Weapon Mastery Staff"
+stats:
+  Cost: "+75pts"
+  T: 9
+  Available To: "Any"
+description: |-
+  Now has +2 mastery in Staff, from +1. May not now use any weapons bar staff or unarmed combat.

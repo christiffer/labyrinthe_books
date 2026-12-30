@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psionic Invasion"
+stats:
+  Range: "9’"
+  TBLP: "18"
+  Duration: "30 seconds"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  This neuronic power invades the mind of the given target – and provides answers to the following info effects: Auric Colour, Psi-Scan, Probe, Neuronic Tell Profession, Neuronic Tell Form. It takes 30 seconds concentration whilst within range of the target to gain the answers required. The Probe may be asked as per the published skill.

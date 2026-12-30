@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Resist Cold"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Summer"
+description: |-
+  1/day may empower a single casting of Resist Cold to grant complete Immunity to Cold for 5 minutes. May buy a second innate on table 8.

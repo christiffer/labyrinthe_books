@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bound Spirit of Causing"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "Self"
+  Duration: "Dungeon"
+  Gesture: "Hands knitted together"
+  Verbal: "“Spirits of evil I call upon thee to bide here a time, and be ready at my call to harm my enemies.”"
+description: |-
+  While this miracle is active the caster cannot regain the spirits used in its casting. For the duration of the miracle the caster may cast Cause Wound for 0 spirits and 0 tblp casting, at will. A full verbal is still required for each use, and all normal strictures still hold. Soul’s Hunger may not be used with these ‘free’ castings. Should the caster receive any sort of goodly curing miracle this miracle is negated.

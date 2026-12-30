@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Business – Hospitality 2
+stats:
+  Creation Cost: '+500s from Business - Hospitality'
+  Output: 100s
+  Upkeep: 10 Food
+  Toughness: 6
+  Repair Cost: 100s

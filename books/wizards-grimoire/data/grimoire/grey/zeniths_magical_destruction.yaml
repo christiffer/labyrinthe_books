@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Zenith’s Magical Destruction
+stats:
+  Level: 22
+  Colour: Grey
+  Range: Touch
+  Duration: Hangs for 10 seconds
+  Verbal: "“By my might, the potency of magic and the power of the elements I sunder the magic on thee and destroy its power!”"
+description: |-
+  **Description:** The spell hangs for 10 seconds after casting and causes the target to suffer a Dispel 10 on all active spells on them.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Accurséd"
+stats:
+  Cost: "50pts"
+  Available To: "Unholy Champion"
+description: |-
+  Permanently grants a +2 beneficial curse, irremovable while they remain an Unholy Champion, in a similar manner to a Paladin’s Permanent Bless.

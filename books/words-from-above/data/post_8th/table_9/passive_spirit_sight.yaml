@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Passive Spirit Sight"
+stats:
+  Available To: "ALL"
+  Cost: "100pts"
+description: |-
+  Allows the priest to use Recognise Spirit on any creature or object that he can physically see. For example, a priest could look into a chapel and immediately see that the altar was spiritual, while the pews were not. It does not do anything else. ‘Passive Spirit Sight’ should be called, rather than just ‘Spirit Sight’, to distinguish between active and passive spirit sight.

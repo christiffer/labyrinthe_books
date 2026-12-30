@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Warlock (5)
+subtitle: "3/3 - Magical"
+description: Generates a 2/2 temporary Elemental when enters combat

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Linked to the Pack"
+stats:
+  Cost: "+60pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From Life’s Link: The user knows if any Marked Ally via the Advanced Evocation ‘Joining’ on adventure is dead, their current location and the approximate circumstances of their death. This is an Earthpower informational effect.

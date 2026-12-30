@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Fire’s Touch
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch weapon
+  Duration: 5 minutes
+  Pre Requisites: Cudgel and Handfire
+  Fields: Summer, Deserts, Father of the World
+  Verbal: “Let this weapon become a flaming brand to strike my enemies”
+description: |-
+  **Notes:** This evocation alters one normal wooden weapon such that it now inflicts +1 physical flaming damage when wielded by the caster.

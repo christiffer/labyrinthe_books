@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Repel Evil Spirits"
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Minor Force / Warding"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Throw arms outwards"
+  Verbal: "“Spirits of evil I repel thee!”"
+description: |-
+  As per the Paladinic ability (Unholy Champions are not immune), this throws all evil spirits within range back 20’.

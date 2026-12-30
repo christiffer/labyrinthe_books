@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Bearer of Primal Light
+description: |-
+  The priest holds within them a spark of Goodness that is tied to Primus. Some believe it may be tied to the Decree of Night and Day, others that it is the world’s way of ensuring there will be people in it to fight for what is right and to defend people.
+stages:
+  - stage: One
+    cost: 50 points
+    table: 1
+    effects: |-
+      Only available to Goodly priests from Primus\
+      Gains Immunity to Alignment change (as table 1 ability).\
+      Light Within– Lasts 5 minutes and causes spiritual fear effecting 3 levels and below in all evil that see the priest. This does effect undead.
+  - stage: Two
+    cost: "+100 points"
+    table: 5
+    effects: |-
+      Light Within now effects up to, and including, 6 levels of resistance.\
+      Prayer of light – 1/day with 30 seconds prayer can cast a single standard goodly miracle up to 6th level.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Gains 1 spirit off the first goodly miracle cast per 5 minutes (not stacking with other spirit reductions).\
+      Empowered Protection – 1/day can enhance a protection from evil so that anyone crossing it also suffers damage as per a Holy Ward.
+notes: |-
+  May buy extra Light Withins at 80 points each, max 3 and Prayer of Lights at 80 points each max 2.

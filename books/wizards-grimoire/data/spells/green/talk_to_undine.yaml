@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Talk to Undine"
+stats:
+  Level: 6
+  Colour: Green
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty undine speak to me and relate what thou knowest”"
+description: |-
+  **Description:** An Undine will know what has happened in or around liquids. Otherwise see Talk to Shade.

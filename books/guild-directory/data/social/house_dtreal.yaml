@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: House D'Treal
+officers:
+  - Guild Head Kurten D’treal
+  - Head of House Lucius D’treal
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a member of, or retainer to House D’treal. Other individuals can join by completing a guild special (or other relevant dungeon) to the satisfaction of the Guild head or Head of House.
+  - label: ETHOS
+    description: |-
+      The Guild is dedicated to the strengthening of the Empire of Glass, and through it House D’treal itself. Members are expected to respect the ancient pacts and patrons the House has amassed over time, while embracing the modern world and the House’s place within the Empire.
+  - label: RESTRICTIONS
+    description: |-
+      Those individuals with legal issues with the Empire (Outlaw, Wolfshead, Ostracised etc.) can only remain a member with the Guild Heads permission. Individuals found to be acting against House D’treal or the Empire may be cast out of the guild by the Guild Head, and cannot re-join without the guild heads permission.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Ancient Family Pacts: Once per day member of House D'treal can call on the House’s extensive catalogue of pacts to announce a published ancient folk pact. They gain this pact for 5 minutes and if they do not have a level for pacts it is gained at 8 levels.
+          - Pact with the Dragons: The House has Pacts with all the Dragons and Drakes; this grants the house member one rune of a pact with a Dragon or Drake (4 Levels) of their choice (chosen at the start of the day) as per the published spell. To cast the rune requires 30 seconds invoking the dragons power.
+          - Power behind the Throne: The D'treals have a great deal of clout in the Empire due to their elevated status and large numbers of Nobles, 1/day acts as a Befriend versus any NPC Imperial Official as they realise that getting in with House D'treal may help their career.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: Not listed
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

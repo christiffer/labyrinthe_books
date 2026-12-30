@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Well of Knowledge
+stats:
+  Level: 8/10
+  Range: Caster
+  Gesture: Drink
+  Duration: 2 minutes
+  Pre Requisites: Font of Knowledge
+  Fields: Rivers, Father of the World
+  Verbal: “As I drink from the Well of Knowledge I abjure thee, open my eyes and let me see the truth of all things!”
+description: |-
+  **Notes:** Gains three questions as a Communication II miracle – with up to a 7 word answer but must be about something with a physical or natural aspect. Questions about subjects that are specifically magical and/or spiritual in nature will remain unanswered. Before asking each question must drink some water representing taking knowledge from the well, taking 10 seconds to give the act the ritual respect it deserves.

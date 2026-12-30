@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mercenary Alchemist"
+stats:
+  Cost: "50pts"
+  T: 3
+  Available To: "Any"
+description: |-
+  Whilst on adventure may make daily temporary potions, at no grull cost. This requires excellent phys reps for potion-making equipment and ingredients, and enables the manufacture of potions equal to the characters normal weekly make per day. These potions take 2 minutes per batch to make. This may be done in addition to normal weekly makes at the desk.

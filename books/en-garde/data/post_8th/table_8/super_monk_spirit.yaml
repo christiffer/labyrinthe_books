@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Super Monk Spirit"
+stats:
+  Cost: "225pts"
+  Available To: "Monk"
+description: |-
+  From Immunity to Spiritual Mastery. The ability makes the Monk immune to physical and spiritual Paralysis, Freeze, and Domination effects. (e.g. A Black Mana Paralysis would function, as would a Bronze Mana Domination effect).

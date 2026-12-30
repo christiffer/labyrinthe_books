@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Animate Skeleton
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "15’"
+  Duration: "Permanent until destroyed"
+  Gesture: "Pass hands over body ending in upward motion"
+  Verbal: "\"Spirit at my command I bind thee into this body as a skeleton to do my will\""
+description: |-
+  This miracle enables a priest to create a single skeleton (only) out of a long dead or well rotted body. The skeleton created by this miracle has 6 hits + 1 hit per level of the animator. The skeleton takes half damage from sharp weapons.
+
+  On completion of the miracle the skeleton will arise and stand waiting for instructions. The skeleton is under the control of the animator (the animate skeleton miracle gives a weak control equivalent to a Control Skeleton miracle as if cast by a first level priest). The duration of this control is for 30 minutes after the skeleton has been animated. Once this control has worn off, the skeleton will continue obeying the last command given to it until it is slain, dismissed or controlled by another priest.
+
+  Should a Skeleton move more than 6 paces (18ft) from the point they are created at (referred to as a creation point) they die.

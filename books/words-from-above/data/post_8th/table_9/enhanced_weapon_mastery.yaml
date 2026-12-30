@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Weapon Mastery"
+stats:
+  Available To: "ALL"
+  Cost: "75pts"
+description: |-
+  Grants a Second Mastery from First in a single weapon type.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Shaehan’s Mercy"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Duration: "15 minutes"
+  Range: "Touch"
+  Faith: "Shaehan"
+  Gesture: "Hug recipient warmly"
+  Verbal: "\"Shaehan's touch shall soothe your suffering.\""
+description: |-
+  The target, who may not be the caster, receives the benefit of a Cure Wound miracle every minute for the duration of the miracle. However, should the recipient harm any creature whatsoever during this time the miracle is released. This is a releasable miracle, and does not affect the undead.

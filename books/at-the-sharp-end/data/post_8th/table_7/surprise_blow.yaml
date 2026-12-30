@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Surprise Blow"
+stats:
+  Cost: "125pts"
+  T: 7
+  Available To: "(1st-class only) Assassin, Pathfinder, Thug, Beggar"
+description: |-
+  +1 Max Damage, max Quin, using Backstab on first blow from behind, with each hand if using Either-Handed weapons. Targets immune to backstab are not immune to this increase in max damage.

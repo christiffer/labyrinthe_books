@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Great Cache
+stats:
+  Cost: '75pts*'
+  T: 10
+  Available To: Pathfinder, Assassin, Thug, anyone with Tinker Tendency
+description: |-
+  This functions in all ways as a standard Cache, as described above. However, on detonation the explosion is much larger, inflicting 36/6 physical damage to all within 20’ in the same way as a Cache, and causing a Knockback and Knockdown to all within the radius. At ref’s discretion this may well cause structural damage if used within a building, or similar.

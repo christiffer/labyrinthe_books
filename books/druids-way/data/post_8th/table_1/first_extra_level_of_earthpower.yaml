@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "First Extra Level of Earthpower"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Gains 1 level’s worth of EP. If this would be less than 4, this ability instead grants +4 EP.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "George’s Vacuum"
+stats:
+  Level: 22
+  Colour: "Blue"
+  Range: "10ft"
+  Duration: "Instant"
+  Verbal: "“By the will of the lord of air and the power of the storms I call forth the breath from your body, may the air within your body be dragged forth!”"
+description: |-
+  **Description:** The spell causes all the air in the targets lung to be drawn rapidly from them, causes extreme damage to their lungs. This acts as per a sever (which inflicts sufficient damage to sever the location based on its current health) to the target’s abdomen. Resistances to sever/loc to zero apply as normal, while resistances to / 1/2 effect blue mana reduce the damage suffered. Additionally Large Lung Capacity acts as an additional resistance to sever. This is a flesh and blood effect and does not work on most elves (as they do not breathe). It does work on air elves.

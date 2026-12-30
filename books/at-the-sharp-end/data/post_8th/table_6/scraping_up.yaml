@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Scraping Up"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Herbalist"
+description: |-
+  On a day when making potions at the desk and actually playing the character on an adventure that day, all failed potion rolls are instead made as one day temp potions. This ability may not be used with Alchemical Preparation.

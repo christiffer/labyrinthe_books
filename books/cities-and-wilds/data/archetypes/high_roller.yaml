@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: High Roller
+prerequisite: You are in the Wizard, Priest, or Neuronic bracket.
+description: |-
+  You do not have a wealth restriction of any kind. You may generate 100s as a free action on your turn. Do this only once per turn.
+
+  *When you deposit Grulls into Cities and Wilds, if you deposit G1,000,000 or more, you gain this archetype for the next quarter.*

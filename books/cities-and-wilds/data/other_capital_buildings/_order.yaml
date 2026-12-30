@@ -1,0 +1,4 @@
+# The non-governmental Capital Buildings, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- tower_of_the_gods
+- spire_of_the_dragon

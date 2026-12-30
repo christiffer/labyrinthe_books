@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cause Wound
+stats:
+  Level: "2sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target with open hand"
+  Verbal: "\"Spirit of evil I call upon thee to inflict this wound\""
+description: |-
+  This miracle enables the priest to cause a wound by touch. Once the priest has finished incanting the verbal, he has 30 seconds in which to touch the victim of the miracle with the palm of his weapon hand. If he does so, then the victim takes 6 life points damage to the location touched and 6 total body life points (non-spiritual armour does not absorb this damage). Alternatively this miracle does 2 hits of damage to monsters.

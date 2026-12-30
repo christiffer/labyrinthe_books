@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mindspin"
+stats:
+  Range: "20’"
+  TBLP: "20’"
+  Duration: "5 Minutes"
+  Immunities: "Stability"
+description: |-
+  One target with a mind has their sense of balance and perception badly warped. For the duration they find it impossible to orient themselves, and each time they attempt to take a step they instead fall over (as if Slipped or similar). They are also incapable of using abilities such as Tell Direction.

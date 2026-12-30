@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Wild Talent
+description: |-
+  The individual had no training, no upbringing, their abilities are all natural talent. No one is sure where it comes from, parents, fluke, or something else….
+stages:
+  - stage: One
+    cost: 50pts
+    table: 1
+    effects: |-
+      Gains +6 Casting Stamina.\
+      May not have Emotionless.\
+      No longer has any form of emotion restrictions.\
+      May never have more than 18 Neural Foci.
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      Gains 12 (total) Casting Stamina.\
+      May use a single neuronic with the maximum number of Foci that can be applied to it once per 15 minutes.\
+      May never have more than 12 Neural Foci.
+  - stage: Three
+    cost: "+50"
+    table: 7
+    effects: |-
+      Now gains 18 (total) Casting Stamina.\
+      May now use a single neuronic every five minutes with the maximum number of Foci that can be applied (from once per 15 minutes).\
+      May never have more than 6 Neural Foci.

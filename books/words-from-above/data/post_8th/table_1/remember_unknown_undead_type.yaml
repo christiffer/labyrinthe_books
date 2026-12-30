@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Remember Unknown Undead Type"
+stats:
+  Available To: "ALL"
+  Cost: "30pts"
+description: |-
+  Allows the priest to remember ‘unknown’ undead types, at a basic level this will reveal all published undead, and other undead names are revealed if the priest has previously discovered the name, they may wish to keep a list to help.

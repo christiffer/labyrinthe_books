@@ -1,0 +1,4 @@
+# Order of the New Colours tables, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- colour_alignments
+- drakes

@@ -1,0 +1,29 @@
+# Order of the Standard Evocations, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- control_animal
+- create_water
+- predict_weather
+- barkskin
+- ensnare
+- slow_poison
+- trip
+- warping
+- camouflage
+- druidic_heal
+- invisibility_to_animals
+- speak_with_animals
+- speak_with_plants
+- cudgel
+- neutrality_to_animals
+- neutrality_to_plants
+- resist_fire
+- resist_cold
+- wall_of_thorns
+- animate_small_tree
+- cure_disease
+- animate_medium_tree
+- gust_of_wind
+- neutralise_poison
+- forest_shift
+- animate_large_tree
+- call_lightning

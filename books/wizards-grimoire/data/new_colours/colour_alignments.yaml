@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Colour, Alignment Required]
+rows:
+  - [Gold, Any Good (or Lawful Neutral)]
+  - [Silver, Any Neutral]
+  - [Bronze, Any Evil (or Chaotic Neutral)]
+  - [Ivory, Any Lawful]
+  - [Ebony, Any Chaotic]
+  - [Jade, Any Goodly]
+  - [Onyx, Any Evil]

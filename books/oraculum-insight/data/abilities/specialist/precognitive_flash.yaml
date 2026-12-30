@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Precognitive Flash"
+stats:
+  Range: "Self"
+  TBLP: "12"
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user is able to make an intuitive leap in logic with complete confidence; metaphorically, ‘a light-bulb lights up over their head’. This ability functions very similarly to a Lucky Idea. The user receives a short answer (at most three words) to a problem or question currently facing them. At the ref’s discretion, the answer to this ability can instead address a different issue, if the ref considers the other problem to be more pressing – for example, if a pack of hell-hounds are just rounding the corner while the user blithely seeks to discover the date, the answer may well be ‘Run Away!’ It is acceptable for a referee to ask if the player wishes to use this ability in response to an unforeseen danger or other potentially dangerous mistake.

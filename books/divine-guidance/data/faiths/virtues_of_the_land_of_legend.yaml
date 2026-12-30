@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: The Virtues of the Land of Legend
+description: |-
+  The Virtues are individuals that embody the ideas of being a Legendary Hero. Each has travelled across the land righting wrongs, and serving the people. They all live up to the ideals of the Knights vows and of what it means to be a champion of light. While there is some confusion over them, due to manipulations of time by the Knights of Dark Renown, specifically Scaflow, it seems Legend has preserved them and they now reside in Haven, serving the people and leading the Knights of the Land within Legend.
+
+  It could be said that the Virtues resemble the Primal Forces of Primus, embodying a specific purpose and ideal. The present virtues are:
+
+  **Chastity – Lord Damodred:** The Lord Warmage and Knight Ritualists of Legend, he is a skilled warrior calling upon the spirits of light. He is particularly apt at summoning Angels and Banishing Demons.
+
+  **Temperance – Sister Grendle:** The Lord Templar of Legend. She is a calm and composed priest, who always keeps a calm head in battle. Trained in various martial techniques she is capable of defending herself if the need arrives.
+
+  **Charity – Simony:** The Voice of Legend Simony is a priest of moderate skill. Her ability to work potent blessings and banish curses is heard of throughout the land. Many talk of her heritage as Gypsy, it seems her family travelled her along the ways that lead into Legend, seeking safety from some forgotten evil.
+
+  **Diligence – Michele:** The Lord of watch, she is a quiet woman. While small in stature she carries great power within her; the spirits of light. She is a servant of St Michael and the Creator. Indeed, during a pilgrimage to seek insight into her faith her eyes have been taken as with many of her faith and replaced with the sight of her lord.
+
+  **Patience – “King” Husk:** King Husk was the leader of all the Tribes of Legend, all chiefs follow his words. However, in recent years the tribes split and his power has waned. He managed to bring them all together through years of talking, and diplomacy. His patience meant that an impossible dream became a reality. Even now if he called it is likely the tribes would answer. He serves as the current Lord of Battle.
+
+  **Kindness – Rekkard Drekkar:** The current Lord Unity. A quiet and unassuming man. He listens to those with problems and tries to help them. He is always willing to help where he can, thinking of others first and himself a distant third, or even fourth.
+
+  **Humility – Casabian:** The current Lord Knight within Legend. He is a master of the blade, and wields a Silver sword taken from a Gythanki that he defeated in a duel, though no one can actually remember the duel happening or what lead to it, just that he obtained the sword that way. He is wise and never assumes he knows the best, always listening to others when the time permits, however when the choice has to be made he makes it, not because he wishes to but it is his duty to serve the knights and do so.
+
+  There is talk of an 8th and 9th Virtue. While the first seven remember the 8th, they can never place him fully. As for the 9th none of them have heard of it, but Imrazil is certain they exist.
+
+  **Justice –** Believed to be a man called Ultare. Damodred seems to remember him being his squire and as his quest of errantry going to slay a dragon, but no one can remember more than this.
+
+  **Purity –** Unknown to all of the Virtues. Some think it is just a concept and that no one truly embodies it. Others say that in becoming the virtue the person simply ceased to be, as they found living in the world impossible. In any event none can be certain of anything.
+
+  ### Priests of the Virtues
+
+  A small group is forming within Haven, where priests are beginning to worship the virtues as embodiments of ideals and aspirations. While the Virtues do not offer power those that live up to these ideals are watched by the spirits of light and find them easy to manipulate.
+
+  It is now possible to start priests of the Virtues of Imrazil.
+
+  - These must be goodly in alignment. They may design a miracle list as per a [hermit priest](#words-from-above:hermit-priests).
+  - The priests must select a virtue they are tied to when started, and are bound by the oath of virtue relevant to it. The virtues being listed above.
+  - To break this oath causes the individual to immediately suffer a black mark. Referees should judge the characters harshly.
+  - If the priest is under a black mark (for any reason) they lose the ability to cast goodly miracles above 4th level until it fades.
+  - If they, through their own actions, cease to be goodly they are instantly excommunicated losing access to all miracles on their list.
+  - It is possible for individuals to buy [lay](#evolution-classes:lay-believer) (and [devout](#evolution-classes:devout-believer)) believer to a virtue, and should they do so, they are bound by the oath as a priest.
+  - They may be any priestly class even those that cannot traditionally have their own lists.
+
+  For further details of these Virtues it is suggested that you search “Seven Heavenly Virtues” via Wikipedia.

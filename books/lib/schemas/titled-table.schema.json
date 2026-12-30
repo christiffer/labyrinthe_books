@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Titled table",
+  "description": "A table on its own, as printed (life scales, skill tables), rendered by titled-table() in books/lib/components.typ. The same shape as a class's tables.",
+  "$ref": "class.schema.json#/$defs/table"
+}

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Wall of Thorns
+stats:
+  Level: 4
+  Range: 20’
+  Gesture: Point
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Spring, Forests, Father of the World
+  Verbal: “Powers of Earth grow for me a wall of thorns”
+description: |-
+  **Notes:** This evocation instantly grows a 20’ by 10’ high wall of thorns. This barrier can only be passed through with at least +1 strength, and any so passing will take 24/4 (8 hits) from the sharp thorns. This damage may be reduced by *innate* physical AC at a 6/1 per point of AC ratio (not dexterity). Otherwise, it may be cut down with 200 sharp hits of damage. Fire / Flaming damage also harms the wall and has double effect against it.

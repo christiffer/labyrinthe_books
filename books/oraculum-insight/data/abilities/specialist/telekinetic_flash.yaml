@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Telekinetic Flash"
+stats:
+  Range: "10’ cone by 60°"
+  TBLP: "12"
+  Duration: "Instant"
+  Immunities: "Repels"
+description: |-
+  All within the area of effect are flung back a further 10’, in a similar way to Neuronic Flash – however this ability affects all targets which exist in the physical world, even if they have no mind, and also throws back objects which could be moved with one grade of strength.

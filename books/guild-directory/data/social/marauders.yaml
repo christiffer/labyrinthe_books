@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Marauders
+officers:
+  - Guild Heads Droppem, Porkpie & Shlucky
+  - Advisor Watching Owl
+  - Mascot Shank
+sections:
+  - label: PRE-REQUISITES
+    description: Must be a tribal creature, those that have buy as tribal somehow but are not tribal must get one of the guild heads permission to join.
+  - label: ETHOS
+    description: We are here to give all the tribes a place to be safe and grow, May also be a member of established tribes and still join, and work to regain lands to the north as our own homelands away from Imperial rule.
+  - label: RESTRICTIONS
+    description: May not be a member of a pro Imperial guild. We are tribal’s – that’s enough.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Knowledge of the Tribes – After 30 seconds talking to a tribal creature can identify if they are not really a tribal creature (EG are in disguise). This is a physical informational effect and if a person is immune they appear as a genuine tribal creature.
+          - Free Will of the Tribes – Gains + 1 level of resistance to domination effects not from tribal creatures.
+          - Hardened by the world – Gains + 1 innate PAC, this is doubled against non-weapon blow attacks (e.g. Call Lightning).
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: Not listed
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

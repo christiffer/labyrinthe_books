@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Druidic Heal
+stats:
+  Level: 3
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Water heal and fire seal!”
+description: |-
+  **Notes:** Through the hand touch of the Druid a Flesh and Blood creature (not elvenkind) is cured 12tblp and 12pts of location damage, which may be split between the injured locations as desired by caster. No physical wound is required, and the evocation will still heal 12 tblp if there is no locational damage.

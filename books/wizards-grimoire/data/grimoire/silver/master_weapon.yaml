@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Master Weapon"
+stats:
+  Level: "4+"
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Silver Dragon grant me the knowledge to wield this...”"
+description: |-
+  **Description:** This grants the caster one additional mastery in a weapon in which they are already proficient (have the ability to use). This spell is non-cumulative with itself. The casting cost above is increased by the number of masteries already possessed in the named weapon. The glyph is bought at the cost of a 4 mana spell.

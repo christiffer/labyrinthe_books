@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Hyper-Action"
+stats:
+  Difficulty Level: 10
+  Cost per dose: "600G"
+  Ingredients: "Sherbet Ambrosia, Baby Pixie Eyelashes, Quickling Brain Fluid"
+description: |-
+  When drunk, the drinker gains +4 DAC and all the benefits and disbenefits of Determination (post-8th level ability). The effects last one hour, after which time the drinker suffers a 24 tblp kick-out.

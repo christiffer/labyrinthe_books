@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Natural Talent
+description: |-
+  The wizard, for some reason, has a natural aptitude for magic. Perhaps touched by a Fey at birth, or born on a Draconic Holy day? Whatever the reason it just comes easily to them. They never spent time with scrolls and books or learning; it was just raw talent and practice.
+stages:
+  - stage: "One: Prodigy"
+    cost: 30
+    table: 1
+    effects: |-
+      Loses the ability to read glyphs and cannot regain it. As such, can no longer use teaching scrolls. May never learn Book Mage or multi-class Scholar, or something similar.\
+      All Standard Specialist slots are filled when gained. Once chosen, however, the spells cannot be changed.\
+      Gains an additional Specialist slot.
+  - stage: "Two: Maestro"
+    cost: "+70"
+    table: 5
+    effects: |-
+      May now learn spells at 5 points per mana point for spells up to a cost of 10 mana. For spells above 10 mana they cost 50 points, plus an additional 3 mana for each mana point above 10 (e.g. a 12 mana spell is 56 points).\
+      I’ll have a go at it – 1/day \~ Gains the ability to cast a single standard, non-opposite spell they couldn’t normally cast for the next 30 seconds. \~\
+      Gains a second additional Specialist slot.
+  - stage: "Three: Virtuoso"
+    cost: "+100"
+    table: 7
+    effects: |-
+      Gains 1 mana (only stacking with Expertise) off the first spell of each 5 minute period.\
+      Gains a third additional Specialist slot.\
+      May buy extra uses of “I’ll have a go at it” for 30 points, max 2 additional uses (3 total).

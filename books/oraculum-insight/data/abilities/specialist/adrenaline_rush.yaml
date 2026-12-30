@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Adrenaline Rush"
+stats:
+  Range: "Self"
+  TBLP: 9
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  Grants the user +1 strength, which may exceed normal limits (max +3). It does not stack with itself, nor with abilities such as Adrenal Surge or Burst of Strength.

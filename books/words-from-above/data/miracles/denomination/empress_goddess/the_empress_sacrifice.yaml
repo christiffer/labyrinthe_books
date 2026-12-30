@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "The Empress’ Sacrifice"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Duration: "5 minutes"
+  Range: "Touch"
+  Faith: "Empress-Goddess"
+  Gesture: "Touch targets head"
+  Verbal: "\"May the sacrifice that Truic gave grant you strength to carry on\""
+description: |-
+  Allows the recipient to continue casting spirits even if they have run out. For each spirit they over-cast by their maximum life (which can be casting stamina) is reduced by 3 until they have had a good night’s sleep. This miracle will only function on the goodly, and the priest may over-cast as above to cast this miracle on themselves.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Focussed Casting"
+stats:
+  Available To: "1st Class Warlock, Wizard, or High Wizard"
+  Cost: "20pts*"
+  Max: 6
+description: |-
+  Allows the caster to focus a single ranged “bolting” spell (e.g. Storm Blast, Fire Bolt, Plasma Bolt, etc.) so that it strikes one chosen location. This causes the spell to inflict TBLP as normal, but half that amount of damage is suffered to the chosen location as well (e.g. a Lightning Bolt would inflict 24 TBLP and 12 to one chosen location). MAC applies at 2 TBLP/1 to the location per point. Immunity to Call Location Shot means the spell functions as normal.

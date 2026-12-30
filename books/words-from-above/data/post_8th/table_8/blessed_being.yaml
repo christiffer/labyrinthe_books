@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blessed Being"
+stats:
+  Available To: "Major Sphere Benediction (May not acquire Watched Over)"
+  Cost: "90pts"
+description: |-
+  The priest is now blessed at all times, in the manner of a paladin. All non-supernatural objects they carry are also considered Blessed, have spirits, and are immune to non-spiritual effects which would destroy them. Should the priest buy the tables ability Immunity to Blesses and Curses, it instead becomes ‘Immunity to Detrimental Blesses and Curses only’.

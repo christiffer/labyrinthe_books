@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Penetrate Disguise"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  After 30 seconds observation may determine whether a target is wearing a disguise, and roughly what their appearance is beneath the disguise.

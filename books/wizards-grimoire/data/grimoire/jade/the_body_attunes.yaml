@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Body Attunes
+stats:
+  Level: 9
+  Colour: Jade
+  Range: Touch
+  Duration: 5 minutes
+  Verbal: "“May your body shift and change and attune to XXXX.”"
+description: |-
+  **Description:** Grants the recipient 50% off one chosen colour of magic for the duration. It cannot protect against Onyx magic, and an individual may only be warded against one colour at a time.

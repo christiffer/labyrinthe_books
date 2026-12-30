@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Brightest Light
+officers:
+  - Guild Sire Gremin
+sections:
+  - label: PRE-REQUISITES
+    description: Any goodly being shall be allowed in. Any neutral beings must have a signature from the guild head written on their card. No evil beings allowed at all.
+  - label: ETHOS
+    description: |-
+      "The light will guide us" - We act on those doing and harbouring evil: bringing light and hope into the darkest places. Defeating evil in all its forms in different ways. "Our strength is our Mercy and War" - We show mercy to every 'living' person even if evil. We show kindness in asking them to redeem and repent their ways but if they reject the light and intend to do harm then they shall die out with the darkness. "Free will is to be celebrated" - Evil clouds people's minds forcing or tricking them into a life of darkness leading people into being hated. Enjoy freedom as you have it. "Brother and sisterhood keeps us strong" - All who are members are expected to strengthen the guild, to recruit new members to our ranks, and to be shining examples for others to follow.
+  - label: RESTRICTIONS
+    description: No guild member is allowed to hurt another except in purest self defence or in a duel.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - The Light Within – Gains immunity to alignment change. If already owned can spend 1 minute in prayer with another goodly individual and grant them immunity to alignment change.
+          - Gaze upon the light 1/day - Acts as a mantic light range centred on the user only.
+          - I drive the Evil back 1/day – Acts as per the Gold Spell [Warding](#wizards-grimoire:warding), but only functions on Evil.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Call to the light 1/day ~ When used can cause one of the following:
+            - Empower a protection from Evil spirits when cast to act as a Stronghold of Goodness
+            - Empower a bless when cast to act as a shield blessing.
+            - Empower a mundane weapon so it inflicts +0 magic (light based) damage for 5 minutes.
+          - Gains Immunity to Unholy Words 1/day for 5 minutes, can be triggered as per a war cry.
+          - Can choose for the "Gaze upon the light" to instead act as a mantic flash with the Blinding flash upgrade but vs evil only.
+          - Gains + 1 level of resistance to any attack that targets the member because they are goodly (EG Prot vs Good, Voice of Retribution vs good).
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

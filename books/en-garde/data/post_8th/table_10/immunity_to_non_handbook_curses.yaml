@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Non-Handbook Curses"
+stats:
+  Cost: "130pts"
+  Available To: "Paladin, Grey Knight, Unholy Champion"
+description: ""

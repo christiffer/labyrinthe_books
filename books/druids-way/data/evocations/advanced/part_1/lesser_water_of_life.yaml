@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Lesser Water of Life
+stats:
+  Level: 1
+  Range: 2”
+  Gesture: Pass hand over water
+  Duration: 30 seconds
+  Pre Requisites: None
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “May this water bring you strength”
+description: |-
+  **Notes:** Turns 50 ml of normal liquid into a ‘normal’ curing potion, which will heal 6 tblp. Note that these potions retain their potency only for a brief while.

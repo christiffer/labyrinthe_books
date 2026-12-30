@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ranged Discern Nature of Wounds"
+stats:
+  Available To: "ALL"
+  Cost: "20pts"
+description: |-
+  Discern Nature of Wounds Range increased to 20’.

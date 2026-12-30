@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Slayer"
+stats:
+  Available To: "Evil Priest"
+  Cost: "80pts"
+description: |-
+  May permanently kill any already dead target in such a manner that a spiritual restore life will not work. Though a mantic one would, but costs twice as much restore life chance. Has a range of touch and takes 10 seconds concentration/ritual to use.

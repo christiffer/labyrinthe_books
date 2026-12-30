@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Eternal Life"
+stats:
+  Level: 6
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Verbal: "“Let Verdant power renew your form”"
+description: |-
+  **Description:** Grants the target immunity to ageing.

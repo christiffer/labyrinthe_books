@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: The Demons Called
+description: |-
+  Perhaps the character’s parents sold their soul to a demon, or the character struck a bargain with a demon at a cross roads. The reason matters less than the fact the warrior’s soul is bound in service to the Hells.
+stages:
+  - stage: One – Condemned Soul
+    table: 1
+    cost: 100
+    effects: |-
+      Gains +3/1 life not stacking with life from another status.\
+      At the start of the day may choose 6 mana worth of red or black standard spells as innates\
+      Must be evil in alignment. If ever ceases to be evil dies instantly and this Status is lost and the points wasted.
+  - stage: Two – Unhallowed Soul
+    table: 5
+    cost: "+ 100"
+    effects: |-
+      Now gains +6/2 life (total).\
+      Now gains 12 mana worth of innates.
+  - stage: Three – Hells Reaver
+    table: 7
+    cost: "+ 200"
+    effects: |-
+      +9/3 life (total).\
+      All Rages are increased one stage vs. the Goodly, as follows: 25% goes to 33% goes to 50% goes to 66% goes to 75%.\
+      Innates gained from stage one and two are now mantic (evil spirit).

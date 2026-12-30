@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Buckland Hoby’s Essence Binding Powder"
+stats:
+  Difficulty Level: 12
+  Cost per dose: 300
+  Ingredients: "Boleq Powder, Avalorash Essence, Mana Shard Stone Dust"
+description: |-
+  The potion was initially created by the Athfanal to solidify the essence of great warriors slain in battle so they may be taken back to their tribe in honour. Areas of the Great Sink sacred to the Athfanal are littered with what were once thought to be magical statues of tribal heroes but now is understood to actually be their very essence made solid by this potion.
+
+  To make this potion the potion maker must have a card for a Boleq dagger (destroyed in making the potion) and possess the scout skill User of Avalorash. One dagger is enough for up to 3 attempted batches.
+
+  When the potion is sprinkled over the area where an elf has recently died, it causes the elf's essence to coalesce and become solid such that it may be transported. This solid body can then be treated as the restore to life point should such be required for the dead elf, rather than the location they died in. Must still be performed within two weeks.

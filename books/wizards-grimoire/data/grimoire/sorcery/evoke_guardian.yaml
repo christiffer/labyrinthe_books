@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Evoke Guardian"
+stats:
+  Level: 10
+  Colour: "Sorcery"
+  Range: "N/A"
+  Duration: "1 hour"
+  Verbal: "“I entreat the powers of magic. Let an enchanted guardian appear to defend me from assault!”"
+description: |-
+  **Description:** This summons a humanoid Demonkind, which will stay with the Sorcerer and remain passive until either the Sorcerer himself or the guardian is attacked. At this point it will attack the assailant until either the assailant or the guardian are killed. If the guardian is still alive he will return to a neutral stance until the activation sequence is triggered again. The guardian requires 25 hits to kill and delivers damage by weapon type with +1 Strength. The guardian is summoned with a one-handed weapon, but may use any class of weapon bar machine propelled or hand thrown. The guardian may not use a shield.

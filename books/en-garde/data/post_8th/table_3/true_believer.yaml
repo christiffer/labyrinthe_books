@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "True Believer"
+stats:
+  Cost: "70pts"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  Must be a member of a Church. 1/day after 30 seconds of prayer may cast any one miracle of own alignment up to 6th level, or up to 4th level if not own alignment. The chosen miracle must be on the guild’s miracle list. If used for a Total Heal/similar then it counts towards the individuals Total Heal cap (See Words from Above).

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Tracks"
+stats:
+  Level: 2
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "30 seconds"
+  Verbal: "“Silver Dragon, what has passed here?”"
+description: |-
+  **Description:** This spell grants the caster the skills Tracking and Shadowing for the duration, except that the caster has no need to keep a Track list as would a ranger, as the Silver Drake has prior knowledge of all forms.

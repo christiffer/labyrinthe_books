@@ -1,0 +1,10 @@
+# Order of the Onyx spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- rapid_degeneration
+- weight_of_the_years
+- illyriels_weakness_of_the_blood
+- empathic_harm
+- expose_the_weakness
+- bone_break
+- the_limbs_fail
+- the_shattered_form

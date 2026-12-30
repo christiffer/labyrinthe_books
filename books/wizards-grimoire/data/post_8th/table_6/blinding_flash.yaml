@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blinding Flash"
+stats:
+  Available To: "1st Colour White Wizard, 1st Colour White Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: The Wizard may enhance a Flash spell cast such that it causes all within the radius of effect to become magically blind for the following 30 seconds. This does not include the user of this ability.

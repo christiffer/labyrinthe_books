@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spirit Sight"
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Major Communication"
+  Range: "Self"
+  Duration: "15 minutes"
+  Gesture: "Touch both temples"
+  Verbal: "“Spirits guide my vision, and reveal to me where spirits lie.”"
+description: |-
+  Grants the caster active spirit sight for the duration.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ward the Body
+stats:
+  Level: 6
+  Colour: Jade
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“May the Jade Dragon strengthen your body against the greatest of blows.”"
+description: |-
+  **Description:** Grants the recipient a stacking resistance to sever/location to zero for the duration.

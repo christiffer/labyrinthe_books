@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Dying Curse of Unhealing"
+stats:
+  Available To: "Evil Witch"
+  Cost: "25pts"
+description: |-
+  It now requires three different Goodly 8th level Witches to cast Bless to remove it.

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: Tower of the Gods
+stats:
+  Required Stat: Faith [Deity]
+levels:
+  - level: 1
+    score: 0
+    description: The main temple for this specific deity within this city is either non-existent or nothing more than a quiet and unnoticed church tucked away in a corner.
+    stats:
+      Effect: No Effect.
+      Upgrade: 1000s, 1 Spiritual Ritual of the appropriate Alignment.
+  - level: 2
+    score: 10
+    description: This specific church is growing in numbers and in strength. It is capable of supporting a small number of priests.
+    stats:
+      Effect: Priests of this faith are well-equipped with 5 spirits worth of standard scrolls when they are hired in this City.
+      Upgrade: 1500s, 2 Spiritual Rituals of the appropriate Alignment.
+  - level: 3
+    score: 35
+    description: The church is now known as a centre of the faith amongst others in Primus. Many take pilgrimages here.
+    stats:
+      Effect: Priests of this faith gain an innate True Believer of this faith when they are hired in this City.
+      Upgrade: 2500s, 2 Spiritual Rituals of the appropriate Alignment, 1 Spiritual Gem.
+  - level: 4
+    score: 60
+    description: Such is the influence of this church that the City Council considers it and its followers when making decisions for the benefit of the city.
+    stats:
+      Effect: All of Level 3, plus Priests of this faith are well-equipped with 5 spirits worth of standard scrolls.
+      Upgrade: 3500s, 2 Spiritual Rituals of the appropriate Alignment, 2 Spiritual Gems.
+  - level: 5
+    score: 85
+    description: This church is a paragon of its faith, and is probably the largest shrine to this particular deity in the world. Those looking to become a priest in this city are looked upon with surprise if they do not follow this faith.
+    stats:
+      Effect: All of Level 4, but the well-equipped scrolls become 10 spirits worth of standard scrolls.
+      Upgrade: 5000s, 5 Spiritual Rituals of the appropriate Alignment, 5 Spiritual Gems.
+  - level: 6
+    score: 100
+    description: Shining through the planes, this church is the paragon of the faith throughout Primus and beyond. Many beings from elsewhere visit to pay reverence, and the high priest and even the deity themselves are frequently in attendance.
+    stats:
+      Effect: All of Level 5, but all Priests of this faith gain the innate True Believer, no matter where they are hired.

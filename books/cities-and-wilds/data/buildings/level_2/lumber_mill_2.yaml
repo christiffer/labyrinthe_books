@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Lumber Mill 2
+stats:
+  Creation Cost: +250s from Lumber Mill
+  Output: 3 Timber
+  Special Output: '[3X] Timber'
+  Upkeep: 20s, 1 oil, 1 wood
+  Special Costs: '[X] Wood, 10s, 1 Oil'
+  Toughness: 6
+  Repair Cost: 80s, 5 Timber

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Lo'Thi
+officers:
+  - Chieftain Running Bear – Under threat Shaman Slinking Thru Witch Doctor Pacing Worm
+sections:
+  - label: PRE-REQUISITES
+    description: Be a Non-Evil Barbarian. This is a tribe.
+  - label: ETHOS
+    description: |-
+      The Lo-Thi have many traditions and codes they follow closely and are thus almost always Lawful in their nature, rarely chaotic and never fickle. Their dislike of the Empire however means they have little respect for its laws. Apart from the one “Stalker” or Tribal Assassin the tribe have never been dark of heart.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Bear’s Skill: Gains either Tracking, Perception or Survival as per Ranger
+          - Owl’s Wisdom: Minor Prayer 1/day.
+          - Totemic Boon: Grants a Primal Soul Minor or Medium talent from the Prey or Predator options. Chosen at the start of the dungeon.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Owls Wisdom is now a full major prayer.
+          - Totemic markings – If wearing tribal markings (made of white, red, and black make up) gains + 1 MAC and + 1 SAC.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Gains a second Owl’s Wisdom.
+          - Totemic Boon can now either grant a Minor and Medium talent or a Major talent as base tier.
+          - Totemic markings – now also grant +6/2 guild life.
+  - label: Guild Statuses
+  - label: DREAM STALKER - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 30 / T1
+          - "**Sleeping Youngling — Stage One**"
+          - |-
+            - Spirit Quest; Can enter a meditative state for 1 minute (full eyes closed) and Major prayers from Guild and above become visionary with no limit on the words to helpfully convey what is required. This can also Comm the future.
+        - - +120 / T5
+          - "**Dreaming Slumberer — Stage Two**"
+          - |-
+            - Watching of the Owl: One use of Owls Wisdom can be triggered by the referee.
+            - Totemic Scarring: From years of having their markings scored into their skin it now grants +1 Innate PAC and +1 Max AC.
+        - - +200 / T8
+          - "**Awakened Dreamer — Stage Three**"
+          - |-
+            - Now gains Minor / Medium / Major talent from the advanced tier ability rather than Minor / Medium OR Major.
+            - Gains a 3rd Owls Wisdom

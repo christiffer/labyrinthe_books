@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Element, Colour, Alignment, Elven Wizard]
+rows:
+  - [Fire, Red, "Any Chaotic & NN", Fire Elf]
+  - [Air, Blue, "Any Lawful & NN", Air Elf]
+  - [Earth, Brown, Any Neutral, "Earth Elf & Wood Elf"]
+  - [Water, Green, Any Goodly, "Aquatic Elf & Wood Elf"]
+  - [Light, White, Any Goodly, "Light Elf & Winter Elf"]
+  - [Darkness, Black, Any Evil, "Dark Elf & Drowe"]
+  - [Twilight, Grey, Any Alignment, Twilight Elf]

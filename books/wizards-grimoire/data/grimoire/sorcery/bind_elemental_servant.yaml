@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bind Elemental Servant"
+stats:
+  Level: 9
+  Colour: "Sorcery"
+  Range: "Touch"
+  Duration: "24 hours"
+  Verbal: "“(A) of (B) I bind thee now into this artefact, to serve your master well.”"
+description: |-
+  **Description:** Summons an elemental and binds it to a weapon or a shield, making it +0 magic of the same colour as the elemental bound (not however 'fire-based' if a salamander, for example - just red mana). The elemental so bound is considered to be a level '6' elemental and is negated / negates another elemental exactly as an elemental '6' would. If negated then the spell is ended.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

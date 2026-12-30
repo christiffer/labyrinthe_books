@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Elemental 'Champion'"
+stats:
+  Available To: "Wizard, Sorcerer"
+  Cost: "120pts*"
+description: |-
+  This ability is only purchasable by Wizards who possess a 'Basic Wizardry' colour. It allows the Wizard to summon a 15 Mana Elemental of their own colour. Further details can be found under the spell within the Advanced Grimoire in the Grey Magic section. This ability costs no mana, and costs no casting life to perform but still requires the verbal. Usable 1/day.

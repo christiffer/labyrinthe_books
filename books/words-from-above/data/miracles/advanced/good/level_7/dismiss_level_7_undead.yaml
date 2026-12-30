@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Dismiss Level 7 Undead"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Minor Dismissal"
+  Range: "20’"
+  Duration: "Until dismissed"
+  Gesture: "Open palm towards target"
+  Verbal: "“Spirit of... (Dismiss Name)... I dismiss thee hence.”"
+description: |-
+  As Dismiss Vampire but will affect up to level 7 undead.

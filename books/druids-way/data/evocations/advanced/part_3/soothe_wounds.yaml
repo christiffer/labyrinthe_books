@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Soothe Wounds
+stats:
+  Level: 5
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: Special
+  Pre Requisites: Greater Druidic Heal
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Let the wounds that burn be soothed by the touch of pure water”
+description: |-
+  **Notes:** Cast on a flesh and blood target causes 36 points (tblp and Locational) of permanent wounds to become healable. If the individual has sleep off perm then all such damage is alleviated. This can only be used on the dungeon that the injuries are suffered.

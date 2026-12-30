@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Triple Meditation Rate"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "+100pts"
+description: |-
+  From Double Meditation Rate: Now receives 3 mana per 15 minutes, or 21 per hour.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Invoke Dragon"
+stats:
+  Available To: "1st Class Wizard, 1st Class Warlock"
+  Cost: "75pts"
+description: |-
+  Useable ONCE EVER. Once invoked, the mage may not move more than 20' from the spot where they invoke the dragon. They will not die until the fight is over, nor will their locations stop working, nor can they be stopped by stopping effects, or fall unconscious due to damage, but if they take enough damage to die then they cannot be cured afterwards regardless of all other abilities. The wizard may continue to cast spells even if they run out of mana.
+
+  Enemies may leave, in which case they will permanently hold the mage in awe and will not attack them in any way ever again. They may not pass by.

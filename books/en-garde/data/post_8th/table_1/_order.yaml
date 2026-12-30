@@ -1,0 +1,35 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- trained_warrior
+- hardened_warrior
+- sword_brother
+- call_location_shot
+- utilise_strength_with_bow_archer
+- immunity_to_bruising_using_dac
+- additional_ki_strike
+- spiritual_innates
+- discern_nature_of_undead
+- enhanced_perception
+- utilise_strength_with_bow_ranger
+- extra_damage_focus_innates
+- extra_yell_of_fear_innates
+- extra_stunning_yell_innates
+- extra_cold_rage_innate
+- slayer
+- unholy_knight
+- sense_good
+- discern_spiritual_aura
+- i_shall_defend_the_master
+- i_shall_stand_by_the_master
+- specialist_skill
+- weapon_mastery_shield
+- enhanced_reflexes_3
+- warrior_specialist_skill
+- enhanced_stamina_12_4
+- max_ac_increased_by_1
+- 1st_grade_of_strength
+- utilise_shield
+- supernatural_perception
+- e_weapon_skill
+- armour_facility
+- general_weapons_expertise

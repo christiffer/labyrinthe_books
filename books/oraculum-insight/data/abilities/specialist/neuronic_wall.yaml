@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Wall"
+stats:
+  Range: "10’"
+  TBLP: "6TBLP+1per10 seconds"
+  Duration: "Variable"
+  Immunities: ""
+description: |-
+  The use of this ability creates a neuronic wall, at most 12’ by 12’ in size, of negligible thickness. This wall is completely impenetrable to any creature with a mind and to mental powers, but is no barrier to other creatures or objects. Should the user take any damage other than the cost of this casting the ability is broken. The neuronicist may not use other neuronic powers while the wall is active, nor fight or run, nor move more than 10’ from the wall. Once the wall is dropped the ability cannot be used again for 30 seconds.

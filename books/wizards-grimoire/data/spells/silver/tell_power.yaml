@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Power"
+stats:
+  Level: 1
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“The Silver Dragon desires knowledge of your power”"
+description: |-
+  **Description:** This tells the caster what mana points and colours of mana are currently active on the target, but not what the actual spells are.

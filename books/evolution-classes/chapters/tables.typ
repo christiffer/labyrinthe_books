@@ -4,20 +4,7 @@
 
 // The points needed before each table can be bought from, as printed in its
 // heading ("Table 1 (0pts)").
-#let thresholds = (
-  0,
-  200,
-  250,
-  275,
-  450,
-  600,
-  650,
-  1000,
-  1500,
-  3000,
-  5250,
-  7500,
-)
+#let thresholds = load-data("/books/evolution-classes/data/thresholds/post_8th.yaml")
 
 = Post-8th Abilities for All or Most
 // Every table_<n> file in data/tables/, in numeric order.

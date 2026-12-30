@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Sloop (1)
+stats:
+  Crew: 4
+  Starboard Flank: 2; Ballista
+  Port Flank: 2; Ballista
+  Starboard Aft: 1
+  Port Aft: 1
+  Deck Capacity: 0
+  Repair Cost: 10 Timber, 100s

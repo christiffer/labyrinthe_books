@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Farsight (2)
+note: You have Black as a colour or are a Black magical creature
+stats:
+  Creation Cost: +100s, +1 Black Magical Ritual from Wizard Tower
+  Output: Your party is not attacked for entering a monster’s vision in the Wilderness until the next Main Turn upkeep
+  Upkeep: 40s, 1 Black Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

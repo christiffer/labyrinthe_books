@@ -1,0 +1,18 @@
+# The source's order (its contents). Every file in this folder must be
+# listed here (scripts/generate.sh checks it).
+- certizal
+- condesecration
+- dead_heroes
+- destroyer
+- empress_goddess
+- eternal_vampire
+- iron_and_empire
+- knowledge
+- lady_of_the_stars_and_skies
+- mortai
+- rings_of_talthar
+- rosarian_faith
+- shaehan
+- st_michael
+- soul_forger
+- tryst

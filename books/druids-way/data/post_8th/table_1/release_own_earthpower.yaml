@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Release Own Earthpower"
+stats:
+  Cost: "25pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  The Druid may release the effect of any Earthpower evocation he has cast using Earthpower points, bar instant or permanent effects. Useable at will. Range 10’.
+
+  “Powers of Nature I release thee”

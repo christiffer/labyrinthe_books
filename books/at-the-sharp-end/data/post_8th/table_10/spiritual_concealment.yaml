@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Spiritual Concealment
+stats:
+  Cost: '50*pts'
+  T: 10
+  Max: 3
+  Available To: 1st Class Pathfinder, Spy, Wayfinder
+description: |-
+  From Spiritually Cloaked and Solitaire. While under a stealth/greater stealth gains immunity to spiritual sights. Lasts 5 minutes. 1/day

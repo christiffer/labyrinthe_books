@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Memory Death"
+stats:
+  Range: "10’"
+  TBLP: 12
+  Duration: "One Hour"
+  Immunities: "Level Drain"
+description: |-
+  The target’s level of resistance is reduced by 2 for duration. If they reach 0 then they die.

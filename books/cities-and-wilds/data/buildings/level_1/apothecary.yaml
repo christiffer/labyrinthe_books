@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Apothecary
+stats:
+  Creation Cost: 300s, 5 Timber, 5 Worked Stone
+  Special Output: Herbal Curative
+  Upkeep: 10s, 1 Wastage
+  Special Costs: 50s, 1 Tamarisk, 1 Wastage
+  Toughness: 5
+  Repair Cost: 140s

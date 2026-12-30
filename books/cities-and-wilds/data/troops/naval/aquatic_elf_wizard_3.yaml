@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Aquatic Elf Wizard (3)
+subtitle: "1/1"
+description: You can move and turn in the same order when you give the first order of Sea Combat

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Harmonic Enchantment
+stats:
+  Level: 4
+  Colour: Grey
+  Range: Touch
+  Duration: 24 hours
+  Verbal: "“I entreat the elements of Fire, Air, Earth, Water, Light, Darkness and Twilight to place this _____ in perfect balance, may it remain true, whole and untouched.”"
+description: |-
+  **Description:** This spell may be cast on any inanimate object of up to 27 cubic feet in volume, rendering it immune to non-spiritual Disintegrate, Shatter, Rust, Melt, Crystallise, Warp and Reshape effects while the spell remains active.

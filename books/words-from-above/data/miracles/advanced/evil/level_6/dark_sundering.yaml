@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Dark Sundering"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Minor Causing or Major Force"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "“By all my dark power let thy spirit be smitten and torn asunder... Dark Sundering!”"
+description: |-
+  Target suffers 36 tblp evil spirit damage (12 Hits to monsters). Resistances to Spiritbolt apply to this damage and SAC as normal. Despite falling in the sphere of Causing Resistances to Causes do not apply to this miracle.

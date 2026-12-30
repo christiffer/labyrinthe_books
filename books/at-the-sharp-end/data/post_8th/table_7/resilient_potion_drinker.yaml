@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Resilient Potion-Drinker"
+stats:
+  Cost: "20pts"
+  T: 7
+  Available To: "Pathfinder, Thug, Assassin, Beggar, Spy"
+description: |-
+  Potion kick-out stamina returns at the rate of 1 tblp per 5 minutes.

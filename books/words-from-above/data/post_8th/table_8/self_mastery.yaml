@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Self-Mastery"
+stats:
+  Available To: "Major Sphere Dominion (May not acquire Mastery)"
+  Cost: "80pts"
+description: |-
+  Is immune to all Dominion sphere and tree miracles only – not effects which duplicate them or similar but only the actual miracles themselves. This does not affect Dominion miracles cast on self by self.

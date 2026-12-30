@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Autumn Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Must have Warping (Touch) and Warping evocations on list. Once per 15 minutes may cast the Warping (Touch) evocation for no EP cost. Once per hour may cast the Warping evocation for no EP cost.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Minor Angel"
+stats:
+  Available To: "ALL Goodly"
+  Cost: "150pts* (Max 3)"
+description: |-
+  This allows the priest to call forth a minor angel of the same faith as the priest, which will aid the priest as best it can for a short time. The Angel remains for 15 minutes or until slain, and has 12 spiritual Hits. It arrives with a purely spiritual bastard sword with which it inflicts damage by weapon type. It sheds spiritual light in a 10’ radius around it, and fears all Evil creatures of 3rd level and below on sight if desired. This includes intelligent undead such as ghouls. The Angel can walk through non-spiritual walls at will, with a 2-second disorientation period on leaving a wall as a Wraith has. It is incapable of performing anything the ref considers an Evil act. It has 12 Goodly spirits which it can cast on any goodly miracle on the summoner’s guild miracle list, or they should they not belong to a priest guild, on any ‘standard’ goodly miracle. Angels may also cast protection from spirits but only vs. Evil. They have 8th level resistances, and see with active spirit-sight (only).

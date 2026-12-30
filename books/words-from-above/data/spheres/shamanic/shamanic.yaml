@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Shamanic
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["4sp", "Neutral", "Asylum"]
+  - ["7th (8sp)", "Neutral", "Mark of the Totem"]
+  - ["7th (8sp)", "Neutral", "Commanding Voice"]
+  - ["8th (10sp)", "Neutral", "Spirit Rend"]

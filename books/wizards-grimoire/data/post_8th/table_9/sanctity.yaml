@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sanctity"
+stats:
+  Available To: "1st Class 1st Colour Gold Wizard, 1st Class 1st Colour Gold Warlock"
+  Cost: "100pts"
+description: |-
+  All meditating creatures within a Haven spell you cast that are susceptible to magic gain +x1 meditation rate.

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Circle Infiltrator
+description: |-
+  Circle Infiltrators are mentally conditioned to be loyal to the Circle, and to be able to withstand extreme torture. When ready, they are sent out to infiltrate Hedge organisations in the Baronies and other organisations beyond. Risking their lives and running the risk of being captured by the Circle itself, or foreign powers they are spying on.
+
+  Requirements – Must be from the Baronies and be loyal to the Circle.
+stages:
+  - stage: "One: Informer"
+    cost: 40pts
+    table: 1
+    effects: |-
+      No longer requires a Baronial accent, but must have an accent of some kind.\
+      Gains a Physical Psi-Scan 1/day.\
+      Is fitted with a Conditioned Heart-Stop that triggers if they reveal Circle sensitive information or compromise its edicts.
+  - stage: "Two: Spy"
+    cost: "+60"
+    table: 5
+    effects: |-
+      Gains a second Physical Psi-Scan innate.\
+      Is now immune to informational effects that reveal the Infiltrator’s loyalty to the Circle, except from Circle members.\
+      Gains a physical Befriend 1/day that requires 5 minutes talking to the target. There is no “retribution” associated with this.
+  - stage: "Three: Infiltrator"
+    cost: "+60"
+    table: 7
+    effects: |-
+      Gains a third Physical Psi-Scan innate.\
+      Gains a second Befriend innate. May use both innates to befriend a small group of people (numbers at Ref’s discretion, but often an encounters’ worth).\
+      May buy extra Physical Psi-Scan innates at 30 points each, max 3, and extra Befriend innates at 40 points, max 2.

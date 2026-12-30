@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Bosley’s Creeping Vines
+stats:
+  Level: 6
+  Range: 10’
+  Gesture: Point at chosen wall
+  Duration: 5 minutes
+  Pre Requisites: Wall of Thorns
+  Fields: Forest
+  Verbal: “Tangled vines encroach and grow, cover this thing of stone”
+description: |-
+  **Notes:** Covers a single vertical surface of up to 30ft by 30ft in size with thick vines that makes it easy to climb across. This grants anyone attempting to climb across them the Assisted Climb skill. The vines can be destroyed by 20 fire based hits.

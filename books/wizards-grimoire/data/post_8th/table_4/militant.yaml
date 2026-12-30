@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Militant"
+stats:
+  Available To: "Martial Vochstelen"
+  Cost: "60pts"
+description: |-
+  Now gains ‘buy as Warrior’ from ‘buy as Warrior Subclass’.

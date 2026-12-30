@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: "Hiring Hall"
+stats:
+  Council Member: Helgenmyr
+  Required Stat: Volksmight
+levels:
+  - level: 1
+    score: 0
+    description: "The Hiring Hall is not maintained at all, and only those truly desperate for work seek to advertise themselves there."
+    stats:
+      Effect: "Sellswords from this City are at -1/-0 at all times."
+      Upgrade: "1000s"
+  - level: 2
+    score: 10
+    description: "It is an unsavoury and unruly bunch that are available for hire, and they’re not the easiest to manage, but they get the job done."
+    stats:
+      Effect: "Sellswords from this City cost an additional 5s per troop."
+      Upgrade: "1500s"
+  - level: 3
+    score: 35
+    description: "The Hiring Hall is functioning and mercenary activity in the area is regular enough that the city can offer the appropriate funds to most worthy causes."
+    stats:
+      Effect: "No Effect."
+      Upgrade: "2500s"
+  - level: 4
+    score: 60
+    description: "Hirelings looking for work in nearby cities have started to favour this hall over most others. Mercenary work in the area is at a healthy level and allows the city to report back to the Senate on recurring dangers to Primus and its people."
+    stats:
+      Effect: "Scouts are available to hire from the Hiring Hall in this City. Mercenaries hired in this City earn an additional G500 per section."
+      Upgrade: "3500s, Primal Coin"
+  - level: 5
+    score: 85
+    description: "All appropriate issues can be distributed to the mercenary class in this city to investigate and solve, no matter how big or small. Hirelings understand their privileged position to be working in such a prestigious city and will offer their services at a lower rate."
+    stats:
+      Effect: "Sellswords in this City cost 5s per level less per troop (minimum 5s). Mercenaries hired in this City earn an additional G1000 per section."
+      Upgrade: "5000s, Primal Coin"
+  - level: 6
+    score: 100
+    description: "This is the most active city in the world for mercenary activity. The best of the best come to offer their services at the Hiring Hall."
+    stats:
+      Effect: "All of Level 5, plus Sellswords from this City are at +1/+1 at all times. Dungeon isp on dungeons hired by this City is increased by 10isp per section."

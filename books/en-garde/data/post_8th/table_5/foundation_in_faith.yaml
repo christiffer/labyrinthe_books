@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Foundation in Faith"
+stats:
+  Cost: "125pts"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  Per purchase of this ability gains 2 additional levels of spiritual innates as appropriate to 1st-8th abilities. Thus with one purchase a 1st class Paladin would count as 10th level for calculating innates, a second purchase 12th etc.\
+  This ability may be bought once per 4 tables post 8th. A second on T8 and a third on T12.\
+  This ability replaces the old +1/+2 levels of innates ability.

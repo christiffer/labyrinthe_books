@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "Dominion of the Circle"
+cover: assets/cover.jpeg
+source: Dominion of the Circle/Dominion of the Circle.pdf
+chapters:
+  - intro
+  - beginning
+  - society
+  - waldgrafines
+  - gazetteer
+  - rules
+  - map
+  - index

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fetch Spirit"
+stats:
+  Available To: "Tribal Shaman"
+  Cost: "75pts*"
+description: |-
+  Each Fetch Spirit counts as an additional tribe member for the calculation of the Shaman’s spirits ONLY. \*The “Fetch” cap is limited at 3+ 1 per 3 full tables post 8th. Included in this cap are those that count as additional tribe members, over and above themselves. For example the post 8th tables ability “Count as an Additional Tribe Member…” would count towards the Shamans Fetch cap if they purchased it.

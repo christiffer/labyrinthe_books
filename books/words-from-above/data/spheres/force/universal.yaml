@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Force
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Neutral", "Halt"]
+  - ["2sp", "Neutral", "Stasis"]
+  - ["4sp", "Neutral", "Spirit Bolt"]
+  - ["5sp", "Neutral", "Voice of Power"]
+  - ["5sp", "Neutral", "Remove Voice of Power"]

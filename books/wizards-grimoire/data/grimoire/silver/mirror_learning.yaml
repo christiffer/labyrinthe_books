@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mirror Learning"
+stats:
+  Level: "4+1/2X"
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "Till Dawn"
+  Verbal: "“Silver Dragon desires knowledge of that spell…”"
+description: |-
+  **Description:** After seeing a basic spell being successfully cast the Silver Wizard may learn from the magics. As long as the original caster is not immune to informational spells the Silver wizard may add the spell to his castable list till the next dawn.
+
+  It is not necessary for the caster to have a ‘specialist slot’ for this glyph, though it may not be one of an opposite colour should one be possessed.
+
+  **Note:** Only Standard spells may be mirrored in this fashion. This spell counts as 8th level to learn. Mana cost to cast is 4+1/2X where X is the spell level being mirrored. For example, to learn Fireblade would count as a 4+[4/2] = 6th level spell. The glyph is bought at the cost of a 4 mana spell.

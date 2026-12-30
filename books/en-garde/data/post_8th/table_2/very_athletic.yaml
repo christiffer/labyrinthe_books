@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Very Athletic"
+stats:
+  Cost: "+45pts"
+  Available To: "Monk, Berserker"
+description: |-
+  Jump 4/day (total) from 2/day from Athletic Training.

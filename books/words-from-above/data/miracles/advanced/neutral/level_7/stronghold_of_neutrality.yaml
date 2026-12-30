@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Stronghold Of Neutrality"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Warding"
+  Range: "As Protection"
+  Duration: "15 minutes"
+  Gesture: "As Protection From Spirits"
+  Verbal: "“Spirits of Neutrality I bid thee defend me from thy brethren!”"
+description: |-
+  This miracle is identical to the miracle Protection From Spirits except that it functions only against neutral spirits and will keep out any neutral spirit regardless of level. If cast by a neutral spirit user they will be unhindered by the miracle and able to cross it themselves.

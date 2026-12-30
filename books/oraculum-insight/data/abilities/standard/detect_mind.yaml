@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Detect Mind
+stats:
+  Range: "60’"
+  TBLP: 3
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  The user is instantly aware of how many other minds are within range. This ability does not give location, but does give numbers

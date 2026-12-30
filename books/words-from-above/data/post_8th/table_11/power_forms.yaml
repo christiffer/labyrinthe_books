@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Forms"
+stats:
+  Available To: "1st Class non-weapon using Priest"
+  Cost: "150"
+description: |-
+  From Power Grows. May now use Power Mastered to cast Advanced minor Sphere miracles of the relevant Sphere up to 3rd level. Cannot leave the priest bracket.

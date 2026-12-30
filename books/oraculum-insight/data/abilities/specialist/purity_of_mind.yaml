@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Purity of Mind"
+stats:
+  Range: "Self"
+  TBLP: "24"
+  Duration: "5 minutes"
+  Immunities: ""
+description: |-
+  The use of this powerful ability transports the user’s body to a pocket dimension where it is completely safe; however the user’s mind and will remain. The user takes on a misty, ethereal appearance, and all objects which are not imbued with mental power pass straight through them. They are capable of walking through walls with a slight disorientation of 2 seconds on leaving one. They are completely unharmed by all forms of weapon or attack, except neuronic types. While in this form, it is impossible for the user to hold objects, or in any way to strike a blow. They cannot touch anything, and as a result neuronic abilities with a range of touch cannot be used. Ranged and self neuronic powers can be used, but the user cannot apply neural foci to any casting damage they may take – their concentration is divided by the strain of keeping their will coherent without a body’s template. The user cannot Mind Bar or use Intellect Fortress. They may choose to end this innate early. This is, in effect, a sort of ‘Neuro-Form’.

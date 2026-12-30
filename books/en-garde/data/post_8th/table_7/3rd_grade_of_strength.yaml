@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "3rd Grade of Strength"
+stats:
+  Cost: "+125pts"
+  Available To: "Berserker"
+description: |-
+  From 2nd grade – and only applies whilst berserk raging.

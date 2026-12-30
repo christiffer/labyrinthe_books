@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Champion of Nature"
+stats:
+  Cost: "250pts"
+  T: 10
+  Available To: "Any First Class"
+description: |-
+  Gains +1 level of Earthpower \[min 4\]. +6/2 life, immunity to all natural elements, \[e.g. normal fires, lightning, cold\]. Includes the ability to breathe underwater.\
+  Must have Chosen of Mother Nature and the Horned Man first.

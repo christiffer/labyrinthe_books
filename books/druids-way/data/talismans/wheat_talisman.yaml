@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Wheat Talisman"
+stats:
+  Cost: "100 pts"
+  Available to: "any"
+description: |-
+  The owner gains +1 EP per level, an extra level of EP and counts as one level higher for the purposes of casting level based evocations. May not be in any bracket bar Druid nor can they buy any ability through such skills as Warrior of the Faith/ of Nature which are not commonly available within the Druid bracket. e.g. Could not obtain second stamina via such abilities.

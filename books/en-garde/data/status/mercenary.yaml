@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Mercenary
+description: |-
+  The Warrior trained as they worked, a true professional mercenary. Be it necessity, a desire for revenge, or because orcs killed their family, they picked up a weapon, and travelled out to seek fame and glory.
+stages:
+  - stage: One – Goblin Killer
+    table: 1
+    cost: 40
+    effects: |-
+      The character is well equipped with a suit of master crafted armour, and their standard potion allowance for free.
+  - stage: Two – Orc Smasher
+    table: 5
+    cost: "+ 50"
+    effects: |-
+      Dodgy Contacts – As a mercenary the character finds the best places to sell the treasure they often find on their adventures, gaining 25% extra value from any treasure they sell to a maximum of 3000 grulls extra.\
+      Prepared – The Mercenary is always prepared for the life of an adventurer. As such is well equipped with a single batch of dungeon temp immediately available Potion (of any type).
+  - stage: Three – Troll Slayer
+    table: 7
+    cost: "+ 75"
+    effects: |-
+      Dodgy Contacts can now provide a maximum of 5000 grulls of extra value to any treasure sold.\
+      Part Time Work – Rather than using a weekly make the character can instead take private work gaining 250 grulls.\
+      Prepared may now provide Simple Recipe potion types.
+notes: |-
+  May buy extra batches of “Prepared” potions at 50 points each, max 3.

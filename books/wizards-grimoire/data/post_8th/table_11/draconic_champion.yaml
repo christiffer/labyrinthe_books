@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Draconic Champion"
+stats:
+  Available To: "1st Class Warlock, 1st Class Vochstelen"
+  Cost: "+30pts"
+description: |-
+  From Max Quin Versus Elementals: Maximum Damage Quin versus any creature made or animated by magic. This includes, Elves, Magic Golems, Faeries, etc.
+
+  Must be using a 2-handed weapon in two hands.

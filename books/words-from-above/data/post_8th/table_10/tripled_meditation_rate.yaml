@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tripled Meditation Rate"
+stats:
+  Available To: "1st-Class Priests only"
+  Cost: "+100pts"
+description: |-
+  From Doubled Meditation Rate: Now regains 3 spirits per 15 minutes of meditation.

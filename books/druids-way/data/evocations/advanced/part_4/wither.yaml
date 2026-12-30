@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wither
+stats:
+  Level: "8/8"
+  Range: Touch
+  Gesture: Touch target
+  Duration: 5 minutes
+  Pre Requisites: Greater Druidic Harm
+  Fields: Autumn, Deserts, Shadow of the Dawn
+  Verbal: “Flesh rot and bone crumble, flames dance within this limb”
+description: |-
+  **Notes:** Only works on non-critical locations of Flesh & Blood targets. Target limb rots and withers away becoming unusable for the duration. This can instead be removed instantly by a Regeneration miracle or a Regrowth evocation. Immunity to Wither applies and the evocation hangs on the hand for 30 seconds after casting.

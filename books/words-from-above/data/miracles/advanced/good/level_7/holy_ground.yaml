@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Holy Ground"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal / Warding"
+  Range: "60’ radius"
+  Duration: "1 Hour"
+  Gesture: "Place both palms upon the ground"
+  Verbal: "\"Bright Spirits watch over this place as I sanctify it in your name!\""
+description: |-
+  For the duration of this miracle any undead within its range count as one level lower for the purpose of dismissal, destruction and warding effects.

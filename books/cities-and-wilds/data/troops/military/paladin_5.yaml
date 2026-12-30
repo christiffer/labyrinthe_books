@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Paladin (5)
+subtitle: "3/3 - Spiritual"
+description: Removes all wear from each party member at end of combat

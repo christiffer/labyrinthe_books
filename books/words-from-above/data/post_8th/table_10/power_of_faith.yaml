@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power of Faith"
+stats:
+  Available To: "1st Class Priest"
+  Cost: "150"
+description: |-
+  Gains + 1 spirit per level, stacks with dedicated power and weapons priest. May not leave the priest bracket.

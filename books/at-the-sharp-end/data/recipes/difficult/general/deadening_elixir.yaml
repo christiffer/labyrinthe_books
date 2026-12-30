@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Deadening Elixir"
+stats:
+  Difficulty Level: 8
+  Cost per dose: "360G"
+  Ingredients: "Black Feathergrass, Jurubera Flowers, Bronze Golem’s Ichor"
+description: |-
+  When drunk, completely deadens all sensations in user. For next 15 minutes they effectively have no sense of touch, and thus lose 3 DAC (min 0). They are also unable to use Rage abilities, as feelings are numb generally. However they are granted complete immunity to Pain and pain-based attacks, and also take 25% off all physical, magical and neuronic damage received. The Numbing Elixir recipe is a prerequisite for learning the manufacture of this potion.

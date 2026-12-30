@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cause Mortal Wounds"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target"
+  Verbal: "“Spirits of Evil I call upon thee to inflict these Mortal wounds so the spirit may suffer and break. Let its life be extinguished by my touch.”"
+description: |-
+  Must be able to cast Cause Critical Miracle and be table 11 to learn. Acts as per the Cause Critical miracle but inflicts 120/20 life (40 hits).

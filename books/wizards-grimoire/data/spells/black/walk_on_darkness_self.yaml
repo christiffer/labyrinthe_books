@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on Darkness (Self)"
+stats:
+  Level: 3
+  Colour: "Black"
+  Range: "Caster"
+  Duration: "5 Minutes"
+  Verbal: "“Shades of dark grant me the power to walk on darkness”"
+description: |-
+  **Description:** This spell allows the caster to walk on darkness as if it were solid earth. The degree of darkness upon which walking may be attempted is total darkness to very weak candlelight.

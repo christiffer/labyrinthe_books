@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Remove Fear and Paralysis
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Gesture: "Touch recipient’s forehead"
+  Verbal: "\"Spirits of light banish away all fear and paralysis!\""
+description: |-
+  This miracle stops effect of a Cause Fear miracle. It will also negate the effects of any other spiritually or physically caused fear or paralysis, e.g. Paralysis caused by ghouls or similar. It also grants the recipient immunity to such for 5 minutes.

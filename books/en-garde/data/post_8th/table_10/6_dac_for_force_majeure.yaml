@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+6 DAC for Force Majeure"
+stats:
+  Cost: "+40pts"
+  Available To: "Warrior Subclass"
+description: |-
+  From +3 DAC above.

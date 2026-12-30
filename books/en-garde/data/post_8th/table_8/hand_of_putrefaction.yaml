@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hand of Putrefaction"
+stats:
+  Cost: "95pts*"
+  Available To: "Unholy Champion."
+description: |-
+  As the Evil Priest Ability (see Words from Above)

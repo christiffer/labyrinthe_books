@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trusty Old Shield"
+stats:
+  Cost: "40pts"
+  Available To: "Warrior Subclass, Cavalier"
+description: |-
+  The first shield the character begins the adventure with is immune to Shatter, Rust, Melt, Disintegrate and Warp until the end of the adventure. If this shield is somehow destroyed or lost before the end of the adventure, the character gains no achievement points for that day.

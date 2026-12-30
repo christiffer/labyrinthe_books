@@ -1,0 +1,11 @@
+# Nothing in or out of the namespace but what networkpolicy.yaml allows.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny
+  namespace: labyrinthe-chat
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress

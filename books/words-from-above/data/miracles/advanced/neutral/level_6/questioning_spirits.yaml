@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Questioning Spirits"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Communication"
+  Range: "Self"
+  Duration: "2 minutes"
+  Gesture: "Touch own temples"
+  Verbal: "\"All knowing Spirits abide here for a time…\""
+description: |-
+  This miracle allows the caster to ask as many questions as per Communication as desired within the duration of the miracle. The speed and pace of the questioning should remain respectful of the all knowing spirits, else the miracle may fail.

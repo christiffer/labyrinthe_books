@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Business – Haulage
+note: Requires 2 squares
+stats:
+  Creation Cost: 300s, 5 Timber, 5 Worked Stone
+  Output: 40s
+  Special Output: Generate a fast shipping number for one trade
+  Upkeep: 1 Oil
+  Special Costs: 40s
+  Toughness: 5
+  Repair Cost: 80s

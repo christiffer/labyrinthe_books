@@ -1,0 +1,51 @@
+name: Label
+
+# Labels each pull request with the books it changes ("book: <book>") and with
+# "framework" if it changes anything else (scripts/pr-labels.sh). The release
+# notes group pull requests by these labels (scripts/release-notes.sh). Labels
+# are only added, never removed: take a wrong one off by hand.
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  contents: read
+  issues: write # create a label the first time a book needs one
+  pull-requests: write
+
+jobs:
+  label:
+    # The token of a PR from a fork can't add labels.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the diff against the base branch needs history
+
+      - name: Label the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          # HEAD is the PR merged into its base branch.
+          mapfile -t labels < <(scripts/pr-labels.sh "origin/$BASE_REF" HEAD)
+          if [[ ${#labels[@]} -eq 0 ]]; then
+            echo "No changes to label."
+            exit 0
+          fi
+          existing="$(gh label list --limit 1000 --json name --jq '.[].name')"
+          args=()
+          for label in "${labels[@]}"; do
+            if ! grep -qxF "$label" <<<"$existing"; then
+              if [[ "$label" == framework ]]; then
+                color=5319e7 description="Changes the build, shared layout, web site or tooling"
+              else
+                color=0e8a16 description="Changes books/${label#book: }/"
+              fi
+              gh label create "$label" --force --color "$color" --description "$description"
+            fi
+            args+=(-f "labels[]=$label")
+          done
+          gh api "repos/$GITHUB_REPOSITORY/issues/$PR/labels" "${args[@]}" --jq '.[].name'

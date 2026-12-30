@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Major Ward of Power
+stats:
+  Level: "8th (10 spirits)"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "As drawn"
+  Duration: "50 minutes"
+  Gesture: "Draw required shape and inscribe runes"
+  Verbal: "\"Great spirits, whose powers are mighty! I bind thee by the rune I now inscribe! Protect all within its boundaries from all who seek to gain entrance!\""
+description: |-
+  The effects of this miracle are as in Minor Ward of Power except for the following differences:
+
+  1) All undead are kept out.
+  2) Creatures with up to 7th level and below resistance levels are kept out.
+  3) All characters suffer 60 life points of spiritual damage when they cross the ward from the outside. Alternatively monsters receive 20 spiritual hits of damage.
+  4) The ward can absorb 20 power points of miracles before collapsing.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Max Damage ‘Quin’
+stats:
+  Cost: 280pts
+  Available To: E Class Battlemaster, 1st Class Kensai
+description: |-
+  Max Damage Quin in each hand with weapons fitting E-class Battlemaster restrictions.

@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Earthen Conclave
+officers:
+  - Guild Sire Asta Khan
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a first or second colour brown wizard or wizard-subclass.
+  - label: ETHOS
+    description: |-
+      The Earthen Conclave firmly believes that earthen magics are the bedrock of magical power, and that more can be achieved in an organisation where the members can spend more of their time devoted to sharing their knowledge of earthen magics rather than in diplomacy.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Armour of Earth: [Plate (O)](#wizards-grimoire:plate-other) cast on self grants MAC 6 / PAC 6.
+
+          - Grounding 1/day: Whilst in contact with Earth or stone grants complete immunity to one blue mana or electric attack.
+
+          - Alliance of Earth: 1/day: Remove a Brown spell currently on them for 1 TBLP per MP (Max 12 TBLP) or negate it as it happens, for 2 TBLP per MP (to a max cost of 18 TBLP). Verbal: “The Earth is my ally!”
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Passage: As a cantrip may release a [Wall of Stone](#wizards-grimoire:wall-of-stone) that the guild member has previously cast. Range 20’.
+
+            Verbal: “Gnomes of Earth I release thee”.
+
+          - Earthen Armour: Tables Immunity to Electricity.
+
+          - Grounding: 2nd daily innate as above.
+
+          - Earthen Window: 1/day for 5 minutes member can see through a Wall of Stone they cast if they remain in contact with the wall.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Grounding: 3rd daily innate as above.
+
+          - Earthen Window: 2nd daily innate as above.
+
+          - Conducting: Grounding can be used on electric or blue mana attacks within 20’ of guild member.
+
+          - Might of Rock: The Wizard’s Grimoire Rock Skin spell also grants a resistance to Sever/loc to zero.
+
+          - Sure Footed: grants Stability whilst in contact with Earth or Stone.
+  - label: Guild Statuses
+  - label: EARTHEN MASTERS - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 30 / T1
+          - "**Squire of the Earth** — Stage One"
+          - |-
+            - 1/day: The Passage Cantrip now becomes useable on any 4 MP wall of stone spell.
+
+            - Earthen Window may now be used on any wall of stone, even if cast by another.
+        - - +100 / T5
+          - "**Master of the Earth** — Stage Two"
+          - |-
+            - Alliance of Earth is now uncapped on the level it can remove and can do non level based brown magic. The maximum life it can inflict is now 20 TBLP for static magic or 40 TBLP as it happens. Additionally the wizard regains 1/2 the Mana of the removed magic (to a maximum of 12 Mana if no mana cost associated) instead of costing them mana.
+
+            - Gains immunity to bind, entangle, earthern encasement and similar.
+        - - +75 / T9
+          - "**Lord of the Earth** — Stage Three"
+          - |-
+            - Grounding now grants immunity to any Effect or Attack with a Blue Mana component to it or can be used a Deny Power vs any Blue mana or Electrical effect (inc. mass effects).

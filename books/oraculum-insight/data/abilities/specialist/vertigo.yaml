@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Vertigo"
+stats:
+  Range: "20’"
+  TBLP: "12"
+  Duration: "5 Minutes"
+  Immunities: "Stability"
+description: |-
+  One target within range has their senses interfered with such that they have trouble balancing. Should they attempt to fly, climb ladders, or otherwise climb above ground level, they will find each step they take bringing them back closer to the ground, rather than in the direction they desired.

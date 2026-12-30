@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Necropolis 2
+stats:
+  Creation Cost: '+250s, +5 Spiritual Motes of upgraded faith or alignment from Priestly Sanctuary (evil)'
+  Output: Restores all troops in your party to life that perished last turn as Zombies
+  Special Output: Restores all troops in your party to life that perished last turn as Zombies
+  Upkeep: 20s, 1 Paper, 1 Spiritual Ritual of initial faith/alignment
+  Special Costs: 20s, 1 Paper, 1 Spiritual Ritual of initial faith/alignment
+  Toughness: 5
+  Repair Cost: 80s

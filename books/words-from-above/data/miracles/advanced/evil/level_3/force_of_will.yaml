@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Force of Will"
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "Self"
+  Duration: "5 minutes / until used"
+  Gesture: "Touch both hands to head"
+  Verbal: "“Spirits at my command strengthen my words.”"
+description: |-
+  This miracle makes the next level-based miracle cast by the priest act at one level higher.

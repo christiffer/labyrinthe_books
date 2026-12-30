@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Hospitaller
+description: |-
+  Hospitallers are Pure Priests who have taken further vows to completely forego all forms of violence, and thus gain 6 spirits per level. They may never wield any form of weapon, even purely spiritual, and may never use any sort of damaging miracle. Their entire life is dedicated to trying to prevent violence, and a Hospitaller who willingly accepts combat and violence should be judged very harshly indeed by the referee. If a Hospitaller is found not to be actively seeking to prevent violence at every opportunity, they will lose their Hospitaller status and become a pure priest.
+
+  Hospitallers must be goodly in alignment and if they ever cease to be goodly through their own action (including a single Black Mark) they become pure priests.
+restrictions:
+  - May never wear any physical armour
+  - May never use any weapon
+  - May never use a shield
+  - Gains O skill for casting
+  - Gains E skill at 3rd level at allow either hand to become the main casting arm
+  - 'Maximum Armour Class: 7'
+  - Base 6 spirits per level
+post_8th: |-
+  Hospitaller priests develop in the same way as other pure priests. There are certain post-8th level abilities available specifically to Hospitallers.

@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Sword Legend
+prerequisite: You are in the Warrior bracket.
+description: |-
+  You begin with two additional sellswords, which will always have the stats of the highest ranking troop available to hire from the Hiring Hall (your choice if tied). When one or both of these sellswords is slain, a new one joins your party at start of the next Main Turn in the City (so that you have 2).

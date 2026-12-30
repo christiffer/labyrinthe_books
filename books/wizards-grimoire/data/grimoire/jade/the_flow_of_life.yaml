@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Flow of Life
+stats:
+  Level: 3
+  Colour: Jade
+  Range: Touch both recipients
+  Duration: Max 1 minute
+  Verbal: "“Let the vibrance of life flow between thee.”"
+description: |-
+  **Description:** The spell forms a link between the two recipients, allowing injuries to be transferred between them. This functions in a similar manner to Empathic Healing, allowing wounds to be transferred from one target to the other. For each point of damage healed, 2 points is suffered. A maximum of 1 point of damage may be healed each second, meaning a maximum of 60 life can be healed over the spell’s duration. TBLP and locational damage may be healed at the same time.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wooden Horse
+stats:
+  Difficulty Level: 5
+  Cost per dose: 180G
+  Ingredients: Sherbet Ambrosiac, Berberis Berries
+description: |-
+  Maker must also have Discern and Make Healing Potion skills. When drunk this potion cures
+  6 tblp as per a 6pt healing potion. However 5 minutes later the drinker suffers 18 tblp of
+  poison damage. This potion does not discern as a poison, as only the reaction with certain
+  elements of the digestive system converts it into one. It is not a 6pt tblp Cure for the
+  restrictions of characters such as neuronicists or monks.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to all Informational Spiritual Effects"
+stats:
+  Available To: "ALL"
+  Cost: "+60pts"
+description: |-
+  From Immunity to Informational Miracles: Is now immune to spiritual informational effects, such as discern nature of wounds. Rec Spirit still gives yes/no answer. Does not grant immunity to Spiritual Sight would stop any information from being gathered in such a way.

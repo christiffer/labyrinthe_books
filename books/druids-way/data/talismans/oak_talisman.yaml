@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Oak Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The owner may stack up to two Barkskins on themselves, only one of which may be permanent. This would also allow the stacking of Weathered Barks if the evocation is known.

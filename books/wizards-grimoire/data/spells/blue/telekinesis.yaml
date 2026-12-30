@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Telekinesis"
+stats:
+  Level: 3
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "5 Minutes or until movement completed, whichever shorter"
+  Verbal: "“Sylphs of air I conjure thee telekinesise that... to there”"
+description: |-
+  **Description:** This spell will move one object as directed by the caster. The force of the telekinesis equals the force the referee can exert with one hand. It cannot be used to wield a weapon effectively. It cannot pick up objects that contain a spirit. Only one Telekinesis may be cast upon one object or by a wizard at any one time.

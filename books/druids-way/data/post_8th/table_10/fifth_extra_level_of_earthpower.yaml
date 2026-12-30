@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fifth Extra Level of Earthpower"
+stats:
+  Cost: "+65pts"
+  T: 10
+  Available To: "Arch druid, Devout Druid"
+description: |-
+  Gains 1 levels worth of EP. If this would be less than 4, this ability instead grants +4 EP. Must have purchased Fourth Extra Level of Earthpower before buying this.

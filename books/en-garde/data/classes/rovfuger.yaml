@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Rovfuger
+description: |-
+  Rovfugr glory in the rush of conflict and are always seeking to prove themselves. Their name in their native tongue now left behind on the old world meant 'Hawk of War', and it is this light springing step style of combat which exhilarates them so. Always seeking challenge in combat, a Rovfugr will never back down from a fight (they must be able to affect the opponent - otherwise it is not considered a fight) unless supernaturally forced to do so, and should they willingly admit that another is better than them in combat or refuse to fight an opponent they can harm, then they suffer a -2 to their dexterity armour class in shame (as a 'curse of conscience') until the end of the adventure.
+
+  Rovfugr often live their lives as a shooting star, full of glory but ultimately leading to an early death. In game terms this means that if there is a fight in which a Rovfugr can usefully contribute, even if only blocking blows aimed at their colleagues, then they should always be involved. They should be amongst the last to leave a combat, and should always act as a rear guard if the party is fleeing an opponent or stand out on point if engaging a new enemy.
+
+  In case the above is not clear should a Rovfugr willingly leave any combat in which they can affect the opponent, they suffer a -2 DAC curse of conscience until the end of adventure.
+
+  Referees are expected to judge Rovfugr who do not enter every fight and stay until the finish very harshly - regardless of chances of survival.
+
+  Rovfugr will not use unarmed combat; to fight is to use weapons, brawling lacks grace and skill in their eyes. Only play a Rovfugr if you are willing to die. A lot.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
+    rows:
+      - [1, 30, 10, O, ""]
+      - [2, 33, 11, E & H, DAC 1]
+      - [3, 36, 12, Weapon Mastery O class weapon, ""]
+      - [4, 39, 13, B, War Cry 1/4 levels]
+      - [5, 42, 14, "", DAC 2]
+      - [6, 45, 15, "", ""]
+      - [7, 48, 16, Specialist Skill, "Burst of Strength 1/4 levels\\\nDAC 3"]
+      - [8, 51, 17, Specialist Skill, DAC 4]
+    after: |-
+      A Rovfuger’s maximum armour class is 9. They may only be Duidoin and may never wear armour.
+  - title: Rovfuger Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [+6/2 Stamina, Weapon Mastery]
+      - [Athletic Training, Enhanced Reflexes]
+      - [Forearm Parry, War Cry]
+      - [+2 Weapon Mastery, ""]
+    after: |-
+      +2 weapon mastery may only be taken in the weapon chosen at 3rd level.
+post_8th: |-
+  Rovfuger may buy abilities as per 2nd Class Monk\
+  Rovfuger may buy abilities as per Warrior Subclass.\
+  Rovfuger may buy abilities as per 1st Class Budoka one table later (e.g. they must be table 10 to buy a table 9 ability).

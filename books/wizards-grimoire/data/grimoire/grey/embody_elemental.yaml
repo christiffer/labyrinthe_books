@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Embody Elemental
+stats:
+  Level: 14
+  Colour: Grey
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“...(A)... of ...(B)... share my form and grant me thy power!”"
+description: |-
+  **Description:** The wizard may embody an elemental 6 that they have just summoned, this grants the following powers and no others:
+
+  The ability to shift at will as the appropriate elemental. The elemental sight possessed by the elemental.
+
+  There are several disadvantages of embodying elementals as detailed below:
+
+  - If the elemental is dispelled, destroyed or removed in any other fashion the caster dies.
+  - If the Embody Elemental glyph is dispelled the Caster and Elemental die as the elemental materialises in the same space occupied by the caster.
+  - If an elemental touches the wizard the wizard and the elemental vanish as they negate each other. The wizard's body will never be seen again.
+
+  **Note:** Embodying an elemental does not grant immunity to spiritual effects in any manner, or any ability bar those listed above.

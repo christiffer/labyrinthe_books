@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Disrupt Essence
+stats:
+  Level: 7
+  Colour: Grey
+  Range: 20'
+  Duration: Instant
+  Verbal: "“By the power of the elements I strike thee... Disrupt Essence.”"
+description: |-
+  **Description:** Inflicts 24/4 magical damage (8 Hits) to any creature harmed or destroyed by Dispels, regardless of all armour class. Half-effect Dispels halves the damage inflicted. It has no effect whatsoever on other targets.

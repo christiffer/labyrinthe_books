@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Marked by Summer
+description: |-
+  It is common for Druids to understand how Summer effects the natural world, how it changes plants and animals, how the scorching heat can be a weapon or how the blessed sun can be used to grow crops. Those closest to it begin to understand why these things happen and how to draw from them.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      Gains immunity to the adverse effects of natural heat (e.g. sunstroke).\
+      Summer’s Touch 1/day – Can remove an ongoing freeze, or similar cold based effect. Takes 10 seconds concentration.
+  - stage: Two
+    cost: "+80"
+    table: 5
+    effects: |-
+      Summer’s Strength – Gains +3/1 Life\
+      Summer’s Touch will now grant the recipient Immunity to Freeze for the next 5 minutes.
+  - stage: Three
+    cost: "+90"
+    table: 7
+    effects: |-
+      Summer’s Strength, now grants +6/2 life (total)\
+      Gains a second innate of Summer’s Touch\
+      May now buy innates of advanced Summer Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innates of Summer’s Touch at 40 points each, max 2.

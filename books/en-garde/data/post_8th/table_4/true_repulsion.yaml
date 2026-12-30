@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "True Repulsion"
+stats:
+  Cost: "40pts"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  Repel Good / Evil Spirit now becomes Repel Good / Evil – affecting even creatures without spirits

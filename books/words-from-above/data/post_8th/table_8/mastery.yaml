@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mastery"
+stats:
+  Available To: "Major Sphere Dominion (May not acquire Self-Mastery)"
+  Cost: "60pts"
+description: |-
+  For 6 TBLP the priest may infuse any spoken command with power so that it is considered as if the target is Spiritually Mastered for that command only, at 1 level of effect – i.e. only 1st level characters and creatures are affected. Additionally, they must be capable of understanding his words. The effects of this command last at most 5 minutes, or until the command is fulfilled, whichever is less. During this time they do discern as Spiritually Mastered, and are freed by Spiritual Freedom.

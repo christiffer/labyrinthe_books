@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Artificer
+description: |-
+  Craftsmen by nature, Artificers understand how things are made. Be it soaring towers, glorious statues, or fine armour, they excel in building, creating and breaking. In these harsh times when people are driven to adventure, Artificers tend to use their talents to deal with statues, hunt hidden tunnels, and seek out the greatest of treasures.
+
+  Artificers can only wear master crafted armour, but it can be of any type. They may only be Ggrutuck or Dwarves. Ggrutuck use the life scale below, and Dwarves have life as a Dwarven Pathfinder.
+
+  The extra PAC gained represents an Artificer’s ability to work on their armour and ensure that it fits perfectly. As such, the bonus PAC only applies while wearing armour.
+tables:
+  - title: Ggrutuck Life Points
+    columns: [Level, Total Body, Per Location, Bonus PAC]
+    rows:
+      - [1, 26, 0, 0]
+      - [2, 29, 10, 0]
+      - [3, 32, 11, 1]
+      - [4, 35, 12, 1]
+      - [5, 38, 13, 2]
+      - [6, 41, 14, 2]
+      - [7, 44, 15, 2]
+      - [8, 47, 16, 3]
+  - title: Skills and Abilities
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O + U skill, Bandaging Skill]
+      - [2, MP Skill, One standard skill]
+      - [3, E skill, One standard skill]
+      - [4, H Skill, ""]
+      - [5, B Skill (Not Dwarves), One standard skill]
+      - [6, "", One standard skill]
+      - [7, "", One specialist skill]
+      - [8, '\-', One specialist skill]
+levels_note: |-
+  An Artificers maximum armour class is 7.
+
+  In addition to choosing from the specialist scout skills, an Artificer may take +6/2 life stamina training, Smithing (both as Warrior abilities) and Weapon Mastery MP weapons as Specialist Skills.
+post_8th: |-
+  Artificers progress as a 1st-Class Pathfinder.

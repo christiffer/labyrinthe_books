@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Warden of the Seasons Talisman"
+stats:
+  Cost: "50 pts"
+  Available to: "Members of the Wardens of the Seasons Conclave"
+description: |-
+  Gains the Spring, Summer, Autumn or Winter Talisman as relevant to the current season.

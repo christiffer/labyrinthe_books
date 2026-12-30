@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Necromancy
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Evil", "Taint Spirit"]
+  - ["3sp", "Evil", "Bind Zombie Spirit"]
+  - ["3sp", "Evil", "Extend Control"]
+  - ["3sp", "Evil", "Repel Life"]
+  - ["4sp", "Neutral", "Reveal Undead Name"]
+  - ["4sp", "Evil", "Paralysing Touch"]
+  - ["4sp", "Evil", "Animate Greater Zombie"]
+  - ["5sp", "Good / Evil", "Reveal Undead Name"]
+  - ["5sp", "Evil", "Summon Haunt"]
+  - ["5sp", "Evil", "Freezing Touch"]

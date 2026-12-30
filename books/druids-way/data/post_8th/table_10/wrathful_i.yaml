@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wrathful I"
+stats:
+  Cost: "+50pts"
+  T: 10
+  Available To: "First Class Forest Guardian"
+description: |-
+  From Nature's Wrath. Max Dam Quin using a weapon in ONE hand (the other hand may not be wielding a weapon) which has a Cudgel evocation cast upon it. This only applies to weapons empowered by a temporary version of the Cudgel evocation, not with permanently Cudgelled weapons (such as that granted by the Birch Talisman).

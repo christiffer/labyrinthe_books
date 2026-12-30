@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elementalist"
+stats:
+  Available To: "1st Class 1st Colour Grey Wizard"
+  Cost: "100pts"
+description: |-
+  Now gains one specialist slot in each 'Elemental' colour of magic: Red, Green, Blue, Brown, White and Black.
+
+  This slot may be filled by any Advanced Grimoire spell of the appropriate colour, though the spell may be learnt with points, costing 10pts+5pts / mana point. It may be filled via any other method, e.g. Teaching Scrolls.
+
+  May not acquire Over the Rainbow (below). These spells learnt may not be of an opposite colour should another colour be held.

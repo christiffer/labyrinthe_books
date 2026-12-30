@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sheet of Ice"
+stats:
+  Level: 7
+  Colour: "White"
+  Range: "20' Radius"
+  Duration: "Instant"
+  Verbal: "“Mighty powers of cold freeze the ground around me! Sheet of Ice”"
+description: |-
+  **Description:** All creatures within 20', excluding the caster, are affected by a Slip spell, as above.

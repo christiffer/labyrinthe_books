@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Renewing Life (2)
+note: You have Jade as a colour or are a Jade magical creature
+stats:
+  Creation Cost: +100s, +1 Jade Magical Ritual from Wizard Tower
+  Output: Your troops ignore the first point of wear they would receive until the next Main Turn upkeep
+  Upkeep: 40s, 1 Jade Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

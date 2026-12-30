@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Kensai / Blade Master
+description: |-
+  The Kensai once came from the East, mystical masters of the Blade who have dedicated themselves to the use of the sword. The style and excellence of the Kensai’s arts has, over the last generation, filtered through to the West – Many of the Warrior Academies and Training Schools specialise in the harmony between man and blade. The schools and training only exist in the Empire at present thus only Humans from the Empire or Amlesians may take this class, e.g. not Humans from Ishma, or the Baronies.
+
+  Many proponents of this art keep the name of Kensai to honour the great art – others seeking to move with the times in the West call themselves Blade Masters. The stats are identical however.
+
+  A Kensai must choose one particular sword to be proficient with. This may be the No-Dachi (Two Handed), Katana (Bastard), or Wakizashi (Short). A Kensai may only use a sword in each hand if the chosen weapon is a Wakizashi. For game purposes, any one-handed sword is a Wakizashi.
+
+  A Kensai will only ever use this weapon, hands, a dagger or bo-sticks. The chosen weapon will always be used in preference.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, DAC]
+    rows:
+      - [1, 26, 9, O & B*, ""]
+      - [2, 29, 10, E, 1]
+      - [3, 32, 11, "", 1]
+      - [4, 35, 12, Weapon Mastery +1, 2]
+      - [5, 38, 13, "", 2]
+      - [6, 41, 14, "", 3]
+      - [7, 44, 15, Ki Strike 1/4 levels, 3]
+      - [8, 47, 16, Weapon Mastery +2, 4]
+    after: |-
+      A Kensai’s maximum armour class is 8. A Kensai cannot ever use a shield and can only ever wear light armour.
+
+      \*B skill is only gained should the chosen weapon be Katana or No-Dachi – But in either case the Kensai cannot inflict Double until 3rd level is reached.
+
+      Weapon Mastery is in Chosen Weapon only.
+
+      **Ki-Strike:** For the next 5 minutes this allows the Kensai to inflict either Magical or Spiritual damage with his Chosen Weapon. The skill is such that if spiritual damage is chosen it may harm spiritual only creatures, much as if a Priest was dealing the blow.
+post_8th: |-
+  Kensai may buy abilities as per Kensai.\
+  Kensai may buy abilities as per 2nd Class Warrior.\
+  Kensai may not learn any weapon skill not related to their weapon of choice.

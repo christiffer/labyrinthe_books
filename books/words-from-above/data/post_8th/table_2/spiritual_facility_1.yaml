@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Facility 1"
+stats:
+  Available To: "ALL"
+  Cost: "100pts"
+description: |-
+  No damage casting miracles from 1st to 4th level.

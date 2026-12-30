@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Drizzle's Water of Life
+stats:
+  Level: 2
+  Colour: Green
+  Range: Touch bottle / container
+  Duration: 5 Minutes
+  Verbal: "“May the Dragon of Water - touch his favour upon this water of life.”"
+description: |-
+  **Description:** This spell transforms 50ml (or more) of water such that it acts as a single dose of 6 TBLP healing potion, if drunk within the duration. Note that the water is magically enchanted, e.g. for the purposes of Monk magic use restrictions and priestly use of spiritual powers.

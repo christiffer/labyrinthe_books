@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Verdant Grove
+officers:
+  - "Founding Druid: Triek Marrowmud"
+description: |-
+  Triek believes that the power of the Verdant Grove, that of mother nature, the rivers, and spring is ready to flow forth into Primus in the form of a druid’s circle, which any druid can call upon. Druids of this conclave focus on drawing upon the healing powers of nature to heal their companions to aid them in their tasks.
+sections:
+  - label: EVOCATION LIST
+  - label: Evocation List
+    table:
+      columns: [Level, Evocations]
+      rows:
+        - [1st, "Control Animals, Joining"]
+        - [2nd, Slow Poison]
+        - [3rd, Druidic Heal]
+        - [4th, "Cudgel, Neutrality to Animals, Neutrality to Plants, Resist Cold, Resist Fire"]
+        - [5th, Cure Disease]
+        - [8th, Slow Healing]
+        - [10th, "Druidic Total Heal, Breath of Life"]
+  - powers:
+      - title: "Talisman: Acorn of the Grove"
+        stats:
+          Notes: This talisman may be purchased by druids of the Verdant Grove Conclave.
+          Cost: 75 points
+        description: |-
+          Can empower an acorn with an unenhanced druidic “healing” evocation. The EP for this evocation cannot be regained while active, and this takes 1 minutes concentration.
+
+          If the druid falls unconscious due to damage while the Acorn is in their possession the evocation kicks in. Evocations remain in the acorn for a max of 15 minutes.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Conflagration (2)
+note: You have Red as a colour or are a Red magical creature
+stats:
+  Creation Cost: +100s, +1 Red Magical Ritual from Wizard Tower
+  Special Output: Red Ritual Strike 3
+  Upkeep: 40s, 1 Red Magical Mote
+  Special Costs: 40s, 1 Red Magical Ritual
+  Toughness: 4
+  Repair Cost: 80s

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: One of the Old Faith
+retained: true
+description: |-
+  Pre-requisites – Respect the ancient druidic traditions and the memory of Dia. Those without a spirit may join this faith.
+
+  Restrictions – gains purest self defence restriction vs druids and other members of the old faith.
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - |-
+            Benefits – Benefits from a perm Barkskin granting +2 innate PAC
+
+            Druidic Heal 1/day

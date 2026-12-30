@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Wings of Darkness"
+stats:
+  Level: "2sp"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Open hands in a giving gesture"
+  Verbal: "\"…sent on the Wings of Darkness by these evil spirits…\""
+description: |-
+  This miracle will allow the caster to turn a Causing tree or Sphere miracle up to 6th level that they currently have ‘hanging’ into a ranged attack. Must possess Lesser Wings of Darkness.

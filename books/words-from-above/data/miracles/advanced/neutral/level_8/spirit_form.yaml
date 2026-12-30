@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spirit Form"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Self only"
+  Duration: "5 minutes"
+  Gesture: "Raise arms above head"
+  Verbal: "“Spirits aid me now in my time of need, my physical form is too vulnerable for this task, so come now unto me and twist my body, let the physical and magical pass unhindered and let my spirit's true nature shine forth... Spirit Form!”"
+description: |-
+  The caster of this miracle is now only influenced by spiritual effects and damage, though physical barriers still block his motion. A Good or Evil version of this miracle is available also as a 8th (10sp) miracle. This miracle affects the undead.
+
+  40pts Tb 9: Post 6th Undead Multi-race may now cast the Evil version of this miracle as a 7th (8sp) miracle and post 6th Angel of War / Mercy Multi-race may now cast the Good version of this miracle as a 7th (8sp) miracle.
+
+  NOTE: In both cases Spirit Form still counts as a 10sp miracle for the purpose of purchasing the miracle and this reduction may not be accumulated with any other reduction, such as that from Embody Wight Spirit (see below).

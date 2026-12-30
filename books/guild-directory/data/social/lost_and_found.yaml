@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Lost and Found
+officers:
+  - Guild Head Rose
+sections:
+  - description: |-
+      Ethos
+
+      The Weave Has Many Threads- Understand that there are innumerable paths to walk; in different lives you have walked different paths. In one life you may walk the same path as those you currently oppose.
+
+      Understanding is Not Condoning - look to understand the motivation behind those who act against you. You should endeavour to recognise which parts of this are born of choice, necessity or circumstance.
+
+      Find The Astray - people wander away from society. Some do so to find their true path, while others do so for the world has failed them. Give both a guiding hand.
+
+      Do Not Become Lost - Walk the path set for you, without concern for seeming erratic, odd, or bizarre.
+
+      In many ways an “anti-social” Social Guild, the Lost and the Found are a bunch of misfits and hermits that usually try to keep a mostly perfunctory relationship with the rest of creation. They started off as Yeomenry keeping abreast of relationships that spanned lifetimes, literally, with members keeping tabs on each other as they returned from death with fresh outlooks as well as their old ones.
+
+      Far more likely to advise a chosen hero than take on the mantle themselves, they find themselves called in equal parts to hide away in shacks on the edges of civilization and to wander in vast crowds.
+  - label: PRE-REQUISITES
+    description: This guild is primarily for Yeomenry or those with similar Rebirth-related abilities, but anyone can join.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          All guild members gain kin with each other on adventure.
+
+          Lost: If out of real world sight for 5 minutes is considered to have safely left the adventure and returned to Sweethaven.(Cf Loner)
+
+          Found: 1/day may find a single use item of a standard spell of up to 4th level or standard miracle of 3rd level. They can give this item to anyone with the appropriate utilise so it isn't restricted by the finder's alignment or colours.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          Kin from basic tier becomes True Kin. Gains a second Lost innate, and Lost can now be used as a pass unknown. Gains a second Found innate, and Found can now be standard spells up to 6th, and miracles up to 4th.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

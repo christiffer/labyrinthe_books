@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuro-Planar Vortex"
+stats:
+  Range: "See below"
+  TBLP: "18"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  The user is transported to the corresponding point on a different plane. This plane must be one of which the user is ‘aware’, either having travelled to before on that adventure or with sufficient information to do so at the ref’s discretion. It is possible for the user to take others with him, but difficult: each willing person touching the user may be transported, but the user takes casting damage for each one separately. Creatures without minds are considered objects and must be fully carried to be transported, while creatures specifically immune to neuronics disrupt the power of the vortex and cannot be transported at all. This ability does not allow the user to travel to a specific part of a given plane.

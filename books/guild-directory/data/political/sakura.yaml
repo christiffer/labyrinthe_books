@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Sakura
+officers:
+  - Guild Head Ganbaru Assistant Guild Head Zaejin
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Any Amlesian who supports the Jade Emperor may join. This includes those of the clans, tribes, Fortunes, Kami etc.
+  - label: ETHOS
+    description: |-
+      Members should be seeking to encourage their clans/tribes or others to join the Accord/treaty and ensure the stability of the treaty under the guidance and advice of the Kotei.
+  - label: RESTRICTIONS
+    description: |-
+      Action against the emperor or outlawing results in immediate expulsion from guild and you cannot re-join unless you have cleared your honour by Seppuku or with the Kotei
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Loyalty to the Jade Emperor – If the individual does not have a status within the Jade Empire (EG is a Thun) then membership of the guild means most people Loyal to the Empire will treat them with civility and courtesy.
+          - Honour the Dragon – At the start of the day can choose to gain + 2 MAC vs one Elemental colour of magic, but – 1 vs the opposite colour. If Grey is chosen only 1 MAC is gained, but no mac is lost vs other colours. 3 days either side of the Thanks to the Dragons (10th December) the gains, and loses, are doubled.
+          - I will honour the Code 1/day – As Discipline.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Blessing of the Fates – At the start of the day can choose to be blessed by Amlalt and gain + 2 SAC vs Evil, or Avral and gain + 2 SAC vs Good, or they may choose the Twins as a whole and gain + 1 SAC vs all alignments. 3 days either side of the Day of Fates (27th September) these benefits are doubled.
+          - Call to the Dragons 1/day with 30 seconds prep can cast a handbook spell of the same colour as the Dragon chosen for Honour the dragons.
+          - I will honour the code when used also grants the benefits of a War Cry.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - I will honour the code now gains benefits as per a mobility in addition to its normal benefits, but applies vs all powerbases.
+          - Honour of the dead Gains fated hero as tables, if owned then gains undecided destiny. Three days either side of the Birth of the Celestial Emperor (7th October) a member may instead choose to gain the Celestial Emperors blessing which means their first death of the day will cost 5% less res chance (if ressed on dungeon) providing the resurrection is begun within 15 minutes of death.
+          - Blessing be upon the Jade Emperor – The 1st time a day it is required the member gains live to minus 6 that also applies to crits. This live to minus is magical or spirit chosen at the battleboard. 3 days either side of the Emperors Birthday (4th January) the live minus is ‘Mantic.
+  - label: Guild Statuses
+  - label: The Dragon’s Chosen – Guild Status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "100\\\nTable 5"
+          - "**Respect of the Dragons**\\\nStage One"
+          - |-
+            - I have honoured the Dragons and they accept me: No longer suffers negative MAC vs the opposite colour. If Grey was chosen the MAC applies vs all colours.
+            - I respect you all: 1/day with 5 minutes prayer can change the chosen dragon for “Honour the Dragon”.
+            - After 30 seconds talking to an Amlesian individual is aware if they support the treaty or not. This is a physical information effect, but if an individual is immune to physical info effects then it cannot be determined either way.
+        - - "+ 75\\\nTable 8"
+          - "**Draconic Diplomacy**\\\nStage Two"
+          - |-
+            - Gains an additional innate of Call to the Dragons.
+            - Gains a mantic Major prayer about a clan, individual, group or similar and their position on the “treaty”.
+        - - "+75\\\nTable 9"
+          - "**Honour Amongst Dragons**\\\nStage Three"
+          - |-
+            - Can use 2 innates of Call to the Dragons to cast an advanced spell of the chosen colour up to the characters table post 8th.
+            - Can use “I will honour the Code” on a fellow guild member within 20ft if desired.
+            - **A second Dragon can be chosen when using Honour the Dragon; this does benefit from stage 1 of this** status. However opposite colours cannot be chosen.

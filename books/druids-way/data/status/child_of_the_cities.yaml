@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Child of the Cities
+description: |-
+  A new breed amongst Druids. Those that have forsaken the ancient places and turned from the forests. These use their powers to hold back nature, to keep the cities safe from the ravages of the world.
+stages:
+  - stage: One
+    cost: 40
+    table: 1
+    effects: |-
+      Cities/Urban areas now count a natural environment for the Druid, however when not in a City/Urban area any ability that requires being in a natural environment has its prep time increased by 30 seconds (to a minimum of 30 seconds). This includes leywalkers finding ley lines, draw on EP and similar.\
+      Gain Shadowing Skill, allowing Tracking to be used in Urban Environments.
+  - stage: Two
+    cost: "+40"
+    table: 5
+    effects: |-
+      Word of the City – When starting a dungeon in a city gains a physical (rumour/gossip) based Greater Communication about what is going on in the city. This may not be useful, or even relevant to what is actually happening on the dungeon.
+  - stage: Three
+    cost: "+50"
+    table: 7
+    effects: |-
+      Rumours about the City 1/day – When in a city may spend 5 minutes away from the party speaking to the locals. Acts as a physical Greater Communication about things the locals might know (e.g. patrol times, who lives where etc.)\
+      May now buy innates of advanced City Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innates of Rumours about the City for 50 points each, max 2

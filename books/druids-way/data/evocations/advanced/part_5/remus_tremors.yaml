@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Remus’ Tremors
+stats:
+  Level: 8/10
+  Range: Self
+  Gesture: Stamp foot
+  Duration: 5 minutes
+  Pre Requisites: Quake
+  Fields: Mountains
+  Verbal: “May the earth tremble beneath my step. Let the ground shake and quake.”
+description: |-
+  **Notes:** Causes the ground within 10ft of the caster to tremble and shake. Anyone walking on the ground that is not benefitting from a Walk on Earth (or similar) is unable to stand (this does not include the caster). Neuro-Balance or Stability grant immunity to this. Should the caster leave the ground for any reason the evocation ends. At the ref’s discretion this may be used to cause damage to weak structures.

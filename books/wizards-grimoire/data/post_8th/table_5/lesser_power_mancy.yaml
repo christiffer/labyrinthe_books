@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Lesser Power Mancy"
+stats:
+  Available To: "Elysian Vivomancer"
+  Cost: "60pts"
+description: |-
+  May now cast published spells and miracles of up to 6th level ’mantically, from 4th.

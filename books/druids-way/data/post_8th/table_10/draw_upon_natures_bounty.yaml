@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Draw Upon Nature's Bounty"
+stats:
+  Cost: "60pts*"
+  Max: 2
+  T: 10
+  Available To: "First Class Druid or High Druid"
+description: |-
+  1/day while in a natural environment may perform a 5 minute ritual drawing upon nature's power. At the end of this time regains X Earth power, however suffers 3X tblp (e.g. to regain 10 EP costs 30 life). May not meditate or regain Earthpower by any means for the next 3 hours. A maximum of 20 Earthpower can be regained in this way. If the ritual is interrupted the innate is lost and the life still suffered.

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Duellist
+description: |-
+  The Duellist is an extravagant warrior in the style of the three musketeers. He should at all times be seen in the floppy hat, silk shirt and breeches which were virtually their trademark, or other suitable and impressive costume. He must role-play his excessive lifestyle to the full and at all times must be obsessed with duelling, carousing and being loudly flamboyant, if not in manner then in his fighting prowess.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC, Weapon Skills]
+    rows:
+      - [1, 28, 9, "", O (Sword and Dagger only)]
+      - [2, 33, 11, "", E (Sword and Dagger combination only)]
+      - [3, 38, 13, 1, H (Dagger only)]
+      - [4, 43, 14, 1, ""]
+      - [5, 48, 16, 2, Weapon Mastery (Sword or Dagger only)]
+      - [6, 53, 18, 2, ""]
+      - [7, 58, 19, 3, Specialist Skill]
+      - [8, 63, 21, 3, Specialist Skill]
+    after: |-
+      The maximum AC of a Duellist is 9. They may only wear light armour and may never acquire the ability to wear anything heavier. They may not use shields.
+
+      Only Humans may be Duellists and they may be of any alignment
+  - title: Duellist Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [+6/2 Stamina, Weapon Mastery]
+      - [Unarmed Combat, Enhanced Reflexes]
+      - [Forearm Parry, Relaxed Fall]
+      - [Athletic Training, +2 Weapon Mastery]
+      - [War Cry, ""]
+    after: |-
+      The +2 Weapon Mastery must be taken in the weapon chosen at 5th level.
+post_8th: |-
+  Duellists may buy abilities as per Duellist.\
+  Duellists may buy abilities as per Warrior Subclass.\
+  Duellists may buy abilities as per 2nd Class Monk up to Table 4 (275pts table) but may not buy Monk Order specialist skills.

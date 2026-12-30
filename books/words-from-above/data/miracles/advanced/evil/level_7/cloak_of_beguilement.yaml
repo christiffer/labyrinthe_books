@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cloak of Beguilement"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "Self"
+  Duration: "5 minutes"
+  Gesture: "Hug Self"
+  Verbal: "\"Spirits of Darkness I draw thee here! Let all before me know my power!\""
+description: |-
+  For the duration any person looking at the caster suffers from the effects as if a Beguile miracle had been cast upon them. The effect of the beguile end when the miracle ends. This miracle will only affect targets of a lower level than the caster.

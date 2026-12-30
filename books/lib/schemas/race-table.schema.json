@@ -18,38 +18,7 @@
       "type": "string"
     },
     "entries": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "available",
-          "cost",
-          "description"
-        ],
-        "properties": {
-          "index": {
-            "description": "The index term, where the source gives one. \"!\" separates levels.",
-            "type": "string"
-          },
-          "available": {
-            "description": "Who can buy it.",
-            "type": "string"
-          },
-          "cost": {
-            "description": "Points. A string for costs with notation, e.g. \"40*\" or \"+50\".",
-            "type": [
-              "integer",
-              "string"
-            ]
-          },
-          "description": {
-            "description": "Markdown.",
-            "type": "string"
-          }
-        }
-      }
+      "$ref": "ability-table.schema.json"
     }
   }
 }

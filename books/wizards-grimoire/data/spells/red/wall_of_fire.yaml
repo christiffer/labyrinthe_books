@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wall of Fire"
+stats:
+  Level: 4
+  Colour: "Red"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Salamander of fire I conjure thee, build for me a wall of fire”"
+description: |-
+  **Description:** By casting this spell the wizard creates an opaque wall of fire that stretches from wall to wall and floor to roof, to a maximum of 40' in any direction. Any player breaking through the wall of fire will take 12 points damage to total body life points and 2 to each location. A monster will take 4 hits. Only MAC may be applied versus this damage. It is not possible to see through a wall of fire. A Wall of Fire cannot be cast within 2 paces of another wall of fire. If they are created too close both are negated. Any creature remaining within a Wall of Fire for over 10 seconds takes an Ignite [Touch] to all equipment carried.

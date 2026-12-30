@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Warding
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Neutral", "Remove Rune of Power"]
+  - ["2sp", "Good", "Repel Undead"]
+  - ["2sp", "Neutral", "Halt Undead"]
+  - ["2sp", "Neutral", "Set Ward"]
+  - ["2sp", "Neutral", "Runed Ally"]
+  - ["2sp", "Neutral", "Enhance Rune of Power"]
+  - ["3sp", "Good", "Repel Evil Spirits"]
+  - ["3sp", "Neutral", "Spiritual Watching"]
+  - ["3sp", "Neutral", "Strengthen Ward"]
+  - ["3sp", "Evil", "Repel Life"]
+  - ["4sp", "Neutral", "Armour of the Spirit World"]
+  - ["4sp", "Neutral", "Protection From Neutral"]
+  - ["6sp", "Good", "Stronghold of Goodness"]
+  - ["6sp", "Neutral", "Greater Spirit Shield"]
+  - ["6sp", "Neutral", "Bar Spirit"]
+  - ["6sp", "Evil", "Stronghold of Hatred"]

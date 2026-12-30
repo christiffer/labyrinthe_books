@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mystical Rages"
+stats:
+  Cost: "60 pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Any form of Rage, e.g. Cold, Berserk etc, that offers a % reduction, now applies versus magic.

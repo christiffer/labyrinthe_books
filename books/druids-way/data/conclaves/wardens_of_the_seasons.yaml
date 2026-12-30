@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Name, Level, Name, Level]
+rows:
+  - ["Predict Weather", 1, "Resist Cold", 4]
+  - ["Create Water", 1, "Resist Fire", 4]
+  - ["Spark", 2, "Slumber of the Trees", 4]
+  - ["Warping", 2, "Conjure Cloud", 5]
+  - ["Barkskin", 2, "Animate Small Tree", 5]
+  - ["Wind Walk", 3, "Gust of Wind", 6]
+  - ["Breeze", 3, "Winter’s Touch", 7]
+  - ["Druidic Heal", 3, "Call Lightning", 8]

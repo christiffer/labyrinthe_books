@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Walk on or through Water (Other)"
+stats:
+  Level: 4
+  Colour: Green
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Undines of water grant this person the power to walk on or through water”"
+description: |-
+  **Description:** See Walk on or through Water (Self).

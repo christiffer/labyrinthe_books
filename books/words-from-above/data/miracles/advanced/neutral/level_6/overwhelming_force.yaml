@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Overwhelming Force"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "Touch"
+  Duration: "See below"
+  Gesture: "Touch target with both hands"
+  Verbal: "“Spirits of power hang now around me and be ready to strike down the weak…”"
+description: |-
+  Once cast, the priest has 30 seconds to touch a spirit with both hands, or the miracle is wasted. If successful, the target suffers the effects of a 20’ Repel, a Knockdown, and a non-level based Halt.

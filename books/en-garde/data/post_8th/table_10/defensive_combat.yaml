@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Defensive Combat"
+stats:
+  Cost: "+250pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  From Enhanced Distancing Combat, granting 12 points off unarmed combat damage, 6 points off O class weapons and 3 points off B class weapons. To use this ability the character must be using a B class weapon held in both hands.

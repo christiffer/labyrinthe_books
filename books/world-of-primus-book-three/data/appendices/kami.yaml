@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+widths: [1, 1.6, 2]
+columns: ["Name", "Title", "Notes"]
+rows:
+  - ["Haiku", "Kami of the Desperate Prayer", "One of the first Host, Haiku has risen to greatness listening to the written prayers of those in the mortal worlds"]
+  - ["Meiru", "Kami of True Purpose", "Dedicated and driven, a beacon of the Jade Code."]
+  - ["Xeng-Yu", "Kami of Life", "Holds mastery over the ability to return the dead to life."]
+  - ["Hang-Fu", "Kami of Death", "Charged with ushering people to a peaceful rest, though in battle capably of slaying all that stand against him."]
+  - ["Ming-Qu", "Kami of the Written Word", "Keeper of the histories and the words of Amles. His power comes over the written language."]
+  - ["Merit-Su", "Kami of Honour", "Guardian of the Heavens Honour, ready to stand against any that would challenge it."]
+  - ["Niang-Ja", "The First of the Shadowed Path", "The First Ninja. Many fear her, most avoid her, but a few follow he steps."]
+  - ["Khuchtei Tamashi", "Celestial Dragon of Granite, Protector of the Gates of Heaven", "A great Dragon of Earth. He ascendant before the formation of the Shadow Bridge. He stands at the gates of heaven to protect it from intruders."]
+  - ["Kojin Zuxian Ritan", "Kami of the Ancestor Returned", "Master of the undead. Those that wish to linger for a short time more in the mortal world offer their prayers to Kojin."]
+  - ["Shenghuo Ritan", "Guardian of Reincarnation", "The guardian of the places within heaven where a soul prepares to be returned to the mortal world. She appears in many guises and different names depending on who is being reborn."]

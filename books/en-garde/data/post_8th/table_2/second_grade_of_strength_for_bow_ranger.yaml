@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "2nd Grade of Strength for Bow"
+stats:
+  Cost: "+70pts"
+  Available To: "Ranger"
+description: |-
+  Only applies when using bow, from 1st grade.

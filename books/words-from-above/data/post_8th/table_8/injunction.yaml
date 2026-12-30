@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Injunction"
+stats:
+  Available To: "Major Sphere Communication (May not acquire Shielded Enquiries)"
+  Cost: "60pts"
+description: |-
+  If a target is altering the results of a communication miracle or spiritual informational effect (e.g. Conceal Lie, Deception, but NOT immunity to informational miracles) then the referee should inform the priest that 'something is wrong' with the answer given.

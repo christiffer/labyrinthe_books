@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Bolt"
+stats:
+  Range: "10’"
+  TBLP: "18"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  In a similar way to Neuronic Penetration, this mental attack assaults the mind of the target. However it is much more potent – the target suffers 24 tblp damage and 24 loc damage to the head (8 Hits to monsters). This ability cannot be used more than once per minute, or it backfires.

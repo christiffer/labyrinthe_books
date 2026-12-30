@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Telekinesis"
+stats:
+  Range: "20’"
+  TBLP: "9"
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  One inanimate object within range is moved by the power of the user’s mind. The force of the telekinesis cannot exceed the amount of force the referee can exert with one hand, so some objects will be too heavy to move. The caster can move the target object as desired for the duration. Only one Telekinesis may be used at a time.

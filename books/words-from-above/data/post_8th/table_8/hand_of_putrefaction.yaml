@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hand of Putrefaction"
+stats:
+  Available To: "ALL Evil"
+  Cost: "75pts*"
+description: |-
+  Destroys one Angelkind by touch per day, costing the user 10 tblp per resistance level to evil spirits of the Angelkind. Should this damage kill the user, they die permanently and can only Rebirth. Damage is only suffered if the target dies.

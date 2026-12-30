@@ -1,16 +1,22 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.22.0/.schema/devbox.schema.json",
-  "packages": [
-    "typst@0.15.0",
-    "pre-commit@latest",
-    "liberation_ttf@latest",
-    "poppler-utils@latest",
-    "yq-go@latest",
-    "typstyle@latest",
-    "yamlfmt@latest",
-    "check-jsonschema@latest",
-    "pagefind@1.6.0"
-  ],
+  "packages": {
+    "typst": "0.15.1",
+    "pre-commit": "latest",
+    "liberation_ttf": "latest",
+    "poppler-utils": "latest",
+    "yq-go": "latest",
+    "typstyle": "latest",
+    "yamlfmt": "latest",
+    "check-jsonschema": "latest",
+    "pagefind": "1.6.0",
+    "libwebp": "latest",
+    "woff2": "latest",
+    "python": {
+      "version": "3.14",
+      "patch": "never"
+    }
+  },
   "env": {
     "TYPST_IGNORE_SYSTEM_FONTS": "true"
   },
@@ -25,11 +31,22 @@
       "check": [
         "pre-commit run --all-files --show-diff-on-failure",
         "STRICT=1 scripts/build.sh",
-        "STRICT=1 scripts/site.sh"
+        "STRICT=1 PDF_DIR=\"$PWD/build\" scripts/site.sh",
+        "STRICT=1 scripts/site.sh --chat-check",
+        "STRICT=1 SITE_DIR=\"$PWD/build/site\" scripts/rules-index.sh"
       ],
       "compare": "scripts/compare.sh $@",
       "generate": "scripts/generate.sh $@",
-      "site": "scripts/site.sh $@"
+      "product": "scripts/product.sh $@",
+      "site": "scripts/site.sh $@",
+      "changes": "scripts/changes.sh $@",
+      "new-book": "scripts/new-book.sh \"$@\"",
+      "magick": "scripts/authoring.sh magick \"$@\"",
+      "source": "scripts/source.sh $@",
+      "proof": "scripts/proof.sh $@",
+      "targets": "scripts/targets.sh $@",
+      "rules-index": "scripts/rules-index.sh $@",
+      "local": "scripts/local.sh $@"
     }
   }
 }

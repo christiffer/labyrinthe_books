@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wind Walk (Other)
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Holds arms outwards and touch target
+  Duration: 5 minutes
+  Pre Requisites: Wind Walk (Self)
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “May the winds carry thee aloft!”
+description: |-
+  **Notes:** Effects as per Wind Walk (Self), including they may not carry anything that is too heavy to be carried normally in 1 hand (this would include another person). May only be cast upon a recipient of the 0 EP evocation “*Joining*”.

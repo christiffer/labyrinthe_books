@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Shield Against the Dark"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Minor Benediction / Major Warding"
+  Range: "Touch"
+  Duration: "15mins/ til used"
+  Gesture: "Touch forehead of target"
+  Verbal: "“Angels of light shield this spirit from the evil influence of his/her/my foes”"
+description: |-
+  This acts as a double-effect (36 points) Spirit Shield but only applies to evil spiritual attacks (including undead touch effects). This miracle does not affect the undead.

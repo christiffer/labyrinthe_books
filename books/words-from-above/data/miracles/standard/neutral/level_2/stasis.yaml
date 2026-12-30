@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Stasis
+stats:
+  Level: "2sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "10’"
+  Duration: "20 seconds"
+  Gesture: "Open palm towards target"
+  Verbal: "\"Stand by my power thou art held!\""
+description: |-
+  The effects of this miracle are as the Halt miracle in most ways except for Range and duration. The only other difference is that a touch is not sufficient to free the target of a Stasis – only actual damage will suffice.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Bildteve Cartographer’s Survey
+retained: true
+description: |-
+  An organisation, of which a society of cartographers is just one of many thinly veiled covers. A covert and secretive band of people who’ve sworn their lives to the cause, they are identified by the circular small glass broach they wear on their chests. Some would say that they report nominally to the Inquisition, but most in the know believe that they tend to act mostly under their own authority and mandate as handed to them by a previous incumbent of the throne. The Inquisition certainly would be hasty to deny any involvement with the group, but then, they would.
+
+  There are no particular joining requirements except the willingness to swear a ritually binding oath of life service to the cause, whatever that may be; once a member, always a member; nobody leaves, except via a ditch. That said, it’s meant that those who have sworn the oath have a powerful unity and bond between them, come from all different walks of life and with a wide array of different talents. There’s no discrimination, no dissent and all know that everyone can be relied on and use their talents for the betterment of the group and whatever or whoever it is they work for.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Player characters may choose to join this group – this replaces their political guild and they may not be a member of any other political guild whilst so doing. They gain tell time and direction, disguise skill and immunity informational effects of their primary powerbase. If outlawed however they lose these benefits, and may never apply any form of immunity to discern outlaw.

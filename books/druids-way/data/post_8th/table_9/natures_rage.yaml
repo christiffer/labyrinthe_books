@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Nature's Rage"
+stats:
+  Cost: "40pts*"
+  Max: 3
+  T: 9
+  Available To: "Forest Guardian"
+description: |-
+  25% Cold Rage as Warrior, but only useable in defence of another Druid or High Druid.

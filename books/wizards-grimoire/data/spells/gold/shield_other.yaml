@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shield (Other)"
+stats:
+  Level: 3
+  Colour: Gold
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“May the Golden Drake shield your body”"
+description: |-
+  **Description:** As Shield (self), but this can only be cast on an ally, as described under the Mark Ally spell described above.
+
+  **Expertise:** May be cast for only 2 mana on allies.

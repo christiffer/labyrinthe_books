@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Bandage Infusion
+stats:
+  Level: 1
+  Range: Touch
+  Gesture: Special
+  Duration: 5 minutes
+  Pre Requisites: Druidic Heal
+  Fields: Autumn, Mother Nature
+  Verbal: “May the strength of the world abide here for a time and may its strength replenish thine own”
+description: |-
+  **Notes:** Caster must tie a bandage around the targets wounded location. After 30 seconds the target will receive 4/4 curing (1 HTK). The bandage must remain tied in place for a full 5 minutes, if removed before that the wound will re-open and the benefits of this evocation will be lost. The benefits of this evocation are cumulative with other published Bandaging abilities, where relevant. This curing is ‘physical’ and can benefit elves etc, but not creatures fully immune to flesh and blood such as Undead and Angelkind.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Dismissal
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Good", "Dismiss Zombie"]
+  - ["2sp", "Good", "Dismiss Skeleton"]
+  - ["3sp", "Good", "Dismiss Ghoul"]
+  - ["4sp", "Good", "Dismiss Mummy"]
+  - ["5sp", "Good", "Dismiss Wight"]
+  - ["6sp", "Good", "Dismiss Vampire"]

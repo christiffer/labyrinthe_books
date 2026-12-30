@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cold Rage"
+stats:
+  Available To: "Warlock"
+  Cost: "65pts*"
+description: |-
+  As per the warrior ability: Gains a 25% reduction in damage suffered, after all other calculations. Cold Rages as standard do not apply against damage suffered from magic.

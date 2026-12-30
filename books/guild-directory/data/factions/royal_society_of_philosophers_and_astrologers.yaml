@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Royal Society of Philosophers and Astrologers
+retained: true
+description: |-
+  Wizards and demonologists and their assistants – they are associated with the bizarre entities thought to be the children of Kerkya, exiled beyond the stars. Restrictions – may not be goodly. Benefits –
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Gains discern demonkind (note this also includes angelkind).1/day may wardpact demons (not angels) at 8th level effect.1/day after a 15 minute appropriate ritual, may add a published grimoire sorcery spell to their list of spells known for a period of 1 hour. They take casting damage as if reading a teaching scroll (i.e. double normal casting damage) unless a sentient being is sacrificed as part of the ritual

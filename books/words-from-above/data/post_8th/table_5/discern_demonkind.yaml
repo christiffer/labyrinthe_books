@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Demonkind"
+stats:
+  Available To: "ALL"
+  Cost: "25pts"
+description: |-
+  Spiritual informational effect that reveal if the target is a Demonkind. 20’ Range Yes / No.

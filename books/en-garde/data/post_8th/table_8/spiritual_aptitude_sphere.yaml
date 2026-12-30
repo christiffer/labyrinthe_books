@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Aptitude “Sphere”"
+stats:
+  Cost: "40pts"
+  Available To: "(1st-class only) Paladin, Grey Knight, Unholy Champion"
+description: |-
+  The character must have purchased at least 2 innates of every miracle on the chosen tree. They may now buy the Priests’ table 6 and table 8 Sphere specific abilities (See Words from Above for specific details) such as Reaching Force, Hopes Shield, or Depraved Cunning.
+
+  This may not be purchased for the character’s “Secondary Sphere” if they should have one.
+
+  If the character later enters the Priest bracket then this counts as their first Major Sphere.

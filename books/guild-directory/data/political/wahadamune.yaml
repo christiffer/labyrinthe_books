@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Wahadamune
+officers:
+  - Guild Head Tarek
+sections:
+  - label: PRE-REQUISITES
+    description: Any Ishmaic Human that is loyal to the confederacy may join. Non-human Ishmaics require the guild masters permission to join.
+  - label: ETHOS
+    description: Wahadamune is a political guild for all Ishmaics. The outlook of Wahadamune is one of unity, it’s members seek to defend the clans and people of Ishma, and the larger world as a whole. Wahadamune is a collective, peoples from all clans come to join and remain members of their mother clan upon joining. Wahadamune also allows membership of any Ishmaic race, so long as they abide by the restrictions. Long have the roaming people of the Ishmaic Confederacy been separate, banded into smaller tribes. Strong family but weaker as individuals. A new power has risen, grown over years uniting those of the confederacy under a single banner, promoting unity against the threats that the world holds against their lands and people; the whole making up more than the sum of their parts.
+  - label: RESTRICTIONS
+    description: Wahadamune is a collective from all clans, you may be a member of Wahadamune and your original clan chosen at creation, or just Wahadamune. Must be Ishmaic to join, you may not join if you are Outlawed or Ostracised within Ishma (however those Outlawed or Ostracised by the Imperial Seers rather than Rainfinders may appeal this decision to the Guild Head). Becoming Outlawed or Ostracised in Ishma may cause you to be cast out, potentially immediately at ref discretion if the crime should be severe enough.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Invoke the Winds Protection 1/day ~ Grants the user the next level of the “Winds”. If the 1st Wind is owned then this grants immunity to magic for 5 minutes.
+          - Stand with the Confederacy 1/day ~ Usable if a fellow member of the Ishmaic confederacy is incapacitated or killed by a foe. Grants +6/2 life and an innate War Cry. The benefits last 5 minutes even if the individual recovers.
+          - Aid of the Clan ~ At the start of the day can choose to gain the aid of one of the Ishmaic Clans as follows:
+            - Galahbhad – Armour is tinkered by the clans armourers, granting immunity to accuracy.
+            - Buladajn – Venoms Whisper 1/day ~ Gains Immunity to poison for 5 minutes.
+            - Benhai – Gains an innate Jump that also grants the benefits of Trap wary
+            - Salahmen – 1/day gains double level of resistance vs magic for 5 minutes
+            - Harazaen – Consume the Curse 1/day – Grants immunity to one Curse, must be used within 2 seconds of the curse being suffered
+            - Rain – Draw on the winds 1/day Takes 30 seconds prep and can act as a standard Elemental spell up to 4th level.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Gains a second choice from 'Aid of the Clan'.
+          - Gains discern Enemy of the Confederacy - 20ft range physical/magical info FX that discerns if a member is an enemy of the Confederacy and a 3 word reason why (eg. is an athfanal, outlawed by rainfinders or citizen of Kaniahbhad)
+          - Legend of the Sands - Grants stacking Live to Minus 6 the first time it's needed. Whilst in this LTM, gains Recuperate and can trigger 'One Last Effort' (both as the Survivor multiclass).
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

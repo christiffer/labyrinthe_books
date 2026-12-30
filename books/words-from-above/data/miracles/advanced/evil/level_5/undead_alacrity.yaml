@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Undead Alacrity"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Touch target"
+  Verbal: "\"Dark Spirits of the Netherworld grant this creature thy watching!\""
+description: |-
+  This miracle only affects Undead. If the creature previously had a movement restriction, e.g. Zombie half speed, it is removed. If they did not then they gain +1 weapon mastery. They additionally gain 6HTK, if a player character +18tblp. This extra life will stack with any other temp life, bar itself.

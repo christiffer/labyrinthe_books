@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cage Of Light"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal"
+  Range: "20’"
+  Duration: "90 seconds"
+  Gesture: "Point both hands at target"
+  Verbal: "“Angels of truth, grant this poor corrupted undead spirit the shelter of thy wings for a while, and gentle the suffering it undergoes at the hands of darkest evil!”"
+description: |-
+  This miracle will only affect a spiritual undead, but regardless of its power level the undead is held stationary even if struck. This helplessness is sufficient for completing a dismissal miracle. This is a releasable miracle.

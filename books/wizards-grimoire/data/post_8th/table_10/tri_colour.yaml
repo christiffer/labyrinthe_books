@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tri-Colour"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "150pts"
+description: |-
+  Gains a third colour. This may not be the opposite to any already owned, and must be appropriate to the Wizard’s alignment. Once purchased, the Wizard may not leave the Wizard bracket (including pathing), and may not hold a dual colour.

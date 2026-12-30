@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+rotate_headers: true
+columns: [Tendencies, Pathfinder, Thug, Assassin, Rogue, Wayfinder, Leywalker, Spy, Hanot beggar, Kallah beggar, Artificer, Awakener]
+rows:
+  - ["Dabbler", "80", "100", "90", "X", "X", "X", "80", "X", "X", "80", "X"]
+  - ["Bully-Boy", "60", "40", "50", "X", "X", "X", "X", "40", "50", "50", "X"]
+  - ["Tomb-Robber", "50", "60", "50", "60", "50", "X", "50", "X", "60", "70", "50"]
+  - ["Local Lad", "50", "50", "50", "60", "60", "X", "50", "40", "40", "50", "X"]
+  - ["Herbalist", "50", "X", "75", "X", "X", "50", "X", "X", "X", "60", "X"]
+  - ["Military Scout", "50", "50", "50", "X", "X", "60", "60", "X", "X", "50", "60"]
+  - ["Henchman", "50", "50", "50", "50", "50", "X", "50", "40", "X", "50", "50"]
+  - ["Loner", "60", "X", "60", "60", "60", "50", "60", "X", "X", "60", "60"]
+  - ["Tinker", "60", "X", "75", "60", "75", "75", "75", "75", "X", "50", "75"]
+  - ["Ninja [Amlesian only]", "X", "X", "75", "X", "X", "X", "X", "X", "X", "X", "X"]
+  - ["Chirurgeon", "80", "X", "X", "X", "X", "X", "100", "100", "90", "70", "80"]
+  - ["Poisoner", "100", "X", "80", "X", "X", "X", "90", "X", "90", "100", "X"]
+  - ["Cutthroat", "80", "80", "70", "X", "X", "X", "70", "85", "75", "80", "X"]
+  - ["Super Dabbler", "60", "90", "80", "X", "X", "X", "80", "X", "X", "60", "X"]
+  - ["Killer", "60", "50", "50", "X", "X", "X", "X", "30", "30", "60", "X"]
+  - ["Temple Assassin", "60", "75", "50", "X", "40", "X", "75", "X", "X", "X", "X"]

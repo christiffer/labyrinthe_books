@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Max. AC. Increased to +2 (total)"
+stats:
+  Cost: "+40pts"
+  Available To: "Warrior Subclass"
+description: |-
+  From +1 Max Armour Class

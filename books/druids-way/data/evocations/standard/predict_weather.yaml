@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Predict Weather
+stats:
+  Level: 1
+  Range: Self
+  Gesture: Look to the sky
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Skies, Keeper of the Winds
+  Verbal: “Air and water reveal to me thy course”
+description: |-
+  **Notes:** Through the casting of this evocation the Druid is able to reasonably predict the weather over the next 24 hours in the area he is in at the time of casting. The Druid will get a feel as to whether this weather has been manipulated by some force or not, or any other system- or plot-relevant information at ref’s discretion.

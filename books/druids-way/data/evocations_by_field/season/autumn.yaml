@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Autumn
+columns: ["", ""]
+rows:
+  - ["Bandage Infusion (1)", "Bramble’s Touch (2)"]
+  - ["Camouflage (3)", "Cause Disease (4)"]
+  - ["Creeping Swarm (8)", "Ensnare (2)"]
+  - ["Greater Ensnare (6)", "Gust of Wind (6)"]
+  - ["Invisibility to Animals (3)", "Meld With Earth (7)"]
+  - ["Petrification (6)", "Predict Weather (1)"]
+  - ["Stumbling Tread (7)", "Trip (2)"]
+  - ["Warping (2)", "Warping Touch (1)"]
+  - ["Weathered Bark (3)", "Wither (8)"]

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Monk Locational Curing 3/3"
+stats:
+  Available To: "1st class Goodly Priest [non-weapon using]"
+  Cost: "+60pts"
+description: |-
+  From Monk Locational Curing 2/3: Amount of locational curing available is increased to 3/3rds of the Priests tblp.

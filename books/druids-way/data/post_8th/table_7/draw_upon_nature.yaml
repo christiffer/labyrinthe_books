@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Draw Upon Nature"
+stats:
+  Cost: "80*pts"
+  Max: 2
+  T: 7
+  Available To: "Any First Class"
+description: |-
+  With 30 seconds concentration in a natural environment may cast a single evocation of up to 8EP from the user’s Base list for 0 EP. Casting damage is still suffered as normal.

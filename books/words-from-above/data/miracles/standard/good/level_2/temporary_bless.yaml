@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Temporary Bless
+stats:
+  Level: "2sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "1 hour"
+  Gesture: "Touch forehead of recipient with open palm"
+  Verbal: "\"Spirits of light, I ask thee to bestow your favour upon this person\""
+description: |-
+  This miracle enables a priest to bless a person for a limited period of time. The effect of this miracle is to spiritually speed up the recipient's reactions to the extent that the recipient gains 2pts Dexterity AC. If this miracle is cast on a monster then it increases the monsters remaining hits by 4 hits, or grants 2 AC. This miracle only benefits a player on the same adventure as the casting priest, who must battleboard the use of the spirits during the adventure. If the recipient of a Temporary Bless performs an evil act, or has an evil spirit then the Bless acts in reverse for the remainder of the miracle's duration.
+
+  This miracle cancels the effect of a Temporary Curse miracle, though it has no effect on a full Curse.
+
+  Objects may be blessed however this does not turn the object spiritual (So a blessed sword would not inflict spiritual damage). It does protect them against effects that destroy them as if they were spiritual (Such as shatter and the like) but would not allow a shield to parry a purely spiritual blow. This is a change from how bless previously worked.
+
+  This miracle does not affect the undead.

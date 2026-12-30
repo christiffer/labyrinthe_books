@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Illusionary Concealment
+stats:
+  Level: 9
+  Colour: Green
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Undines at my command hide me within your phantasms so that sight is tricked and eyes misled.”"
+description: |-
+  **Description:** This spell means that the wizard cannot be perceived by normal physical sight. The spell ends if the wizard casts another spell, moves faster than a slow walk, makes an attack or uses any ability, or after 5 minutes, whichever is shorter. This is an illusion, and thus creatures unaffected by illusions, such as mindless creatures (e.g. zombies or animated statues), are able to see through it.

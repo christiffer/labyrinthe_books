@@ -1,0 +1,11 @@
+# Order of the Ivory spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- mark_ally
+- might_self
+- might_other
+- traitors_shield
+- freedom_of_the_drake
+- mobility
+- ivory_warrior
+- enhance_weapon
+- sanctuary

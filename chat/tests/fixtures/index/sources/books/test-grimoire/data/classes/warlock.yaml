@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Warlock
+levels:
+  - level: 3
+    life: 40/20
+    description: Warlocks have more.

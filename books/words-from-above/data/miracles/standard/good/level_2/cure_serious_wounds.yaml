@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cure Serious Wounds
+stats:
+  Level: "2sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target with both empty hands"
+  Verbal: "\"Spirits aid me, I abjure thee to staunch these wounds\""
+description: |-
+  This miracle enables a priest to cure up to 12 life points to the body of a wounded character or 4 hits to a monster. The miracle will cure damage to one or more locations on a character's body, and the priest may specify the amount of points cured per location, spreading the 12 points as desired. This miracle does not affect the undead.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Soul Lance"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "20'"
+  Duration: "Instant"
+  Gesture: "Point both empty hands at target"
+  Verbal: "\"Let the powers of evil sear your soul, and let your own strength be your undoing… Soul Lance!\""
+description: |-
+  The caster sends a bolt of pure spiritual evil power at the target's spirit. If the target is goodly or neutral in Alignment they suffer tblp damage equal to 20% of their maximum tblp. SAC does not apply to this, although resistance to Soul Lance does. Evil targets are unaffected.

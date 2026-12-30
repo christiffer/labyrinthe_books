@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Warping"
+stats:
+  Available To: "1st Colour Brown Wizard, 1st Colour Brown Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: Wizard may call "Warp" just as a blow strikes him (Within 2 seconds of the blow landing). This causes a 'Warp' as per the Brown spell breaking the weapon, and causing no damage. Immunity to Opponents Aura of Defence grants immunity. Should the Warp not work for any reason then the Wizard gains the benefits of a Rockskin [see Brown Magic in the Advanced Grimoire starting on page 53] against the blow instead.

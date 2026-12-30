@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Knights of Legend
+officers:
+  - Guild Sire Robert
+sections:
+  - label: PREREQUISITES
+    description: |-
+      Be a Knight of the Land. To claim the Advance Tier a member must either complete an adventure in The Land of Legend or be invited by The Lord Knight. Membership of this guild needs to be signed onto the character card by the current Lord Knight, or Robert as Lord of Legend (if you complete an adventure in The Land of Legend please see Martin Witts – forum name Mart07 who plays Robert to have your membership signed on).
+  - label: ETHOS
+    description: |-
+      This organisation is a guild formed within the Land of Legend for those Knights that support the ideals of the Knights in action, word and deed. It is expected that its members attend Knight of the Land gatherings whenever possible. The power of the guild stems from the ancient Banner of the Land, Resolution – Its power is now unfettered and is able to influence those Knights that have travelled with him over any distance.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Inspiration: 1/day the guild member may seek Inspiration as per a Lucky Idea. This takes 10 secs to activate.
+          - ‘For the Land’: 1/day and activated as per a War Cry; for 5 minutes gains Determination as per the post 8th tables ability i.e. taking 6 TBLP from any stopping effect suffered but not the stopping effect.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Chosen of Imrazil: As per published ability Chosen of the Faithful [+2 DAC], but will affect any guild member, including elves etc. The DAC from this watching will not stack with any other chosen/watching/ blessing. If this ability or similar blessing is already possessed then this ability instead grants +1 DAC, stacking with other KOTL guilds but no other.
+          - Mobility: ‘For the Land’ innates may now be used against effects listed as per Mobility, if used in this way costs 12tblp per use.
+          - Resistance to Avenging Spirit: As per the tables resistance – should this already be possessed it can used to grant Immunity to Dying Effects 1/day as per the tables resistance.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - ‘For the Land’: A second use per day total.
+          - ‘Determined’: ‘For the Land’ innates may now be used against listed Domination effects, however user suffers 18tblp per use rather than 6tblp.
+          - Resolute: Grants +1 level of resistance to all effects.
+  - label: Guild Statuses
+  - label: KNIGHT OF THE VIRTUE OF UNITY – GUILD STATUS
+    description: |-
+      After the work of Solomon is strengthening the Virtue of Unity the Blessing of Unity can be gained by Knights of Legend. **The guild status is available to any Knight of Legend.**
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "75\\\nTable 1"
+          - "**Squire of Virtue**\\\nStage One"
+          - |-
+            - Gains 4 “Unity power”. This can be used to cast a beneficial Spell/Miracle/Evocation on another Knight of the Land (the character must be able to cast the effect), OR it may be used to allow a beneficial effect to be cast by another Knight of the Land on the character (e.g. a wizard could use the unity power to cast a plate other on a KOTL, or a warrior could use the unity power to let a priest cast a spirit shield on them rather than using the priests spirits). This power is separate to other pools and cannot be combined with a character’s normal power.
+            - Gains a live to minus 1 (not stacking with other Status live to minus) per other KOTL on dungeon (max 3 at this stage)
+        - - "+ 100\\\npoints\\\nTable 5"
+          - "**Defender of Virtue**\\\nStage Two"
+          - |-
+            - **Gains an additional 4 (8 total) Unity power as stage one.**
+            - May choose one of the following innates at the start of the day:
+              - Unity in power 1/day - Allows a self affecting standard spell, miracle or evocation to be cast on a fellow willing KOTL. No enhancement may be used on this effect, and it must be cast using Unity power.
+              - Unity in Strength 1/day - May allow another KOTL power user to cast a standard spell/miracle/ evocation that would normally be self only on them. No enhancements may be used and this must be cast using the benefiting characters unity power.
+            - **Live to Minus from stage 1 is now capped at 6.**
+        - - "+125\\\nTable 7"
+          - "**Knight of the Virtues**\\\nStage Three"
+          - |-
+            - **Gains an additional 4 (12 total) Unity power as stage one.**
+            - Unity in power/Unity in strength may now be used to cast any published spell/miracle/evocation. It still requires unity power and may not be enhanced beyond its base effect.
+            - Live to minus is now gained at 2 per other KotL on dungeon, still capped at 6 points.
+            - The live to minus from this status now applies to locations as well, increasing the amount of damage they need to suffer before being severed (e.g. if a character has 20 to a loc, and 6 live to minus from this status they would need to suffer 46 points of damage to the location to sever it rather than 40).

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cure Insanity"
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Minor (Benediction / Healing)"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Palms on target head"
+  Verbal: "“By the spirits at my command, let this insanity begone!”"
+description: |-
+  This miracle cures the recipient of all insanities which currently afflict the target.

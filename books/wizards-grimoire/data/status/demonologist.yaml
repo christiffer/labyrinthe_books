@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Demonologist
+description: |-
+  This is not available to Goodly Characters. The wizard’s talents are the result of demonic pacts, or perhaps bargains made by their parents for them. In any event, their knowledge is the result of a dark pact with the forces of the Abyss.
+stages:
+  - stage: "One: Acolyte"
+    cost: 30
+    table: 1
+    effects: |-
+      The Wizard gains their specialist glyphs as a result of bargains with different demonic patrons. As such, instead of learning them with teaching scroll/other means they may select them at the start of each day. They may never have White or Gold specialist Glyphs however.\
+      A Demonologist can only use teaching scrolls made by themselves, as these represent their own pacts. Additionally teaching scrolls they make can only be used by themselves. Learning spells with points costs double.
+  - stage: "Two: Adept"
+    cost: "+50"
+    table: 5
+    effects: |-
+      Demonic Bargain 1/day – May perform a 5 minute demonic ritual, striking a bargain with their patrons to gain knowledge of a single standard spell for the next hour. Again this may not be a White or Gold spell.
+  - stage: "Three: Disciple"
+    cost: "+60"
+    table: 7
+    effects: |-
+      The Demonologist no longer has a teaching scroll cap.\
+      Demonic Bargain may now be used to learn spells from the Advanced Grimoire of their own colour up to 10th level.\
+      May buy extra Demonic Bargains at 60 points each, max 2.

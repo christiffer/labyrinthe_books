@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Armour of Alator
+stats:
+  Level: 10
+  Colour: Ivory
+  Range: Self
+  Duration: 5 minutes
+  Verbal: "“Ivory drake protect my body, turn aside the blades of my foes and cover me in the Armour of Alator”"
+description: |-
+  **Description:** Grants the caster half effect sharp weapon blows for the duration.

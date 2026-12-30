@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+# The source prints this table without a header row.
+columns: ["", "", ""]
+rows:
+  - ["Red (Fire) ↔ Green (Water)", "Brown (Earth) ↔ Blue (Air)", "White (Light) ↔ Black (Darkness)"]
+  - ["Gold ↔ Bronze", "Ivory ↔ Ebony", "Jade ↔ Onyx"]

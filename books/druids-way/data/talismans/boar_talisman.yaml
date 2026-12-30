@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Boar Talisman"
+stats:
+  Cost: "60 pts"
+  Available to: "Any"
+description: |-
+  The owner can ignore the first Domination effect each hour for 6 TBLP or 1 EP. This can be upgraded to the first every fifteen minutes for 100 points on table seven and to ‘at will’ for 80 points on table ten.

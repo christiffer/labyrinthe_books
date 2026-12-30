@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Scriptorium 2
+stats:
+  Creation Cost: '+500g from Scriptorium'
+  Output: 100s, 1 Paper
+  Upkeep: 20s, 1 Wastage
+  Toughness: 2
+  Repair Cost: 250s, 10 Paper

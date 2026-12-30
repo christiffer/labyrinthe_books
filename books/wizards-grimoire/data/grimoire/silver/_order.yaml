@@ -1,0 +1,18 @@
+# Order of the Silver Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- tell_profession
+- password
+- visionary_gaze
+- hereyas_insight
+- master_weapon
+- ariels_lucky_idea
+- mirror_learning
+- proficiency
+- solstices_mark_of_fate
+- lesser_communication
+- counter_mastery
+- contra_mastery
+- silver_tongue_of_daysaris
+- investigation
+- foretold
+- commune_with_the_silver_drake

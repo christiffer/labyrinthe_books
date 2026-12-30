@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Quake
+stats:
+  Level: 4
+  Range: 20’
+  Gesture: Stamp foot
+  Duration: Instant
+  Pre Requisites: Trip
+  Fields: Summer, Mountains, Father of the World
+  Verbal: “May the ground tremble and quake!”
+description: |-
+  **Notes:** This evocation causes all creatures within 20’ who are stood on the floor to fall to the ground. The post 8th tables ability Stability grants immunity.

@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Battle Priest
+restrictions:
+  - May wear light and medium physical armour, they may acquire the ability to wear heavier later.
+  - May use any blunt weapon
+  - May use a shield from 1st level
+  - Gains weapon skills as noted below
+  - Base 2 spirits per level
+tables:
+  - columns: [Level, Combat skills (Maximum AC = 8)]
+    rows:
+      - [1, O & U]
+      - [3, E]
+      - [5, B]
+      - [6, H]
+      - [7, Warrior Specialist skill]
+      - [8, Warrior Specialist skill]
+  - note: 'At 7th and 8th level the Battle Priest may choose a specialist skill from the following list:'
+    columns: [Battle Priest Specialists]
+    rows:
+      - [+6/2 Stamina]
+      - [Weapon Mastery]
+      - [Unarmed Combat]
+      - [Smithing]
+      - [Enhanced Reflexes]

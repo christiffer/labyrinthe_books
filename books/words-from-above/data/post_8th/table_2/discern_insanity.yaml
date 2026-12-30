@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Insanity"
+stats:
+  Available To: "ALL"
+  Cost: "10pts"
+description: |-
+  Touch Range will reveal if the target with a spirit is Insane YES / NO

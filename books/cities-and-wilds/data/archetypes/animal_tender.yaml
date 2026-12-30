@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Animal Tender
+prerequisite: You are in the Druid bracket.
+description: |-
+  The first Farm upkeep you would pay on a Main Turn is reduced to 0 (including material costs).

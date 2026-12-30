@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Sirac's Shielding
+prerequisite: You have Gold as a colour or are a Gold magical creature.
+description: |-
+  The first three troops in your party gain +0/+1.

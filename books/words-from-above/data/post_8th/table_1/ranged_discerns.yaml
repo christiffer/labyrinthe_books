@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ranged Discerns"
+stats:
+  Available To: "ALL"
+  Cost: "10pts*"
+description: |-
+  Bought per discern this increases the standard priestly discerns to Line of Sight but not Recognise Spirit or Discern Nature of Wounds.

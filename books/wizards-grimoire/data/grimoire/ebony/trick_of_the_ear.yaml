@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trick of the Ear"
+stats:
+  Level: 4
+  Colour: "Ebony"
+  Range: "Self"
+  Duration: "30 seconds or Discharge"
+  Verbal: "“Drake, let my speech ring out as they would wish it.”"
+description: |-
+  **Description:** The next time the caster speaks will be heard by any within hearing expecting a password or phrase as that phrase. Targets that are immune to Domination effects are not deceived, but this spell will even affect magical traps and wardings, such as the Gold spell Forcewall, or other non-standard magical barriers with passwords, thereby triggering the password condition. This in no way grants the caster knowledge of the appropriate phrase, however, so the spell must be repeated if there is a need to repeat the phrase. It does not, of course, deceive similar spiritual barriers or traps, or those immune to magic.

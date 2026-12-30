@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Own Remaining Spiritual Innates"
+stats:
+  Available To: "ALL"
+  Cost: "30pts"
+description: |-
+  Spiritual informational effect that reveals to the priest the amount of spiritual innates remaining to them.

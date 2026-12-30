@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Song of Blood"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Duration: "15 minutes"
+  Range: "10'"
+  Faith: "Cult of the Eternal Vampire"
+  Gesture: "Pass both hands in front of eyes"
+  Verbal: "\"Your strength is ours now, and your blood sings as I call to it.\""
+description: |-
+  One target is Level Drained and then Beguiled (as miracle). The lost level returns at the end of the miracle's duration. This miracle does not affect the undead.

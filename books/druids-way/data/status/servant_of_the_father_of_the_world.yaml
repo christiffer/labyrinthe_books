@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Servant of the Father of the World
+description: |-
+  Perhaps the closest to a true Druid, they are at one with the world. Understanding its mysteries and secrets, sensing the ebb and flow of the lives within it. Those that serve the Father of the World are truly servants of the world.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      Font and Well of Knowledge evocations now last 5 minutes\
+      Font’s Insight - 1/day Font of Knowledge will give 1 word answers not yes/nos.
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      Font and Well of Knowledge evocations now last 15 minutes\
+      Well of Knowledge can be cast so the answers are gained as visions rather than words.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Font and Well of Knowledge evocations now last 60 minutes\
+      Font and Well of Knowledge evocations now give 4 questions\
+      May now buy innates of advanced Father of the World Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innates of Font’s Insight at 30 points each, max: 3

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Invigorate Armour"
+stats:
+  Available To: "Armoured Priests only"
+  Cost: "100pts"
+description: |-
+  Each location where master crafted armour is worn gains SAC equal to half the PAC granted by the armour, and if at least four locations are covered the SAC is also applied versus damaging non-blow effects such as Cause Grievous Wounds or Spirit Bolt.

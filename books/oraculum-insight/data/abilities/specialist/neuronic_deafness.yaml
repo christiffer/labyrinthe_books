@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Deafness"
+stats:
+  Range: "20’"
+  TBLP: "6"
+  Duration: "5 Minutes"
+  Immunities: "Deafness"
+description: |-
+  The target is struck deaf for the duration, if they have a mind.

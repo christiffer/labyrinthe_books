@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Upper Leg Parry
+stats:
+  Cost: +225pts
+  Available To: 1st Class Balanced Path Monk
+description: |-
+  As per Bright Path Monk ability.

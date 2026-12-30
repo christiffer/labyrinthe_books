@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Flame’s Embrace"
+stats:
+  Available To: "1st Colour Red Wizard, 1st Colour Red Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: For 5 minutes the Wizard is seen to be covered in Flames. They may, for the duration, grant any weapon touched a Fireblade costing 0 mana. It takes 10 seconds concentration for each weapon so affected. Additionally the Wizard causes Ignite (Touch) at all times whilst under the effect.

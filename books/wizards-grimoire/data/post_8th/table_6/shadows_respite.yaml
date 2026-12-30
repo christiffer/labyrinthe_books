@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shadow’s Respite"
+stats:
+  Available To: "1st Colour Black Wizard, 1st Colour Black Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: Whilst within a Magical Darkness any black mana spell cast is at 1 mana less, to a minimum of 0. This ability lasts 5 minutes, and is additionally broken should the Wizard leave the Darkness, or if the Darkness is removed.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Acid Strike
+stats:
+  Level: 9
+  Colour: Green
+  Range: 20'
+  Duration: Instant
+  Verbal: "“By the mighty powers of the undine I dissolve thee... Acid Strike!”"
+description: |-
+  **Description:** This spell delivers 24 points of TBLP and 4 points per location of magical damage against which only magical armour class applies. The spell also dissolves 2 points of physical armour class including toughened skin (which will regrow after the adventure only). Master crafted armour loses only one point of PAC per acid strike. This spell delivers 8 hits to monsters. Immunity to Acid stops the dissolving of the PAC and halves the damage suffered.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Travel the Hidden Paths
+stats:
+  Level: 8/12
+  Range: Same Plane
+  Gesture: Trace along the gate/arch
+  Duration: 5 minutes
+  Pre Requisites: The City Speaks
+  Fields: Cities
+  Verbal: “Let this path before me pass from [Here] to the city of [Name]. Allow those that travel with me to pass along these hidden paths.”
+description: |-
+  **Notes:** The evocation may only be cast while in a large city, and must be cast on a large gate or archway. It mystically enchants the gate so that when walked through those under a joining evocation are transported to the chosen city. The entrance to the path closes as soon as the caster steps on it. The journey between cities takes 5 minutes to complete.

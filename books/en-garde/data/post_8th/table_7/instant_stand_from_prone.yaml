@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Instant Stand From Prone"
+stats:
+  Cost: "25pts*"
+  Available To: "Monk"
+description: |-
+  1/day May instantly stand up back to a vertical stance, may call Time Freeze to do so if required.

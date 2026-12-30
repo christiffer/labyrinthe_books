@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ivory Armour
+stats:
+  Level: 12
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“To this mortal conflict I should go, and may my magics defend me from Maces, staves and bows. In this world of trouble and strife protect me from haft and knife. Axes, Spears and Swords too defend me so they won’t cut true. May the Drake protect my form - her Ivory armour I adorn”"
+description: |-
+  **Description:** The caster takes only 1pt per damage grade [cf. Rockskin] called from any weapon blow with a physical component; note that this includes Earth Power enhanced attacks, etc. However, any attack which cuts through Physical Armour class, such as Accuracy, avoids the defence this spell offers, unless the caster also has defensive abilities like Fortitude, which would stop the blow.

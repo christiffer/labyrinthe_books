@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Open Mind
+description: |-
+  The neuronicist is an open book. Their minds are so attuned to the power that they cannot resist it but understand how to channel it like no other.
+stages:
+  - stage: One
+    cost: 60pts
+    table: 1
+    effects: |-
+      May never have any reduction or apply NAC to any Neuronic Attack (immunities can be applied, e.g. Immunity to Catalepsy vs. a Neuronic Overload).\
+      Gains +3 Neural Foci.\
+      May reduce the life cost of neuronics to 1/6th of its original cost. If Adept is owned then may now reduce to 1/9th.
+  - stage: Two
+    cost: "+75"
+    table: 5
+    effects: |-
+      Now gains 6 additional Foci (total)\
+      May reduce the life cost of a neuronic to 1/9th, 1/12th if Adept is owned, of its base cost.\
+      May never Mind Bar.
+  - stage: Three
+    cost: "+75"
+    table: 7
+    effects: |-
+      Now gains 9 (total) additional Neural Foci.\
+      May now reduce the life cost of a neuronic to 1/12th, 1/15th if adept is owned, of its base cost.\
+      May never be immune to Neuronic Informational effects.\
+      May never use Shadow Mind, Intellect Fortress or similar.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Advanced Universal ~ Neutral
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Neutral", "Enhance Rune Of Power"]
+  - ["3sp", "Neutral", "Enhanced Stasis"]
+  - ["3sp", "Neutral", "Remove Rune Of Power"]
+  - ["4sp", "Neutral", "Spirit Shift"]
+  - ["5sp", "Neutral", "Armour of the Spirit World"]
+  - ["7th (8sp)", "Neutral", "Bind Weapon Spirit"]
+  - ["8th (10sp)", "Neutral", "Spirit Form"]
+  - ["8th (10sp)", "Neutral", "Summon Rod of Power"]
+  - ["8th (10sp)", "Neutral", "Word of Recall"]
+  - ["8th (14sp)", "Neutral", "Greater Word of Recall"]

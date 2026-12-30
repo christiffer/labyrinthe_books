@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Angelic Shift"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "20’ maximum"
+  Duration: "Instant"
+  Gesture: "Point to destination"
+  Verbal: "“May the Angels take me hence!”"
+description: |-
+  As Spiritshift (see Neutral miracles) but is a goodly aligned miracle. Caster suffers a 2 second period of disorientation on arrival, during which he is not vulnerable to damage or effects and may not act, as per the Blink spell.

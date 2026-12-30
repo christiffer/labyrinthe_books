@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Mental Snapback
+stats:
+  Cost: "150pts"
+  T: 10
+  Available To: "All"
+description: |-
+  Acts as a Neuronic Word of Recall, returning the user home regardless of their current location.

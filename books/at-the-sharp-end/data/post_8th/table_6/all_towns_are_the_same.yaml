@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "All Towns are the Same"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Local Lad"
+description: |-
+  The benefits of Local Lad now apply in any urban environment.

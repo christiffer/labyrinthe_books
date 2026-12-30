@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Might (Other)
+stats:
+  Level: 5
+  Colour: Ivory
+  Range: Touch
+  Duration: 1 hour
+  Verbal: "“May the Drake grant my ally strength to fight beside me”"
+description: |-
+  **Description:** May only be cast on a Marked Ally. Recipient gains +6/2 temporary life in all ways as Might above, only while within 20' of the caster, for the duration of the spell. Should the beneficiary leave this radius, the benefits are lost until the radius is entered again.

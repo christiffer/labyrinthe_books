@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Force
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Neutral", "Spirit Dart"]
+  - ["2sp", "Neutral", "Halt Undead"]
+  - ["2sp", "Good", "Repel Undead"]
+  - ["3sp", "Good", "Repel Evil Spirits"]
+  - ["3sp", "Neutral", "Force Touch"]
+  - ["3sp", "Evil", "Repel Life"]
+  - ["4sp", "Neutral", "Mass Halt"]
+  - ["6sp", "Neutral", "Voice of command"]

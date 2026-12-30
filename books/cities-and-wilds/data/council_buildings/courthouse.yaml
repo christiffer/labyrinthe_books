@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: Courthouse
+stats:
+  Council Member: Magistrate
+  Required Stat: Justice
+levels:
+  - level: 1
+    score: 0
+    description: The court is so backed-up that most offences are dismissed without charge to try and clear the backlog, usually with a small purse of monies changing hands.
+    stats:
+      Effect: Outlaws can take actions they normally couldn’t take due to their outlawhood in this City.
+      Upgrade: 1000s
+  - level: 2
+    score: 10
+    description: The most important crimes are processed, though it takes longer than it should do and sentences are variable depending on how much money.
+    stats:
+      Effect: Outlaws can take actions they normally couldn’t take due to their outlawhood in this City. It cost 1s to take an action that couldn’t normally be taken this way.
+      Upgrade: 1500s
+  - level: 3
+    score: 35
+    description: Criminals are processed within a year of their crime. Most are given sentences seen as fair, although there is still the odd rich merchant that can buy themselves a slap on the wrist instead of something harsher.
+    stats:
+      Effect: No Effect.
+      Upgrade: No Effect.
+  - level: 4
+    score: 60
+    description: Prosecutions are swift and their outcomes fair. Convictions are rarely, if ever, deemed unsafe.
+    stats:
+      Effect: This building generates 1WP per quarter that can only be used to pay the upkeep of another Capital Building in this City, as the lower levels of corruption allow the wheels of bureaucracy to turn smoothly.
+      Upgrade: 3500s, Gavel of Justice.
+  - level: 5
+    score: 85
+    description: This Courthouse is often called upon to host trials for Crimes of Great Import, or their equivalent in other lands. The affluent effect of such robust justice means greater trust is placed by the people of the city into the other great offices.
+    stats:
+      Effect: All of Level 4, plus one other Capital Building per quarter in this City can replace its material upkeep components with an additional appropriate WP.
+      Upgrade: 5000s, Gavel of Justice.
+  - level: 6
+    score: 100
+    description: Corruption has been eradicated, and the city is prospering as a result. Even the most well-connected crime bosses quake in their boots at the thought of being tried here.
+    stats:
+      Effect: All of Level 5, but the additional WP generated per quarter becomes two additional WPs, which may be used to pay the upkeep of one building or spread between two.

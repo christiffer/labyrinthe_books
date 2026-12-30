@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Iapetus
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - Gains read languages as per scout. Comm I 1/day (full verbal)

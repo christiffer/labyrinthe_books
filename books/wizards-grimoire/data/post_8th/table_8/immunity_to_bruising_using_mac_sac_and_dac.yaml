@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Bruising using MAC, SAC and DAC"
+stats:
+  Available To: "1st Class Pathed Priest or Wizard"
+  Cost: "100pts"
+description: |-
+  Immunity to Bruising using MAC, SAC and DAC vs Pure Mantic blows. Note: Normally, the lowest of MAC and SAC is applied, depending on the situation, not both.

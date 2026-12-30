@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Max Damage Quin"
+stats:
+  Cost: "100pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  Max Damage Quin with a B’Class weapon held in two hands.

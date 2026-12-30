@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Phase Trap
+stats:
+  Level: 10
+  Colour: Grey
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“I call upon the power of the elements to hold thee to this place... Phase Trap.”"
+description: |-
+  **Description:** This prevents the target using magical means to "Shift" e.g. Airshift, Earthshift, Teleport, Mass Teleport, Blink, et cetera, for the spell's duration. It also has the side effect of destroying level 6 or lower elementals, as though they were touched by another elemental.

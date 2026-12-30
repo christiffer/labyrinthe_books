@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Master Solitaire
+stats:
+  Cost: '+150pts'
+  T: 11
+  Available To: (1st-class only) Pathfinder
+description: |-
+  From Super Solitaire: While under a Stealth/Greater Stealth, Solitaire may be applied regardless of items carried providing the scout has immunity to informational effects of the relevant power base (e.g. If carrying a spiritual item then needs immunity to spiritual information effects; immunity to informational miracles is not enough). This does not affect other Solitaire restrictions (e.g. attacking, running, etc.).

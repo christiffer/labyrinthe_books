@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cause Disease
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "1 hour"
+  Gesture: "Touch with open hand"
+  Verbal: "“Spirit be thou stricken with pestilence!\""
+description: |-
+  This miracle enables a priest to inflict a disease upon a victim. The disease is not contagious. The symptoms are as follows:
+
+  1) After 5 minutes - the victim is too weak to do anything except breathe slowly and walk slowly, no shouting, casting, fighting, use of DAC etc.
+  2) After 10 minutes - the victim is too weak to stand or walk
+  3) After 30 minutes - the whole body turns grey and he falls unconscious
+  4) After 60 minutes - the victim dies
+
+  Half-Elves and other creatures with half a spirit suffer a halved rate of progression for this miracle, effectively extending the duration of the miracle to two hours in their case – they will still eventually die, however.
+
+  As in Cause Wound miracles the priest has 30 seconds after completing the verbal in which to touch one victim. This miracle does not affect the undead except in specific cases such as mummies below.

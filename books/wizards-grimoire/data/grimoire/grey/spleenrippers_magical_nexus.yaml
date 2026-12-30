@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Spleenripper's Magical Nexus
+stats:
+  Level: 5
+  Colour: Grey
+  Range: Self
+  Duration: Special
+  Verbal: "“Dragons of Magic bear witness and focus your attentions on me for a while as I become the Nexus.”"
+description: |-
+  **Description:** This spell grants the caster +1x med rate [not cumulative with any other temporary increase] - for as long as they do not cast any other spell. This spell is still restricted by the system limits on meditation.

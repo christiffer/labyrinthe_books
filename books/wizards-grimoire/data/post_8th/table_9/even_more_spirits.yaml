@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Even More Spirits"
+stats:
+  Available To: "Elysian Vivomancer"
+  Cost: "+150pts"
+description: |-
+  From More Spirits: Base spirits now 5 per level from 4.

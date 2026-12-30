@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "‘E’ Weapon Skill"
+stats:
+  Cost: "40pts"
+  Available To: "Goblin Warrior"
+description: ""

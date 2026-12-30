@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Holy Garrison 4
+note: Billets up to 90
+stats:
+  Creation Cost: '+250s, +1 Spiritual Ritual (goodly) from Garrison 2'
+  Special Output: 30 Templars
+  Upkeep: 80s, 5 Wood, 1 Spiritual Mote (goodly)
+  Special Costs: 200s, 1 Spiritual Ritual (goodly), 10 Wood
+  Toughness: 7
+  Repair Cost: 120s, 1 Spiritual Ritual (goodly)

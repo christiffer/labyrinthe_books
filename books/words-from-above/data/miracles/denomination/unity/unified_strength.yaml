@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Unified Strength"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Duration: "15 minutes"
+  Range: "See below"
+  Faith: "Church of Unity"
+  Gesture: "Link hands in a circle"
+  Verbal: "“Angels of light gather here and let our spirits act as one.”"
+description: |-
+  The priest and at least two other people who are goodly spirits must link hands in a closed chain. All those who participate in the chain then gain +1 strength (max +2), +1 level of resistance to Evil spirits, and a Spirit Shield. Only goodly people may benefit.

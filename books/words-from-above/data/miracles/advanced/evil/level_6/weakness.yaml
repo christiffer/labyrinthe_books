@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Weakness"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch target"
+  Verbal: "“Your strength is nothing, while mine is great…”"
+description: |-
+  Once cast the priest has 30 seconds to touch a spirit, or the miracle is wasted. If successful, the victim loses 1 grade of strength for the duration of the miracle. If this would reduce their strength below zero, they become too weak to stand or fight, able only to speak and perhaps crawl. This miracle does not stack with itself. This miracle does not affect the undead. Immunity to Strength-Drain applies.

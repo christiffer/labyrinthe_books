@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Strength of the Magi
+stats:
+  Level: 6
+  Colour: Grey
+  Range: Special
+  Duration: 5 Minutes
+  Verbal: "“May the elements imbue my form with the strength of the Dragons.”"
+description: |-
+  **Description:** This spell grants the wizard +1 strength, which will not stack with any other form of strength. It may also be cast on others for the same cost. However, it will only benefit them if they are magical creatures such as Elves, Draves or Faeries (creatures which would be harmed or destroyed by use of a Dispel).

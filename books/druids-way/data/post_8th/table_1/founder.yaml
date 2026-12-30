@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Founder"
+stats:
+  Cost: "10pts (see below)"
+  T: 1
+  Available To: "Any"
+description: |-
+  An individual that has successfully formed a Conclave through a CC contract may choose to lose their own evocation list and instead use the conclaves. If they own innates of evocations they can no longer cast they cannot be used until the evocation is regained. Theoretically an individual could purchase this ability multiple times if they wished to continually create new conclaves however it increases in cost by 20 points for each time it is purchased (So 10 for the first, 30 for the second and so on).

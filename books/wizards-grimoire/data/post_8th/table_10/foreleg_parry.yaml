@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Foreleg Parry"
+stats:
+  Available To: "1st Class Power Master"
+  Cost: "160pts"
+description: |-
+  As per Forearm Parry, the Monk skill, but allows weapon blows to be parried from toes to knee.

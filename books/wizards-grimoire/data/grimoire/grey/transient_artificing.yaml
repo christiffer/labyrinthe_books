@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Transient Artificing
+stats:
+  Level: 14
+  Colour: Grey
+  Range: Touch
+  Duration: 24 hours
+  Verbal: "“Into this ______ I call the elements of Fire, Air, Earth, Water, Light, Darkness and Twilight, may form and function be made perfect with my magic.”"
+description: |-
+  **Description:** This spell enchants a normal physical weapon, shield or suit of armour such that it becomes +0 magical for the duration.

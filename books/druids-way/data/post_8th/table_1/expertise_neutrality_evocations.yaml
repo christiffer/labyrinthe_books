@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Neutrality Evocations"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Winter"
+description: |-
+  1/day May cast Neutrality to Plants or Neutrality to Animals on a willing individual under the joining Evocation. May buy a second innate on table 8.

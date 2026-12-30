@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Befriend Spirit
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "15 minutes"
+  Gesture: "Point at target"
+  Verbal: "\"Spirit of ...<name/You>... in harmony stand, for in friendship shall our spirits be bound.\""
+description: |-
+  This miracle enables a priest to befriend the spirit of a living creature. The befriended spirit will treat the priest as a very trusted friend. Note that the befriended spirit still retains free will at all times and is in no way controlled by the priest.
+
+  If the actions of the priest bring about the death of the befriended spirit's body, then the "betrayed spirit" will attack the priest's spirit, inflicting life points damage equal to 12 x befriended character's level. The referee’s decision as to whether the casting priest is responsible for the death is final, but it must be direct responsibility – for example, asking your friend to accompany you only for him to walk past an unsuspected camouflaged assassin and be killed is not sufficient.
+
+  This miracle does not affect the undead.

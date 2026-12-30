@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Apprentice Bonding"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "15pts"
+description: |-
+  Two wizards must buy this simultaneously, and the fellow Wizard must be named on the character card. The apprenticeship grants the Apprentice +3 mana of the colour of the master. The master (who must buy this ability on Table 9) gains +1 casting level in his colour only. Both Wizards must be the same primary colour.

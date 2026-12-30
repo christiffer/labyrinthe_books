@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Embody Shamanic Totem"
+stats:
+  Cost: "80pts*"
+  Available To: "Tribal Warrior"
+description: |-
+  1/day Grants +12/4 life, +2 non-stacking Strength and a 25% Cold Rage. Lasts 5 minutes.

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Strength"
+stats:
+  Level: 0
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the Dragon reveal thine strength”"
+description: |-
+  **Description:** This reveals to the wizard the resistance level of the target with respect to Silver magic. The response that the wizard receives is the number of stackable runes that would need to be cast on the target in order for a stackable spell to work.
+
+  |  |  |  |  |
+  | --- | --- | --- | --- |
+  | 1 stackable rune | 4th level | 2 stackable runes | 5th level |
+  | 3 stackable runes | 6th level | 4 stackable runes | 7th level |
+  | 5 stackable runes | 8th level | each additional rune | +1 level |
+
+  For example, Tell Strength on a 5th level player character would result in the response being ‘2 stackable runes’.

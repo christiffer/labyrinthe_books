@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Cavalry (3)
+subtitle: "2/2"
+description: Mounted, Moves as a free action

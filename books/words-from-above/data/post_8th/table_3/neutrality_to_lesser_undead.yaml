@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neutrality to Lesser Undead"
+stats:
+  Available To: "Evil Priest"
+  Cost: "100pts"
+description: |-
+  Grants neutrality to undead 5th level and below. Meaning they may not attack the priest and vice-versa.

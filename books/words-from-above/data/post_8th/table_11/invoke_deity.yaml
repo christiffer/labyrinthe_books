@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Invoke Deity"
+stats:
+  Available To: "1st-Class Priests"
+  Cost: "75pts"
+description: |-
+  Usable ONCE EVER. Once invoked the priest may not move more than 20’ from that spot. They will not die until the fight is over, nor will their locations stop working, nor can they be stopped by stopping effects, or fall unconscious due to damage, but if they take enough damage to die then they cannot be cured afterwards regardless of all other abilities. Pure and Armoured Priests and Hospitallers may elect to die early if desired, in which case all foes present suffer the effects of the priest’s dying effect, whatever that may be. The priest may continue to cast miracles even if they run out of spirits.
+
+  Enemies may leave, in which case they will permanently hold the priest in awe and will not attack them in any way ever again. They may not pass by.

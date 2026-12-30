@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Voice of Reason"
+stats:
+  Available To: "Hospitaller"
+  Cost: "40pts*"
+description: |-
+  May stop any one fight 1/day if the character has preached for previous 10 seconds. Acts as a mass Stasis miracle of 10th level, but affects creatures such as undead as well. If the Hospitaller has pathed to at least 6th level then the effect is mantic as well as spiritual.

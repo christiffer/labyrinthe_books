@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Druidic Heal"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Mother Nature"
+description: |-
+  1/day one casting of an unenhanced Druidic Heal will cure permanent wounds, or wounds otherwise un-healable. This only functions on the dungeon where the injury was suffered. May buy a second innate on table 8.

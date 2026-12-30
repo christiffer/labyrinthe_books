@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Sniff"
+stats:
+  Cost: "50pts"
+  T: 2
+  Available To: "Any"
+description: |-
+  Grants immunity to Discern Smell and Locational Sniff.

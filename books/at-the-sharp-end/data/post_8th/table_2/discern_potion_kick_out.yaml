@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Potion Kick Out"
+stats:
+  Cost: "30pts"
+  T: 2
+  Available To: "Pathfinder"
+description: |-
+  From Discern General potion: After 30 seconds examination of a potion will reveal the kick-out from consuming it.

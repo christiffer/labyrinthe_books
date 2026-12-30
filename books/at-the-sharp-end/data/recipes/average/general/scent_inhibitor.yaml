@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Scent Inhibitor
+stats:
+  Difficulty Level: 4
+  Cost per dose: 90G
+  Ingredients: Stinkwort Flower, Giant Skunk Spittle
+description: |-
+  This strong-smelling salve, which must be applied to the face area, grants the user
+  immunity to olfactory attacks of all sorts for one hour, by completely deadening their
+  sense of smell. This also prevents the user from using the Sniff/Locational Sniff
+  abilities.

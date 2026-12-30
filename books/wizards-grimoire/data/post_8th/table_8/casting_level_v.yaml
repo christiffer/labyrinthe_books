@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Casting Level V"
+stats:
+  Available To: "Wizard"
+  Cost: "+50pts"
+description: |-
+  From Casting Level IV: 5th Extra level for calculating damage suffered by spell caster. From IV.

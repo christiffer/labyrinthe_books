@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Ambush
+stats:
+  Cost: 25pts
+  T: 10
+  Available To: (1st Class) Assassin, Pathfinder, Kallah Beggars
+description: |-
+  Should the assassin attack from behind, the first blow of that combat receives +1 damage grade, limited by maximum damage.

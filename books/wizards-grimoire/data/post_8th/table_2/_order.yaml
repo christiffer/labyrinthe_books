@@ -1,0 +1,13 @@
+# Order of the Post 8th abilities in Table 2, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- well_worked_research
+- chromatic_wizard
+- 3rd_rank_of_mana
+- 4th_rank_of_mana
+- 5th_rank_of_mana
+- casting_level_iv
+- facility_i
+- improved_detect_magic
+- elemental_squire
+- elemental_apprentice
+- second_colour

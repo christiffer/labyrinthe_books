@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Creeping Swarm
+stats:
+  Level: "8/8"
+  Range: 20’
+  Gesture: Point at target
+  Duration: 5 minutes
+  Pre Requisites: Control Animal
+  Fields: Autumn, Deserts, Shadow of the Dawn
+  Verbal: “And so they come gathered by my call, a flowing torrent of creatures small, ever creeping over frail skin, clawing biting digging in, feasting upon your flesh so warm, arises here the creeping swarm!”
+description: |-
+  **Notes:** A swarm of tiny biting insects will crawl all over a Flesh & Blood target. These inflict 6/1 (2 HTK to monsters) physical damage every 15 seconds for the duration. The swarm will only remain in place as long as the caster concentrates on maintaining this evocation. Caster may move at a slow walk and talk slowly and still maintain this, but if the caster runs, fights, casts or suffers harm this evocation will end. Innate PAC 1 grants complete immunity to this.

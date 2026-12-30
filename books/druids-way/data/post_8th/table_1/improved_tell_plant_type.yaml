@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Improved Tell Plant Type"
+stats:
+  Cost: "30pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Tell Plant Type now reveals more detailed information about the target plant. This would include likely forms of attack (if any), ways to avoid being attacked by the plant (if any), uses to which the plant may be put etc. When this ability is successfully used upon a natural plant the user may cast Control Plant upon that target for only ½ the normal EP cost, this cost reduction does not stack with any other reduction unless specified.

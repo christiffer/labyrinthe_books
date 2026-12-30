@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Rune of Power
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Touch / see below"
+  Duration: "Adventure / until triggered"
+  Gesture: "Inscribe rune as below"
+  Verbal: |-
+    (For Rune of Transgression) "Spirit of paralysis/fear/insanity, I place and bind thee to this rune! May all except (designate names) suffer the consequences of their transgression.”
+    (For Rune of Disturbance) "Spirit of paralysis/fear/insanity, I place and bind thee to this rune! May all except (designate names) suffer the consequences of disturbing thee!"
+description: |-
+  This miracle enables a priest to bind a spirit into a rune of power that when triggered will cause paralysis, fear or insanity (according to the individual rune) to the person who triggered the rune. The effect of the rune is latent until triggered, but once triggered the effect is permanent until a Bless (or Curse intended beneficially) miracle is cast on the victim. If the target is immune to bless or curse the rune is still released even though he does not become blessed/cursed as a result.
+
+  The three runes are:
+
+  | Fear | Paralysis | Insanity |
+  | --- | --- | --- |
+
+  The classes of Runes of Power are Runes of Transgression and Runes of Disturbance, these are classified according to their location and the conditions required to trigger them.
+
+  Rune of Transgression: This rune of power is placed to protect an area, portals, doorways, openings and the like. It is triggered when an unauthorized person enters the protected area, walks through the protected portal etc. A rune of transgression only protects the area it encloses and cannot be moved. Typical runes of transgression are:
+
+  Rune on an archway - it will be triggered when someone goes through the archway.\
+  Rune on the inside of a chest - it will be triggered when someone tries to take something from the chest, tries to put something in the chest or puts their hand or head etc. in the chest, i.e. Runes of Transgression protect things that can be entered.
+
+  A Rune of Transgression can never be triggered by the presence of someone more than 3’ away from it.
+
+  Rune of Disturbance: This rune of power is placed so as to protect items. It can be triggered when the item with the rune on it is moved from stationary or opened but not just when touched. Typical uses for runes of disturbance are:
+
+  Rune on a valuable item - it will be triggered when an unauthorized person moves it.\
+  Rune on a door or chest lid - it will be triggered when someone attempts to open the door or chest.\
+  They cannot be placed on weapons. Runes of Disturbance protect things that can be moved.
+
+  1) Runes of Power only affect targets of under the caster's level. If triggered by someone of equal or higher level the rune is wasted to no effect.
+  2) Runes of Power have no effect on the undead and are not triggered by the undead or by small insignificant animals etc. at ref’s discretion
+  3) Runes of Power cannot be placed on magical or enchanted items.
+  4) If more than one rune is placed on an item, doorway or area, and the conditions for their activation are met, then all the runes will be triggered simultaneously, e.g. an archway could only be protected against one transgressor rather than several. However, careful placing of runes could cause gradual attrition of transgressors in the areas they protect.
+  5) A rune will not work on someone who has a Rune of Power handed to him unless he then "opens" the item.
+
+  In the case of Runes of Insanity, only certain specific forms of insanity may be induced, with the following effects:
+
+  Paranoia: In this case the target is convinced that the area/object is unsafe or dangerous initially, and maintains a generally paranoid outlook even after leaving the area, until freed from the effects.
+
+  Catatonia: In this case the target collapses as if dead. This is considered a listed stopping effect, to which immunity to catalepsy or insanity applies. Warcries and Determination may also be applied to it.
+
+  Mania: In this case the target is given a berserker-style attitude to combat; any threat will result in immediate violent response. Characters unable to wield a weapon will simply become histrionic, excitedly shouting or threatening. No fear of magic is possessed however, nor are any rage benefits granted.
+
+  Phobia: Darkness, Light, or Blood (one type only): In this case the target is deeply fearful of the named thing. Immunity to Fear or Immunity to Insanity applies however.
+
+  Unhinged: In this case the effects of the insanity are generally less severe than those listed above, the only specific requirement is that the target must adjust roleplay to seem eccentric / mad as they desire.
+
+  Immunity to Insanity grants immunity to any of the above insanities, of course.
+
+  Runes of Fear cause Fear of the specific object or place where the rune was inscribed, only. Immunity to Fear applies.
+
+  Runes of Paralysis affect as per ghoul paralysis except that the duration is permanent. Immunity to Paralysis or any other effect which would negate a stopping effect applies.
+
+  As mentioned above, this miracle does not affect the undead.

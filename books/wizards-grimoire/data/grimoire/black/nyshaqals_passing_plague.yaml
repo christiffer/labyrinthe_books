@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Nysh’Aqal’s Passing Plague"
+stats:
+  Level: 8
+  Colour: "Black"
+  Range: "20’"
+  Duration: "10 minutes"
+  Verbal: "“From beneath she devours, mistress of the dark, she hungers for you… Nysh’Aqal’s Plague”"
+description: |-
+  **Description:** After 2 minutes, the target will feel ill and have noticeable feelings of nausea; and after 5 minutes this is heightened to the extent that they are deemed at the 5 minute stage of disease (where they are too weak to do anything except breathe and walk slowly; no shouting, casting, fighting, use of DAC, etc). This state lasts for 5 minutes, after which time the Plague passes away. Spiritless Drowe are curiously immune to the effects of this spell.
+
+  **Note:** Immunity to Disease grants full immunity. 1/2 effect Black magic means the effect ends after 5 minutes, so they do not reach the Too Weak stage. A spiritual Cure Disease will not remove this effect, though a Druidical one, or one containing magic, will.

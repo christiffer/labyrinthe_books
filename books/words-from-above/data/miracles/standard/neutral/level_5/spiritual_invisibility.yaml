@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Spiritual Invisibility
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Self"
+  Duration: "5 minutes"
+  Gesture: "Touch head with both hands"
+  Verbal: "\"Spirits hide my spirit from the sight of my foes\""
+description: |-
+  The caster's spirit cannot be perceived by any spirit and thus is immune to ALL spiritual effects. This includes all miracles. The caster cannot cast miracles or even use innate (spiritual) abilities, excepting that the priest may remove his own Spiritual Invisibility miracle. Spiritual Invisibility can only be cast on the caster. This miracle does not affect the undead.

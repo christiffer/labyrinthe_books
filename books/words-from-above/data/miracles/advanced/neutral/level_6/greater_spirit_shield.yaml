@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Greater Spirit Shield"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding or Benediction"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Touch head w. both palms"
+  Verbal: "“Great spirits I call upon thee to shield this / my spirit from the assault of his / my foes!”"
+description: |-
+  This miracle is identical to the standard miracle Spiritshield except where noted above and that it will absorb 36 points of spiritual damage or its equivalent not 18 points.

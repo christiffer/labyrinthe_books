@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Specialist Skill
+stats:
+  Cost: '50pts*'
+  T: 9
+  Available To: Any
+description: |-
+  May take a pathfinder specialist skill from this book which is not normally available to the class. Note the individual class restrictions, however – e.g. thugs may not learn potion making skills; no-one but Wayfinders may acquire Chosen of the Faithful, etc.

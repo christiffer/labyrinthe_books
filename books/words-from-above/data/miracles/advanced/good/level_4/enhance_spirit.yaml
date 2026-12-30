@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Enhance Spirit"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "1 Hour"
+  Gesture: "Hands on target’s head"
+  Verbal: "“Spirits of light grant this person fortitude and stamina to aid those who require it!”"
+description: |-
+  This miracle grants the target +12/4 life for the duration of the miracle. This life functions exactly as if they were normal life points for the target. Effects such as permanent damage are taken from this temporary life first, so possibly 'vanishing' at the end of the duration. Life from this miracle is non-stacking with life from any other miracle or spell, although it will stack with abilities such as Adrenal Surge. It is a releasable miracle. It does not affect the undead.

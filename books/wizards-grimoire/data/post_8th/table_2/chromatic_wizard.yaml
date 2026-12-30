@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chromatic Wizard"
+stats:
+  Available To: "1st Class 1st Colour Grey Wizard"
+  Cost: "200pts"
+description: |-
+  May not second colour and may now only cast standard spells. Gains access to all Standard Elemental spells. However, does not take any casting damage from spells of between 1 and 10 mana points. This does not grant Expertise in such colours but does allow them to write scrolls of them if they could normally of their specialist glyphs.

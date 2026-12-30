@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Stoneskin"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Mountains"
+description: |-
+  1/day may empower a Stoneskin (self or other) so that it grants +6PAC rather than PAC 6. May buy a second innate on table 8.

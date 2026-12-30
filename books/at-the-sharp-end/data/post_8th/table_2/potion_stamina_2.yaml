@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Potion Stamina 2"
+stats:
+  Cost: "+30pts"
+  T: 2
+  Available To: "Pathfinder"
+description: |-
+  From Potion Stamina 1: Now has 12 tblp [total] for potion kick outs

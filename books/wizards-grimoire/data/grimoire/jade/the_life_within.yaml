@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: The Life Within
+stats:
+  Level: 9
+  Colour: Jade
+  Range: Touch
+  Duration: 24 Hours
+  Verbal: "“Let your body be purified. May your heart beat strong, your lungs draw breath, and blood flow free”"
+description: |-
+  **Description:** The recipient’s body is cleansed and refreshed. This grants them the benefits of a Herbal Infusion potion (as per the scout book) which grants +6/2 life and a level of resistance.

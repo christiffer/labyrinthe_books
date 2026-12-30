@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Frigate (4)
+stats:
+  Crew: 24
+  Starboard Flank: 12; Spell Cannon (your choice)
+  Port Flank: 12; Spell Cannon (your choice)
+  Starboard Aft: 5; Ballista
+  Port Aft: 5; Ballista
+  Deck Capacity: 1
+  Repair Cost: 25 Timber, 500s

@@ -1,0 +1,9 @@
+# Order of the Level 3 buildings, as printed (Cities and Wilds pp. 73–).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- bowyer_3
+- pike_garrison_3
+- banneret_garrison_3
+- military_stables_3
+- spell_garrison_3
+- holy_garrison_3
+- unholy_garrison_3

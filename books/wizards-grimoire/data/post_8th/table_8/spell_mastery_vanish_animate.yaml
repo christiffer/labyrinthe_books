@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Vanish Animate"
+stats:
+  Available To: "1st Class Green Wizard or 1st Class Green Warlock"
+  Cost: "40pts"
+description: |-
+  Vanish Animate, when cast on a willing target, including self, Costs only 10 mana.

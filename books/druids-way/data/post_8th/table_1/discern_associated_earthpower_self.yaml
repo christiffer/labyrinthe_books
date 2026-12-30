@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Earthpower (Self)"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Reveals how many ranks of Earthpower the character has remaining.

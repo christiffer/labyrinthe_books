@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Skills and Abilities
+columns: [Level, Weapon Skill, Ability]
+rows:
+  - [1, O + U skill, "Rec EP\\\nTell Direction\\\nTell Time\\\nTell Plant Type\\\nImm Bless/Curse"]
+  - [2, H and E skill, Tell Wounds]
+  - [3, "\\-", "Tell Animal Type\\\nRead Tracks"]
+  - [4, B skill, "\\-"]
+  - [5, "\\-", "Tell Disease\\\nStop Bleeding"]
+  - [6, "\\-", "\\-"]
+  - [7, Warrior Specialist, Tell Poison]
+  - [8, Warrior Specialist, "\\-"]

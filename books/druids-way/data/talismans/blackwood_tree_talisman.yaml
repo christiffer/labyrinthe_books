@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Blackwood Tree Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Any From Primus"
+description: |-
+  Druidic Harm, Greater Druidic Harm and related evocations now only affect non-primal beings. However they are no longer flesh and blood effects. Innate PAC still applies as normal and the damage is still physical. If the owner of the talisman ever ceases to be primal the benefits are lost.

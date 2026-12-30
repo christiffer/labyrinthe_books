@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shattering Blow [Tanashiwara]"
+stats:
+  Cost: "25pts*"
+  Available To: "Monk"
+description: |-
+  1/day Acts as the Shatter (touch) spell but is physical in origin and may be dealt through any blow. However, to use this ability the Monk needs at least 1 weapon mastery in the weapon [or UAC] used to perform the manoeuvre.

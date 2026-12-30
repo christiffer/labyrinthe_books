@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Mountain Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  May now cast the Forest Shift evocation without the need for a tree, instead it must be cast in contact with bare stone or earth. May now cast the Camouflage evocation without the need for plants, instead it may be cast against bare stone or earth. May benefit from the Tiger’s Prowl evocation when moving against a background of bare stone or earth.

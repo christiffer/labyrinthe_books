@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Strength of Body
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "All"
+description: |-
+  No longer has a potion restriction based on Neuronic Class. However is limited to buying 1 Neural Foci per table post 8th.

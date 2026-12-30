@@ -1,0 +1,6 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- expanded_invisibility
+- x3_meditation_rate
+- matter_over_mind
+- greater_aware_meditation

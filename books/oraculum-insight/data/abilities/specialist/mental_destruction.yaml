@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mental Destruction"
+stats:
+  Range: "10’"
+  TBLP: 48
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  In a similar manner to Neuronic Penetration, this attack inflicts 60 tblp and 60 loc damage to the head of the target (20 hits to monsters). Costs a level to use. This is usable at most once every five minutes.

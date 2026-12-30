@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Bildteve Pit Fighter
+description: |-
+  Involved in the underground fights that take place in the Bildteve Docks, Ware houses, and other places. Brutal, bloody and often fatal.
+stages:
+  - stage: One - Slugger
+    table: 1
+    cost: 50
+    effects: |-
+      Loses the Ability to utilise a shield and may never regain it.\
+      May never wear above light armour\
+      Gains Forearm Parry (as Monk Skill)
+  - stage: Two - Brawler
+    table: 5
+    cost: "+ 60"
+    effects: |-
+      Gains Live to Minus 3 (does not stack with Live to Minus from another status)\
+      Low Blow 1/day – Acts as a Physical flesh and blood Halt effecting 8 levels and below.
+  - stage: Three - Pugilist
+    table: 7
+    cost: "+ 70"
+    effects: |-
+      Now gains Live to Minus 6 total.\
+      Second Wind 1/day – Can only be used at the point the character enters their live to minus (within 2 seconds), they are instantly cured 12 tblp. If multiple innates are owned then multiple innates can be used, but only enough to bring them out of their live to minus and into positive life.
+notes: |-
+  May buy extra Low Blow at 40 points, max 3, and extra Second Winds at 20 points, max 2.

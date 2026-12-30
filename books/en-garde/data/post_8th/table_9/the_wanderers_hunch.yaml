@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Wanderer’s Hunch"
+stats:
+  Cost: "+65pts"
+  Available To: "1st Class Ranger"
+description: |-
+  From Supernatural Perception, the ranger can always tell the location of those within 20’ of him, unless he cannot actually see the target in the real world. People should be aware that certain shifts are meant to be “instant” (such as Blink) but for game flow time freeze is not called.

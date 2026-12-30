@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Servant of the Cosmic Balance
+description: |-
+  The priest dedicates themselves to the Cosmic Balance. Their sacred duty to ensure there is always balance in the world and that Good or Evil does not gain an upper hand.
+stages:
+  - stage: One
+    cost: 70 points
+    table: 1
+    effects: |-
+      Only available to those that are Grey Wardens. Additionally they can’t ever remove/get around the Grey Wardens casting restrictions with regards to alternating between Good and Evil).\
+      Gains + 3 spirits not stacking with spirits from other statuses\
+      Prayer to the Cosmic Balance – 1/day With 30 seconds prayer can cast any standard miracle up to 4th level.
+  - stage: Two
+    cost: "+85 points"
+    table: 5
+    effects: |-
+      Now gains + 6 (total) spirits.\
+      Prayer to the Cosmic Balance can now be used to cast any standard miracle, or to add a standard miracle to the priests list for an hour.
+  - stage: Three
+    cost: "+5"
+    table: 7
+    effects: |-
+      Now gains 9 spirits (total).\
+      Prayer to the Cosmic Balance can now be used to cast Advance minor sphere, or universal miracles.
+notes: |-
+  May buy extra Prayer to the Cosmic Balances for 120 point each, max 2

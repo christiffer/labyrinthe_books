@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Life’s Memories
+stats:
+  Level: 2
+  Range: Touch
+  Gesture: Touch item
+  Duration: 24 hours or 5 minutes
+  Pre Requisites: Cudgel
+  Fields: Spring, Forest, Father of the World
+  Verbal: “Harken to my words and remember that which you once were”
+description: |-
+  **Notes:** Reinforces 1 mundane object that is solely made from materials that were once living (such as a suit of leather armour or a wooden staff, but not a metal sword). The target object becomes immune to destruction spells as if apprentice crafted (such as Shatter and Warp, but not to effects that destroy supernatural objects such as Grand Weapon Break). This evocation will last for 24 hours if placed upon the Druid’s own equipment, or 5 minutes if cast upon another’s. This does mean that the duration drops to 5 minutes if someone other than the Druid uses a Druid’s weapon.

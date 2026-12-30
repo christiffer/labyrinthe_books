@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Fortitude"
+stats:
+  Level: 8
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“May your blood cease to flow, your heart cease to beat, your lungs cease to draw breath, and your body be as magic as verdant magic sustains they life.”"
+description: |-
+  **Description:** Grants the target immunity to flesh and blood effects (including pain) for the duration. For 15 minutes after the spell ends (even if dispelled or otherwise ended prematurely) they have ½ effect beneficial flesh and blood (including potions).
+
+  **Expertise:** The spell no longer has the detrimental effects after it ends.

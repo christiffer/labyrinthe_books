@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Rosarian Faith
+officers:
+  - Abbot Marshall Rhiannon
+sections:
+  - label: PRE-REQUISITES
+    description: Be an armour wearing, weapon wielding, pro-imperial priest.
+  - label: ETHOS
+    description: |-
+      The Rosarian faith is a curious anomaly. A monastic faith without a divine figurehead, comprised of warrior-ascetics and a laity drawn mostly from soldiers, both retired and serving. It’s a soldier’s faith, a warrior-cult, devoted to the Empire, at its core built on twin pillars of belief; one is vitae, and the other is karmic reincarnation. They believe in fate as a concept, both accepting it and acknowledging that they can improve their next life by facing it. Rosarians refer to fate as The Source Of All Things; where say a Michaelean might say “If St. Michael wills it”, a Rosarian would say “If the Source wills it” to mean ‘if it is my fate’.
+
+      To Rosarians the notion that to serve the Empire well, and overcoming adversity to do this, means a better station in the next life; the ultimate goal is to achieve a form of enlightenment the Rosarians call ‘Vorder’, where the spirit sheds the mortal realm and moves on to the spirit world, where they can guide members of the faith. It is these spirits the Rosarians channel in a quasi-shamanistic fashion to perform miracles and question for knowledge.
+  - label: RESTRICTIONS
+    description: Wear Black. Wear armour and carry weapons, there are no Rosarian armoured or pure priests. Fight, but try not to get hit; parrying is better than using healing. Try to be calm, frugal and efficient, avoid rages. Try to be as self-sufficient as possible.
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Halt, Cure Wound, Detect Spirit’s Nature, Spirit of Seeing"]
+        - [2nd, "Spirit of Seeing and Hearing"]
+        - [3rd, "Cure Disease, Talk to Spirits, Spirit Shield, Protection from Spirits, Detect Lie"]
+        - [4th, "Communication, Spirit Bolt, Control Ghoul"]
+        - [5th, "Minor Ward of Power, Spiritual Invisibility"]
+        - [6th, "Control Wraith, Total Heal"]
+        - [8th, "Greater Communication"]
+  - label: DENOMINATIONAL MIRACLE
+    description: This miracle may be learnt by priests of the Church post 8th.
+    powers:
+      - title: Rosarian's Batton
+        stats:
+          Level: 5sp
+          Alignment: Neutral
+          Gesture: Touch Weapon
+          Duration: 15 minutes
+          Range: Touch
+          Verbal: “Spirits of the ancients, I bind thee to this [weapon], aid me in my fight!”
+        description: May only be cast by a Rosarian on their own O-class weapon and may only be used by them. Weapon becomes +0 spiritual (neutral) for the duration.
+  - label: Guild Benefits
+    table:
+      columns: [Benefits]
+      rows:
+        - - |-
+            Benefits Any Rosarian (Lay Believer / True Believer / Priest) may gain the ‘Legionnaire’ warrior tendency on T1 for 20pts. New Rosarian characters may battleboard this from 1st level, but it must be the first post-8th ability bought. Rosarians buying this lose their political guild slot.\
+            Morning Mass: Any Rosarian starts the day with an 18 point spirit shield, whose duration doesn't start until the first time it is needed (cf Spiritual Warden).

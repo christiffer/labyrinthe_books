@@ -1,0 +1,9 @@
+# Order of the Ebony spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- pain
+- confusion
+- spell_shield
+- induce_spasm
+- pass_unknown
+- mist
+- escape

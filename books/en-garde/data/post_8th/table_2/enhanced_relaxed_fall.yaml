@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Relaxed Fall"
+stats:
+  Cost: "50pts"
+  Available To: "Monk"
+description: |-
+  The character now suffers no damage from the first 50’ of falling and only half damage after that.

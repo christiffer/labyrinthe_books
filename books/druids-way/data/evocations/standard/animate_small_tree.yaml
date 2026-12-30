@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Animate Small Tree
+stats:
+  Level: 5
+  Range: Touch
+  Gesture: Touch tree
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Spring, Forest, Horned Man, Father of the World
+  Verbal: “Earthpower infuse this tree as a treant to do as I direct”
+description: |-
+  **Notes:** Animates a small tree as a treant with 15 hits inflicting 9pt double unarmed, with 4th level resistances. It takes double damage from fire and axes, but only ½ damage from blunt weapons. It moves at ¾ speed. It is capable of carrying things (within the confines of not having proper hands) having +1 Strength for these purposes.
+
+  It can see as if it had normal human eyes, and will obey the caster to the letter, and is otherwise unintelligent

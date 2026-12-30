@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Innates"
+stats:
+  Cost: "10pts/Spirit Point*"
+  Available To: "Paladin, Unholy Champion, Grey Knight"
+description: |-
+  May select a single Spiritual Tree (See Words from Above) this must be relevant to their base stairway in the case of Unholy Champions and Grey Knights. May now purchase innates of standard miracles from this tree at 10 points per spirit point. A higher level innate can only be owned as many times of the miracles before it. e.g. to purchase two Total Heal innates they must first have purchased two of all previous miracles on the tree. Casting damage is suffered for casting these innates as per priest.

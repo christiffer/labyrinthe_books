@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sense the Flow"
+stats:
+  Cost: "40pts"
+  T: 4
+  Available To: "High Druid"
+description: |-
+  Recognise EP may now be used at 20’ range, but requires 5 seconds concentration if used this way, and a specific target must be indicated.

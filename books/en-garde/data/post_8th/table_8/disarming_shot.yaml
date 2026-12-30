@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disarming Shot"
+stats:
+  Cost: "30pts*"
+  Available To: "1st Class Archer"
+description: |-
+  1/day this skill causes the opponent, who must be shot either on the weapon or appropriate arm to drop a weapon they are fighting with. It only works if the opponent is doing less than or equal damage than the disarmer has weapon masteries.

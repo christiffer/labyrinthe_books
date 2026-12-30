@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mana Form"
+stats:
+  Level: 12
+  Colour: "All"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“...(B)...of ...(A)...I call thee to me. Embrace this frail form with thy magics. I ask of thee a boon! Show thy power. Twist this form such that all that is mundane is turned away from me - and the greater powers of the magics of ...(A)... are shown to all around me!”"
+description: |-
+  **Description:** This spell causes the casters form to become embraced by their type of magic, causing their bodies to become only affected by magic. Physical barriers still block and impede the Wizard - and they are still affected by physical effects such as 'knockback'. Whilst this spell is active the caster may not benefit from, nor cast, any other colour of magic than the one used to power this spell.
+
+  This spell is, in effect, a Magical version of the Spirit Form miracle.
+
+  **Note:** This spell may only be cast by wizards that are 'spiritless' AND magical creatures, such as elves and draves.

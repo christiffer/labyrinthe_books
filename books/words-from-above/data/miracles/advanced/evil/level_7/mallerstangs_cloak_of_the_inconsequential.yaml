@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Mallerstang’s Cloak of the Inconsequential"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Gesture: "Cover own eyes"
+  Verbal: "“Spirits let the weak that see me look through me as if I am nothing to them”"
+description: |-
+  This miracle causes everyone who looks upon the priest to ignore them as if they were not there, effectively rendering them invisible. This lasts until they attack or actively draw attention to themselves. So the caster could inspect a line/look at an object, but not draw a protection around a person. Immunities to forget or perception on the part of those attempting to see the caster, grant immunity. This is additionally a domination effect. This miracle does effect the undead. This is a releasable miracle.

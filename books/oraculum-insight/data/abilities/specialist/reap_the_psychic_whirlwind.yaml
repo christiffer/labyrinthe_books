@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reap the Psychic Whirlwind"
+stats:
+  Range: "20’ radius"
+  TBLP: "24"
+  Duration: "See below"
+  Immunities: "Stopping FX"
+description: |-
+  All targets with a mind within 20’ bar the user are seized by a Psychic Crush and held completely immobile. If the caster moves or suffers damage the effect is broken for all. If a target suffers external damage they are personally freed from the effect.

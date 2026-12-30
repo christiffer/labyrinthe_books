@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spirit Dart"
+stats:
+  Level: "1sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Force"
+  Range: "10’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "“Spirits, smite that spirit…”"
+description: |-
+  As Spirit Bolt but damage inflicted is only 6 tblp, or 2 Hits to monsters.

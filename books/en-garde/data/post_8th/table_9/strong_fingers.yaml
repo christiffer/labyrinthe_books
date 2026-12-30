@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strong Fingers"
+stats:
+  Cost: "75pts"
+  Available To: "Monk"
+description: |-
+  Monk Locational Curing now also heals a like amount of tblp damage.

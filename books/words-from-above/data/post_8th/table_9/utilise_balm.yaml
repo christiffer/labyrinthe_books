@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Balm"
+stats:
+  Available To: "Goodly non-weapon using"
+  Cost: "40pts"
+description: |-
+  Grants the priest the ability to fully Utilise Paladinic Healing Balm.

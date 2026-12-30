@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Defensive Technique"
+stats:
+  Available To: "ALL Non-weapon wielding"
+  Cost: "60pts"
+description: |-
+  May now use a staff for the purpose of parrying only. May not inflict damage with this, but may buy Distancing Combat related abilities for use in conjunction with this ability. This staff may be used to draw wardings such as Protection from Spirits without penalty.

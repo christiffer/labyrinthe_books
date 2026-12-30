@@ -1,0 +1,33 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- internal_strike
+- max_damage_six
+- combat_agility
+- armour_master
+- proficiency
+- monk_locational_curing_to_3_3rd
+- healing_strike
+- enhanced_super_monk_spirit
+- enhanced_contra_mastery_swords
+- immunity_to_non_handbook_curses
+- knowing_the_enemy
+- strike_death_blow_monk
+- strike_death_blow_warrior
+- study_opponent
+- 3_dac_for_force_majeure
+- 6_dac_for_force_majeure
+- enhanced_weapon_mastery_shield
+- strike_blows
+- keen_eye_warrior
+- keen_eye_weapon_master
+- breaking_blow
+- enhanced_counter_weapon_mastery
+- enhanced_contra_weapon_mastery
+- puissant_d_mort
+- live_to_minus_24
+- immunity_to_disarm
+- defensive_combat
+- truly_determined
+- contra_mastery_vs_weapons
+- armoured_defence
+- darkbanes_body_building_classes

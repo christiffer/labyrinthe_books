@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Scribe"
+stats:
+  Available To: "1st class non-weapon using priest"
+  Cost: "40pts"
+description: |-
+  1st-3rd level Scriptures of the Faith do not count towards scripture cap.

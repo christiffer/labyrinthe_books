@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Lord"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "+300pts"
+description: |-
+  From Elemental Master: Gains +24 own colour mana, +4 casting levels own colour. May Ward Pact mana users and creatures of own colour. This is non-level-based. Immunity to beneficial mana not of own colour.

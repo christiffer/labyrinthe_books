@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sword of Power Master"
+stats:
+  Available To: "1st Class 1st Colour Red Wizard, 1st Class 1st Colour Red Warlock"
+  Cost: "125pts"
+description: |-
+  Grants a maximum damage of Quin [unenhanceable by any means] with a Sword of Power used in two hands.

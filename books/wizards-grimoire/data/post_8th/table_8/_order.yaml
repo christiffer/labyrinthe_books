@@ -1,0 +1,21 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- spell_mastery_void
+- spell_mastery_stormcaller
+- spell_mastery_hammer_of_might
+- spell_mastery_vanish_animate
+- spell_mastery_chains_of_fire
+- spell_mastery_heart_of_ice
+- pure_meditation
+- the_dragons_breath_stage_one
+- immunity_to_bruising_using_mac
+- prismatic_specialist
+- immunity_to_bruising_using_mac_sac_and_dac
+- greater_power_mancy
+- align_bo_sticks
+- magical_perception
+- casting_level_v
+- casting_level_vi
+- ivory_stalwart
+- immunity_to_all_magical_informational_effects
+- draconic_guidance

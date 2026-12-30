@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Forging Outpost 2
+note: Billets up to 15
+stats:
+  Creation Cost: '+250s, +10 Steel, +10 Ore from Reconnaissance Outpost'
+  Special Output: 1 Artificer
+  Upkeep: 60s, 2 Steel, 5 Wood, 2 Clothing, 1 Oil
+  Special Costs: 150s, 1 Scout, 15 Steel, 1 Clothing
+  Toughness: 6
+  Repair Cost: 100s, 10 Steel

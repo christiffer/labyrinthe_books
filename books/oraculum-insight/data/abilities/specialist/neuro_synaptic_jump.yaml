@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuro-Synaptic Jump"
+stats:
+  Range: "20’/line-of-sight"
+  TBLP: "12"
+  Duration: "Instant / 2 Seconds"
+  Immunities: ""
+description: |-
+  The user can instantly transport themselves to any point within sight, or alternatively to a spot within 20’ even if it cannot be seen. It is impossible to materialise within a solid object, and should this be the case the ability instead fails to function. For the sake of smooth adventure flow, it is suggested that Time Freeze is not called for the use of this ability except when the speed of the shift is critical. On arrival, there is a 2-second phase-in period, during which time the user is not vulnerable to external effects, and any on-going effects are extended by 2 seconds- but the user cannot perform any action.

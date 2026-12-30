@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Herbal Infusion"
+stats:
+  Cost: "70pts"
+  T: 3
+  Available To: "Anyone with 8 levels in Make Healing or Make General, or with the Poisoner tendency"
+description: |-
+  Previously a recipe, the scout has a set regime of herbs, liquids and exercise. This grants them +6/2 life and + 1 level of resistance; however, it costs them 500 grulls per time they play. A scout can choose not to pay the grulls, and will gain no benefit from the ability. This is a flesh and blood effect.
+
+  Herbalists and Poisoners may buy this ability at half cost.

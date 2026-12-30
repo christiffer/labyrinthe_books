@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Silent Killer
+description: |-
+  Trained to walk into a room sit in a corner and not be noticed as they kill a chosen target. They move through Primus and beyond to carry out their contracts.
+stages:
+  - stage: One
+    cost: 75pts
+    table: 1
+    effects: |-
+      The first Neuronic Penetration used per 15 minutes may be upgraded to a Neuronic Blast (including the increase in life cost).\
+      Is no longer limited to the number of Neuronic Blasts that can be used per minute.
+  - stage: Two
+    cost: "+150"
+    table: 5
+    effects: |-
+      May now enhance a Neuronic Penetration to a Neuronic Blast once per 5 minutes from once per 15.\
+      If a directly damaging neuronic would cost 1 tblp then it now costs 0 tblp to use.
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      May now enhance a Neuronic Penetration to a Neuronic Blast once per target.\
+      Is no longer limited by the amount of Neuronic Bolts that can be used within a certain time frame.

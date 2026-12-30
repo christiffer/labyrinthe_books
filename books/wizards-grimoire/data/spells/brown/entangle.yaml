@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Entangle"
+stats:
+  Level: 3
+  Colour: Brown
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the powers of earth I entangle you.”"
+description: |-
+  **Description:** Causes the natural vegetation to spring up and entangle all creatures within a 3' radius area as directed by the wizard. There must be sufficient natural vegetation for this spell to work. The size of the vegetation is proportional to size of the creature that can be captured and the extent of the restraint. For example, trees could entangle a dragon, at least temporarily! In general it should be assumed that 'normal' creatures cannot tear free of any constraint more extensive than grass, but also that, except in the cases of the densest vegetation, only the target's legs are tangled, and they are still free to move their arms and speak, etc. Extended work with a sharp weapon to cut free may be acceptable at the ref's discretion.

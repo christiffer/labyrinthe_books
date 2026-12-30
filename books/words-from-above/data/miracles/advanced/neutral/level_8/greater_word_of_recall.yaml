@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Greater Word of Recall"
+stats:
+  Level: "8th (14sp)"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "N/A"
+  Duration: "Instant"
+  Gesture: "Raise arms above head"
+  Verbal: "“May the spirits return us to our Temple, Greater Word of Recall.”"
+description: |-
+  All priests of the church of the caster are returned to their temple if they are within 1 mile of the casting Priest. Each Priest present when returned to the Temple loses all spiritual powers for the remainder of the day should they leave the temple. The return point is shielded by the god to prevent the priests being interfered with or even contacted during this time.
+
+  If this miracle is cast by a Shaman allows him to take his entire tribe using the verbal: “May the totems return us to our home, Greater Word of Recall.”
+
+  A Good or Evil version of this miracle is available also as an 8th (14sp) miracle.
+
+  For 50pts Tb 8: This miracle may now be used to affect any Lay Believers of the Church that possess a spirit.

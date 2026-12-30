@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Stealth
+stats:
+  Cost: '60pts*'
+  T: 9
+  Available To: Thug, Assassin, Pathfinder, Beggar
+description: |-
+  From Stealth standard skill, may now 1/day move at slow zombie speed without breaking the effect of the Stealth innate. It is still broken should the scout break any of the other conditions, such as talking, attacking, etc.

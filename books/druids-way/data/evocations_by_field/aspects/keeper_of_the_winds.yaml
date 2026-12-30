@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Keeper of the Winds
+columns: ["", ""]
+rows:
+  - ["Breeze (3)", "Call Lightning (8)"]
+  - ["Conjure Cloud (5)", "Deluge’s Uplifting Gusts (8)"]
+  - ["Eyes of the Eagle (2)", "Gust of Wind (6)"]
+  - ["Hail Storm (5)", "Predict Weather (1)"]
+  - ["Resist Fire (4)", "Spark (2)"]
+  - ["Wall of Wind (5)", "Wind Walk (Other) (4)"]
+  - ["Wind Walk (Self) (3)"]

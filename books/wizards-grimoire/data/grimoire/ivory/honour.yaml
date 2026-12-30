@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Honour
+stats:
+  Level: 8
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Let the Drake watch as I act with honour.”"
+description: |-
+  **Description:** The caster becomes Immune to Backstab and gains 1/2 effect damage from behind, unless that damage is neither physical nor magical. During this time should he strike any target in the back, or the referee deem that he deliberately turned to take a blow on the back rather than the front, the spell is cancelled and the caster is deemed to have broken the Ivory code.

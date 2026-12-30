@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Unseen Ally
+stats:
+  Level: 5
+  Colour: Green
+  Range: 3'
+  Duration: 5 Minutes
+  Verbal: "“Undines at my command, create for me a servant and ally to act unseen in my name.”"
+description: |-
+  **Description:** As per Unseen Servant; however, may wield up to two weapons (which remain visible!) and inflict base damage with them.

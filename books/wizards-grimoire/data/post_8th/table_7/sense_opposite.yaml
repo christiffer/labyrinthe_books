@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sense Opposite"
+stats:
+  Available To: "Any with a Colour of Magic"
+  Cost: "40pts"
+description: |-
+  This ability requires 10 seconds of concentration and has a 20' radius of effect. It will reveal a YES/NO answer only. No locational information is given.

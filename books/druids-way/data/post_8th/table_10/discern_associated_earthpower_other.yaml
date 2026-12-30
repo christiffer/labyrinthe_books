@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Earthpower (Other)"
+stats:
+  Cost: "+50pts"
+  T: 10
+  Available To: "High Druid, Arch Druid"
+description: |-
+  From Discern Associated Earthpower (self). Can tell how many EP points target has. This is an Earthpower information effect, has a 1" range and costs 3 tblp to use.

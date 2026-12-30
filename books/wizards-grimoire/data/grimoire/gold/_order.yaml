@@ -1,0 +1,20 @@
+# Order of the Gold Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- find_ally
+- repulsion
+- attraction
+- courage
+- endurance
+- callums_gateway
+- personal_haven
+- mass_repulsion
+- shield_blessing
+- greater_shield_self_and_other
+- reviving_command
+- pacification
+- mass_shield
+- bliss_and_euphoria
+- golden_golem
+- chernobyls_lesser_force_trap
+- mass_warding
+- haven

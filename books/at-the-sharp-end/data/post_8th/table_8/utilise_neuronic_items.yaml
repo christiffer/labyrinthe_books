@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Neuronic Items"
+stats:
+  Cost: "40pts"
+  T: 8
+  Available To: "Pathfinder, Kallah Beggar."
+description: |-
+  From Recognise Neuronics. May now use Neuronic items with the same facility as a Neuronic class.

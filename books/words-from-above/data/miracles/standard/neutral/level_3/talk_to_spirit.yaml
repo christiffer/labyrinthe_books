@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Talk to Spirit
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "3 questions / 5 minutes"
+  Gesture: ""
+  Verbal: "\"Spirit in adversity, answer me these questions three!\""
+description: |-
+  This miracle enables a priest to ask three questions of a spirit. The spirit must answer these questions, and will give a one word answer to each question. It should be noted that certain spirits need not answer the question truthfully. Specifically, living spirits may answer as they desire, and intelligent animate spirits of 6th level or above may also lie. This will include most powerful undead, such as Vampires. Normal dead spirits, the spirits of items, and spirits of miracles are not generally able to lie, and neither are undead of less than 6th level.
+
+  It is not the case that simply because an object has magic within it as well as spirit it is able to lie – the above restrictions still apply.

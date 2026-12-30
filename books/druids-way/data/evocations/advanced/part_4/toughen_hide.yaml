@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Toughen Hide
+stats:
+  Level: 6
+  Range: Self
+  Gesture: Touch armour
+  Duration: Until Next Dawn
+  Pre Requisites: Life’s Memories
+  Fields: Summer, Deserts, Horned Man
+  Verbal: “Hold firm and remain stalwart in my defence!”
+description: |-
+  **Notes:** This evocation empowers any leather armour worn by the caster such that it grants +1 PAC & +1 Max AC. The armour loses no uses that day [unless supernatural], and additionally becomes immune to accuracy vs. the first attack against which it is relevant, this immunity to accuracy may be re-powered after use for 1 EP, or with 30 seconds concentration.

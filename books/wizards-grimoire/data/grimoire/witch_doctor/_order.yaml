@@ -1,0 +1,4 @@
+# Order of the Witch Doctor Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- enhance_tribe
+- fortify_tribe

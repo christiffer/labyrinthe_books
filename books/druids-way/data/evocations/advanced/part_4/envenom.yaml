@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Envenom
+stats:
+  Level: 7
+  Range: Touch
+  Gesture: Touch weapon
+  Duration: 5 minutes
+  Pre Requisites: Greater Water of Spite
+  Fields: Rivers, Horned Man
+  Verbal: “Water drip and linger here, the spite of this [weapon] my foes shall fear”
+description: |-
+  **Notes:** The first blow struck by target weapon every 30 seconds will inflict a dose of BV 6. These poisons cannot ever heal damage or grant any other system benefit, unless their target has an ability that specifically mentions this evocation ~ this means that even if a target would normally be healed by poison they are not healed by this evocation.

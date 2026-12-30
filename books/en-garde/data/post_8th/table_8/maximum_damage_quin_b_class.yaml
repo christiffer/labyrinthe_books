@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Maximum Damage Quin B’Class"
+stats:
+  Cost: "100pts"
+  Available To: "Post Weapon Master Skill"
+description: |-
+  Allows Maximum Damage Quin when using a two handed weapon in both hands.

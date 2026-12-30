@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Illyriel’s Weakness of the Blood
+stats:
+  Level: 6
+  Colour: Onyx
+  Range: 20ft
+  Duration: 5 minutes
+  Verbal: "“May your blood be weakened and your body suffer under my touch!”"
+description: |-
+  **Description:** Causes the target to lose a level of resistance to magic. This is a flesh and blood effect. Immunity to level drain applies.

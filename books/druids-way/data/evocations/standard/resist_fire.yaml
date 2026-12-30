@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Resist Fire
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Winter, Rivers, Keeper of the Winds
+  Verbal: “May water shield me/thee from scorching heat”
+description: |-
+  **Notes:** This evocation shields the beneficiary from fire. Gaining immunity to normal fire, and ½ effect supernatural fires for the duration. This is cumulative with published resistances but not other spells or temporary abilities.

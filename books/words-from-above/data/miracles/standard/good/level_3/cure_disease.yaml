@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cure Disease
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target"
+  Verbal: "\"By the spirits at my command, I bid this pestilence begone!\""
+description: |-
+  This miracle cures all physical or spiritual diseases whether they occur naturally or are inflicted by a miracle or an undead. It does not, however, cure diseases that have been magically inflicted. It is important that the referee and the recipient are informed when this miracle is performed.
+
+  Note: Diseased items may have the disease removed by means of this miracle. The priest will not catch the disease when touching the item, (provided he successfully removes the disease).

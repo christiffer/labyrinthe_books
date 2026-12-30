@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: View to a Kill
+stats:
+  Cost: '+150pts'
+  T: 11
+  Available To: (1st-class only) Assassin, Kallah Beggar
+description: |-
+  Must have at least 4 innates of Eye to a Kill: May now be used at will, max once per target per day. May only be within the Scout and Warrior brackets if this ability is owned.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trust of the Planes"
+stats:
+  Available To: "Grey Warden"
+  Cost: "20pts"
+description: |-
+  May now acquire 8th level miracles.

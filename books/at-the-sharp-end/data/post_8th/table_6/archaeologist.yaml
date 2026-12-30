@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Archaeologist"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Tomb Robber"
+description: |-
+  Gains Read Languages skill and after 30secs studying a lucky idea 1/day about any scriptures or written words he can see. If Read Languages is already possessed gains an additional lucky idea as above.

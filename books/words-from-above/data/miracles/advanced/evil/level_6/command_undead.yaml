@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Command Undead"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major (Dominion / Necromancy)"
+  Range: "20’"
+  Duration: "24 Hours"
+  Gesture: "Point at Undead"
+  Verbal: "“Spirit of... (Dismiss Name) thou art mine to command as I see fit!”"
+description: |-
+  This acts as the control wraith miracle but will work on undead up to level 9. The cost of casting this miracle is as follows:
+
+  | Undead Level | Spirit Cost |
+  | --- | --- |
+  | 5th | 6sp |
+  | 6th | 8sp |
+  | 7th | 10sp |
+  | 8th | 12sp |
+  | 9th | 14sp |
+
+  This miracle will not work on a character who is undead purely due to the fact that he has been raised by use of the Animate Life miracle, unless cast by the Priest who originally animated them.
+
+  Note: In a change to previous rules the verbal only needs to be said once.

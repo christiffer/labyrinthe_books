@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Hope (2)
+note: You have Gold as a colour or are a Gold magical creature
+stats:
+  Creation Cost: +100s, +1 Gold Magical Ritual from Wizard Tower
+  Output: Your troops gain +0/+1 until the next Main Turn upkeep
+  Upkeep: 40s, 1 Gold Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

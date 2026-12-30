@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Solstice’s Mark of Fate"
+stats:
+  Level: 5
+  Colour: "Silver"
+  Range: "20ft"
+  Duration: "5 minutes"
+  Verbal: "“May the Silver Dragon grant me insight into your intentions!”"
+description: |-
+  **Description:** Grants the caster insight into the intentions of the target within combat. This acts as per a Force Majeure DAC 6 vs the chosen target. It does not reduce the caster’s DAC.

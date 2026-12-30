@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Live to -18"
+stats:
+  Cost: "+50pts"
+  Available To: "Warrior Subclass"
+description: |-
+  Live to minus 18 tblp from 12. Live to –6/12 are on the All tables at 50pts each.

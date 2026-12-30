@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Temperance"
+stats:
+  Available To:
+    - "Non-Grey Wizard"
+    - "Grey Wizard"
+  Cost:
+    - "30pts"
+    - "60pts"
+description: |-
+  Grants no damage casting own colour cantrip after 10secs concentration. If more than one colour is owned may be bought separately for each colour.

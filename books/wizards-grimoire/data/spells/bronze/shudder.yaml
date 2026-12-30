@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shudder"
+stats:
+  Level: 4
+  Colour: Bronze
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“Fool, feel your mortal form twist and shudder under my power”"
+description: |-
+  **Description:** The target of the spell suffers a 3 point drop in Dexterity Armour Class, caused by uncontrollable shakes. This can negate Physical Armour Class, but will not drop the total armour class below 0. If this is cast on a monster then it decreases the monster's hits by 6. The minimum number of hits that a monster can be left with is 1, as clearly this spell cannot kill, but merely increase the amount of damage that the victim receives during combat. This spell does not stack with itself. Immunity to Dexterity Drain or Domination effects applies.

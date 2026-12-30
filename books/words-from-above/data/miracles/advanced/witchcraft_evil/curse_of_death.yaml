@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse Of Death"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "20’"
+  Duration: "Until blessed or 15 mins"
+  Gesture: "Point at target"
+  Verbal: "“By my evil spirits I curse thee to die!”"
+description: |-
+  As Voice of Power with the command of “Die!” but affects up to and including levels of resistance equal to the caster’s level, and is only removed by the death of the caster, the Remove Voice of Power miracle, or by a Bless or the duration expires. This miracle does not affect the undead.

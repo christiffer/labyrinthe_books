@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: En-Garde
+cover: assets/cover.jpeg
+source: Enguard/Enguard 16.3.1.pdf
+chapters:
+  - intro
+  - classes
+  - skills
+  - traditions
+  - post_8th
+  - holy_words
+  - status
+  - appendices
+  - index
+  - acknowledgement

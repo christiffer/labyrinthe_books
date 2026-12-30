@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: Governor’s Office
+stats:
+  Council Member: Governor
+  Required Stat: Fealty
+description: |-
+  A catch-all set of offices for the Governor’s business and that of the City Council, any wishing to engage with the Council in an official capacity will need to go through this building and its network of forms, desks, and filing staff. Expansion of this particular building requires the approval of the people, whose cooperation in using it correctly is as integral to its running as the professionalism of its staff. For this reason, Fealty must be increased to upgrade a Governor’s Office.
+levels:
+  - level: 1
+    score: 0
+    score_note: required number of WPs
+    description: The Governor’s Office is overworked, understaffed, and filled with missing paperwork. Getting anything done here is next to impossible.
+    stats:
+      Effect: '[Expanding your Base](#expanding-your-base) in this City costs an additional 1 Influence point.'
+      Upgrade: 1000s
+  - level: 2
+    score: 10
+    description: There are problems in the filing systems, and suspicions that at least one member of staff is on a criminal gang’s payroll, but the baseline operations generally run.
+    stats:
+      Effect: None.
+      Upgrade: 1500s
+  - level: 3
+    score: 35
+    description: The Office is efficient. Most members of staff are competent, and if they cannot solve a problem, they know who can.
+    stats:
+      Effect: '[Expanding your Base](#expanding-your-base) in this City costs one less Influence point, to a minimum of 0.'
+      Upgrade: 2500s
+  - level: 4
+    score: 60
+    description: The public no longer complain about having to visit the Governor’s Office for bureaucratic matters when taking opinion polls.
+    stats:
+      Effect: All of Level 3, plus every Council Member of this City can award an Influence point once per quarter to another Base in the City (including the Governor).
+      Upgrade: 3500s, Governor’s Compact.
+  - level: 5
+    score: 85
+    description: So efficient is the Governor’s Office now that other Cities send their civil servants on visits to learn how it should be done.
+    stats:
+      Effect: All of Level 4; in addition, [Expanding your Base](#expanding-your-base) in this City costs two less Influence points, to a minimum of 0 (from one less).
+      Upgrade: 5000s, Governor’s Compact.
+  - level: 6
+    score: 100
+    description: The Governor is able to enact their vision for the city with astonishing efficiency. The business of the Council is managed smoothly, without bureaucratic interference but also without the need for shady dealings or under-the-table shenanigans.
+    stats:
+      Effect: All of Level 5; in addition, all Bases in this City generate 1 Influence point per quarter.

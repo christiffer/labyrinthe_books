@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magnetic Repulsion"
+stats:
+  Level: 4
+  Colour: "Brown"
+  Range: "20' radius"
+  Duration: "5 Minutes"
+  Verbal: "“May the powers of earth draw metals away! Magnetic Repulsion”"
+description: |-
+  **Description:** All non-spiritual metals within 20' are hurled back to the edge of the radius of effect. Creatures holding metal objects may choose to be thrown back with the object, or to let go of it. Those wearing metal armour, even studded leather, are thrown back and Immunity to Repels or similar may not be applied to this as it is the objects, not the character, which are being affected.

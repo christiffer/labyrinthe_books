@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Brood
+officers:
+  - Guild Head Jesiah Blackheart
+  - Guild Administrator Everard enVec
+sections:
+  - label: PRE-REQUISITES
+    description: Evil characters may only join with guildmasters permission. Outlaws may only join/remain a member with guildmasters permission.
+  - label: ETHOS
+    description: |-
+      When Sirac was first created he was commanded to be sure he left the world a better place than he found it. A mission he has found challenging on his own, especially given his low tolerance for politics. As such he seeks to share the load with those closest to him, be they friends or family. This is a sister guild to the Sons and Daughters of Sirac, but open to any and all who share Sirac’s desire to work within the laws of each land to improve life for the people of those lands. We seek to improve the life of most who reside within the lands of Primus, and all other such lands we come to know. Working within the current political structures and legal systems, but not averse to seeking to improve them where possible. It is very much in keeping with membership of this guild to seek positions of political power, but such should be sought for the benefits you can bring to the land, not yourself. Principal ethos is “To leave all worlds a better place than you found them”
+  - label: GUILD RESTRICTIONS
+    description: |-
+      Anyone found to have knowingly placed their own self interest or other such selfish motives above the welfare of the land and its people will be cast out. It is acceptable to favour your own homeland, but when it would not cause conflict to your oaths and loyalties, you should endeavour to improve the lives of the people of all lands across the cosmos. Equally you must never be found to have deliberately, of your own volition, sought to bring harm to any other member of The Brood or Sons and Daughters of Sirac. Invariably complex situations arise, Sirac is more than familiar with those, and will judge each case accordingly. The expectation is simply for members of The Brood to do their best for all lands and their peoples, and to treat each other as family, do that and there will be no problem. Castings out will be at the guild heads discretion entirely, but can have significant ramifications if the guild head feels such is truly deserved.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          Members cannot be forced to break a mark ally cast by a fellow member (they can still choose to). At the start of the day may choose to embrace the power as either a Son of the Gold Dragon, or Daughter of the Ivory Dragon.
+
+          Son of the Gold Dragon:
+
+          - Gains 4th level Gold Drave innate. These will stack with any already owned, but cannot be “liquidated”
+          - Gains a Magical True Believer 1/day – This can be used to cast a standard Gold spell. Daughter of the Ivory Dragon:
+          - Strength of the Ivory Dragon 1/day – Acts as a single rune of Ivory warrior, but lasts for 1 hour. Additional extra runes of Ivory warrior can be cast on top of this lasting their normal duration with this counting as the 1st.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Diverse Family 1/day acts as a major prayer about any subject. However the answer must be spun into some odd story involving a tale someone told you about Sirac. Others can never hear this comm or otherwise get the answer until you tell the tale. Son of the Gold Dragon:
+          - Now gains 8th level Gold Drave innates, these can still not be liquidated.
+          - Gains Mark ally at will for 1 TBLP. If owned already then now costs 0 TBLP.
+          - Gold Drave innates gained from the guild can now be cast as the other version. Daughter of the Ivory Dragon:
+          - Gains 8th Level Ivory Drave innates, these will stack with any already owned but cannot be “liquidated”.
+          - Use of Runes of Ivory warrior from innates gained from the guild will last for 1 hour if stacking with the **basic tier benefit.**
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Strength of family - Gains 1 point of live to minus per fellow guild member on dungeon, this will not stack with any form of temp life.
+          - Embrace the Magic 1/day at the point of casting can double the duration of a published Ivory or Gold spell that would normally last 5 minutes. This can be one cast on self by self, or on self by someone else, or by self on someone else. Son of the Gold Dragon:
+          - Can use basic tier true believer to cast any published gold spell up to 12 mana. Daughter of the Ivory Dragon:
+          - May trigger Mobility gained from intermediate tier guild benefits as per a War Cry.
+  - label: Guild Statuses
+  - label: The Brood Guild Status
+    description: |-
+      Some of the abilities in this status are based on the choice of 'Son of the Gold Dragon' (SotGD) or 'Daughter of the Ivory Dragon' (DotID) the guild member makes at the start of the day.
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "40\\\nTable 5"
+          - "**Child of Purpose and Harmony**"
+          - |-
+            SotGD - Gains Arcane Celerity whilst has an active gold spell that generates MAC.\
+            DotID - Strength of the Ivory Drake now lasts 3 hours, with other runes lasting 1 hour.
+        - - "100\\\nTable 8"
+          - "**Offspring of Purpose and Harmony**"
+          - |-
+            LTM from Strength of Family now applies to locs aswell.\
+            Elven innates gained from the guild are doubled. These stack with other elven innates owned but can't be liquidated.
+        - - "80\\\nTable 9"
+          - "**Scion of Purpose and Harmony**"
+          - |-
+            Gains a 2nd Diverse Family innate.\
+            SotGD - True believer can now be any published gold spell.\
+            DotID - Can now cast any mobility spell owned (innate or with mana) as a warcry.

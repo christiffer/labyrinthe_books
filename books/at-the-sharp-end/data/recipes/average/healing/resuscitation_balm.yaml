@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Resuscitation Balm
+stats:
+  Difficulty Level: 6
+  Cost per dose: 180G
+  Ingredients: Merry Woundwort, Hang-Tree Sap, Shining Tamarisk
+description: |-
+  2pt Locational Salve is a prerequisite for this recipe. This balm cures 6 tblp and 2pts of
+  locational damage when applied to a wound.

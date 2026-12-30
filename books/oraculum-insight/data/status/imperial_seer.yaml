@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Imperial Seer
+description: |-
+  The dark secret organisation, the truth behind them, even in these days of an open Empire, remains that- a secret. While the Empire says they control them no one is really certain where they come from, who they are loyal to, or where their loyalties lie. At present those within the Seers are loyal to the Empire however.
+stages:
+  - stage: One
+    cost: 100pts
+    table: 1
+    effects: |-
+      Available to Neuronic Classes which have purchased Emotionless.\
+      If the Seer is ever outlawed or breaks Imperial law they must hand themselves in at the end of the Dungeon. Failure to do so means they can’t use any form of Foci until their legal situation is resolved.\
+      Gains Discern Outlaw which is Neuronic in nature, has a range of 20ft and costs 1 TBLP.\
+      Gains Immunity to Fear.\
+      Gains an additional Neural Foci.
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      Gains a second Neural Foci.\
+      Gains Enhanced Discern Outlaw, which costs 3 tblp per use and will reveal if the target is an outlaw unless they are Immune to Neuronic Informational Effects *and* under a disguise.\
+      Gains Immunity to Emotion Attacks
+  - stage: Three
+    cost: "+50"
+    table: 7
+    effects: |-
+      Gains a third additional Neural Foci\
+      Gains Immunity to Insanity\
+      If the neuronicist would suffer 1 tblp from the use of a neuronic they instead suffer no life.

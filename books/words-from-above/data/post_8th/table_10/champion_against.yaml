@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Champion Against…"
+stats:
+  Available To: "ALL 1st Class"
+  Cost: "75pts"
+description: |-
+  Grants the priest Maximum Damage Quin versus one of the following groups, chosen when the ability is bought: Undead, Angelkind, or Demonkind. The priest must be using a both handed weapon in two hands.

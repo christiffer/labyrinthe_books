@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Sense Motion
+stats:
+  Cost: 125pts
+  T: 10
+  Available To: Any
+description: |-
+  From Perception, Supernatural Perception, Locational Sniff, Acute Hearing, Sixth Sense and DAC 7 or more: Is now aware of the movement of all creatures within 20’ of him, in a way similar to Wanderer’s Hunch; any creature which the player can see in the real world, whether hand in the air or not, may be watched by the pathfinder when they are moving. Does not apply to motionless creatures. The player should be aware that sometimes monsters or players may need to move from place to place physically without representing a character or part!

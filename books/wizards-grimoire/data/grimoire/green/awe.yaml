@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Awe
+stats:
+  Level: 12
+  Colour: Green
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Undines surround me and let none see the truth. Gift their eyes with visions of marvels...”"
+description: |-
+  **Description:** The caster is surrounded by a glamour of vague but powerful magic. All creatures with a mind within sight of him will sense a feeling of majesty and power radiating from him, and will be unwilling and unable to initiate combat with him unless they have 10th Level Resistances to Magic or are Immune to Emotion Attacks. The spell is broken for any individual attacked by the caster, whether in melee or by direct spells. It is not effective when the caster cannot be seen.

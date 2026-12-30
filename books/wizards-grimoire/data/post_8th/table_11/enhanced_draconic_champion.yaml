@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Draconic Champion"
+stats:
+  Available To: "1st Class Warlock"
+  Cost: "+100pts"
+description: |-
+  From Draconic Champion: Max Quin from Draconic Champion may now be a single O class weapon if preferred.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Water Cannon
+stats:
+  Level: 3
+  Colour: Green
+  Range: 20'
+  Duration: Instant
+  Verbal: "“Mighty waters repel thee! Water Cannon”"
+description: |-
+  **Description:** One target is hurled back 40' by a powerful jet of water from the caster's hands, or until their travel is blocked by a solid object (cf. Repulsion). This is solely a physical effect, and Immunity to Knockbacks and Repels applies.

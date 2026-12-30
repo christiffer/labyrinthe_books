@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Priestly Sanctuary
+note: Choose a faith or an alignment when creating
+stats:
+  Creation Cost: 100s, 5 Timber, 5 Worked Stone, 1 Spirit Gem
+  Output: 1 Spiritual Mote of initial faith or alignment
+  Special Output: 1 Spirit Ritual
+  Upkeep: 20s, 1 Paper, 1 Inspiration
+  Special Costs: 20s, 10 Paper, 5 Wood
+  Toughness: 5
+  Repair Cost: 80s

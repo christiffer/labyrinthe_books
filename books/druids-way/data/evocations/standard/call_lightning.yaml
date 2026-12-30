@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Call Lightning
+stats:
+  Level: "8/8"
+  Range: 50’
+  Gesture: Point at target
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “By the powers of air, wind and thunder...Call Lightning!”
+description: |-
+  **Notes:** Must be cast under a reasonably cloudy sky, usually while outdoors. One target is struck by a bolt of lightning from the sky, which inflicts 36/6 physical electrical damage (12 hits to monsters). Innate PAC may be applied at 6/1 per point.

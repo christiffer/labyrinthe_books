@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: "Ritual Halls"
+stats:
+  Council Member: Stadtus
+  Required Stat: Primal Strength
+levels:
+  - level: 1
+    score: 0
+    description: "Portals leading to the halls of the demon lords or worse open regularly, as so weak is the ritual protection of this City that it can be sensed beyond the plane with ease."
+    stats:
+      Effect: "Players with bases in this City roll thrice on the Planar Threat Chance table on each Main Turn."
+      Upgrade: "1000s"
+  - level: 2
+    score: 10
+    description: "Incursion from other planes is a common occurrence in this City, although they are at least identified quickly so that they can be dealt with."
+    stats:
+      Effect: "Players with bases in this City roll once on the Planar Threat Chance table on each Main Turn."
+      Upgrade: "1500s"
+  - level: 3
+    score: 35
+    description: "A defensive net or rituals keeps all but the most powerful of extra-planar incursions out, and even those normally look elsewhere for easier prey."
+    stats:
+      Effect: "No Effect."
+      Upgrade: "2500s"
+  - level: 4
+    score: 60
+    description: "Excess power from the Ritual Halls can be called upon in times of need to smite attackers."
+    stats:
+      Effect: "This City performs a Ritual Strike at the start of each Main Turn during a Siege Event in this City."
+      Upgrade: "3500s, Heart of Primus"
+  - level: 5
+    score: 85
+    description: "So powerful are the rituals that empower the City that its greatest ritualists can draw upon them without weakening its defences."
+    stats:
+      Effect: "All of Level 4, plus any Ritual Strike performed in this City by a player is increased by one stage."
+      Upgrade: "5000s, Heart of Primus"
+  - level: 6
+    score: 100
+    description: "The City now hums with ritual energy at all times. It can be called on by all those that live here for great and devastating feats of power."
+    stats:
+      Effect: "All of Level 5, plus any Ritual Strike performed in this City by a player immediately generates an additional Ritual Strike of the same magnitude. You may choose new targets for the additional Ritual Strike."

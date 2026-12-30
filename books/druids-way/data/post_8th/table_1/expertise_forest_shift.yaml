@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Forest Shift"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Forests"
+description: |-
+  1/day may take a willing individual when Forest Shifting. May buy a second innate on table 8.

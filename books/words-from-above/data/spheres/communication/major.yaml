@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Communication
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["5sp", "Neutral", "Identify Spirit"]
+  - ["5sp", "Neutral", "Spirit Sight"]
+  - ["6sp", "Neutral", "Converse with Spirits"]
+  - ["8th (12sp)", "Neutral", "Insight of the Gods"]
+  - ["8th (16sp)", "Neutral", "Communication with the Gods"]
+  - ["8th (22sp)", "Neutral", "Knowledge of the Gods"]

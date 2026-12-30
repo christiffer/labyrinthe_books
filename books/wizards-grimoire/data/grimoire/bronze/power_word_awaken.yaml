@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Word \"Awaken\""
+stats:
+  Level: 7
+  Colour: "Bronze"
+  Range: "10'"
+  Duration: "Instant"
+  Verbal: "“By the might of the bronze drake... Awaken X levels!”"
+description: |-
+  **Description:** The target is 'awoken' from any magical or physical stopping effects that they may be suffering from. This is a Domination Effect and affects targets of less than the caster's skill level only.

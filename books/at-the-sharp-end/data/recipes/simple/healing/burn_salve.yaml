@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Burn Salve"
+stats:
+  Difficulty Level: "5"
+  Cost per dose: "90G"
+  Ingredients: "Merry Woundwort, Hang-Tree Sap"
+description: |-
+  This salve heals 6 tblp and 6pts of locational damage suffered from fire damage, if applied within 15 minutes of injury. One dose can be spread around injured locations, to heal a max total of 6pts of locational damage, across however many burnt locations desired.

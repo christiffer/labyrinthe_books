@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Breeze
+stats:
+  Level: 3
+  Range: 20’
+  Gesture: Indicate target
+  Duration: Instant
+  Pre Requisites: Gust of Wind
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “Breeze”
+description: |-
+  **Notes:** Causes one chosen target to suffer the effects of a Gust of Wind evocation.

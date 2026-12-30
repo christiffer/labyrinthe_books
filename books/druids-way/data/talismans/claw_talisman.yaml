@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Claw Talisman"
+stats:
+  Cost: "20 pts"
+  Available to: "Any bar High Druid"
+description: |-
+  The character gains the Skin Dead Animals skill and the ability to wear furs as armour. After ten seconds observation can tell what quality furs a target can provide, at the ref’s discretion. The owner does not lose uses on normal (not item) furs.

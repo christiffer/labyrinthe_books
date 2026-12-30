@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse to Trip"
+stats:
+  Level: "2sp"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "10’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "\"An ill fated path…Trip\""
+description: |-
+  The target trips over and falls to the ground. The target needs to be moving but does not require an object to ‘trip’ over.

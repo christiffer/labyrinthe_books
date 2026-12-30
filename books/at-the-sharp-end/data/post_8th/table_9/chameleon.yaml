@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Chameleon
+stats:
+  Cost: '50pts*'
+  T: 9
+  Available To: Any
+description: |-
+  Grants a non-supernatural Chameleon (self) once per day.

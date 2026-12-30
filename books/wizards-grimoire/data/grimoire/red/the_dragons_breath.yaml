@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Dragon’s Breath"
+stats:
+  Level: 18
+  Colour: "Red"
+  Range: "10ft long, 60degree cone"
+  Duration: "Instant"
+  Verbal: "“Feel the breath of the Dragon of Fire upon thee as your flesh burns and sears… Dragon’s Breath!”"
+description: |-
+  **Description:** The spell causes all within the cone to suffer the effects of a Lesser Incineration spell.

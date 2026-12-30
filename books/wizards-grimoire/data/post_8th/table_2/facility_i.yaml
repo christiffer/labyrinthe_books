@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Facility I"
+stats:
+  Available To: "Any"
+  Cost: "100pts"
+description: |-
+  No damage casting any 1st to 4th level spells.

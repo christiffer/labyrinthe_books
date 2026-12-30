@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neurone Death"
+stats:
+  Range: "Touch"
+  TBLP: "24"
+  Duration: "Permanent"
+  Immunities: "Paralysis"
+description: |-
+  The user’s touch destroys certain critical mental functions, leaving the target unable to move their body from the neck down. Having Immunity to Paralysis negates this, and Determination may be applied but War-Cry and similar abilities are not sufficient. The effects may be removed instantly by casting a Regeneration effect on the target’s nervous system.

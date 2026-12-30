@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Bind Elemental"
+stats:
+  Level: 5
+  Colour: "Ele & Soc."
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“(B) of (A) I bind thee closer to this plane”."
+description: |-
+  **Description:** Binds the power of a standard elemental to the current plane, so that its presence is more stable and it can utilise more of its elemental powers. The benefits of this stability are great:-
+
+  1\) The elemental is not disrupted by coming into contact with another elemental, and cannot itself be disrupted in this way.\
+  2\) The elemental cannot be embodied. If this spell is cast upon an elemental which is currently embodied, this spell causes the target elemental to materialise within the body of the embodier, slaying both embodier and elemental.\
+  3\) The elemental cannot be destroyed with an elemental-destroying effect whilst this glyph is active, although it can be dispelled.\
+  4\) The elemental may carry objects that are magical or have been enchanted so that an elf may use them, although they may not use weapons or armour.\
+  5\) The elemental is immune to offensive effects/attacks based upon its own element.\
+  6\) The elemental gains additional powers based upon its native element. All these effects are non-dispellable, except first by dispelling the Bind Elemental:-
+
+  Sylph: May fly, as per the Walk on Air (Self) spell.\
+  Gnome: Gains 1/2 effect sharp weapon blows.\
+  Shade: Benefits from an Ally Darkness effect and causes Disintegrate (T) by blow.\
+  Sprite: Radiates magical light, as per the Light (R) spell.\
+  Undine: The undine can change its shape and appearance upon the casting of this spell to anything that could reasonably be simulated using the Passive Illusion spell. This change is illusory but cannot be disbelieved, although True Sight and similar will reveal the undine for what it is. The statistics and powers of the undine do not change, and if the shape chosen is smaller than a halfling it may not inflict damage.\
+  Salamander: Ignites all it touches, as per the Ignite (T) spell and inflicts additional magical fire damage as per the Fireblade spell. This is cumulative with other increases from Arm Elemental and similar spells.
+
+  The spell may be bought by any Elemental Colour Wizard for their own colour of elemental.
+
+  **Special:** Grey Wizards and Sorcerers may use the spell on any Elemental however it does count as a 6 mana spell.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

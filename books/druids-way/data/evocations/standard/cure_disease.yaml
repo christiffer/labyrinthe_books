@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Cure Disease
+stats:
+  Level: 5
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “Purifying flame destroy this infection”
+description: |-
+  **Notes:** Cures all diseases within/upon one target/object, it works upon the disease not the person and thus will banish disease from any target if it is capable – e.g. elves can be cured with this and it will function on supernatural diseases.

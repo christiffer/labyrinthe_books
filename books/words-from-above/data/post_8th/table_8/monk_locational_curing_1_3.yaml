@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Monk Locational Curing 1/3"
+stats:
+  Available To: "1st class Goodly Priest"
+  Cost: "80pts"
+description: |-
+  This skill allows the Priest to cure a certain amount of locational damage on himself, or on others. The total curable in this way is 1/3rd of the Priest’s tblp per day. Thus a Monk with 60tblp could cure 20pts of locational damage.\
+  Monk locational curing and similar abilities require a certain amount of time to successfully apply. Not more than 2 points per second can be administered, and during this time both the giver and the recipient must be otherwise inactive (not in a fight, for example).

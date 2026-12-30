@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Stormcaller"
+stats:
+  Available To: "1st Class Blue Wizard or 1st Class Blue Warlock"
+  Cost: "40pts"
+description: |-
+  Storm Blasts conjured by the Storm Caller glyph are no longer limited to 1 per 10 secs.

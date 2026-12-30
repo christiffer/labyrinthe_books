@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Children of the Dusk
+officers:
+  - Guild Sire Sparek
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Elves, Half elves, faeries, draves, half draves, drowe and half drowe may all join freely. Any other spiritless creature may join with the guild heads permission.
+  - label: ETHOS
+    description: |-
+      The Children of the Dusk are a gathering of peoples and creatures who primarily originate from the magical world, however all share the lack of a spirit. We have all come together to aid one another, whether it be through having an item made, having a friend on a mercenary mission or simply to share a mutual goal of gaining power and strengthening our magical sources.
+  - label: RESTRICTIONS
+    description: |-
+      Generally speaking members must try to strengthen the guild and hold up to its ethos. Working to weaken magic/the dragons/sources of power will have you cast out of the guild. Depending on the severity of your actions this may happen immediately at the refs discretion.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Draw on Magic 2/day ~ May expend “X” mana of racial innates (max 12) to cure a guild member (not self) X TBLP/Loc damage.
+          - Evade Death 1/day ~ First time the guild member would die on TBLP they may instead fall unconscious and gain a stacking live to minus 12 TBLP. To use this costs them 6 mana of racial innates.
+          - Magic is magic isn’t it? 1/day may expend up to 6 mana of racial innates to regain a racial innate of up to 6 mana.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Draw on Magic innates may now be used to cure up to 24 points of damage.
+          - Gains a second Magic is Magic isn’t it?
+          - Can now eat any lembas.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Draw on Magic may now be used on self.
+          - Live to minus from Evade death is now magic only.
+          - Explosive Death 1/day - Upon death can expend X mana of racial innates (these are used) and cause their slayer to suffer TBLP damage equal to three times the mana expended (1 hit to monsters per 3 TBLP). MAC applies at 1 for 1 and the damage is of the colour of innates used. This is a dying effect.
+  - label: Guild Statuses
+  - label: ALL THE MAGIC – GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T5
+          - "**Pure Magic — Stage 1**"
+          - |-
+            - Live to minus from Evade Death now applies to critical locations as well.
+            - Draw on magic healing is now capped at 36 points.
+        - - \+ 50 / T7
+          - "**Big ol' magick — Stage 2**"
+          - |-
+            - Instead of using Magic is Magic to regain a racial innate it may instead be used to cast a standard spell of the same colour as the racial innates used (still up to 6 mana).
+            - Live to minus from Evade Death now applies to all locations.
+        - - \+ 125 / T9
+          - "**I am the magickest — Stage 3**"
+          - |-
+            - Explosive death no longer uses the innates expended to fuel it, it is simply based on the amount of innates left at death.
+            - Gains a set of basic 8th level elven innates. Chosen at the start of the day. These may not be the opposite of any colour already owned, may not be “liquidated”, or have the number increased. They may be the same as a set already owned.

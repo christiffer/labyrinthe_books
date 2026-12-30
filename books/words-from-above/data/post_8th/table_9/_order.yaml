@@ -1,0 +1,19 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- spiritual_empower_armour
+- spiritual_empower_shield
+- empathic_healing
+- passive_spirit_sight
+- purity_of_being
+- word_of_recall
+- utilise_balm
+- spiritual_facility_3
+- lay_on_hands
+- fourth_extra_level_of_spirits
+- angelic_abishai_savant
+- focused_wisdom_in_the_scriptures
+- enhanced_weapon_mastery
+- enhanced_empower_weapon
+- true_force
+- true_dominion
+- power_mastered_stage_two

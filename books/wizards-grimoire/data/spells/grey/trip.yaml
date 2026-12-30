@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Trip"
+stats:
+  Level: 2
+  Colour: Grey
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the powers of the elements – Trip!”"
+description: |-
+  **Description:** By the casting of this spell the wizard causes one moving target creature to trip over an object that is in its path.
+
+  **Note:** The target must be moving forwards and have an object in its path to trip on, or be moving over an irregular surface.

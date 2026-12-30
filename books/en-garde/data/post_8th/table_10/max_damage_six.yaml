@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Max Damage ‘Six’"
+stats:
+  Cost: "+125pts"
+  Available To: "1st Class Kensai"
+description: |-
+  Grants Maximum Damage ‘Six’ in two hands with B-Class weapon, from max ‘Quin’.\
+  May only be selected if chosen weapon is B-class.

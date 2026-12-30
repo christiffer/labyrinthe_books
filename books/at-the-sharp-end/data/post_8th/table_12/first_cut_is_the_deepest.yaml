@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: First Cut is the Deepest
+stats:
+  Cost: '+200pts'
+  T: 12
+  Available To: (1st-class only) Assassin
+description: |-
+  From Greater Surprise Blows and Cascade: Now gains No Max Damage First Strike of combat from behind. Greater Surprise Blows now applies to the next two blows, and Surprise Blow to the fourth and fifth blows. Requires 60 seconds’ study of the target before it is used. This prep time may not be reduced by any means. May only be in the Scout and Warrior brackets if this ability is owned.

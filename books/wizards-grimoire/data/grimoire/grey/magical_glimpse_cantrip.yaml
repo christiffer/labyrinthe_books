@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Magical Glimpse (Cantrip)
+stats:
+  Level: 0
+  Colour: Grey
+  Range: 20'
+  Duration: Instant
+  Verbal: "“I call upon the elements within that _______ to reveal yourself to me now - Glimpse Magic.”"
+description: |-
+  **Description:** As the basic wizard ability Recognise Mana on a single specified target within range. This is not cumulative with any enhancements to Recognise Mana.
+
+  **Note:** This spell costs 20pts to learn, or 10pts post 6th Thaumaturge.

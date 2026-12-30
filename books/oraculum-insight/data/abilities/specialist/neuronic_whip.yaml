@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Whip"
+stats:
+  Range: "20’"
+  TBLP: "9"
+  Duration: "5 Minutes"
+  Immunities: "Fear"
+description: |-
+  One target is stricken with a great fear, such that they must flee from the caster. While they are out of his presence the fear subsides, but should they hear his voice or see him it is triggered again. They may not attempt to approach or attack the caster, and if the caster approaches they must back away. However, should the target be trapped and unable to back away further, and the caster continues to advance, the fear is temporarily broken until the situation changes.

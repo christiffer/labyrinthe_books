@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Life Giver"
+stats:
+  Available To: "Hospitaller"
+  Cost: "60pts"
+description: |-
+  May negate the effects of a Slayer style ability whilst casting a normal Restore to Life miracle.

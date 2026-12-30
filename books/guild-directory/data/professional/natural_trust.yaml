@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Natural Trust
+officers:
+  - Guild Head - Vacant
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a first class or multiclassed druid sub-class. Rangers may join and benefit as full members for 40 points on table 1. Druidic classes of any race or nationality may join, but if unable to normally do so only benefit from the Basic Tier abilities.
+  - label: ETHOS
+    description: |-
+      While members of this guild recognise that blossoming meadows and fetid fungal forests are both aspects of the natural world, they are united in opposing its wanton corruption or destruction. They will also stand shoulder to shoulder against those from other realms who would coerce or subdue the natural power of Primus for their own ends. Any member willingly breaking these broad guidelines (such as by aiding a demon seeking to seize control of natural power on Primus) is rejected by the World Tree and may no longer use EP or EP innates whilst on Primus.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Circle of Druids: For each guild member on the adventure, gains +1EP
+          - Life’s Memories: Life’s Memories 1/day
+          - Chosen Familiar: Attune to an animal, requires a symbol of the creature, a piece of the creature, or incorporate that type of creatures appearance into a worn makeup design. Gain one of Jump 1/day, Assisted Climb 1/day, Sniff skill, +1 DAC or +1 innate PAC relevant to the creature chosen.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Circle of Druids now grants a minimum of 1 level of EP.
+          - Innate Life’s memories from basic tier can now be upgraded to a Toughened Hide if desired.
+          - Gains Draw on EP 1/day (as Alfar ability, but functions in any natural environment).
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Chosen Familiar now grants a second ability from the list.
+          - Gains Hand of Banishment 1/day (as post 8th druid tables). When using this innate can reduce the life suffered by sacrificing levels of resistance for 1 hour. Each level reduces the life by 5.
+          - Objects under Life’s Memories from basic tier (or Toughened Hide if intermediate tier upgrade is used) are now considered master status.
+  - label: Guild Statuses
+  - label: EMBRACED OF PRIMUS - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75 / T8
+          - "**Understanding — Stage 1**"
+          - |-
+            - Loss of a level when using the guild Hand of Banishment now reduces life cost by 10 per level from 5.
+            - Guild Draw on EP may now be used on any published evocation the user knows.
+        - - "\\+ 125 / T8"
+          - "**Submerged — Stage 2**"
+          - |-
+            - Gains a 2nd Hand of Banishment (as guild ability).
+            - Can use a Draw on EP gained from the Guild (or this status) to learn a published evocation (that could normally be learnt) for the rest of the day.
+        - - "\\+ 100 / T9"
+          - "**Blossomed — Stage 3**"
+          - |-
+            - Circle of Druids now grants 2 EP per guild member on dungeon (still to a minimum of a level of EP).
+            - Gains a second Draw on EP innate.

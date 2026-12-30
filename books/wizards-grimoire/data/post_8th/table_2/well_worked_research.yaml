@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Well Worked Research"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "50pts"
+description: |-
+  May buy any published ability, which solely increases specialist slots at half cost. May never acquire non-published spells.

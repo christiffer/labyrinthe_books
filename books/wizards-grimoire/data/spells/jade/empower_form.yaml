@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Empower Form"
+stats:
+  Level: 6
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“May verdant power flow through your body and empower your form”"
+description: |-
+  **Description:** Grants the recipient +18/6 life temp life. Does not stack with other supernatural temp life, including itself.

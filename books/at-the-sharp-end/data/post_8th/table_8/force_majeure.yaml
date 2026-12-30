@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Force Majeure"
+stats:
+  Cost: "35pts*"
+  T: 8
+  Max: 2
+  Available To: "Any"
+description: |-
+  Exactly as Assassin ability on Table 7 above. Only usable when wielding daggers.

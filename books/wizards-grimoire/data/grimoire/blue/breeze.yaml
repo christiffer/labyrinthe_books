@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Breeze"
+stats:
+  Level: 3
+  Colour: "Blue"
+  Range: "20’"
+  Duration: "Special"
+  Verbal: "“By the Sylphs of Air… Breeze”"
+description: |-
+  **Description:** One target within 20’ of the caster is pushed back 20’ by the force of wind.
+
+  **Note:** Immunity to Repels grants immunity to this effect.

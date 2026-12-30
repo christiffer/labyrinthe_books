@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psychic Crush"
+stats:
+  Range: "20’"
+  TBLP: "15"
+  Duration: "See below"
+  Immunities: "Stopping FX"
+description: |-
+  One target with a mind is held motionless for as long as the user concentrates and remains totally still themselves. It is broken as soon as the user performs any action, even the use of other neuronics, or receives damage. It is also broken should the target receive any damage. It is considered a listed stopping effect.

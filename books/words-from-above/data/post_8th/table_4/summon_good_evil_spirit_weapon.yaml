@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Good / Evil Spirit Weapon"
+stats:
+  Available To: "ALL Good / Evil"
+  Cost: "150pts*"
+description: |-
+  Summons a +0 purely spiritual one-handed weapon of choice, which is +2 versus spirits of the opposite alignment. It lasts for one hour, and can be used by anyone capable of using good / evil spirit items.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Greater Druidic Harm
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch target with both hands
+  Duration: Hangs on hands for 30 secs
+  Pre Requisites: Druidic Harm
+  Fields: Winter, Deserts, Shadow of the Dawn
+  Verbal: “May the world turn its hand against thee and may you suffer great harm”
+description: |-
+  **Notes:** The caster inflicts 36/6 points of damage (12 HTK) by touch (with both hands) in a manner similar to Druidic Harm. Innate PAC applies so 1 PAC negates 6/1 damage.

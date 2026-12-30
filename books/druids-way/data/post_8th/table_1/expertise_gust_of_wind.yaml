@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Gust of Wind"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Winter"
+description: |-
+  1/day may cause one Gust of Wind cast to effect all within a 360degree radius, rather than a cone. May buy a second innate on table 8.

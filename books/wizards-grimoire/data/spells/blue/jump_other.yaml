@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Jump (Other)"
+stats:
+  Level: 3
+  Colour: "Blue"
+  Range: "Touch"
+  Duration: "Instant"
+  Verbal: "“Sylphs of air I bid thee take this person there”"
+description: |-
+  **Description:** See Jump (Self). The recipient of this spell must be willing.

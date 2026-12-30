@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Draw upon the Dragon’s Breath"
+stats:
+  Available To: "1st Class Any"
+  Cost: "60pts"
+description: |-
+  Allows the user to enter a deep meditative state during which they are completely unaware of their surroundings and cannot use Aware Med or similar. At the end of 15 minutes they awaken, gaining the benefits of a full hour’s meditation. They cannot then regain mana for three hours afterwards, even if this period of meditation was unsuccessful.
+
+  A second innate may be purchased by 1st Class High Wizards and 1st Class Wizards that have not left the bracket, on table 10.

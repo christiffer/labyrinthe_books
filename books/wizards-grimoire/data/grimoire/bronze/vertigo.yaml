@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Vertigo"
+stats:
+  Level: 6
+  Colour: "Bronze"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the might of the bronze drake feel sickness... Vertigo X levels”"
+description: |-
+  **Description:** One target of below the caster's skill level feels the sick queasiness of vertigo whenever away from contact with the ground. As such they will not voluntarily use any form of flight power, and if lifted off the ground by another source they will perform no rational action other than to try to return to the ground. This is a Domination Effect.

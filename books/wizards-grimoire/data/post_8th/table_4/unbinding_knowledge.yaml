@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Unbinding Knowledge"
+stats:
+  Available To: "Sorcerer"
+  Cost: "125pts"
+description: |-
+  Gains glyphs of Dispel 11–15 (from Dispel 10). See Dispel 11–15 for further details. Contrary to normal rules, the Sorcerer in this case does not take x2 casting damage when learning these spells.

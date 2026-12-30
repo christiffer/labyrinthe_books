@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Leg-Sweep"
+stats:
+  Cost: "45pts*(Max 3)"
+  Available To: "Monk"
+description: |-
+  1/day With a phys repped blow to the legs (not a martial arts-style leg sweep!) one two-legged opponent is knocked to the ground. Immunity to Trip applies.

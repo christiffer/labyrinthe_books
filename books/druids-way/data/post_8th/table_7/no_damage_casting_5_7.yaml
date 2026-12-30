@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "No Damage Casting Earthpower Evocations of between 5 and 7 EP"
+stats:
+  Cost: "+120pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From No Damage Casting 1st-4th.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "The Light Of Faith"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Dismissal / Warding"
+  Range: "10’ radius"
+  Duration: "30 min"
+  Gesture: "Circle as per Prot"
+  Verbal: "“Let the light of faith shine on all around me!”"
+description: |-
+  Upon completion of the miracle all undead which are not permitted to enter daylight are feared and must leave the area immediately. Any other undead who enter suffer 4 spiritual hits, or 12 tblp to Player Character undead, this only affects them the first time they enter the area. No undead may spiritually Shift into or within the area for the duration of the miracle. If the caster leaves the area of effect for any reason then the miracle is cancelled.

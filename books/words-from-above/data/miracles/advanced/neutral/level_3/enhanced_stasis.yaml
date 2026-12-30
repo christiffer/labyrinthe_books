@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Enhanced Stasis"
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "20 seconds"
+  Gesture: "Point at Target"
+  Verbal: "“By these greater powers stand thou art held... Stasis” x Levels"
+description: |-
+  As the 2sp standard miracle Stasis but works on characters of level equal to or below the caster’s. This miracle does not affect the undead.

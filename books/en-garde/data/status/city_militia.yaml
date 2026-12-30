@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: City Militia
+description: |-
+  A life protecting the rural lands from attack, patrolling between the villagers, and keeping the roads safe. Rarely called upon but there to respond should danger arise. As the legions of the Empire dwindle in size and number their role is becoming more important however.
+stages:
+  - stage: One – Cadet
+    table: 1
+    cost: 40
+    effects: |-
+      Is Well Equipped with a suit of normal master crafted armour, and an Apprentice Crafted Shield.
+  - stage: Two – Militiaman
+    table: 5
+    cost: "+ 40"
+    effects: |-
+      The Militiaman’s armour is now considered Apprentice Crafted.\
+      Is also equipped with a single Apprentice Crafted Weapon.
+  - stage: Three – Militia Sergeant
+    table: 7
+    cost: "+ 70"
+    effects: |-
+      The Militiaman’s armour, shield and weapon is now considered Journeyman status.
+notes: |-
+  May upgrade their armour, shield and weapon to Master Status for 50 points each on table 8.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Keen Eye"
+stats:
+  Cost: "+150pts"
+  Available To: "Warrior, Duellist"
+description: |-
+  Accuracy through PAC at all times - one weapon type only. Must have ‘Accuracy’ from Table 7.

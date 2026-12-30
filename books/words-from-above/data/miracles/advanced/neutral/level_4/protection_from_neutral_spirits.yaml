@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Protection From Neutral Spirits"
+stats:
+  Level: "4sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding"
+  Range: "As Protection"
+  Duration: "15 minutes"
+  Gesture: "As Protection From Spirits"
+  Verbal: "“Spirits I call upon thee to protect me from the spirits of mine enemies.”"
+description: |-
+  This acts in all ways as the 3sp standard miracle Protection From Spirits except that it only works against neutral targets. This miracle is level based in the same manner as the Protection From Spirits miracle.

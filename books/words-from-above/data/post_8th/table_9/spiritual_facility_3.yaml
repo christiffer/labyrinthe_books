@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Facility 3"
+stats:
+  Available To: "ALL"
+  Cost: "+50pts"
+description: |-
+  From Spiritual Facility 2: No damage casting miracles of 8th level (10spirits plus) from 5th to 7th level.

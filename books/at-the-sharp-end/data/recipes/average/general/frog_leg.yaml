@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Frog-Leg
+stats:
+  Difficulty Level: 4
+  Cost per dose: 60G
+  Ingredients: Cave-Cricket Leg, Red Khakao Beans
+description: |-
+  Once drunk the user may Jump as per the blue spell once within the next 15 minutes. If the
+  recipe is known, the user may Jump twice.

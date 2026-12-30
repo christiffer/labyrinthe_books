@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "See Through Magical Darkness (Other)"
+stats:
+  Level: 4
+  Colour: "White"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Sprites of light grant this person sight through magical darkness”"
+description: |-
+  **Description:** This spell confers one willing recipient with the power to see through magical darkness only; it does not mean he can see through ordinary darkness!

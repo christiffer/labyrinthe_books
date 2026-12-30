@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Lost In the Crowd
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch target
+  Duration: 1 hour
+  Pre Requisites: None
+  Fields: Cities
+  Verbal: “Let [my/your] presence fade and become lost in the crowd”
+description: |-
+  **Notes:** Grants the recipient (who must be either under a joining evocation or be the caster) Immunity to all forms of informational effects unless the user is within Line of Sight. This may only be cast, and only functions, while in a city or other large urban environment (e.g. large town).

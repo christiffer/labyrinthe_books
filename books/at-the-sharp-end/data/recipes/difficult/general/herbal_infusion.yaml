@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Herbal Infusion"
+stats:
+  Difficulty Level: 8
+  Cost per dose: "*"
+  Ingredients: "N/A"
+description: |-
+  This is no longer a recipe but a post 8th ability

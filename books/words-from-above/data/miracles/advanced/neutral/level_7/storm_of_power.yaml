@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Storm of Power"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Force"
+  Range: "20’ radius"
+  Duration: "Permanent"
+  Gesture: "Arms upraised"
+  Verbal: "“Spirits! By my power I command thee all […]!”"
+description: |-
+  As Voice of Power but all within radius of up to two levels below the caster are affected (i.e. 6th level characters are affected assuming the caster is 8th level). Releasing the miracle releases all targets simultaneously. This miracle does not affect the undead.

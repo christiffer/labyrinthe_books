@@ -1,0 +1,30 @@
+# Order of the Post 8th abilities in Table 1, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- apprentice_bonding
+- ivory_advocate
+- draconic_advocate_wizard
+- draconic_advocate_high_wizard
+- magical_focus
+- 1st_rank_of_mana
+- 2nd_rank_of_mana
+- casting_level_i
+- casting_level_ii
+- casting_level_iii
+- specialists_i
+- discern_associated_mana
+- summoned_weapon_mastery
+- personal_research
+- rainbow
+- a_new_rainbow
+- good_memory_for_languages
+- specialists_ii
+- cultural_style_ishmaic_i
+- cultural_style_ishmaic_ii
+- personal_incantations
+- recognise_mana
+- detect_magic
+- mystical_learnings
+- discern_associated_power
+- utilise_shield
+- warlock_specialist_i
+- extra_spells

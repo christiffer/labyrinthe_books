@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+3 Skill Levels"
+stats:
+  Cost: "+70pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From +2 Skill Levels: Increases the skill level in a single standard skill by another +1, making +3 in total. This ability is not asterisked, and may be taken only in one skill.

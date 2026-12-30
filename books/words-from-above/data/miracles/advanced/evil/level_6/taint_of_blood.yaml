@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Taint of Blood"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20'"
+  Duration: "15 minutes"
+  Gesture: "Weapon-hand forms claw"
+  Verbal: "\"Let the blood shed by thy spirit draw the darkness as moths to a flame…\""
+description: |-
+  Should the target shed the blood of a spiritual being after this miracle is cast (use a sharp weapon against a flesh-and-blood target) evil spirits are drawn to cluster around them. As such, for the rest of the miracle's duration the target cannot benefit from goodly miracles and is considered 'Evil' for all disbeneficial spiritual purposes (e.g. crossing Protections). Additionally they will be unable to use goodly spiritual powers unless they possess Divine Guidance. An effect which repels Evil spirits will remove the miracle from a target unless they are themselves spiritually Evil.

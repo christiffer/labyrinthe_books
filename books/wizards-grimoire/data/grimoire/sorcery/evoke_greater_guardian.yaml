@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Evoke Greater Guardian"
+stats:
+  Level: 16
+  Colour: "Sorcery"
+  Range: "N/A"
+  Duration: "1 hour"
+  Verbal: "“I entreat the powers of magic, let an enchanted guardian appear, come forth greater guardian, your aid is demanded to defend me from assault!”"
+description: |-
+  **Description:** As per Evoke Guardian, above, but the creature has 40htk and possesses +2 grades of strength.

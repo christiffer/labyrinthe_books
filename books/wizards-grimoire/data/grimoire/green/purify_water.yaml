@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Purify Water
+stats:
+  Level: 4
+  Colour: Green
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“Purest water return and let impurities fade.”"
+description: |-
+  **Description:** Up to 27' cubic feet of non-supernatural liquid is instantly converted to pure water. This does not affect animate beings of any sort.

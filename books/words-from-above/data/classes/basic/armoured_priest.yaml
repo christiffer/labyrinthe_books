@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Armoured Priest
+restrictions:
+  - May wear light and medium physical armour, they may acquire the ability to wear heavier later.
+  - May not use any physical weapon
+  - Does not have the skill to use a shield
+  - Gains O skill for casting
+  - Gains E skill at 3rd level at allow either hand to become the main casting arm
+  - 'Maximum Armour Class: 7'
+  - Base 4 spirits per level

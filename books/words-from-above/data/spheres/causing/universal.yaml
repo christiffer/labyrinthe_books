@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Causing
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["1sp", "Evil", "Cause Minor Wound"]
+  - ["2sp", "Evil", "Cause Wound"]
+  - ["3sp", "Evil", "Cause Serious Wounds"]
+  - ["4sp", "Evil", "Cause Disease"]
+  - ["5sp", "Evil", "Cause Grievous Wounds"]
+  - ["7th (8sp)", "Evil", "Suspend Life"]
+  - ["8th (10sp)", "Evil", "Touch of Death"]

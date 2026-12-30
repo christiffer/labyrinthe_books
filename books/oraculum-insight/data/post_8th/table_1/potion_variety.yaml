@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Potion Variety
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "All"
+description: |-
+  The user may now drink any strength healing potion. However each 6 tblp worth of healing counts as 1 normal potion against quantity and time allowances possessed. Healing potions that do not cure total body count as 4 potions from their allowance.

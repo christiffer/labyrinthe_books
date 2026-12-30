@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Slippery Grip
+stats:
+  Level: 10
+  Colour: Green
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“May the power of the undines of water fill your hands...slime be upon you! Slippery Grip.”"
+description: |-
+  **Description:** The target's hands are coated in a thick magical slime which means that no objects can be held in the hands, unless they be purely spiritual. This applies to weapons as well as other objects. Immunity to Supernatural Fumble Effects grants immunity to this spell.

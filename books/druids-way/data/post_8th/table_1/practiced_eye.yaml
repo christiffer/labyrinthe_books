@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Practiced Eye"
+stats:
+  Cost: "30pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Tell Wounds, Tell Poison & Tell Disease now require only 2 seconds examination of the target.

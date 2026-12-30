@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Benediction
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Good", "Benediction"]
+  - ["4sp", "Good", "Shield Blessing"]
+  - ["6sp", "Good", "Calming Trance (Other)"]
+  - ["6sp", "Good", "Major Blessing"]
+  - ["6sp", "Good", "Restoration"]
+  - ["6sp", "Good", "Strengthen the Spirit"]
+  - ["7th (8sp)", "Good", "Divine Invocation"]
+  - ["7th (8sp)", "Good", "Blessing of Battle"]
+  - ["7th (8sp)", "Good", "Empower Spirit"]
+  - ["8th (10sp)", "Good", "Rite of the Bright God"]

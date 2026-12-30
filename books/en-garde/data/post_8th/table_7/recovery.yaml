@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Recovery"
+stats:
+  Cost: "60pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  With one hour’s rest may regain a used innate that is available as a standard specialist skill (e.g. Cold Rage War Cry, Salmon Leap). May not be done at the same time as any other med.

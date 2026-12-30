@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Flood of Putrescence"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Causing"
+  Range: "20'"
+  Duration: "1 hour"
+  Gesture: "Cast hands up and outwards as if throwing something"
+  Verbal: "\"Spirits of evil I bid thee flow forth and touch all with pestilence.\""
+description: |-
+  All beings within range are inflicted with a spiritual Disease, in all ways as per Cause Disease - including the caster. This is a releasable miracle, releasing it releases all the diseases simultaneously.
+
+  \*Priests who have taken the published multi-race Undead (Mummy) may take this miracle as Minor Causing, rather than Major.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Permanent Flow"
+stats:
+  Available To: "1st class 1st Colour Wizard"
+  Cost: "300pts"
+description: |-
+  This allows the wizard to be permanently counted as walking on his own element with regards to Air and Earth, or through his element with regards to Fire and Water. Please refer to the relevant Walk On / Walk Through Elemental spells.

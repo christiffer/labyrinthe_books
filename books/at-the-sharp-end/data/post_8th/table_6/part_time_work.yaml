@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Part Time Work"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Henchman"
+description: |-
+  If own master is not on the same adventure may choose a single temporary replacement for that adventure. On adventure abilities are gained as normal – but no ‘off adventure’ skills are granted. Once the temp is chosen it may not be changed that day. Should the temporary charge die that day, then the Henchman will receive no achievement points for that day’s adventure.

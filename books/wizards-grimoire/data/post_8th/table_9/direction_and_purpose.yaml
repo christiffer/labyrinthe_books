@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Direction and Purpose"
+stats:
+  Available To: "1st Class 1st Colour Ivory Wizard, 1st Class 1st Colour Ivory Warlock"
+  Cost: "60pts"
+description: |-
+  May not be forced to break the Ivory code by any external supernatural means.

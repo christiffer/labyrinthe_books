@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+columns: [FORCE TREE, CURING TREE, NECROMANCY TREE, CONTROL TREE, DISMISSAL TREE]
+rows:
+  - [Halt, Cure Light, Animate Zombie, Control Zombie, Dismiss Zombie]
+  - [Stasis, Cure Serious, Animate Skeleton, Control Skeleton, Dismiss Skeleton]
+  - [Spirit Bolt, Cure Disease, Create Ghoul, Control Ghoul, Dismiss Ghoul]
+  - [Voice Of Power, Heal, Create Mummy, Control Mummy, Dismiss Mummy]
+  - ['Remove Voice Of Power\*', Total Heal, Summon Wraith/Wight, Control Wraith/Wight, Dismiss Wraith/Wight]
+  - ["", 'Regeneration\*', Summon Vampire, "", Dismiss Vampire]
+  - ["", Restore Life, "", "", ""]

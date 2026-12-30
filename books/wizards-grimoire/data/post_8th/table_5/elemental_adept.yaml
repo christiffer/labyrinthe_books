@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Adept"
+stats:
+  Available To: "Wizard"
+  Cost: "+75pts"
+description: |-
+  From Elemental Apprentice: +6 mana [from +3] for own colour glyphs, +2 casting levels [from +1] for own colour glyphs, +3% researching own colour glyphs. May not acquire additional specialist glyphs slots past those owned at 1st level.

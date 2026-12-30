@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Balance
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["6sp", "Neutral", "Judgement"]
+  - ["8th (10sp)", "Neutral", "Interdiction"]

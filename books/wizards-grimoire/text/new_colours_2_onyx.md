@@ -1,0 +1,1 @@
+In order to cast an Onyx spell a person must be of evil alignment, as such only Evil characters may learn them as Specialists. Onyx magic will only function against the living. So Undead, Golems, Elementals and the like are immune.

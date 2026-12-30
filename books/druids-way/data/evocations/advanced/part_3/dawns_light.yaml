@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Dawn’s Light
+stats:
+  Level: 6
+  Range: 20’
+  Gesture: Point at target
+  Duration: 30 seconds
+  Pre Requisites: Handfire
+  Fields: Summer, Deserts, Father of the World
+  Verbal: “May the light of dawn’s rays blind thee!”
+description: |-
+  **Notes:** Target is struck blind for the duration. May only be cast in bright daylight or within 5’ of a strong light source such as a bonfire or a Light Spell. A Handfire evocation is not sufficient.

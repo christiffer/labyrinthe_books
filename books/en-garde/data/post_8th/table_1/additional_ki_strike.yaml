@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Additional “Ki Strike”"
+stats:
+  Cost: "45pts* (Max 3)"
+  Available To: "Kensai"
+description: |-
+  As per their standard pre 8th ability.

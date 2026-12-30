@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Guardian of Nature (5)
+subtitle: "3/3"
+description: The first two points of wear this troop would receive on each turn are ignored

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psi-Scan"
+stats:
+  Range: "Line-of-Sight"
+  TBLP: "6"
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  Tells the user the surface thoughts of one target at time of use. The creature must be within sight.

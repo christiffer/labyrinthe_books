@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Bless
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "24 hours"
+  Gesture: "Touch forehead of target with both hands"
+  Verbal: "\"Spirits of light, I call upon thee to bless this person/item here\""
+description: |-
+  The effects of this miracle are as in the Temporary Bless miracle with the following changes.
+
+  1) The duration is 24 hours, except when a Hospitaller of 6th level or higher casts this miracle. When this happens the miracle's effects can be permanent - the Bless must be countersigned by the game system management.
+  2) If the recipient performs an evil act or has an evil spirit then the Bless is reversed.
+  3) This miracle overrides a Temporary Curse i.e. the Temporary Curse on the recipient is cancelled. Also a Temporary Curse will have no effect on a blessed character.
+  4) This miracle cancels the effects of a Curse miracle. However since some Blesses and Curses are more potent than others then the procedure is slightly complicated as shown below.
+
+     1) When a Hospitaller (of any level) casts a Bless on a cursed character then the curse is cancelled. This is the rule for a Hospitaller cancelling even permanent Curses.
+     2) When a Hospitaller (of any level) casts a Bless on a character cursed with a 24 hour curse, then the Curse is cancelled. If the Hospitaller is of 6th level or above, then the Curse is cancelled for the rest of its duration after which the cursed character may become permanently blessed, and the bless must be countersigned by the game system management.
+     3) When a priest (other than a Hospitaller) casts a Bless on a character cursed with a 24 hour curse, then the Curse is cancelled.
+     4) When a priest (other than Hospitaller) casts a Bless on a character cursed with a permanent Curse then the Curse is cancelled for 24 hours after which it returns as a permanent Curse. If the priest is 6th level or above then the permanent curse is cancelled by his Bless.
+     5) The total number of people permanently blessed by a Hospitaller cannot exceed his level, he must keep a record of the recipients.
+     6) If a blessed character dies the Bless disappears.
+  5) This miracle may be used on objects as well as people. A Blessed object now contains a faint spirit, and is not capable of inflicting spiritual damage nor can it be used block purely spiritual attacks. It is however warded from effects that would destroy it such as Shatter.

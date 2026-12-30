@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Proficient Cure Wound"
+stats:
+  Available To: "Minor Healing Sphere"
+  Cost: "20pts"
+description: |-
+  Cure Wound may now be spread as desired by the caster.

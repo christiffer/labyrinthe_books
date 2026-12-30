@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Duke's Head
+officers:
+  - Chair Consensus
+description: |-
+  The Duke's Head Society formed in the taproom of the Duke's Head, best tavern in the villages of Sweethaven, where a number of the regulars got in the habit of debating how to set the world to rights. Now active mercenaries, they adventure to share the benefits of their philosophy, just as soon as they've agreed on what it is. It currently works a little like its own democracy, with the Chair ensuring due process, but it includes those with other political beliefs including anarcho-pacifism and syndicalism.
+sections:
+  - label: ETHOS
+    description: |-
+      Support the Free Republic of Sweethaven in blazing the trail for a better world. Defend the rights of peons across the world. Stand up against the tyranny of the Great Freedom and any feudal system. Share Sweethaven's way of life with anyone who'll listen. Hone your beliefs through debate, discussion and collective decision-making.
+  - label: RESTRICTIONS
+    description: |-
+      Characters from Sweethaven can join freely. Anyone else interested in furthering the cause of Sweethaven can join & battleboard the guild, but after 3 outings they must have their candidacy agreed upon (typically by guild vote or otherwise joining Sweethaven) and cannot battleboard the guild further until this is done. Those with any formal position outside of Sweethaven, including military positions like Legionaries and Samurai, must have both their prospective membership and their candidacy agreed by the guild publicly, which will be announced to those overseeing their position.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - The People of Sweethaven have spoken 1/day - At the start of the day (in the brief) guild members can vote which threat (from the below) will be the most dangerous that day. Depending on which wins all members gain the following benefit:
+            - The Ghoul is the most dangerous – Gains a War Cry 1/day
+            - The Demons Fire will consume us - Gains + 2 Mac vs Red
+            - The Silver Folk will be our bane - Gains + 3 NAC.
+          - When on dungeon with another member of the guild gains + 1 level of resistance to domination effects unless all other guild members on dungeon are dominated already.
+          - Cannot be forced (by stat effects, including domination etc.) on how to vote on a matter.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - After a section guild members can recast the vote from the Basic Tier and change the benefit gained (if the vote chooses to).
+          - Understanding of freewill - After spending 30 seconds talking to someone is aware if they are under a domination effect. With a further 30 seconds they gain a major prayers worth of information on what the broad orders are.
+          - Members gain an innate discipline that can be used on other members of the guild (not self). Targets must be within 20ft of the user.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

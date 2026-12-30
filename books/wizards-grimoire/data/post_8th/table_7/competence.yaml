@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Competence"
+stats:
+  Available To: "Rogues"
+  Cost: "80pts"
+description: |-
+  May now cast Grey Standard glyphs, as per a non-Grey wizard. Must still acquire these through teaching scrolls as specialists, however they do not take up specialist slots.

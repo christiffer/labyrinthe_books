@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Master"
+stats:
+  Available To: "Wizard"
+  Cost: "+150pts"
+description: |-
+  From Elemental Adept: +12 mana (from +6) for own colour glyphs, +3 (from +2) casting levels for own colour glyphs. May have no specialist glyphs and takes 1/2 damage from casting own colour glyphs (minimum damage is still 1pt, unless no-damage abilities are used).

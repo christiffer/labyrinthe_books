@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Undead’s Ally"
+stats:
+  Cost: "125pts"
+  Available To: "Unholy Champion"
+description: |-
+  Neutrality to Undead of level 5 or below.

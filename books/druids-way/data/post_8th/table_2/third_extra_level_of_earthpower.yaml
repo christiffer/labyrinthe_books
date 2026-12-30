@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Third Extra Level of Earthpower"
+stats:
+  Cost: "50pts"
+  T: 2
+  Available To: "Any"
+description: |-
+  Gains 1 levels worth of EP. If this would be less than 4, this ability instead grants +4 EP. Must have purchased Second Extra Level of Earthpower before buying this.

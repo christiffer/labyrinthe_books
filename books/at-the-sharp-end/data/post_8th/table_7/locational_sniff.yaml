@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Locational Sniff"
+stats:
+  Cost: "+50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  From Discern Smell: Allows the user to smell out the odour of all creatures within 60’. Effectively this means that when the character uses the ability by declaring ‘Locational Sniff’ all creatures within hearing should indicate their broad race category and location. At ref’s discretion some creatures may have no odour at all, and things walking within walls generally cannot be smelt. Ethereal creatures will generally have no smell.

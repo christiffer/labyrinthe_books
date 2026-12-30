@@ -1,0 +1,1 @@
+Beyond the great churches, smaller faiths are followed in particular places: a cathedral's own creed, a valley's local gods. The Labyrinthe Almanacs have described several of them, with what their priests may do. They are gathered here.

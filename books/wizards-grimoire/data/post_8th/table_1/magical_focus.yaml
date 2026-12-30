@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Magical Focus"
+stats:
+  Available To:
+    - "1st Class High Wizard"
+    - "1st Class Wizard & Sorcerer"
+  Cost:
+    - "30pts"
+    - "45pts"
+description: |-
+  Whilst one or both hands are holding a non-weapon or shield magical focus, and neither are holding a weapon, usually a wand, non-combat staff which is never used to strike blows or similar, the caster temporarily gains 2 casting levels until the item is put down again. This ability is useable at will but not during research of new spells. An excellent phys rep is required. Should the focus be used to strike or parry a blow, the points on this ability are lost and wasted.

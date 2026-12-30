@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to ‘Spirits of Miracle’ of Own Alignment"
+stats:
+  Available To: "ALL"
+  Cost: "100pts"
+description: |-
+  This ability means that the priest is not harmed/detrimentally affected by animate Spirits of Miracle of his own alignment. For example, an Evil priest would be immune to the damage caused by a Spirit of Causing. This ability refers only to animate Spirits of Miracle played by a monster, not to any other form of those miracles.

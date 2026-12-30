@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Bruising Using Master-Crafted Armour"
+stats:
+  Cost: "75pts"
+  Available To: "Warrior Subclass"
+description: |-
+  For this to work the character must be wearing master crafted armour on the location struck and that armour must apply to the blow. If so then the character may apply all AC owned on the location and if it equals or exceeds the damage inflicted then they may ignore the bruising damage.

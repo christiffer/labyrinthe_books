@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disintegrate Magic"
+stats:
+  Level: 12
+  Colour: "Black"
+  Range: "20ft"
+  Duration: "Permanent"
+  Verbal: "“By all the powers of darkness I ask the Dragon to breathe upon that ……!”"
+description: |-
+  **Description:** This spell acts as per the disintegrate range spell but functions vs any object that does not contain a spiritual component.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Spiritual Watching"
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding"
+  Range: "Self only"
+  Duration: "24 hours"
+  Gesture: "Touch forehead"
+  Verbal: "“Spirits watch over me now.”"
+description: |-
+  This miracle grants the caster 2 points of dexterity AC in a way similar to a Bless. However it is not a Bless, nor does it discern as one.

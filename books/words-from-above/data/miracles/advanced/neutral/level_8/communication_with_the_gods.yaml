@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Communication with the Gods"
+stats:
+  Level: "8th (16sp)"
+  Alignment: "Neutral"
+  Sphere: "Major Communication"
+  Range: "Infinite"
+  Duration: "2 minutes/5 minutes (see below)"
+  Gesture: "As Greater Communication"
+  Verbal: "“All Seeing All Knowing Spirits, guardians of the unknown, knowers of knowledge, keepers of secrets, you whose vision and hearing are mighty grant me thy wisdom and understanding. Listen to me and converse for I have need of thy insight.”"
+description: |-
+  As per Greater Communication but no limit to the number of questions asked and the spirits may respond to an individual question with more than just seven words. Questions must be asked in a measured and respectful manner, or no response will be gained. The caster may choose to have all questions be only regarding one specific area, in which case the divination lasts 5 minutes, or simply answering any questions they desire, in which case the duration is only two minutes but the miracle becomes far more versatile.
+
+  In order to acquire this miracle must first possess Communication and Greater Communication.

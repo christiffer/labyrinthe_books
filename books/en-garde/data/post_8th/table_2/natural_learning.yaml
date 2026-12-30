@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Natural Learning"
+stats:
+  Cost: "100pts"
+  Available To: "Ranger"
+description: |-
+  Now gains all druidic standard discerns (Tell Plant Type, Tell Animal Type, Tell Time, Tell Disease, Tell Wounds & Tell Poison).

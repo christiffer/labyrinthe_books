@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Staff Versatility"
+stats:
+  Cost: "20pts"
+  T: 2
+  Available To: "Any"
+description: |-
+  Weapon masteries purchased in O class staff still apply when using it as a B class weapon.

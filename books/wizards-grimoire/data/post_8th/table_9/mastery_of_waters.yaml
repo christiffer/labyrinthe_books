@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mastery of Waters"
+stats:
+  Available To: "1st Class 1st Colour Green Wizard"
+  Cost: "40pts"
+description: |-
+  If caster spends 30 seconds before casting a Water of Life spell, gains +50% benefit upon drinking it.

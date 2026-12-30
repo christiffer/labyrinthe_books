@@ -1,0 +1,8 @@
+# Order of the terrain fields in Appendix Two, as printed (The Druids Way pp. 81–86).
+# Every file in this folder must be listed here (scripts/generate.sh checks it).
+- deserts
+- forests
+- rivers
+- skies
+- mountains
+- cities

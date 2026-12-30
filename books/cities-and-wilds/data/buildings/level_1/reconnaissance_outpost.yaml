@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Reconnaissance Outpost
+note: Billets up to 15
+stats:
+  Creation Cost: 100s, 5 Steel, 5 Timber, 5 Worked Stone
+  Special Output: 15 Scouts
+  Upkeep: 60s, 1 Steel, 5 Wood, 1 Clothing, 1 Oil
+  Special Costs: 300s, 15 Steel, 15 Clothing
+  Toughness: 6
+  Repair Cost: 100g, 2 Steel

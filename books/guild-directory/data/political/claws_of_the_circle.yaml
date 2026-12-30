@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Claws of the Circle
+officers:
+  - Guild Sire Scheinder Vreckstein
+sections:
+  - label: PRE-REQUISITES
+    description: Must be a Baronial native, this does include Baronial Demonkind and members of the Ritter orders who are loyal to the Circle.
+  - label: ETHOS
+    description: |-
+      The Claws of Circle is a subsection of The Circle, which is sustained by The Circle, rather than the Volksraad. The guild is one formed to support the political ideals of The Circle and is mainly comprised of militant Circle members with direct approaches to dealing with problems. Members of this guild tend to be on the move most of the time, travelling about the lands covertly performing the will of The Circle.
+  - label: RESTRICTIONS
+    description: |-
+      - If it is within their means then guild members should attempt to capture or kill any Baronial hedge wizard they encounter in the Baronies.
+      - Must support the basic political principles of the Southern Baronies.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Discern Supernatural Power User: (Y/N) This may be of whatever power base the user possesses. If they do not possess a supernatural power base then it is a physical effect.
+          - Counter Rite: 1/Day As per a mantic Deny Power in all ways except with the verbal: “The Circle denies thy power!” but only applies against effects targeting self or another Circle member.
+          - Elemental Rite of Defence: +1 MAC applicable versus attacks from Hedge Wizards, Demonkind or Fey. Rises to +2 MAC if 2 additional guild members are on adventure.
+          - Spiritual Rite of Defence: +1 SAC applicable versus attacks from Hedge Wizards, Demonkind or Fey. Rises to +2 SAC if 2 additional guild members are on adventure.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - May enhance the discern Supernatural Power User so it now reveals the type of power owned If used in this way costs 3 TBLP per use.
+          - Counter Rite may instead now act as a Mantic Pure force if desired.
+          - The first point of MAC from Elemental rite of defence now applies vs all attacks.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - The first point of SAC from spiritual rite of defence now applies vs all spiritual attacks.
+          - Counter Rite may be used to counter multiple simultaneous attacks from the same source (e.g. 5 Shadow Strikes at the same time).
+          - Enhanced Discern Supernatural power user (intermediate benefit) will now reveal if an individual is a member of the Circle, a Hedge, or other power user.
+  - label: Guild Statuses
+  - label: Ritually Warded - Guild Status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "60\\\nTable 1"
+          - "**Watched Over**\\\nTier 1"
+          - |-
+            - Discern Supernatural power user is now a physical, Magical, Spirit, and Neuronic info effect.
+            - Gains + 1 Level of resistance vs Effects from Demonkind, Fey, and Hedge.
+        - - "\\+ 100\\\nTable 5"
+          - "**Protections of the Circle**\\\nTier 2"
+          - |-
+            - Gains a second innate counter rite.
+            - Counter rites can now be used vs Neuronic attacks
+        - - "\\+ 120\\\nTable 8"
+          - "**Master of Rites**\\\nTier 3"
+          - |-
+            - 1/day One counter rite can be enhanced so that it grants all circle/claws members immunity to the effect that it is used against.
+            - Counter rites may now be used vs any and all supernatural power bases.

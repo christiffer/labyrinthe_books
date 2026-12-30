@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Soul Forger
+officers:
+  - High Priest Dagda Sonnlinor Note Dagda (James Pink) has Spirit Link to all Guild members, so they may freely tell him if they have been killed.
+sections:
+  - label: PRE-REQUISITES
+    description: Goodly Humans and Dwarven Priests. Other races may be accepted at the discretion of the High Priest on an individual basis.
+  - label: ETHOS
+    description: The Soul forger forged the dwarven race from iron and mithril, and then breathed life into them as they cooled upon his forge. Priests of the Soul Forger are charged with upholding the dwarven virtues of law and light, and with guiding their people in the arts the dwarves hold dear. The dwarves have always revered the Master of the Forge, attempting to emulate his masterful work with metals and stone. Honesty and hard work pay off just as often in the mines and the forges, as they do on the battlefield, or so the dwarves claim. As such all priests of the Soul Forger are encouraged to spend at least some of their time at a forge learning and honing their skills.
+  - label: NEUTRAL GOOD MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Cure Wound, Detect Spirits Nature"]
+        - [2nd, "Cure Serious Wounds, Spirit of Seeing and Hearing"]
+        - [3rd, "Cure Disease, Bless, Healing Hand, Talk to Spirit, Spirit Shield, Protection from Spirits, Dismiss Ghoul"]
+        - [4th, "Heal, Spirit Bolt, Passive Heal, Communication I"]
+        - [5th, "Spiritual Invisibility"]
+        - [6th, "Total Heal, Dismiss Vampire"]
+        - [8th, "Restore Life"]
+  - label: DENOMINATIONAL MIRACLE
+    description: This miracle may be learnt by priests of the Church post 8th.
+    powers:
+      - title: Armour of the Forge
+        stats:
+          Level: 8th level (10sp)
+          Alignment: Goodly
+          Duration: 5 minutes
+          Range: Self
+          Gesture: Fist over heart
+          Verbal: Great Soul forger I ask you infuse my armour with the blessings of thy most Holy Forge. Allow me to enter the fray and don thy most Holy armour.
+        description: Empowers one spiritual suit of metal armour worn by caster so that it grants a “Rockskin” style reduction (EG 1 point per damage grade) vs weapon blows the armour applies against.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Bonds of the Soul: Gains +1 spirit (max 4) for every member of the Soul Forger church on dungeon (includes lay believers).
+          - The Master Forge provides: Members are well equipped with a suit of apprentice crafted armour, an apprentice crafted weapon, and an apprentice crafted shield – these are for themselves only.
+          - Blessings of the Forge: 1/day, enhances a normal bless in one of the following ways chosen when used: 1. To act as a Shield Blessing 2. To turn a normal suit of armour, shield or weapon apprentice crafted for the day. 3. To turn a normal weapon +0 goodly spirit for 5 mins 4. To enhance an object from “The Master Forge provides” to become journeyman status for the day.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Bonds of the Soul is no longer limited to 4 spirits, and will always grant a minimum of 4 spirits.
+          - The Master Forge continues to provide: One of the objects from the Master Forge Provides (basic tier) is now Journeyman status. If Blessing of the Forge is used on it then it becomes Master Status.
+          - Forges Light: 1/day, enhances a single casting of a passive heal so that it lasts until triggered.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - The Masters Forge: Two of the objects gained are now journeyman status objects as intermediate tier. Alternatively can take a single object from the list as Master status.
+          - If using Blessing of the forge on a suit of armour it also grants that armour immunity to accuracy.
+          - The passive heal from forges light can now be set to only trigger when a Crit or TBLP reaches 0. This is chosen when cast.
+  - label: Guild Statuses
+  - label: BLESSED OF THE FORGE - CHURCH STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**The Sacred Craft — Stage One**"
+          - |-
+            - Gains a second Blessing of the Forge innate.
+            - The Heat of the Fire 1/day – Acts as a spiritual Walk through fire (self)
+        - - +125 / T5
+          - "**Blessed Forger — Stage Two**"
+          - |-
+            - Gains 1 spirit off casting beneficial miracles on members of the faith (inc self).
+            - Dedicated Mind 1/day – As per Discipline.
+        - - +75 / T8
+          - "**Holy Creator — Stage Three**"
+          - |-
+            - When using Heat of the Fire if already has the tables ability Immunity to Natural Fire gains complete immunity to all forms of fire for the duration.
+            - Bonds of Faith 1/day – Can cast a published (inc denominational miracle listed above) self only miracle at touch range on a fellow member of the faith.

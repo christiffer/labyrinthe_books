@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritually Cloaked"
+stats:
+  Cost: "+60pts"
+  T: 8
+  Available To: "Any except Rogue"
+description: |-
+  From Immunity To Informational Miracles: Grants immunity to all spiritual informational effects. Recognise Spirit still gives a Yes / No answer. Does not grant immunity to spiritual sight but would stop it yielding extra information such as alignment.

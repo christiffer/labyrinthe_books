@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Lugh’s Illusionary Armour
+stats:
+  Level: 6
+  Colour: Green
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Undines of water create for me a phantasm of armour to protect my form.”"
+description: |-
+  **Description:** This spell creates an illusionary suit of armour around the caster. The armour absorbs the first 12 hits of weapon blow damage suffered before any A/C and damage reductions. This spell can only absorb damage from blows with a physical or magical component, and once the 12 hits are taken the spell ends. The caster may only have one spell active at a time.

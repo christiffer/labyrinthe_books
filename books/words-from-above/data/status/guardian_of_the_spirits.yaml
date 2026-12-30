@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Guardian of the Spirits
+description: |-
+  The priest uses the power of the spirits to protect themselves in battle. They use that power to gain strength and to better understand how the spirits work.
+stages:
+  - stage: One
+    cost: 50 points
+    table: 1
+    effects: |-
+      Only available to Neutral Priests\
+      Gains Armour of the Spirit World as a 4 spirit universal miracle.\
+      Gains Immunity to bruising while has an Active Armour of the Spirit World miracle.
+  - stage: Two
+    cost: "+70 points"
+    table: 5
+    effects: |-
+      Gains +3/1 Life (not stacking with life from another Status).\
+      Armour of the Spirit World now grants SAC 6 and PAC 6.
+  - stage: Three
+    cost: "+80"
+    table: 7
+    effects: |-
+      Now gains +6/2 life (total)\
+      Armour of the Spirits – 1/day SAC and PAC from one Armour of the Spirit World will stack with other non miracle generated SAC and PAC.
+notes: |-
+  May buy extra Armour of the Spirits at 60 points each max 2, and may buy innates of Armour of the Spirit World at 40 point each.

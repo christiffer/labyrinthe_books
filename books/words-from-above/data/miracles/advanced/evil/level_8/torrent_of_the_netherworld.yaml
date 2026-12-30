@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Torrent of the Netherworld"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Touch"
+  Duration: "As the touch effect"
+  Gesture: "Touch target"
+  Verbal: "“Spirits of the Netherworld I call you to me, grant me the power of your darkened touch.”"
+description: |-
+  After casting the target has 30 seconds to touch the target. The target suffers a freeze, paralysis, fear, disease, and Level drain. All as per the undead touch effects (including that spirit shields apply vs. them). This miracle does effect the undead and is NOT releasable.

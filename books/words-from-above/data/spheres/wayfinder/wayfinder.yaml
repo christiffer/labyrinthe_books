@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Wayfinder
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["7th (8sp)", "ANY", "Spirit Travel"]
+  - ["7th (8sp)", "ANY", "Spirit Walk"]

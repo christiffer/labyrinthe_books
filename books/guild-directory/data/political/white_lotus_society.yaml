@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The White Lotus Society
+officers:
+  - Guild Sire Neko Musuko Panama
+sections:
+  - label: PRE-REQUISITES
+    description: Any who hold Loyalty to the Jade Emperor or his Empire, and are willing to sacrifice their lives to protect them (does not need to be Amlesian).
+  - label: ETHOS
+    description: In service to the Jade Emperor, The White Lotus Society will dedicate ourselves to two causes, first and foremost, our loyalty to the Jade Emperor and his Empire; we will protect these with our lives, without question. Second is the improvement of relations with our Empire and all others in this world we share.
+  - label: RESTRICTIONS
+    description: |-
+      Guild members must be loyal to the Jade Emperor or his Empire; should a member show extreme disloyalty to either of these things they are instantly removed from the guild and may only rejoin the guild should an adequate show of loyalty be given. This will be judged by either the guild master or the Jade Emperor.
+
+      OOC - The Grand Guildhall acts as a known location for any guild member to teleport or Word of Recall too.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Unity of the Empire – with the guild masters permission gains “Hanger On” to any one Amlesian Clan for the duration of a dungeon, allowing them to count as a member of the guild for calculating guild numbers.
+          - Song for the dead 1/day – If spends the ritual time for a restore life (includes Animate Life, Breath of Life, Palewise’s and similar “resses”) in silent prayer then the person being restored to life returns fully healed, rather than having to wait for 5 minutes. Does not need to be the one casting the ress, just “participating”.
+          - Gains either:
+            - Petals of Life - Gains live to minus 1 per member of the guild on dungeon
+            - Heart of the Lotus – Gains +3/1 guild life.
+          - Will of the Empire 1/day – Declared as per a warcry and grants + 1 level of resistance; does not stack with levels of resistance gained from other guild benefits.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Song for the dead can instead be used to remove a slayer effect and/or the taint of undeath from the person being returned to life.
+          - Petals of Life will always grant a minimum of 6 points of live to minus, and now grants 2 points of live to minus per guild member.
+          - Heart of the Lotus now grants +6/2 guild life.
+          - To defend with honour 1/day – If a fellow Amlesian or guild member has been incapacitated/rendered helpless this innate may be used granting +12/4 temp life and one of (chosen when the innate is used): A War Cry, a discipline or a cold rage. The benefits last for 5 minutes and if the innate is not used it is lost.
+          - Educated individual - Gains Read Languages for Arcadd, if already owned gains a major prayer about Arcadd, poetry, or relevant Amlesian writings.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Song for the dead can instead be used to reduce the ritual prep of the restore life to 1 minute, but the individual being restored to life will not gain the benefits a total heal until after resting for 5 minutes.
+          - Petals of Life live to minus now applies to locations.
+          - Heart of the lotus now grants +9/3 guild life.
+          - The Fates decide – is immune to any random acts of misfortune or similar. This could include “one person in the party is randomly ritual struck” - it would never be a guild member unless there are only guild members present. This is refs discretion and the spirit should be followed. This also grants fated hero, and if already owned undecided destiny.
+          - Will of the Empire now applies at all times.
+          - To Defend with honour no longer requires an Amlesian or fellow guild member to be incapacitated/ helpless.
+  - label: Guild Statuses
+  - label: Floating Petal, Dancing Lotus – Guild Status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - "80\\\nTable 5"
+          - "**Fates Favour**\\\nStage One"
+          - |-
+            - Gains Fates Decide (as advanced tier). If already claiming this then random acts will generally come out in the characters favour (refs discretion).
+            - If battle boarding Petals of Life gains the base tier Heart of the Lotus benefits as well, and vice versa.
+            - Dagger Catching 1/stage – Grants immunity to one MP/HP attack as the character actually caught it, in their off hand.
+        - - "\\+ 100\\\nTable 7"
+          - "**The Fates Sing**\\\nStage Two"
+          - |-
+            - If battle boarding Petals of life now gains intermediate tier Heart of the Lotus benefits as well, and vice versa.
+            - When using Song for the Dead can gain two of the benefits from the options available.
+            - Dagger catching may now also be used on cache style attacks that land within 5ft of the character, stopping them from triggering.
+        - - "\\+ 120\\\nTable 8"
+          - "**Off Hand Masters**\\\nStage Three"
+          - |-
+            - If battle boarding Petals of life gains advanced tier Heart of the Lotus benefits as well, and vice versa.
+            - Song for the Dead now grants all listed benefits when used.
+            - If uses Dagger catching on a cache can use a second innate to throw it back causing it trigger where the re- thrown cache lands.

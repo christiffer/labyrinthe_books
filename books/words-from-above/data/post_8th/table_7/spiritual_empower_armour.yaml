@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Empower Armour"
+stats:
+  Available To: "ALL 1st Class"
+  Cost: "100pts"
+description: |-
+  Any Master Crafted Armour worn counts as +0 spiritual, thus applying at its full PAC value against purely spiritual weapon blows. Non-first class priests for 150pts may acquire this ability on Table 9.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Benevolent Warmth"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Salamanders gather and share your heat.”"
+description: |-
+  **Description:** The recipient gains immunity to natural cold and 1/2 effect magical cold, as well as an additional +2 resistance levels against non-spiritual Freeze effects, surrounding them with a constant comfortable warmth. Should this glyph be cast on an ice-based creature such as a winter elf, they suffer the loss of 2 DAC for the duration, and take 6/1 magical fire damage (2 Hits) every minute the glyph is active, to which MAC does not apply.

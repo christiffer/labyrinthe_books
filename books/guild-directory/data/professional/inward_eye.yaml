@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Inward Eye
+officers:
+  - Guild Head Vacant
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must be a 1st Class Neuronic Class. 2nd Class Neuronicists must seek the guild masters permission to join. Outlaws/those Ostracised by the Empire of Glass (or with other legal issues with the Empire) may not join unless these issues are resolved.
+  - label: ETHOS
+    description: |-
+      A place for further learning and expansion of the mind within the mercenary community. A haven for those blessed with the talent of focus. Our guild home is a space whale. Don't ask too much about it, but it's all fine. No fixed location. Those with legal challenges with the Empire of Glass are not welcome.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Internal fortitude – Gain +6 casting stamina
+          - Guild members may choose to either gain an adventure temp focussing crystal or a shard of a neuronic costing 9 TBLP or less.
+          - Insight of the Mind – Gains Rec Neuronics. If owned then 1/day gains a Neuronic Major prayer about a thing identified with Rec Neuronics (and whilst still using it).
+          - Resolute mind 1/day – A member may choose to gain one of the following benefits for the next neuronic used within 10 seconds
+            - 2 additional foci
+            - Reduce the casting damage by 1 (this can reduce below 1/3rd and even to 0)
+            - If touching another guild member split the casting damage evenly (round up in both cases if an odd number) between both members. This is after foci/reductions.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Gains a second use of resolute mind. These may be used at the same time for two benefits if desired.
+          - Mental Transfer 1/day – With 30 seconds contact with a fellow guild member can grant them the use of one published neuronic the user of this can use. This requires casting the innate being granted (using an innate if an innate and taking casting damage). For at will neuronics a single innate is gained.
+          - Inner reserves: 1/day can use a published neuronic that is owned as an innate even when all innates have been used for the day. Casting damage cannot be reduced and the user becomes unable to use that neuronic for the remainder of the day (even if it could be regained).
+          - Instead of gaining an adventure temp focusing crystal or neuronic shard members may choose to gain + 2 foci as tables.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

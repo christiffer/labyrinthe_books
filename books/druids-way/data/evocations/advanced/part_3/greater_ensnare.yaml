@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Greater Ensnare
+stats:
+  Level: 6
+  Range: 20’
+  Gesture: Grasping motion with hands
+  Duration: 5 minutes
+  Pre Requisites: Ensnare
+  Fields: Autumn, Forest, Horned Man
+  Verbal: “May the powers of nature hold thee”
+description: |-
+  **Notes:** As per Ensnare (2EP), animating nearby vegetation to entrap those within the area of effect. It is not magical, and cannot of course be dispelled. It effects all within a 9’ radius from a point nominated by the caster.

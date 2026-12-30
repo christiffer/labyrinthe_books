@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Tryst
+officers:
+  - High Priest Serin Arneherne
+sections:
+  - label: PRE-REQUISITES
+    description: Any Evil Priest can join this guild.
+  - label: ETHOS
+    description: The Tryst is a church that takes spiritual power from the Imbaiu demons. It is important to understand that the church do not serve the Imbaiu, but binds, dominates and commands them. References to the Imbaiu Masters refer to those Imbaiu with mastery over lesser demons. The Imbaiu Masters that accept the bindings of the church do so because this link to Primus gives them strength upon their own worlds that they use to remain at the top of their demonic hierarchy.
+  - label: MIRACLE LIST
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Halt, Power Meld,"]
+        - [2nd, "Cause Wound, Spirit of Seeing and Hearing"]
+        - [3rd, "Curse, Talk to Spirits, Spirit Shield, Cause Serious Wounds, Protection From Spirits"]
+        - [4th, "Spirit Shift, Spirit Bolt, Cause Disease, Create Ghoul"]
+        - [5th, "Spiritual Invisibility, Cause Grievous Wounds"]
+        - [6th, "Control Wraith, Serin’s Bound Spirit of Undeath, Walk Through Walls"]
+        - [7th, "Suspend Life"]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Shadow of the Imbaiu 1/day - allows the priest to invoke the shadow of an Imbaiu to share their form. This takes 30 seconds and grants them 1/2 effect all bar spirit for 5 minutes. While active discerns as a demon kind and if banished the power ends.
+          - The ways of Mephastofolies - gains bar spirit on base list while battle boarding the church.
+          - The High Guardian of the Church of Tryst is always aware of church members dying. Should you die on dungeon it should be reported OOC to Duncan Matthias. Additionally should your body be left “on dungeon” it is deemed to be collected, and the character card should be left OOC in an envelope behind the desk for Duncan.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Basic tier shadow of the Imbaiu now acts as a spirit form.
+          - The dark bargains 1/day - takes 1 minute to open a link to the Imbaiu costing 24 TBLP of the casters blood/essence in sacrifice. Acts as a mantic comm 2 but each question asked costs the user a level (c.f. casting a TOD, but reductions in level loss from casting miracles do not apply).
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Invoke the abysmal power 1/day - can turn a published evil miracle demonic (black/red/evil spirit) taking 10 seconds ritual/calling on the Imbaiu per spirit of the miracle. If used for a TOD/animate life/similar miracle that requires a prot this also allows the prot to be cast mantically (taking an extra 30 seconds prep).
+          - Shadow of the Imbaiu now acts as a full embody abashi (including disadvantages) but does not grant 12 spirits.

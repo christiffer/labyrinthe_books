@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Hardened
+prerequisite: You are in the Warrior bracket.
+description: |-
+  You start with 3 toughness.

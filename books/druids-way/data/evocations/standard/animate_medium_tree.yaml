@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Animate Medium Tree
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch Tree
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Spring, Forest, Horned Man, Father of the World
+  Verbal: “Greater Earthpower, infuse this tree with thy power as a treant to do as I direct”
+description: |-
+  **Notes:** Animates a medium tree as a treant with 25 hits inflicting 12pt double unarmed, with 5th level resistances. It takes double damage from fire and axes, but only 1/2 damage from blunt weapons. It moves at ¾ speed. It is capable of carrying things (within the confines of not having proper hands) having +1 Strength for these purposes.
+
+  It can see as if it had normal human eyes, and will obey the caster to the letter and is, otherwise, unintelligent

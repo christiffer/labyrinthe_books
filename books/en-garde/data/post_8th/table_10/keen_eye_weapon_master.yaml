@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Keen Eye"
+stats:
+  Cost: "+100pts"
+  Available To: "Post Weapon Master Skill"
+description: |-
+  Accuracy through P.A.C. at all times - one weapon type only. Must have ‘Accuracy’ from Table 7.

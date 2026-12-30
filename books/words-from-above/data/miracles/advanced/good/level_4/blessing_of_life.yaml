@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Blessing of Life"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Minor (Benediction / Dismissal)"
+  Range: "Touch"
+  Duration: "Till Next Dawn"
+  Gesture: "Touch recipient's forehead"
+  Verbal: "\"Spirits of light watch over this one and let not the touch of unlife reach him/her.\""
+description: |-
+  Grants the recipient Fortified Spirit for the duration, meaning that they cannot be raised as any form of undead. Recipient may not be Evil. This is not a releasable miracle and does not go down when the recipient dies. It may not be cast on Undead but it may be cast on a dead body, however long dead.

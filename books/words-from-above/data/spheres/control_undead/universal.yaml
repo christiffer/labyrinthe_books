@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Control Undead
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Neutral", "Control Zombie"]
+  - ["3sp", "Neutral", "Control Skeleton"]
+  - ["4sp", "Neutral", "Control Ghoul"]
+  - ["5sp", "Neutral", "Control Mummy"]
+  - ["6sp", "Neutral", "Control Wight"]

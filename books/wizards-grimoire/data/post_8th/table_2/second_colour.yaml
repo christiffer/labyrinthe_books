@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Second Colour"
+stats:
+  Available To:
+    - "Wizard"
+    - "Warlock, Sorcerer"
+  Cost:
+    - "100pts"
+    - "120pts"
+description: |-
+  Gains a second colour. Must still be appropriate to the wizard’s alignment and may not be the opposite colour to any racial colour of magic held.
+
+  If a Wizard chooses Grey as their second colour then they may choose to lose their 5 base specialist slots and instead gain 3 of each Elemental colour. Other classes follow a similar pattern.

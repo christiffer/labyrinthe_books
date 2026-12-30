@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Empower Spirit"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "Touch"
+  Duration: "24 hours"
+  Gesture: "Touch targets head"
+  Verbal: "“I call upon the spirits of light to infuse this one with their power”"
+description: |-
+  Acts as per an enhanced spirit, but note the duration. This is a releasable miracle, fades on the recipient’s death, and does not affect the undead.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Owl Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Any"
+description: |-
+  Now benefits from the scout skill ‘Perception’ at all times. If Perception is already owned then this upgrades to Supernatural Perception. May buy perception related abilities as a Ranger (including Wanderer’s Hunch).

@@ -1,0 +1,9 @@
+# Only pyproject.toml, uv.lock and src/ go into the image (see Dockerfile).
+.venv/
+.devbox/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+tests/

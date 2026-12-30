@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "3rd Weapon Mastery"
+stats:
+  Cost: "+80pts"
+  Available To: "Monk, Duellist"
+description: |-
+  Grants +3 WM in a weapon in which they have 2nd Weapon Mastery in already.

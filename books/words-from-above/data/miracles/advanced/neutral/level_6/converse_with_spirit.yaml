@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Converse With Spirit"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Major Communication"
+  Range: "1’"
+  Duration: "5 minutes"
+  Gesture: "Point at Spirit"
+  Verbal: "“Spirit heed my words and converse with me for a time!”"
+description: |-
+  As per Talk To Spirits in all respects, including which spirits will respond truthfully but as many questions may be asked as required for duration.

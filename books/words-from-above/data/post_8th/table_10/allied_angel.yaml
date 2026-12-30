@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Allied Angel"
+stats:
+  Available To: "1st-Class Goodly Priest"
+  Cost: "150pts"
+description: |-
+  The priest has an angelic ally constantly present within them. The angel grants the priest 10 additional spirits which can only be used on goodly miracles. The priest now discerns as Angelkind, and should they be hit with an effect which would banish or destroy Angelkind they are rendered unconscious for 5 minutes and lose the additional spirits for the rest of the day.

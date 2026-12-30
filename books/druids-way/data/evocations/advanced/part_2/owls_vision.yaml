@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Owl’s Vision
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Pass hands in front of target’s eyes
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Skies, Horned Man, Father of the World
+  Verbal: “May the world grant [me/thee] the bright eyes of the owl”
+description: |-
+  **Notes:** Target can see through all forms of supernatural darkness for the duration.
+
+  May only be cast upon self, or upon a recipient of the 0 EP evocation “Joining”.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cache"
+stats:
+  Cost: "40pts*"
+  T: 8
+  Available To: "Pathfinder, Assassin, Thug, Tinker Tendency"
+description: |-
+  Begins adventure with an adventure-temporary simple bomb. The phys rep should be a tennis-ball or object of similar size. Time Freeze should be called the instant the bomb is thrown. When the ball comes to rest all those within a 20’ radius take 18 tblp damage, 3 to each location, stopped only by innate (non-armour) PAC, at a rate of 6/1 for every points of PAC. Once used, cache is of course destroyed.

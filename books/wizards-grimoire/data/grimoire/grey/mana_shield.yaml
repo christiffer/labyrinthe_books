@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Mana Shield
+stats:
+  Level: 8
+  Colour: Grey
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Let the elements of fire, air, earth and water, light and darkness, turn away from me.”"
+description: |-
+  **Description:** This spell grants the wizard total immunity to all forms of magic, including dispels to remove this glyph. Note: if cast by a magical creature such as an Elf, Drave or Faerie, the creature instantly dies (and if cast mantically by a creature which has a spirit that creature also instantly dies). Whilst this spell is running the wizard may not use spells or magical items or benefit from any source of magic.

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Internal Combustion"
+stats:
+  Level: 15
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "30 seconds / Until Discharged"
+  Verbal: "“Mighty salamanders I command thee to consume my foe from the inside out - let all be charred and burnt til only ash remains ... Internal Combustion!”"
+description: |-
+  **Description:** One target touched with both hands is consumed with flames from within. The effects of this are:
+
+  - If the target has 7th Level Resistance or below to magic they are instantly killed by the shock to their system.
+  - If they have 8th Level Resistance they are stricken by the incredible pain of the searing fire such that they may not fight, cast, speak or stand for 1 minute.
+  - If they have 9th Level Resistance or greater or Immunity to Fire (1/2 effect magical fire) they may not cast, run or speak and may only parry for 30 seconds.
+  - If they have both 9th Level Resistance or greater and Immunity to Fire (1/2 effect magical fire) the duration for which they may not act is halved to 15 seconds.
+
+  The target also suffers great injury from the fires, taking 48 TBLP, 12 points each to the head, chest and abdomen and 6 points to each limb (16 hits to monsters), to which no armour class (including MAC) may be applied (cf. Implosion).

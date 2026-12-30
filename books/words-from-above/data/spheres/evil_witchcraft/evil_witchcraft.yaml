@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Evil Witchcraft
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Evil", "Curse to Trip"]
+  - ["3sp", "Evil", "Curse To Smell"]
+  - ["5sp", "Evil", "Curse To Fumble"]
+  - ["6sp", "Evil", "Curse Of Pain"]
+  - ["6sp", "Evil", "Curse Of Death"]
+  - ["8th (10sp)", "Evil", "Curse Of Unhealing"]
+  - ["8th (10sp)", "Evil", "Curse Of Unliving"]

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mana Sense"
+stats:
+  Available To: "Wizard"
+  Cost: "60pts"
+description: |-
+  As Sixth Sense but only detects magically moving creatures, and does not require DAC 6. This means that the player is vaguely aware that a creature is hidden or shifting in their rear arc by the use of magic.

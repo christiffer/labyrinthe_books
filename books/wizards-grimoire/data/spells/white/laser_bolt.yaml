@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Laser Bolt"
+stats:
+  Level: 6
+  Colour: "White"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the powers of the brightest light I smite thee... Laser Bolt!”"
+description: |-
+  **Description:** By casting this spell the wizard creates a beam of light of great intensity that inflicts 24 magical points total body damage and 4 per location to one player. It does 8 hits to a monster. Only MAC may be applied versus the damage from this spell, with each point of MAC reducing the damage by 6/1.
+
+  **Expertise:** After the first casting within a one-minute period Laser Bolt may now be cast for one mana point less. So a Laser Bolt costs 6 mana, but 5 Laser Bolts unleashed in succession would cost 6+5+5+5+5 = 26 mana rather than 30 mana. Once Table 10 is reached, Laser Bolt becomes a 5-mana glyph to cast.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Banish"
+stats:
+  Level: "3s"
+  Colour: "Sorcery"
+  Range: "20’"
+  Duration: "Instant"
+  Verbal: "“Creature from elsewhere I command thee return to thy home, Banish... 4 Levels/10 hits.”"
+description: |-
+  **Description:** This spell will drive away to its home plane, (not to return unless summoned again), a supernatural evil/good creature from another plane. Note that this does not include elementals or undead. This is a stackable glyph, similar to the Sleep spell detailed in the Standard Spells section. The spell caster may use more than one rune to increase the spell’s capacity to banish more powerful creatures.
+
+  If learnt with points this spell comes with 5 runes.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8).

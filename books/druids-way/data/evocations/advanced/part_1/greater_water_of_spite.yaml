@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Greater Water of Spite
+stats:
+  Level: 3
+  Range: 2”
+  Gesture: Pass hand over liquid
+  Duration: 1 minute
+  Pre Requisites: Lesser Water of Spite
+  Fields: Rivers, Horned Man
+  Verbal: “May this water twist and change and be your undoing”
+description: |-
+  **Notes:** Turns 50 ml of normal liquid into a single dose of BV 4 or IV 6. Note that poison created by this evocation only lasts for a brief while. These poisons cannot ever heal damage or grant any other system benefit, unless their target has an ability that specifically mentions this evocation ~ this means that even if a target would normally be healed by poison they are not healed by this evocation.

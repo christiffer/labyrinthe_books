@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Live to Minus 24"
+stats:
+  Cost: "+75pts"
+  Available To: "Warrior"
+description: |-
+  Live to Minus 24 tblp from –18 tblp.

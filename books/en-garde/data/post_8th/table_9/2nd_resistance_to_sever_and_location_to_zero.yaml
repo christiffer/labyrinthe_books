@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "2nd Resistance to Sever and Location to Zero"
+stats:
+  Cost: "125pts"
+  Available To: "Warrior, Monk"
+description: |-
+  Sever inflicts only half the struck location’s current value, Location to Zero inflicts a quarter of the current value. From 1st Resistance to Sever and Location to Zero.

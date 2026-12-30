@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sleep"
+stats:
+  Level: "6s"
+  Colour: "Blue"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the power of the imps of slumber: Sleep!” and then indicate how many levels of effect it's cast at"
+description: |-
+  **Description:** This spell causes one target creature with no more than 4 levels of resistance, to fall magically asleep for 5 minutes. During this period it is not possible to awaken the victim by any mundane non-magical means, such as shaking or striking, et cetera.
+
+  **Note:** This is a stackable Glyph (see Stackable Glyphs on page 8).
+
+  **Expertise:** If expertly cast the 1st Rune of Sleep works on targets with 5 levels of resistance or below and each rune only costs 5 mana.

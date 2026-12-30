@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Foretold"
+stats:
+  Level: 8
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "Instant"
+  Verbal: "“It was Foretold”"
+description: |-
+  **Description:** This spell may be cast after the target is personally targeted by a magic spell. It must be cast straight afterwards in the style of a War Cry [within 2 seconds]. It grants complete immunity to the spell as if the caster had a Know Foe active against the user. As such, this spell fails should the conjurer of the spell to be "Foretold" be immune to informational spells. The casting of this spell causes the loss of a casting level for the next hour.

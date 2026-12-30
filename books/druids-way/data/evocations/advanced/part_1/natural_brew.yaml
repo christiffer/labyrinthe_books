@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Natural Brew
+stats:
+  Level: 2
+  Range: Touch
+  Gesture: Touch potion
+  Duration: 10 seconds
+  Pre Requisites: Water of Life
+  Fields: Rivers, Mother Nature
+  Verbal: “Let Nature infuse this liquid with its power”
+description: |-
+  **Notes:** Empowers one 6 point healing potion (including one created by lesser water of life or similar) so that it now cures 9 tblp and 9 points of locational damage. This can be benefited from by Elves and similar, but is obviously a flesh and blood effect. For those individuals with potion restrictions the result is still considered to be a single 6 point. If the potion is not drunk within the duration it is wasted.

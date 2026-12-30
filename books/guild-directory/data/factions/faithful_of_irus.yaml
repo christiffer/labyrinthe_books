@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Faithful of Irus
+retained: true
+sections:
+  - table:
+      columns: [Benefits]
+      rows:
+        - - Gains slightly scaly skin – granting +1 innate PAC but must have scaly make-up at least on the face. Spirit shield 1/day (full verbal)

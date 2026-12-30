@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chosen of Mother Nature"
+stats:
+  Cost: "50pts"
+  T: 7
+  Available To: "Any"
+description: |-
+  Gains 2 points of DAC. This does not stack with Blesses, Curses or other class specific abilities that grant the same effect.

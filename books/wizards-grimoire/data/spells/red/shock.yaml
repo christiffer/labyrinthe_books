@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shock"
+stats:
+  Level: 2
+  Colour: "Red"
+  Range: "Touch"
+  Duration: "5 Seconds"
+  Verbal: "“Into my hand I call forth fire... Shock!”"
+description: |-
+  **Description:** By casting this spell the wizard causes his touch to do 12 points of damage to the location and total body points (TBLP) of players. Alternatively it does 4 hits to monsters. The only AC that may be applied versus this damage is MAC, which applies on a 1 for 1 basis (so MAC2 reduces the damage by 2 TBLP and 2 to the location touched). Once the verbal is completed the wizard has 5 seconds to discharge the spell or it is wasted. He cannot cast any more spells in this time. This spell only causes damage to the first target struck so don't pick your nose!

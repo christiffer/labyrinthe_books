@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neuro Balance
+stats:
+  Range: "Self"
+  TBLP: 6
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  This gives the user perfect balance for the duration, granting them stability and so immunity to knockdowns and earth tremors. It also allows the user to balance on any object which will support their weight, for example walking along a tightrope, or similar feats of balance. Note this no longer allows you to open locks.

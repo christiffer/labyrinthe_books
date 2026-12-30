@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Tell Strength"
+stats:
+  Level: 0
+  Colour: Bronze
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the Drake reveal thine strength”"
+description: |-
+  **Description:** This reveals to the wizard the resistance level of the target with respect to bronze magic. The response that the wizard receives is the number of stackable runes that would need to be cast on the target in order for a stackable spell to work. See Silver cantrip 'Tell Strength' on page 33 for further details.

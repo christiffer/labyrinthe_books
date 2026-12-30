@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Word of Command"
+stats:
+  Level: 8
+  Colour: "Bronze"
+  Range: "20ft"
+  Duration: "5 minutes"
+  Verbal: "“Fool obey the Bronze drake and…..”"
+description: |-
+  **Description:** This spell acts as per the miracle Voice of Power (except for the duration). It affects targets below the caster’s skill level.

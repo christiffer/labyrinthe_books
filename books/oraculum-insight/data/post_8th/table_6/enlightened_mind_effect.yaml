@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Enlightened Mind “Effect”
+stats:
+  Cost: "50pts"
+  T: 6
+  Available To: "See Below"
+description: |-
+  Neuronicists can open their mind and draw on certain powers, enhancing them beyond their normal ways. In order to buy the below the Neuronicist must be 1st class and have them as part of their base 1st to 8th Neuronics or be on the Active or Passive trees. When enhancing a neuronic as below no Foci/reductions in cost can be used.
+
+  Each Enhancement is purchased separately and can be used in different ways.
+
+  The below do not stack with any other enhancements or alterations to the base neuronic.
+
+  Auric Colour – Reveals the target’s Level of Resistance to Neuronics.
+
+  Neuronic Penetration – Is enhanced so that in addition to the Neuronic Penetration they also suffer a Neuronic Dart. This extra Dart should be called after the Neuronic Penetration is called.
+
+  Neuro-Balance – May be declared in response to an effect (within 2 seconds) to have the Neuro-Balance active at the time.
+
+  Neuro-Mastery – Can be declared in response to an effect (within 2 seconds) and count as having the Neuro-Mastery active for that attack. When used in this way the Neuro-Mastery only lasts 10 seconds.
+
+  Artefact Study – Also reveals if the object that is being spoken to is lying (as per a Detect Lie).
+
+  Message – All chosen people within range hear the message.
+
+  Mind Bar – Instead of its normal effect can be used to grant +2 NAC for the duration.
+
+  Detect Possible Neuronic Activity – Reveals the number of individuals with neuronics within range, not just that there is a presence.
+
+  Detect Mind – Reveals the location of the minds within range.
+
+  Detect Inanimate – Is enhanced to act as a Detect Animate.
+
+  Detect Lie – While active is aware if the answers are being deceived, twisted, or altered in any way (e.g. Deceptions).
+
+  Mastery – When used the mastery is gained in all weapons not just one.
+
+  Reactions – While the reactions is active gains the benefits of Dexterous Celerity.
+
+  Precognition – The precognition gains a 4th question, and the questions may be asked one at a time not all in one go.
+
+  Major Precognition – The Major Precognition gains a 4th question, and the questions may be asked one at a time not all in one go.
+
+  Psi-Scan – Once used the Psi-Scan continues to provide information for 10 seconds.
+
+  Domination – The Domination will last for 15 minutes.
+
+  Neuronic Blast – In addition to the damage causes a 10 second Neuronic Blindness.

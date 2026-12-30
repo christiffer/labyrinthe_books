@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Lady of the Stars and Skies
+officers:
+  - High Priest Zhara, Djinn of the Starlit Night
+sections:
+  - label: PRE-REQUISITES
+    description: Goodly aligned priests
+  - label: ETHOS
+    description: |-
+      The Lady of the Stars, is the Goddess of Light, Beauty and Joy, "those things that make life worth enjoying, not merely enduring". Historically, the church in Labyrinthia directed much of its energy towards the destruction of the Void God, but now that that end has been achieved, they have had a chance to step back and return the faith to its earlier roots. Since followers of the Lady of the Stars offer their whole-hearted love and devotion to the Lady, no individual who draws spiritual power from any other source or patron may claim membership of the Church of The Lady of the Stars. Any priest of the church who in some way acquires another spiritual patron must either reject that patron and their power \*utterly\*, or else leave the church (refusal to leave is an excommunicable offence). The only exception to this rule is followers of the other Valar, since the Lady is the representative of that pantheon upon this plane.
+  - label: DARIG OF ELBERETH
+    description: It is worth noting that Darig has a Spirit Link, as per the tables ability, with all Guild members.
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Halt, Cure Wound, Detect Spirit’s Nature, Power Meld, Spirit of Seeing"]
+        - [2nd, Cure Serious]
+        - [3rd, "Cure Disease, Talk to Spirits, Spirit Shield, Protection from Spirits, Bless, Dismiss Ghoul"]
+        - [4th, "Heal, Spirit Bolt"]
+        - [5th, "Dismiss Wraith, Voice of Power, Spiritual Invisibility"]
+        - [6th, "Total Heal, Dismiss Vampire"]
+        - [8th, Restore Life]
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Innate Cure Serious miracle: Gains an innate ‘cure serious’ miracle 2/day.
+          - Fortified Spirit: As published ability.
+          - Immunity Beguile Spirit: As published immunity.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Sight of the Stars: 1/Day, grants See Through Supernatural Darkness and Fully Active Spirit sight for 5 minutes. Verbal: “By her grace is darkness banished!”
+          - Innate Cure Serious miracle: Gains an innate ‘cure serious’ miracle 5/day in total (from Tier 1).
+          - Looks Familiar: 1/day, after 10 seconds of inspecting an Undead creature that responds as “unknown” can recall the name and level (as per Reveal Undead Name)
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Immunity to Befriend Spirit and Spiritual Mastery, as published immunity.
+          - Looks Familiar: 3/day [total] from Intermediate Tier
+          - Wise to the Ways of Undeath: Gains Remember Undead Name.

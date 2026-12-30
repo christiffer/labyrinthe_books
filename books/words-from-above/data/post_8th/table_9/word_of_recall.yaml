@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Word of Recall"
+stats:
+  Available To: "ALL 1st class"
+  Cost: "125pts"
+description: |-
+  **Available To:** 1st class Wayfinder | **Cost:** 100pts
+
+  Grants an innate Word of Recall 1/day. See the advanced miracle for further details.

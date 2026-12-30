@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Force
+stats:
+  Level: 3
+  Colour: Grey
+  Range: Self
+  Duration: Next spell within 30 seconds
+  Verbal: "“Dragons of Magic empower this glyph with your Force.”"
+description: |-
+  **Description:** This spell empowers the next damaging spell cast by the wizard to cause the target to either be Knocked Down [as trip no object required] or to be hit by a Knockback [10']. Immunity to Trip or Immunity to Repels applies as appropriate.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Primal Strike"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Killer"
+description: |-
+  Gains a second innate Primal strike. May use both innates on one weapon and inflict Magical and Spiritual damage (Necro) at the same time.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Associated Mana"
+stats:
+  Available To: "Any"
+  Cost: "20pts"
+description: |-
+  This ability reveals to the mana-user how much mana they have remaining.

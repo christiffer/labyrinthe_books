@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "A Beating"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Bully Boy"
+description: |-
+  Intimidation innates that have failed to Fear the intended target [e.g. target was unaffected] now allow the Bully Boy to enter a 25% cold rage against the target – as the pent up aggression is released against them, if they desire.

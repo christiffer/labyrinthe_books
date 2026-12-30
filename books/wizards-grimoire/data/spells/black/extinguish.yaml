@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Extinguish"
+stats:
+  Level: 0
+  Colour: "Black"
+  Range: "10'"
+  Duration: "Instant"
+  Verbal: "“Embodiment of darkness come to me... Extinguish!”"
+description: |-
+  **Description:** By means of this spell the caster can extinguish small non-magical light sources such as a candle, small fire, etc.

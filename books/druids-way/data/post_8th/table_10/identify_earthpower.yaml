@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Identify Earthpower"
+stats:
+  Cost: "+50pts"
+  T: 10
+  Available To: "Any First Class"
+description: |-
+  From Gauge Earthpower. Now receives the name and general purpose of any evocations present. Requires 30 seconds concentration to use.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Distortion
+stats:
+  Level: 9
+  Colour: Green
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“Water distort my features, twist and hide me from my foe such that I may avoid his every blow.”"
+description: |-
+  **Description:** The spell grants the wizard immunity to the following attack modes or skills: Force Majeure / Damage Focus / Backstab / Accuracy / Call Location Shot / H & MP Class Weapons / Puissant D'Armes.

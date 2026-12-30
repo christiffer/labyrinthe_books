@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Favoured of Mother Nature"
+stats:
+  Cost: "+90pts"
+  T: 9
+  Available To: "Any First Class"
+description: |-
+  From Chosen of Mother Nature- Now gains +3DAC from +2DAC.

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Turtle Talisman"
+stats:
+  Cost: "100 pts"
+  Available to: "Any"
+description: |-
+  This grants +1 Max AC and +1 innate PAC.
+
+  Any PAC granted by a published, unenhanced evocation which causes the druid’s AC to exceed his Max AC instead becomes a numerical damage reduction (max 6 points).
+
+  Applies to self only, non-standard abilities only function with this talisman if they specifically mention it. e.g. Casting Barkskin when already in your maximum AC grants a two point damage reduction.

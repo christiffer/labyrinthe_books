@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Dargan’s Water to Wine
+stats:
+  Level: ""
+  Colour: Green
+  Range: 3ft
+  Duration: Permanent or 60 seconds
+  Verbal: "“May the green take this liquid and transform it from …… into …..”"
+description: |-
+  **Description:** Transforms one normal non-supernatural liquid into another liquid. If used to create a normal liquid (e.g. water to wine) the spell costs 3 mana and the effects are permanent.
+
+  If used to transform a liquid into a potion type, then the spell will create a single batch that must be used within 60 seconds. It costs mana as below:
+
+  Immediately available recipe: 5 mana\
+  Simple recipe: 8 mana\
+  Average recipe: 9 mana\
+  Difficult recipe: 10 mana
+
+  Holy/Unholy Water, Star Metal, and Iron Filings may not be created with this spell – nor may bandages.
+
+  Dargan’s Water to Wine is learnt as a 5 mana spell.

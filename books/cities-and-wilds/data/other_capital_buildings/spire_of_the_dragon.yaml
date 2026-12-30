@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../lib/schemas/levelled-entry.schema.json
+title: Spire of the Dragon
+stats:
+  Required Stat: Draconic Power [Dragon]
+levels:
+  - level: 1
+    score: 0
+    description: The magic of this dragon is not called upon much, if at all, in this city. If there are any shrines to them, they are dilapidated and lacking in power.
+    stats:
+      Effect: No Effect.
+      Upgrade: 1000s, 1 Magical Ritual of the appropriate Colour.
+  - level: 2
+    score: 10
+    description: A small contingent of wizards of this dragon maintain a place of power within the city. Most people are unaware that it’s even there.
+    stats:
+      Effect: Mana users of this Colour gain +3 Mana of this Colour when hired in this City.
+      Upgrade: 1500s, 2 Magical Rituals of the appropriate Colour.
+  - level: 3
+    score: 35
+    description: Power flows through this temple to the dragon, and its wizards are now plentiful in the streets.
+    stats:
+      Effect: All of Level 2, plus mana users of this Colour additionally gain +1 Casting Level of this Colour when hired in this City.
+      Upgrade: 2500s, 2 Magical Rituals of the appropriate Colour, 1 Magical Gem.
+  - level: 4
+    score: 60
+    description: The dragon that this spire is aligned to now has some degree of influence on City Council decisions due to their growing followers in the City.
+    stats:
+      Effect: All of Level 3, plus mana users of this Colour additionally are well-equipped with 10 mana worth of handbook magical scrolls of this Colour when hired in this City.
+      Upgrade: 3500s, 2 Magical Rituals of the appropriate Colour, 2 Magical Gems.
+  - level: 5
+    score: 85
+    description: Throughout the City, this dragon’s power is felt. The spire aligned to it hums with mana, and even those not gifted with magic born into its shadow are touched by the dragon.
+    stats:
+      Effect: All of Level 4, plus spells of this Colour cast in this City cost 1 less mana to cast, stacking only with published methods and to a minimum of 1.
+      Upgrade: 5000s, 5 Magical Rituals of the appropriate Colour, 5 Magical Gems.
+  - level: 6
+    score: 100
+    description: This spire is now seen as a genuine part of the dragon’s form, akin almost to an elemental plane of power; great and terrible magic is performed here.
+    stats:
+      Effect: 'All of Level 5, but all mana users of this Colour may at the start of the day choose one of: +3 Mana of this Colour, +1 Casting Level of this Colour, well-equipped with 10 handbook scrolls of this Colour. These benefits do not stack with each other, but do stack with the City-specific benefits and could be taken three times to gain each benefit.'

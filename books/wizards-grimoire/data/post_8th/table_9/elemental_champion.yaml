@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Champion"
+stats:
+  Available To: "1st Class Warlock"
+  Cost: "250pts"
+description: |-
+  This ability grants the Warlock Immunity to any Domination Effect, and Immunity to Listed Stopping effects of their own mana colour (e.g. Black Warlock immune to Catalepsy). Grants Resistance to Own Element, as per the Power Master specialist skill, which means that the Warlock cannot be harmed by natural occurrences of his element, including lightning for Air Warlocks and rockfalls for Earth. Additionally, they take only half damage from supernatural attacks of their element.

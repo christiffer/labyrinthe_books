@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Adrenal Surge"
+stats:
+  Cost: "80pts"
+  Available To: "1st Class Warrior"
+description: |-
+  Grants +1 strength (Above previous maximum), +1 maximum damage, +12/4 life and a 25% non-cumulative Cold Rage, lasts 5 minutes 1 per day.

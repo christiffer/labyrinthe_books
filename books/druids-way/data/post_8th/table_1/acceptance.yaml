@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Acceptance"
+stats:
+  Cost: "20pts (see below)"
+  T: 1
+  Available To: "Any"
+description: |-
+  An individual may join a named conclave. They lose their own base Evocation list and gain the conclaves. If they own innates of evocations they can no longer cast they cannot be used until the evocation is regained. This may be purchased multiple times if an individual wishes to swap conclaves more than once, however each purchase is increased in cost by 10 points (So 20 for the first, 30 for the second and so on).

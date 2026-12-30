@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Implosion"
+stats:
+  Level: 12
+  Colour: "Red"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“By the great powers of the fiery dragon be thou cast down... Implosion”"
+description: |-
+  **Description:** This spell causes a great build-up of heat within the target's internal organs and causes 9 points of damage to the target's head, chest and abdomen, 3 points to each limb and a total of 36pts of TBLP damage (12 Hits to monsters). This damage ignores all magical armour class, e.g. such as that offered by the Plate (S) spell.

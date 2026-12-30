@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Nature of the Child"
+stats:
+  Level: "2+X"
+  Colour: "Onyx"
+  Range: "20'"
+  Duration: "5 minutes"
+  Verbal: "“Let your reflexes slow and wits fade as the onyx dragon twists your form”"
+description: |-
+  **Description:** Causes the target to lose X points of DAC for the duration. This cannot reduce the target below 0 DAC.
+
+  **Expertise:** The spell costs 2 mana less to cast, to a minimum of 3 mana.

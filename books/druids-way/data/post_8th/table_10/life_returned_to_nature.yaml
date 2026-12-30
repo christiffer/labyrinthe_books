@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Life Returned to Nature"
+stats:
+  Cost: "+200pts"
+  T: 10
+  Available To: "Any First Class"
+description: |-
+  From Gift to Nature: Sacrifice to Nature may now be used once per five minutes. May never apply any increases to med rate.

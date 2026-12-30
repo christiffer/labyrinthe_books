@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Chosen of the Faithful"
+stats:
+  Available To: "ALL"
+  Cost: "50pts"
+description: |-
+  Grants +2 DAC – this DAC does not stack with any Bless / Curse / Watching / Awareness style ability

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Visionary
+stats:
+  Cost: "80pts"
+  T: 7
+  Available To: "Seer/Mind Weaver"
+description: |-
+  When using informational neuronics may choose to receive the answers in the form of visions rather than a limited number of words – To do so the user must declare ‘Visionary’ before the use of a neuronic informational effect – The use of this ability causes the tblp cost of the innate to be doubled after all reductions. It should be noted that refs will not always be able to provide a Visionary answer – should this occur then the additional life should not be incurred. An informational neuronic is any neuronic innate to which Immunity to Informational Neuronics is listed as being the immunity for.

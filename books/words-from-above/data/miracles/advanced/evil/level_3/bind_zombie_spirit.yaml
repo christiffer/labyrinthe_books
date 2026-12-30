@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bind Zombie Spirit"
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "Self"
+  Duration: "5 minutes"
+  Gesture: "Both hands touch head"
+  Verbal: "\"Spirit of zombie I bind thee to my body, to do as I command!\""
+description: |-
+  The caster summons the spirit which would normally animate a zombie into his own body. The effect of this is that the zombie spirit is the outer layer around the priest's own spirit. The priest will discern as a Level 1 Zombie, even if they would normally discern as some other sort of undead, and any effect targeted against undead, such as a dismiss miracle or a Hand of Purity will only destroy the zombie spirit, leaving the priest untouched. The disadvantage to this state is that the caster will be repelled by repel undead and such, and will be unable to cross protections and wards which could not be crossed by a standard zombie. This miracle can be used by the undead.

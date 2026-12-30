@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Spider Tribe
+officers:
+  - Chieftain Squim
+sections:
+  - label: PRE-REQUISITES
+    description: Be a Goblin or Hobgoblin.
+  - label: ETHOS
+    description: |-
+      Spider tribe goblins were once renowned for cowardice, however the prevailing side of their goblin instinct has switched. They are now nasty, stabby, sneaky lovers of ambushes (and cowards….).
+  - label: RESTRICTIONS
+    description: |-
+      May only ever attack from a position of perceived strength; in most cases this will mean a helpless opponent, attacking from behind, or outnumbering the enemy. May not leave the tribe without the permission of the chieftain.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Stabby: Gains E skill in daggers
+          - Sneaky: Gains +1 DAC
+          - Camouflage: 1/day as druidic evocation but does not require a verbal or need woodland setting and may not be done in sight of foes.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Web: 1/day as bind but is physical and doesn’t require footwear. A webbed target may be cut free after 30 seconds of doing nothing else with a sharp weapon (but it is too sticky to break with bare hands or brute strength)
+          - Camouflage: 2nd use of above innate.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Camouflage: 3rd use of above innate
+          - Web: 2nd use of above innate
+          - Vicious Goblin: +1 cumulative Weapon Mastery with daggers.
+  - label: Guild Statuses
+  - label: SPIDER GOBLIN - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 60 / T1
+          - "**Stabby Git — Stage one**"
+          - |-
+            - 1/day Spiders Caress – Gains immunity to poison for 5 minutes. This can be used while poisoned but before it kicks in.
+            - 1/day Panic – Gains 12 points of combat wary vs the blow that just struck them, but they must immediately flee the person they used this versus and cannot engage them for at least 30 seconds. Must be declared within 2 seconds of the blow, and only applies to one blow.
+        - - +80 / T5
+          - "**Sneaky Git — Stage two**"
+          - |-
+            - 1/day Sneaky Goblin – Can enhance a guild benefit camouflage to allow movement, as per an invisibility.
+            - Panic now grants combat wary vs 3 blows from the target, but the user is feared of them for 5 minutes (even if normally immune to fear).
+        - - +110 / T7
+          - "**Flaky Git — Stage Three**"
+          - |-
+            - Panic now allows the goblin to count as in full retreat vs the attacks, but no longer grants combat wary. However the goblin is fear of the target for the rest of the day.
+            - 1/day Massive Web!!! Enhances a spider tribe webs innate to effect all within a 3ft by 3ft square.
+            - Spiders love – If the Spider tribe member is already immune to poison (but not flesh and blood) then while the spiders caress is in use any poison heals 1/2 the damage it would inflict. This does not include supernaturally generated poisons. If receives any healing that isn’t from poison during this time the innate ends.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "No Damage Casting Evocations of between 1 and 4 EP"
+stats:
+  Cost: "100pts"
+  T: 2
+  Available To: "Any"
+description: |-
+  Still suffers casting damage of 4 TBLP for any evocations that cost 0 EP.

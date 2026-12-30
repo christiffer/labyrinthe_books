@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Golden Touch"
+stats:
+  Available To: "1st Colour Gold Wizard, 1st Colour Gold Warlock"
+  Cost: "30pts"
+description: |-
+  1/day: May cast any published Gold 'Self only' glyph onto a Marked Ally at touch range.

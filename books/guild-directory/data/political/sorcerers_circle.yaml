@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Sorcerer's Circle
+officers:
+  - "Guild Sire: William Flashblade"
+sections:
+  - label: Pre-Requisites
+    description: 1st class mana using classes with Sorcery as a 1st colour may join. Other classes that have access to Sorcery spells may join with permission from the guild sire.
+  - label: Ethos
+    description: For too long the art of Sorcery has been considered lesser to wizards. We have less magical power, we have to beg the dragons to make our spells work on the noble bastard axe and we are precluded from many of the expert trainings of the pure wizard. No more. Come and learn why every second wizard these days has traded away their expertise to learn the sorcerous arts...
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - "A Big to your Little" - if another guild member takes part in the Sorcerer's Ritual Arts, then the time is reduced by 50%
+          - Rock and Roll all night, and part of every day: When using Sorcorial Arts, may benefit from both the mana reduction and the life reduction.
+          - Rub: Gains 'Empower Rune' 1/day - A single published blade rune lasts until triggered or when Apollo lifts his skirt (sunrise). The mana spent can be regained.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Let us gingerly touch our tips: Can now channel dispels through a magical focus or magical weapon counting as touch range.
+          - I can rock and roll from, like, one to three: Can now use Ritual Arts on any published sorcorial spell.
+          - Rub-a-dub: Gains a second empower rune.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Rock and Roll all night, and Party every day: Can now use Ritual Arts on any spell known (doesn't stack with expertise)
+          - A Little to your Big - Basic Tier Big to your Little now works if alone.
+          - To sleep, perchance to dream: May choose the tables ability 'Master' or 'Apprentice' to a NPC Xanthian (in a cloak made by their mum) or choose neither and gain 6 casting stamina.
+          - Let's Do This, We Shall: 1/day may cast a published sorcorial glyph as any published colour.
+          - Rub-a-dub-dub: Gains a 3rd Empower Rune.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Blast"
+stats:
+  Range: "20’"
+  TBLP: "9"
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  The target of this mental attack suffers a sudden sharp pain to the head, causing 12 tblp of damage and 12 points to the head location (4 Hits to monsters). Resistances to neuronics reduce this damage, and neuronic armour class may be applied, but no other form of AC. It cannot be used more than twice in one minute, or it backfires at the user.

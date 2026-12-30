@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Fire Cannon
+subtitle: "Damage: 1"
+description: Ships dealt wear by this weapon suffer an additional point of wear to each quadrant struck at the start of each turn that they are in Sea Combat.

@@ -1,0 +1,9 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- skilled_in_camouflage
+- guardianship
+- companion
+- third_extra_level_of_earthpower
+- no_damage_casting_1_4
+- plus_1_max_ac
+- staff_versatility

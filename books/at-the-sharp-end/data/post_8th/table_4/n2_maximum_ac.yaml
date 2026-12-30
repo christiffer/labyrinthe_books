@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+2 Maximum AC"
+stats:
+  Cost: "+70pts"
+  T: 4
+  Available To: "Any"
+description: |-
+  From +1 Maximum AC: Increases the character’s maximum armour class by +2 from +1 maximum.

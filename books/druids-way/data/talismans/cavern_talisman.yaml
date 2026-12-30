@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Cavern Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The owner now gains the Survival skill in underground locations and can use Tell Time and Direction without reference to the sun and stars. Whilst underground the Druid is immune to the first disbeneficial effect of the day that targets them and requires them to be in contact with the ground. This can be upgraded to first such effect each hour for sixty points on table one and ‘at all times’ for a further ninety points on table three.

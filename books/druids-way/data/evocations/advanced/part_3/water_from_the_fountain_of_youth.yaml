@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Water from the Fountain of Youth
+stats:
+  Level: 4
+  Range: 1”
+  Gesture: Cup hands
+  Duration: 30 secs
+  Pre Requisites: Greater Water of Life
+  Fields: Rivers, Mother Nature
+  Verbal: “Let this water be as the water of eternal youth”
+description: |-
+  **Notes:** Turns 50ml of normal water into a mystical potion with properties of eternal youth. It lasts 30 seconds, but if drunk within that time removes all ongoing ageing effects from the target.

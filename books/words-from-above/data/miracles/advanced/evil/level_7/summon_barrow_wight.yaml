@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Summon Barrow-Wight"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "3'"
+  Duration: "Permanent*"
+  Gesture: "See below"
+  Verbal: "\"Spirit of darkness I call thee forth from the grey lands of the unliving. By the powers of evil bound to me, I call thee to service in my name. Barrow wight I bid thee arise one more time to act in the name of the unliving!\""
+description: |-
+  The miracle must be incanted over a corpse within a Protection from Good Spirits. This corpse need not be fresh, and in fact is often an ancient body within a tomb. At the incanting of the final words a dagger must be driven into the chest of the corpse, and from the wound the Barrow-Wight will arise. Barrow-Wights are shadowy, ethereal creatures called to guard the sanctity of an area. They are fully intelligent and may walk through walls at will in the same fashion as a wraith (suffering a 2-second disorientation on leaving). They have 25 supernatural hits, and inflict Purely Spiritual 9pt Double by unarmed blow. This does mean that magic hurts them, and for example an elf with a magic weapon could kill them while they could not harm it. Additionally their touch causes 2 points of permanent damage to the touched location (not tblp). This is an undead touch-effect, and no AC or damage reductions apply to it (having half a spirit means that only 1 point of perm is inflicted). This damage can only be cured by exposing the wounds to the rays of the next dawn (normally, lasts till end of adventure). Barrow-Wights are level 6 undead. A barrow-Wight will not willingly leave the area in which it was summoned, which may be a specific building if summoned within one, or a roughly 60' area otherwise. Even if controlled they will refuse to do so. They are banished whence they came by sunlight, and fear it terribly.

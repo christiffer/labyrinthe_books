@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: House Majius
+retained: true
+officers:
+  - "Head: Earl Troy Majius, aka King Troy The Faceless"
+  - "Power Base: Political"
+  - "Heraldry: An ornate black M on a silver background with a dragon entwined around it (traditionally the dragon is a black dragon but in recent years younger house members have preferred other colours)."
+  - "Halls Affiliation: Hall of Scrolls"
+description: |-
+  History: The House of Majius has existed in one form or another for many, many years. Its history, though mostly destroyed in written form at Emperor Amoras' request as part of the Night of Levity, still remains in part in the lore of their council. House Legend has it that the first Majius was a mage of darkness a thousand years ago who led a host of wizards in repelling an ancient evil that threatened the borders of Primus. He was granted the hand in marriage of the then Emperor’s second daughter, and the Majius line was forged in royal blood.
+
+  They were always a small house in the grand scheme of things, preferring the life of Deci’s streets to the royal court. Only under Dalron’s brief tenure at head of the council did they rise to prominence as the most powerful noble house of the Empire. Many of the family and their loyal stalwarts are servants of the dark queen, including several companies of troops made purely of loyal dark Elves and Drowe. Many others, however, reflect the rest of the populace in following and belief, including a thriving community of Shaehan priests administering to the poor and needy, several goodly churches on the lands (built at Dalron's behest!), and thousands of peons, farmers, and the like who benefit from the Houses' patronage.

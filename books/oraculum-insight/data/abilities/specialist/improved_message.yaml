@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Improved Message"
+stats:
+  Range: "Unlimited"
+  TBLP: 12
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  One target known to the user or in sight of them receives a telepathic message of up to one reasonable sentence in length (at most 20 words, all one sentence only). This message will span any distance, even plane-to-plane.

@@ -1,0 +1,1 @@
+These miracles may be acquired as either a goodly aligned miracle or as an evilly aligned miracle but not as a neutral miracle. Neutral priests cannot acquire these miracles unless specifically stated in the miracle’s description that they may.

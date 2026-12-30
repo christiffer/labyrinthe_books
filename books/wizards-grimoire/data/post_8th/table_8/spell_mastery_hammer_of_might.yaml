@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Hammer of Might"
+stats:
+  Available To: "1st Class Brown Wizard or 1st Class Brown Warlock"
+  Cost: "25pts"
+description: |-
+  This spell now conjures any O or B Class weapon of the caster’s choosing.

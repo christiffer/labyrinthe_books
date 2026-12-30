@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Repel Non-Primal Being 1/Day"
+stats:
+  Cost: "30pts*"
+  Max: 3
+  T: 4
+  Available To: "Any"
+description: |-
+  See “Discern Primal Being” ability on Table 1 for definition.
+
+  All non-primal beings within 20’ are thrown 20’ away from user, Immunity to Repels applies.

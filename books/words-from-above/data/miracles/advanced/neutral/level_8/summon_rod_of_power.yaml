@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Summon Rod of Power"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Self"
+  Duration: "15 minutes"
+  Gesture: "Hands opened to receive"
+  Verbal: "\"Spirits of power I beseech thee to aid in my fight. Come now unto me and form the rod of power!\""
+description: |-
+  Summons a purely spiritual 'O' class rod into the caster's hands. This weapon is +1 spiritual, and can only be wielded by the caster. It may not be thrown. The caster may call the weapon back to his hands at will with the phrase 'Rod to me!'. Strength may not be used with this weapon unless the appropriate tables ability is bought. This is a releasable miracle, and affects the undead.

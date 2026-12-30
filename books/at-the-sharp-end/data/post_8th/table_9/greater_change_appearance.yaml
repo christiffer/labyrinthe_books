@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Change Appearance
+stats:
+  Cost: '+50pts'
+  T: 9
+  Available To: (1st Class Only) Assassin, Spy, Pathfinder
+description: |-
+  From Change Appearance skill: No longer needs to apply base race makeup, however the quantity and quality of the disguise makeup worn should at least match all the makeup / costume restrictions possessed

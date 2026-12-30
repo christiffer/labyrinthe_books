@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Phoenix Clan
+officers:
+  - GUILD SIRE - Yuurei, Daimyo of the Phoenix
+sections:
+  - label: PRE-REQUISITES
+    description: Be an Amlasian human, played from 8th level. Others may join with Daimyo's permission and a suitable CC contract.
+  - label: ETHOS
+    description: This clan is fiercely loyal to their Lord, Yuurei-sama, and their belief in the cycle of death and rebirth.
+  - label: RESTRICTIONS
+    description: You cannot be a member of another Amlesian Clan Any clan member who takes part in the permanent killing of someone with vitae, other than the ritual of Seppuku must immediately present their reasons to the Daimyo
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: Phoenix Flames - if commits Seppuku then gains benefits of Rebirth @ 8th and Survival of a Mercenary - only on dungeon. Life of the Phoenix - Gains LTM12 the first time a day it's needed, and when entered begins to regen at 1/1 per minute until out of the live to minus. Fire Within - Gains +1 MAC vs Fire.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: Phoenix Flames now grants Survival of a Hero Fire Within now grants +2 MAC (total) vs Fire Life of the Phoenix - the LTM now applies to crits Blade of the Worthy - Gains a single master status weapon (can enhance an item owned) if lost, counts as failure for an honoured one/samurai.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Phoenix Flame now grants Survival of a Legend If witnesses another Amlesian committing Seppuku can allow them to benefit from Phoenix Flame (on dungeon only) if does so cannot benefit from it themselves that day. Life of a Phoenix - Live to Minus can not be inflicted by weapon blows, cannot have any way of remaining active in this LTM.
+  - label: Guild Statuses
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 75pts / T5
+          - "**Rank 1 — Flechling**"
+          - |-
+            Fire of the Worthy 1/stage - As ki strike but only with the weapon granted by Blade of the Worthy. Can choose to be red (flaming), jade (only useable by goodly), neutral spirit or goodly spirit (not useable by evil). Can use 2 innates for mantic damage.
+
+            MAC from Fire Within applies to any magic with a red mana/flaming component (eg applies to a flaming blue spell or a red/black dark bolt.)
+        - - 150pts / T7
+          - "**Rank 2 — Flechinder**"
+          - |-
+            Fire Within now grants Elemental resistance to fire (not enhanced by first status tier)
+
+            When wielding the Blade of the Worthy, gains immunity to disarm and supernatural fumble effects for the Blade of the Worthy.
+        - - 200pts / T9
+          - "**Rank 3 — Talonflame**"
+          - |-
+            Phoenix Flame if used by self can instead grant +10% rebirth points, only stacking with published.
+
+            Fires of Life Within 1/day - with 2 minutes meditation acts as a power master self heal, does not require a fire to be present. On table 10, this may instead be used as a supreme sacrifice (but this innate is not regained). I gift you the Fire 1/stage - at touch range, can lose the benefits of Fire Within (both guild and status) for 5 minutes and allow one other person to benefit for 10 minutes.

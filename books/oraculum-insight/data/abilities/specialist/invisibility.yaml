@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Invisibility"
+stats:
+  Range: "Line-of-sight"
+  TBLP: 15
+  Duration: "60 seconds"
+  Immunities: ""
+description: |-
+  The user renders themselves totally undetectable to normal physical sight to one creature only. This invisibility is not broken by attacking, but whilst active the user may not use other neuronic powers without breaking the Invisibility. Creatures with Perception can see the user as normal and they also still make noise, smell etc.

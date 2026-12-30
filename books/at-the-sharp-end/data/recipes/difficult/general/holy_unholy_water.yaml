@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Holy/Unholy Water"
+stats:
+  Difficulty Level: 7
+  Cost per dose: "600G"
+  Ingredients: "Graveroot, and either: Opal Dust and Cherub’s Kiss, or Black Opal Dust and Devil’s Spit"
+description: |-
+  Requires the casting of a 24 hour Bless or Curse at time of manufacture - so either the scout must possess such powers themselves or a willing priest must be present. The potion has three possible uses. It may be sprinkled cautiously on the ground (avoid making large wet patches), and then acts a Protection from Evil/Good miracle cast at 7th level; it can be used as a balm, applied to the temples of a target, which will remove ongoing effects that could be removed by a Bless/Curse (such as a Rune of Transgression); and it can be applied to any physical weapon, blunt or sharp, in which case the next blow struck against a spiritual creature of the opposite alignment (such as angels, or undead - not normal creatures with spirits), within the next 5 minutes, is counted as spiritual and inflicts an additional 12 tblp or 4 hits above normal maximum. It cannot be carried or used by a person of the opposite alignment to the miracle cast during its creation without losing its efficacy, and to use it at all the user must have a spirit. The priest who casts the miracle during manufacture is considered to have spent his time assisting, and may not make scrolls or items that weekend.
+
+  In the case of Holy Water, those with Make Healing Potion manufacturing skill may also make this potion, at a difficulty level of 8. Unholy Water may be made by those with Poison making skill, also at difficulty level of 8.
+
+  Witches & Wayfinders gains +1 skill level when manufacturing this recipe only, and may buy the recipe at half cost.

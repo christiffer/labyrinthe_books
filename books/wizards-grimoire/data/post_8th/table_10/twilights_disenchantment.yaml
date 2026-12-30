@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Twilight’s Disenchantment"
+stats:
+  Available To: "Grey Wizard, Grey Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst within an active Twilight spell, any use of the Dispel spell costs 1 less mana and 1 less TBLP to cast, both minimum 0.

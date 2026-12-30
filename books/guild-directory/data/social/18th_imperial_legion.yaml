@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: 18th Imperial Legion
+officers:
+  - Legion Commander (Guild Head) Joram Hellion
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Any character who holds a position or status within the Empire, is a member of any other Almanac published and active (tier 1 minimum) pro Imperial guild or granted special permission to join by the Legion Commander following a successful probationary period. Members must wear the Legions colours when playing (purple, scorpions and skulls - if acting covertly then a hidden simple scorpion insignia).
+  - label: ETHOS
+    description: |-
+      The 18th Legion will always pro-actively seek new challenges and missions to strengthen and support the Empire of Glass’ aims and objectives, reporting directly to the Inquisition. It also seeks to align itself with all of the main Imperial Guilds who will be invited to join every expedition as a themed joint enterprise.
+
+      Commander is Joram Hellion, Knight of the Realm and Unholy Knight of the Church of Iron and Empire. As such Unholy Champions, Nightsoil and undead characters are particularly welcomed to join this Legions ranks.
+  - label: RESTRICTIONS
+    description: |-
+      No Outlaws, Ostracized, convicted criminals or members of any guilds which are in some fashion anti Empire. No tribals or non-tribal characters who are members of any tribal guilds either directly or as hangers on may join. Party killing is strictly forbidden unless later ratified by the Inquisition or a local Magistrate as a legitimate and lawful act. No members of any faith or groups which are opposed to the concept of undead or demons may join this Legion. Members must be able to use weapons or abilities to harm and not have self defense restrictions.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Gains either \+ 6/2 guild life, or can gain the 1st Stamina.
+          - Gains monk loc usable only on members of the 18th legion.
+          - Together 1/day – Can only be used while on dungeon with another legion member, and is declared as a war cry. For 5 minutes gains immunity to one of the following: Fear, Emotion attacks, or Insanity.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Together is now a full discipline innate.
+          - Monk Loc now heals a like amount of TBLP.
+          - The Empire's Strength - 1/day for 5 minutes, gains 1/2 fx all non-weapon blows from a non-Imperial source.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Now gains \+12/4 guild life OR the first 2 Warrior Staminas OR the first two extra levels of life.
+          - Together also acts as a warcry vs all stopping effects
+          - Tied to Bildteve - 1/day may choose to have an undead returner (as Unholy Champion) that does not tain their body on death. If not used, can instead be triggered as an Animate Life on self (no prot or candles needed, takes 5 minutes from triggering to kick in, must rest in location it was used for 5 minutes to gain the total heal)
+  - label: Guild Statuses
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 40pts / T2
+          - "**RANK 1**"
+          - |-
+            Together can now be used while on own. Monk Loc from guild benefits can now be used on non-guild members.
+        - - 75pts / T5
+          - "**RANK 2**"
+          - |-
+            While claiming guild benefits, now gains 18/6 guild life OR the first 3 warrior staminas OR 3 Extra Levels of Life (based on advanced tier choice.)\
+            Master Crafted armour worn by guild members gains \+1 PAC.
+        - - 125pts / T8
+          - "**RANK 3**"
+          - |-
+            Returner from Tied to Bildteve can now be mantic (evil spirit/black mana)\
+            Touch of the Heighlands 2/day - Acts as a handbook undead touch effect, or can use both innates to act as a touch effect from any published undead tree.

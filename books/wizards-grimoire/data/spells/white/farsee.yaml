@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Farsee"
+stats:
+  Level: 2
+  Colour: "White"
+  Range: "20'"
+  Duration: "2 Seconds"
+  Verbal: "“Sprites bend thy light so that I may see (place)”"
+description: |-
+  **Description:** This spell when cast allows the wizard to take a 2 second glance at any place up to 40' distant (e.g, behind a closed door, round a corner, etc.). It does not provide a light source for that glance.

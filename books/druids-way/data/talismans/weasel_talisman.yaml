@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Weasel Talisman"
+stats:
+  Cost: "100 pts"
+  Available to: "Any"
+description: |-
+  DAC granted by published evocations that exceeds a character’s Max AC now becomes a numerical damage reduction to a maximum of six points, this does not function with enhancements to base evocations. While under an evocation that grants DAC the character also gains Immunity to Bruising using DAC.

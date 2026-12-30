@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Avenging Spirit"
+stats:
+  Available To: "ALL"
+  Cost: "+50pts"
+description: |-
+  From Avenging Spirit: Avenging Spirit is now enhanced so that even if the slayer possesses resistance, they additionally take 36/6 spiritual damage un-reducible by any means, and a permanent dying Curse.

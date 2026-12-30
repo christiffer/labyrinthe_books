@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Puissant d'Mort"
+stats:
+  Cost: "+100pts"
+  Available To: "Battlemaster, post Weapon Master Skill"
+description: |-
+  From Puissant d’Armes. Opponent’s Rage modifier is negated by 50%. Immunity to Puissant d’Armes still cancels out this ability.

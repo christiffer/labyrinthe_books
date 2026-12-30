@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: The City Speaks
+stats:
+  Level: 3
+  Range: The City
+  Gesture: Touch the city’s ground
+  Duration: Instant
+  Pre Requisites: None
+  Fields: Cities
+  Verbal: “City awaken and speak to me, within your walls lies [person/object], I seek to find them”
+description: |-
+  **Notes:** Can only be cast in a Large Town, City, or similar Urban Environment. The caster names a chosen object or person they believe is in the city. If it is then they gain a rough idea of where it is located (down to a house/building, but not specifically where in the building). This is an Earthpower Informational Effect.

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Dreamer
+prerequisite: You are in the Wizard, Priest, or Neuronic bracket.
+description: |-
+  You can generate 1 Inspiration as a free action on your Main Turn.\
+  Do this only once per turn.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Ambush
+stats:
+  Cost: '+50pts'
+  T: 10
+  Available To: (1st Class) Assassin, Pathfinder, Kallah Beggars
+description: |-
+  Ambush now applies to the first blow of each hand. Can only be in the Scout or Warrior brackets if this ability is owned.

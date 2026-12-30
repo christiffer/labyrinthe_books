@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Shield Blessing"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "Touch"
+  Duration: "24 hours"
+  Gesture: "Touch the shield"
+  Verbal: "“Spirits of light I call upon thee to bless and ward this shield here”"
+description: |-
+  This miracles acts as per a bless on a shield, but additionally allows it to parry purely spiritual weapon blows.

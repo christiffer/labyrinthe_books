@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Witch
+description: |-
+  Witches draw their power from private worship rather than organised faith. Though they do not have formalised churches, they sometimes work together in covens - small groups, often with family ties. All Witches are human, and most are female, though there are a few male Witches in existence.
+
+  Good and neutral Witches are often found acting as all-purpose wise-folk and healers in rural areas, combining knowledge of healing miracles, healing herbs and blessings. Their evil counterparts are particularly adept at casting curses, and delight in travelling the land spreading misfortune.
+
+  They have three spirits per level and gain priestly discerns in the usual manner.
+
+  However, to compensate for their reduced spiritual power they are skilled in the arts of making potions. Witches gain one standard scout potion related skill, discerning or making skills, resealing, distilling, preserving or additional ‘Simple’ recipes at each level from second to seventh.
+
+  Witches may be of any alignment. The only weapon a Witch may use normally is a cudgel, this does not prevent them gaining weapon skills from elsewhere. They are no longer limited to single.
+
+  Witches often have potent dying curses, and upon reaching 6th level their dying curse now causes the loss of 4 points of DAC and requires a bless (or beneficial curse) from an 8th Level Witch to remove it.
+restrictions:
+  - May never wear any armour
+  - May use only use Cudgel [O class Staff]
+  - Gains weapon skills as noted below
+  - Base 3 spirits per level
+tables:
+  - columns: [Level, Combat skills (Maximum AC = 6)]
+    rows:
+      - [1, O – Cudgel only]
+      - [3, E – Skill for casting only]
+post_8th: |-
+  At 8th level they buy as hermit priests, including the ability to path, and may also buy any scout potion-related skill or recipe at 150% of the listed cost for pathfinder. Despite this they are not in the scout bracket, and cannot buy other scout skills.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Regeneration
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Gesture: "Touch location"
+  Verbal: "\"Spirits of light, bestow thy powers on this severed stump! Let bones grow and sinews strengthen!\""
+description: |-
+  This miracle enables a priest to regenerate a severed limb. On completion of the incantation, the limb will begin to grow and it will be fully usable after 5 minutes. This miracle only works on living targets. In the case of missing body-parts other than limbs, such as the eyes, the miracle’s effects are generally deemed to be instant, at ref’s discretion.
+
+  This miracle does not affect the undead.

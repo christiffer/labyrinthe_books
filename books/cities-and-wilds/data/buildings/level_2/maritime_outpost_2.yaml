@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Maritime Outpost 2
+note: Billets up to 30
+stats:
+  Creation Cost: '+350s, +10 Timber from Maritime Outpost'
+  Special Output: 15 Able Sailors
+  Upkeep: 60s, 2 Steel, 5 Wood, 2 Clothing, 1 Oil
+  Special Costs: 350s, 15 Steel, 15 Clothing
+  Toughness: 8
+  Repair Cost: 100s, 2 Steel

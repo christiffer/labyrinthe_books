@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spiritual Empower Shield"
+stats:
+  Available To: "ALL"
+  Cost: "120pts"
+description: |-
+  One shield whilst carried counts as +0 spiritual, thus is able to block purely spiritual weapon blows and similar.

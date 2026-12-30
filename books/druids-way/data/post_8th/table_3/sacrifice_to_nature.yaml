@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sacrifice to Nature"
+stats:
+  Cost: "50pts"
+  T: 3
+  Available To: "Any non-goodly"
+description: |-
+  May spend 30 seconds ritually draining the last remains of life from a recently dead (within 5 minutes) sentient flesh and blood being. This grants the druid 1 EP back. May be used a maximum of once/hour.
+
+  A single body can only be used once for these purposes.

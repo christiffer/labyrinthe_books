@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mastery"
+stats:
+  Range: "Self"
+  TBLP: 6
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  Grants the user one weapon mastery (+1 damage grade) in one weapon-type for the duration. Once 8th level is reached, this weapon mastery will stack with weapon masteries acquired from other sources. It will not stack with itself.

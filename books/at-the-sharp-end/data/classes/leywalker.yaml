@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Leywalker
+description: |-
+  Those who serve Nature are as varied as any other group, and while some act as the priests, others as the defenders, there are yet some whose nature leads them to serve alone, walking the paths that they find, and aiding those who would aid Nature where they can. These are the Leywalkers, whose dedication to the service of nature grants them certain druidic powers, while their education and inclination give them some skills natural to Pathfinders.
+
+  Leywalkers may be Human, Half-Wood Elf, or Alfar.
+tables:
+  - title: Human Life Points
+    columns: [Level, Total Body, Per Location, Dexterity AC]
+    rows:
+      - [1, 24, 8, 0]
+      - [2, 27, 9, 0]
+      - [3, 29, 10, 1]
+      - [4, 32, 11, 1]
+      - [5, 35, 12, 1]
+      - [6, 37, 13, 1]
+      - [7, 40, 14, 2]
+      - [8, 42, 15, 2]
+  - columns: [Level, Weapon Skill, Ability, Earthpower]
+    rows:
+      - [1, O + U skill, "Recognise Earthpower\\\nTell Animal type", 2]
+      - [2, '\-', Tell Wounds, 4]
+      - [3, H skill, One Standard Skill, 6]
+      - [4, "", "", 8]
+      - [5, E skill, "One Standard Skill\\\nTell Disease", 10]
+      - [6, "", Tell Poison, 12]
+      - [7, "", One standard skill, 14]
+      - [8, "", One specialist skill, 16]
+levels_note: |-
+  A Leywalker’s maximum AC is 7. They may use small wooden shields, and may only ever wear light armour.
+
+  Unlike other Druid classes, the Leywalker’s lack of organised study and worship with others means that they are limited in their use of Earthpower. In normal circumstances, it will take a Leywalker 30 seconds of free movement in an area to determine the spot where the Earthpower flows most freely, to enable them to cast an evocation successfully. A ref has discretion to allow the Leywalker to find such a spot or line more quickly, or inform them that there is no such place available due to the local conditions. If the Leywalker has not found such a spot for whatever reason, they may not cast evocations of over half their level, and take twice the normal casting damage in tblp.
+
+  For more information on Druidic Evocations and how they work please see ***The Druids Way***.
+post_8th: |-
+  - Leywalkers may progress as (non-1st class) Pathfinders, and they may also select Druidic abilities and innates as if a (non-1st class) Forest Guardian. They are considered to be in both the Scout and the Druid brackets.
+  - Ley Walkers may choose to fill their tendency slots with Talismans if desired.

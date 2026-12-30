@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Focused Spirit"
+stats:
+  Available To: "ALL"
+  Cost: "200pts"
+description: |-
+  Now suffers only half effect from baneful miracles of opposite alignment. If the priest is Neutral, they may elect at time of purchase to apply this either to both Good and Evil, or to Neutral miracles, but not both.

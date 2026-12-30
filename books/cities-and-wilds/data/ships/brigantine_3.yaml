@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../lib/schemas/stat-entry.schema.json
+title: Brigantine (3)
+stats:
+  Crew: 18
+  Starboard Flank: 6; Ballista
+  Port Flank: 6; Ballista
+  Starboard Aft: 3
+  Port Aft: 3
+  Deck Capacity: 2
+  Repair Cost: 20 Timber, 400s

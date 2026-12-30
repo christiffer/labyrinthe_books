@@ -1,0 +1,18 @@
+# Order of the Druidic Status entries, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- marked_by_summer
+- marked_by_spring
+- marked_by_autumn
+- marked_by_winter
+- child_of_the_mountains
+- child_of_the_deserts
+- child_of_the_forests
+- child_of_the_skies
+- child_of_the_rivers
+- child_of_the_cities
+- blessed_of_the_horned_man
+- blessed_by_mother_nature
+- disciple_of_the_keeper_of_the_winds
+- servant_of_the_father_of_the_world
+- servant_of_the_shadow_of_the_dawn
+- servant_of_primus

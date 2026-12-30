@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Death Rites"
+stats:
+  Level: "3sp"
+  Alignment: "Neutral"
+  Duration: "Until restored to life"
+  Range: "Touch"
+  Faith: "Church of Dead Heroes"
+  Gesture: "Touch Each Location"
+  Verbal: "This miracle has no standard verbal but rather the priest should spend an appropriate amount of time ritualistically warding the corpse. Taking no less than 2 minutes."
+description: |-
+  This miracle must be cast within 15minutes of the targets death. It grants the target Fortified Spirit and Immunity to all ‘Slayer’ type effects. They also gain the benefits of ‘Fated Hero’ meaning that they will only lose 10% res chance if ressed off-dungeon.

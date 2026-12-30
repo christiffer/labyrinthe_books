@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Summon Wraith
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "-"
+  Duration: "30 minutes"
+  Gesture: "Hands raised in supplication"
+  Verbal: "\"By all the powers of darkness spirit of evil, I summon thee forth! By the shades of the netherworld, wraith I name thee! Come forth from the land of spirits. By my powers I summon thee here! Behold! By the power of my spirits thou art summoned here! Come forth!\""
+description: |-
+  This miracle enables a priest to summon a wraith (or wight) from the spirit plane. The ritual to summon a wraith is as follows.
+
+  1. Obtain the name of the wraith (any evil priest of suitable level can be assumed to have learnt some of these names as part of their training, so this simply requires a suitable in character name to be chosen).
+  2. Inscribe the name on a scroll of parchment.
+  3. Place the scroll within a circle of Protection from Goodly Spirits.
+  4. Utter the incantation while holding a ritual dagger.
+  5. Throw the dagger into the circle while repeating the ‘By my powers...’ section of the incantation.
+  6. The wraith will appear in the circle at the end of the incantation under the control of the summoner.
+
+  The wraith is under the control of the summoner (the Summon Wraith miracle gives a weak control equivalent to a Control Wraith miracle as if cast by a 6th level priest). The duration of this control is for the first 5 minutes after the wraith has been summoned. Once this control has worn off, the wraith will be free to act as it wishes.
+
+  As the wraith may well not be under the control of the summoner for much of its stay on this plane it is suggested that the summoning priest takes certain precautions when using this miracle i.e. using the full control wraith miracle, standing within a Protection from Evil Spirits or standing within a Ward of Power. A wraith is very intelligent and may well be susceptible to persuasion to do their summoner’s bidding. Great care must, however, be taken when treating with these spirits as they normally resent being summoned and may attack the priest. This miracle may equally be used to summon a wight, simply substitute wight for wraith in the verbals.
+
+  NB Wights and wraiths cannot be summoned in daylight and will not venture forth into it unless controlled and even then reluctantly

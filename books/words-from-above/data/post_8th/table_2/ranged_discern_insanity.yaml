@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ranged Discern Insanity"
+stats:
+  Available To: "ALL"
+  Cost: "+20pts"
+description: |-
+  Increases the discern Range to 20’

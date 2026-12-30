@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Proficient Cause Wound"
+stats:
+  Available To: "Minor Causing Sphere"
+  Cost: "20pts"
+description: |-
+  May now hang a one handed Causing miracle on each hand.

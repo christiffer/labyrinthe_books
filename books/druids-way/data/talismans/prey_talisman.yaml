@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Prey Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Grants Stealth 1/day as per the Scout Skill (a physical Chameleon (Self)) and Skitter 1/day (allows the user to move 7 paces in a time freeze but never towards an enemy facing them).
+
+  May buy extra Stealth innates at 50 points each, max 1 per table.
+
+  May not have ‘Predator Talisman’

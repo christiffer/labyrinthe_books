@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Cure Critical"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Sphere: "Minor Healing"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Palms on target head"
+  Verbal: "“I call upon the spirits of light to staunch these mortal wounds and reforge this shattered body... Cure Critical Wounds!”"
+description: |-
+  This miracle heals 60 tblp damage and 60 pts of locational damage, in a similar manner to Heal. Under no circumstances can this miracle heal more than 72 points of damage, ever. This miracle does not affect the undead.

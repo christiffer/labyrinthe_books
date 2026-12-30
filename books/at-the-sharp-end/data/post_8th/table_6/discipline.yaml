@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discipline"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Military Scout"
+description: |-
+  An additional use of the basic tendency ability, and at all times gains +1 level of resistance to Domination effects – not from own military superior.

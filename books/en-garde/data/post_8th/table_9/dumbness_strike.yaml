@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Dumbness Strike"
+stats:
+  Cost: "75pts*(Max 2)"
+  Available To: "(1st Class Only): Monk, Budoka"
+description: |-
+  1/day requires +2 Mastery in weapon used, one blow struck to a target’s critical location renders them unable to speak or make any vocal sound for 5 minutes or until completely healed. If the target is immune to flesh-and-blood effects they will not be affected (elves are affected).

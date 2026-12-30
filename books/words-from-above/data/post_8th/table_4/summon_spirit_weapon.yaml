@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Summon Spirit Weapon"
+stats:
+  Available To: "ALL"
+  Cost: "150pts*"
+description: |-
+  Summons a +1 purely spiritual one-handed weapon of choice, which lasts for one hour and can be used by anyone capable of using neutral spirit items.

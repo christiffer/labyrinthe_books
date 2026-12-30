@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Trip"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Forests"
+description: |-
+  1/day one casting of Trip means the target cannot rise for 5 seconds as the roots they tripped over hold on. May buy a second innate on table 8.

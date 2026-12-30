@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Wrathful II"
+stats:
+  Cost: "+75pts"
+  T: 10
+  Available To: "First Class Forest Guardian"
+description: |-
+  Nature's Wrath ability now applies to weapons wielded in 2 hands empowered by a permanent version of the Cudgel evocation (such as that granted by the Birch Talisman). From Wrathful I

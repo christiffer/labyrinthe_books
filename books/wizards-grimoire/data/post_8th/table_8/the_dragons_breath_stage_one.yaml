@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Dragon’s Breath – Stage One"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "150pts"
+description: |-
+  Allows the Wizard to cast one standard spell of their first colour up to 3rd level for 0 mana. This may be used at most once per 15 minutes.

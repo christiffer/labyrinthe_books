@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Reactionary
+stats:
+  Cost: "80pts"
+  T: 7
+  Available To: "Psi-Master/Slayer"
+description: |-
+  The 3 DAC granted by the use of a Reactions innate now exceeds MAX AC but to a maximum of 12. Any of this AC generated that would take the AC over 12 instead becomes a non-cumulative numerical damage reduction.

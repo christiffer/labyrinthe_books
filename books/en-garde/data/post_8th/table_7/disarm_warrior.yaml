@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disarm"
+stats:
+  Cost: "30pts*"
+  Available To: "Warrior, Cavalier"
+description: |-
+  1/day As per the Monk skill.

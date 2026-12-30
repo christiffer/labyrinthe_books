@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Winter’s Touch
+stats:
+  Level: 7
+  Range: 20’
+  Gesture: Point at target
+  Duration: 30 seconds
+  Pre Requisites: Resist Fire
+  Fields: Winter, Shadow of the Dawn
+  Verbal: “May you feel the chill of winter biting deep!”
+description: |-
+  **Notes:** Target is frozen still for the duration. This is a Listed Stopping Effect and only works on targets with a resistance level to physical effects which is equal to or lower than the caster’s own level. Immunity to natural cold grants complete immunity to this evocation. A creature that suffers baneful effects for being in a cold environment will suffer from those effects for 5 minutes after this evocation wears off.

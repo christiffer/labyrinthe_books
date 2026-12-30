@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Investigation"
+stats:
+  Level: 8
+  Colour: "Silver"
+  Range: "1 inch"
+  Duration: "5 Minutes"
+  Verbal: "“Silver Dragon! I seek insight and wisdom here, reveal to me the hidden knowledge bound to this magic.”"
+description: |-
+  **Description:** This spell reveals to the caster all the information about a particular source of magic, its name, duration and effect. Additionally the wizard has up to 5 minutes to further quiz the magic about its nature, removal and purpose. This would include any side effects and disadvantages associated to the magic.
+
+  E.g. The spell is cast on a Magic Sword. The spell instantly reveals it is a permanently bound grey enchanted weapon. Further quizzing will reveal that it is currently unpersonalised and that the words "Al'Rath Some" will bind it to an individual. More quizzing will reveal that once bound the weapon may never be taken from your hand and that you can never leave it behind, or remove it from your possession. Any item without a spirit will answer truthfully. An object with a spirit will answer as it pleases.

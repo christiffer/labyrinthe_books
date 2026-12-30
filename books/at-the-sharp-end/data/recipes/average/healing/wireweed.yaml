@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wireweed
+stats:
+  Difficulty Level: 6
+  Cost per dose: 120G
+  Ingredients: Kasnian Wireweed
+description: |-
+  When this weed is mixed into a single ingestive healing potion dose it alters the potions
+  consistency such that the potion becomes a contact paste rather than ingestive for up to 5
+  minutes after mixing. After 5 minutes the weed is dissolved and the healing potion is
+  ruined. The mixing may only be performed by someone with 6 or more skill levels in Make
+  Healing Potion.

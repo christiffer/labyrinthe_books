@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Drown
+stats:
+  Level: 16
+  Colour: Green
+  Range: 10'
+  Duration: 5 Minutes
+  Verbal: "“Mighty undines let lungs fill with brine and let him/her choke and gasp beneath the weight of the waters... Drown!”"
+description: |-
+  **Description:** One target who breathes has their lungs and body filled to overflowing with water, which wells from their mouth and nostrils.
+
+  - The immediate effect of this is that the target is unable to speak or breathe.
+  - After 30 seconds they are unable to use masteries, DAC, or any ability which requires concentration.
+  - After 1 minute they are unable to stand, and from this moment on take 1 point of damage to each of chest and abdomen locations (2 tblp in total), or 1 Hit to monsters, every 10 seconds the spell lasts (making a total of 48 tblp and 24 to each of chest and abdomen (24 Hits) by the end of the spell's duration – four minutes of damage).
+
+  This damage is normal physical damage based on the need to breathe - not magical damage. Targets are not freed to act if struck, and in fact the only ways to free the target from the spell are to somehow grant them the ability to breathe water, such as with a Walk through Water (Other) spell, or to dispel the glyph. Large Lung Capacity does not help, as all lung capacity is filled with water. If Determination or similar is possessed, it is possible to continue acting under the effects of the Drown, ignoring penalties bar damage (and the inability to speak, to which Immunity to Dumbness does not apply), but additionally taking Determination damage every 30 seconds! It is not possible to use abilities like War Cry. Resistance to Green Mana halves the duration of the spell as normal, thus dramatically reducing the damage taken overall.

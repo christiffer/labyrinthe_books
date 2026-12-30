@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Blessed by Mother Nature
+description: |-
+  Touched by the love of the world. Those that serve Mother Nature are often healers, they tend to the world and those within it. Caring for those in need and granting others the strength to live on.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      Rising Sap no longer causes a target to suffer ½ effect beneficial flesh and blood effects when it ends.\
+      Rising Sap now lasts a base of 2 hours
+  - stage: Two
+    cost: "+100"
+    table: 5
+    effects: |-
+      Rising Sap cast on self now lasts until the next Sunrise.\
+      Rising Sap now lasts a base of 3 hours on others.
+  - stage: Three
+    cost: "+50"
+    table: 7
+    effects: |-
+      May now buy innates of advanced Mother Nature Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May now have two Rising Sap evocations active on self at the same time with the benefits stacking. However the second rising sap evocation will only last 1 hour at most.

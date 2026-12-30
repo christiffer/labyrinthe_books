@@ -1,0 +1,1 @@
+In the following abilities on this table, the word "active" is used to mean ‘having activated the glyph with mana or by innate, NOT by scroll or item’. The abilities do not apply to any form of extended duration effects and are non-stacking and non-enhanceable beyond this ability.

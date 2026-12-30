@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Hovel
+officers:
+  - Guild Head Color (has spirit link with all members)
+sections:
+  - label: PRE-REQUISITES
+    description: Be a hermit, witch, or other priest subclass that does not belong to a church.
+  - label: ETHOS
+    description: |-
+      The Hovel is a guild made up of hermits, witches and anyone who draws power not from the gods or other patrons, instead choosing to draw power as it flows freely in the world and through personal prayer. Gathering so as to seek, to learn and teach each other. Growing more powerful together than apart. This was the concept of a strange little fellow called Raymond, who, still guides us all in the journey of life. So, feel free to join, feel free to worship as you wish... all who have no church or doctrine are welcome here.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - When casting a bless or curse can choose to count as being goodly, neutral, or evil.
+          - Hovels Strength - Gains + 1 Spirit per member of the hovel on dungeon.
+          - Coven of the Hovel - The Hovel counts as a “Church” for the sharing of Scriptures of the Faith of Basic miracles. Must be battle boarding the guild to use them.
+          - Familiar – May select a suitable witches familiar and gains neutrality to natural animals of that type. Once chosen cannot be changed, so should be noted on the card.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Hovels Strength now grants a minimum of 4 spirits.
+          - Coven of the hovel now works for all published miracles within normal scripture of faith rules.
+          - If casting power meld on a fellow member of the hovel the caster/recipient levels and alignment no longer matter. Additionally the number of spirits taken can be determined at the time of casting.
+          - The hovel member may now talk to animals of their familiar type as per the talk to animal evocation.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Witches Broom 1/day if has a suitable Witches Broom phys rep gains a spiritual Walk on Air, and can carry up to one person. Cannot engage in melee combat while using this or it ends (probably with the witch falling off, falling only to be saved by the broom just before hitting the ground). Lasts 5 minutes or this can also be cast for 3 spirits.
+          - Dreams of tomorrow – Gains a pre-dungeon lucky idea about the day ahead in a visionary style. If multiple members of the guild are on dungeon they all gain the same dream but more information is gained.
+          - Familiars knowledge 1/day – Acts as a spiritual major prayer about witchcraft or something relevant to your familiar (so a familiar of a Cobra could be about poison).
+          - Wonderous Talent – Either gains well equipped with a single dungeon temp dose of a published Wonderous Elixir, or if able to make Wonderous Elixirs can choose to be able to use on dungeon makes to make them. They do not require set up components, and take 2 of the relevant make slot per dose made.

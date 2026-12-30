@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Attuned to the Spirits"
+stats:
+  Cost: "40pts"
+  T: 6
+  Available To: "Temple Assassin"
+description: |-
+  When applying Holy (or Unholy) water to own weapons it will last for 2 blows per dose, rather than one.

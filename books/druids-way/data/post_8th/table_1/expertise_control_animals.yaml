@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Control Animals"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Father of the World"
+description: |-
+  1/day for 5 minutes all Control Animal evocations cast effect at a base of 8 levels.
+
+  May buy a second innate on table 8.

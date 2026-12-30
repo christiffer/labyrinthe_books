@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: ["Ordinary PAC", "Master-crafted PAC", "Class", "Suitable physical representation"]
+rows:
+  - ["1", "3", "Light", "Thin leather or suitable padding."]
+  - ["2", "4", "Light", "Thick or rigid leather, quilted padding, furs and hides."]
+  - ["3", "5", "Medium", "Studded soft leather."]
+  - ["4", "6", "Medium", "Rigid studded leather; loose-knit ring mail; dragonscale furs."]
+  - ["5", "7", "Heavy", "Chainmail composed of rings sewn together."]
+  - ["6", "8", "Heavy", "Plate, breastplates, brigandine or scale armour."]

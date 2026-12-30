@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Grey Knight
+description: |-
+  Where there is Good and Evil there is Balance. The path of neutrality also has its exponents and followers. In a religious sense not all belief falls into the Good or Evil category; some faiths and teachings require the faithful to be outside of such things.
+
+  Perhaps these followers of balance seek to protect wisdom for the benefit of all; maybe they seek to balance out the universe; or possibly they just find themselves with an affinity for the spirit realm, acting as conduits between the real and the ethereal. The guardians and warriors of balance and neutrality are collectively known as Grey Knights [GK].
+
+  Grey Knights must be Neutral in alignment but this may be coupled with Lawful, Neutral, or Chaotic as desired.
+
+  ### Knightly Vows
+
+  Grey Knights must take one of the following vows at 1st level.
+
+  - Vow of Poverty - Now has wealth restrictions as per Paladin.
+  - Vow of Selflessness - Now has max 3 items as Paladin.
+  - Vow of Truth - Should always be true to his word.
+  - Vow of Abstinence - Potions restrictions as per monk.
+  - Vow of Selfishness - May not be a member of any social guild.
+tables:
+  - title: Skills and Life Points
+    columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
+    rows:
+      - [1, 27, 9, O & U, "Detect Spirit’s Nature @will\\\nImmunity to Alignment Change\\\nCreate Neutral Stairway"]
+      - [2, 31, 10, E, ""]
+      - [3, 35, 12, B, Immunity to Beguile & Befriend]
+      - [4, 39, 13, "", ""]
+      - [5, 43, 14, "", ""]
+      - [6, 47, 16, Specialist Skill, ""]
+      - [7, 51, 17, Specialist Skill, Recognise Spirit]
+      - [8, 55, 18, Specialist Skill, Immunity to Spiritual Mastery]
+    after: |-
+      A Grey Knight’s maximum armour class is 9. They may wear any armour and use any shield. Grey Knights must be Human.
+
+      Grey Knights can come in many forms. Their variety of alignments allows for some variation in game play:
+
+      - **Neutral Lawful**: The Law Giver
+      - **Neutral Neutral**: The Pilgrim
+      - **Neutral Chaotic**: The Discordant
+
+      Grey Knights spiritual alignment needs to be watched very carefully – too many overly goodly or evil acts may result in Grey & Black Marks – as defined within the Paladin entry.
+
+      In a change from previous rules Grey Knights do suffer casting damage from their miracles as a priest does.
+
+      Grey Knights are able to design their own ‘stairway of power’ – as per Unholy Champion – but their stairway is made up of 40 spirits of Neutral miracles. Two examples are shown below.
+  - title: Communication List
+    columns: [Level, Neutral Miracle, Uses, Spirit Cost, Running Total]
+    rows:
+      - [1, "", "", "", ""]
+      - [2, Spirit of Seeing, 1/ level, 1\*8 = 8, 8]
+      - [3, Spirit of Seeing & Hearing, 1/2 levels, 2\*4= 8, 16]
+      - [4, Talk to Spirit, 1/4 levels, 3\*2= 6, 22]
+      - [5, Communication I, 1/4 levels, 4\*2= 8, 30]
+      - [6, "", "", "", ""]
+      - [7, "", "", "", ""]
+      - [8, Communication II, 1/day, 10\*1=10, 40]
+  - title: Warding List
+    columns: [Level, Neutral Miracle, Uses, Spirit Cost, Running Total]
+    rows:
+      - [1, "", "", "", ""]
+      - [2, "", "", "", ""]
+      - [3, Protection from Spirits, 1/2 levels, 3\*4= 12, 12]
+      - [4, Spirit Shield, 1/4 levels, 3\*2= 6, 18]
+      - ["", Halt, 1/4 levels, 1\*2= 2, 20]
+      - [5, Rune of Power, 1/4 levels, 4\*2= 8, 28]
+      - [6, Minor Ward, 1/day, 5\*1= 5, 33]
+      - [7, Spirit. Invisibility, 1/day, 5\*1= 5, 38]
+      - [8, Control Zombie, 1/day, 2\*1= 2, 40]
+  - title: Grey Knight Specialist Skills
+    columns: ["", ""]
+    rows:
+      - [Utilise Neutral Spirit Item, Weapon Mastery]
+      - [Chosen of the Faithful, Enhanced Reflexes]
+      - [Read Spirit Runes and Utilise Neutral Scrolls, ""]
+post_8th: |-
+  **Grey Knights** may buy abilities as per **Grey Knights [GK]**.\
+  **Grey Knights** may buy abilities as per **Warrior Subclass**.

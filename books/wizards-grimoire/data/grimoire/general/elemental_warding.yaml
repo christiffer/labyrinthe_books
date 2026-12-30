@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Warding"
+stats:
+  Level: 6
+  Colour: "Ele"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“...(B)... of ...(A)... shield me against the ravages of (Fire / Air / Earth / Water / Light / Darkness)”"
+description: |-
+  **Description:** Grants the caster 50% off all damage from attacks from the element of opposite colour, e.g. a Black Wizard could cast this to give himself 50% off White Mana attacks or a Green Wizard could use it to gain 50% off damaging Red Mana, et cetera. The reduction applies only to damage, not other effects, and only against magical attacks of the opposite colour – not, for example, physical cold damage.
+
+  **Special:** Grey Wizards may cast this against any Standard element of their choosing at time of casting. However, it counts as an 8 mana spell to learn/cast.
+
+  **Note:** See Elemental Spell Annotations on page 11 for an explanation of “… (B) of (A)…”

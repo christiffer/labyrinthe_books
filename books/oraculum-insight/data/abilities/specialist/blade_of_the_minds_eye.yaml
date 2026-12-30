@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Blade of the Mind’s Eye"
+stats:
+  Range: "Self"
+  TBLP: 36
+  Duration: "5 minutes"
+  Immunities: ""
+description: |-
+  Conjures a weapon formed of pure mental power. The sword inflicts Neuronic Dart by blow. It cannot normally be used while in a purity of mind as it is a weapon.

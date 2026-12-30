@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Armour of the Spirit World"
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Universal Only"
+  Range: "Self"
+  Duration: "15 minutes"
+  Gesture: "Touch head with both hands"
+  Verbal: "“Spirits of protection come hither and armour my spiritual body!”"
+description: |-
+  This miracle grants spiritual and physical armour class 5 to the caster for the miracles duration. This miracle does not stack with any other form of armour class. A Good or Evil version of this miracle is available as a 6sp miracle, and a 4sp version is available as a Neutral Minor Warding miracle.

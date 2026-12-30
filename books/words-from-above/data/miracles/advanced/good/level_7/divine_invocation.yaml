@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Divine Invocation"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "Self"
+  Duration: "5 minutes"
+  Gesture: "Clasp hands together"
+  Verbal: "“Let the spirits of light watch over me, and shield my spirit from the assault of my enemies that I remain strong.”"
+description: |-
+  The caster receives a 9pt reduction against all spiritual blows struck against him for the duration. This is a numerical damage reduction, and does not stack with any other numerical reduction. The reduction is reduced to 6pts if the caster strikes anything themselves – they may cast miracles however.

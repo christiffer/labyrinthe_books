@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Minor Healing
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Good", "Cure Insanity"]
+  - ["3sp", "Good", "Warming Touch"]
+  - ["3sp", "Good", "Cure Poison"]
+  - ["3sp", "Good", "Soothe the Pain"]
+  - ["4sp", "Good", "Renewal"]
+  - ["4sp", "Good", "Passive Heal"]
+  - ["5sp", "Good", "Cure Critical"]

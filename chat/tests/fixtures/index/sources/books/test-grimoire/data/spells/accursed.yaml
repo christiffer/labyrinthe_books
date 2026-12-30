@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: Accurséd
+stats:
+  Level: 5
+description: |-
+  Curses the target. Nebulaïcs are immune to <glyph font="Spirit Runes">F</glyph>.

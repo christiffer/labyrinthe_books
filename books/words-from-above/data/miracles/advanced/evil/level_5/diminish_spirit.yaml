@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Diminish Spirit"
+stats:
+  Level: "5sp"
+  Alignment: "Evil"
+  Sphere: "Minor Dominion"
+  Range: "20’"
+  Duration: "5 minutes"
+  Gesture: "Point at Target"
+  Verbal: "“Spirits of evil, I command thee to weaken my foe... Diminish Spirit!”"
+description: |-
+  This miracle causes the target to lose 12 tblp and 4 locational life points, which cannot be regained until the miracle expires. This miracle is not cumulative with itself. This loss of life points is not affected by Spiritual Armour Class or other damage reductions. If this miracle is cast upon a target with the Enhance Spirit miracle active on it then both miracles are cancelled and vice versa.

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Dismiss Skeleton
+stats:
+  Level: "2sp"
+  Alignment: "Good"
+  Sphere: "Universal"
+  Range: "10’"
+  Duration: "Until skeleton is dismissed"
+  Gesture: "Open palm of weapon hand presented boldly"
+  Verbal: "\"Spirit of skeleton I dismiss thee hence!\""
+description: |-
+  The effects of this miracle are as in the Dismiss Zombie miracle except that:
+
+  1) One level 2 undead is affected – the word ‘skeleton’ may be replaced with the dismiss name of any level 2 or level 1 undead.
+  2) Once the priest has backed the skeleton up against a solid object, he must approach within 9' (3 paces) of the skeleton and then incant: "Spirit of Evil begone", and then the spirit of the skeleton will collapse "lifeless".
+  3) While being dismissed, a skeleton can do nothing except be forced backwards.

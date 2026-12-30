@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Servant of the Host
+description: |-
+  The priest has agreed to serve the Angelic Host, the hundreds of Angels that serve the spirits of light as a whole rather than any God or Power.
+stages:
+  - stage: One
+    cost: 75 points
+    table: 1
+    effects: |-
+      Only available to Goodly priests.\
+      Gains + 3/1 life (not stacking with life from other Status’)\
+      Gains Recognise Evil Spirit (as Paladin Ability).
+  - stage: Two
+    cost: "+80 points"
+    table: 5
+    effects: |-
+      Gains Attract Evil 1/day – Draws all Evil spirits within 20ft to the user.\
+      Gains an Innates Cold Rage vs. Evil 1/day
+  - stage: Three
+    cost: "+70"
+    table: 7
+    effects: |-
+      Now gains + 6/2 life (Total)\
+      Fury of the Angels – Upgrades one innate Cold rage vs. Evil to act as a Holy Fury (As per Paladin ability, which grants +12/4 life, a 25% rage vs. Evil, + 1 Strength, stacking to 3, and + 1 max damage vs. Evil).
+notes: |-
+  May buy extra Cold Rages vs. Evil at 60 points each, max 3, and extra Attract Evils at 40 points each, max 2.

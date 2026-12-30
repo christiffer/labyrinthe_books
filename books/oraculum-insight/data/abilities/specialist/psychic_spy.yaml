@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psychic Spy"
+stats:
+  Range: "Touch / See below"
+  TBLP: "9"
+  Duration: "5 Minutes"
+  Immunities: ""
+description: |-
+  The user may touch any inanimate object with a physical component and no mental power, after which time they maintain a link between it and their consciousness. For the duration the user may observe everything which occurs within 20’ of the object, as if they were standing invisibly beside it at all times. However, the link is only active while the user remains still and calm, taking no actions other than speech and moving at a slow walk. At other times they are unable to perceive through the object, although the link is not broken and they may reaffirm the link by returning to a calm motionless state. Use of any neuronic power at all on the object once the link is formed will break the link and negate the ability. Should the object leave the same plane as the user, the ability is broken until it returns.

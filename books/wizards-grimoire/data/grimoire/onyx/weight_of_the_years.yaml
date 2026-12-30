@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Weight of the Years
+stats:
+  Level: 4
+  Colour: Onyx
+  Range: 20'
+  Duration: Instant
+  Verbal: "“Feel the weight of the years upon thee as your body suffers.”"
+description: |-
+  **Description:** The spell causes the target to age briefly, before returning to their normal state. The resulting shock to the system causes them to suffer 12/2 (4 hits) damage, to which MAC does not apply. Immunity to Ageing Effects applies.

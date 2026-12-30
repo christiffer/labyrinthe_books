@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Farm – Textiles 2
+note: Requires 2 squares (total)
+stats:
+  Creation Cost: +250s from Farm - Textiles
+  Output: 15 Wool/15 Linen/8 Silk
+  Upkeep: 20s/30s/60s
+  Toughness: 6
+  Repair Cost: 100s

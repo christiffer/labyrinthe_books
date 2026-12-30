@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Greater Surprise Blows
+stats:
+  Cost: '+75pts'
+  T: 9
+  Available To: (1st-class only) Thug, Assassin, Pathfinder, Beggar
+description: |-
+  From Surprise Blow: When using Backstab gains +X max damage for the first blow with either hand. X equals the number of grades of Backstab owned. Note this max damage does not apply if a person is immune to Backstab.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Discern Outlaw"
+stats:
+  Cost: "+40pts"
+  T: 7
+  Available To: "Pathfinder, Assassin, Thug, Spy"
+description: |-
+  From Discern Outlaw: Immunity to physical informational effects does not negate this ability unless target is also disguised by the Disguise skill. Penetrate Disguise may not be combined with this ability.

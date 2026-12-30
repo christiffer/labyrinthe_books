@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Replicate
+stats:
+  Level: 6
+  Colour: Green
+  Range: 20’
+  Duration: 5 minutes
+  Verbal: "“Undines at my command bring forth mystery, by the weavers’ arts let a …[object]… be made.”"
+description: |-
+  **Description:** This spell creates an Illusion, albeit solid and real, of an object of the caster’s choosing. This object may be as small as desired, but no bigger than 27 cubic feet. It may be as detailed and complex as the caster desires. Intricate designs such as maps, or scroll paperwork may be produced. More practical examples would include replicating weapons, doors and the similar. The replicated object is indestructible whilst formed, except by things that could destroy a magic object, such as Dispel or Shatter-style magical powers. Only things within view, or seen that adventure, may be replicated.

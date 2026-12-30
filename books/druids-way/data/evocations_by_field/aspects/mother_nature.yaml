@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Mother Nature
+columns: ["", ""]
+rows:
+  - ["Bandage Infusion (1)", "Breath of Life (10)"]
+  - ["Cleansing Fire (6)", "Create Water (1)"]
+  - ["Cure Disease (5)", "Druidic Heal (3)"]
+  - ["Druidic Total Heal (10)", "Greater Druidic Heal (6)"]
+  - ["Greater Water of Life (3)", "Lesser Water of Life (1)"]
+  - ["Life Bloom (6)", "Natural Brew (2)"]
+  - ["Neutralise Poison (6)", "Regrowth (7)"]
+  - ["Rising Sap (6)", "Slow Healing (8)"]
+  - ["Slow Poison (2)", "Soothe Wounds (5)"]
+  - ["Spring’s Soothing Rain (20)", "Verdant Flesh (10)"]
+  - ["Water from the Fountain of Youth (4)"]

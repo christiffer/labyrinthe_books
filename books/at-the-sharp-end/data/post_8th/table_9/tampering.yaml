@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Tampering
+stats:
+  Cost: 50pts
+  T: 9
+  Available To: Pathfinder, Assassin, Thug, anyone with Tinker Tendency
+description: |-
+  May alter any sort of Cache so that it does not explode immediately on impact, but instead detonates a fixed amount of time later. Takes 30 seconds of phys-repping ‘fiddling’ with the Cache, after which it may be set to explode between 2 seconds and 5 minutes after the impact of being thrown.

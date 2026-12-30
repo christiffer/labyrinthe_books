@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Maximum Damage Quin with Longbow or Crossbow"
+stats:
+  Cost: "40pts"
+  Available To: "Ranger"
+description: ""

@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Disciple of the Keeper of the Winds
+description: |-
+  Given in servitude to the Skies. They master the winds that travel across Primus, keeping the great skies clear for all to marvel at.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      May reduce base cost of the Wind Walk evocation by 1 EP for 3 tblp.\
+      Swoop 1/day – While under a Wind Walk evocation may descend from “High” height to “Ground” height instantly. On reaching ground is disorientated and unable to act for 2 seconds but can still be harmed (in a similar manner to phasing in from a shift).
+  - stage: Two
+    cost: 50
+    table: 5
+    effects: |-
+      May now reduce the base cost of Wind Walk by 2 EP for 6 tblp.\
+      Soar 1/day while under the effects of a Wind Walk evocation may instantly go from Ground height to High height. Upon arriving at High is disorientated and unable to act for 2 second but is still vulnerable.
+  - stage: Three
+    cost: "+75"
+    table: 7
+    effects: |-
+      May now cast the Wind Walk evocation for 0EP and 9 tblp.\
+      Gains a second 2nd Swoop\
+      May now buy innates of advanced Keeper of the Winds Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innate Swoops at 20 points each, max: 3, and extra innate Soars at 40 points each, max: 3

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Mastered (Stage One)"
+stats:
+  Available To: "1st Class Priest"
+  Cost: "150"
+description: |-
+  From Major Sphere. May now cast a single unenhanced standard miracle of up to 3rd that falls within the priest’s major Sphere 1/hour for no spirits. The Sphere must be chosen when this ability is purchased and can only be bought once even if the priest has multiple Spheres. Must be able to cast the miracle normally.

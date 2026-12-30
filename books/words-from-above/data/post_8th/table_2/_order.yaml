@@ -1,0 +1,17 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- quarter_level_loss_miracle
+- trust_of_the_planes
+- trust_of_the_spirit_realm
+- make_healing_balm
+- discern_insanity
+- ranged_discern_insanity
+- enhanced_discern_nature_of_wounds
+- discern_own_priestly_church_member
+- discern_other_priestly_church_member
+- spiritual_facility_1
+- 1_max_ac
+- third_extra_level_of_spirits
+- spiritual_choice
+- change_priestly_class
+- defensive_technique

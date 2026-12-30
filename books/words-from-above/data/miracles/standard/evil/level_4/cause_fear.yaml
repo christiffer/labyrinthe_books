@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cause Fear
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "5 minutes"
+  Gesture: "Point at target"
+  Verbal: "\"Spirit, behold thy nemesis and be afraid!\""
+description: |-
+  This miracle enables a priest to make the victim fear the priest. A victim will try to flee from the priest's immediate vicinity. He may not approach or attempt to attack the priest. If the priest approaches him, then the victim must back away. However, if the priest 'corners' the victim and continues moving in, then the fear is temporarily broken with "courage born out of fear and desperation".
+
+  This miracle does not affect the undead.

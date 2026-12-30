@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Detect Animate"
+stats:
+  Level: 3
+  Colour: Grey
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“I call upon the elements of fire, air, earth and water reveal to me where all that moves may be found”"
+description: |-
+  **Description:** As Detect Magic except that moving, living creatures (this includes fluids) are detected.

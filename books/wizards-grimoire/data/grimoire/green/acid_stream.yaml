@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Acid Stream
+stats:
+  Level: 12
+  Colour: Green
+  Range: 20'
+  Duration: Instant
+  Verbal: "“By the mighty powers of the green dragon, may thee be dissolved utterly, may acid roil and blisters burn... Acid Stream!”"
+description: |-
+  **Description:** This spell has the following effects on the target of the spell:
+
+  1. Target takes 36/6 magical acid damage against which only magical armour class applies.
+  2. All physical armour class on the target is destroyed.
+  3. All non magical/spiritual/"Item" objects are destroyed.
+
+  To monsters this spell inflicts 12 Hits.
+
+  Immunity to Acid stops parts 2 and 3 and halves the damage from 1.

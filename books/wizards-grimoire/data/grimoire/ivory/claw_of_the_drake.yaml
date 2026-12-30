@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Claw of the Drake
+stats:
+  Level: 4
+  Colour: Ivory
+  Range: Touch
+  Duration: 5 Minutes
+  Verbal: "“Ivory Drake transform this weapon such that it holds the power of your claw.”"
+description: |-
+  **Description:** This spell augments a traditional wizard's weapon:- Staff, Spear or Dagger or, if cast by a Warlock, this can include a Bastard Sword, Axe or Mace. The weapon can only be used by the caster and they cannot be physically disarmed, although a Vanish will affect the weapon normally. The weapon inflicts magical damage and delivers an additional 6/1 damage on each blow (+2 hits to monsters), which ignores armour class in the same manner as a blast from a Supermissile. This enhancement cannot be stacked with any other form of enhancement, e.g. poison, Enhance Weapon, Fireblade or +0 magic, et cetera and is limited to a damage call of "Quad" as normal.

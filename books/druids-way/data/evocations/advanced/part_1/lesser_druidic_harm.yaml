@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Lesser Druidic Harm
+stats:
+  Level: 1
+  Range: Touch
+  Gesture: Touch target
+  Duration: Hangs on hand for 30 seconds
+  Pre Requisites: None
+  Fields: Winter, Deserts, Shadow of the Dawn
+  Verbal: “May the world turn its hand against thee”
+description: |-
+  **Notes:** Inflicts 6 tblp and 1 point of damage to each location to 1 target. It will only harm fully Flesh and Blood (F&B) creatures thus elves and undead (for example) are immune to this evocation. Innate PAC applies to this damage (thus a target with innate PAC 1 is immune to this evocation). This evocation inflicts 2 HTK against monsters.

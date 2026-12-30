@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Spy (2)
+subtitle: "1/1"
+description: Generates a rumour at the start of each Main Turn while they are in your party

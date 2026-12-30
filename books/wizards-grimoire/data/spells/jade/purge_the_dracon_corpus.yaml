@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Purge the Dracon Corpus"
+stats:
+  Level: 10
+  Colour: "Jade"
+  Range: "20ft"
+  Duration: "Instant"
+  Verbal: "“Feel the touch of the Jade Dragon as it purifies your body”"
+description: |-
+  **Description:** Removes all ongoing Onyx spells from the target.

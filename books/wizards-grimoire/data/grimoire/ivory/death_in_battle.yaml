@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Death in Battle
+stats:
+  Level: 15
+  Colour: Ivory
+  Range: Self
+  Duration: 5 minutes
+  Verbal: "“Into my body I call forth the power of the Ivory Drake, let my form survive beyond its mortal wounds.”"
+description: |-
+  **Description:** Grants the caster live to minus infinite TBLP, and they may remain conscious while in all live to minus. Should they enter this additional live to (even if cured before the spell ends) then they die when the spell expires. Additionally, the caster’s locations continue to function regardless of their wounds, unless severed.

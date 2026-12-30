@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Glacier Field"
+stats:
+  Level: 10
+  Colour: "White"
+  Range: "20' radius"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty powers of cold freeze the ground, as though winter has come...Glacier Field”"
+description: |-
+  **Description:** As per Sheet of Ice, above, except that the sheet causes any person within the radius of the spell to Slip each time they try to take a step. The Glacier Field may be destroyed by 400 hits, or 100 fire-based hits.

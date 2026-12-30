@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Discern Remaining Neuronic Innates
+stats:
+  Cost: "30pts"
+  T: 1
+  Available To: "All"
+description: |-
+  This skill allows the neuronicist to discern how many Neuronic Innates they have remaining.

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spirit Walk"
+stats:
+  Level: "7th (8sp)"
+  Cost: "90*"
+  Duration: "5 minutes"
+  Range: "Caster"
+  Sphere: "Universal / Any"
+  Gesture: "Hands to opposite shoulders"
+  Verbal: |-
+    “Spirits of Light let me walk as the Angels”
+    Or: “Spirits of Darkness let me walk as an Abishai”
+    Or: “Spirits at my command let the physical pass unhindered”
+description: |-
+  Grants the ability to walk through walls as a Minor Angel. Note: This is a Goodly miracle innate.\
+  Or Grants the ability to walk through walls as per an Abishai. Note: This is an Evil miracle innate.\
+  Or Grants Walk through Walls as Abishai, as a neutral miracle innate.

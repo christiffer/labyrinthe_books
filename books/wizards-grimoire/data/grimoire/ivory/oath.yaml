@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Oath
+stats:
+  Level: 12+
+  Colour: Ivory
+  Range: Special
+  Duration: 1 year
+  Verbal: "“Ivory Drake witness these oaths and let them bind these two closely.”"
+description: |-
+  **Description:** Binds two characters to a willingly sworn Oath. Each character must recite their Oath audibly and in full, and then must clasp hands whilst this spell is cast. The caster may either be one of the participants or hold the clasped hands of the participants whilst casting this spell. If either participant is unwilling, this spell fails and the caster is made aware of which of the participants is unwilling.
+
+  The oaths may be anything, and one may be trivial, but a pair of oaths must always be sworn. The oaths bind for one year unless initially sworn otherwise, or they can be released by the agreement of all parties including the caster. The oaths bind to the 'spirit' not the 'letter' of the oath, and at any time it is at the Ivory Drake's (ref's) discretion as to whether it has been held to. The oaths bind closely and the retribution for breaking one is terrible. An oath-breaker suffers the following disbenefits:-
+
+  - They fall unconscious for 5 minutes, plus 1 minute for each extra mana point placed into the Oath when it was cast. No resistance applies to this unconsciousness.
+  - They suffer the loss of 6 TBLP, plus 1 TBLP for each extra mana point placed in the Oath when it was cast. This is accompanied by a loss of 1/3 of that amount to each location (rounding up), and is unresistable and permanent. This is a loss of base life, not damage.
+  - They suffer the loss of 1 point of maximum AC, plus 1 point for every 3 extra mana points in the Oath.
+  - The caster and other participant are made supernaturally aware of the oathbreaking, and the other participant's Oath is released.
+
+  Note that when this spell is cast and extra mana is placed into it, the casting damage is also increased. The effects of this spell must be written on all affected characters' cards. The effects are not released if the other party dies, unless that was part of the original conditions. The Oath may be dispelled from either of those who swore at the total mana level of the spell, in which case the caster and other recipient are made supernaturally aware of this and the other participant's Oath is released.

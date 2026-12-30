@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strength of Magic"
+stats:
+  Available To: "1st Class 1st Colour Grey Wizard, 1st Class 1st Colour Grey Warlock"
+  Cost: "80pts"
+description: |-
+  Own spells require a Dispel of 1 mana higher than normal to dispel unless the Grey wizard is trying to dispel one of his own spells, which takes 1 less.

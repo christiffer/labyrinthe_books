@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Greater Water of Life
+stats:
+  Level: 3
+  Range: 2”
+  Gesture: Pass hand over liquid
+  Duration: 30 seconds
+  Pre Requisites: Lesser Water of Life
+  Fields: Spring, Rivers, Mother Nature
+  Verbal: “May this water bring you health and strength”
+description: |-
+  **Notes:** Turns 100 ml of normal liquid into 4 healing potions, each of which heal 6 points of tblp damage. Note that these potions retain their potency only for a brief while.

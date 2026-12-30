@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Camouflage"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Horned Man"
+description: |-
+  1/day empowers one casting of Camouflage so that the caster may move at ½ speed while it is active, they must still meet the cover restrictions (e.g. against foliage) for this to remain active. May buy a second innate on table 8.

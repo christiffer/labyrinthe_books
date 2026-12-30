@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power of Storms"
+stats:
+  Available To: "1st Class/Colour Blue Wizard that has not left the bracket."
+  Cost: "100pts"
+description: |-
+  May cast Air Dart at will for no mana with full verbal costing 1 TBLP (unreducable) once per 10 seconds. The range cannot be increased from 10ft by any means.
+
+  Must be able to cast Air Dart.

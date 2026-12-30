@@ -2,21 +2,28 @@
 title: Ishmaic Table 7
 prerequisite: 650pts
 entries:
-  - available: Galabhad Clan member
-    cost: "+40"
-    description: |-
-      Extra Improved Laminar Armour – From Improved Laminar Armour. Laminar armour now grants an additional 2 points of PAC (total)
-  - available: Buladajn Clan members
-    cost: 30
-    description: The Sharp Wind – Gains Accuracy vs. Worn Armour when using HP weapons
-  - available: Benhai Clan member
-    cost: 90
-    description: |-
-      Spiritual Linguist – May now read and activate Spiritual scrolls of own alignment up to 3rd level.
-  - available: Benhai Clan member
-    cost: 90
-    description: |-
-      Magical Linguist – May now activate magical scrolls and is considered to have 4th level casting for these purposes.
-  - available: Samila
-    cost: 90
-    description: Solid Strength of the Mountain – Gains + 1 Strength for non-combat purposes.
+  - title: Extra Improved Laminar Armour
+    stats:
+      Available To: Galabhad Clan member
+      Cost: "+40"
+    description: From Improved Laminar Armour. Laminar armour now grants an additional 2 points of PAC (total)
+  - title: The Sharp Wind
+    stats:
+      Available To: Buladajn Clan members
+      Cost: 30
+    description: Gains Accuracy vs. Worn Armour when using HP weapons
+  - title: Spiritual Linguist
+    stats:
+      Available To: Benhai Clan member
+      Cost: 90
+    description: May now read and activate Spiritual scrolls of own alignment up to 3rd level.
+  - title: Magical Linguist
+    stats:
+      Available To: Benhai Clan member
+      Cost: 90
+    description: May now activate magical scrolls and is considered to have 4th level casting for these purposes.
+  - title: Solid Strength of the Mountain
+    stats:
+      Available To: Samila
+      Cost: 90
+    description: Gains + 1 Strength for non-combat purposes.

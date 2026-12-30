@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Spell Level, TBLP Damage]
+rows:
+  - [Two Levels below that of the caster, 1]
+  - [One level below that of the caster, 4]
+  - [The same level as that of the caster, 9]
+  - [One level above that of the caster, 16]
+  - [Two levels above that of the caster, 25]
+  - [Three levels above that of the caster, 36]
+  - [Four levels above that of the caster, 49]
+  - [Five levels above that of the caster, 64]

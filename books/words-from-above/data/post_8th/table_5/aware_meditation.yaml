@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Aware Meditation"
+stats:
+  Available To: "ALL"
+  Cost: "60pts"
+description: |-
+  May perceive from eyes and may elect to end meditation early. May perform simple tasks in this time that do not involve significant movement (Eat dinner, read etc.) but may not talk or move.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Barkskin
+stats:
+  Level: 2
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: None
+  Fields: Summer, Forest, Horned Man
+  Verbal: “Oak and Elm I beseech thee, cover my/their skin with bark”
+description: |-
+  **Notes:** +2 PAC [innate], stacks with other AC but not self.

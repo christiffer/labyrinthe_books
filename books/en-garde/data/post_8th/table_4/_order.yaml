@@ -1,0 +1,13 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- immunity_to_bruising_cavalier
+- sense_berserker_spirit
+- monk_locational_curing
+- embody_minor_angel
+- repel_undead
+- true_repulsion
+- discern_own_remaining_spiritual_innates
+- embody_abishai
+- immunity_to_bruising_warrior
+- immunity_to_accuracy_versus_pac
+- max_ac_3

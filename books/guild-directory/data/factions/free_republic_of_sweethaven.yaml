@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Free Republic of Sweethaven
+retained: true
+description: |-
+  Any Human or Orc may choose to be a member of the Free Republic of Sweethaven at the time of character creation. Any other character may join the Free Republic on an appropriately themed adventure after a majority vote.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - |-
+            Members of the Free Republic may choose to have various rituals of Soul Binding enacted upon them. This causes the character to become a Yeoman. This choice can only be made as a starting character. They are not Imperial Yeomanry - all references are replaced with The Free Republic of Sweethaven. If this choice is made then they may only join Social guilds that are tied to Sweethaven or The Yeomanry (Although some of these guilds might specify Imperial Yeoman only).
+
+            May only join political guilds which exist to further the cause of The Free Republic of Sweethaven.
+  - label: Faction Status
+    table:
+      columns: [Status, Description]
+      rows:
+        - - "**Revolutionary**"
+          - Members of the Free Republic may choose to be a "Revolutionary" - this is as per the Dishonoured One status but with regards to The Empire not Amlas. This choice may be made at any time but all previous ranks must be purchased at once.

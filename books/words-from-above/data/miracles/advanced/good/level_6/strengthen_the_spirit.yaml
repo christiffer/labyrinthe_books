@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Strengthen the Spirit"
+stats:
+  Level: "6sp"
+  Alignment: "Good"
+  Sphere: "Major Benediction"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Touch both temples of target"
+  Verbal: "“Let the spirits of light strengthen and support thee”"
+description: |-
+  The willing beneficiary gains the effects of Determination against non-magical stopping effects for the duration; that is to say, any stopping effect targeted on the beneficiary for the duration has no effect but costs the target 6 tblp to shrug it off. This is involuntary, and occurs even if the beneficiary was actually immune to the effect! This miracle does not affect the undead.

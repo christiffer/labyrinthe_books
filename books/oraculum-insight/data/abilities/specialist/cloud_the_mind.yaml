@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cloud the Mind"
+stats:
+  Range: "Self"
+  TBLP: 24
+  Duration: "5 minutes"
+  Immunities: "See Notes"
+description: |-
+  The user clouds the minds of those that engage them in combat causing the user to become a blur. This causes opponents to lose their masteries in a similar manner to a Bedazzle. Enhanced Perception grants immunity, as does Weapon Master or similar.

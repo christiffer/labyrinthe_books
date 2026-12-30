@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Knockback Blow"
+stats:
+  Cost: "35pts*"
+  Available To: "Warrior"
+description: |-
+  1/day Must be wielding a B class weapon in two hands, have +2 strength. Knocks target struck back 20’ or until strikes solid object.

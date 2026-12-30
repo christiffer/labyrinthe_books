@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Serin’s Bound Spirit of Undeath"
+stats:
+  Level: "6sp"
+  Alignment: "Evil"
+  Sphere: "Major Necromancy"
+  Range: "Self"
+  Duration: "5 minutes"
+  Gesture: "Circle arms around own body."
+  Verbal: "“Spirit of ……. that I control, join now with my form and grant me your power”"
+description: |-
+  Cast on an already raised standard undead the caster controls. This causes the undead spirit to merge with the caster, granting them the undead touch effects of that creature (This includes limit in numbers). While active, the caster discerns as the relevant undead and if dismissed this miracle ends. This must be cast immediately after the undead is summoned and the undead being merged departs in the process.
+
+  This miracle does effect, and can be cast by, undead. It is also a releasable miracle.

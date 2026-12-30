@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Healing Strike"
+stats:
+  Cost: "20pts"
+  Available To: "1st Class Bright Path Monk"
+description: |-
+  Monk locational curing may now be delivered in blocks of 10, represented by a sharp blow (non-damaging!) to the injured location.

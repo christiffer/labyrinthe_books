@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neural Foci
+stats:
+  Cost: "25pts*"
+  T: 1
+  Available To: "All and Racial"
+description: |-
+  Each Neural Focus acquired by a neuronic user reduces the life cost of using any neuronic ability by 1 tblp, to a minimum of 1/3 the original life cost (rounded up), and at any rate to a minimum of 1 point.

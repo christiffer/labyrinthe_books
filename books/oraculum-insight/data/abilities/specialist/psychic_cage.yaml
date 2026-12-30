@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Psychic Cage"
+stats:
+  Range: "Line-of-Sight"
+  TBLP: "18"
+  Duration: "Up to 5 Minutes"
+  Immunities: "Involuntary Mystical Transportation"
+description: |-
+  One target within sight is prevented from transporting themselves using mental powers. Each time the target attempts to use such a power (e.g. Neuro-Synaptic Jump, Neuro-Planar Vortex) the user takes 12 tblp (reduced as normal by neural foci) but the target’s ability does not function – effectively the target is instantly returned to the spot which they are attempting to leave. This ability may be released early by the user, and only functions while the target is in sight of the user – in other words, it will not prevent a shift being used if the user cannot see the target.

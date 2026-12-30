@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Servant of Primus
+description: |-
+  While some Druids are tied to Nature in all its forms, no matter the world, there are some that chose to embrace Primus as their source of power. While they walk its lands they hold great power, but when they travel to other worlds they find their power weakened.
+stages:
+  - stage: One
+    cost: 50
+    table: 1
+    effects: |-
+      Strength of Primus – Gains an additional level of Earthpower while on Primus. However loses a level while off Primus (this includes being in the mittlenacht).
+  - stage: Two
+    cost: "+75"
+    table: 5
+    effects: |-
+      All of Primus counts as “Natural Environments” including cities and the like. However nowhere counts as a Natural Environment while off Primus.\
+      Gains +1 level of casting for Earth power while on Primus, however casts as if one level lower while off Primus (this does effect which evocations can be cast).
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Now gains +1 Earthpower per level while on Primus (stacks with published increases), however is at -1 Earthpower per level while off Primus.\
+      May buy a single innate of any advanced evocation owned at 10 points per EP of the evocation, Field Devotion (if owned) may be applied to this. However these innates may only be used while on Primus.\
+      While off Primus the Druid slowly degenerates. This halts all form of regeneration, and causes them to suffer 1/1 per hour they are off Primus.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Chains of Fire"
+stats:
+  Available To: "1st Class Red Wizard or 1st Class Red Warlock"
+  Cost: "40pts"
+description: |-
+  Level lost from casting Chains of Fire returns in 30 minutes, from 1 hour.

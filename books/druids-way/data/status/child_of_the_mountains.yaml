@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Child of the Mountains
+description: |-
+  The great peaks of the Brandins or Breakens and the tunnels beneath them or other Mountain ranges. The Druid understands them and how they resonate with ancient power and older secrets. Drawing on these mysteries the Druid gains great strength.
+stages:
+  - stage: One
+    cost: 80
+    table: 1
+    effects: |-
+      Elemental Resistance to Earth (as power master ability, which grants immunity to natural occurrences of Earth/Rock e.g. rock falls etc. and ½ effect baneful supernatural Earth/Rock, including brown mana)
+  - stage: Two
+    cost: "+70"
+    table: 5
+    effects: |-
+      The Mountain Survives – Gains Live to Minus 6\
+      Mountain’s Strength – Endurance of the Mountain is no longer broken if the Druid leaves contact with the ground providing they remain at “Ground” height.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      The Mountain Survives now grants Live to Minus 12 (total)\
+      The Great Mountain 1/day may enhance an Endurance of the Mountains cast on self so that it grants +48/16 life rather than 36/12.\
+      May now buy innates of advanced Mountain Field Evocations at 10 points per EP point. Field Devotion may be applied to these costs.\
+      May buy extra innates of the Great Mountain at 40 points each, max: 3

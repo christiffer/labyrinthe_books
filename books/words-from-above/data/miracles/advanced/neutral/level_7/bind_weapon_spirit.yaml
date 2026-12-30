@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bind Weapon Spirit"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Lay hands on weapon"
+  Verbal: "\"Spirits of power I bind thee to this weapon; let thy strength act against those spirits that oppose me.\""
+description: |-
+  Infuses one normal physical weapon with a spirit, allowing it to inflict spiritual damage. Wielder must be able to utilise neutral spirit items. In own hands weapon is now +1 vs. spirits. This is a releasable miracle, and affects the undead. Good and evil versions of this miracle are available, also at 8 spirits – however, for these aligned versions, any user must be a member of own faith, and weapon only ever counts as +0 spiritual.

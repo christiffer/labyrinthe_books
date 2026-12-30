@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "More Mana"
+stats:
+  Available To: "Elysian Vivomancer"
+  Cost: "125pts"
+description: |-
+  Base mana now calculated as Sorcerer.

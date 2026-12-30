@@ -1,0 +1,20 @@
+# Order of the Ebony Magic spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- aching_heart
+- see_through_mists
+- agony
+- ebony_assassin
+- enhanced_spell_shield
+- evasion
+- willocks_baffling_shield
+- trick_of_the_ear
+- forget
+- pain_blade
+- torment
+- trick_of_the_eye
+- change_appearance
+- the_ebon_claw
+- doubt
+- greater_escape
+- pass_unnoticed
+- the_forgettance

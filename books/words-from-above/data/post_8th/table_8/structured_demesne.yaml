@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Structured Demesne"
+stats:
+  Available To: "Major Sphere Warding (May not acquire Spiritual Resilience)"
+  Cost: "50pts"
+description: |-
+  Warding Sphere or tree miracles which are cast by the priest, and which are level-based, have the level of their effect increased by one.

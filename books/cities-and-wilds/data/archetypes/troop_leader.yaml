@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Troop Leader
+prerequisite: You are in the Warrior bracket.
+description: |-
+  The first three troops in your party gain +1/+0.

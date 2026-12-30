@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Common definitions",
+  "description": "Definitions the other schemas share. No data file names this schema.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "A reference target's slug of its own (books/lib/refs.typ), for an entry whose title another target in the book shares."
+    },
+    "cost": {
+      "description": "Points. A string for costs with notation, e.g. \"40*\", \"+50\" or \"30/10\".",
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "cost-rows": {
+      "description": "A cost table: the cost of each rank by class (or by type).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "class",
+          "costs"
+        ],
+        "properties": {
+          "class": {
+            "description": "The row label as printed.",
+            "type": "string"
+          },
+          "costs": {
+            "description": "The cost of ranks 1, 2, … in order.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/cost"
+            }
+          }
+        }
+      }
+    }
+  }
+}

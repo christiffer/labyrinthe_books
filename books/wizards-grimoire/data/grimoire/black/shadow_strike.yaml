@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shadow Strike"
+stats:
+  Level: 4
+  Colour: "Black"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“Feel the anger of the powers of the night and tremble... Shadow Strike!”"
+description: |-
+  **Description:** One target takes 18 tblp of purely magical damage (6 Hits), to which MAC applies on a 1 for 1 basis. This spell does not affect those targets in Magical Light.

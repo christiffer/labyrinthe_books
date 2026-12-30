@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Pure Meditation"
+stats:
+  Available To: "1st Class High Wizard"
+  Cost: "30pts"
+description: |-
+  Increases the Wizard’s meditation for complete hours from 7 mana to their Wizardly skill level per hour, e.g. 9th Level Mana and Casting would grant a 9mana/hour BASE med rate.

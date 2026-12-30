@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
+title: Pure Priest
+restrictions:
+  - May never wear any physical armour
+  - May never use any physical weapon
+  - May never use a shield
+  - Gains O skill for casting
+  - Gains E skill at 3rd level at allow either hand to become the main casting arm
+  - 'Maximum Armour Class: 7'
+  - Base 5 spirits per level

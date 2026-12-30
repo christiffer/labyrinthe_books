@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Alchemical Preparation"
+stats:
+  Cost: "50pts"
+  T: 5
+  Available To: "Pathfinder, Assassin, anyone with Herbalist Tendency"
+description: |-
+  If character has 50% (or greater) chance of success for making a particular potion, they no longer have to roll for success but automatically succeeds on half the batches (round up). Need not use this ability unless desired.
+
+  Normally, only one attempt to ‘make things’ can be made per weekend; this covers all manner of things, whether potions, scrolls, supernatural items, armour or other things. However, on a day on which the character is playing they may use Alchemical Preparation to make up to their weekly limit in potions in addition to normal make allowance.

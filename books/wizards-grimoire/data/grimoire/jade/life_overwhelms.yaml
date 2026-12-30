@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Life Overwhelms
+stats:
+  Level: 8
+  Colour: Jade
+  Range: Self
+  Duration: Instant
+  Verbal: "“Life”"
+description: |-
+  **Description:** This spell must be cast within 2 seconds (CF War Cry or Deny Power) of suffering a non-spiritual effect that kills the caster. This grants the caster complete immunity to that effect. It cannot be applied to damage, and if the initial effect has a secondary effect, then this is still suffered. This spell costs the caster a casting level for 1 hour when used.

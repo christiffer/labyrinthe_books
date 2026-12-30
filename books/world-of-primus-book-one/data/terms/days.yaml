@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Days
+columns: [Sallow Term, Moonsday, Airsday, Watersday, Earthsday, Fireday, Starsday, Sunsday]
+rows:
+  - [Common Term, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]

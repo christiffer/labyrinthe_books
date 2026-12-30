@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Nature's Wrath"
+stats:
+  Cost: "50pts"
+  T: 10
+  Available To: "First Class Forest Guardian, Any Within Warrior Bracket"
+description: |-
+  Max damage Quin when using a weapon in two hands that has the Cudgel evocation cast upon it. This only applies to weapons empowered by a temporary version of the Cudgel evocation, not with permanently Cudgelled weapons (such as that granted by the Birch Talisman).

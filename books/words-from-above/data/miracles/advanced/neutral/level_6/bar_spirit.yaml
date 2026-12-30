@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Bar Spirit"
+stats:
+  Level: "6sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Warding"
+  Range: "As Protection"
+  Duration: "1 Hour"
+  Gesture: "As Protection From Spirits"
+  Verbal: "“Spirits of protection I invoke thee, forbid... (Spirit’s Name)... to cross this threshold.”"
+description: |-
+  This miracle prevents the named spirit from passing the barrier regardless of resistance level or hits. Only one spirit may be named and it must be his given name. E.g. the player who has been referring to himself by the name Oscar Seven Spears the warrior during the course of the adventure would be barred by using the name Oscar, even if his true name [i.e. that on character card] was Wikan and he had concealed this. In this example the name Wikan would also work to bar him. Alternatively the target may be selected by pointing at the person to be barred and using the word “you” in place of the spirit’s name.

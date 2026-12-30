@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Cause Minor Wound
+stats:
+  Level: "1sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "Instant"
+  Gesture: "Touch target with open hand"
+  Verbal: "\"Spirit of Evil I call upon thee to inflict this minor wound\""
+description: |-
+  This miracle enables the priest to cause a minor wound by touch. Once the priest has finished incanting the verbal he has 30 seconds in which to touch a target with the palm of his empty weapon hand. If he succeeds the victim takes 4 life points damage to the location touched and to total body life points stopped only by spiritual armour class, alternatively this miracle does one hit of damage to a monster. Note that the miracle is discharged on the first spirit touched by the caster, even themselves!
+
+  This miracle like all other "Cause" miracles cannot be cast in conjunction with any other Cause miracle.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Depraved Cunning"
+stats:
+  Available To: "Major Sphere Necromancy (May not acquire Dark Potence)"
+  Cost: "60pts"
+description: |-
+  Undead raised by this character are not released on the characters death. In addition, all undead raised have improved abilities for speech, with skeleton and zombie type undead being able to speak single words in response to prompts, ghouls and mummies able to use short sentences in a broken way, and wraiths and above being able to speak properly.

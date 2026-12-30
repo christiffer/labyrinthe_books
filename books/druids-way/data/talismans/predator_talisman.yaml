@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Predator Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Can judge the physical hits of any target as per Assassin’s Eye, to do so requires 30 seconds observation. Can buy immunity to sniff/acute hearing as a pathfinder.
+
+  May not have ‘Prey Talisman’

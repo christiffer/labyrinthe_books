@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Winter
+columns: ["", ""]
+rows:
+  - ["Calm Animals (4)", "Corroding Touch (1)"]
+  - ["Corrosion (2)", "Druidic Harm (3)"]
+  - ["Greater Druidic Harm (6)", "Hail Storm (5)"]
+  - ["Lesser Druidic Harm (1)", "Natural Death (10)"]
+  - ["Neutrality to Animals (4)", "Neutrality to Plants (4)"]
+  - ["Predict Weather (1)", "Resist Fire (4)"]
+  - ["Slow Death (8)", "Slumber of the Trees (3)"]
+  - ["Winter’s Touch (7)"]

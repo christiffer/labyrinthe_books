@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "1st Rank of Mana"
+stats:
+  Available To: "Any"
+  Cost: "40pts"
+description: |-
+  Gains an extra 10 mana (total)

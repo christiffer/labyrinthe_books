@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Backflip"
+stats:
+  Cost: "30pts"
+  T: 5
+  Available To: "Pathfinder, Assassin"
+description: |-
+  As per Salmon Leap, but may only be used backwards.

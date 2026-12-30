@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Non Magical Chameleon in Woodlands, 1/day"
+stats:
+  Cost: "50pts*(Max 3)"
+  Available To: "Ranger"
+description: ""

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Willocks Baffling Shield"
+stats:
+  Level: 4
+  Colour: "Ebony"
+  Range: "Touch"
+  Duration: "8 hours"
+  Verbal: "“Let Ebon power conceal this object from those that seek knowledge of it”"
+description: |-
+  **Description:** Causes the target object (not animate) to gain benefits of a Spell Shield. Clearly this does not work with Enhanced Spell Shield.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Body Purge"
+stats:
+  Cost: "20pts*"
+  Available To: "Monk, Budoka"
+description: |-
+  May drink 1 additional 6pt, but not more than 8 in one hour.

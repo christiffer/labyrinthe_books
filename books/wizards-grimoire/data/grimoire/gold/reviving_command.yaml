@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Reviving Command"
+stats:
+  Level: 8
+  Colour: "Gold"
+  Range: "10'"
+  Duration: "Instant"
+  Verbal: "“By the power of the Golden Drake I command thee arise!”"
+description: |-
+  **Description:** Removes the effects of any ongoing cataleptic state, coma, unconsciousness or sleep, bar those caused by spiritual effects, damage, or the target's own abilities (e.g. not use of Resistance to Dying Effects). If the effect to be removed was a stackable rune or other level-based effect, then the caster's skill level (e.g. 9th level mana and casting) must be equal to or higher than the level of the effect. Cannot be used against other stopping effects like Paralysis or Freeze, but only those described above. May only be used on Marked Allies.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Path of [Un] Holiness"
+stats:
+  Available To: "Wizard"
+  Cost: "25pts"
+description: |-
+  This ability allows the Wizard to 'path' into the priest bracket. See Paths Combining Magic & Spirit in Evolution: Classes

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Halfblack Holdings
+retained: true
+officers:
+  - "Head: Anath Halfblack"
+  - "Power Base: Financial"
+  - "Motto: Prepare for the Worst, Hope for the Best."
+description: |-
+  Master Halfblack is somewhat unusual as a Mercenary in that he is one of the few rich in vitae who has taken a path to power based on being an economic force. He is a member of the Mercantile Caste and his Merchant Holding is fairly typical of that caste. However, unlike most Merchants, who secrete themselves away in their holdings, estates or city sponsored Guildhalls, he has a fairly high profile, matched only by the more Baronial Merchants Sire Thor in Takalia and Sire Haruld in Thimon.
+sections:
+  - table:
+      columns: [Membership and Benefits]
+      rows:
+        - - Characters able to join guilds may join this faction with the head’s permission. The head may remove them as members simply by putting up a notice or a public post on the Labyrinthe forum. Whilst a member they may choose to battle-board the following benefits in place of their social guild if desired. Characters may not be a member of more than one such faction. Members of Halfblack Holdings are well equipped with two batches of immediately available or simple potions. They may get a better price for any “treasure” handed-in / sold off an event - it generates an extra 25% in grulls, the referee may claim these extra grulls from the Desk.

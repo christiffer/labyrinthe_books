@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Twilight (2)
+note: You have Grey as a colour or are a Grey magical creature
+stats:
+  Creation Cost: +100s, +1 Grey Magical Ritual from Wizard Tower
+  Special Output: 1 Magical Mote of any chosen colour
+  Upkeep: 40s, 1 Grey Magical Mote
+  Special Costs: 40s, 1 Grey Magical Ritual
+  Toughness: 4
+  Repair Cost: 80s

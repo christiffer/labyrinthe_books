@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Warlord"
+stats:
+  Available To: "Warlock, Power Master"
+  Cost: "+220pts"
+description: |-
+  From Elemental Knight: +8 mana (from +4) for own colour offensive glyphs. +9/3 life (from +6/2). The first casting of any directly offensive spell of own colour that costs 3 mana or below, now costs no mana. May be used once per 15 minutes. May not use any glyph, even by item, of another colour.

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "2nd Cold Rage per day"
+stats:
+  Cost: "+65pts"
+  Available To: "Warrior"
+description: ""

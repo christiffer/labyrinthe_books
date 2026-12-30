@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Extra Spells"
+stats:
+  Available To: "Wizard, Warlock"
+  Cost: "special*"
+description: |-
+  May purchase extra glyphs with points at a cost of 10pts + 5pts / mana point.

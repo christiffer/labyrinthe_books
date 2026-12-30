@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enchant Item"
+stats:
+  Level: 5
+  Colour: Grey
+  Range: "Touch"
+  Duration: "Permanent"
+  Verbal: "“I call into this... the elements of fire, air, earth and water”"
+description: |-
+  **Description:** By casting this spell the wizard enchants any normal item that does not exceed 27 cubic feet in volume so that it may be carried by an elf. Enchanted items maintain their enchantment unless they suffer the effects of a Dispel 5 or similar – they are not disenchanted merely by being handled by non-magical beings.
+
+  **Note:** This spell does not give the enchanted item any magical properties (E.G. Does not make an item + 0 magical) though it will be revealed by detect magic.

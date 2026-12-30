@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Major Causing
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["2sp", "Evil", "Wings of Darkness"]
+  - ["6sp", "Evil", "Cause Critical Wounds"]
+  - ["6sp", "Evil", "Dark Sundering"]
+  - ["7th (8sp)", "Evil", "Bound Spirit of Causing"]
+  - ["7th (8sp)", "Evil", "Degeneration"]
+  - ["7th (8sp)", "Evil", "Soul Lance"]
+  - ["7th (8sp)", "Evil", "Flood of Putrescence"]
+  - ["7th (8sp)", "Evil", "Bound Lesser Wings of Darkness"]
+  - ["7th (8sp)", "Evil", "Wither"]
+  - ["8th (10sp)", "Evil", "Cause Mortal Wounds"]
+  - ["8th (12sp)", "Evil", "The Black Death"]
+  - ["8th (12sp)", "Evil", "Treare’s Harm"]
+  - ["8th (14sp)", "Evil", "Rite of the Bane God"]

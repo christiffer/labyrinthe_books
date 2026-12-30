@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Additional Specialist Skill"
+stats:
+  Cost: "40pts*"
+  T: 1
+  Available To: "Any"
+description: |-
+  May take an additional specialist skill that is normally available to them.

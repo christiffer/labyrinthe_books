@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Milly’s Detect Spirits"
+stats:
+  Level: "1sp"
+  Alignment: "Neutral"
+  Sphere: "Minor Communication"
+  Range: "20ft Radius"
+  Duration: "Instant"
+  Gesture: "None specific"
+  Verbal: "“I call upon the spirits of knowledge to reveal to me where spirits may be found”"
+description: |-
+  Reveals the location of all spirits within 20ft of the caster, in a similar manner to detect magic. Unlike most miracles, this specifically can have its casting cost reduced to 0 spirits by Spiritual Diviner, Wisdom of the Scriptures or similar. However, if reduced in this way, it costs 4 tblp to cast.

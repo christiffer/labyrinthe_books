@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Improved Tell Animal Type"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Tell Animal Type now reveals more detailed information about target animal. This would include likely forms of attack. When this ability is used successfully upon a natural animal the user can cast Control Animal upon that target for only ½ the normal EP cost, this cost reduction does not stack with any other reduction unless specified.

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Church of Cenric
+officers:
+  - "High Priest: Letholdas of Rodanne"
+sections:
+  - label: ETHOS
+    description: |-
+      The Guardian, also known as the watchful one, the unsleeping, or the towering guard. Most often depicted in a suit of plate armour with a closed helm, with a shield on his left arm and then either a hammer or a book in his right. Sometimes he is depicted holding his shield flat before him with the book and the hammer upon it. Cenric is a god of law, and of pacts and treaties, priests are expected to be consistent and just in their verdicts as well as fair in their negotiations.
+  - label: MEMBERSHIP
+    description: |-
+      Priests may be of any neutral alignment. While the churches base list is neutral members may align to either the spirits of Light, or Darkness, as any other neutral priest. Once chosen the person cannot change this.
+
+      There are four orders within the church, priests of the shield tend to cast goodly miracles and specialise in warding miracles. Priests of the book are a diverse group and tend to specialise in communication. Priests of the hammer tend to choose evil miracles and their path varies.
+
+      The fourth order – that of the sentinels is there to keep the three main orders in check, and to ensure that no order comes to dominate the others. They are mainly comprised of grey knights, however; rarely priests may join the sentinels and would use the below miracle list choosing goodly or evil miracles, their major sphere and major ward of power or greater communication as their free 8th level miracle.
+  - label: MIRACLE LIST
+  - label: Miracle List
+    table:
+      columns: [Level, Miracles]
+      rows:
+        - [1st, "Halt, Detect Spirits Nature, Spirit of Seeing, Remove rune of power"]
+        - [2nd, "Stasis, Spirit of Seeing and Hearing, Halt Undead"]
+        - [3rd, "Protection from Spirits, Talk to Spirit, Enhanced Stasis, Detect Lie"]
+        - [4th, "Spirit Bolt, Communication, Spirit Shift, Rune of Power, Control Ghoul"]
+        - [5th, "Minor Ward of Power, Spiritual Invisibility, Voice of Power"]
+        - [8th, Greater Communication]
+  - label: DENOMINATIONAL MIRACLE
+    description: |-
+      This miracle may be learnt by priests of the church post 8th. Deliberate abuse and breaking of it could be considered an excommunicable offence.
+    powers:
+      - title: Pact of the Guardian
+        stats:
+          Level: 5sp
+          Alignment: Neutral
+          Duration: 15 minutes
+          Range: Self
+          Gesture: Scribe the pact
+          Verbal: “By the power vested in me I invoke the watchful one, protect me from all (insert name of targets here eg. Undead) you are compelled to negotiate!”
+        description: |-
+          The caster must spend at least 2 minutes scribing the pact immediately before casting.
+
+          This miracle grants the caster a temporary wardpact as per the ancient folk racial ability (see Evolution – Races). This pact cannot be vs Elements, Elves or Supernatural minions of Dragons/Drakes. While active the caster cannot attack those he has the pact with except in purest self-defence, even if it has not been announced, doing so is considered breaking the pact.
+
+          If the priest breaks the pact they may never cast this miracle again, nor may they ever benefit from any form of Ward Pact.
+
+          This miracle may be cast for 10 spirits without the need to spend 2 minutes to scribe the pact.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Voice Of Retribution"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good or Evil"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "As Voice Of Power"
+  Gesture: "Point at target"
+  Verbal: "“Evil / Good spirit for thy sins I command thee die!”"
+description: |-
+  As Voice Of Power but the only command usable is “Die!” and that the miracle affects up to and including the caster’s level. This miracle only works against the alignment opposite to that of the caster, i.e. Good vs. Evil or vice versa. This miracle does not affect the undead.

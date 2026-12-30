@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Sphere, Type]
+rows:
+  - [Universal, Castable by any]
+  - [Healing, Curative miracles]
+  - [Causing, Causing miracles]
+  - [Dismissal, Anti-Undead]
+  - [Necromancy, Pro-Undead]
+  - [Communication, Informational]
+  - [Dominion, Commanding]
+  - [Benediction, Aid]
+  - [Force, Direct power]
+  - [Warding, Protections]
+  - [Shamanic \*, Shamans only]
+  - [Witchcraft \*, Witches only]
+  - [Balance \*, “Grey Wardens”]

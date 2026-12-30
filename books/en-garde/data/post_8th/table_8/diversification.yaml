@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Diversification"
+stats:
+  Cost: "75pts"
+  Available To: "Paladin/Grey Knight/Unholy Champion"
+description: |-
+  May begin buying innates from a second miracle tree. May never have more points spent on innates from this tree than those spent on his initial tree. This also allows (un)holy words from the second tree to be purchased.

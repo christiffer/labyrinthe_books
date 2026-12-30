@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+2 Skill Levels From +1 Skill Levels"
+stats:
+  Cost: "25pts*"
+  T: 1
+  Available To: "Any"
+description: |-
+  From +1 skill level: Increases the skill level in a single standard skill by another +1, making +2 in total. Although asterisked, it may be bought only once for each given skill.

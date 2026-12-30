@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Acid
+stats:
+  Difficulty Level: 5
+  Cost per dose: 120G
+  Ingredients: Green Slime, Sherbet Ambrosia
+description: |-
+  The acid created by this recipe is capable of dissolving and weakening small objects when
+  applied by a user with knowledge of the recipe. If applied by someone without the recipe,
+  it will still function, but the user will suffer 3 tblp and loc damage to the hand used,
+  unless extraordinary precautions are taken. It has the effect of a Shatter (t) spell after
+  application, but will not act on glass or crystal objects. One dose is sufficient to
+  shatter two objects of dagger-size or smaller, or one object of up to 27 cubic feet. If
+  carefully applied to a helpless target, it will cause severe pain and 12 pts of tblp and
+  loc damage. It is not strong enough to cause injury if only sprayed at something, and the
+  first touch to the lips is enough to cause retching and revulsion in any normal person,
+  thus making it effectively undrinkable.

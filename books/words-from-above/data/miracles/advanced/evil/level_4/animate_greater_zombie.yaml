@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Animate Greater Zombie"
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Minor Necromancy"
+  Range: "10’"
+  Duration: "Permanent"
+  Gesture: "Lift open hands upwards"
+  Verbal: "\"Spirit at my command I bind thee into this body as a greater zombie, to do as I will.\""
+description: |-
+  Animates a flesh-and-blood body as per Animate Zombie. However, only one corpse can be so animated, and it has hits equal to 8 +2/level of the priest. The Greater Zombie has +1 Strength, and B skill, so able to inflict Double in either hand or Triple with a two-handed weapon. It is a Level 3 undead, and can move up to 12 paces from the point of its animation.

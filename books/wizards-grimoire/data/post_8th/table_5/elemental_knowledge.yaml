@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Elemental Knowledge"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "50pts"
+description: |-
+  With 10 seconds study, Rec Mana will reveal the colour of mana present and its broad type (warding, offensive, defensive etc.).

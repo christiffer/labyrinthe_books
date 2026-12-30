@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mind Shield"
+stats:
+  Range: "Self"
+  TBLP: 18
+  Duration: "Instant"
+  Immunities: ""
+description: |-
+  The neuronicist must have Mind Bar from the Passive Tree before learning this. Must be used within 2 seconds of an incoming neuronic attack. The user counts as being Mind-Barred for the purposes of that attack. This does remove any active neuronics on the user, and cannot be used by Farfolk or others unable to Mind Bar. Costs a level of resistance for 1 hour to use.

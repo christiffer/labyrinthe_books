@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Neutralise Poison"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Rivers"
+description: |-
+  1/day rather than curing all poison in the target the evocation instead acts to negate the first 48 grades of poison damage they suffer over the next hour. May buy a second innate on table 8.

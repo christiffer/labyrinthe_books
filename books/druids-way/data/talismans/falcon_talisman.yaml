@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Falcon Talisman"
+stats:
+  Cost: "50 pts"
+  Available to: "Any"
+description: |-
+  Any recipient of a Wind Walk evocation cast by this Druid is no longer limited in the amount that they can carry. The owner of this talisman is now immune to the first disbeneficial effect of the day that targets the owner and requires them to be in contact with the ground. This may be upgraded to first such effect each hour for 60 points on table one and to applying at all times for a further 90 points on table three.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Mastery Void"
+stats:
+  Available To: "1st Class Black Wizard or 1st Class Black Warlock"
+  Cost: "30pts"
+description: |-
+  Void, when cast, no longer requires the target to be in Magical Darkness. It still does not work on targets in supernatural light or direct sunlight.

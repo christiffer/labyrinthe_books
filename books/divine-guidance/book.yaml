@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../lib/schemas/book.schema.json
+title: "Divine Guidance"
+cover: assets/cover.svg
+source: Divine Guidance/Divine Guidance.pdf
+chapters:
+  - intro
+  - churches
+  - lesser_faiths
+  - local_faiths
+  - namer_war
+  - deities
+  - angels
+  - heavens
+  - faith
+  - dragons
+  - primal
+  - cities
+  - primal_spirits
+  - inquisition
+  - treatises
+  - calendar
+  - index
+  - credits

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Sword of Furious Flames"
+stats:
+  Available To: "Red Wizard, Red Warlock"
+  Cost: "50pts"
+description: |-
+  Whilst has an active Sword of Power spell may channel published Red Mana spells with a range of touch through the Sword of Power blow. If the Sword of Power is held in one hand then counts as one handed touch, acceptable for 'Shock' etc. If in two hands then counts as both hands, so suitable for spells like Internal Combustion. Only one spell may be discharged in each separate blow. Any spells cast into the weapon will 'hang' as long as the Sword of Power is active (maximum of five mins). The damage inflicted is not cumulative, so the caster can choose either the effect or the blow. Please remember to call the effect’s name rather than just the hits it inflicts.

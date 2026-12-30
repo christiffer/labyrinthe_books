@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "+1 Skill Level"
+stats:
+  Cost: "20pts*"
+  T: 1
+  Available To: "Any"
+description: |-
+  Raises the skill level in a single standard skill possessed by 1. Although this ability is asterisked, it may only be bought once for each given skill.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Arcane Knowledge"
+stats:
+  Available To: "Power Master"
+  Cost: "Special"
+description: |-
+  May purchase non-Standard glyphs of their own colour with points – costs 10pts/mana point.

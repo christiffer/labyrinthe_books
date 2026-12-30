@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Recovery"
+stats:
+  Cost: "60pts"
+  T: 7
+  Available To: "Any 1st Class"
+description: |-
+  With one hour’s rest may regain a used innate that is available as a standard or specialist skill (e.g. Stealth or Salmon leap). May not be done at the same time as any other med. May not be used by Spies to regain neuronic innates. In the case of Flesh Mending, 6 points is regained in an hour.

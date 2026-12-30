@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Druid (3)
+subtitle: "2/2"
+description: The first wear this troop would receive on each turn is ignored

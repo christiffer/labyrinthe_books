@@ -1,0 +1,35 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- hand_of_putrefaction
+- hand_of_purification
+- avenging_spirit
+- divine_guidance
+- monk_locational_curing_1_3
+- monk_locational_curing_2_3
+- monk_locational_curing_3_3
+- immunity_to_bruising_using_sac
+- deception
+- life_giver
+- immunity_to_all_informational_spiritual_effects
+- hand_of_purification_putrefaction_stamina
+- wound_weaver
+- channel_spirits_of_harm
+- hope_s_shield
+- focused_dismissal
+- dark_potence
+- depraved_cunning
+- injunction
+- shielded_enquiries
+- structured_demesne
+- spiritual_resilience
+- prayer_to_aid
+- wise_healer
+- focused_aggression
+- stunning_power
+- blessed_being
+- watched_over
+- mastery
+- self_mastery
+- summoned_weapon_division
+- pure_meditation
+- walk_through_floors

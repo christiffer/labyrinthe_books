@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Draconic Advocate"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "125pts"
+description: |-
+  +1 level of mana and casting, cumulative with the abilities on Tables 9 and 12. May not path or multi-class outside the Wizard bracket. May not buy any ability except those available to Wizard, ALL classes, or those gained as racial abilities.

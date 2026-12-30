@@ -1,0 +1,21 @@
+# Order of the Sorcery spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- pact_with_the_drake_dragon
+- blade_rune_stasis
+- arm_elemental
+- blade_rune_death
+- control_animation
+- banish
+- blade_rune_enervation
+- ward_the_supernatural
+- bind_elemental_servant
+- embody_elemental
+- evoke_guardian
+- blade_rune_vorpal_wounding
+- evoke_portal_guardian
+- summon_elemental_champion
+- intelligent_dancing_sword
+- evoke_greater_guardian
+- evoke_greater_portal_guardian
+- blade_rune_the_fatal_blow
+- enslave_elemental

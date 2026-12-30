@@ -1,38 +1,19 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Ability table",
-  "description": "A numbered table of abilities to buy, rendered by ability-table() in books/lib/components.typ.",
+  "description": "A post-8th table's abilities, in order, rendered by ability-table() in books/lib/components.typ.",
   "type": "array",
   "minItems": 1,
   "items": {
-    "type": "object",
-    "additionalProperties": false,
-    "required": [
-      "index",
-      "available",
-      "cost",
-      "description"
-    ],
-    "properties": {
-      "index": {
-        "description": "The index term. \"!\" separates levels, e.g. \"Immunity!Wither\".",
-        "type": "string"
+    "oneOf": [
+      {
+        "$ref": "post-8th-ability.schema.json"
       },
-      "available": {
-        "description": "Who can buy it, e.g. \"ALL\" or \"ALL bar Wizard\".",
-        "type": "string"
-      },
-      "cost": {
-        "description": "Points. A string for costs with notation, e.g. \"40*\", \"+50\" or \"30/10\".",
-        "type": [
-          "integer",
-          "string"
-        ]
-      },
-      "description": {
-        "description": "Markdown.",
-        "type": "string"
+      {
+        "description": "The root-relative path of a post-8th ability's file, e.g. another book's (shared content).",
+        "type": "string",
+        "pattern": "^/books/.+\\.yaml$"
       }
-    }
+    ]
   }
 }

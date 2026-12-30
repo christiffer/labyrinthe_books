@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Courage"
+stats:
+  Level: 3
+  Colour: "Gold"
+  Range: "Touch"
+  Duration: "1 hour"
+  Verbal: "“May the Golden Drake fill thy heart with courage!”"
+description: |-
+  **Description:** This spell grants the target immunity to all forms of non-spiritual fear for the spell's duration.

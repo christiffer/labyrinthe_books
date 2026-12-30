@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Salmon Leap"
+stats:
+  Cost: "25pts"
+  Available To: "Warrior"
+description: |-
+  1/day. Effect as Jump (self) spell, but is a physical innate.

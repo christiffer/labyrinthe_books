@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Power Word \"Trip\""
+stats:
+  Level: 3
+  Colour: "Bronze"
+  Range: "20'"
+  Duration: "5 Minutes"
+  Verbal: "“By the might of the Bronze Drake... Trip X levels!”"
+description: |-
+  **Description:** This spell only affects the target if it has a resistance level lower than the wizard's skill level (not casting level) as measured by the zero mana Bronze cantrip Tell Strength. In addition, this spell will only affect living creatures that are vulnerable to magical effects. The target of a Power Word Trip will fall to the ground and be unable to rise for 2 seconds. This spell requires no object for the target to trip over, unlike the grey 2 mana point spell. This is a Domination Effect and Immunity to Trip also applies.

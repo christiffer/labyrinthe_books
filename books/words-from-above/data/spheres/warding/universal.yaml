@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/titled-table.schema.json
+title: Universal Warding
+columns: [Level, Alignment, Miracle]
+rows:
+  - ["3sp", "Neutral", "Protection From Spirits"]
+  - ["3sp", "Neutral", "Spirit Shield"]
+  - ["4sp", "Neutral", "Rune of Power"]
+  - ["5sp", "Neutral", "Minor Ward of Power"]
+  - ["5sp", "Neutral", "Spiritual invisibility"]
+  - ["8th (10sp)", "Neutral", "Major Ward of Power"]

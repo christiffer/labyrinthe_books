@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Passive Heal"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Sphere: "Minor Healing"
+  Range: "Touch"
+  Duration: "15 mins or discharged"
+  Gesture: "Palms on target head"
+  Verbal: "“Spirits of Light I beseech thee, remain with this spirit until thy aid is needed!”"
+description: |-
+  This miracle acts as a receptacle for a Heal miracle and is useless until one is cast into it. At this point it becomes active and stores the Heal miracle until one of the following conditions are met:
+
+  - One of the targets’ locations falls below 1 life point.
+  - The target is injured 36 tblp or more.
+
+  This miracle does not affect the undead.

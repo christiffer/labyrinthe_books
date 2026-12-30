@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Practiced Meditation
+stats:
+  Cost: "60pts"
+  T: 9
+  Available To: "All"
+description: |-
+  From standard meditation may now meditate to regain any published neuronic innate, from just 1st-8th standard.

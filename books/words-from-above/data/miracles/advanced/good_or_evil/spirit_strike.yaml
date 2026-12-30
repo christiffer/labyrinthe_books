@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Spirit Strike"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Good or Evil"
+  Sphere: "Universal"
+  Range: "21’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "“By all my might and the powers of good / evil be thou struck and I command thee be still... Spirit Strike!”"
+description: |-
+  As Spirit bolt, but this miracle inflicts 36pts of tblp damage, 12 hits to monsters, and halts the target as though the caster had cast a Halt miracle upon the target. The Halt affects up to and including 8 levels. Resistances to Spirit-Bolt apply to the damage inflicted by this miracle, but not against the Halt effect. Resistances to Halt and stasis apply to the halting effect but do not reduce the damage inflicted. The goodly version of this miracle will only affect a neutral or evil target whilst the evil version will affect targets of any alignment.
+
+  The damage from this miracle affects the undead but they are unaffected by the Halt.

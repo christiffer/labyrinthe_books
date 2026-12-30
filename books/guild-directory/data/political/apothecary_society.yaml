@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Apothecary Society
+officers:
+  - Guild Heads Xanion Majius & Asher Vascane
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Must choose 'Drinker' or 'Maker' upon entry to the guild - which must be signed onto the character's card. Drinkers become mildly addicted to potions, as such must drink at least 6 doses of beneficial potion (of any type) each section or loses a level of resistance until a good night's sleep is had. Makers require at least 6 skill levels in a potion making skill.
+  - label: ETHOS
+    description: |-
+      The Apothecary Society is a business project created by Asher & Xanion designed to gather potion makers and drinkers. A place for those with a potion habit.
+
+      This guild is Eternal.
+  - label: RESTRICTIONS
+    description: Outlaws, or those Ostracised within the Empire, require a guild master's permission to remain a member.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          **DRINKER**
+
+          - Gains +2 skill levels in tolerance (scout skill), is gained at 2 levels if not owned.
+          - Gains healing facility as scout.
+          - Tastes Wrong - 1/day if suffers a baneful ingestive potion, just before it triggers, they are aware and may choose to be sick. Declared as a warcry (within 2 seconds of kick in) and grants immunity to all baneful ingestive potions in system.
+
+          **MAKER**
+
+          - On days playing whilst claiming guild benefits, any failed potion makes are gained as dungeon temp potions.
+          - If talking a person through drinking multiple types of the same potion type (eg 6 points) the person counts as drinking 1 extra dose per 4 drank, works with published 'facilities'.
+          - "Just a few herbs" 4/day - acts as a physical (potion based) Natural Brew.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: Not listed
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: Not listed

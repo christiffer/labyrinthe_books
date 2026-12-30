@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Power (made up for the tests)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "stats",
+    "description"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "integer"
+        ]
+      }
+    },
+    "description": {
+      "description": "Markdown.",
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

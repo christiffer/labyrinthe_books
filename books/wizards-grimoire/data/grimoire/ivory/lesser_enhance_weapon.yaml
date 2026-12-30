@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Lesser Enhance Weapon
+stats:
+  Level: 6
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“May the Ivory Drake twist this weapon and its blow strike true.”"
+description: |-
+  **Description:** As per the spell Enhance Weapon but does not grant any additional damage grades.

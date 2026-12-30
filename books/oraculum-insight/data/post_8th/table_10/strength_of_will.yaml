@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Strength of Will
+stats:
+  Cost: "180pts"
+  T: 10
+  Available To: "All"
+description: |-
+  Is now capable of shrugging off external domination effects; any domination effect directed at the neuronicist is ignored, costing the neuronicist 12 TBLP casting damage. This may not be used when Mind Barred or otherwise unable to use neuronics.

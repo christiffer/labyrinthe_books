@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Quick Draw Daggers"
+stats:
+  Cost: "45pts"
+  T: 7
+  Available To: "Pathfinder, Assassin"
+description: |-
+  At will may call a Time Freeze to draw an O class Dagger.

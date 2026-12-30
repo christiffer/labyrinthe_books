@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Lightning Rod"
+stats:
+  Level: 6
+  Colour: "Brown"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Gnome lords, I am as one with the earth - let the lightning dissipate into your depths.”"
+description: |-
+  **Description:** As long as the caster does not move from the spot, all ranged electrical attacks which pass within 20' are drawn to strike him (and no other target). The caster also gains MAC 6 versus electrical attacks only. If the caster moves this effect is disturbed but if within the duration he should spend 10 seconds standing in one spot the effect resumes.

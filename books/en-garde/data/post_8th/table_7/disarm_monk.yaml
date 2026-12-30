@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disarm"
+stats:
+  Cost: "20pts"
+  Available To: "Monk, Duellist"
+description: |-
+  1/day This skill causes the opponent, who must be struck either on the weapon or appropriate arm, to drop a weapon they are fighting with. It only works if the opponent is doing less than or equal damage than the disarmer has weapon masteries.

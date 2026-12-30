@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Order of Mercenaries
+officers:
+  - Guild Head Emrie Soilbreaker As an OOC restriction the player of the character that is head of the Order cannot be head of any other guild, and the guild restrictions/ethos cannot be changed.
+sections:
+  - label: PRE-REQUISITES
+    description: While open to all mercenaries, those with legal problems (Ostracised/Outlawed/Wolfshead) must have guild masters permission to join/remain a member. This open membership does not affect or apply to classes/races etc who are not permitted to join social guilds (or limited to those they can belong to).
+  - label: ETHOS
+    description: |-
+      While some gather to further a great cause, others to serve the Empire, and the most famous to protect the land, The Order of Mercenaries is formed to aid its members when conducting their daily business; adventuring. Members are expected to help each other out while on adventure together. This doesn’t have to mean giving equipment away but in general they should work together as a unified mercenary company.
+  - label: RESTRICTIONS
+    description: If a member kills another member the guild master may cast the individual from the guild, resulting in them being unable to join/benefit from a social guild for a year.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - +3/1 life
+          - Mercenary Problems 1/day – If has been stuck at a line/ward/puzzle or something similar for at least 5 minutes gains a major prayer about how to solve the situation.
+          - Mercenaries Defence 1/day – Acts as per War Cry, but only applies to the effect it was used against not for 5 minutes.
+          - Strength in numbers: Gains + 1 DAC if on dungeon with another guild member who is claiming guild benefits.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - +6/2 life (total)
+          - Mercenary Solutions – If has used mercenary problems then for every minute still trying to solve the problem gains an extra major prayer until the problem is solved, or it’s tavern time.
+          - Mercenaries Defence now grants immunity to the stopping effect for 30 seconds.
+          - Strength in numbers now grants + 1 DAC or + 1 PAC if on dungeon with another guild member claiming guild benefits. If on dungeon with two other guild members claiming guild benefits gains both.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - +9/3 life (total)
+          - Mercenaries Defence now acts as per a full war cry.
+          - Mercenaries Return - Gains Fated Hero (as table 1). If already owned gains immunity to slayer and fortified spirit.
+          - Mercenaries Unite! 1/day can use a published self only ability on a guild member within 5ft. This could include a war cry, a cast spell, or similar. Must be to their benefit, to benefit from this must be claiming guild benefits.
+          - Strength in Numbers: Gains One of the following per other guild member claiming guild benefits on dungeon. Can only take each option once: +1 DAC, + 1 PAC, + 1 MAC, + 1 SAC.
+  - label: Guild Statuses
+  - label: The Mercenary Way – Guild Status
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 50 / T1
+          - "**Junior Mercenary — Stage one**"
+          - |-
+            - While on dungeon with at least two other members of the guild life gained from OoM is increased by 3/1.
+            - Mercenary Defence can be used as a Discipline innate, instead of a War cry.
+        - - + 75 / T5
+          - "**Experienced Mercenary — Stage two**"
+          - |-
+            - Mercenary Problems (not solutions) may now be used on “items” to determine what they do.
+            - Gains a Second innate of Mercenaries Unite
+        - - +125 / T8
+          - "**Jaded Mercenary — Stage three**"
+          - |-
+            - Gains a second innate Mercenary Defence.
+            - Can now take each option from Strength in Numbers twice (guild members permitting).
+  - description: |-
+      Order of Mercenaries Additional Resources [Completed CC Contracts]
+
+      Grand Guild Hall [PCLD396]: Located in Forgetown.
+
+      Guild Stores: Covers Imperial Potion Allowance on Guild Specials, including bonus allowance for spiritless / Neuronicists.
+
+      Guild Business [PCLD610]: Grants the CP benefit of Business to one Guild Member a week.
+
+      Guild Vault [PCLD787]: This allows for the possible extension of the life span of minor guild artefacts should the vault be sufficiently empowered.
+
+      Greater Guild Stores [PCLD1211]: On guild specials Guild Members are able to source small trinkets i.e. each guild Member may battleboard the CP benefit of Dealer.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Dispel 11–15
+stats:
+  Level: "-"
+  Colour: Grey
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“By my might, the potency of magic and the power of the elements Dispel X!”"
+description: |-
+  **Description:** As Dispel Magic but works on mana of up to 15. It is only possible to buy these dispels in a package. This package costs 125pts and grants the ability to cast all of the dispels between 11 and 15 (inclusive). Dispel 10 is a prerequisite.

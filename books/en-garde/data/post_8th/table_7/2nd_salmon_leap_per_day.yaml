@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "2nd Salmon Leap per day"
+stats:
+  Cost: "+40pts"
+  Available To: "Warrior"
+description: ""

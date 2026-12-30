@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "The Touch of the Forge"
+stats:
+  Level: "8th (14sp)"
+  Alignment: "As caster"
+  Duration: "24 hours"
+  Range: "Touch"
+  Faith: "Forge"
+  Gesture: "Pass hands over weapon"
+  Verbal: "“Spirit of the Forge I ask thee place this weapon in perfect balance, infuse it with the spirits of power.”"
+description: |-
+  Causes the chosen weapon to become +0 spirit for the duration. Additionally it counts as Master Status, making it immune to Shatter, Warp, Disintegrate, Melt, Magnetise, Vanish, and all similar effects.

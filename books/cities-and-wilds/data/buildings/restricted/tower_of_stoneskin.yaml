@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Tower of Stoneskin (2)
+note: You have Brown as a colour or are a Brown magical creature
+stats:
+  Creation Cost: +100s, +1 Brown Magical Ritual from Wizard Tower
+  Output: Other buildings in this base gain a point of Toughness until your next Main Turn
+  Upkeep: 40s, 1 Brown Magical Mote
+  Toughness: 4
+  Repair Cost: 80s

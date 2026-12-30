@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Coating Paste
+stats:
+  Difficulty Level: "+2"
+  Cost per dose: "+50%"
+  Ingredients: Hang-Tree Sap, Giant Spider’s Web
+description: |-
+  This is an enhancement recipe for general ingestive potions, and may be combined with any
+  basic general recipe. When so enhanced the potion may be carefully used to coat an object
+  of up to broadsword size. This coating process may only be performed by someone with Make
+  General Potion skill of 4 or greater. If a coated object is handled or otherwise touched
+  extensively (by fingertips for 2 seconds, or immediately if held in bare hand), the
+  handler will suffer the effect of the potion as if they had drunk the potion, after 30
+  seconds as normal. The degree of contact necessary for this treatment is such that simply
+  striking a quick blow with a coated weapon will not suffice to inflict the potion, so that
+  it cannot be used as a substitute for blade venom on weapons of any sort.

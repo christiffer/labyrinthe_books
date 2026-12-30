@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Soul Sharing"
+stats:
+  Level: "4sp"
+  Alignment: "Good"
+  Duration: "1 hour"
+  Range: "Touch"
+  Faith: "Lady of the Stars"
+  Gesture: "Link both hands with recipient"
+  Verbal: "\"Lady of the Stars I beseech thee allow this one to share in your strength, and touch his/her soul as you have touched mine.\""
+description: |-
+  Recipient must be a willing goodly elf, drave, half-drave or half-elf. For the duration of the miracle the casting priest is considered to be in all ways 2 levels lower, as his spirit is shared with the target. The target, if an elf or drave, gains a half-spirit (as half-elf) for the duration, or if already half-elven gains a full spirit for the duration. It should be noted however that the miracle is released on death of either the caster or the recipient, and should the recipient die the caster cannot regain the lost levels until the end of the day. This miracle is not discharged by the use of magical powers by the recipient.
+
+  This is a releasable miracle, but may only be voluntarily released with same gesture (linked hands) as the casting. It only works on living targets.
+
+  Note: Technically, this miracle could be cast on any object at all, as the spirits cannot recognise elven nature, goodly or otherwise. However, once the target is infused with the caster's spirit it can be identified, and the spirit will immediately flee unless the target is valid, thus wasting the spirits cast on it.

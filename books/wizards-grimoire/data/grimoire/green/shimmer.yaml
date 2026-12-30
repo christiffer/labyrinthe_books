@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Shimmer
+stats:
+  Level: 8
+  Colour: Green
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“May the undines of water grant my image a hazy shimmer to confound my foes.”"
+description: |-
+  **Description:** This grants dexterity armour class up to the maximum armour class of the wizard.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Slow Poison"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Rivers"
+description: |-
+  1/day may enhance a Slow Poison so that it also counters the first ten grades of poison damage it absorbs. May buy a second innate on table 8.

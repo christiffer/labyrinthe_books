@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Beast Within Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Member of the Beast Within Conclave"
+description: |-
+  Gains 1 EP off (stacks with Chosen Field, minimum 1 EP) the first casting of an animal related evocation on self in each fifteen minutes (e.g. Ears of the Wolf, Bear’s Rage, Tiger’s Prowl etc.).

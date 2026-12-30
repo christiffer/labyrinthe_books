@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Replenish
+stats:
+  Level: 2
+  Colour: Ivory
+  Range: Self
+  Duration: Instant
+  Verbal: "“May the drake replenish my strength!”"
+description: |-
+  **Description:** Restores 6/2 temporary life from an Ivory spell the caster is currently benefiting from. This will not heal real damage, but replenishes only temporary life. If some locations have not been injured these will be unaffected by the spell, and in no way will this spell take life above the maximums allowed by any other spells the caster has upon them, nor heal damage to the caster themselves, rather than the temporary life.

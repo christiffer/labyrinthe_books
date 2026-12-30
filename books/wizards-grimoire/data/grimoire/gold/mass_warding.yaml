@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Mass Warding"
+stats:
+  Level: 16
+  Colour: "Gold"
+  Range: "20ft Radius"
+  Duration: "5 Minutes"
+  Verbal: "“May the Gold Drake ward and protect me from all my foes!”"
+description: |-
+  **Description:** Acts as per the Warding spell but effects any one that is not a Marked Ally to the caster. While active, the caster is unable to move, or cast, but can speak.

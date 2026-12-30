@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Conceal Lie
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Universal"
+  Range: "Touch"
+  Duration: "15 minutes"
+  Gesture: "Touch lips of recipient"
+  Verbal: "\"By my spirits, let truth and falsehood be overturned! \""
+description: |-
+  This miracle enables a priest to counteract the effects of a Detect Lie miracle, or any other form of Lie Detection power used by someone with a spirit, such as neuronic Detect Lie. Clearly it could be used to withstand the inquisition of the Paladin ability to Detect Lie. However, blatant lies cannot be concealed and it must be cast before the false statements are made. The casting priest can always elect to allow a Detect Lie miracle to work on him at any time during this miracle’s duration. These evil types can be really tricky!

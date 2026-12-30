@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Make Healing Balm"
+stats:
+  Available To: "Hospitaller"
+  Cost: "30pts"
+description: |-
+  Grants the ability to Make Paladinic Healing Balm

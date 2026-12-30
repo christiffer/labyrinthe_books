@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ley of the Land"
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  With 30 seconds concentration gains a general feel for how the current area is. This could be a single grove, large forest or similar. The bigger the area the broader the feelings. Information is at ref’s discretion but will generally be “Fine”, or “There’s something tainting the area”, and similar.

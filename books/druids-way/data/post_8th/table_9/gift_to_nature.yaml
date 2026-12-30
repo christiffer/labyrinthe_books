@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Gift to Nature"
+stats:
+  Cost: "+100pts"
+  T: 9
+  Available To: "Any"
+description: |-
+  From Offering to Nature: Sacrifice to Nature may now be used once per fifteen minutes.

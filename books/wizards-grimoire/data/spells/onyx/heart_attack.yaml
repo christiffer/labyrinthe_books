@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Heart Attack"
+stats:
+  Level: 10
+  Colour: "Onyx"
+  Range: "20'"
+  Duration: "Instant/10 seconds"
+  Verbal: "“The onyx dragon holds your heart in his claws, shudder and die now as they close... Heart Attack”"
+description: |-
+  **Description:** Causes the target’s heart to cease to beat for a few seconds, causing them to suffer 18 TBLP, 18 to the chest (6 hits to a monster), to which MAC does not apply. Additionally, the target suffers a magical Halt, at the caster’s skill level. This is a flesh and blood effect, and immunity to flesh and blood effects applies.

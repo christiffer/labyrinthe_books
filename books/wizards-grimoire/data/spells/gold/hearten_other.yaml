@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Hearten (Other)"
+stats:
+  Level: 7
+  Colour: Gold
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Let the Golden Drake strengthen your heart with its power”"
+description: |-
+  **Description:** As the Hearten (Self) spell, except that it only works on those targets detailed under the Mark Ally spell.
+
+  **Expertise:** May be cast for only 6 mana on allies.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Super Monk Spirit"
+stats:
+  Cost: "+75pts"
+  Available To: "Monk"
+description: |-
+  This ability enhances ‘Super Monk Spirit’ such that it now applies against all versions of the immunities listed. e.g. A Magical Paralysis or Bronze Mana Domination effect.

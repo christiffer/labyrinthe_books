@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Non-Academis
+stats:
+  Cost: 70pts
+  T: 9
+  Available To: Pathfinder
+description: |-
+  From 5th Extra Level of Life: Grants 6th Extra Level of Life, but not available if character has entered into any other bracket bar Warrior.

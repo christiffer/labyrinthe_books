@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Nature's Harmony"
+stats:
+  Cost: "+300pts"
+  T: 11
+  Available To: "Any First Class"
+description: |-
+  From Champion of Nature: Gains ½ effect the Supernatural Aspect of Elemental Attacks (e.g. Fire, Cold, Lightning etc.).

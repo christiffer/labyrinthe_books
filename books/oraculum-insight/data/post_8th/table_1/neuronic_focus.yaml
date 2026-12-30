@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Neuronic Focus
+stats:
+  Cost: "40pts"
+  T: 1
+  Available To: "All 1st Class"
+description: |-
+  Grants +2 Neuro Foci only for use when holding an excellent Focus – phys rep. The object may not have any other in game relevance and could be phys repped for example by a Wand, Crystal, Orb, or such.

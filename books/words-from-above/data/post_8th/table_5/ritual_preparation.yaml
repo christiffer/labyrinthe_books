@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Ritual Preparation"
+stats:
+  Available To: "ALL"
+  Cost: "50pts"
+description: |-
+  Grants the priest a 100% chance of making a normal scroll.

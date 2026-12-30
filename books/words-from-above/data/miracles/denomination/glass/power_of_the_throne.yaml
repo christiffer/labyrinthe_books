@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Power of the Throne"
+stats:
+  Level: "5sp"
+  Alignment: "Good"
+  Duration: "One hour"
+  Range: "Touch"
+  Faith: "Glass"
+  Gesture: "Kneel in short prayer with the target"
+  Verbal: "\"Feel as the Power of the Throne touches your soul and grants you strength \""
+description: |-
+  Grants the recipient Divine Guidance and immunity to lack of faith or similar for the duration. A priest of Glass can always cast this miracle, even if they do not have Divine Guidance themselves. This miracle does not, oddly, function on Talthar priests.

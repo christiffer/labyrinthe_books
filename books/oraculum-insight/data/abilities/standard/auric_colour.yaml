@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Auric Colour
+stats:
+  Range: "20’"
+  TBLP: 1
+  Duration: "Instant"
+  Immunities: "Neuronic Informational FX"
+description: |-
+  This allows the user to recognise the colour of the mental aura of one target within range. In game terms, this means that those of Goodly alignment are seen to have a White aura, those of Neutral a Grey aura, and Evil a Black aura. Targets immune to neuronic informational effects, or all neuronics, or that simply have no mind, such as inanimate objects, have *no* aura at all. It is possible by training to conceal the colour of one’s aura so that only a clear aura can be seen – this is *not* the same as having no aura.

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Push"
+stats:
+  Range: "20’"
+  TBLP: "6"
+  Duration: "Instant"
+  Immunities: "Repels"
+description: |-
+  Throws one target back 10’ in a similar manner to Neuronic Flash

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Proficiency"
+stats:
+  Level: 5
+  Colour: "Silver"
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Silver Dragon guide my weak hands as they grasp this weapon.”"
+description: |-
+  **Description:** This spell enables the wizard to use any one type of weapon (e.g. Bastard Sword) at the proficiency of a warrior without any special skills (e.g. Weapon Mastery).

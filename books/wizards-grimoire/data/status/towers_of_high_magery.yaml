@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: Towers of High Magery
+description: |-
+  The most common method of learning magic in the Empire, and even beyond. The individual is packed off to the Towers in Halgar, and their institutions across the Empire. Be it a wealthy family, scholarship, or scrapping through doing part time work making scrolls for the colleges, this is the classic education system for mages.
+stages:
+  - stage: "One: Freshman"
+    cost: 40
+    table: 1
+    effects: |-
+      Gains + 3 Mana\
+      Can fill a single specialist slot with a standard spell of the wizard’s choice. Once chosen cannot be changed.
+  - stage: "Two: Undergraduate"
+    cost: "+60"
+    table: 5
+    effects: |-
+      Gains +6 casting stamina.\
+      Now gains +6 mana (total)
+  - stage: "Three: Graduate"
+    cost: "+60"
+    table: 7
+    effects: |-
+      Graduate Thesis – May select a single standard spell (chosen when purchased) to have written their graduate project on. Gains 1 mana off this spell, to a minimum of 1, non-stacking with any other mana reduction.\
+      Gains + 1 level of casting.

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Midshipman (3)
+subtitle: "2/1"
+description: Counts as 2 for crewing requirements

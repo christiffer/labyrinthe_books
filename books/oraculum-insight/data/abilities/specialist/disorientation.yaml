@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Disorientation"
+stats:
+  Range: "20’"
+  TBLP: 6
+  Duration: "5 Minutes"
+  Immunities: "Stability"
+description: |-
+  The target’s balance and orientation are interfered with, such that they have trouble moving as they are used to unless they have Stability. They suffer –2 DAC for the duration, which cannot reduce DAC below 0. This ability is not cumulative with itself but will stack with abilities such as Curse.

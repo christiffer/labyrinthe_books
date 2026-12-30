@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Lack of Faith"
+stats:
+  Level: "7th (8sp)"
+  Alignment: "Evil"
+  Sphere: "Major Dominion"
+  Range: "20’"
+  Duration: "60 seconds"
+  Gesture: "Point at target"
+  Verbal: "“The spirits at my command are strong, but yours are weak – they will not serve you…”"
+description: |-
+  The target is unable to cast miracles below 8th level for the duration, as the weaker spirits that serve them are driven away, leaving only the most powerful. Each Resistance to Lack of Faith halves the duration and allows miracles of one level lower to be cast – no other resistances apply.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Guidance With Nature"
+stats:
+  Cost: "130pts"
+  T: 8
+  Available To: "Any"
+description: |-
+  As per the Priest ability Divine Guidance but applies to Earthpower, it does not negate any 'leywalker' style restrictions, or similar extrapolations.

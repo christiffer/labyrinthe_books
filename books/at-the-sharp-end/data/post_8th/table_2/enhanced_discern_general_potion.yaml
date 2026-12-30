@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Enhanced Discern General Potion"
+stats:
+  Cost: "40pts"
+  T: 2
+  Available To: "Pathfinder"
+description: |-
+  From Discern General potion – will now give full details on a general potion. For non-standard potions this will only work at the referee’s discretion.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Dirty Fighter
+stats:
+  Cost: 65pts
+  T: 9
+  Available To: Any
+description: |-
+  Grants +6pts of damage from behind. Must have at least 1st level of Backstab, +1 Weapon Mastery, and +1 strength. This does not modify the max damage in any way. This does not stack with the Warrior ability Veteran Fighter.

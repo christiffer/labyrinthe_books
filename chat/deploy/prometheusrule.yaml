@@ -1,0 +1,109 @@
+# The availability indicator (product chat::availability): the share of
+# lookups answered without a server error within 2 seconds; target 99% over
+# 28 days.
+#
+# Outcomes (chat_tool_calls_total, one per request): ok, tool_error and
+# invalid_args are good, since the server answered (an unknown entry or bad
+# arguments are the caller's); server_error and overloaded (the server's
+# concurrency cap, MAX_CONCURRENT_REQUESTS, answered 503) are bad. A good
+# outcome slower than 2 s is bad too. Bad = errors + slow good lookups, so a
+# slow error isn't counted twice. Lookups refused by Traefik's rate limit
+# (middleware.yaml) never reach the server, so they count neither way.
+#
+# Every term ends in `or vector(0)`: a series that doesn't exist yet (no
+# server error since the pods started, say) makes a sum empty, and an empty
+# term would empty the whole sum. The server pre-creates its label sets, but
+# the rules don't rely on that. With no lookups at all the ratios are 0.
+#
+# The 28-day figure isn't recorded here: Prometheus keeps 10 days by default,
+# so a 28d range would silently cover less. The 28-day availability is the
+# external probe's monthly report (chat-report.yml, #510).
+#
+# Alerts are multi-window burn rates (fast: 14.4× the error budget over 1 h and
+# 5 m; slow: 6× over 6 h and 30 m). The homelab's Alertmanager has no
+# receivers yet, so they show in Grafana; the external probe (#510) is what
+# notifies.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: labyrinthe-chat
+  namespace: labyrinthe-chat
+  labels:
+    # kube-prometheus-stack's Prometheus selects rules by this label.
+    release: kube-prometheus-stack
+spec:
+  groups:
+    - name: labyrinthe-chat.sli
+      rules:
+        # Bad lookups: an error outcome, or a good one slower than 2 s. The
+        # duration histogram is filtered on the same outcomes; were it without
+        # an outcome label, `!~` matches every series and slow errors would
+        # count twice (an overcount, never an undercount). `le` is matched
+        # whichever way Prometheus formats 2.0.
+        - record: labyrinthe_chat:lookups_bad:rate5m
+          expr: |
+            (
+              sum(rate(chat_tool_calls_total{namespace="labyrinthe-chat", outcome=~"server_error|overloaded"}[5m]))
+              or vector(0)
+            )
+            + clamp_min(
+              (
+                sum(rate(chat_tool_call_duration_seconds_count{namespace="labyrinthe-chat", outcome!~"server_error|overloaded"}[5m]))
+                or vector(0)
+              )
+              - (
+                sum(rate(chat_tool_call_duration_seconds_bucket{namespace="labyrinthe-chat", outcome!~"server_error|overloaded", le=~"2(\\.0)?"}[5m]))
+                or vector(0)
+              ),
+              0
+            )
+        - record: labyrinthe_chat:lookups:rate5m
+          expr: |
+            sum(rate(chat_tool_calls_total{namespace="labyrinthe-chat"}[5m]))
+            or vector(0)
+        - record: labyrinthe_chat:error_ratio:rate5m
+          expr: labyrinthe_chat:lookups_bad:rate5m / clamp_min(labyrinthe_chat:lookups:rate5m, 1e-9)
+        - record: labyrinthe_chat:error_ratio:rate30m
+          expr: |
+            sum_over_time(labyrinthe_chat:lookups_bad:rate5m[30m])
+            / clamp_min(sum_over_time(labyrinthe_chat:lookups:rate5m[30m]), 1e-9)
+        - record: labyrinthe_chat:error_ratio:rate1h
+          expr: |
+            sum_over_time(labyrinthe_chat:lookups_bad:rate5m[1h])
+            / clamp_min(sum_over_time(labyrinthe_chat:lookups:rate5m[1h]), 1e-9)
+        - record: labyrinthe_chat:error_ratio:rate6h
+          expr: |
+            sum_over_time(labyrinthe_chat:lookups_bad:rate5m[6h])
+            / clamp_min(sum_over_time(labyrinthe_chat:lookups:rate5m[6h]), 1e-9)
+    - name: labyrinthe-chat.alerts
+      rules:
+        - alert: LabyrintheChatErrorBudgetBurnFast
+          expr: |
+            labyrinthe_chat:error_ratio:rate1h > (14.4 * 0.01)
+            and labyrinthe_chat:error_ratio:rate5m > (14.4 * 0.01)
+          labels:
+            severity: critical
+          annotations:
+            summary: Rules in chat is failing lookups fast enough to spend its month's error budget in two days.
+        - alert: LabyrintheChatErrorBudgetBurnSlow
+          expr: |
+            labyrinthe_chat:error_ratio:rate6h > (6 * 0.01)
+            and labyrinthe_chat:error_ratio:rate30m > (6 * 0.01)
+          labels:
+            severity: warning
+          annotations:
+            summary: Rules in chat is failing lookups fast enough to spend its month's error budget in five days.
+        - alert: LabyrintheChatDown
+          expr: sum(up{namespace="labyrinthe-chat", service="labyrinthe-chat"}) < 1 or absent(up{namespace="labyrinthe-chat", service="labyrinthe-chat"})
+          for: 5m
+          labels:
+            severity: critical
+          annotations:
+            summary: No Rules in chat server is up.
+        - alert: LabyrintheChatOneReplica
+          expr: sum(up{namespace="labyrinthe-chat", service="labyrinthe-chat"}) == 1
+          for: 30m
+          labels:
+            severity: warning
+          annotations:
+            summary: Only one Rules in chat replica is up, so a node drain would take lookups down.

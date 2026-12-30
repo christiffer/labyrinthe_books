@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Borders Blessing"
+stats:
+  Level: "3sp"
+  Alignment: "Good"
+  Duration: "24 hours"
+  Range: "Touch"
+  Faith: "Border"
+  Gesture: "Touch targets head"
+  Verbal: "\"Border bless this spirit and watch over him/her in their darkest times\""
+description: |-
+  Grants a goodly recipient a stacking live to minus 12 (doubled if they are a member, including Lay Believer, of the Church of Border). Does not stack with other supernaturally generated live to minus, and if the person performs an evil act (as per Bless) this miracle is lost and they may never benefit from it again.
+
+  It is not a releasable miracle

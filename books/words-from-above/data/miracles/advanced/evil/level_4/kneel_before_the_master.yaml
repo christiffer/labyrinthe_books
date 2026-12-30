@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: "Kneel before the Master"
+stats:
+  Level: "4sp"
+  Alignment: "Evil"
+  Sphere: "Minor Dominion"
+  Range: "20’"
+  Duration: "5 minutes"
+  Gesture: "Lower outstretched hands"
+  Verbal: "“I am the master here, and you will kneel before me!”"
+description: |-
+  This miracle forces the target to drop to their knees if they are of lower level than the caster. This is a Domination Effect, and is removed by a Spiritual Freedom but immunity to Spiritual Mastery does not apply. The target cannot leave their knees for the duration, although they may otherwise act freely.

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Cure Disease"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Mother Nature"
+description: |-
+  1/day one casting of the Cure Disease Evocation grants the recipient Immunity to Disease for 5 minutes. May buy a second innate on table 8.

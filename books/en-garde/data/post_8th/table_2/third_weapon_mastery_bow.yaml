@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "3rd Weapon Mastery Bow"
+stats:
+  Cost: "+40pts"
+  Available To: "Archer"
+description: |-
+  From +2 WM with bow.

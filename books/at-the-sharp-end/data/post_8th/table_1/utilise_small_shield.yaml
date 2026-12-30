@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Utilise Small Shield"
+stats:
+  Cost: "50pts"
+  T: 1
+  Available To: "Any"
+description: |-
+  Allows the character to use small wooden shields of at most 24” in diameter, if they were unable to due to their original Pathfinder class restrictions.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Ears of the Wolf
+stats:
+  Level: 4
+  Range: Touch
+  Gesture: Touch ears
+  Duration: 5 minutes
+  Pre Requisites: Eyes of the Eagle
+  Fields: Forest, Horned Man
+  Verbal: “May the world allow [me/thee] to hear with the ears of a wolf”
+description: |-
+  **Notes:** Target gains Acute Hearing for duration, as per the post 8th tables ability.
+
+  May only be cast upon self, or upon a recipient of the 0 EP evocation “Joining”.

@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Foresight
+prerequisite: You are in the Neuronic bracket.
+description: |-
+  You are shown what the next roll on your current zone's Chance Table will be.

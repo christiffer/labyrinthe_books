@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Phantasmal Nemesis
+stats:
+  Level: 6
+  Colour: Green
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“Feel the terror of viewing your nemesis... Fear!”"
+description: |-
+  **Description:** This induces fear as per the 4 spirit miracle Cause Fear in the target indicated. For the duration, they are stricken by an irrational belief that the caster is a terrifying creature from their nightmares. This will only work on creatures that can perceive fear and thus will not work on undead, elementals or the like.

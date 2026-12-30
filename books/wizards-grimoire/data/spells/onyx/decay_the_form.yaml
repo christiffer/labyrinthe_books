@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Decay the Form"
+stats:
+  Level: 5
+  Colour: "Onyx"
+  Range: "20'"
+  Duration: "5 minutes"
+  Verbal: "“Let your body fade away to nothing as the onyx dragon decays your form”"
+description: |-
+  **Description:** Reduces the target's maximum life by 6/2 (2 hits) per casting. This will stack with itself. Immunity to diminish spirit applies.
+
+  **Expertise:** The first Decay the Form cast on a target causes them to lose 12/4 life (4 hits).

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: The Department of Recoveries and Collections
+officers:
+  - Guild Sire Bartimaeus
+sections:
+  - label: PRE-REQUISITES
+    description: |-
+      Open to anyone able to understand and work for the Empire. Outlaws and individuals Ostracised by the Empire cannot join, or remain members.
+  - label: ETHOS
+    description: |-
+      The Department of Recoveries and Collections are a small department in the inquisition that are responsible for finding, securing and making safe artefacts of power. Their mandate covers Primus but their primary work is done in the Empire of Glass via requests from other Imperial departments or private requests.
+  - label: RESTRICTIONS
+    description: |-
+      Characters cannot be outlawed and cannot gain any benefits while they are outlawed. They must never fail to hand in a dangerous artefact to their employer or if not to an Inquisition office (desk).
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - An Eye for the Unusual 1/day ~ Acts as a one use enhanced evaluate vs an object/relic (e.g. a treasure Indiana jones might want to grab).
+          - Gains well equipped with a dungeon temp (no cards issued) item of a single use standard spell to 6th level, or handbook miracle to 4th.
+          - Tagged and bagged: If returning a "dangerous artefact" to the inquisition that had an ISP value gains 500 grulls per ISP as payment. This must be done at the debrief and the ISP are used in doing this. The guild must have been battle boarded that day to use this.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Gains a second use of an Eye for the Unusual. An Eye for the Unusual may now also be used on active rituals, altars or similar.
+          - You might need this ~ Gains well equipped with 10 power (mana or spirits) of useful scrolls chosen by the ref at the start of the day.
+          - Gains danger sense with regards to approaching/touching/using relics/artefacts based on the object (e.g. anyone touching this suffers a touch of death would trigger danger sense, the unconnected trap that happens to be under it would not).
+          - Tagged and bagged now provides 750 grulls per ISP.
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Now counts as having the relevant “Rec” for an Eye for the Unusual if effected by the relevant powerbase (e.g. Elves cannot count as having rec spirit, but can have rec mana).
+          - Gains a Third use of an Eye for the Unusual.
+          - Can use all three innate an Eye for the Unusual’s on an object and it will act as an Investigation (as the Silver spell) of the relevant power bases.
+          - Well equipped item from basic tier can now be any standard spell or miracle.

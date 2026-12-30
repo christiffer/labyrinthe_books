@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse Of Unliving"
+stats:
+  Level: "8th (10sp)"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "10’"
+  Duration: "Permanent"
+  Gesture: "Point at target"
+  Verbal: "“Spirits of evil at my command I bid thee assail my foe, draw from him the very essence which gives him breath, with this curse I mark thee for unending death, let thy spirit chill and shrink as thy dynamism is let run. Mortal I declare thee marked with the curse of Unliving!”"
+description: |-
+  This miracle reduces the restore life percentage of the victim by 10% permanently, if the target is not immune to curses. This lost percentage can only be regained if the character is blessed by a good witch.
+
+  An 8th level Witch who possesses this miracle may elect to use it as her dying curse in which case it may only be removed by an 8th level goodly Witch and until that point is permanent in duration. If used as a dying curse suffix the verbal with “...Forever!”. Should the Witch spend 25 points on Table 7 the dying curse will then need 3 different goodly witches to each cast a Bless before it is removed.
+
+  This miracle does not stack with itself. i.e. a victim may never be suffering more than 10% restore life chance loss from it at any given time.
+
+  This miracle does not affect the undead.

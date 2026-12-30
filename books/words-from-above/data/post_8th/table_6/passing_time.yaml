@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Passing Time"
+stats:
+  Available To: "Minor Warding Sphere"
+  Cost: "20pts"
+description: |-
+  Reveals to the priest the remaining duration on a Warding Sphere miracle. Range 1”.

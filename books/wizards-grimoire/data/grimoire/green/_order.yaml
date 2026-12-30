@@ -1,0 +1,33 @@
+# Order of the Green spells, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- rain_shower
+- talk_to_fluid
+- drizzles_water_of_life
+- acid_blast
+- clairaudiency
+- unseen_strength
+- water_cannon
+- collection
+- purify_water
+- unseen_ally
+- dargans_water_to_wine
+- lughs_illusionary_armour
+- douse
+- phantasmal_nemesis
+- replicate
+- glamour
+- shimmer
+- acid_strike
+- distortion
+- dessication
+- illusionary_concealment
+- dissolve
+- slippery_grip
+- acid_rain
+- awe
+- acid_stream
+- vanish_animate
+- mass_vanish
+- unseen_killer
+- drown
+- tempests_depths_of_the_ocean

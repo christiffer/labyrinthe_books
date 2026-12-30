@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Facility (Major Sphere)"
+stats:
+  Available To: "Priest with a Major Sphere"
+  Cost: "100pts"
+description: |-
+  The priest takes no damage casting miracles of their Major Sphere, including the appropriate miracle tree. If multiple Major Spheres are owned, this ability must be bought for each independently.

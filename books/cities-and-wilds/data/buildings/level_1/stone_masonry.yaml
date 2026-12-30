@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Stone Masonry
+stats:
+  Creation Cost: 100s, 10 Worked Stone, 5 Timber
+  Output: 1 Worked Stone
+  Special Output: '[X] Worked Stone'
+  Upkeep: 10s, 1 Oil, 1 Unworked Stone
+  Special Costs: '[X] Unworked Stone, 10s, 1 Oil'
+  Toughness: 6
+  Repair Cost: 80s, 5 Worked Stone

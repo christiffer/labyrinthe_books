@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Talk to Elementals
+stats:
+  Level: 8
+  Colour: Grey
+  Range: 20'
+  Duration: 5 Minutes
+  Verbal: "“Mighty elementals / (A), speak to me and relate what thou knowest.”"
+description: |-
+  **Description:** May either be used as a Talk to Element of choice, chosen when cast, or used to speak to all corporeal elementals in the area – that is all those that have taken physical form only, regardless of their type. Caster must choose which version when casting, as verbals indicate.

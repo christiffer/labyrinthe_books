@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Oak Nature
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 5 minutes
+  Pre Requisites: Animate Large Tree
+  Fields: Summer, Forest, Horned Man
+  Verbal: “May the world grant [me/thee] the strength of the Oak”
+description: |-
+  **Notes:** Target gains +1 stacking grade of STR above normal max.\
+  May only be cast upon self, or upon a recipient of the 0 EP evocation “*Joining*”.

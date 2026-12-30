@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Stomach-Lining
+stats:
+  Difficulty Level: 5
+  Cost per dose: 120G
+  Ingredients: Black Feathergrass, Powdered Stirge Egg-Shell
+description: |-
+  When drunk, this extremely unpleasant-tasting potion immediately inflicts 6 tblp, 3 to the
+  abdomen. However for one hour after drinking it the user is completely immune to ingested
+  potions, including poisons - whether beneficial or harmful. Lembas and similar solid food
+  items are halved in efficacy (round down). This can also be learnt as a Healing recipe.

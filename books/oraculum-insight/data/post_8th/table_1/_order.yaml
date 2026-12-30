@@ -1,0 +1,15 @@
+# Order of the Post-8th abilities in this table, as printed. Every file in this
+# folder must be listed here (scripts/generate.sh checks it).
+- potion_allowance
+- neural_foci
+- emotionless
+- recognise_neuronics
+- potion_variety
+- absorbed_empathy_alignment
+- awareness
+- neuronic_focus
+- rejection_of_the_art
+- dedication_to_the_art
+- clear_meditation
+- discern_remaining_neuronic_innates
+- strength_of_body

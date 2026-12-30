@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Knights Armour"
+stats:
+  Cost: "300pts"
+  Available To: "Battlemaster, 1st Class Warrior or 1st Class Cavalier"
+description: |-
+  If wearing Heavy Armour then gains an additional 3 points of Armour Mastery vs. all blows, may not be used with Armoured Defence at this stage.

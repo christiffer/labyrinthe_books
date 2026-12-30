@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Cursed Vengeance"
+stats:
+  Available To: "Evil Witch"
+  Cost: "70pts"
+description: |-
+  Upon the Witches death an evil spirit rises up – It may cast permanent Curse at will, and is only defeated by a Bless from a Goodly Witch or a Hospitaller. Otherwise it will remain for a maximum of 15minutes.

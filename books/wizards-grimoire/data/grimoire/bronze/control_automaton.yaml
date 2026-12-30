@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Control Automaton"
+stats:
+  Level: 12
+  Colour: "Bronze"
+  Range: "10’"
+  Duration: "5 minutes"
+  Verbal: "“By the Might of the Bronze Drake I command you. Hear my voice and follow my commands, I am your master now”"
+description: |-
+  **Description:** This spell acts to control one mindless creature made by magic, typically magical statues, elementals and the like. The creature will do nothing except follow the commands of the caster. It has no control or will of its own, to the extent that it will follow any command given to it by the caster to the best of its talents.
+
+  **Note:** This is a Domination effect, and only works on targets of a resistance level to Thrall lower than the Wizards Skill Level.

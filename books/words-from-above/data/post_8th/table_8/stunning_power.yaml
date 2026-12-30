@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Stunning Power"
+stats:
+  Available To: "Major Sphere Force (May not acquire Focused Aggression)"
+  Cost: "60pts"
+description: |-
+  Non-damaging Force Sphere miracles stun the target for 4 seconds as per a halt or until struck, even if the target was immune to the miracle. This does not apply if the target had no spirit, or those that are racially unaffected by the miracle as opposed to immune (e.g. Halt on an Undead). Immunity to Halt, and similar apply to this. It should be noted however this prevents the use of a warcry against the initial effect unless the target is somehow immune to the halt, or reduces its duration below 2 seconds.

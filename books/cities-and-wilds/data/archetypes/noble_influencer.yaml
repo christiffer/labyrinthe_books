@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Noble Influencer
+prerequisite: You are a Noble.
+description: |-
+  You can generate 1 Influence point as a free action. Do this only once per quarter.

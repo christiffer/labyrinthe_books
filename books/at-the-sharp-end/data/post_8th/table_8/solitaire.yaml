@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Solitaire"
+stats:
+  Cost: "125pts"
+  T: 8
+  Available To: "(1st-class only) Any"
+description: |-
+  If not carrying any permanently supernatural items other than elven enchanted objects, is immune to supernatural sights such as mana sight, spirit sight, elemental sight, neuro-sight. Ability is broken for 15 minutes if character attacks or runs.

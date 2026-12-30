@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+title: Standard Evocation List
+columns: ["", "", "", "", "", ""]
+rows:
+  - ["Control Animal", 1, "Invisibility to Animals", 3, "Neutrality to Plants", 4]
+  - ["Create Water", 1, "Druidic Heal", 3, "Animate Small Tree", 5]
+  - ["Predict Weather", 1, "Speak to Animals", 3, "Cure Disease", 5]
+  - ["Warping", 2, "Speak to Plants", 3, "Gust of Wind", 6]
+  - ["Barkskin", 2, "Resist Cold", 4, "Neutralise Poison", 6]
+  - ["Ensnare", 2, "Wall of Thorns", 4, "Animate Medium Tree", 6]
+  - ["Slow Poison", 2, "Cudgel", 4, "Forest Shift", 7]
+  - ["Trip", 2, "Resist Fire", 4, "Animate Large Tree", 8]
+  - ["Camouflage", 3, "Neutrality to Animals", 4, "Call Lightning", 8]

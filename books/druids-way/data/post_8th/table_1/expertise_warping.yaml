@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Warping"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Keeper of the Winds"
+description: |-
+  1/day one casting of Warping is enhanced so that it will now function on supernatural wooden objects, however after 30 seconds they reassert their normal shape. May buy a second innate on table 8.

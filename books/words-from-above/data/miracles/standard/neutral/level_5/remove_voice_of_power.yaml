@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../../lib/schemas/power.schema.json
+title: Remove Voice of Power
+stats:
+  Level: "5sp"
+  Alignment: "Neutral"
+  Sphere: "Universal"
+  Range: "20’"
+  Duration: "Instant"
+  Gesture: "Point at target"
+  Verbal: "\"Spirit! I command thee be free!\""
+description: |-
+  This miracle cancels any one Voice of Power miracle that is currently affecting the target. It also removes all forms of Halt and Stasis miracles and similar.

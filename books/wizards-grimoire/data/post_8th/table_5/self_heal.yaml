@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Self Heal"
+stats:
+  Available To: "Power Master"
+  Cost: "100pts*"
+description: |-
+  Additional uses of the standard Self Heal ability. Note: this ability is affected by the rules on Total Heal Cap as per a 1st Class Priest.

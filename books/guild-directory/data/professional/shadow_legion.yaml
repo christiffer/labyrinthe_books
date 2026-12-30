@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../../../lib/schemas/guild.schema.json
+title: Shadow Legion
+officers:
+  - Guild Sire Kail
+sections:
+  - label: PRE-REQUISITES
+    description: Be a 1st class/multi-classed Warrior or 1st class/multi-classed published Warrior Subclass.
+  - label: ETHOS
+    description: |-
+      Whether fighting for your own beliefs or the beliefs of others there is a common bond that unites you. Through strength and honour you not only ensure your own survival but the survival of others.
+  - label: RESTRICTIONS
+    description: |-
+      Must follow the Warriors code:
+
+      - Respect each other – the strength of the company aids the strength of the individual. Obey your senior officers and never leave a fallen brother on the battlefield.
+      - Never compromise your dignity, your pride or your beliefs.
+      - Always strive for a fair deal, and when one is made honour it.
+      - Taking any life is done with honour and dignity.
+  - label: Guild Benefits
+    benefits:
+      - tier: Basic
+        requirement: 1st level
+        benefits: |-
+          - Shadow Legion! As war cry 1/day
+          - First Aid: Character gains 15pts of Bandage Curing. As monk loc but requires bandaging not massage.
+          - Improvised Weaponry: 1/day, the character gains the first weapon mastery in a weapon after 30 secs examination of it, lasting for the rest of the day.
+
+          Kail's Gift: Basic tier - all members gain the monk loc skill, stacking with other monk loc and physrepped by bandaging (as per tier 1 of the status), +3/1 guild life (stacking with other Shadow Legion Life), and 'Taking the hit' as per warrior ability 1/day.
+      - tier: Intermediate
+        requirement: 250 points
+        benefits: |-
+          - Battle Training: either +6/2 life or +2 PAC while wearing armour or +1 DAC.
+          - Battle Fury: Coldrage 1/Day
+          - Battle Cry: Whilst using the Shadow Legion War Cry above may also ignore other listed stopping effects for the duration for 6tblp/fx as per Determination.
+
+          **Kail's Gift: Intermediate Tier - all members gain 'Hardened Body' (+1 Innate PAC), Monk Loc from stage one becomes 2/3rds of starting TBLP, life increases to +6/2. Gains a 2nd 'Taking the hit'.**
+      - tier: Advanced
+        requirement: 1,000 points
+        benefits: |-
+          - Advanced Battle Training: 2nd choice from ‘battle training’ above.
+          - Legion’s Blow: 1/Day As per the Sell Sword ability ‘Primal Strike’.
+          - Mercenary Soldier: Gains ONE of the following – chosen at the start of the day:
+            - Additional “Shadow Legion” War Cry as basic tier – and enhanceable as per Intermediate Tier.
+            - Additional ‘Battle Fury’ as above
+            - Medic: Bandaging from Basic Tier is now increased to 36pts of curing which may also cure TBLP.
+
+          Kail's Gift: Advanced Tier - all members gain a second 'Hardened Body' (+2 innate PAC total), their Monk Loc is increased to 3/3rds of the starting TBLP, guild life from this ability increased to 9/3, and a third innate 'Taking the hit'.
+  - label: Guild Statuses
+  - label: LEGIONNAIRE - GUILD STATUS
+    table:
+      columns: [Cost / Table, Status / Stage, Description]
+      widths: [1, 1.4, 3]
+      rows:
+        - - 60 / T1
+          - "**Recruit — Stage 1**"
+          - |-
+            - Improvised Weapon Mastery now grants + 1 mastery in the chosen weapon, not first.
+            - Gains Monk Loc skill, must be phys repped with bandages. Stacks with other monk loc owned. This is added to the monk loc gained from First Aid guild benefits.
+        - - "\\+ 80 / T7"
+          - "**Officer — Stage 2**"
+          - |-
+            - Gains Bandaging skill, as per scout skill.
+            - 1/day can enhance a Battle Cry (guild innate only) so that the determination element no longer costs any life.
+        - - "\\+ 80 / T8"
+          - "**Command — Stage 3**"
+          - |-
+            - Legion’s Blow now inflicts mantic damage rather than magic or spirit.
+            - One Cold rage gained from Shadow Legion is enhanced to act as per an Adrenal Surge.
+  - label: Additional Guild Benefits
+    retained: true
+    table:
+      columns: [Benefit]
+      rows:
+        - - "- Any guild member who wants one may have a permanent Bless, signed onto their character card by Kail. This is a normal Bless and reverses under normal circumstances."
+        - - "- Guild members may have purely physical armour repaired in the guild forge after they travel, without losing a use."
+        - - "- Through guild contracts, every guild member benefits from a crypt if they rebirth."

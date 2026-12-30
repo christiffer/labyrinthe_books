@@ -1,0 +1,10 @@
+# Order of the Warrior Status entries, as printed. Every file in this folder
+# must be listed here (scripts/generate.sh checks it).
+- bildteve_pit_fighter
+- caravan_guard
+- sailor
+- city_militia
+- noble_guard
+- mercenary
+- pledged_to_the_angels
+- the_demons_called

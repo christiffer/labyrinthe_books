@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Pebble Master
+prerequisite: You have Brown as a colour or are a Brown magical creature.
+description: |-
+  You can generate 25 Unworked Stone as a free action once per Main Turn.

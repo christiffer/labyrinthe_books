@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
+columns: [Warlock Specialists]
+rows:
+  - ["+6/2 Stamina"]
+  - [Weapon Mastery]
+  - [Unarmed Combat]
+  - [Proficiency]
+  - [Metal Resistance]
+  - [Chosen of the Dragon]

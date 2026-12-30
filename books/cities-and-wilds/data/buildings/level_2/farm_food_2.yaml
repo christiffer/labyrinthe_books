@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Farm – Food 2
+note: Requires 2 squares (total)
+stats:
+  Creation Cost: +250s from Farm - Food
+  Output: 25 Food, 20 Wastage
+  Upkeep: 20s
+  Toughness: 6
+  Repair Cost: 100s

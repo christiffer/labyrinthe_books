@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Spell Shield"
+stats:
+  Level: 5
+  Colour: Ebony
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Shield my body from magic, great Ebony Drake”"
+description: |-
+  **Description:** This spell prevents any information spell working on the Ebony wizard for the duration of the Spell Shield spell. This includes Detect Magic, but Recognise Mana will still give the normal responses.

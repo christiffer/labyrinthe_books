@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Champion of Faith
+prerequisite: You are in the Priest bracket.
+description: |-
+  The first 3 troops in your party deal spiritual wear.

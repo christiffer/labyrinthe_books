@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Twisted Tree Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Any"
+description: |-
+  When casting the Font or Well of Knowledge evocations they may choose to gain the answers as visions providing that the questions are being asked about a place and the caster is in that place (e.g. What happened here?).

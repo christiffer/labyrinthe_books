@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Life Bloom
+stats:
+  Level: 6
+  Range: Touch
+  Gesture: Touch recipient
+  Duration: 1 hour
+  Pre Requisites: Slow Healing
+  Fields: Spring, Mother Nature
+  Verbal: “Let the essence of life within you flourish and blossom”
+description: |-
+  **Notes:** Creates a spark of life within the recipient. This results in them receiving the benefits of a Druidic Heal should they reach 0 or less tblp or a location falls to 0 or less. This healing occurs after the damage so unless live to minus is owned the person may die on tblp before it triggers.\
+  May only be cast upon self or a recipient of the 0 EP evocation “*Joining*”.

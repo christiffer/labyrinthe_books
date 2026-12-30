@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Talk to Salamander"
+stats:
+  Level: 6
+  Colour: "Red"
+  Range: "N / A"
+  Duration: "5 Minutes"
+  Verbal: "“Mighty Salamander speak to me and tell me what thou knowest”"
+description: |-
+  **Description:** The Salamander will know what has happened within a 20' radius of its flame whilst the flame has been alight.

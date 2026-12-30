@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Yell of Disintegration"
+stats:
+  Cost: "40pts*(Max 3)"
+  Available To: "Samurai"
+description: |-
+  Acts as a Disintegrate (range) spell but is physical in origin, and requires 5 seconds preparation

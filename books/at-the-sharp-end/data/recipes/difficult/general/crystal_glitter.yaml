@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Crystal-Glitter"
+stats:
+  Difficulty Level: 8
+  Cost per dose: "240G"
+  Ingredients: "Diamond Dust, Giant Spider’s Web, Sprite’s Tears"
+description: |-
+  This powdered crystal, when combined with rare herbs, bonds the dust to the skin of all within 20’ when thrown into the air (a glitter phys rep should be thrown into the air, away from the faces of any persons nearby). Once so affected, it is impossible for all targets (including the user) to use any form of Chameleon, Invisibility or similar power for 5 minutes, as the unique properties of the rare crystal mean that it sparkles unnaturally, breaking any such concealment. The dust may be removed by two minutes spent doing nothing bar brushing the body clean, and will only cling to those with physical forms.

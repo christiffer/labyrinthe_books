@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Wall of Wind
+stats:
+  Level: 5
+  Range: 20’
+  Gesture: Point at area where wall will appear
+  Duration: 5 minutes
+  Pre Requisites: Wind Walk (Self)
+  Fields: Spring, Skies, Keeper of the Winds
+  Verbal: “Air rise up and keep my foes at bay!”
+description: |-
+  **Notes:** Raises a translucent wall of buffeting air. The wall will be 20’ long, 20’ high but only 1” thick. It is impossible for anything with a physical component to pass through this wall unless it is a person who is immune to the blue spell Hurricane or they are benefiting from the Ivory glyph Mobility or from a similar effect.

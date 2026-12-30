@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: Stoneskin (Other)
+stats:
+  Level: 3
+  Range: Touch
+  Gesture: Touch target with clenched fists
+  Duration: 5 minutes
+  Pre Requisites: Stoneskin (Self)
+  Fields: Mountains, Father of the World
+  Verbal: “May the strength of the mountains be thine”
+description: |-
+  **Notes:** As per Stoneskin [Self], but may be cast upon a recipient of the 0 EP evocation “Joining”.

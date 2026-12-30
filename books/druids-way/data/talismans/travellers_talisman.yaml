@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Traveller’s Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  The Druid may now use Forest Shift within any natural non built up environment, not just from tree to tree. Additionally Forest Shift takes a maximum of five minutes and this counts as a ‘tree talisman’ for the purposes of buying the ‘Travelling the World Tree’ evocation.

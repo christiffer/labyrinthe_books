@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Shield (Self)"
+stats:
+  Level: 2
+  Colour: Gold
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“May the Golden Drake shield my body”"
+description: |-
+  **Description:** The caster receives +2 Magical Armour Class and +2 Physical Armour Class. This armour can stack with any other magical or physical defence, but not Plate (Self), Plate (Other) or other spells which preclude the stacking of armour. It cannot stack with itself.

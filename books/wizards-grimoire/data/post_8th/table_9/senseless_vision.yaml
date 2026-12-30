@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Senseless Vision"
+stats:
+  Available To: "1st Class 1st Colour Black Wizard, 1st Class 1st Colour Black Warlock"
+  Cost: "200pts"
+description: |-
+  Is unaffected by all supernatural darkness, mists or similar supernatural effects which obscure vision for all within the area of effect. (E.g. NOT Invisibility or Chameleon, but would affect Mystical Fog). This does not grant immunity to effects such as Bedazzle or Shimmer, unless the effect is an area effect.

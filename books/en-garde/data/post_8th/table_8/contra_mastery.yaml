@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Contra Mastery"
+stats:
+  Cost: "90pts"
+  Available To: "1st Class Warrior Subclass"
+description: |-
+  As Counter Mastery but is one weapon versus one different weapon, e.g. warrior uses a bastard sword and their Contra Mastery is against daggers.
+
+  In a change 1st Class Warriors, 1st Class Kensai/Blademasters, 1st Class Monks, and Battlemasters may buy Contra Mastery as many times as desired.

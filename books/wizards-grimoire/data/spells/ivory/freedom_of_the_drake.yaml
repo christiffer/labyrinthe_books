@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Freedom of the Drake
+stats:
+  Level: 6
+  Colour: Ivory
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“I have the strength of my Drake”"
+description: |-
+  **Description:** In most ways as the published ability War Cry. If used within 2 seconds of a listed stopping effect, Freedom of the Drake allows the caster to shrug it off and continue to act normally. Furthermore, the caster becomes immune to that stopping effect for a further 5 minutes. However, this spell may not be used against spiritual or 'mantic stopping effects, except by elves or draves.

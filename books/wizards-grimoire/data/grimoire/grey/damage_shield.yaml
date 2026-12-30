@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: Damage Shield
+stats:
+  Level: 9
+  Colour: Grey
+  Range: Self
+  Duration: 5 Minutes
+  Verbal: "“I call upon the powers of the elements to shield me from the blows of my foes!”"
+description: |-
+  **Description:** This spell reduces the damage done by any solely physical attack by 9pts before other defences are factored in. Against any attack with a magical component only 6pts are taken from the damage before other defensive factors are considered. Spiritual and Earthpower enhanced attacks ignore the defence of this spell. This spell does not stack with any spell which generates armour class, e.g. Plate (S), Shield (O), et cetera. This spell does not stack with itself and only stacks with natural armour class. It does not stack with any form of Distancing, Counter or Contra Mastery or other such numerical damage reductions.

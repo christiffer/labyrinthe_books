@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Neuronic Pulse"
+stats:
+  Range: "10’ radius"
+  TBLP: "9"
+  Duration: "Instant"
+  Immunities: "Repels"
+description: |-
+  All within the radius are flung back 10’ from the caster, in a way similar to Neuronic Flash.

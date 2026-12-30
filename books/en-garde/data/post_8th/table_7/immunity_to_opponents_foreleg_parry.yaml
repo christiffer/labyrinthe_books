@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Immunity to Opponent’s Foreleg Parry"
+stats:
+  Cost: "65pts"
+  Available To: "Monk, 1st Class Warrior"
+description: ""

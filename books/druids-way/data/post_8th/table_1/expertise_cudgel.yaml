@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Expertise Cudgel"
+stats:
+  Cost: "20pts"
+  T: 1
+  Available To: "Any with Chosen Field Forests"
+description: |-
+  1/day one 5 minute (unenhanced) cudgel may be used by anyone, granting them the +1 bonus as well. May buy a second innate on table 8.

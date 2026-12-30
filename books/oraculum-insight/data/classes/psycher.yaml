@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Psycher
+description: |-
+  This class is restricted to Silver Folk only.
+
+  All Silver Folk are naturally adept in the use of mental powers, through long centuries of heredity and forced enhancement by their rulers. Few, however, devote themselves solely to the focus of the mind, since most Silver Folk sate their desire for slaughter and pain from an early age with weapons training. Those elite few who have the self-discipline to restrict themselves to the ways of mental power are rewarded with a subtler and more potent form of death-bringing.
+
+  Psychers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see neuronic class restrictions above).
+tables:
+  - title: Life Points
+    columns: [Level, Total Body, Per Location]
+    rows:
+      - [1, 23, 7]
+      - [2, 24, 7]
+      - [3, 25, 8]
+      - [4, 26, 8]
+      - [5, 27, 9]
+      - [6, 28, 9]
+      - [7, 29, 10]
+      - [8, 30, 10]
+  - columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O in dagger only, Neuronic Penetration x2/level.]
+      - [2, '', Auric Colour at will.]
+      - [3, '', "Detect Possible Neuronic Activity at will\\\nLocational Detect Possible Neuronic Activity at will."]
+      - [4, '', Neuronic Whip x1/2 levels.]
+      - [5, '', Neuronic Flare x1/2 levels.]
+      - [6, '', Mind Bar x1/2 levels; Message x1/level.]
+      - [7, '', Neuronic Blast x1/2 levels.]
+      - [8, '', Domination x1/4 levels.]
+levels_note: A Psycher’s maximum AC is 6. They may only ever wear Light Armour and use a dagger. They may not use shields.
+post_8th: |-
+  - Psychers may not acquire strength as per Wizard.
+  - Psychers are limited to abilities available to neuronic classes.
+  - Psychers may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost due to already having limited innates of the ability. These tables replace the standard active and passive neuronics trees for Psychers.
+post_8th_tables:
+  - title: Active Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuro Balance, 100, 1, At will]
+      - [Artefact Study, 100, 1, At will]
+      - [Neuro-Mastery, 150, 1, At will]
+  - title: Passive Neuronics Tree
+    note: 'Must be bought up in order:'
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Message, 30, 1, At will]
+      - [Mind Bar, 50, 1, At will]
+      - [Detect Lie, 60, 1, At will]
+      - [Detect Inanimate, 80, 1, At will]
+      - [Detect Mind, 40, 1, At will]
+  - title: Psycher Advanced Neuronics
+    note: These need not be bought in order, but can instead be bought as and when desired.
+    columns: [Ability, Cost, Table, No. Uses]
+    rows:
+      - [Neuronic Penetration, 15, 1, 8]
+      - [Neuronic Flare, 45, 1, ∞]
+      - [Neuronic Blast, 35, 1, ∞]
+      - [Neuronic Whip, 40, 1, ∞]
+      - [Neuro-Synaptic Jump, 60, 1, ∞]
+      - [Domination, 60, 1, ∞]
+      - [Psychic Crush, 30, 1, ∞]
+      - [Neuronic Bolt, 75, 1, ∞]
+      - [Neuronic Competence, 30, 2, 2]
+      - [Speed of Thought, 50, 3, At will]
+      - [Neuronic Push, 20, 4, 8]
+      - [Disorientation, 20, 4, ∞]
+      - [Neuronic Stun, 20, 4, 6]
+      - [Neuronic Flash, 35, 7, 6]
+      - [Neuronic Pulse, 55, 7, 3]
+      - [Psychic Spy, 35, 7, 2]
+      - [Memory Death, 75, 7, 4]
+      - [Psychic Cage, 60, 7, 3]
+      - [Psi-Scan, 130, 8, At will]
+      - [Detonate, 25, 8, 2]
+      - [Forget, 40, 8, ∞]
+      - [Fumble, 40, 8, 2]
+      - [Telekinesis, 100, 8, At will]
+      - [Improved Message, 80, 8, At will]
+      - [Vertigo, 50, 8, 2]
+      - [Intellect Fortress, 40, 8, 4]
+      - [Invisibility, 150, 8, At will]
+      - [Probe, 160, 8, At will]
+      - [Neuronic Lance, 50, 8, 4]
+      - [Neuronic Wall, 160, 8, At will]
+      - [Shadowed Mind, 35, 8, 3]
+      - [Neural Purge, 50, 8, 2]
+      - [Neuronic Dart, 10, 9, 6]
+      - [Neuronic Blindness, 60, 9, 2]
+      - [Neuronic Deafness, 60, 9, 2]
+      - [Neuronic Dumbness, 60, 9, 2]
+      - [Psychic Link, 50, 9, 2]
+      - [Displacement, 75, 9, 2]
+      - [Mindspin, 65, 9, 2]
+      - [Network of Pain, 100, 9, 2]
+      - [Neuro-Planar Jump, 110, 9, 3]
+      - [Neuro-Planar Vortex, 150, 9, 4]
+      - [Translocation, 90, 9, 3]
+      - [Neuronic Terror, 75, 9, 3]
+      - [Reap the Psychic Whirlwind, 90, 9, 2]
+      - [Neuronic Disruption, 100, 8+1st-class, ∞]
+      - [Neuronic Overload, 100, 9, 2]
+      - [Sensory Deprivation, 75, 10, 1]
+      - [Mind Over Body, 80, 10, 2]
+      - [Psychic Assault, 80, 10, 2]
+      - [Mental Expansion, 90, 10, 2]
+      - [Neuronic Cluster, 40, 10, 4]
+      - [Neurone Death, 100, 10+1st-class, 1]
+      - [Purity of Mind, 100, 10+1st-class, 2]

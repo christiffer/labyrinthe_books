@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../../lib/schemas/feature.schema.json
+title: Assassin's Eye
+prerequisite: You have the ability Assassin's Eye.
+description: |-
+  Single enemies on the Wilderness map are shown with their toughness displayed.

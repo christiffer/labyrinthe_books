@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Harden the Body"
+stats:
+  Level: 10
+  Colour: "Jade"
+  Range: "Touch"
+  Duration: "5 minutes"
+  Verbal: "“Let verdant power touch your body, where it was weak let it become strong.”"
+description: |-
+  **Description:** Grants the recipient 25% off all bar purely spirit damage.

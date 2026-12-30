@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/stat-entry.schema.json
+title: Dock
+note: Must be in a coastal city
+stats:
+  Creation Cost: 200s, 10 Timber, 5 Worked Stone
+  Special Output: Ship Repair
+  Upkeep: 10s, 1 Timber
+  Special Costs: See Ship Repair Costs
+  Toughness: 8
+  Repair Cost: 180s, 5 Timber

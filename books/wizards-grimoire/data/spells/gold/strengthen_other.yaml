@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strengthen (Other)"
+stats:
+  Level: 6
+  Colour: Gold
+  Range: "Touch"
+  Duration: "5 Minutes"
+  Verbal: "“Feel the power through your limbs, the Drake has strengthened your body to resist your foes”"
+description: |-
+  **Description:** As Strengthen (Self), except that it works on those targets detailed under the Mark Ally spell.
+
+  **Expertise:** May be cast for only 5 mana on allies.

@@ -1,0 +1,28 @@
+- group: Core
+  books:
+    - basic-handbook
+    - evolution-classes
+    - evolution-races
+- group: Class books
+  books:
+    - at-the-sharp-end
+    - druids-way
+    - en-garde
+    - oraculum-insight
+    - wizards-grimoire
+    - words-from-above
+- group: Guilds and faiths
+  books:
+    - divine-guidance
+    - guild-directory
+- group: Source books
+  books:
+    - dominion-of-the-circle
+    - land-of-the-seven-winds
+    - world-of-primus-book-one
+    - world-of-primus-book-two
+    - world-of-primus-book-three
+    - other-realms
+- group: Supplements
+  books:
+    - cities-and-wilds

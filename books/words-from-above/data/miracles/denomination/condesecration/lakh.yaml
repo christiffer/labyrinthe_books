@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Lakh"
+stats:
+  Level: "7th level (8) sp"
+  Alignment: "Evil"
+  Duration: "N/A"
+  Range: "20ft radius"
+  Faith: "Condesecration"
+  Gesture: "Raise hands"
+  Verbal: "\"Dark Spirits empower my voice, Lakh!\""
+description: |-
+  This miracle is also an unholy word, and the final word must be shouted. All within range (except the caster) suffer a Cause Serious to their head. The caster benefits from a Soul’s Hunger miracle for each person effected. An individual can only be harmed by this miracle once each day.

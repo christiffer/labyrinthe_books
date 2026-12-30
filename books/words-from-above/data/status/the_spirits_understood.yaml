@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../lib/schemas/status.schema.json
+title: The Spirits Understood
+description: |-
+  The priest seeks to master the spirits and how they flow, how they function. They understand them and how they function. They then use this knowledge to serve their patrons with greater power.
+stages:
+  - stage: One
+    cost: 80 points
+    table: 1
+    effects: |-
+      Available to any priest\
+      Gains an additional slot for Scriptures of the Faith.\
+      Is Well Equipped with 10 spirits worth of scrolls of standard miracles.\
+      Must be able to read spirit runes, if ever unable to do so then loses the benefits from this status.
+  - stage: Two
+    cost: "+60 points"
+    table: 5
+    effects: |-
+      Gains a second additional Scripture slot.\
+      1/day can re-empower a spirit scroll the priest read in the last minute. This costs spirits equal to half the spirits of the miracle and takes 30 seconds. The re-empowered scroll lasts until the end of the dungeon when it fades.
+  - stage: Three
+    cost: "+100"
+    table: 7
+    effects: |-
+      Now gains three additional Scripture of the Faith slots in total.\
+      Wisdom of the Scriptures now takes as long as it takes to find and read the miracle to gain the reduction. This does not apply to Focussed Wisdom of the Scriptures.
+notes: |-
+  May buy extra innates of Re-Empowering Scrolls at 50 points each max 3, and an extra 10 spirits worth of Well Equipped Scrolls for 75 points, max 2.

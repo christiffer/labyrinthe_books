@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Rites of Nature"
+stats:
+  Cost: "60pts"
+  T: 8
+  Available To: "First Class Druid or High Druid"
+description: |-
+  By performing a 30 second ritual in a Natural Environment making offerings to nature can regain up to X Earthpower. X cannot be more than the user's current table post 8th. The ritual costs 3X in tblp to enact. (e.g. a table 9 Druid could regain up to 9 EP, but doing so would cost 27 life). Usable 1/day.

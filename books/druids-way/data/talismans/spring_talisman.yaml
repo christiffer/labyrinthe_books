@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Spring Talisman"
+stats:
+  Cost: "40 pts"
+  Available to: "Any"
+description: |-
+  Must have Talk to Plants, Control Plants and Neutrality to Plants evocations on list.
+
+  Now regains 1 EP per 15 minutes when in a relaxed (not travelling or active) position within five feet of trees or plants (large and live not just a pot plant). This is not stacking with any form of meditation but is increased by double and triple meditation to a max of 3 per 15 minutes.

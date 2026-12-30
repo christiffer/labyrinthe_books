@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Strengthen (Self)"
+stats:
+  Level: 5
+  Colour: Gold
+  Range: "Self"
+  Duration: "5 Minutes"
+  Verbal: "“Feel the power through my limbs, the Drake has strengthened my body to resist my foes”"
+description: |-
+  **Description:** This increases the resistance level for the purposes of magical and physical effects for the wizard to 10 levels. If the spell is cast after a level-based spell has already affected the wizard then the increase is only to 9 levels of resistance. Note: this does not stack with already raised increases in resistance, or those bought on the post-8th tables – the increase is limited to 9 and 10.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "The Dragon’s Breath – Stage Three"
+stats:
+  Available To: "1st Class Wizard"
+  Cost: "+100pts"
+description: |-
+  From Stage Two. May now use the free spell to cast Advanced spells of up to 3rd level of own colour.

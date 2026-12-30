@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Inquiry"
+stats:
+  Level: 3
+  Colour: "Silver"
+  Range: "20'"
+  Duration: "Instant"
+  Verbal: "“Elements, answer me this…”"
+description: |-
+  **Description:** This allows the wizard to ask one question of all of the surrounding ambient elements of Air, Earth, Fire, Water, Light and Darkness. The elements collectively answer with a phrase of up to 3 words. The subject of the question must be within 20' and the elements are only aware of events that have occurred in their presence. If animate elements (such as Elementals) are present then they may be asked the question, though their answer will depend on their intelligence and they may lie.

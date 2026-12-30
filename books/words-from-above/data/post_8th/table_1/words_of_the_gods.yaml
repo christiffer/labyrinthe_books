@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Words of the Gods"
+stats:
+  Available To: "Any"
+  Cost: "40pts"
+description: |-
+  Allows the priest to slightly change their verbals to call upon their deity or patron. The miracle must still be obvious and close to the published verbal.

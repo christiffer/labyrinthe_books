@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../../../../lib/schemas/power.schema.json
+title: "Curse To Smell"
+stats:
+  Level: "3sp"
+  Alignment: "Evil"
+  Sphere: "Witchcraft"
+  Range: "10’"
+  Duration: "Until blessed or 15 mins"
+  Gesture: "Point at target"
+  Verbal: "“May the dark spirits inflict thee with unbearable odour!”"
+description: |-
+  This afflicts the target with a spiritual odour only discernible by his allies. This causes the loss of 1 point of dexterity armour class as eyes water and the senses are assailed, affecting all those within line of sight of or 100’ of the target. This miracle does not actually cause any disbenefit for the target who has been so cursed, other than his allies not being very keen to be near him! Should a character within the radius make use of the Sniff or Locational Sniff ability the acrid smell disrupts further use of the Sniff ability for that adventure. If the character uses a perfume or scent potion to try and negate the smell it mixes in such a fashion that he is also now affected by the miracle. If the target was not Immune to Curses then he begins to smell affecting those indicated above. If one of the secondary victims listed above is immune to curses then they still suffer the penalties, even if an Elf, Faerie, Drave or similar spirit less being, immunity to olfactory attacks is required.

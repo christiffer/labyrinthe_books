@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../lib/schemas/power.schema.json
+title: "Eagle Talisman"
+stats:
+  Cost: "30 pts"
+  Available to: "Any"
+description: |-
+  The Eyes of the Eagle evocation now allows the caster to observe the area for 2 minutes as well as hear any sound as if they were present and move around the area at half speed. When benefitting from a Wind Walk evocation cast on self they are not limited in the amount they can carry.

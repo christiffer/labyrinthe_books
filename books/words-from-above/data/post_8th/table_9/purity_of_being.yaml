@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Purity of Being"
+stats:
+  Available To: "ALL"
+  Cost: "100pts"
+description: |-
+  The Priest gains one Resistance to Avenging Spirit, Immunity to Dying Curses and other dying effects, as per the standard tables resistances. If the priest ever deliberately inflicts damage in any way, whether by blow, by miracle or by any other means, this ability is lost and the points wasted.

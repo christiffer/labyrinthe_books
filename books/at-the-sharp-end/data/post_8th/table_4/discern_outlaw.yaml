@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../lib/schemas/power.schema.json
+title: "Discern Outlaw"
+stats:
+  Cost: "50pts"
+  T: 4
+  Available To: "Pathfinder, Assassin, Thug, Spy, anyone with Military Scout Tendency"
+description: |-
+  A physical informational effect, this requires 10 seconds study of the target and reveals whether they are outlawed or not.

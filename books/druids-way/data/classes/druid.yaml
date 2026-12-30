@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Druid
+description: |-
+  The Druid is the most common class for Earthpower users. There are many variations of Druid available which are detailed later in this book. They are all capable of bending and manipulating the natural environment and those in it, to aid them and their allies. Druids have 4 Earthpower per level.
+
+  Humans, Alfar, ½ Elves and ½ Draves, and Ratfolk may be Druids.
+at_8th:
+  life: 39/15
+  life_race: Human
+  power: {earthpower: 32}
+  max_ac: 7
+  armour: No metal (Soft or Stiff Leather)
+  shield: Any
+  weapon_skills: [O, U, H, E, B, First Weapon Mastery in one O Class weapon]
+  abilities:
+    - Recognise Earthpower
+    - Tell Direction
+    - Tell Time
+    - Tell Plant Type
+    - Immunity to Blesses and Curses
+    - Tell Wounds
+    - Tell Animal Type
+    - Read Tracks
+    - Tell Disease
+    - Stop Bleeding
+    - Tell Poison
+  notes:
+    - 'For what the abilities do, see [Druid Skills](#druids-way:druid-skills-1st-to-8th).'
+tables:
+  - title: Human Life Points
+    by_level: true
+    columns: [Level, Total Body, Per Location, EP]
+    rows:
+      - [1, 25, 8, 4]
+      - [2, 27, 9, 8]
+      - [3, 29, 10, 12]
+      - [4, 31, 11, 16]
+      - [5, 33, 12, 20]
+      - [6, 35, 13, 24]
+      - [7, 37, 14, 28]
+      - [8, 39, 15, 32]
+  - title: Skills and Abilities
+    by_level: true
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O skill, "Rec EP\\\nTell Direction\\\nTell Time\\\nTell Plant Type\\\nImm Bless/Curse"]
+      - [2, H or E skill, Tell Wounds]
+      - [3, H or E skill, "Tell Animal Type\\\nRead Tracks"]
+      - [4, "\\-", "\\-"]
+      - [5, B skill, "Tell Disease\\\nStop Bleeding"]
+      - [6, "\\-", "\\-"]
+      - [7, "\\-", Tell Poison]
+      - [8, First Weapon Mastery in one O Class weapon., "\\-"]

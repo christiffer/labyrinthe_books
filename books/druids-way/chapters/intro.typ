@@ -1,32 +1,20 @@
-#import "/books/lib/components.typ": titled-table
+#import "/books/lib/components.typ": class-entry
 #import "/books/lib/markdown.typ": prose
 
-// The prose (text/intro*.md) and tables (data/classes/) interleave in the
-// source's order.
+// Each class is its class file (data/classes/), with its armour rules and
+// specialist skills (text/intro_*_armour.md) passed as the entry's body.
 #let md(name) = prose(read("../text/" + name + ".md"))
-#let data-table(name) = titled-table(yaml("../data/classes/" + name + ".yaml"))
+#let class(name) = class-entry(
+  yaml("../data/classes/" + name + ".yaml"),
+  body: md("intro_" + name + "_armour"),
+)
 
 = Introduction
 
 #md("intro")
 
-== Druid
+#class("druid")
 
-#md("intro_druid")
-#data-table("druid_life")
-#data-table("druid_skills")
-#md("intro_druid_armour")
+#class("high_druid")
 
-== High Druid
-
-#md("intro_high_druid")
-#data-table("high_druid_life")
-#data-table("high_druid_skills")
-#md("intro_high_druid_armour")
-
-== Forest Guardian
-
-#md("intro_forest_guardian")
-#data-table("forest_guardian_life")
-#data-table("forest_guardian_skills")
-#md("intro_forest_guardian_armour")
+#class("forest_guardian")

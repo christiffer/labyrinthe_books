@@ -13,9 +13,34 @@ description: |-
 
   Unlike most neuronic classes they do not suffer emotion restrictions, nor are they required to be lawful. Indeed the only restrictions they have are with regards to potions and armour use.
 
-  Awakeners gain the following powers by level:
+  Awakeners have the following powers:
+at_8th:
+  life: 37/14
+  max_ac: 7
+  armour: Light
+  shield: "No"
+  weapon_skills: [O, E, H]
+  abilities:
+    - Detect Possible Neuronic Activity @will
+    - Recognise Neuronics
+    - Neuronic Penetration 8/day
+    - Psychic Guide @will
+    - Artefact Study @will
+    - Precognition 2/day
+    - Detect Lie 4/day
+    - Detect Mind @will
+    - Neuronic Invisibility 2/day
+  skills:
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 4}
+    - {choose: Standard skill, level: 2}
+  specialist_skills: choose 1 Weapon Specialist skill from the list below
+  notes:
+    - |-
+      These skill levels are for a new 8th-level character (see [Standard Scout Skills](#at-the-sharp-end:standard-scout-skills) for how a skill level is counted). Where a skill requires another, the requirement must be met when the skill is gained.
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location]
     rows:
       - [1, 23, 7]
@@ -27,6 +52,7 @@ tables:
       - [7, 35, 13]
       - [8, 37, 14]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Scout Ability, Neuronic Ability]
     rows:
       - [1, O, '', Detect Possible Neuronic Activity at will]

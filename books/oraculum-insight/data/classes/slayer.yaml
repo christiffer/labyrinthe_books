@@ -5,9 +5,25 @@ description: |-
 
   Silver Folk are very destructive and malign by nature, so it comes as no surprise to discover that some of their race seek to combine their race’s natural talent for mental harm with a martial path.
 
-  Silver Folk Slayers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see [neuronic class restrictions](#neuronic-class-restrictions) above).
+  Silver Folk Slayers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see [neuronic class restrictions](#oraculum-insight:neuronic-class-restrictions) above).
+at_8th:
+  life: 43/15
+  dexterity_ac: 3
+  max_ac: 8
+  armour: Light
+  shield: Any
+  weapon_skills: [O, U, H, E, B, MP]
+  abilities:
+    - Auric Colour 8/day
+    - Neuronic Penetration 8/day
+    - Reactions 4/day
+    - Mastery 4/day
+    - Disorientation 4/day
+    - Neuro-Mastery 2/day
+  specialist_skills: 'choose 2 Warrior specialist skills (see [Warrior Specialist Skills](#en-garde:warrior-specialist-skills-chapter) in *En-Garde*)'
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 25, 8, 0]
@@ -19,6 +35,7 @@ tables:
       - [7, 40, 14, 3]
       - [8, 43, 15, 3]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O & U skill, Auric Colour x1/level]

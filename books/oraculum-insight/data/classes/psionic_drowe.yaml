@@ -4,8 +4,24 @@ description: |-
   The Psionic Drowe is a racial throwback to the days when Drowe were all naturally neuronic. Their neuronic powers have been developed at the cost of all other abilities. One of the characteristics of these creatures is their obviously underdeveloped physical condition, even for a Drowe.
 
   Psionic Drowe have handbook Drowe innates and abilities. Psionic Drowe have the standard restrictions on potion consumption, additionally, they may eat as many lembas as they may drink cure potions. However they have no restriction on the number of lembas that may be eaten in a 15 minute period.
+at_8th:
+  life: 29/9
+  max_ac: 6
+  armour: Light
+  shield: "No"
+  weapon_skills: [O skill in dagger only]
+  abilities:
+    - Auric Colour @will
+    - Neuronic Penetration 16/day
+    - Neuro Balance @will
+    - Mind Bar @will
+    - Neuronic Flash 8/day
+    - Artefact Study @will
+    - Neuro Mastery @will
+    - Neuro-Synaptic Jump 4/day
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location]
     rows:
       - [1, 22, 7]
@@ -17,6 +33,7 @@ tables:
       - [7, 28, 9]
       - [8, 29, 9]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O Skill in Dagger Only, Auric Colour at will]

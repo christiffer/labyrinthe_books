@@ -4,8 +4,30 @@ description: |-
   The Seer is a neuronicist who uses mental powers for information gathering and detection. Their powers are subtle and rarely suitable for combat, but they have a powerful capacity for knowledge.
 
   Seers are always Human and lawful.
+at_8th:
+  life: 39/15
+  max_ac: 7
+  armour: Light
+  shield: "No"
+  weapon_skills: [O skill in dagger only]
+  abilities:
+    - Auric Colour @will
+    - Detect Possible Neuronic Activity
+    - Clairvoyance 8/day
+    - Artefact Study @will
+    - Message @will
+    - Immunity to Bless/Curse (All forms)
+    - Precognition 4/day
+    - Detect Lie @will
+    - Neuronic Penetration 8/day
+    - Improved Message @will
+    - Psi-Scan 8/day
+    - Half Damage Incoming Neuronics
+    - Probe 2/day
+    - Major Precognition 2/day
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location]
     rows:
       - [1, 25, 8]
@@ -17,6 +39,7 @@ tables:
       - [7, 37, 14]
       - [8, 39, 15]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O skill in Dagger only, "Auric Colour at will\\\nDetect Possible Neuronic Activity"]

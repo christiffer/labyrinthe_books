@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.29 · December 2026**
+**Working draft 0.30 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-three draft proposals await review.
+Eighty-four draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -119,7 +119,7 @@ Eighty-three draft proposals await review.
 | NR-0046 | Foreleg Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0047 | Accuracy | En-Garde | Draft | 3 | Pending | — |
 | NR-0048 | Shadowing and Tracking | En-Garde | Draft | 1 | Pending | — |
-| NR-0049 | Perception and Supernatural Perception | En-Garde | Draft | 1 | Pending | — |
+| NR-0049 | Perception and Supernatural Perception | En-Garde; At the Sharp End | Draft | 2 | Pending | — |
 | NR-0050 | Recognise abilities — susceptibility | Basic Handbook | Draft | 1 | Pending | — |
 | NR-0051 | Recognise Mana | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0052 | Recognise Spirit | Words From Above | Draft | 1 | Pending | — |
@@ -134,7 +134,7 @@ Eighty-three draft proposals await review.
 | NR-0061 | Facility with Armour | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0062 | Rages — magical damage | En-Garde | Draft | 2 | Pending | — |
 | NR-0063 | Salmon Leap — Jump (Self) wording | The Druids Way | Draft | 1 | Pending | — |
-| NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire | Draft | 2 | Pending | — |
+| NR-0064 | Chameleon (Self) — duration and termination | The Wizards Grimoire; At the Sharp End | Draft | 3 | Pending | — |
 | NR-0065 | Default ability duration — 5 minutes | Basic Handbook | Draft | 1 | Pending | — |
 | NR-0066 | Telekinesis — weapon restriction | Oraculum Insight | Draft | 1 | Pending | — |
 | NR-0067 | Touch of Death — corpse and permanent death clarification | Basic Handbook | Draft | 1 | Pending | — |
@@ -154,6 +154,7 @@ Eighty-three draft proposals await review.
 | NR-0081 | Wizards Grimoire review (23–24 December) | The Wizards Grimoire; cross-book | Draft | 1 | Pending | — |
 | NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 1 | Pending | — |
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
+| NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -199,6 +200,8 @@ The following sections match all 18 book folders in the repository's current boo
 ### Basic Handbook
 
 Target: `books/basic-handbook/`
+
+**Cross-book threshold decision:** See NR-0084 review point 31 for the increased post-8th table thresholds (Table 1 remains 0; Tables 2–12 use 201, 251, 276, 451, 601, 651, 1001, 1501, 3001, 5251 and 7501). Align the Basic Handbook and all books after approval.
 
 #### NR-0050 — Recognise abilities — susceptibility
 
@@ -1377,6 +1380,491 @@ By means of rigorous training, the warrior may learn greater agility in combat, 
 
 **Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
 
+#### NR-0084 — At the Sharp End review (24–30 December 2026)
+
+**Draft · Revision 1 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 30 December 2026. Source: *At-the-Sharp-End-Review-Notes-v1.docx*, completed 49-point decision register (published edition 26.12.17; baseline GitHub main 059fbbd387a92d0ba2f7d168591f4643f8d37671). 45 new findings agreed, two existing proposal alignments (points 36 and 38), two existing open issues (points 30 and 49). Reviewer agreement is not formal Labyrinthe Club approval. Unremarked proposals were treated as agreed under the exception-only feedback approach. Retain all unaffected rules, costs, availability, metadata, prerequisites and exceptions. The affected current wording or field is shown before the clean agreed replacement or implementation direction.
+
+##### Review point 1 — Leywalker multiclassing
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#leywalker); [Related source](https://christiffer.github.io/labyrinthe_books/druids-way/intro.html#leywalker))
+
+If the Leywalker has not found such a spot for whatever reason, they may not cast evocations of over half their level, and take twice the normal casting damage in tblp.
+
+**Agreed wording / implementation direction**
+
+If the Leywalker has not found such a spot for whatever reason, they may not cast evocations of over half their level, and take twice the normal casting damage in TBLP. If a Leywalker multiclasses to another Druid class, they lose the requirement to find ley lines to use their EP.
+
+##### Review point 2 — Hanot protective clothing
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#hanot-beggar); [Related source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#trusty-old-weapon))
+
+Such protective clothing is considered Trusty and Old as per the post 8th tables.
+
+**Agreed wording / implementation direction**
+
+The Hanot begins each dungeon with a new set of protective clothing. This clothing is immune to Shatter, Rust, Melt, Disintegrate, Warp and similar effects as if supernatural until the end of the dungeon.
+
+##### Review point 3 — Hanot resistance bonus
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#hanot-beggar))
+
+Hanot Beggars gain one level of resistance for each Kallah caste beggar on the adventure from their city’s Kallah due to the power the Kallah have over their less individual colleagues.
+
+**Agreed wording / implementation direction**
+
+Hanot Beggars gain one additional level of resistance for each Kallah Beggar from their own city present on the adventure. This bonus varies as the number of such Kallah Beggars present changes.
+
+##### Review point 4 — Kallah Improved Message vulnerability
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#kallah-beggar); [Related source](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#improved-message))
+
+A Kallah Beggar can ‘Improved Message’ another Kallah Beggar of his own city at will, for 1 tblp by looking into the eyes of a Hanot Beggar. This is a neuronic power, and both Hanot and the Kallah must be vulnerable to neuronics at the time of use.
+
+**Agreed wording / implementation direction**
+
+At will, a Kallah Beggar may spend 1 TBLP to use Improved Message on another Kallah Beggar from their own city by looking into the eyes of a Hanot Beggar. This is a neuronic power, and the sending Kallah, Hanot intermediary and receiving Kallah must all be vulnerable to neuronics at the time of use.
+
+##### Review point 5 — Artificer racial armour progression
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#artificer))
+
+Ggrutuck use the life scale below, and Dwarves have life as a Dwarven Pathfinder.
+
+**Agreed wording / implementation direction**
+
+Dwarven Artificers use the Dwarven Pathfinder life scale and gain the Bonus PAC progression shown for Artificers instead of Dexterity AC.
+
+##### Review point 6 — Kallah life scale mismatch
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#kallah-beggar); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/appendices.html#appendix-one-life-scales-and-class-variations))
+
+Class: 5th 34/12; 7th 39/14. Appendix: 5th 35/12; 7th 40/14.
+
+**Agreed wording / implementation direction**
+
+Align the appendix with the class table: 5th level 34/12; 7th level 39/14. All other levels unchanged.
+
+##### Review point 7 — Ggrutuck Artificer life scale mismatch
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#artificer); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/appendices.html#appendix-one-life-scales-and-class-variations))
+
+Class: level 1, 26/10. Appendix: Ggrutuck Artificer, 26/9.
+
+**Agreed wording / implementation direction**
+
+Align the appendix with the class table: 1st level 26/10.
+
+##### Review point 8 — Introduction edition wording
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/intro.html#introduction))
+
+As this is the 3rd Edition of the At the Sharp End some of the originally produced rules and skills that have been in play for a few years have now been altered.
+
+**Agreed wording / implementation direction**
+
+This edition supersedes earlier published versions of the scout rules and skills.
+
+##### Review point 9 — Read Glyphs and the Rogue exception
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#read-glyphs); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#rogue))
+
+As with read languages, you must actually be able to read the glyphs yourself.
+
+**Agreed wording / implementation direction**
+
+Unless exempted by a class or other ability, such as the Rogue, the player must actually be able to read the glyphs in real life.
+
+##### Review point 10 — Climber: ceilings are an exception
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#climber))
+
+If skill level is at least 6th may use it to climb across ceilings as well. Assisted Climb allows the user to move along non-overhanging surfaces at zombie speed, provided they have at least 3-limb contact with the surface.
+
+**Agreed wording / implementation direction**
+
+Assisted Climb allows the user to move along non-overhanging surfaces at zombie speed, provided they have at least three limbs in contact with the surface. At skill level 6 or above, the user may also use Assisted Climb on ceilings.
+
+##### Review point 11 — Tolerance calculation and floor
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#tolerance))
+
+Kick-out from potions is reduced by 1 pt in every 6 per skill level possessed.
+
+**Agreed wording / implementation direction**
+
+Damage from potion kick-out is reduced by one sixth of the original damage for each skill level possessed, rounding the total reduction up to the nearest whole point, to a minimum of zero damage. At six or more skill levels the character is immune to damage from potion kick-out; non-damaging effects are halved in effect or duration, and any kick-out effect which would have caused death instead causes unconsciousness for one hour.
+
+##### Review point 12 — Read Glyphs casting-level exception
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#read-glyphs); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#rogue))
+
+Their casting level for purposes of damage calculation is taken to be their skill level in Read Glyphs.
+
+**Agreed wording / implementation direction**
+
+Their casting level for damage calculation is taken to be their skill level in Read Glyphs, unless their class specifies a different casting level, such as the Rogue. Any applicable racial modifiers also apply.
+
+##### Review point 13 — Boleq Manufacture cost unit
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#boleq-manufacture))
+
+Three Boleqs may be made each week by the pathfinder, and it costs 200 grulls to manufacture.
+
+**Agreed wording / implementation direction**
+
+The scout may manufacture up to three Boleqs each week, at a cost of 200 grulls per Boleq.
+
+##### Review point 14 — Healing Facility rounding
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#healing-facility))
+
+the scout receives 4 tblp in curing for every 3 tblp normally cured.
+
+**Agreed wording / implementation direction**
+
+The scout gains one additional TBLP of curing for every complete three TBLP normally cured.
+
+##### Review point 15 — Skill availability and prerequisites
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#skill-availabilities-by-class))
+
+An X indicates that a skill is not available to that class as a standard or specialist 1st-8th skill. If there is no X, the skill may be chosen.
+
+**Agreed wording / implementation direction**
+
+A blank cell indicates that the skill is available at 1st–8th level, subject to all stated prerequisites. An X indicates that the skill is unavailable.
+
+##### Review point 16 — Tomb Robber: Enhanced Trap-Wary
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/tendencies.html#tomb-robber); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#trap-wary))
+
+If this is already possessed, the user takes no damage at all from a damaging area effect, rather than half-effect.
+
+**Agreed wording / implementation direction**
+
+If Trap-Wary is already possessed, when successfully using Trap-Wary the user takes no damage from a damaging area effect, rather than half-effect.
+
+##### Review point 17 — Ninja: one of the two glyph skills already known
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/tendencies.html#ninja))
+
+If both these skills are already possessed gains +3 skill levels [max 12] in read languages and read glyphs skills.
+
+**Agreed wording / implementation direction**
+
+Gains Read Languages and Read Glyphs at 6th skill level. If both skills were already possessed before purchasing the tendency, instead gains +3 skill levels in each, to a maximum of 12. If only one or neither skill was possessed, the +3 skill level bonus does not apply. Retain any existing skill level above 6.
+
+##### Review point 18 — Potion manufacture: success cap
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#potion-making))
+
+5 in 10 maximum. To this chance, add the maker’s skill level, and take away the difficulty level of the potion.
+
+**Agreed wording / implementation direction**
+
+The chance of successfully manufacturing a batch of potions is 5 plus the maker’s skill level, minus the recipe’s difficulty level, out of 10, to a maximum of 10 in 10.
+
+##### Review point 19 — Simple recipes and restricted users
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#simple-recipes); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#potion-making))
+
+These potions can be used by any person, in the normal way.
+
+**Agreed wording / implementation direction**
+
+These potions can be used in the normal way, subject to the usual potion restrictions.
+
+##### Review point 20 — Venom 8 Antidote absorption
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#venom-8-antidote))
+
+stays in system for 1 hour and negates first incoming poison of up to eight grades of intensity.
+
+**Agreed wording / implementation direction**
+
+If drunk in advance, remains in the system for one hour and negates up to eight grades of damaging poison across incoming doses, as per Antidote Venom.
+
+##### Review point 21 — Difficult recipe limits and Poisoner
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#difficult-recipes); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/tendencies.html#poisoner))
+
+not more than one for every 300 points post 8th level may be learnt, except for herbalists (those with the Herbalist tendency), who have no restrictions. / Poisoner: Is not limited on the frequency of poison recipes – i.e. is not limited to one per 300pts.
+
+**Agreed wording / implementation direction**
+
+No more than one difficult recipe may be learnt for every 300 points post-8th level, except by characters with the Herbalist tendency, or characters with the Poisoner tendency when learning poison recipes. Apply the same exception to on-dungeon difficult recipes.
+
+Reconcile the Poisoner exception in the on-dungeon difficult recipe and Traitor’s Breath entries where applicable.
+
+##### Review point 22 — Blade Deafness prerequisite exception
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#blade-deafness); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#difficult-recipes))
+
+requires 8th level skill in making either Poisons or General and 4th level skill in making the other to learn. It is manufactured using the Make Poisons skill level.
+
+**Agreed wording / implementation direction**
+
+Requires 8th level skill in making either Poisons or General and 4th level skill in making the other to learn. It is manufactured using the Make Poisons skill level, even if this is only 4th level. This is an exception to the usual requirement of 8th-level making skill in the recipe’s category. For example, at Make Poisons 4 the chance of successfully manufacturing Blade Deafness is 5 + 4 − 8 = 1 in 10 before any modifiers.
+
+##### Review point 23 — Regenerative Elixir missing locational quantity
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#regenerative-elixir))
+
+the user regenerates 1 tblp and to the most injured location every 5 minutes.
+
+**Agreed wording / implementation direction**
+
+The user regenerates 1 TBLP and 1 point of locational damage to the most injured location every five minutes.
+
+##### Review points 24–29 — Potion appendix costs and batch size
+
+Costs in grulls; batch costs are for the maximum batch size.
+
+**Current wording / fields** ([Appendix Two](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/appendices.html#appendix-two-potion-making-costs-and-batches))
+
+| Recipe | Category | Diff. | Batch max | Temp. batch | Perm. dose | Perm. batch |
+|---|---|---:|---:|---:|---:|---:|
+| 24. Numbing Elixir | Simple | 5 | 3 | 180 | 90 | 270 |
+| 25. IV8 | Average | 7 | 2 | 320 | 240 | 480 |
+| 26. Ingestive Nerve Venom | Average | 6 | 2 | 320 | 240 | 480 |
+| 27. Embalming Fluid | Difficult | 10 | 1 | 300 | 900 | 900 |
+| 28. Catalyst | Average | +1 | 2 | +40 | +60 | +120 |
+| 29. Virulent Poison | Difficult | +3 | 3 | +600 | +300 | +900 |
+
+**Agreed wording / replacement rows**
+
+| Recipe | Category | Diff. | Batch max | Temp. batch | Perm. dose | Perm. batch |
+|---|---|---:|---:|---:|---:|---:|
+| 24. Numbing Elixir | Simple | 5 | 3 | 240 | 120 | 360 |
+| 25. IV8 | Average | 7 | 2 | 200 | 150 | 300 |
+| 26. Ingested Nerve Venom | Average | 6 | 2 | 240 | 180 | 360 |
+| 27. Embalming Salve | Difficult | 10 | 1 | 600 | 900 | 900 |
+| 28. Catalyst | Average | +1 | 2 | +80 | +60 | +120 |
+| 29. Virulent Poison | Difficult | +2 | 3 | +600 | +300 | +900 |
+
+- **24.** [Numbing Elixir](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#numbing-elixir).
+- **25.** [IV8](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#ingestive-venom-8).
+- **26.** [Ingested Nerve Venom](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#ingested-nerve-venom).
+- **27.** [Embalming Salve](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#embalming-salve).
+- **28.** [Catalyst](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#catalyst).
+- **29.** [Virulent Poison](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#virulent-poison).
+
+Treat the recipe costs as authoritative. A temporary batch costs two-thirds of the permanent batch. Virulent Poison is an exception to the normal difficult-recipe batch limit: it retains the underlying venom’s maximum batch size of three, with +2 difficulty and +300 grulls per permanent dose. Align the appendix title of Ingested Nerve Venom and Embalming Salve to the recipes.
+
+##### Review point 30 — Sweet Dreams: missing ingredients
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#sweet-dreams); [Related source](https://github.com/christiffer/labyrinthe_books/issues/84))
+
+Ingredients: [empty]
+
+**Decision — carry forward existing issue; no rule change proposed**
+
+Leave ingredients outstanding pending confirmation. Do not invent a recipe or open a duplicate issue.
+
+##### Review point 31 — Table thresholds conflict with the Basic Handbook
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#table-2-201pts); [Related source](https://christiffer.github.io/labyrinthe_books/basic-handbook/post_8th.html#table-thresholds))
+
+Table 2 (201pts), Table 3 (251pts), Table 4 (276pts), Table 5 (451pts), Table 6 (601pts), Table 7 (651pts), Table 8 (1001pts), Table 9 (1501pts), Table 10 (3001pts), Table 11 (5251pts), Table 12 (7501pts).
+
+The Basic Handbook currently lists Table 1 at 0, then 200, 250, 275, 450, 600, 650, 1000, 1500, 3000, 5250 and 7500 for Tables 2–12.
+
+**Agreed wording / implementation direction**
+
+All books must use the increased thresholds: Table 2 (201pts), Table 3 (251pts), Table 4 (276pts), Table 5 (451pts), Table 6 (601pts), Table 7 (651pts), Table 8 (1001pts), Table 9 (1501pts), Table 10 (3001pts), Table 11 (5251pts), Table 12 (7501pts). Align Basic Handbook and all other books, including examples and internal cross-references, to these thresholds.
+
+Table 1 remains 0 points. Align all table headings, purchasing thresholds, examples (including Ninja and Tinker), and cross-references across every affected book; do not change unrelated ability costs or other point requirements. This is the master cross-book threshold decision.
+
+##### Review point 32 — +2 Maximum AC total
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#2-maximum-ac); [Related source](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#2-max-ac))
+
+From +1 Maximum AC: Increases the character’s maximum armour class by +2 from +1 maximum.
+
+**Agreed wording / implementation direction**
+
+From +1 Maximum AC: Increases the character’s maximum armour class by a further 1, to +2 in total above their original maximum armour class. Maximum AC cannot exceed 12.
+
+##### Review point 33 — Herbal Infusion eligibility
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#herbal-infusion); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/tendencies.html#herbalist))
+
+Anyone with 8 levels in Make Healing or Make General, or with the Poisoner tendency. Herbalists and Poisoners may buy this ability at half cost.
+
+**Agreed wording / implementation direction**
+
+Available to anyone with at least eight skill levels in either Make Healing or Make General, or anyone with the Herbalist or Poisoner tendency. Herbalists and Poisoners may buy this ability at half cost.
+
+##### Review point 34 — Mercenary Alchemist: potion skill prerequisite
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#mercenary-alchemist); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#thug))
+
+Available To: Any. Whilst on adventure may make daily temporary potions, at no grull cost.
+
+**Agreed wording / implementation direction**
+
+Whilst on adventure, a character possessing the appropriate potion-making skill may make daily temporary potions at no grull cost. This ability does not grant potion-making skills or override class restrictions on potion making.
+
+##### Review point 35 — Locational Sniff: sensory range
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#locational-sniff))
+
+Effectively this means that when the character uses the ability by declaring ‘Locational Sniff’ all creatures within hearing should indicate their broad race category and location.
+
+**Agreed wording / implementation direction**
+
+When the character declares ‘Locational Sniff’, all creatures within 60 feet that can be smelt by the ability must indicate their broad race category and location. Existing exceptions for creatures without an odour and creatures which cannot be smelt are unchanged.
+
+##### Review point 36 — Perception reciprocal check (existing NR-0049)
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#supernatural-perception); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#perception))
+
+From Perception specialist skill, is now able to use Perception versus any target, whether hidden supernaturally or physically from sight.
+
+**Agreed implementation direction (existing master proposal)**
+
+See revised NR-0049 (revision 2) for the full Perception/Supernatural Perception amendments. These detect concealment abilities within their respective scopes and do not see through walls or solid obstacles.
+
+##### Review point 37 — Resilient Potion-Drinker: existing stamina
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#resilient-potion-drinker))
+
+Potion kick-out stamina returns at the rate of 1 tblp per 5 minutes.
+
+**Agreed wording / implementation direction**
+
+Any potion kick-out stamina possessed by the character recovers at the rate of 1 TBLP per five minutes. This ability does not grant additional potion kick-out stamina.
+
+##### Review point 38 — Greater Stealth: reciprocal wording (existing NR-0064)
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#greater-stealth); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#stealth))
+
+From Stealth standard skill, may now 1/day move at slow zombie speed without breaking the effect of the Stealth innate. It is still broken should the scout break any of the other conditions, such as talking, attacking, etc.
+
+**Agreed implementation direction (existing master proposal)**
+
+See revised NR-0064 (revision 3) for the full Greater Stealth and related upgrade wording; NR-0079 remains the separate Attack from the Shadows proposal. Preserve each ability's specific exception.
+
+##### Review point 39 — Greater Surprise Blows: Backstab immunity
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#greater-surprise-blows); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#surprise-blow))
+
+Note this max damage does not apply if a person is immune to Backstab.
+
+**Agreed wording / implementation direction**
+
+Against a target immune to Backstab, the enhanced increase in maximum damage from Greater Surprise Blows does not apply. The original +1 maximum damage benefit from Surprise Blow still applies.
+
+##### Review point 40 — Ambush: eligible classes
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#ambush))
+
+Should the assassin attack from behind, the first blow of that combat receives +1 damage grade, limited by maximum damage.
+
+**Agreed wording / implementation direction**
+
+Should the character attack from behind, the first blow of that combat receives +1 damage grade, limited by maximum damage.
+
+##### Review point 41 — Master Ambush: each hand or entire combat
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#master-ambush); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#greater-ambush))
+
+From Greater Ambush. Ambush now grants + 2 grades on the first blow and + 1 grade on the second.
+
+Greater Ambush: Ambush now applies to the first blow of each hand.
+
+**Agreed wording / implementation direction**
+
+Greater Ambush: Ambush now applies to the first two blows of combat, regardless of which hand delivers them. Master Ambush: From Greater Ambush, Ambush now grants +2 damage grades on the first blow and +1 damage grade on the second blow of combat, regardless of hand. Retain existing bracket and maximum damage restrictions.
+
+##### Review point 42 — Calculated Strike: uses and duration
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#calculated-strike))
+
+After successfully using Assassin’s Eye, Judge Strength and Judge Profession on a target they may spend a further 30 seconds studying them and the assassin’s max damage increases from Surprise/Greater Surprise Blows apply even if the target is immune to backstab (obviously the damage grades must be obtained elsewhere).
+
+**Agreed wording / implementation direction**
+
+After successfully using Assassin’s Eye, Judge Strength and Judge Profession on a target, the character may spend a further 30 seconds studying them. Their maximum damage increases from Surprise Blow and Greater Surprise Blows then apply to that target even if it is immune to Backstab. The additional damage grades must still be obtained from other abilities. Each purchase grants a separate innate, usable once per day on a separate target. Each use applies to that target until it dies. This is a physical informational effect with a range of 20ft. Existing bracket restrictions remain.
+
+Retain 75pts* and maximum 3 purchases, Table 10, 1st Class Assassin and Kallah availability. Review provenance: once per day per purchase is the interpretation of separate innates confirmed in the discussion; the reviewer explicitly confirmed one separate target per innate, lasting until its death.
+
+##### Review point 43 — Rapid Defense: Combat-Wary restrictions
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#rapid-defense); [Related source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#combat-wary))
+
+1/day allows the user to apply Combat Wary to every blow suffered for the next 30 seconds. This ability ends if they strike a blow.
+
+**Agreed wording / implementation direction**
+
+Once per day, the character may apply Combat-Wary to every blow suffered for the next 30 seconds, ignoring the normal first-blow-of-combat and five-minute restrictions. The ability ends if the character strikes a blow. Combat-Wary’s restriction on use whilst in any form of rage still applies.
+
+Apply alongside the shared damage-reduction proposal NR-0044 without changing its separate numerical cap rules.
+
+##### Review point 44 — Shield Maidens: protectee selection and refresh
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/status.html#the-halls-of-nobility-shield-maidens))
+
+May select a chosen individual to protect. The chosen individual gains a stacking 6 points of Live to Minus the first time they need it (doubled if they are a Noble of the Empire).
+
+**Agreed wording / implementation direction**
+
+Guardian — Once per day, at any point in the day, the character may select one individual to protect. The chosen individual gains a stacking 6 points of Live to Minus the first time they require it that day, doubled if they are a Noble of the Empire. This benefit refreshes when the innate is used again the following day. The Stage Two and Stage Three upgrades remain unchanged.
+
+##### Review point 45 — Deci Assassin Guild: Shadow Slip expenditure
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/status.html#membership-of-the-deci-assassin-guild))
+
+Shadow Slip 1/day – May trigger a Step through the Shadows in response to a blow (must be declared within 2 seconds of the blow landing). Instead of shifting, takes ½ effect from the blow.
+
+**Agreed wording / implementation direction**
+
+Shadow Slip 1/day — In an urban environment (including buildings and the like), the character may expend one use of Shadow Slip and one use of Step through the Shadows in response to a blow, declaring the ability within two seconds of the blow landing. Instead of shifting, the character takes half effect from the blow.
+
+Retain the existing separate extra-use purchase limits and costs for Shadow Slip and Step through the Shadows.
+
+##### Review point 46 — Explorer: Linguist terminology
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/status.html#explorer); [Related source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#scholar))
+
+after 5 minutes exposure to an unknown language can speak/understand the language at pigeon speed using small/simple words
+
+**Agreed wording / implementation direction**
+
+After five minutes’ exposure to an unknown language, the character can communicate in that language using hand gestures and one-syllable words at zombie speed, and can understand words spoken at that speed. Retain the existing fluency upgrade for characters who already possess Linguist.
+
+##### Review point 47 — Master of the Deserts: setting term
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/status.html#master-of-the-deserts))
+
+The Master can never get lost, even in mazes or the mittlenacht.
+
+**Agreed wording / implementation direction**
+
+The Master can never get lost, even in mazes or the Mittlenacht.
+
+##### Review point 48 — Goblin Assassin: availability vs racial entry
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/appendices.html#racial-modifiers); [Related source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html#goblin))
+
+Goblin assassins do not get the Backstab skill as an assassin (they still acquire it racially at 6th level however). They may not learn to make potions other than poisons.
+
+**Agreed wording / implementation direction**
+
+Goblins may become Assassins through multiclassing only, not as a starting class. Goblin Assassins do not gain Backstab from the Assassin class but still gain it racially at 6th level. They may not learn to make potions other than poisons. Align the racial entry and scout appendix.
+
+##### Review point 49 — Language charts: Ogham and alignment
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/languages.html#ogham); [Related source](https://github.com/christiffer/labyrinthe_books/issues/85))
+
+Ogham chart (figures; the MCP text exposes a figure reference only).
+
+**Decision — carry forward existing issue; no rule change proposed**
+
+Leave the chart outstanding pending verification of the canonical glyph inventory and alignment across books. Do not delete letters until the chart is verified.
+
+**Cross-book implementation and sign-off:** Reconcile point 1 with The Druids Way; points 9 and 12 with Rogue class wording and racial modifiers; point 31 with the Basic Handbook and all class and race books; point 32 with the priest equivalent; point 46 with Scholar; point 48 with Evolution (Races); retain the existing cross-book master proposals NR-0049, NR-0064, NR-0079 and NR-0044. Apply only after formal Club approval through a separate integration PR. Check YAML/Typst data and tables, dependent references, appendices, rules index and preview build. No canonical source changes are made by this review entry.
+
 ### The Druids Way
 
 Target: `books/druids-way/`
@@ -1873,7 +2361,7 @@ The character can determine what kind of creatures frequent an area by the track
 
 #### NR-0049 — Perception and Supernatural Perception
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Existing purchase metadata is retained unless expressly stated. At the Sharp End review point 36, agreed 30 December 2026, resolves the concealment scope. Final Club sign-off pending.
 
 **Perception — En-Garde, p8**
 
@@ -1915,7 +2403,7 @@ Due to the character's heightened senses, they can spot all forms of supernatura
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Supernatural Perception | Enables the Ranger to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon). | Ranger | +50pts* |
+| Supernatural Perception | Extends Perception to creatures concealed by physical abilities, including physical effects which mimic magical ones (e.g. non-magical Chameleon). It does not enable the Ranger to see through walls or other solid obstacles. | Ranger | +50pts* |
 
 **Supernatural Perception — At the Sharp End, Table 8, p80**
 
@@ -1929,9 +2417,9 @@ Due to the character's heightened senses, they can spot all forms of supernatura
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Supernatural Perception | Enables the character to see creatures hidden physically, including those using physical effects which mimic magical ones (e.g. non-magical Chameleon). | Any | +60pts |
+| Supernatural Perception | From Perception: extends Perception to creatures concealed by physical abilities, including physical effects which mimic magical ones (e.g. non-magical Chameleon). It does not enable the character to see through walls or other solid obstacles. | Any | +60pts |
 
-**Integration:** Retain existing costs, tables and acquisition (Ranger T1 +50*; scout T8 +60, from Perception). The ability wording is the same apart from Ranger/character. Druid and Samila references to Ranger Perception retain their natural-environment restriction. **Final-review check:** clarify whether physical hiding includes a genuinely out-of-sight phys-rep target, or only physical concealment abilities; no ability to see through walls is expressly granted.
+**Integration:** Retain existing costs, tables and acquisition (Ranger T1 +50*; scout T8 +60, from Perception). The ability wording is the same apart from Ranger/character. Druid and Samila references to Ranger Perception retain their natural-environment restriction. **Reviewer decision (30 December, NR-0084 point 36):** Perception and Supernatural Perception detect concealment abilities within their respective scopes, not creatures obscured by walls or other solid obstacles. Supernatural Perception retains the original supernatural detection capability.
 
 #### NR-0057 — Recovery — ×2 and ×3 rates
 
@@ -3253,7 +3741,7 @@ Causes the target limb to become withered and unusable for the duration. The lim
 
 #### NR-0064 — Chameleon (Self) — duration and termination
 
-**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+**Draft · Revision 3 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. At the Sharp End review point 38 agreed 30 December 2026; final Club sign-off pending.
 
 **Chameleon (Self) — The Wizards Grimoire, p29**
 
@@ -3375,6 +3863,66 @@ Any movement, including talking and teleporting, with the exception of autonomic
 **Stealth integration:** Replace the Scout Stealth description with the standalone wording above. Stealth's specific termination and nonverbal-use rules override the general Chameleon rules; the other Chameleon variants are unchanged by this revision. Supernatural Perception is the detection ability under NR-0049.
 
 **Review notes:** Explicit enhancements such as Greater Stealth that allow movement remain specific overrides to the normal rule; separate abilities based on Chameleon retain stated exceptions (e.g. Fade does not require a surface). Casting is understood as spells, miracles and evocations; the equivalent use of active psychic powers is proposed to end neuronic Chameleon as well, subject to final review. No universal magical detection rule for non-magical forms is introduced.
+
+**Stealth upgrades — At the Sharp End (NR-0084 point 38; current and revised entries)**
+
+**Greater Stealth — Table 9 (1501pts)** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#greater-stealth))
+
+**Existing rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Stealth | From Stealth standard skill, may now 1/day move at slow zombie speed without breaking the effect of the Stealth innate. It is still broken should the scout break any of the other conditions, such as talking, attacking, etc. | Thug, Assassin, Pathfinder, Beggar | 60pts* |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Greater Stealth | From the Stealth standard skill, once per day the character may move at slow zombie speed without breaking the Stealth innate. All other restrictions and conditions that end Stealth continue to apply. | Thug, Assassin, Pathfinder, Beggar | 60pts* |
+
+**Rapid Stealth — Table 7 (651pts)** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#rapid-stealth))
+
+**Existing rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Rapid Stealth | Requires 6 levels in Stealth skill. 1/day this allows the scout to re-enter a stealth they left in the last 30 seconds. This cannot be used in conjunction with any ability that increases the stealth’s duration beyond the normal 5 minutes but does function with Greater Stealth. | Any 1st-class Scout subclass, including Wayfinder, Rogues, Ley-Walkers etc. | 40pts* (max 2) |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Rapid Stealth | Requires 6 levels in Stealth skill. Once per day per purchase, the scout may re-enter a Stealth innate they left within the last 30 seconds, subject to the Stealth rules above. This cannot be used with an ability that increases Stealth’s duration beyond the normal five minutes, but does function with Greater Stealth. | Any 1st-class Scout subclass, including Wayfinder, Rogues, Ley-Walkers etc. | 40pts* (max 2) |
+
+**Even Greater Stealth — Table 10 (3001pts)** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#even-greater-stealth))
+
+**Existing rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Even Greater Stealth | Must have at least 2 innate Greater Stealths: Greater Stealth is now an “at will” ability, but still only applies to Stealth innates. Note that this does not function with “at will” stealth abilities (including 1/15 minutes or similar). | 1st-class Thug, Assassin, Pathfinder, Beggar | 80pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Even Greater Stealth | Requires at least two innate Greater Stealths. Greater Stealth’s movement exception may now be used at will, but only with Stealth innates. It does not function with at-will Stealth abilities (including 1/15 minutes or similar). All other Stealth restrictions continue to apply. | 1st-class Thug, Assassin, Pathfinder, Beggar | 80pts |
+
+**Stealthy — Table 11 (5251pts)** ([published entry](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#stealthy))
+
+**Existing rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Stealthy | From Even Greater Stealth: Now applies to any form of own innate ‘chameleon’ used. Not from Items. | 1st-class Thug, Assassin, Pathfinder, Beggar | +100pts |
+
+**Proposed rule**
+
+| Title | Description | Available To | Cost |
+|---|---|---|---:|
+| Stealthy | From Even Greater Stealth: the movement exception now applies to any of the character’s own innate Chameleon effects, but not to effects from items. Retain the relevant Chameleon or Stealth conditions apart from the stated movement exception. | 1st-class Thug, Assassin, Pathfinder, Beggar | +100pts |
+
+**Integration:** Preserve each upgrade’s specific exception and purchase metadata. NR-0079 Attack from the Shadows remains a separate enhancement and its express exceptions apply; do not duplicate it in this proposal or resolve its other outstanding questions by implication.
 
 **Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way).
 

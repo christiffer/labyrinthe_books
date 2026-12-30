@@ -1,0 +1,1 @@
+These tables give the life points of each race and class at every level, for characters multi-classing into a standard class. A new character starts at 8th level, and each class's own book lists their life at that level only. The by-level tables of the classes are under [Standard Classes by Level](#standard-classes-by-level).

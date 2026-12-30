@@ -30,3 +30,4 @@ rows:
   - ["Ratfolk Horstval Wizard", "24/7", "25/8", "26/9", "27/9", "28/10", "29/10", "30/11", "32/12"]
   - ["Silverfolk Wizard", "23/7", "24/7", "25/8", "26/8", "27/9", "28/9", "29/10", "30/10"]
   - ["Troll Witchdoctor", "24/7", "25/8", "26/9", "27/9", "28/10", "29/10", "30/11", "32/12"]
+after: "NOTE: Ogres get +2 Life to the Abdomen Location"

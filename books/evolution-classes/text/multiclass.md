@@ -6,7 +6,7 @@ To multiclass you must be at least 450 points past 8th level. You may only take 
 
 You may **only** multi-class as your original class, **not** as a class which you buy as. This does mean that a non-standard character, such as a rebirth which is a non-standard class, cannot buy any of these multi-class options without having first checked with the GSM for appropriateness. When pathing (see later) the cost of the class being pathed to is based on a character’s primary class not a secondary class.
 
-On beginning a multi-class, you gain all abilities appropriate to a character of that class, to the level you have reached; for example, a Warrior who has multi-classed to 3rd level Wizard will gain 12 mana, and so on. All abilities of both classes are gained, and also all disabilities - for example a Warrior who has multi-classed Wizard cannot carry more than 2 daggers’ worth of non-magical metal, and a Warrior who has multi-classed Warrior-Priest cannot use sharp weapons. A Wizard who had multi-classed Warrior *could* use any weapon a Warrior can use, as long as they did not break Wizardly restrictions (such as metal allowance). If a class specifically states that it may not use a shield, this is a disability of the class.
+On beginning a multi-class, you gain all abilities appropriate to a character of that class, to the level you have reached; for example, a Warrior who has multi-classed to 3rd level Wizard will gain 12 mana, and so on. Druidic classes may only cast Evocations of their own level or lower: despite having 4 EP, a Warrior who has multi-classed to 1st level Druid cannot cast Druidic Heal, for example. All abilities of both classes are gained, and also all disabilities - for example a Warrior who has multi-classed Wizard cannot carry more than 2 daggers’ worth of non-magical metal, and a Warrior who has multi-classed Warrior-Priest cannot use sharp weapons. A Wizard who had multi-classed Warrior *could* use any weapon a Warrior can use, as long as they did not break Wizardly restrictions (such as metal allowance). If a class specifically states that it may not use a shield, this is a disability of the class.
 
 Once 6th level in a class is reached, the character may buy 8th level abilities available only to that class - so that a Warrior multi-classed to 6th level Wizard could begin researching new glyphs, buying additional mana and casting levels, and so on. As mentioned above, all multi-classes are based on your original class, not any additional classes you may have acquired - a Warrior who has multi-classed Warrior-Priest and then wishes to multi-class Spirit Warrior must pay the cost from Warrior, not from Warrior-Priest. Further, simply because you have the ability to buy as Warrior does not allow you to multi-class as Warrior.
 
@@ -18,7 +18,7 @@ It is not possible to standardly multi-class to a class not normally available t
 
 ## Standard Classes
 
-Standard classes are considered to be those which are available to be played from 1st level, rather than merely as multi-class options. A Sorcerer is a standard class for example, while a Thaumaturge is not.
+Standard classes are considered to be those which a new character can start as, rather than merely as multi-class options. A Sorcerer is a standard class for example, while a Thaumaturge is not.
 
 ## Notes
 

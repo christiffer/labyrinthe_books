@@ -14,7 +14,7 @@ The chances of success are as follows:
 
 5 in 10 maximum. To this chance, add the maker’s skill level, and take away the difficulty level of the potion.
 
-For example, Jim-Bob the scout wants to make some 6pt TBLP Cure potions. He is 3rd level, and took the skills at 2nd level, so has 2nd level making skill in Healing. 6pt TBLP Cures have a difficulty level of 3, so his chance for making these potions is 5-3+2=4 in 10. He can make 1 or 2 batches, as he has 2nd level skill, and the batch size can be 1, 2 or 3 doses as he chooses. Success is rolled only for each batch, not for each dose.
+For example, Jim-Bob the scout wants to make some 6pt TBLP Cure potions. He is 8th level, and took the making skill at 6th level, so has 3rd level making skill in Healing. 6pt TBLP Cures have a difficulty level of 3, so his chance for making these potions is 5-3+3=5 in 10. He can make 1, 2 or 3 batches, as he has 3rd level skill, and the batch size can be 1, 2 or 3 doses as he chooses. Success is rolled only for each batch, not for each dose.
 
 The grull cost for a potion is per dose of permanent potion. If temporary potions are made instead, the cost is only 2/3 as much, calculated after all other factors.
 

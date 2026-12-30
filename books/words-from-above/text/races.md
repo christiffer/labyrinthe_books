@@ -1,10 +1,10 @@
 ## Ancientfolk
 
-Details on [Ancient Folk](#evolution-races:ancient-folk) can be found in Evolution: Races, Ancient Folk may be Spiritual Warriors, Warrior Priests, or Pure Priests. They have all the abilities of the class chosen as listed above, as well as their own racial abilities, but their life points are lower. They may choose to be members of a church or act as Hermits. Choice is made at 1st level.
+Details on [Ancient Folk](#evolution-races:ancient-folk) can be found in Evolution: Races, Ancient Folk may be Spiritual Warriors, Warrior Priests, or Pure Priests. They have all the abilities of the class chosen as listed above, as well as their own racial abilities, but their life points are lower. They may choose to be members of a church or act as Hermits. Choice is made at character creation.
 
 ## Silverfolk
 
-As described in Evolution: Races, [Silverfolk](#evolution-races:silver-folk) may be Spiritual Warriors, Warrior Priests, Hermit or Pure Priests. They have all the abilities of the class chosen as listed above, as well their own racial abilities, but their life points are lower. They may join churches or choose to act as per Hermits. Choice is made at 1st level.
+As described in Evolution: Races, [Silverfolk](#evolution-races:silver-folk) may be Spiritual Warriors, Warrior Priests, Hermit or Pure Priests. They have all the abilities of the class chosen as listed above, as well their own racial abilities, but their life points are lower. They may join churches or choose to act as per Hermits. Choice is made at character creation.
 
 ## Elysians
 
@@ -20,4 +20,4 @@ Half-Elves may be any of the basic priest classes, but they are greatly disadvan
 
 ## Alfar
 
-[Alfar](#evolution-races:alfar) may be Pure Priests, Spiritual Warriors, as described in Evolution: Races. In this case their class stats are identical to those of a half-elven pure priest. May join churches or act as hermits – choice is made at 1st level.
+[Alfar](#evolution-races:alfar) may be Pure Priests, Spiritual Warriors, as described in Evolution: Races. In this case their class stats are identical to those of a half-elven pure priest. May join churches or act as hermits – choice is made at character creation.

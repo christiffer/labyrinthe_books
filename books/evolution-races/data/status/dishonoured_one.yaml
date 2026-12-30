@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Dishonoured One
 description: |-
-  Again this may be purchased from first level if desired, via CC contract, or if an Honoured One ever refused to commit Seppuku when required. Dishonoured Ones may be local heroes fighting corrupt and unfair lords, heroic figures seeking a just and fair society without the Caste system, or disgraced Samurai who have failed their lord, or even bandits or other villains. It is intentionally broad and people should use the abilities within to fit their character.
+  Again this may be purchased from the start if desired, via CC contract, or if an Honoured One ever refused to commit Seppuku when required. Dishonoured Ones may be local heroes fighting corrupt and unfair lords, heroic figures seeking a just and fair society without the Caste system, or disgraced Samurai who have failed their lord, or even bandits or other villains. It is intentionally broad and people should use the abilities within to fit their character.
 ranks:
   - rank: 1
     effects: |-

@@ -68,7 +68,7 @@ sections:
   - label: Guild Statuses
   - label: KNIGHTS OF THE LAND STATUS
     description: |-
-      A character can only purchase one Order Status, and must have the relevant buy as to do so (EG being a 1st level Warrior is not enough to buy the Knights of Battle Status)
+      A character can only purchase one Order Status, and must have the relevant buy as to do so (EG a 1st level multi-class in Warrior is not enough to buy the Knights of Battle Status)
   - label: KNIGHTS OF BATTLE OPEN TO ANY WITHIN THE WARRIOR SUBCLASS
     table:
       columns: [Cost / Table, Status / Stage, Description]

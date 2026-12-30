@@ -8,6 +8,7 @@ chapters:
   - multiclass
   - pathing
   - multiclass_options
+  - standard_classes
   - costs
   - index
   - acknowledgement

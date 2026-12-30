@@ -1,0 +1,1 @@
+These skill levels are for a new 8th-level character (see [Standard Scout Skills](#at-the-sharp-end:standard-scout-skills) for how a skill level is counted). Where a skill requires another, the requirement must be met when the skill is gained: for example, Read Languages must be taken before Read Glyphs.

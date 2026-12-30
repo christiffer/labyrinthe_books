@@ -34,9 +34,9 @@ A wizard may learn the following spells only:
 4. Wizards may not learn spells of the colour opposite to their own.
 5. It is only possible for a wizard to purchase spells of his own colour, or grey, from the Desk, and only when preparing for an adventure.
 
-Wizards automatically start their adventuring career with all spells of their colour and grey up to 4th level.
+Wizards automatically start their adventuring career with all spells of their colour and grey up to 8th level.
 
-As they progress in casting levels they automatically gain their own plus grey glyphs of that level. Such that a 6th level Red Wizard would possess all Grey and Red spells to 6th level. Should they wish to acquire standard glyphs above their casting level, the grull cost will be the level of the new spell squared, multiplied by 10, to be purchased from the Desk. Thus, an 8th level spell would cost the Wizard 8 x 8 = 64 x 10 = 640 grulls.
+As they progress in casting levels (for example, when multi-classing into Wizard) they automatically gain their own plus grey glyphs of that level. Such that an 8th level Red Wizard would possess all Grey and Red spells to 8th level. Should they wish to acquire standard glyphs above their casting level, the grull cost will be the level of the new spell squared, multiplied by 10, to be purchased from the Desk. Thus, an 8th level spell would cost the Wizard 8 x 8 = 64 x 10 = 640 grulls.
 
 A player can elect to be a grey wizard, in which case he can only buy grey spells from the desk. Should they ever be lucky enough, a grey wizard can learn up to 3 spells of each other Elemental colour.
 

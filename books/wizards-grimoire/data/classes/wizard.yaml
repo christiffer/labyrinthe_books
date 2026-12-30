@@ -1,7 +1,18 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Wizard
+at_8th:
+  life: 32/12
+  life_race: Human
+  power: {mana: 72}
+  max_ac: 6
+  armour: Light and medium
+  shield: "No"
+  weapon_skills: ['O skill in dagger, spear and staff']
+  abilities: [Recognise Mana, Read Glyphs, Make Scrolls]
+  specialist_skills: '2 (see [7th Level and 8th Specialist Skill](#wizards-grimoire:7th-level-and-8th-specialist-skill))'
 tables:
-  - columns: [Level, Life, Mana, Wizard Skills, "Weapon Skills (Max AC = 6)"]
+  - by_level: true
+    columns: [Level, Life, Mana, Wizard Skills, "Weapon Skills (Max AC = 6)"]
     rows:
       - [1, "24 / 7", 2, Recognise mana, "May learn 1 of dagger, spear or staff O skill"]
       - [2, "25 / 8", 6, Read glyphs, ""]

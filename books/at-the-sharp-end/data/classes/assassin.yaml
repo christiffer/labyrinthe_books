@@ -4,8 +4,27 @@ description: |-
   Assassins are trained in the art of killing by surprise or stealth. Their skill lies in approaching a target unseen and undetected, striking and then escaping. Their repertoire of subtle techniques includes not only the dagger in the back, but poisoning, disguise and stealth.
 
   Assassins may be Human, Half-Elven, Goblin, Orc, Blauz and any Evil Elf / Drave. They may be any Evil alignment.
+at_8th:
+  life: 47/16
+  life_race: Human
+  dexterity_ac: 2
+  max_ac: 7
+  armour: Any
+  shield: "Yes"
+  weapon_skills: [O, U, MP, E, H, B, 1st mastery (dagger)]
+  abilities: [Conditioned Heart-Stop, 1st Backstab]
+  skills:
+    - {skill: Discern and Make Poisons, level: 7}
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 5}
+    - {skill: Disguise, level: 3}
+  specialist_skills: 'choose 2 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills)'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Human Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 26, 9, 0]
@@ -17,6 +36,7 @@ tables:
       - [7, 44, 15, 2]
       - [8, 47, 16, 2]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, "", Weapon Skill, Ability]
     rows:
       - [1, "", O + U skill, '\-']

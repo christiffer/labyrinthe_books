@@ -10,8 +10,27 @@ description: |-
   In order to regain their paladinhood they will need to complete 3 further adventures without their paladinic abilities without falling from grace again.
 
   Paladins may align to a church and it is the doctrines of this faith that will often moderate the paladin’s behaviour. For example the Paladin of a caring and healing god will seek to protect the innocent and work to the furtherment of the goodly way of life. A Paladin of a goodly war god might seek to destroy all the evil he can find, smiting them and offering little in the way of leniency to those evil creatures he discovers. Both styles are valid, and it is recommended that you discuss your style with the referee, or at least make note of your faith and views on your battleboard.
+at_8th:
+  life: 72/24
+  max_ac: 9
+  armour: Any
+  shield: Any
+  weapon_skills: [O, U, E, B]
+  abilities:
+    - Recognise Evil Spirit @will
+    - Irremovable Paladinic Bless
+    - Lay on Hands 24pts
+    - Bless (Other) 4/day
+    - Detect Lie @will
+    - Cure Disease 2/day
+    - Discern Spiritual Aura @will
+    - Repel Undead 2/day
+    - Recognise Spirit @will
+    - Repel Evil 2/day
+  specialist_skills: 'choose 3 from the [Paladin Specialist Skills](#en-garde:paladin-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
     rows:
       - [1, 30, 10, O & U, Recognise Evil Spirit @will]

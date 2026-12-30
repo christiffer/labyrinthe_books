@@ -4,6 +4,7 @@ The scouts' rulebook (the source's text calls it "The Scout Handbook"): the scou
 
 The chapters that were converted in several parts (`classes`, `skills`, `tendencies`, `potions`, `post_8th`) include one file per part from `chapters/<chapter>/`. Skills and tendencies are prose in `text/`, one heading each.
 
+- `text/at_8th_skills.md`: the note on skill levels under every scout class's 8th-level character (`at_8th`, #600), included by the class files.
 - `data/classes/`: the scout classes (`class-entry`), loaded by name from `chapters/classes/`.
 - `data/skills/`: the Skill Availabilities by Class tables (`titled-table`, rotated headers).
 - `data/tendencies/`: the Tendency Costs and Availability by Class table.

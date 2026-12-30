@@ -20,7 +20,7 @@ depends_on: []
 
 ## Overview
 
-A class is kept as one entry: its background, its description and restrictions, what it gains at each level, and how it develops after 6th and 8th level. Characters start at 8th level, so a standard class can also be shown as the finished 8th-level character: its own book prints that, and the table of levels goes to the multi-classing rulebook, for characters who take the class as a second one. A class that comes in versions prints each version in turn, under its own heading with its own table of levels.
+A class is kept as one entry: its background, its description and restrictions, what it gains at each level, and how it develops after 6th and 8th level. Characters start at 8th level, so a standard class can also be shown as the finished 8th-level character: its own book prints that, and the table of levels goes to the multi-classing rulebook, for characters who take the class as a second one. The life scales of the other races are divided in the same way. A class that comes in versions prints each version in turn, under its own heading with its own table of levels.
 
 ## User stories
 
@@ -40,6 +40,7 @@ A class is kept as one entry: its background, its description and restrictions, 
 6. A class shown as an 8th-level character gives its totals at 8th level: life, armour, power, uses per day (rounded down), and the skill level of each skill that has one.
 7. Its table of levels is then printed in the multi-classing rulebook instead, and each of the two places points to the other. Ability descriptions and armour rules stay with the class.
 8. The 8th-level character can't disagree with the table of levels on life, dexterity armour class, power or skill levels: a change to one that isn't made to the other can't be accepted.
+9. A specialist book's life scale appendix gives each race and class's life at 8th level only, with the races' variations. The scales for every level are printed once, in the multi-classing rulebook, and the two places point to each other.
 
 ## Uses
 

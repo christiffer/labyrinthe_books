@@ -1,7 +1,6 @@
 #import "/books/lib/markdown.typ": prose, prose-from
 #import "/books/lib/refs.typ": shared-from
-#import "/books/lib/components.typ": titled-table
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": life-scales-at-8th, titled-table
 
 #let files = yaml("../data/_files.yaml")
 
@@ -11,8 +10,8 @@ Below you will find the life scale tables for the various race/class combination
 
 If the life scale for a particular race is not listed then that combination is not standardly permissible.
 
-// Every table in data/life_scales/, in the order of its _order.yaml.
-#each-file(files, "life_scales", titled-table)
+// Every table in data/life_scales/: its 8th-level life (#600).
+#life-scales-at-8th(files, "life_scales", "Warrior Life Scales")
 
 #pagebreak()
 

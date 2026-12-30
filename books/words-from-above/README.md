@@ -11,5 +11,5 @@ The priest rulebook: the priestly classes, their miracles, post-8th tables and s
 - `data/sphere_types/`: the table of sphere types (`titled-table`).
 - `data/post_8th/`: the innate miracles and the miracle trees, then `table_<n>/`, the abilities of each post-8th table (`power-entry`). `chapters/post_8th.typ` lists the tables and their points.
 - `data/status/`: the priestly statuses (`status-entry`).
-- `data/life_scales/`: the appendix's life scale tables (`titled-table`).
+- `data/life_scales/`: the full life scales. The appendix prints their 8th-level life, and Evolution (Classes) all of them (#600).
 - `data/spheres/<sphere>/`: the tables of Appendix II, one file per table (`titled-table`); `chapters/spheres.typ` lists the spheres.

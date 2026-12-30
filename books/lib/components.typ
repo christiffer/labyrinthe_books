@@ -257,6 +257,76 @@
   }
 }
 
+// A life scale (a titled table: the race and class, then a column per level)
+// with only the columns at the indices `levels`, headed `labels`, on one page.
+#let life-scale(data, levels, labels, rows: auto) = block(
+  breakable: false,
+  table(
+    columns: (if levels.len() > 1 { 5fr } else { 1fr },)
+      + levels.map(_ => if levels.len() > 1 { 1fr } else { auto }),
+    align: (x, _) => (if x == 0 { left } else { center }) + horizon,
+    fill: header-fill,
+    table.header(
+      repeat: true,
+      strong(data.columns.first()),
+      ..labels.map(strong),
+    ),
+    ..(if rows == auto { data.rows } else { rows })
+      .map(row => (0, ..levels).map(i => prose(row.at(i))))
+      .flatten(),
+  ),
+)
+
+// A book's life scale appendix (#600): the life of a new, 8th level character of
+// each race and class, from the full scales in the data folder `folder`, with
+// each scale's note and the text after it. `title` is the heading in Evolution
+// (Classes) that the full scales are under (life-scales-by-level), linked here.
+#let life-scales-at-8th(files, folder, title) = {
+  [The life of a new, 8th level character is below. For characters
+    multi-classing into one of these classes, life at each level is under
+    #xref("evolution-classes:" + slug(title), title) in Evolution (Classes).]
+  parbreak()
+  for path in files.at(folder) {
+    shared-from(path)
+    let data = yaml(path)
+    let eighth = data.columns.position(c => c.contains("8th"))
+    let scale(rows) = life-scale(data, (eighth,), ("Life",), rows: rows)
+    if "note" in data { block(sticky: true, prose(data.note)) }
+    // A long scale is set in two halves side by side.
+    let n = data.rows.len()
+    if n > 10 {
+      let half = calc.ceil(n / 2)
+      block(breakable: false, grid(
+        columns: (1fr, 1fr),
+        column-gutter: 1em,
+        scale(data.rows.slice(0, half)), scale(data.rows.slice(half)),
+      ))
+    } else { scale(data.rows) }
+    if "after" in data { prose(data.after) }
+  }
+}
+
+// The full scales of one book's appendix, 1st to 8th level, for Evolution
+// (Classes) (#600): the files at `paths` (root-relative), shared content
+// (#161). `appendix` is the title of the appendix, which it points back at.
+#let life-scales-by-level(title, appendix, paths) = {
+  heading(level: 2, title)
+  let book = paths.first().split("/").at(2)
+  block(
+    sticky: true,
+    par(emph[For new characters and racial variations, see
+      #xref(book + ":" + slug(appendix), appendix) in #yaml("/books/" + book + "/book.yaml").title.]),
+  )
+  for path in paths {
+    shared-from(path)
+    let data = yaml(path)
+    if "note" in data { block(sticky: true, prose(data.note)) }
+    let levels = range(1, data.columns.len())
+    life-scale(data, levels, data.columns.slice(1))
+    if "after" in data { prose(data.after) }
+  }
+}
+
 // The tables of a class that show it level by level: those marked `by_level`,
 // or its `levels`.
 #let by-level-tables(data) = (

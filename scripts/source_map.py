@@ -85,6 +85,22 @@ def by_level(data, field):
     return field.startswith("levels[")
 
 
+# A book's life scale appendix prints its scales' 8th-level life (#600), and
+# Evolution (Classes) the whole file (life-scales-at-8th, life-scales-by-level).
+LIFE_SCALE = re.compile(r"/books/([\w-]+)/data/(?:\w+/)*life_scales/")
+
+
+def other_level(book, path, data, field):
+    """Whether a field of a life scale is its life at a level other than 8th,
+    which the scale's own book doesn't print."""
+    scale = LIFE_SCALE.match(path)
+    cell = re.fullmatch(r"rows\[\d+\]\[(\d+)\]", field)
+    if not scale or scale.group(1) != book or not cell:
+        return False
+    i = int(cell.group(1))
+    return i > 0 and "8th" not in str(data["columns"][i])
+
+
 def wording(key, value):
     """The one rule for what in a data file a suggestion may change: strings
     and numbers, not under a FIXED key; not a path, not a true/false flag."""
@@ -492,6 +508,8 @@ def map_data(book, src, path, use, m):
             if isinstance(use, set) and (not top or top.group(1) not in use):
                 continue
             if by_level(data, field) != (use is BY_LEVEL_USE):
+                continue
+            if other_level(book.name, path, data, field):
                 continue
             keep, only = kept(value)
             if only:

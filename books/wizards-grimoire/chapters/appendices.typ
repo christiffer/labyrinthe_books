@@ -1,15 +1,16 @@
-#import "/books/lib/components.typ": titled-table
-#import "/books/lib/data.typ": each-file
+#import "/books/lib/components.typ": life-scales-at-8th, titled-table
 #import "/books/lib/markdown.typ": prose
 
 = Appendices
 
 == Appendix I: Life Scales and Possible Combinations
 
-// Every table in data/life_scales/.
-#each-file(yaml("../data/_files.yaml"), "life_scales", titled-table)
-
-#prose(read("../text/appendices_life_scales.md"))
+// Every table in data/life_scales/: its 8th-level life (#600).
+#life-scales-at-8th(
+  yaml("../data/_files.yaml"),
+  "life_scales",
+  "Wizard Life Scales",
+)
 
 == Appendix II: Multi Classing Warlock
 

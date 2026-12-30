@@ -12,7 +12,8 @@ The chapters that were converted in several parts (`elemental_spells`, `new_colo
 - `data/grimoire/<colour>/`: the Advanced Grimoire spells of each colour, Witch Doctor and Sorcery (`power-entry`).
 - `data/status/`: the wizardly statuses (`status-entry`).
 - `data/manufacturing/`: the scroll costs table.
-- `data/life_scales/`, `data/appendices/`: the appendices' tables (`titled-table`).
+- `data/life_scales/`: the full life scales. Appendix I prints their 8th-level life, and Evolution (Classes) all of them (#600).
+- `data/appendices/`: Appendix II's table (`titled-table`).
 - `assets/mana_glyphs/`: the mana glyph table and glyphs, as images from the source.
 
 Each data folder's `_order.yaml` keeps the source's order.

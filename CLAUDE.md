@@ -93,6 +93,7 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `race-table(data)`: a race's post-8th table (`{title, prerequisite?, entries}`, entries as in `ability-table`), headed "Tribal Table 1 (0pts)".
   - `class-entry(data, body: none)`: a full class: title, `background`, description, levels, `versions` or `tables`, `notes`, `post_6th`, `post_8th` and `post_8th_tables`. With an `at_8th` section it prints the finished 8th-level character in place of the by-level tables (see "Classes at 8th level"). `body` is content a chapter prints as part of the class.
   - `by-level-entry(path)`: the by-level tables of the class file at a root-relative path, headed "Assassin by Level", for Evolution (Classes).
+  - `life-scales-at-8th(files, folder, title)` and `life-scales-by-level(title, appendix, paths)`: a specialist book's life scale appendix (8th-level life only), and the same scales in full, for Evolution (Classes) (see "Classes at 8th level").
   - `titled-table(data, label: false)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
@@ -110,6 +111,7 @@ Characters start at 8th level, so a standard class's page shows the finished 8th
 - Each by-level table in `tables` is marked `by_level: true`. Its title, `note` and rows move to Evolution (Classes); its `after` text (armour rules, ability descriptions) stays on the class's page, as do the tables without the mark (e.g. Warrior Specialist Skills). A footnote that only explains the by-level table goes in its `note`. A class's `levels` are by-level as they are.
 - Evolution (Classes) takes every class with an `at_8th` section (`at-8th-classes` in `books/lib/data.typ`), so nothing is listed there. The class's page and its by-level tables point at each other (`evolution-classes:assassin-by-level`).
 - A class kept as loose tables between Markdown (Warlock, Druid) becomes a class file in the same place: its by-level tables go under `tables`, and the chapter replaces its heading and tables with `class-entry`, passing the text and other tables that follow as `body`, as the Wizard does in `books/wizards-grimoire/chapters/intro.typ`.
+- The life scales (`data/life_scales/`, `data/appendices/life_scales/` in At the Sharp End) are kept in full in their own book, whose appendix prints the 8th-level column. Evolution (Classes) prints them whole in `chapters/life_scales.typ`, which names each file: add a new one there. A rule about a scale goes in its `note` or `after`, so that both books print it.
 - `scripts/check-at-8th.sh` (pre-commit and CI) fails if life, dexterity AC, power or a skill level doesn't match the by-level tables.
 
 ### References (#36)

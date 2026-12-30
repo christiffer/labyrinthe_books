@@ -1,4 +1,4 @@
-#import "/books/lib/components.typ": titled-table
+#import "/books/lib/components.typ": life-scales-at-8th, titled-table
 #import "/books/lib/markdown.typ": prose
 #import "/books/lib/data.typ": each-file
 #let files = yaml("../data/_files.yaml")
@@ -7,7 +7,8 @@
 
 #prose(read("../text/appendices_one.md"))
 
-#each-file(files, "appendices/life_scales", titled-table)
+// Every table in data/appendices/life_scales/: its 8th-level life (#600).
+#life-scales-at-8th(files, "appendices/life_scales", "Scout Life Scales")
 
 == Racial Modifiers
 

@@ -11,6 +11,7 @@ The chapters that were converted in several parts (`classes`, `skills`, `tendenc
 - `data/recipes/<difficulty>/<type>/`: the Simple, Average and Difficult potion recipes, by Healing, General and Poison (`power-entry`). The Immediately Available recipes are prose.
 - `data/post_8th/table_<n>/`: the abilities of each post-8th table (`power-entry`).
 - `data/status/`: the scout statuses (`status-entry`).
-- `data/appendices/life_scales/`, `data/appendices/potion_costs/`: Appendix One's and Two's tables (`titled-table`).
+- `data/appendices/life_scales/`: the full life scales. Appendix One prints their 8th-level life, and Evolution (Classes) all of them (#600).
+- `data/appendices/potion_costs/`: Appendix Two's tables (`titled-table`).
 
 Each data folder's `_order.yaml` keeps the source's order.

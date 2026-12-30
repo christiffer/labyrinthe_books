@@ -14,13 +14,40 @@ description: |-
   Witches often have potent dying curses, and upon reaching 6th level their dying curse now causes the loss of 4 points of DAC and requires a bless (or beneficial curse) from an 8th Level Witch to remove it.
 restrictions:
   - May never wear any armour
-  - May use only use Cudgel [O class Staff]
-  - Gains weapon skills as noted below
   - Base 3 spirits per level
+at_8th:
+  life: 39/15
+  power: {spirits: 24}
+  max_ac: 6
+  armour: None
+  weapon_skills:
+    - 'O skill (Cudgel [O class Staff] only)'
+    - 'E skill (casting only)'
+  abilities:
+    - 'All the [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities)'
+    - 'Dying curse (loss of 4 points of DAC)'
+  skills:
+    - {choose: Standard scout potion skill, level: 7}
+    - {choose: Standard scout potion skill, level: 6}
+    - {choose: Standard scout potion skill, level: 5}
+    - {choose: Standard scout potion skill, level: 4}
+    - {choose: Standard scout potion skill, level: 3}
+    - {choose: Standard scout potion skill, level: 2}
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
-  - columns: [Level, Combat skills (Maximum AC = 6)]
+  - title: Life Points and Combat Skills
+    by_level: true
+    columns: [Level, Total Body, Per Location, Spirits, Combat skills (Maximum AC = 6), Potion skills]
     rows:
-      - [1, O – Cudgel only]
-      - [3, E – Skill for casting only]
+      - [1, 25, 8, 3, 'O – Cudgel only', '']
+      - [2, 27, 9, 6, '', One standard scout potion skill]
+      - [3, 29, 10, 9, 'E – Skill for casting only', One standard scout potion skill]
+      - [4, 31, 11, 12, '', One standard scout potion skill]
+      - [5, 33, 12, 15, '', One standard scout potion skill]
+      - [6, 35, 13, 18, '', One standard scout potion skill]
+      - [7, 37, 14, 21, '', One standard scout potion skill]
+      - [8, 39, 15, 24, '', '']
 post_8th: |-
   At 8th level they buy as hermit priests, including the ability to path, and may also buy any scout potion-related skill or recipe at 150% of the listed cost for pathfinder. Despite this they are not in the scout bracket, and cannot buy other scout skills.

@@ -1,24 +1,36 @@
 # yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
 title: Spiritual Warrior
 restrictions:
-  - May wear any physical armour
   - May use any weapon
-  - May use a shield from 1st level
-  - Gains weapon skills as noted below
   - Spiritual Warriors do not gain Spirits
+at_8th:
+  life: 63/21
+  life_race: Human
+  max_ac: 9
+  armour: Any physical
+  shield: "Yes"
+  weapon_skills: [O, U, E, H, MP, B]
+  abilities:
+    - 'All the [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities)'
+  specialist_skills: choose 2 from the list below
 tables:
-  - columns: [Level, Combat skills (Maximum AC = 9)]
+  - title: Human Life Points and Combat Skills
+    by_level: true
+    note: May use a shield from 1st level.
+    columns: [Level, Total Body, Per Location, Combat skills (Maximum AC = 9)]
     rows:
-      - [1, O & U]
-      - [2, 'E, H & MP']
-      - [4, B]
-      - [7, Warrior Specialist skill]
-      - [8, Warrior Specialist skill]
-  - note: 'At 7th and 8th level the Spiritual Warrior may choose a specialist skill from the following list:'
-    columns: [Spiritual Warrior Specialists]
+      - [1, 28, 9, 'O & U']
+      - [2, 33, 11, 'E, H & MP']
+      - [3, 38, 13, '']
+      - [4, 43, 15, 'B']
+      - [5, 48, 16, '']
+      - [6, 53, 18, '']
+      - [7, 58, 19, 'Warrior Specialist skill']
+      - [8, 63, 21, 'Warrior Specialist skill']
+  - columns: [Spiritual Warrior Specialists]
     rows:
       - [+6/2 Stamina]
       - [Weapon Mastery]
       - [Smithing]
       - [Enhanced Reflexes]
-      - ['[Chosen of the Faithful](#chosen-of-the-faithful) [see p8th]']
+      - ['[Chosen of the Faithful](#words-from-above:chosen-of-the-faithful) [see p8th]']

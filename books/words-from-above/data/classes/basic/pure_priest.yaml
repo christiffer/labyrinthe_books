@@ -4,7 +4,29 @@ restrictions:
   - May never wear any physical armour
   - May never use any physical weapon
   - May never use a shield
-  - Gains O skill for casting
-  - Gains E skill at 3rd level to allow either hand to become the main casting arm
-  - 'Maximum Armour Class: 7'
   - Base 5 spirits per level
+at_8th:
+  life: 39/15
+  life_race: Human
+  power: {spirits: 40}
+  max_ac: 7
+  armour: None
+  shield: "No"
+  weapon_skills:
+    - 'O skill for casting'
+    - 'E skill for casting, to allow either hand to become the main casting arm'
+  abilities:
+    - 'All the [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities)'
+tables:
+  - title: Human Life Points and Combat Skills
+    by_level: true
+    columns: [Level, Total Body, Per Location, Spirits, Combat skills (Maximum AC = 7)]
+    rows:
+      - [1, 25, 8, 5, 'O skill for casting']
+      - [2, 27, 9, 10, '']
+      - [3, 29, 10, 15, 'E skill for casting, to allow either hand to become the main casting arm']
+      - [4, 31, 11, 20, '']
+      - [5, 33, 12, 25, '']
+      - [6, 35, 13, 30, '']
+      - [7, 37, 14, 35, '']
+      - [8, 39, 15, 40, '']

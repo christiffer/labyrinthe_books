@@ -8,9 +8,31 @@ restrictions:
   - May never wear any physical armour
   - May never use any weapon
   - May never use a shield
-  - Gains O skill for casting
-  - Gains E skill at 3rd level to allow either hand to become the main casting arm
-  - 'Maximum Armour Class: 7'
   - Base 6 spirits per level
+at_8th:
+  life: 39/15
+  life_race: Human
+  power: {spirits: 48}
+  max_ac: 7
+  armour: None
+  shield: "No"
+  weapon_skills:
+    - 'O skill for casting'
+    - 'E skill for casting, to allow either hand to become the main casting arm'
+  abilities:
+    - 'All the [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities)'
+tables:
+  - title: Human Life Points and Combat Skills
+    by_level: true
+    columns: [Level, Total Body, Per Location, Spirits, Combat skills (Maximum AC = 7)]
+    rows:
+      - [1, 25, 8, 6, 'O skill for casting']
+      - [2, 27, 9, 12, '']
+      - [3, 29, 10, 18, 'E skill for casting, to allow either hand to become the main casting arm']
+      - [4, 31, 11, 24, '']
+      - [5, 33, 12, 30, '']
+      - [6, 35, 13, 36, '']
+      - [7, 37, 14, 42, '']
+      - [8, 39, 15, 48, '']
 post_8th: |-
   Hospitaller priests develop in the same way as other pure priests. There are certain post-8th level abilities available specifically to Hospitallers.

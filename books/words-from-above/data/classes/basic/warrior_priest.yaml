@@ -1,22 +1,35 @@
 # yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
 title: Warrior Priest
 restrictions:
-  - May wear light and medium physical armour, they may acquire the ability to wear heavier later.
+  - May acquire the ability to wear heavier armour later.
   - May use any blunt weapon
-  - May use a shield from 1st level
-  - Gains weapon skills as noted below
   - Base 3 spirits per level
+at_8th:
+  life: 39/15
+  life_race: Human
+  power: {spirits: 24}
+  max_ac: 7
+  armour: Light and medium physical
+  shield: "Yes"
+  weapon_skills: [O, U, E, B, H, Weapon Mastery O (mace)]
+  abilities:
+    - 'All the [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities)'
+  specialist_skills: choose 1 from the list below
 tables:
-  - columns: [Level, Combat skills (Maximum AC = 7)]
+  - title: Human Life Points and Combat Skills
+    by_level: true
+    note: May use a shield from 1st level.
+    columns: [Level, Total Body, Per Location, Spirits, Combat skills (Maximum AC = 7)]
     rows:
-      - [1, O & U]
-      - [3, E]
-      - [5, B]
-      - [6, H]
-      - [7, Weapon Mastery O (mace)]
-      - [8, Warrior Specialist skill]
-  - note: 'At 8th level the Warrior Priest may choose a specialist skill from the following list:'
-    columns: [Warrior Priest Specialists]
+      - [1, 25, 8, 3, 'O & U']
+      - [2, 27, 9, 6, '']
+      - [3, 29, 10, 9, 'E']
+      - [4, 31, 11, 12, '']
+      - [5, 33, 12, 15, 'B']
+      - [6, 35, 13, 18, 'H']
+      - [7, 37, 14, 21, 'Weapon Mastery O (mace)']
+      - [8, 39, 15, 24, 'Warrior Specialist skill']
+  - columns: [Warrior Priest Specialists]
     rows:
       - [+6/2 Stamina]
       - [Weapon Mastery]

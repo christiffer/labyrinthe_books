@@ -1,4 +1,4 @@
-#import "/books/lib/components.typ": titled-table
+#import "/books/lib/components.typ": class-entry, titled-table
 #import "/books/lib/markdown.typ": prose
 
 // The prose (text/intro_*.md) and tables (data/classes/) interleave in the
@@ -10,12 +10,13 @@
 #prose(read("../text/intro_basic.md"))
 #data-table("magic_colours")
 
-== Wizard
-
-#data-table("wizard")
-#prose(read("../text/intro_wizard.md"))
-#data-table("spell_casting_damage")
-#prose(read("../text/intro_casting.md"))
+// The class's own table is in its class file, and its text, with a table
+// between, is passed as the entry's body.
+#class-entry(yaml("../data/classes/wizard.yaml"), body: {
+  prose(read("../text/intro_wizard.md"))
+  data-table("spell_casting_damage")
+  prose(read("../text/intro_casting.md"))
+})
 
 == Warlock
 

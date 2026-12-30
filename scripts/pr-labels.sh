@@ -7,7 +7,9 @@
 # too when that file changes: a file under books/<book>/ that names the file's
 # root-relative path ("/books/<other>/text/x.md": a chapter, an include line in
 # Markdown, a path in a data file), or a .typ file that names, for a data file,
-# the other book's "/books/<other>/data/_files.yaml".
+# the other book's "/books/<other>/data/_files.yaml". Evolution (Classes) also
+# prints the by-level tables of every class with an "at 8th level" section
+# (`at_8th`, #600), so such a class's file touches it.
 #
 #   scripts/pr-labels.sh <base> [head]   # what head changed since it left base
 #                                        # (git diff base...head; head: HEAD)
@@ -39,6 +41,13 @@ mapfile -t changed < <(git diff --name-only "$1...$head")
     book="${f#books/}" book="${book%%/*}"
     [[ "$f" == "books/$book/data/"* ]] && files+=(-e "/books/$book/data/_files.yaml")
   done
+  classes=()
+  for f in "${changed[@]}"; do
+    [[ "$f" == books/*/data/*.yaml ]] && classes+=("$f")
+  done
+  if ((${#classes[@]})) && git grep -q '^at_8th:' "$head" -- "${classes[@]}"; then
+    echo "book: evolution-classes"
+  fi
   # A book's own _files.yaml names its own files; it labels only that book.
   {
     if ((${#patterns[@]})); then

@@ -474,7 +474,8 @@ def owner_entry(path, probe, marked, entries):
     whole entry rendered from the file, else the one whose text starts the
     same as the file's (its `probe`)."""
     if marked is not None:
-        slug = marked["ref"].split(":", 1)[1].split("~")[0]
+        # "Assassin by Level" (by-level-entry, #600) is printed from Assassin's file.
+        slug = marked["ref"].split(":", 1)[1].split("~")[0].removesuffix("-by-level")
         same = [e for e in entries if any(r.split(":", 1)[1].split("~")[0] == slug for r in [e["ref"]] + e["aliases"])]
         if len(same) == 1:
             return same[0]

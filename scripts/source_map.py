@@ -67,6 +67,22 @@ STRONG = 8  # an entry with no target of its own is placed by its longest
             # part only when that has at least this many words
 WHOLE = None  # a book prints the whole file (else: a set of its fields, or FAITH_USE)
 FAITH_USE = "faith"
+# Evolution (Classes) prints the by-level tables of every class with an
+# "at 8th level" section (#600), and the class's own book the rest of the file.
+BY_LEVEL_USE = "by level"
+AT_8TH_CLASSES = re.compile(r"at-8th-classes\(\((.*?)\)\)", re.S)
+CLASS_FILE = re.compile(r"/books/([\w-]+)/data/(?:advanced_)?classes/")
+
+
+def by_level(data, field):
+    """Whether a field of a class file is printed with its by-level tables
+    (by-level-entry in books/lib/components.typ), not on the class's page."""
+    if not isinstance(data, dict) or "at_8th" not in data:
+        return False
+    m = re.match(r"tables\[(\d+)\]\.(?!after\b)", field)
+    if m:
+        return bool(data["tables"][int(m.group(1))].get("by_level"))
+    return field.startswith("levels[")
 
 
 def wording(key, value):
@@ -260,8 +276,8 @@ class Book:
         own = [p for p in folder.rglob("*") if p.suffix in (".yaml", ".md")
                and (p.relative_to(folder).parts[0] in ("data", "text"))
                and not p.name.startswith("_") and p.name != "README.md"]
-        # What the book prints of each file: WHOLE, a set of its fields, or
-        # FAITH_USE (a church's essentials).
+        # What the book prints of each file: WHOLE, a set of its fields,
+        # FAITH_USE (a church's essentials) or BY_LEVEL_USE.
         self.uses = {}
         for p in own:
             self.use("/" + str(p.relative_to(root)), WHOLE)
@@ -279,6 +295,13 @@ class Book:
                 self.use(path, WHOLE if bare or path not in fields else fields[path])
                 if title:
                     self.chapters_naming[path].add(title)
+            for listed in AT_8TH_CLASSES.findall(text):
+                for path, data in src.data.items():
+                    file = CLASS_FILE.match(path)
+                    if file and f'"{file.group(1)}"' in listed and isinstance(data, dict) and "at_8th" in data:
+                        self.use(path, BY_LEVEL_USE)
+                        if title:
+                            self.chapters_naming[path].add(title)
             for rel in re.findall(r'"(\.\./(?:data|text)/[^"]+?\.(?:yaml|md))"', text):
                 path = "/" + str((typ.parent / rel).resolve().relative_to(root))
                 if title:
@@ -378,6 +401,8 @@ def named(src, path, use):
             return []
         secs = sections(src.read(path))
         text = "\n".join(s[3] for s, p in zip(secs, faith_printed(secs)) if p)
+    elif use is BY_LEVEL_USE:
+        text = "\n".join(str(t.get("note", "")) for t in src.data[path].get("tables", []) if t.get("by_level"))
     elif isinstance(use, set):
         data = src.data.get(path)
         text = "\n".join(str(data.get(f, "")) for f in sorted(use)) if isinstance(data, dict) else ""
@@ -466,6 +491,8 @@ def map_data(book, src, path, use, m):
             top = re.match(r"\.?([^.\[]+)", field[len(prefix):])
             if isinstance(use, set) and (not top or top.group(1) not in use):
                 continue
+            if by_level(data, field) != (use is BY_LEVEL_USE):
+                continue
             keep, only = kept(value)
             if only:
                 continue  # the included file's part carries these words
@@ -473,6 +500,9 @@ def map_data(book, src, path, use, m):
             if w:
                 fields.append((field, w, chain, keep, value))
         title = unit.get("title") if isinstance(unit, dict) else None
+        if use is BY_LEVEL_USE:
+            title += " by Level"  # by-level-title in components.typ
+            unit = {"title": title}
         anchor = find_anchor(book, path, unit, title, fields, after)
         if anchor:
             after = book.order[anchor]

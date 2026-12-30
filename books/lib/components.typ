@@ -200,9 +200,15 @@
 // With `rotate_headers: true` (wide grids such as class × skill availability)
 // every header but the first reads upwards, the first column takes the spare
 // width and the others are as narrow as they can be. HTML keeps them upright.
-#let titled-table(data) = {
+// `label: true` prints the title as a bold line instead of a heading (a class's
+// by-level tables, which every class has under the same titles).
+#let titled-table(data, label: false) = {
   if "title" in data {
-    heading(level: 3, supplement: [table])[#data.title]
+    if label {
+      block(sticky: true, par(strong(data.title)))
+    } else {
+      heading(level: 3, supplement: [table])[#data.title]
+    }
   }
   // The heading keeps with the next block; the note keeps with the table.
   if "note" in data {
@@ -251,7 +257,119 @@
   }
 }
 
-#let class-entry(data) = {
+// The tables of a class that show it level by level: those marked `by_level`,
+// or its `levels`.
+#let by-level-tables(data) = (
+  data.at("tables", default: ()).filter(t => t.at("by_level", default: false))
+)
+
+// The title of a class's by-level tables in Evolution (Classes), "Assassin by
+// Level": a title of its own, so it can't clash with a class of that book.
+#let by-level-title(data) = data.title + " by Level"
+
+// A class's finished 8th-level character (`at_8th`, class.schema.json, #600):
+// a row of life, power and armour, the weapon skills and abilities as lines,
+// the skill slots with their skill levels, the specialist choices and notes.
+// Every value is printed as written (scripts/check-at-8th.sh compares them
+// with the by-level tables), so a changes PDF can mark it.
+#let at-8th-section(data) = {
+  let c = data.at_8th
+  let life = "Life"
+  if "life_race" in c { life += " (" + c.life_race + ")" }
+  let power = c.at("power", default: (:))
+  let stats = (
+    (life, c.at("life", default: none)),
+    ("Mana", power.at("mana", default: none)),
+    ("Spirits", power.at("spirits", default: none)),
+    ("Earthpower", power.at("earthpower", default: none)),
+    ("Dexterity AC", c.at("dexterity_ac", default: none)),
+    ..c.at("other_stats", default: (:)).pairs(),
+    ("Max AC", c.at("max_ac", default: none)),
+    ("Armour", c.at("armour", default: none)),
+    ("Shield", c.at("shield", default: none)),
+  ).filter(((_, value)) => value != none)
+  table(
+    columns: stats.map(((label, _)) => if label == "Armour" { 1.7fr } else if (
+      label.starts-with("Life (")
+    ) { 1.4fr } else if label == "Dexterity AC" { 1.25fr } else { 1fr }),
+    align: center + horizon,
+    fill: header-fill,
+    table.header(..stats.map(((label, _)) => strong(label))),
+    ..stats.map(((_, value)) => prose(str(value))),
+  )
+  // Items on one line, parted by semicolons if one has a comma of its own.
+  let line(label, items) = {
+    let sep = if items.any(i => i.contains(",")) { "; " } else { ", " }
+    prose("**" + label + ":** " + items.join(sep))
+    parbreak()
+  }
+  if "weapon_skills" in c { line("Weapon skills", c.weapon_skills) }
+  if "abilities" in c { line("Abilities", c.abilities) }
+  if "skills" in c {
+    table(
+      columns: (1fr, auto),
+      align: (left + horizon, center + horizon),
+      fill: header-fill,
+      table.header(
+        repeat: true,
+        strong[Skill], strong[Skill level],
+      ),
+      ..c
+        .skills
+        .map(s => (
+          prose(
+            if "choose" in s { s.choose + " of your choice" } else { s.skill },
+          ),
+          [#s.level],
+        ))
+        .flatten(),
+    )
+  }
+  // Before the specialist skills, so that a note on the skill levels follows
+  // their table.
+  for note in c.at("notes", default: ()) {
+    prose(note)
+    parbreak()
+  }
+  if "specialist_skills" in c {
+    line("Specialist skills", (c.specialist_skills,))
+  }
+}
+
+// A standard class's by-level tables, for Evolution (Classes) (#600): the class
+// file at `path` (root-relative), which its own book prints as an 8th-level
+// character. Shared content (#161), pointing back at the class's page.
+#let by-level-entry(path) = {
+  let data = yaml(path)
+  let book = path.split("/").at(2)
+  shared-from(path, after: 1)
+  heading(level: 2, supplement: [table], by-level-title(data))
+  index(data.title)
+  // Kept with the first table.
+  block(
+    sticky: true,
+    par(emph[For the class itself, its restrictions and what its abilities do,
+      see #xref(
+        book + ":" + data.at("id", default: slug(data.title)),
+        data.title,
+      ) in #yaml("/books/" + book + "/book.yaml").title.]),
+  )
+  if "levels" in data { level-table(data.levels) }
+  for t in by-level-tables(data) {
+    // The text after it stays on the class's page.
+    let _ = t.remove("after", default: none)
+    block(breakable: false, titled-table(t, label: true))
+  }
+}
+
+// A class. With an `at_8th` section it prints the finished 8th-level character
+// in place of its by-level tables, which Evolution (Classes) prints
+// (by-level-entry): the other tables, and the text after every table
+// (`after`: armour rules, ability descriptions), stay here. `body` is content
+// a chapter prints as part of the class, before its notes (a class whose text
+// interleaves with tables that aren't its own, e.g. the Wizard).
+#let class-entry(data, body: none) = {
+  let at-8th = "at_8th" in data
   heading(level: 2, supplement: [class])[#data.title]
   anchor-id(data, kind: "class")
   // Background before the rules, kept apart so another book can print it on
@@ -270,6 +388,8 @@
     list(..data.restrictions.map(prose))
   }
 
+  if at-8th { block(breakable: false, at-8th-section(data)) }
+
   // Class Abilities
 
   if "versions" in data {
@@ -282,9 +402,12 @@
     }
   } else if "tables" in data {
     for t in data.tables {
-      titled-table(t)
+      if at-8th and t.at("by_level", default: false) {
+        prose(t.at("after", default: none))
+        parbreak()
+      } else { titled-table(t) }
     }
-  } else if "levels" in data {
+  } else if "levels" in data and not at-8th {
     level-table(data.levels)
   }
   if "levels_note" in data {
@@ -296,6 +419,8 @@
     [*#ability.name:* #prose(ability.description)]
     parbreak()
   }
+
+  body
 
   // Notes and Post 6th Abilities, each note its own paragraph.
   if "notes" in data {
@@ -350,10 +475,22 @@
 
   if "post_8th" in data {
     heading(level: 3)[Post-8th Level Development]
-    prose(data.post_8th)
+    // A short one keeps with the pointer to the by-level tables after it.
+    if at-8th and data.post_8th.len() < 600 {
+      block(sticky: true, {
+        prose(data.post_8th)
+        parbreak()
+      })
+    } else { prose(data.post_8th) }
   }
   for t in data.at("post_8th_tables", default: ()) {
     titled-table(t)
+  }
+
+  if at-8th {
+    let title = by-level-title(data)
+    par(emph[Multi-classing into #data.title? See
+      #xref("evolution-classes:" + slug(title), title) in Evolution (Classes).])
   }
 }
 

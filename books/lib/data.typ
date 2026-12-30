@@ -27,3 +27,19 @@
 #let each-file(files, folder, render, separator: none) = {
   data-files(files, folder).map(path => render(load-data(path))).join(separator)
 }
+
+// The paths of the standard classes in `books` that have an "at 8th level"
+// section (`at_8th`, #600): the class files in each book's `classes…` and
+// `advanced_classes` data folders, in book order. Evolution (Classes) prints
+// their by-level tables, so a class joins them when it gets the section.
+#let at-8th-classes(books) = (
+  books
+    .map(book => yaml("/books/" + book + "/data/_files.yaml")
+      .pairs()
+      .filter(((folder, _)) => (
+        folder.split("/").first() in ("classes", "advanced_classes")
+      ))
+      .map(((_, paths)) => paths))
+    .flatten()
+    .filter(path => "at_8th" in load-data(path))
+)

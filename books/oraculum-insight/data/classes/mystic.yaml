@@ -1,8 +1,26 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Mystic
 description: This form of neuronicist specialises in destructive and violent neuronic abilities. They use only a dagger in one hand, not thrown, relying on their minds to overcome their foes. Mystics are always Human and lawful.
+at_8th:
+  life: 39/15
+  max_ac: 7
+  armour: Light
+  shield: "No"
+  weapon_skills: [O skill in dagger only]
+  abilities:
+    - Neuronic Penetration 16/day
+    - Auric Colour 8/day
+    - Detect Possible Neuronic Activity
+    - Immunity to Bless/Curse (All forms)
+    - Neuronic Flash 8/day
+    - Neuronic Whip 2/day
+    - Neuronic Flare 4/day
+    - Neuronic Blast 4/day
+    - Half Damage Incoming Neuronics
+    - Domination 2/day
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location]
     rows:
       - [1, 25, 8]
@@ -13,7 +31,8 @@ tables:
       - [6, 35, 13]
       - [7, 37, 14]
       - [8, 39, 15]
-  - columns: [Level, Weapon Skill, Ability]
+  - by_level: true
+    columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O skill in Dagger only, Neuronic Penetration x2/level]
       - [2, "", Auric Colour x1/level]

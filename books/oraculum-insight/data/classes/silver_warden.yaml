@@ -1,8 +1,28 @@
 # yaml-language-server: $schema=../../../lib/schemas/class.schema.json
 title: Silver Warden
 description: 'Silver Wardens are Human followers of the warrior Kaleth. Though Kaleth herself reputedly died in her final act of destruction against the Silver Folk Queen, her followers united to continue to fight what traces of the Silver Folk remain. Silver Wardens hunt the Silver Folk without mercy. At this time the Sterility Toxin released during the war between their Mistress and the Silver Folk remains here on Primus. Any Silver Folk who come here are infected and, as such, will not be allowed to return to their families. This makes them dangerous. See Silver Folk race in Evolution: Races for further details. Silver Wardens try to maintain a calm outlook, staying observant, always hunting for traces of the foe, always seeking a chance to strike a blow against those who would steal this land. Silver Wardens must be Human and lawful. In fact, they follow all the neuronic class restrictions listed above. However they suffer no penalties for attacking Silver Folk, even when not in self-defence. Their neuronic talent has been directed towards techniques to better allow them to hunt the Silver Folk.'
+at_8th:
+  life: 55/18
+  max_ac: 8
+  armour: Any
+  shield: Any
+  weapon_skills: [O, U, H, E, B, MP]
+  abilities:
+    - Detect Possible Neuronic Activity
+    - Locational DPNA 4/day
+    - Auric Colour @will
+    - Neuronic Penetration 4/day
+    - Immunity to Bless/Curse (All forms)
+    - Psi-Scan 4/day
+    - Mind Bar @will
+    - Detect Lie 4/day
+    - '[6th Sense](#evolution-classes:sixth-sense)'
+    - Half Damage Incoming Neuronics
+    - Psychic Cage 1/day
+  specialist_skills: 'choose 2 Warrior specialist skills (see [Warrior Specialist Skills](#en-garde:warrior-specialist-skills-chapter) in *En-Garde*)'
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location]
     rows:
       - [1, 27, 9]
@@ -14,6 +34,7 @@ tables:
       - [7, 51, 17]
       - [8, 55, 18]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O & U skill, Detect Possible Neuronic Activity]

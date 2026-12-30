@@ -4,8 +4,28 @@ description: |-
   The Psi-Master is a neuronic warrior. He uses mental power to supplement his physical ability and as such is a formidable opponent. A Psi-Master may be of any lawful alignment.
 
   Psi Masters are always Human.
+at_8th:
+  life: 47/16
+  dexterity_ac: 4
+  max_ac: 8
+  armour: Light
+  shield: Any
+  weapon_skills: [O, U, H, E, B, MP]
+  abilities:
+    - Detect Possible Neuronic Activity
+    - Auric Colour 8/day
+    - Reactions 4/day
+    - Immunity to Bless/Curse (All forms)
+    - Neuro Balance @will
+    - Telekinesis 4/day
+    - Mastery 8/day
+    - Neuronic Penetration 8/day
+    - Half Damage Incoming Neuronics
+    - Neuro-Mastery 2/day
+  specialist_skills: 'choose 2 Warrior specialist skills (see [Warrior Specialist Skills](#en-garde:warrior-specialist-skills-chapter) in *En-Garde*)'
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 26, 9, 0]
@@ -17,6 +37,7 @@ tables:
       - [7, 44, 15, 3]
       - [8, 47, 16, 4]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O & U skill, Detect Possible Neuronic Activity]

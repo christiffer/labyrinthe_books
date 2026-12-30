@@ -5,9 +5,27 @@ description: |-
 
   All Silver Folk are naturally adept in the use of mental powers, through long centuries of heredity and forced enhancement by their rulers. Few, however, devote themselves solely to the focus of the mind, since most Silver Folk sate their desire for slaughter and pain from an early age with weapons training. Those elite few who have the self-discipline to restrict themselves to the ways of mental power are rewarded with a subtler and more potent form of death-bringing.
 
-  Psychers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see [neuronic class restrictions](#neuronic-class-restrictions) above).
+  Psychers need not be Lawful in alignment, nor have they the restriction regarding emotion as do most neuronic classes. However, they *do* suffer identical restrictions regarding the use of potions (see [neuronic class restrictions](#oraculum-insight:neuronic-class-restrictions) above).
+at_8th:
+  life: 30/10
+  max_ac: 6
+  armour: Light
+  shield: "No"
+  weapon_skills: [O skill in dagger only]
+  abilities:
+    - Neuronic Penetration 16/day
+    - Auric Colour @will
+    - Detect Possible Neuronic Activity @will
+    - Locational Detect Possible Neuronic Activity @will
+    - Neuronic Whip 4/day
+    - Neuronic Flare 4/day
+    - Mind Bar 4/day
+    - Message 8/day
+    - Neuronic Blast 4/day
+    - Domination 2/day
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location]
     rows:
       - [1, 23, 7]
@@ -18,7 +36,8 @@ tables:
       - [6, 28, 9]
       - [7, 29, 10]
       - [8, 30, 10]
-  - columns: [Level, Weapon Skill, Ability]
+  - by_level: true
+    columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O in dagger only, Neuronic Penetration x2/level.]
       - [2, '', Auric Colour at will.]

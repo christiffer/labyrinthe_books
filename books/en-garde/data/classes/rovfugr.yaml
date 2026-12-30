@@ -14,8 +14,24 @@ description: |-
   Referees are expected to judge Rovfugr who do not enter every fight and stay until the finish very harshly - regardless of chances of survival.
 
   Only play a Rovfugr if you are willing to die. A lot.
+at_8th:
+  life: 51/17
+  dexterity_ac: 4
+  max_ac: 9
+  armour: None
+  weapon_skills:
+    - O
+    - E
+    - H
+    - 1st Weapon Mastery (O class weapon)
+    - B
+  abilities:
+    - War Cry 2/day
+    - Burst of Strength 2/day
+  specialist_skills: 'choose 2 from the [Rovfugr Specialist Skills](#en-garde:rovfugr-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
     rows:
       - [1, 30, 10, O, ""]
@@ -36,7 +52,7 @@ tables:
       - [Forearm Parry, War Cry]
       - [2nd Weapon Mastery, ""]
     after: |-
-      2nd Weapon Mastery may only be taken in the weapon chosen at 3rd level.
+      2nd Weapon Mastery may only be taken in the weapon chosen for the 1st Weapon Mastery above.
 post_8th: |-
   Rovfugr may buy abilities as per 2nd Class Monk\
   Rovfugr may buy abilities as per Warrior Subclass.\

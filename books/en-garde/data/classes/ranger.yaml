@@ -2,8 +2,22 @@
 title: Ranger
 description: |-
   The Ranger is a warrior who has foregone the luxuries of civilisation in exchange for the hardships and pleasures of the wilderness. As such, his powers are designed to enable his survival in a natural setting.
+at_8th:
+  life: 63/21
+  life_race: Human
+  max_ac: 9
+  armour: Light and medium
+  shield: Any
+  weapon_skills: [O, U, E, H, MP, B]
+  abilities:
+    - Tracking
+    - Survival
+    - Perception
+    - Stop Bleeding
+  specialist_skills: 'choose 2 from the [Ranger Specialist Skills](#en-garde:ranger-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Class Skills]
     rows:
       - [1, 28, 9, O & U, ""]
@@ -15,7 +29,7 @@ tables:
       - [7, 58, 19, Specialist Skill, ""]
       - [8, 63, 21, Specialist Skill, ""]
     after: |-
-      Maximum Armour Class is 9. Rangers may wear light and medium armour and may gain the ability to use heavy armour later, they may use any shield. Rangers may be of any alignment. The above life scale is for Humans. Alfar, ½ Wood Elves, Crol and Barbarians may be Rangers, their respective life scales are found in [the appendix](#appendix-one-life-scales).
+      Maximum Armour Class is 9. Rangers may wear light and medium armour and may gain the ability to use heavy armour later, they may use any shield. Rangers may be of any alignment. The above life is for Humans. Alfar, ½ Wood Elves, Crol and Barbarians may be Rangers, their respective life scales are found in [the appendix](#en-garde:appendix-one-life-scales).
 
       ### Class Skills
 

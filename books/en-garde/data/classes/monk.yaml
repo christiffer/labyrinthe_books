@@ -10,8 +10,34 @@ description: |-
   The Balanced Way (The Order of the Grey Mantis): These are an order of lawful neutral monks dedicated to seeing that we live in a neutral world and law is triumphant.
 
   The Shadowed Trail (The Order of the Black Tiger): Monks of this Order believe in the spreading of evil, for only in an evil world can the powerful truly enjoy power.
+at_8th:
+  life: 60/28
+  life_race: Human
+  dexterity_ac: 6
+  max_ac: 9
+  armour: None
+  shield: "No"
+  weapon_skills:
+    - O
+    - E
+    - H
+    - B
+    - MP
+    - 1st and 2nd Weapon Mastery in one O class
+    - 1st Weapon Mastery in one H class
+    - 1st Weapon Mastery in one B class
+  abilities:
+    - Immunity to Halt
+    - Psionic Sensitivity
+    - Immunity to Disease
+    - Immunity to Beguile, Befriend and Spiritual Mastery
+    - Immunity to Fear
+    - Immunity to Poison
+    - Immunity to all forms of Bless & Curse
+  specialist_skills: 'choose 2 from the [Monk Specialist Skills](#en-garde:monk-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC, Weapon Skills, Abilities]
     rows:
       - [1, 30, 10, 0, O & E, Immunity to Halt]
@@ -25,7 +51,7 @@ tables:
     after: |-
       Maximum Armour Class is 9.
 
-      The above life scale applies to Human Monks. Otherwise Crol may be Monks and are listed in [the appendix](#appendix-one-life-scales).
+      The above life applies to Human Monks. Otherwise Crol may be Monks and are listed in [the appendix](#en-garde:appendix-one-life-scales).
 
       ### Class Restrictions
 

@@ -6,8 +6,22 @@ description: |-
   All bows need to be checked by the referee and the desk staff, and either can refuse to permit its use. Bows are not usable in the caves or any indoor site for safety reasons.
 
   Archers, unlike other character classes, are not limited to a maximum damage of Quad with their shots. Instead, they have a maximum damage of Quin when shooting at a target within 10’, and no maximum damage at all when firing at targets at a greater distance. This represents the increased skill necessary to make such shots.
+at_8th:
+  life: 51/17
+  life_race: Human
+  max_ac: 8
+  armour: Light and medium
+  shield: "No"
+  weapon_skills:
+    - MP
+    - O
+    - H
+    - E
+    - 1st and 2nd Weapon Mastery (Bows)
+  specialist_skills: 'choose 2 from the [Archer Specialist Skills](#en-garde:archer-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills]
     rows:
       - [1, 30, 10, MP & O]
@@ -21,7 +35,7 @@ tables:
     after: |-
       Maximum Armour Class is 8. Archers may wear light and medium armour, they may not acquire the ability to wear heavy armour and they may not use a shield.
 
-      The above life scale is for Humans, ½ Elves, Alfar, Barbarians, Dwarves and Elves may also be Archers and their life scales are detailed in [the appendix](#appendix-one-life-scales).
+      The above life is for Humans, ½ Elves, Alfar, Barbarians, Dwarves and Elves may also be Archers and their life scales are detailed in [the appendix](#en-garde:appendix-one-life-scales).
   - title: Archer Specialist Skills
     columns: ["", ""]
     rows:

@@ -5,7 +5,11 @@
 
 #class("valdstayn")
 #class("rovfugr")
-#class("wind_dancer")
+// Its short specialist skill table would otherwise split over two pages.
+#[
+  #show table: it => block(breakable: false, it)
+  #class("wind_dancer")
+]
 
 == Warrior Sub-Classes Covered Elsewhere
 

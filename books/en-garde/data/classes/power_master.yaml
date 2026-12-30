@@ -14,8 +14,27 @@ description: |-
   A Power Master may only use one O class weapon type, chosen when started (recorded on their card). Additionally no armour of any kind may ever be worn, and no shield may ever be utilised.
 
   For information on their magical skills and Spells in general please consult ’The Wizard’s Grimoire’ or the [Basic Handbook](#basic-handbook:wizards-spells-and-mana).
+at_8th:
+  life: 47/16
+  power: {mana: 24}
+  dexterity_ac: 4
+  max_ac: 8
+  armour: None
+  shield: "No"
+  weapon_skills:
+    - O (Chosen Weapon)
+    - E (Chosen Weapon)
+    - 1st Weapon Mastery (Chosen Weapon)
+  abilities:
+    - Recognise Mana
+    - Immunity to Bless/Curse
+    - Immunity to Beguile, Befriend and Spiritual Mastery
+    - Self Heal 1/day
+    - Resistance to Own Element
+  specialist_skills: 'choose 2 from the [Power Master Specialist Skills](#en-garde:power-master-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC, Weapon Skills, Abilities, Mana]
     rows:
       - [1, 26, 9, 0, O & E (Chosen Weapon), Recognise Mana, 3]

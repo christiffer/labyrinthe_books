@@ -18,8 +18,25 @@ description: |-
   - Always be true to your word
 
   Breaking this code irrevocably turns the Cavalier into a normal Warrior but retaining their lower life scale. The Cavalier also becomes permanently cursed losing 2 from his Dexterity AC. This is a curse of the conscience and is not removable. All Cavaliers should have a clear idea of their family, history, and similar, for role-play purposes - including the need for a coat of arms, above.
+at_8th:
+  life: 63/21
+  max_ac: 9
+  armour: Metal, master crafted
+  shield: Any
+  weapon_skills: [O, U, E, B]
+  abilities:
+    - Immunity to Halt
+    - Immunity to all Fear
+    - Perm +2 DAC Bless of Conscience
+    - Immunity to Alignment Change
+    - Immunity to Beguile, Befriend, Spiritual Mastery
+    - Immunity to all Domination Effects
+    - Cold Rage 1/day
+    - Live to -16 tblp
+  specialist_skills: 'choose 2 from the [Cavalier Specialist Skills](#en-garde:cavalier-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
     rows:
       - [1, 28, 9, O & U, ""]

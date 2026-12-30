@@ -8,8 +8,23 @@ description: |-
   A warrior of the Jewel seeks the destruction of all darkness and evil, while Gem followers seek the destruction of all that is light and good. Power Warriors will normally attack and fight to the death anything to which they are opposed; failure to fulfil this condition will strip the warrior of all magical abilities. However as a lawful character class they will never attack a fellow adventurer except in self-defence, they will either ignore an opposed adventurer, or leave the adventure.
 
   For information on their magical skills and spells in general please consult ’The Wizard’s Grimoire’ or the [Basic Handbook](#basic-handbook:wizards-spells-and-mana).
+at_8th:
+  life: 51/17
+  max_ac: 8
+  armour: Any
+  shield: Any
+  weapon_skills: [O, U, E, B]
+  abilities:
+    - Immunity to Befriend, Beguile, Spiritual Mastery
+  specialist_skills: 'choose 2 from the [Power Warrior Specialist Skills](#en-garde:power-warrior-specialist-skills)'
+  notes:
+    - |-
+      **Gem powers:** Extinguish (Range) 8/day, Darkness (Self) 4/day, See through Magical Darkness (Self) 4/day, Black Blade 2/day
+    - |-
+      **Jewel powers:** Flash 8/day, Light (Self) 4/day, Walk on Light (Self) 2/day, Sabre of Light & Truth 2/day
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Gem Power, Jewel Power]
     rows:
       - [1, 30, 10, O & U, "", ""]

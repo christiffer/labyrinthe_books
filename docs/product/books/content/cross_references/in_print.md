@@ -24,12 +24,14 @@ In a printed book, a reference to another part of the same book is followed by i
 ## User stories
 
 - As a player with a printed book, I want a reference to tell me the page, so that I can turn to it.
+- As a player reading a PDF, I want a reference to another book to open that rule, so that I don't have to find the book and search it.
 
 ## Business rules
 
 1. A reference within the book shows the page of what it points at, and the page is always right for that edition.
-2. A reference to another book reads as plain text, since a printed book can't point into another.
-3. The writer never types a page number; the book fills it in.
+2. A reference to another book reads as plain text on paper. In the PDF it is a link, which opens what it points at on the web site.
+3. The web site shows the latest edition. If that doesn't have what the reference points at, the link opens the other book instead.
+4. The writer never types a page number; the book fills it in.
 
 ## Uses
 

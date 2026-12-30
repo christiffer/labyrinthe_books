@@ -16,9 +16,10 @@
 // and in a chapter as `#xref("<slug>")[text]`. The reference prints its text
 // as written, as a link to the target when the target is in the document: the
 // same book in a PDF, any book on the web site. In a PDF it is followed by the
-// target's page: "see Stackable Glyphs (p. 23)". Otherwise (another book, in a
-// PDF; a book not in this repository yet) it is the plain text, and becomes a
-// link once the target is there. A reference to a book that is in the
+// target's page: "see Stackable Glyphs (p. 23)". A reference to another book in
+// a PDF links to the target on the web site (`site-url`). To a book not in this
+// repository yet, it is the plain text, and becomes a link once the target is
+// there. A reference to a book that is in the
 // document but has no such target is an error, so a typo or a renamed heading
 // fails the build. Two targets with the same slug in one book can't be
 // referenced until one gets a slug of its own: an `id` in its data
@@ -36,6 +37,12 @@
 // id counts the targets before it.
 #let suggest-url = sys.inputs.at("suggest-url", default: "")
 #let suggest-edition = sys.inputs.at("version", default: "")
+
+// The web site's address (scripts/env.sh, from $SITE_URL), with a slash at the
+// end: a PDF's references to other books go to its ref.html, which knows the
+// page each target is on (books/site.typ), so a link outlives a chapter being
+// renamed. Without it they are plain text.
+#let site-url = sys.inputs.at("site-url", default: "")
 
 // The plain text of content (a title), with changes-PDF marks dropped: deleted
 // text goes, inserted text stays.
@@ -236,6 +243,13 @@
       and sys.inputs.at("changes", default: none) == none
   ) {
     panic("no target \"" + str(l) + "\" for a reference")
+  } else if (
+    site-url != ""
+      and std.target() != "html"
+      and query(label("book:" + book)).len() == 0
+      and yaml("/books/_order.yaml").any(g => book in g.books)
+  ) {
+    link(site-url + "ref.html#" + str(l), body)
   } else { body }
 }
 

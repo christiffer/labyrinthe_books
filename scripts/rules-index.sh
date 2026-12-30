@@ -19,7 +19,6 @@ set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 out="${OUT_DIR:-$root/build/index}"
-site_url="${SITE_URL:-https://christiffer.github.io/labyrinthe_books/}"
 # shellcheck source=scripts/env.sh
 source "$root/scripts/env.sh"
 mapfile -t books < <(list_books)

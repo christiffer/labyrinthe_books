@@ -8,6 +8,8 @@
 # Environment:
 #   VERSION  edition printed on the cover (default: `git describe`)
 #   DATE     date printed on the cover (default: the current month, e.g. "Dec 2026")
+#   SITE_URL the web site that references to other books link to (default: the
+#            GitHub Pages site)
 #   OUT_DIR  where the PDFs go (default: build/)
 #   STRICT=1 treat Typst warnings (e.g. a missing font) as errors
 #
@@ -42,7 +44,7 @@ if [[ "$mode" == watch && ${#books[@]} -ne 1 ]]; then
   exit 2
 fi
 
-typst_args=(--root "$root" --input version="$version" --input date="$date")
+typst_args=(--root "$root" --input version="$version" --input date="$date" --input site-url="$site_url")
 
 for book in "${books[@]}"; do
   if [[ ! -f "$root/books/$book/main.typ" ]]; then

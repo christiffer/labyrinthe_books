@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Witch Doctor
+description: |-
+  This class is the magical power within a tribe. Barbarian, orc, goblin, troll and ogre tribes all tend to have Witch Doctors. As with Shaman, there can only be one Witch Doctor per tribe, and there is often great hostility between the Shaman and the Witch Doctor.
+at_8th:
+  life: 32/12
+  life_race: Human
+  other_stats: {Mana per tribe member: 16}
+  max_ac: 6
+  armour: Light and medium
+  shield: "No"
+  weapon_skills: ['O skill in dagger, spear and staff']
+  abilities: [Recognise Mana, Read Glyphs, Make Scrolls]
+  specialist_skills: '2 (see [7th Level and 8th Specialist Skill](#wizards-grimoire:7th-level-and-8th-specialist-skill))'
+# The source prints no table for this class: it is the Wizard's, with the mana
+# worked out by the number of tribe members.
+tables:
+  - by_level: true
+    columns: [Level, Life, Mana per Tribe Member, Wizard Skills, "Weapon Skills (Max AC = 6)"]
+    rows:
+      - [1, "24/7", 2, Recognise mana, "May learn 1 of dagger, spear or staff O skill"]
+      - [2, "25/8", 4, Read glyphs, ""]
+      - [3, "26/9", 6, "", ""]
+      - [4, "27/9", 8, "", "May learn 1 of dagger, spear or staff"]
+      - [5, "28/10", 10, "", ""]
+      - [6, "29/10", 12, Make scrolls, "May learn 1 of dagger, spear or staff"]
+      - [7, "30/11", 14, Specialist skill, ""]
+      - [8, "32/12", 16, Specialist skill, ""]

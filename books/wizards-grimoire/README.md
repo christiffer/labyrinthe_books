@@ -4,8 +4,8 @@ The mana users' rulebook: the wizard classes, their spells, the new colours of m
 
 The chapters that were converted in several parts (`elemental_spells`, `new_colours`, `post_8th`, `advanced_grimoire`) include one file per part from `chapters/<chapter>/`.
 
-- `data/classes/`: the Wizard class (`class-entry`) and the Introduction's other tables (Warlock levels, magic colours, casting damage, stackable glyphs, opposites), loaded by name.
-- `data/advanced_classes/`: the Advanced Wizardry subclass tables (`titled-table`), loaded by name.
+- `data/classes/`: the Wizard and Warlock classes (`class-entry`) and the Introduction's other tables (Warlock specialists, magic colours, casting damage, stackable glyphs, opposites), loaded by name.
+- `data/advanced_classes/`: the Advanced Wizardry classes (`class-entry`) and their other tables (`titled-table`), loaded by name. High Wizard's and Witch Doctor's by-level tables are derived from the Wizard's: the source prints none.
 - `data/spells/<colour>/`: the standard spells of each colour, elemental and new (`power-entry`). A new spell goes here.
 - `data/new_colours/`: the New Colours of Magic tables (colour alignments, drakes).
 - `data/post_8th/table_<n>/`: the abilities of each post-8th table (`power-entry`).

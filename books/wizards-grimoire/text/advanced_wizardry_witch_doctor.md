@@ -1,5 +1,3 @@
-This class is the magical power within a tribe. Barbarian, orc, goblin, troll and ogre tribes all tend to have Witch Doctors. As with Shaman, there can only be one Witch Doctor per tribe, and there is often great hostility between the Shaman and the Witch Doctor.
-
 The Witch Doctor class is identical to Wizard except where noted here:
 
 The Witch Doctor draws his power from the number of tribe members on the adventure with him, and also counts as a tribe member for the purposes of calculating starting mana. This amount of starting mana is calculated as following:

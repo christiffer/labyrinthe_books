@@ -1,8 +1,10 @@
-# Order of the tables in the book, as printed. Every file in this folder must
-# be listed here (scripts/generate.sh checks it). Names are file names without
-# the extension.
+# Order of the classes and their other tables in the book, as printed. Every
+# file in this folder must be listed here (scripts/generate.sh checks it). Names
+# are file names without the extension.
 - elysian_vivomancer
+- high_wizard
 - sorcerer
 - sorcerer_glyph_list
 - vochstelen
 - vochstelen_specialist_skills
+- witch_doctor

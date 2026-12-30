@@ -18,12 +18,13 @@
   prose(read("../text/intro_casting.md"))
 })
 
-== Warlock
+#class-entry(yaml("../data/classes/warlock.yaml"), body: {
+  prose(read("../text/intro_warlock.md"))
+  data-table("warlock_specialists")
+  prose(read("../text/intro_warlock_skills.md"))
+})
 
-#data-table("warlock")
-#prose(read("../text/intro_warlock.md"))
-#data-table("warlock_specialists")
-#prose(read("../text/intro_warlock_skills.md"))
+#prose(read("../text/intro_general.md"))
 #data-table("stackable_glyphs")
 #prose(read("../text/intro_stackable.md"))
 #data-table("opposites")

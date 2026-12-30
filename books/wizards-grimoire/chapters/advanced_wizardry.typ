@@ -2,8 +2,9 @@
 #import "/books/lib/components.typ": class-entry, titled-table
 #import "/books/lib/markdown.typ": prose
 
-// The prose in text/advanced_wizardry<part>.md, and a table in
-// data/advanced_classes/, in the source's order.
+// Each class is a class file in data/advanced_classes/. What follows its table in
+// the source, the prose in text/advanced_wizardry<part>.md and its other tables,
+// is passed as the entry's body.
 #let part(name) = prose(read("../text/advanced_wizardry" + name + ".md"))
 #let class-table(name) = titled-table(yaml(
   "../data/advanced_classes/" + name + ".yaml",
@@ -13,15 +14,13 @@
 
 #part("")
 
-== Elysian Vivomancer
+#class-entry(yaml("../data/advanced_classes/elysian_vivomancer.yaml"), body: {
+  part("_vivomancer_2")
+})
 
-#part("_vivomancer")
-#class-table("elysian_vivomancer")
-#part("_vivomancer_2")
-
-== High Wizard
-
-#part("_high_wizard")
+#class-entry(yaml("../data/advanced_classes/high_wizard.yaml"), body: {
+  part("_high_wizard")
+})
 
 == Power Master
 
@@ -37,24 +36,18 @@
 
 Magical creatures that are Rogues have further racial bonuses: see #xref("at-the-sharp-end:racial-modifiers")[Racial Modifiers] in _At the Sharp End_.
 
-== Sorcerer
+#class-entry(yaml("../data/advanced_classes/sorcerer.yaml"), body: {
+  part("_sorcerer_2")
+  class-table("sorcerer_glyph_list")
+  part("_sorcerer_3")
+})
 
-#part("_sorcerer")
-#class-table("sorcerer")
-#part("_sorcerer_2")
-#class-table("sorcerer_glyph_list")
-#part("_sorcerer_3")
+#class-entry(yaml("../data/advanced_classes/vochstelen.yaml"), body: {
+  part("_vochstelen_2")
+  block(breakable: false, class-table("vochstelen_specialist_skills"))
+  part("_vochstelen_3")
+})
 
-== Vochstelen
-
-// Dominion of the Circle also prints the background (#161, #201).
-#part("_vochstelen_background")
-#part("_vochstelen")
-#class-table("vochstelen")
-#part("_vochstelen_2")
-#class-table("vochstelen_specialist_skills")
-#part("_vochstelen_3")
-
-== Witch Doctor
-
-#part("_witch_doctor")
+#class-entry(yaml("../data/advanced_classes/witch_doctor.yaml"), body: {
+  part("_witch_doctor")
+})

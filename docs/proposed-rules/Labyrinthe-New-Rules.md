@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.28 · December 2026**
+**Working draft 0.29 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-two draft proposals await review.
+Eighty-three draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -117,7 +117,7 @@ Eighty-two draft proposals await review.
 | NR-0044 | Damage Reductions: Changes for 2027 | En-Garde | Draft | 1 | Pending | — |
 | NR-0045 | Upper Arm Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0046 | Foreleg Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
-| NR-0047 | Accuracy | En-Garde | Draft | 2 | Pending | — |
+| NR-0047 | Accuracy | En-Garde | Draft | 3 | Pending | — |
 | NR-0048 | Shadowing and Tracking | En-Garde | Draft | 1 | Pending | — |
 | NR-0049 | Perception and Supernatural Perception | En-Garde | Draft | 1 | Pending | — |
 | NR-0050 | Recognise abilities — susceptibility | Basic Handbook | Draft | 1 | Pending | — |
@@ -153,6 +153,7 @@ Eighty-two draft proposals await review.
 | NR-0080 | First-class priest subclasses — Xmas Points App 2014 | Words From Above | Draft | 1 | Pending | — |
 | NR-0081 | Wizards Grimoire review (23–24 December) | The Wizards Grimoire; cross-book | Draft | 1 | Pending | — |
 | NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 1 | Pending | — |
+| NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -1762,7 +1763,7 @@ Pre-Table 10 (3,001 points) characters can only use permanent numerical damage r
 
 #### NR-0047 — Accuracy
 
-**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer clarification supplied 17 December 2026. Both versions remain distinct; Immunity to Accuracy applies to both. Final review and Club sign-off pending.
+**Draft · Revision 3 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer clarification supplied 17 December 2026; revised by the En Garde! review (NR-0083, point 18) on 30 December 2026. Both versions remain distinct; Immunity to Accuracy applies to both. Archer Accuracy no longer requires concentration. Final review and Club sign-off pending.
 
 **Accuracy — En-Garde, p34**
 
@@ -1776,7 +1777,7 @@ This skill allows the Archer to do all arrow damage regardless of the PAC posses
 
 **Accuracy**
 
-This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through), but it requires 5 seconds' concentration to perform. Immunity to Accuracy applies.
+This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through). Immunity to Accuracy applies.
 
 **Accuracy — En-Garde, Table 7, p58**
 
@@ -1806,7 +1807,7 @@ This skill allows the Archer to do all arrow damage regardless of the PAC posses
 |---|---|---|---:|
 | Accuracy | The first blow of combat negates the foe's PAC. Immunity to Accuracy applies. | Pathfinder, Assassin | 70pts |
 
-**Integration:** Add the immunity clause to Version A in En-Garde. Retain the existing Version B wording in En-Garde (Warrior, Monk, Duellist; Table 7, 50 points) and At the Sharp End (Pathfinder, Assassin; Table 9, 70 points). Neither the first-blow condition nor the five-second concentration/arrow-only requirements are transferred between versions. Costs, availability and dependent abilities remain unchanged.
+**Integration:** Add the immunity clause to Version A in En-Garde. Retain the existing Version B wording in En-Garde (Warrior, Monk, Duellist; Table 7, 50 points) and At the Sharp End (Pathfinder, Assassin; Table 9, 70 points). The Archer version no longer requires preparation or concentration; the arrow-only scope remains. The first-blow condition of Version B is not transferred to Archer Accuracy. Costs, availability and dependent abilities remain unchanged.
 
 #### NR-0048 — Shadowing and Tracking
 
@@ -2162,6 +2163,673 @@ In order to acquire this miracle, the priest must first possess Dismiss Level 10
 **Integration:** Hand of Purification already expressly incurs its additional life cost only when the target dies; preserve that clause. Preserve each version's existing level measure (undead level vs dismiss level), frequency, acquisition, other restrictions and costs. The Paladin ability remains Table 8, 75 points; the miracle remains 6 spirits.
 
 **Additional audit cross-references:** NR-0068 Cure Disease — common effect (Words From Above).
+
+#### NR-0083 — En Garde! review (25–30 December 2026)
+
+**Draft · Revision 1 · Wording review and amendments.** Source: *En-Garde-Review-Notes-v1.docx*, published edition 26.12.17, and Richard Craig's review decisions agreed 30 December 2026. All 66 points resolved by the reviewer; unremarked proposals expressly agreed. This is reviewer agreement only, not Club approval. Preserve existing mechanics, costs, availability, exceptions and metadata except where expressly amended. Related proposals remain their own master records; final Club sign-off and integration pending.
+
+##### Review point 1 — Ranger Athletic Training
+
+**Current wording** ([Ranger source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#ranger))
+
+Enhanced Reflexes · Shadowing
+
+**Agreed wording / implementation direction**
+
+Add Athletic Training to the Ranger specialist skill list; retain its existing specialist availability matrix entry.
+
+##### Review point 2 — Monk eighth-level immunity
+
+**Current wording** ([Monk source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#monk))
+
+Immunity to Poison; All forms Bless & Curse
+
+**Agreed wording / implementation direction**
+
+Immunity to all forms of Poison. Immunity to Bless and Curse.
+
+##### Review point 3 — Cavalier permanent curse
+
+**Current wording** ([Cavalier source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#cavalier))
+
+This is a curse of the conscience and is not removable.
+
+**Agreed wording / implementation direction**
+
+The Curse of Conscience imposes a permanent −2 DAC penalty. It cannot be removed and cuts through immunity to Curse. Retain existing class-loss consequences.
+
+##### Review point 4 — Paladin life scale
+
+**Current wording** ([Paladin source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#paladin))
+
+`| 8 | 72 | 24 | Specialist Skill | Repel Evil 1/4 levels |`
+
+**Agreed wording / implementation direction**
+
+Retain the Paladin class table. Correct the Paladin life scale in Appendix One: 1st 30/10, 2nd 36/12, 3rd 42/14, 4th 48/16, 5th 54/18, 6th 60/20, 7th 66/22, 8th 72/24. Update dependent life caps and references.
+
+##### Review point 5 — Paladin Cure Disease
+
+**Current wording** ([Paladin source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#paladin))
+
+This ability works as the priestly miracle – i.e.: It will spiritually remove one disease on a target.
+
+**Agreed wording / implementation direction**
+
+Cross-reference NR-0068: the Paladin Cure Disease ability works as the priestly Cure Disease miracle, removing all diseases the miracle can cure. Use the final common effect in NR-0068, not a separate one-disease limit. Retain the Paladin verbal and gesture.
+
+##### Review point 6 — Paladin Stamina eligibility
+
+**Current wording** ([Paladin source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#paladin))
+
++6/2 Stamina · 1st Weapon Mastery
+
+**Agreed wording / implementation direction**
+
+Add +6/2 Stamina to the Paladin column of the specialist skill availability matrix.
+
+##### Review point 7 — Unholy Champion beneficial Curse
+
+**Current wording** ([Unholy Champion / Anti-Paladin source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#unholy-champion-anti-paladin))
+
+Any UC may sacrifice the Repel Good ability gained in order to gain a permanent beneficial Curse.
+
+**Agreed wording / implementation direction**
+
+An Unholy Champion may permanently exchange their class-granted Repel Good ability for a permanent beneficial Curse. They may still purchase additional Repel Good innates post-8th. Retain the existing beneficial Curse rules.
+
+##### Review point 8 — Stairway level restriction
+
+**Current wording** ([Unholy Champion / Anti-Paladin source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#unholy-champion-anti-paladin))
+
+It is not possible to have a miracle of a higher level than the level it is gained at when constructing the Stairway.
+
+**Agreed wording / implementation direction**
+
+When constructing a Stairway of Power, miracles within each miracle tree must ascend in power level, with less powerful miracles being gained before more powerful miracles within that tree. Retain the existing 40-spirit allowance and other construction rules; different trees may be interleaved, as in the published examples.
+
+##### Review point 9 — Stairway alignment and church
+
+**Current wording** ([Unholy Champion / Anti-Paladin source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#unholy-champion-anti-paladin))
+
+It is only possible to have miracles on the list that are on the miracle list of the Church to which the Champion is aligned.
+
+**Agreed wording / implementation direction**
+
+An aligned Champion may only include miracles from their church's published miracle list, subject to the normal Stairway of Power restrictions. An unaligned Champion may include standard evil miracles, together with any neutral miracles permitted under the Stairway restrictions.
+
+##### Review point 10 — Grey Knight Vow of Abstinence
+
+**Current wording** ([Grey Knight source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#grey-knight))
+
+Vow of Abstinence - Potions restrictions as per monk.
+
+**Agreed wording / implementation direction**
+
+Vow of Abstinence – Grey Knights are subject to the same potion restrictions as Monks.
+
+##### Review point 11 — Grey Knight stairway casting
+
+**Current wording** ([Grey Knight source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#grey-knight))
+
+Grey Knights are able to design their own ‘stairway of power’
+
+**Agreed wording / implementation direction**
+
+Grey Knights construct their Stairway of Power using the Unholy Champion rules, substituting neutral miracles and neutral alignment requirements.
+
+##### Review point 12 — Power Master potion wording
+
+**Current wording** ([Power Master source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#power-master))
+
+Knowingly using a potion of any type will prevent the Power Master from using any of his elemental powers for 24 hours. Any beneficial potion will simply not work.
+
+**Agreed wording / implementation direction**
+
+Beneficial potions do not affect a Power Master. Knowingly using or willingly attempting to use a potion prevents the Power Master from using their elemental powers for 24 hours, even if the potion has no effect. Retain other existing restrictions.
+
+##### Review point 13 — Power Master spell versus glyph terminology
+
+**Current wording** ([Power Master source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#power-master))
+
+Power-Masters may never cast a glyph of higher than their own casting level
+
+**Agreed wording / implementation direction**
+
+Power Masters may never cast a spell of higher than their own casting level.
+
+##### Review point 14 — Hedge Valdstayn named master
+
+**Current wording** ([Valdstayn source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#valdstayn))
+
+Obviously the disadvantages for the death of a Circle member above now apply to the death of the new Master.
+
+**Agreed wording / implementation direction**
+
+All restrictions and disadvantages relating to the protection of Circle members instead apply to the named Master, who also counts as a Circle member for the purposes of the Valdstayn's protective abilities.
+
+##### Review point 15 — Wind Dancer Contra Mastery
+
+**Current wording** ([Wind Dancer source](https://christiffer.github.io/labyrinthe_books/en-garde/classes.html#wind-dancer))
+
+Contra mastery innates last for 5 minutes, and grant the Contra Mastery ability (Table 8) vs. one chosen weapon.
+
+**Agreed wording / implementation direction**
+
+Contra Mastery innates last for 5 minutes and grant Contra Mastery against one chosen opponent's weapon type. The Wind Dancer only nominates the opponent's weapon type.
+
+##### Review point 16 — First Weapon Mastery terminology
+
+**Current wording** ([1st Weapon Mastery source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#1st-weapon-mastery))
+
+By means of training and practice the character may become more skilled with any one specific weapon
+
+**Agreed wording / implementation direction**
+
+Standardise the canonical skill name as 1st Weapon Mastery in headings, specialist lists and upgrade prerequisites. Preserve the distinction from higher tiers. Linked existing issue #178.
+
+##### Review point 17 — Enhanced Reflexes stacking
+
+**Current wording** ([Enhanced Reflexes source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#enhanced-reflexes))
+
+This replaces the first point of Dexterity Armour Class available post eighth on table one and may only be taken once.
+
+**Agreed wording / implementation direction**
+
+Carry forward NR-0060, including the distinction between innate class DAC and the first purchased +1 DAC. No duplicate proposal.
+
+##### Review point 18 — Archer Accuracy immunity
+
+**Current wording** ([Accuracy source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#accuracy))
+
+This skill allows the Archer to do all arrow damage regardless of the PAC possessed by the target (e.g. Triple becomes Triple Through) but it requires 5 seconds concentration to perform.
+
+**Agreed wording / implementation direction**
+
+See NR-0047 (revision 3): remove the five-second concentration requirement from Archer Accuracy. Immunity to Accuracy applies. Other Accuracy variants remain unchanged.
+
+##### Review point 19 — Monk Locational Curing pool
+
+**Current wording** ([Monk Locational Curing source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#monk-locational-curing-skill))
+
+The total curable in this way is 1/3rd of the Monk’s tblp per day.
+
+**Agreed wording / implementation direction**
+
+The Monk may cure up to one third of their TBLP at the start of the dungeon per day, rounded down. Use the same starting-dungeon TBLP for the two-thirds and full TBLP upgrades. Retain the existing curing rate and activity restrictions.
+
+##### Review point 20 — Forearm Parry acquisition versus granted abilities
+
+**Current wording** ([Forearm Parry source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#forearm-parry))
+
+This skill cannot be used whilst using a 2 handed weapon, and may only be learnt at 8th level.
+
+**Agreed wording / implementation direction**
+
+Forearm Parry may only be selected as a specialist skill at 8th level. It may be used whilst wielding any weapon, including B-class and two-handed weapons. The restriction on use with a shield remains. Retain free movement, physical-component and attached-effect rules. Remove the blanket weapon restriction from Forearm Parry; reconcile cross-references in NR-0045 and NR-0046 at integration without extending this decision beyond the Forearm Parry rule itself.
+
+##### Review point 21 — Missing Kensai matrix column
+
+**Current wording** ([Skill Availabilities by Class source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#skill-availabilities-by-class))
+
+`Valdstayn | Rovfugr | Wind Dancer`
+
+**Agreed wording / implementation direction**
+
+Add below the specialist availability table: Kensai do not gain specialist skill slots between 1st and 8th level. Their post-8th acquisition of specialist skills is governed by their class restrictions.
+
+##### Review point 22 — Advanced mastery specialist matrix rows
+
+**Current wording** ([Skill Availabilities by Class source](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#skill-availabilities-by-class))
+
+`| 1st Weapon Mastery | ✓ | ✓ | | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |`
+
+**Agreed wording / implementation direction**
+
+Add specialist matrix rows for 2nd Weapon Mastery (Duellist, Budoka, Power Master, Rovfugr and Wind Dancer) and 3rd Weapon Mastery (Bows) (Archer). Retain class-specific restrictions and existing prerequisites.
+
+##### Review point 23 — Commoner armour calculation
+
+**Current wording** ([Commoner source](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#commoner))
+
+For this calculation use the armour listings in the Handbook – exclude Layering but include Master Crafted bonuses: Thus a warrior could normally wear PAC 6 [Plate] but by only wearing PAC 2 [Leathers] he would gain 2 DAC.
+
+**Agreed wording / implementation direction**
+
+For every two points of PAC below the maximum armour the character is permitted to wear, they gain +1 DAC. Calculate separately for each location, including master-crafted bonuses and excluding layering. Retain the existing Commoner examples and other benefits.
+
+##### Review point 24 — Guard Standing Ground
+
+**Current wording** ([Guard source](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#guard))
+
+There is no maximum level. Once it has been increased it cannot be raised further using this same ability.
+
+**Agreed wording / implementation direction**
+
+Standing Ground: once per day, choose the increase in resistance level on activation, paying 3 TBLP per level. The increase lasts 5 minutes, has no maximum level and cannot be raised further during that use. It cannot be applied retrospectively to an effect. No additional clarification about unconsciousness; retain other published activation and cost rules.
+
+##### Review point 25 — For the Legion usage frequency
+
+**Current wording** ([Legionnaire source](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#legionnaire))
+
+Finally, they gain an innate “For the Legion”.
+
+**Agreed wording / implementation direction**
+
+Finally, they gain one innate of For the Legion per day, choosing one of the available effects upon activation. Retain the existing effects.
+
+##### Review point 26 — Samurai Damage Focus through armour
+
+**Current wording** ([Samurai source](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#samurai))
+
+instead it cuts through PAC and ignores physical armour class.
+
+**Agreed wording / implementation direction**
+
+Instead the blow ignores physical armour class (PAC). No change to maximum damage or other effects.
+
+##### Review point 27 — Primal Strike duration
+
+**Current wording** ([Sell Sword source](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#sell-sword))
+
+such that whilst wielded by the Sell Sword it will inflict either magical or spiritual damage as required, even if the user could not usually use magical or spiritual artefacts.
+
+**Agreed wording / implementation direction**
+
+The chosen normal weapon inflicts magical or spiritual damage as selected on activation for 5 minutes while wielded by the Sell Sword, even if they could not normally use such artefacts. Apply the default duration (NR-0065), including the Noble Guard reference.
+
+##### Review point 28 — Stand and Die missing live-to-minus value
+
+**Current wording** ([Soldier source](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#soldier))
+
+grants the Soldier Live-to-Minus 5 minutes.
+
+**Agreed wording / implementation direction**
+
+Stand and Die grants unlimited Live-to-Minus for 5 minutes. Retain the existing activation at the beginning of combat, duration starting when Live-to-Minus is entered, consciousness, activity, movement, limb, death and stacking restrictions.
+
+##### Review point 29 — Extra Valdstayn innate repeatability
+
+**Current wording** ([Table 1 (0pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-1-0pts))
+
+Additional use of the 1st to 8th ability.
+
+**Agreed wording / implementation direction**
+
+I Shall Stand by the Master grants an additional daily innate. Add the repeat-purchase asterisk to the existing 30-point purchase, as with I Shall Defend the Master.
+
+##### Review point 30 — Spiritual Innates tree prerequisites
+
+**Current wording** ([Table 1 (0pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-1-0pts))
+
+A higher level innate can only be owned as many times as each of the miracles before it.
+
+**Agreed wording / implementation direction**
+
+A higher-level innate may only be purchased as many times as each prerequisite miracle innate within its miracle tree has been purchased post-8th. Innates gained through the character's starting Stairway of Power do not count towards these prerequisites.
+
+##### Review point 31 — Enhanced Relaxed Fall progression
+
+**Current wording** ([Table 2 (201pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-2-201pts))
+
+The character now suffers no damage from the first 50’ of falling and only half damage after that.
+
+**Agreed wording / implementation direction**
+
+The character suffers no damage from the first 50 feet of falling. Halve the falling damage attributable to any remaining distance.
+
+##### Review point 32 — Parry Versatility status naming
+
+**Current wording** ([Table 2 (201pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-2-201pts))
+
+1st Class Warrior Subclass with the Skirmisher or Bildteve Pit Fighter Traditions
+
+**Agreed wording / implementation direction**
+
+No wording amendment. Parry Versatility has been removed; do not reinstate it. Verify absence in the integration source.
+
+##### Review point 33 — Master of Celerity availability
+
+**Current wording** ([Table 3 (251pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-3-251pts))
+
+- Available To: 1st Class Warrior; Cost: 200pts
+
+**Agreed wording / implementation direction**
+
+Carry forward NR-0034: change the 200-point Master of Celerity availability to 1st Class Warrior Subclass, retaining the Monk-specific version.
+
+##### Review point 34 — True Repulsion coverage
+
+**Current wording** ([Table 4 (276pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-4-276pts))
+
+Repel Good / Evil Spirit now becomes Repel Good / Evil – affecting even creatures without spirits
+
+**Agreed wording / implementation direction**
+
+Repel Good and Repel Evil now affect creatures of the appropriate alignment, including those without spirits. Retain Grey Knight eligibility for True Repulsion; no special variant or restriction is required.
+
+##### Review point 35 — Foundation in Faith cap schedule
+
+**Current wording** ([Table 5 (451pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-5-451pts))
+
+This ability may be bought once per 4 tables post 8th. A second on T8 and a third on T12.
+
+**Agreed wording / implementation direction**
+
+This ability may be purchased once on Table 5, once more on Table 8 and once more on Table 12, to a maximum of three purchases.
+
+##### Review point 36 — Puissant d’Armes percentage
+
+**Current wording** ([Table 5 (451pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-5-451pts))
+
+the rage modifier is negated by 25% due to skill at arms.
+
+**Agreed wording / implementation direction**
+
+Reduce the opponent's rage modifier by 25 percentage points, to a minimum of zero (e.g. a 50% rage becomes 25%). Apply the same convention to Puissant d'Armes and Puissant d'Mort.
+
+##### Review point 37 — Unique Fighting Style contra mastery
+
+**Current wording** ([Table 7 (651pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-7-651pts))
+
+No Counter Masteries apply against the character.
+
+**Agreed wording / implementation direction**
+
+No Counter Masteries or Contra Masteries, including their enhanced variants, apply against the character. Retain express exceptions in other abilities (such as Parry More).
+
+##### Review point 38 — Force Majeure duration and effect
+
+**Current wording** ([Table 7 (651pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-7-651pts))
+
+Can only be used against one opponent per day. The user chooses how much DAC is used; it does not have to be all of their DAC.
+
+**Agreed wording / implementation direction**
+
+Force Majeure lasts 5 minutes, following NR-0065. Retain the existing DAC diversion, target, acquisition and repeatability rules. Apply the duration to dependent versions.
+
+##### Review point 39 — Recovery examples
+
+**Current wording** ([Table 7 (651pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-7-651pts))
+
+e.g. Cold Rage War Cry, Salmon Leap
+
+**Agreed wording / implementation direction**
+
+Carry forward NR-0057 without duplicating it. Retain the existing Recovery ability and its eligible innate scope; the ×2 and ×3 rate proposals remain in NR-0057.
+
+##### Review point 40 — Chi Perfection and Strike the Heart
+
+**Current wording** ([Table 8 (1001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-8-1001pts))
+
+A Monk with Chi Perfection cannot inflict supernatural damage.
+
+**Agreed wording / implementation direction**
+
+No change. Retain the existing Chi Perfection rule.
+
+##### Review point 41 — Enhanced Mind Block specialist effects
+
+**Current wording** ([Table 8 (1001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-8-1001pts))
+
+½ specialist effects from neuronics.
+
+**Agreed wording / implementation direction**
+
+Enhanced Mind Block halves numerical specialist effects and durations from neuronics. Where a specialist effect has neither a numerical value nor a duration, this resistance provides no additional protection.
+
+##### Review point 42 — Hand of Purity success-only cost
+
+**Current wording** ([Table 8 (1001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-8-1001pts))
+
+Destroys 1 undead by touch with the user suffering 10 tblp per level of the undead.
+
+**Agreed wording / implementation direction**
+
+Carry forward NR-0073: the user only suffers 10 TBLP per level of undead if the undead is successfully destroyed. Retain the existing permanent death and No Damage Casting restrictions.
+
+##### Review point 43 — Enhanced Weapon Mastery Shield eligibility
+
+**Current wording** ([Table 8 (1001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-8-1001pts))
+
+- Available To: 1st Class Warrior; Cost: +125pts
+
+**Agreed wording / implementation direction**
+
+No change. Retain the published earlier and later eligibility entries, costs and effects, without adding a duplicate-purchase clarification.
+
+##### Review point 44 — Mystical Rages
+
+**Current wording** ([Table 9 (1501pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-9-1501pts))
+
+Any form of Rage, e.g. Cold, Berserk etc, that offers a % reduction, now applies versus magic.
+
+**Agreed wording / implementation direction**
+
+Remove Mystical Rages under NR-0062, which already replaces the magical damage exclusion for standard rages.
+
+##### Review point 45 — Combatant repeated eligibility
+
+**Current wording** ([Table 9 (1501pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-9-1501pts))
+
+This ability increases the classes base maximum armour class [max AC] to 9.
+
+**Agreed wording / implementation direction**
+
+No change. Retain the existing Combatant availability tiers, cost and wording without adding a duplicate-purchase clarification.
+
+##### Review point 46 — Tempo of Battle end and restart
+
+**Current wording** ([Table 9 (1501pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-9-1501pts))
+
+If combat ends ‘power ups’ go down.
+
+**Agreed wording / implementation direction**
+
+Power-ups last at least 5 minutes, after which they end when combat ends, subject to the 30-minute maximum. Retain existing referee discretion and other conditions.
+
+##### Review point 47 — Strike Blows resolution
+
+**Current wording** ([Table 10 (3001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-10-3001pts))
+
+Where each damage grade inflicted by a weapon called by the character becomes a separate blow. e.g. double is 2 blows, triple is three blows etc.
+
+**Agreed wording / implementation direction**
+
+No change. Strike Blows is intended for monsters statted with blows; retain the existing wording and mechanics.
+
+##### Review point 48 — Armoured Defence rename
+
+**Current wording** ([Table 10 (3001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-10-3001pts))
+
+Armoured Defence
+
+**Agreed wording / implementation direction**
+
+Carry forward NR-0070, renaming Armoured Defence to Armoured Defender and updating the relevant references; retain the distinct Armour Master class benefit.
+
+##### Review point 49 — Predictable Foe cross-reference
+
+**Current wording** ([Table 10 (3001pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-10-3001pts))
+
+1/day vs one target gains Target Prediction (as Archer ability) for 5 minutes.
+
+**Agreed wording / implementation direction**
+
+Once per day for 5 minutes, against one chosen target, the character gains Target Prediction for both melee and missile weapons, ignoring that target's DAC. Preserve other published restrictions.
+
+##### Review point 50 — True Armour Mastery exception
+
+**Current wording** ([Table 11 (5251pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-11-5251pts))
+
+may now apply Immunity to Bruising to the standard numerical damage reduction granted by Armour Mastery to a maximum of 6 points of Armour Mastery.
+
+**Agreed wording / implementation direction**
+
+Retain the existing True Armour Mastery exception for Immunity to Bruising; Armour Mastery continues to function normally where the incoming damage exceeds the bruising threshold. Apply the final general damage reduction rules (NR-0044).
+
+##### Review point 51 — Final Stand ending
+
+**Current wording** ([Table 11 (5251pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-11-5251pts))
+
+However if they take enough damage to die then they cannot be cured afterwards regardless of all other abilities.
+
+**Agreed wording / implementation direction**
+
+If the warrior takes sufficient damage to die during Final Stand, they die when the fight ends and cannot be cured by any ability. They may subsequently be restored to life through the normal means. Retain other ending conditions.
+
+##### Review point 52 — Resistance to Sever progression
+
+**Current wording** ([Table 12 (7501pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-12-7501pts))
+
+Sever now inflicts only quarter of the location’s current value, and Location to Zero only one eighth.
+
+**Agreed wording / implementation direction**
+
+Standardise the names, prerequisites and descriptions across Evolution (Classes) and En-Garde: 1st Resistance (T3): Sever becomes Location to Zero and Location to Zero inflicts half the struck location's current life. 2nd Resistance (T9, requires 1st): Sever inflicts half and Location to Zero a quarter of current location life. 3rd Resistance (T12, requires 2nd): Sever inflicts a quarter and Location to Zero one eighth of current location life. Once a character possesses 1st Resistance to Sever and Location to Zero, any other applicable damage reductions may be applied to the damage inflicted by either effect. Calculate the damage using the character's current location life points and applicable tier before applying other applicable damage reductions; existing damage reduction and stacking rules apply as normal. Preserve costs and availability. [1st](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#resistance-sever-loc-to-zero); [2nd](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#2nd-resistance-to-sever-and-location-to-zero); [3rd](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#3rd-resistance-to-sever-and-location-to-zero).
+
+##### Review point 53 — Supernatural Accuracy prerequisite
+
+**Current wording** ([Table 12 (7501pts) source](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#table-12-7501pts))
+
+From Perm Accuracy. Now gains Accuracy vs MAC and SAC with supernatural weapons.
+
+**Agreed wording / implementation direction**
+
+Requires Keen Eye. The character gains Accuracy against MAC and SAC when wielding supernatural weapons of their chosen weapon type. Immunity to Accuracy applies under NR-0047.
+
+##### Review point 54 — Holy Word use count
+
+**Current wording** ([Un Holy Words source](https://christiffer.github.io/labyrinthe_books/en-garde/holy_words.html#un-holy-words))
+
+In addition, no same Un / Holy Word may be used within 15 minutes of each other by the same shouter.
+
+**Agreed wording / implementation direction**
+
+Each Holy or Unholy Word is a separate daily innate. Where multiple innates of the same Word are owned, there must be at least 15 minutes between uses of that Word by the same character.
+
+##### Review point 55 — Force Holy Word target scope
+
+**Current wording** ([Force source](https://christiffer.github.io/labyrinthe_books/en-garde/holy_words.html#force))
+
+By shouting this word all spirits within 20’ are repelled, take a knockback, knockdown and a 10 second Halt effecting 8 levels and below.
+
+**Agreed wording / implementation direction**
+
+All spirits within 20 feet, excluding the shouter, suffer Repel, Knockback, Knockdown and a 10-second Halt affecting up to 8th level. The level restriction applies only to Halt. Retain separate applicable immunities and existing effect rules.
+
+##### Review point 56 — Warding Holy Word target
+
+**Current wording** ([Warding source](https://christiffer.github.io/labyrinthe_books/en-garde/holy_words.html#warding))
+
+This Word causes one target with a spirit who hears it to be unable to approach within 20’ of the shouter; moving that far away should they move / be closer.
+
+**Agreed wording / implementation direction**
+
+Choose one target with a spirit who hears the Word. The target must remain at least 20 feet from the shouter and must move away if closer. Retain existing termination conditions and duration restrictions.
+
+##### Review point 57 — Communication Holy Word targeting
+
+**Current wording** ([Communication source](https://christiffer.github.io/labyrinthe_books/en-garde/holy_words.html#communication))
+
+The Word grants the shouter a Spiritual Know Foe against the target of the Word.
+
+**Agreed wording / implementation direction**
+
+Choose one target within 20 feet who can hear the Word. The Word grants the shouter a Spiritual Know Foe against that target. Retain its other restrictions.
+
+##### Review point 58 — Pit Fighter Second Wind zero-life boundary
+
+**Current wording** ([Bildteve Pit Fighter source](https://christiffer.github.io/labyrinthe_books/en-garde/status.html#bildteve-pit-fighter))
+
+only enough to bring them out of their live to minus and into positive life.
+
+**Agreed wording / implementation direction**
+
+The character may use as many 12 TBLP Second Wind innates as necessary to return to positive TBLP, but may not use any additional innates beyond this. Retain the existing triggering conditions.
+
+##### Review point 59 — Caravan Guard Perception upgrade
+
+**Current wording** ([Caravan Guard source](https://christiffer.github.io/labyrinthe_books/en-garde/status.html#caravan-guard))
+
+Gain Perception. If this is already owned then this is upgraded to Supernatural Perception.
+
+**Agreed wording / implementation direction**
+
+Retain the Caravan Guard upgrade from Perception to Supernatural Perception using the final definitions in NR-0049.
+
+##### Review point 60 — Mercenary selling bonus cap
+
+**Current wording** ([Mercenary source](https://christiffer.github.io/labyrinthe_books/en-garde/status.html#mercenary))
+
+gaining 25% extra value from any treasure they sell to a maximum of 3000 grulls extra.
+
+**Agreed wording / implementation direction**
+
+Gain 25% extra value from treasure sold, capped at 3,000 grulls extra for a double-length adventure. At Stage Three the cap is 5,000 grulls extra for a double-length adventure. For longer adventures, increase the cap proportionately.
+
+##### Review point 61 — Angelic Belief casting mechanics
+
+**Current wording** ([Pledged to the Angels source](https://christiffer.github.io/labyrinthe_books/en-garde/status.html#pledged-to-the-angels))
+
+With 30 seconds prayer can cast a single standard goodly miracle up to 4th level.
+
+**Agreed wording / implementation direction**
+
+After 30 seconds of prayer, the character may cast a single standard goodly miracle of up to 4th level, following the normal rules for casting innate miracles. Retain other published restrictions.
+
+##### Review point 62 — The Demons Called rage escalation
+
+**Current wording** ([The Demons Called source](https://christiffer.github.io/labyrinthe_books/en-garde/status.html#the-demons-called))
+
+All Rages are increased one stage vs. the Goodly, as follows: 25% goes to 33% goes to 50% goes to 66% goes to 75%.
+
+**Agreed wording / implementation direction**
+
+All Rages are increased one stage against the Goodly: 25% → 33% → 50% → 66% → 75% → 87% (7/8). Apply the existing general rage caps and exclusions in NR-0044, including the bracket-locked Warrior restriction above 75%.
+
+##### Review point 63 — Appendix life-scale eligibility
+
+**Current wording** ([Appendix One: Life Scales source](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#appendix-one-life-scales))
+
+If the life scale for a particular race is not listed then that combination is not standardly permissible.
+
+**Agreed wording / implementation direction**
+
+Where a race/class combination is explicitly permitted by its class or race rules, omission from the life scale appendix does not prohibit it. Barbarians use the equivalent human life scale; add the Ranger and Archer references in Appendix One.
+
+##### Review point 64 — Life cap arithmetic above Table 12
+
+**Current wording** ([Appendix Two: Life Caps source](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#appendix-two-life-caps))
+
+Characters who are above Table 12 can exceed the fixed limit by 6 TBLP per 1000pts above 7500
+
+**Agreed wording / implementation direction**
+
+Warriors may exceed the Table 12 life cap by 6 TBLP for every complete 1,000 points above 7,500 points. Apply the same complete-increment convention to the existing +4 and +3 TBLP rates for the other listed classes; do not change those rates. Update the shared Basic Handbook source.
+
+##### Review point 65 — Life cap rounding for base 29
+
+**Current wording** ([Appendix Two: Life Caps source](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#appendix-two-life-caps))
+
+`| 29 | 44 | 49 | 58 | 68 |`
+
+**Agreed wording / implementation direction**
+
+Correct the shared life cap row in both books: base 29 → 43 (3/2), 48 (5/3), 58 (2), 67 (7/3). Round down as already specified.
+
+##### Review point 66 — Resistance table rage rounding
+
+**Current wording** ([Resistance Levels source](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#resistance-levels))
+
+`| 87% | 62 | 93 | 124 | 247 | 477 |`
+
+**Agreed wording / implementation direction**
+
+Use fractional equivalents for the rounded rage labels: 33% = 1/3, 66% = 2/3, 87% = 7/8 (87.5%). Calculate resistance by dividing base resistance by the remaining fraction and rounding up as existing rules specify. For base 8, 12, 16, 32, 62, the 33% row is 12, 18, 24, 48, 93; add 66% row 24, 36, 48, 96, 186; correct 87% row to 64, 96, 128, 256, 496. Apply in the shared Basic Handbook and En-Garde resistance tables. Respect NR-0044 caps.
+
+**Integration and sign-off:** Apply the approved changes in the relevant official sources, including shared rules in Basic Handbook, Evolution (Classes), Words From Above and linked entries where applicable. NR-0047 is revised in this draft; NR-0034, NR-0044–NR-0046, NR-0049, NR-0057, NR-0060, NR-0062, NR-0065, NR-0068, NR-0070 and NR-0073 remain master proposals. Verify formerly removed Parry Versatility and existing no-change decisions during integration. No canonical rules or release changed. Club approval, separate integration PR(s) and published release pending.
+
 
 ### Oraculum Insight
 
@@ -4647,7 +5315,7 @@ Target: `books/cities-and-wilds/`
 
 ## Integration notes
 
-**Ability consistency audit — reviewer decisions requiring no mechanical amendment (17 December 2026):** Stop Bleeding; Magical Empower Weapon and Spiritual Empower Weapon; existing Recovery variants (only add the two rate upgrades in NR-0057); Defensive Technique; Displacement; Chosen of the Faithful. Combatant; Force Majeure; Awareness; Specialist Skill are also retained without amendment. Retain these as printed. The review decisions in NR-0045–NR-0065 remain draft proposals for final review, not publication approval.
+**Ability consistency audit — reviewer decisions requiring no mechanical amendment (17 December 2026):** Stop Bleeding; Magical Empower Weapon and Spiritual Empower Weapon; existing Recovery variants (only add the two rate upgrades in NR-0057); Defensive Technique; Displacement; Chosen of the Faithful. Combatant; Awareness; Specialist Skill are also retained without amendment. Retain these as printed. The later En Garde! review (NR-0083, point 38) expressly sets Force Majeure to five minutes, superseding the earlier no-amendment decision. The review decisions in NR-0045–NR-0065 remain draft proposals for final review, not publication approval.
 
 Repository: https://github.com/christiffer/labyrinthe_books
 

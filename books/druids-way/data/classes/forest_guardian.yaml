@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Forest Guardian
+description: |-
+  The Forest Guardians are the bodyguards of the Druids, and are those trained to take a more martial role in defending the precepts of druidical beliefs. The armour and weapon limitations are the same as those for Druids. Forest Guardians have 2 Earthpower per level.
+
+  Humans, Alfar, ½ Elves and ½ Draves, and Ratfolk may be Forest Guardians.
+at_8th:
+  life: 63/21
+  life_race: Human
+  power: {earthpower: 16}
+  max_ac: 8
+  armour: No metal (Soft or Stiff Leather)
+  shield: Any
+  weapon_skills: [O, U, H, E, B]
+  abilities:
+    - Recognise Earthpower
+    - Tell Direction
+    - Tell Time
+    - Tell Plant Type
+    - Immunity to Blesses and Curses
+    - Tell Wounds
+    - Tell Animal Type
+    - Read Tracks
+    - Tell Disease
+    - Stop Bleeding
+    - Tell Poison
+  notes:
+    - 'For what the abilities do, see [Druid Skills](#druids-way:druid-skills-1st-to-8th).'
+  specialist_skills: choose 2 from the Warrior specialist skills below
+tables:
+  - title: Human Life Points
+    by_level: true
+    columns: [Level, Total Body, Per Location, EP]
+    rows:
+      - [1, 28, 9, 2]
+      - [2, 33, 11, 4]
+      - [3, 38, 13, 6]
+      - [4, 43, 14, 8]
+      - [5, 48, 16, 10]
+      - [6, 53, 18, 12]
+      - [7, 58, 19, 14]
+      - [8, 63, 21, 16]
+  - title: Skills and Abilities
+    by_level: true
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, O + U skill, "Rec EP\\\nTell Direction\\\nTell Time\\\nTell Plant Type\\\nImm Bless/Curse"]
+      - [2, H and E skill, Tell Wounds]
+      - [3, "\\-", "Tell Animal Type\\\nRead Tracks"]
+      - [4, B skill, "\\-"]
+      - [5, "\\-", "Tell Disease\\\nStop Bleeding"]
+      - [6, "\\-", "\\-"]
+      - [7, Warrior Specialist, Tell Poison]
+      - [8, Warrior Specialist, "\\-"]

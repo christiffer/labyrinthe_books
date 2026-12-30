@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: High Druid
+description: |-
+  High Druids are highly dedicated members of Druid society. In exchange for this dedication they have greater power available to them. They are often seen as wise and venerable and many Druids look towards them for advice and guidance. High Druids have 6 Earthpower per level.
+
+  Humans, Alfar, ½ Elves and ½ Draves, and Ratfolk may be High Druids.
+at_8th:
+  life: 39/15
+  life_race: Human
+  power: {earthpower: 48}
+  max_ac: 7
+  armour: None
+  shield: "No"
+  abilities:
+    - Recognise Earthpower
+    - Tell Direction
+    - Tell Time
+    - Tell Plant Type
+    - Immunity to Blesses and Curses
+    - Tell Wounds
+    - Tell Animal Type
+    - Read Tracks
+    - Tell Disease
+    - Stop Bleeding
+    - Tell Poison
+  notes:
+    - 'For what the abilities do, see [Druid Skills](#druids-way:druid-skills-1st-to-8th).'
+tables:
+  - title: Human Life Points
+    by_level: true
+    columns: [Level, Total Body, Per Location, EP]
+    rows:
+      - [1, 25, 8, 6]
+      - [2, 27, 9, 12]
+      - [3, 29, 10, 18]
+      - [4, 31, 11, 24]
+      - [5, 33, 12, 30]
+      - [6, 35, 13, 36]
+      - [7, 37, 14, 42]
+      - [8, 39, 15, 48]
+  - title: Skills and Abilities
+    by_level: true
+    columns: [Level, Weapon Skill, Ability]
+    rows:
+      - [1, "\\-", "Rec EP\\\nTell Direction\\\nTell Time\\\nTell Plant Type\\\nImm Bless/Curse"]
+      - [2, "\\-", Tell Wounds]
+      - [3, "\\-", "Tell Animal Type\\\nRead Tracks"]
+      - [4, "\\-", "\\-"]
+      - [5, "\\-", "Tell Disease\\\nStop Bleeding"]
+      - [6, "\\-", "\\-"]
+      - [7, "\\-", Tell Poison]
+      - [8, "\\-", "\\-"]

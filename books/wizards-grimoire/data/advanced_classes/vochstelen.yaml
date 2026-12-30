@@ -1,11 +1,29 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Level, Life, Abilities, Weapon Skills (Max AC = 9)]
-rows:
-  - [1, "28/9", Recognise mana, O and U Skill]
-  - [2, "33/11", "", E Skill]
-  - [3, "38/13", Read glyphs, H Skill]
-  - [4, "43/14", "", B Skill]
-  - [5, "48/16", "", MP Skill]
-  - [6, "53/18", Discern Mana user, ""]
-  - [7, "58/19", "", Specialist Skill]
-  - [8, "63/21", "", Specialist Skill]
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Vochstelen
+# Dominion of the Circle also prints the background (#161, #201).
+background: |-
+  <!-- include: /books/wizards-grimoire/text/advanced_wizardry_vochstelen_background.md -->
+description: |-
+  Vochstelen are unable to use scrolls or other magical abilities, including the ability to discern mana users, when carrying more metal than the equivalent of a suit of chainmail and a bastard sword. They may never under any circumstances acquire mana points.
+
+  Discern Mana User is a magical information effect which tells the Vochstelen if the target has mana power points or not. Initially this only detects if the target has mana points or magical innates due to class or race.
+at_8th:
+  life: 63/21
+  max_ac: 9
+  armour: Any, within the metal allowance
+  shield: "Yes"
+  weapon_skills: [O, U, E, H, B, MP]
+  abilities: [Recognise Mana, Read Glyphs, Discern Mana User]
+  specialist_skills: choose 2 from the list below
+tables:
+  - by_level: true
+    columns: [Level, Life, Abilities, Weapon Skills (Max AC = 9)]
+    rows:
+      - [1, "28/9", Recognise mana, O and U Skill]
+      - [2, "33/11", "", E Skill]
+      - [3, "38/13", Read glyphs, H Skill]
+      - [4, "43/14", "", B Skill]
+      - [5, "48/16", "", MP Skill]
+      - [6, "53/18", Discern Mana user, ""]
+      - [7, "58/19", "", Specialist Skill]
+      - [8, "63/21", "", Specialist Skill]

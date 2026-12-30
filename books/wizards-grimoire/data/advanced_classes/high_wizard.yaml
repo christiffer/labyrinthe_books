@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: High Wizard
+description: |-
+  A High Wizard is a Mage who has devoted his work and studies in acquiring more magical knowledge, at the expense of his weapon skills.
+
+  As such a High Wizard:
+
+  - Cannot use any physical weapon. However, as a last resort, he can use weapons created by use of spells.
+  - Cannot wear or use any armour, and may never gain the ability to do so. However, as a last resort, he can use armour created by the use of spells.
+  - Cannot carry any non-magical metal at all.
+  - Gains one additional level in mana and casting. This is a base increase in the Wizard’s skill level.
+at_8th:
+  life: 32/12
+  life_race: Human
+  power: {mana: 90}
+  max_ac: 6
+  armour: None
+  shield: "No"
+  abilities: [Recognise Mana, Read Glyphs, Make Scrolls, Casts as a 9th level Wizard]
+  specialist_skills: '2 (see [7th Level and 8th Specialist Skill](#wizards-grimoire:7th-level-and-8th-specialist-skill))'
+# The source prints no table for this class: it is the Wizard's, with the mana of
+# one level higher and no weapon skills.
+tables:
+  - by_level: true
+    columns: [Level, Life, Mana, "Wizard Skills (Max AC = 6)"]
+    rows:
+      - [1, "24/7", 6, Recognise mana]
+      - [2, "25/8", 12, Read glyphs]
+      - [3, "26/9", 20, ""]
+      - [4, "27/9", 30, ""]
+      - [5, "28/10", 42, ""]
+      - [6, "29/10", 56, Make scrolls]
+      - [7, "30/11", 72, Specialist skill]
+      - [8, "32/12", 90, Specialist skill]

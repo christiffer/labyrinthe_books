@@ -1,11 +1,31 @@
-# yaml-language-server: $schema=../../../lib/schemas/titled-table.schema.json
-columns: [Level, Life, Mana, Magic Skills, Weapon Skills (Max AC 8)]
-rows:
-  - [1, "25/8", 0, Recognise mana, O Skill Sword/Axe/Spear]
-  - [2, "27/9", 1, Read glyphs, E Skill]
-  - [3, "29/10", 4, "", B Skill in Bastard Sword/Axe/Spear]
-  - [4, "31/11", 9, "", ""]
-  - [5, "33/12", 16, "", ""]
-  - [6, "35/13", 25, "", ""]
-  - [7, "37/14", 36, "", "Specialist Skill\\*"]
-  - [8, "39/15", 49, "", "Specialist Skill\\*"]
+# yaml-language-server: $schema=../../../lib/schemas/class.schema.json
+title: Sorcerer
+description: |-
+  This class is only available to Ancient Folk (Melnibanions) and represents their old and ancient mastery over the elements. You can find further details on the Ancient Folk in [***Evolution: Races***](#evolution-races:ancient-folk).
+
+  The Sorcerer is a class similar to the Warlock, in that Sorcerers have a combination of magical and martial powers.
+
+  Sorcerers are well known for their ability to summon and control Elementals and other creatures from “Elsewhere”.
+
+  Sorcerers have metal and armour restrictions as per Warlocks.
+at_8th:
+  life: 39/15
+  power: {mana: 49}
+  max_ac: 8
+  armour: Any, within the metal allowance
+  shield: Only with Utilise Shield
+  weapon_skills: ['O skill in sword, axe and spear', E, 'B skill in bastard sword, axe and spear']
+  abilities: [Recognise Mana, Read Glyphs]
+  specialist_skills: 'choose 2 from the [Warlock Specialist Skills](#wizards-grimoire:warlock-specialist-skills) and [Utilise Shield](#wizards-grimoire:utilise-shield)'
+tables:
+  - by_level: true
+    columns: [Level, Life, Mana, Magic Skills, Weapon Skills (Max AC 8)]
+    rows:
+      - [1, "25/8", 0, Recognise mana, O Skill Sword/Axe/Spear]
+      - [2, "27/9", 1, Read glyphs, E Skill]
+      - [3, "29/10", 4, "", B Skill in Bastard Sword/Axe/Spear]
+      - [4, "31/11", 9, "", ""]
+      - [5, "33/12", 16, "", ""]
+      - [6, "35/13", 25, "", ""]
+      - [7, "37/14", 36, "", Specialist Skill]
+      - [8, "39/15", 49, "", Specialist Skill]

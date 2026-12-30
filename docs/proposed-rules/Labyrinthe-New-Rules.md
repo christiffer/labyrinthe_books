@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.30 · December 2026**
+**Working draft 0.31 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -152,7 +152,7 @@ Eighty-four draft proposals await review.
 | NR-0079 | Attack from the Shadows | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0080 | First-class priest subclasses — Xmas Points App 2014 | Words From Above | Draft | 1 | Pending | — |
 | NR-0081 | Wizards Grimoire review (23–24 December) | The Wizards Grimoire; cross-book | Draft | 1 | Pending | — |
-| NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 1 | Pending | — |
+| NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 2 | Pending | — |
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
 | NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 1 | Pending | — |
 
@@ -4962,9 +4962,9 @@ Cures all diseases currently active within or upon one target or object. The eff
 
 #### NR-0082 — Words From Above review (24–30 December 2026)
 
-**Draft · Revision 1 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 30 December 2026. Sources: *Words-From-Above-Review-Notes.docx* (24 December, 63 points, baseline commit 059fbbd and edition 26.12.17); *Words-From-Above-WhatsApp-Feedback-Review.md* (final decision register); *Words-From-Above-Undead-Miracle-Reference.md*. Reviewer agreement is not formal Labyrinthe Club approval. The following agreed wording and integration directions supersede the earlier options. Retain all unaffected source text, metadata and mechanics.
+**Draft · Revision 2 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 30 December 2026. Sources: *Words-From-Above-Review-Notes.docx* (24 December, 63 points, baseline commit 059fbbd and edition 26.12.17); *Words-From-Above-WhatsApp-Feedback-Review.md* (final decision register); *Words-From-Above-Undead-Miracle-Reference.md*. Reviewer agreement is not formal Labyrinthe Club approval. The following agreed wording and integration directions supersede the earlier options. Retain all unaffected source text, metadata and mechanics.
 
-The affected existing wording or field is shown before the clean replacement. Point 64 is combined with point 4; points 24–25 incorporate the subsequent Mummy amendment at point 75. Point 61 and point 73 are explicit no-change decisions; point 74 is parked, not a proposed rule. Cross-book reconciliation includes Evolution (Races), Divine Guidance and NR-0052/NR-0068 where applicable.
+The affected existing wording or field is shown before the clean replacement. Point 64 is combined with point 4; points 24–25 incorporate the subsequent Mummy amendment at point 75. Point 61 and point 73 are explicit no-change decisions; point 74 now includes the agreed Shaman ELOS calculation. Cross-book reconciliation includes Evolution (Races), Divine Guidance and NR-0052/NR-0068 where applicable.
 
 ##### Review point 1 — Priest level versus spirit cost
 
@@ -5316,7 +5316,7 @@ These lost spirits come from the maximum number of spirits he may have, as oppos
 
 When a tribe member dies, reduce the Shaman's maximum spirits by the number granted by that tribe member. If their remaining spirits exceed this new maximum, reduce them accordingly.
 
-**Reason for change:** Clarify current spirits when the maximum decreases; leave ELOS/Talthar unresolved.
+**Reason for change:** Clarify current spirits when the maximum decreases; see point 74 for the agreed Extra Levels of Spirits calculation.
 
 ##### Review point 30 — Spirit Travel range and arrival
 
@@ -5771,9 +5771,23 @@ Cause Disease, Flood of Putrescence and The Black Death do not normally affect t
 
 **Reason for change:** No change to existing published damage/armour interactions; broader benefits require approved non-standard abilities.
 
-##### Review point 74 — Shaman ELOS/Talthar (parked; no change proposed)
+##### Review point 74 — Shaman Extra Levels of Spirits
 
-The question of base spirits and Extra Levels of Spirits remains open pending specialist clarification. The existing Shaman wording and ELOS mechanics must not be changed under this review.
+**Current wording** ([First Extra Level of Spirits](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#first-extra-level-of-spirits))
+
+Shamans count as Pure Priests for the calculation of spirits from Extra Level of Spirits.
+
+The [Shaman class description](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_classes.html#shaman) calculates maximum spirits as the Shaman's level multiplied by the number of eligible tribe members in the adventuring party, including the Shaman but excluding the Witch Doctor.
+
+**New wording**
+
+Each Extra Level of Spirits purchased by a Shaman increases the number of tribe members used to calculate their maximum spirit points by one, granting a minimum of 5 additional spirits per Extra Level of Spirits.
+
+**Reason for change:** Scale Extra Levels of Spirits with the Shaman's level while retaining a minimum grant of five spirits per purchase.
+
+**Implementation:** Replace the Shaman-specific sentence in First Extra Level of Spirits and add the corresponding cross-reference to the Shaman class description. The additional tribe member counts only for the spirit calculation, not other tribal abilities. Apply the calculation separately to each Extra Level of Spirits; retain existing purchase costs, prerequisites, sphere restrictions and all other eligibility conditions. For example, an 8th-level Shaman gains 8 spirits per ELOS, a 6th-level Shaman gains 6, and a Shaman below 5th level gains 5. No separate Talthar-specific rule is introduced.
+
+**Review decision:** Richard Craig, 30 December 2026; supersedes the parked general Shaman ELOS decision. Formal Club approval pending.
 
 ##### Review point 75 — Mummy natural attacks
 

@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.27 · December 2026**
+**Working draft 0.28 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-one draft proposals await review.
+Eighty-two draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -152,6 +152,7 @@ Eighty-one draft proposals await review.
 | NR-0079 | Attack from the Shadows | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0080 | First-class priest subclasses — Xmas Points App 2014 | Words From Above | Draft | 1 | Pending | — |
 | NR-0081 | Wizards Grimoire review (23–24 December) | The Wizards Grimoire; cross-book | Draft | 1 | Pending | — |
+| NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -3649,6 +3650,8 @@ This ability enables the user to discern if an object, item or creature is of a 
 
 **Additional audit cross-reference:** NR-0067 Touch of Death — corpse and permanent death clarification (Basic Handbook). The miracle itself is unchanged.
 
+**Later review:** NR-0082, point 5, confirms that Recognise Spirit discerns whether a spirit is present within one inch. Reconcile this agreed concise opening with the shared description; retain the other conditions.
+
 #### NR-0068 — Cure Disease — common effect
 
 **Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
@@ -3739,7 +3742,842 @@ Cures all diseases currently active within or upon one target or object. The eff
 
 **Review notes:** “All diseases” is taken literally across power bases, including magically inflicted diseases, which were formerly excluded from the priest miracle. Confirm this wider coverage at final review.
 
-**Additional audit cross-references:** NR-0073 Hand of Purity — life cost only on success (En-Garde).
+**Additional audit cross-references:** NR-0073 Hand of Purity — life cost only on success (En-Garde). NR-0082, point 71, expressly confirms that Cure Disease affects undead suffering from an applicable disease; the proposed disease-type scope in this entry is separately subject to final review.
+
+#### NR-0082 — Words From Above review (24–30 December 2026)
+
+**Draft · Revision 1 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 30 December 2026. Sources: *Words-From-Above-Review-Notes.docx* (24 December, 63 points, baseline commit 059fbbd and edition 26.12.17); *Words-From-Above-WhatsApp-Feedback-Review.md* (final decision register); *Words-From-Above-Undead-Miracle-Reference.md*. Reviewer agreement is not formal Labyrinthe Club approval. The following agreed wording and integration directions supersede the earlier options. Retain all unaffected source text, metadata and mechanics.
+
+The affected existing wording or field is shown before the clean replacement. Point 64 is combined with point 4; points 24–25 incorporate the subsequent Mummy amendment at point 75. Point 61 and point 73 are explicit no-change decisions; point 74 is parked, not a proposed rule. Cross-book reconciliation includes Evolution (Races), Divine Guidance and NR-0052/NR-0068 where applicable.
+
+##### Review point 1 — Priest level versus spirit cost
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/intro.html#introduction)
+
+The number of power points used when casting a miracle is equal to the miracle level for 1st to 6th miracle. 7th level miracles cost 8 spirits, and 8th level miracles require 10 spirits (or more) to cast.
+
+**New wording / implementation direction**
+
+A 1st–6th level miracle costs spirits equal to its level, a 7th-level miracle costs 8 spirits, and an 8th-level miracle costs 10 spirits or more. Where a miracle specifies a different or variable cost, use its stated spirit cost.
+
+**Reason for change:** Distinguish acquisition level and casting cost, preserving expressly variable and alternative costs.
+
+##### Review point 2 — Casting above current priest level
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/intro.html#introduction)
+
+It is not possible for a priest to cast a miracle of a higher level than the priest's own level using their own spirits - utilising a scroll, talisman or similar will permit it however.
+
+**New wording / implementation direction**
+
+A priest cannot cast a miracle of a higher level than their current priest level using their own spirits, unless expressly permitted by another ability. A suitable scroll, talisman or similar may permit this.
+
+**Reason for change:** Clarify own-spirit casting limits and express exceptions.
+
+##### Review point 3 — Spiritual Acceptance and sharp weapons
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#table-1-0pts)
+
+Becomes fully restricted to sharp weapons as per normal priest.
+
+**New wording / implementation direction**
+
+Becomes subject to the normal priestly restrictions on the use of sharp physical weapons.
+
+**Reason for change:** Avoid wording that implies sharp weapons are required.
+
+##### Review point 4 — Utilise Spirit Item lacks its own description
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/innates.html#priests-innate-spiritual-abilities)
+
+Utilise Spirit Item*
+
+**New wording / implementation direction**
+
+Utilise Spirit Item allows a character to utilise spiritual items of the alignments permitted by the ability. For priests, these are the alignments permitted by their miracle list.
+
+Where a Neutral character has the option to align with either the spirits of Light or Darkness, this choice must be recorded on their character card at 8th level, or when the ability is gained if acquired after 8th level (for example, when multiclassing into the priest bracket).
+
+Spiritual scrolls are subject to the requirements of Read Spirit Runes and any other restrictions applicable to the scroll.
+
+**Reason for change:** Define item utilisation and make a Neutral character’s spiritual alignment a recorded choice where they have that option.
+
+##### Review point 5 — Recognise Spirit target wording
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/innates.html#priests-innate-spiritual-abilities)
+
+This ability enables a priest to discern if an object or item is of a spiritual nature.
+
+**New wording / implementation direction**
+
+Recognise Spirit enables a priest to discern whether a spirit is present within one inch.
+
+**Reason for change:** Clarify spirit detection regardless of whether the target is an object or creature. Reconcile with NR-0052; retain the existing empty-hand, yes/no and susceptibility conditions in the shared draft.
+
+##### Review point 6 — Discern Curse or Bless typo
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/innates.html#priests-innate-spiritual-abilities)
+
+an object of person
+
+**New wording / implementation direction**
+
+an object or person
+
+**Reason for change:** Clear textual correction.
+
+##### Review point 7 — Remove Own Miracle: release and death
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/innates.html#priests-innate-spiritual-abilities)
+
+Only certain miracles are affected by this ability – in general these are all miracles with a duration which is not instant, unless the miracle specifically notes in its description that it is not releasable.
+
+**New wording / implementation direction**
+
+Unless a miracle states otherwise, a priest may release their own miracles that have an ongoing duration. Instantaneous effects cannot be reversed using Remove Own Miracle. Existing range, death and item exceptions remain unchanged.
+
+**Reason for change:** Distinguish ongoing effects from completed instantaneous effects without changing release exceptions.
+
+##### Review point 8 — Scripture cap round down or floor
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/innates.html#priests-innate-spiritual-abilities)
+
+For second class priests this is reduced by 2
+
+**New wording / implementation direction**
+
+For second-class priests, the Scripture cap is reduced by two, to a minimum of zero.
+
+**Reason for change:** Avoid a negative cap at low tables.
+
+##### Review point 9 — Church list cost: spirit cost or miracle level
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments)
+
+The maximum number of miracles which one guild can use is restricted to 60 power points
+
+**New wording / implementation direction**
+
+When constructing a new church's miracle list, the combined spirit cost of its miracles may not exceed 60 spirits, excluding the separately permitted free 7th- or 8th-level miracle. It is possible to apply for additional miracles to be added to a church's miracle list, so some churches will have exceeded this limit.
+
+**Reason for change:** Set a clear standard limit while recognising approved applications for additional miracles.
+
+##### Review point 10 — Free 7th or 8th: Hermits
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments)
+
+However they do not gain a free 8th level miracle
+
+**New wording / implementation direction**
+
+Hermits do not gain the free 7th- or 8th-level miracle available to churches. The ability Trust of the Spirit Realm allows them to acquire this free miracle. Align the relevant ability wording accordingly.
+
+**Reason for change:** Apply the Hermit exclusion and its purchase exception to either free miracle level.
+
+##### Review point 11 — Independent Priest zombie name
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments)
+
+Cause Minor Wound and (at 2nd level) Create Zombie
+
+**New wording / implementation direction**
+
+Cause Minor Wound and (at 2nd level) Animate Zombie
+
+**Reason for change:** Use published name of the 2sp standard miracle; no mechanical change.
+
+##### Review point 12 — Guardian of the Balance
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments) · [Source 2](https://github.com/christiffer/labyrinthe_books/issues/174)
+
+Grey Wardens and, as an extension, Guardians of the Balance, are not standalone classes.
+
+**New wording / implementation direction**
+
+Grey Wardens are not a standalone class. Any priest class (including Wayfinders) may choose to be a Grey Warden. Remove the obsolete Guardian of the Balance designation in the Grey Wardens introduction, Change Priestly Class availability, and House Rekthenan (House of Sand) eligibility/restriction wording. Retain the Grey Warden designation, class eligibility, existing character eligibility and all associated mechanics.
+
+**Reason for change:** Remove a former designation without eliminating eligibility or altering Grey Warden mechanics.
+
+##### Review point 13 — Grey Warden breach: temporary versus permanent
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments)
+
+Casting two miracles of good or evil alignment in succession means that the grey warden forever loses the ability to cast miracles of the neglected alignment.
+
+**New wording / implementation direction**
+
+Casting two miracles of the same non-neutral alignment in succession permanently removes the Grey Warden's ability to cast miracles of the neglected alignment. Other minor breaches of their code result in the loss of their ability to cast Good or Evil powers for the remainder of the day. Preserve the existing exceptions for Spiritual Warriors, Wayfinders and expressly permitted variants.
+
+**Reason for change:** Distinguish permanent loss for same-alignment sequencing from other minor breaches.
+
+##### Review point 14 — Power recovery during meditation
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments)
+
+They are normally regained at the rate of 1 point per 15 minutes of meditation or sleep, or all are regained after a good night’s rest.
+
+**New wording / implementation direction**
+
+Spirits are normally regained at one point per 15 minutes of meditation or sleep, or fully after a good night's rest, except where an active miracle or ability specifically prevents their recovery.
+
+**Reason for change:** Recognise non-recovery effects and preserve standard recovery rates.
+
+##### Review point 15 — Stasis has same range as Halt
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#neutral-miracles)
+
+except for Range and duration
+
+**New wording / implementation direction**
+
+except for duration
+
+**Reason for change:** Both metadata ranges are 10 feet. Retain effect duration of 20 seconds and the damage-only break condition.
+
+##### Review point 16 — Temporary Bless historical note
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#goodly-miracles)
+
+This is a change from how bless previously worked.
+
+**New wording / implementation direction**
+
+Delete this sentence only.
+
+**Reason for change:** Remove transition language only; retain the current protections, non-spiritual weapon rule and parrying restriction.
+
+##### Review point 17 — Power Meld — clarity of duration
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#neutral-miracles)
+
+Instant / 5 minutes (see below)
+
+**New wording / implementation direction**
+
+Power Meld duration: Instant transfer / donated spirits expire after 5 minutes.
+
+**Reason for change:** Distinguish instantaneous transfer from the duration of donated spirits.
+
+##### Review point 18 — Cause Minor Wound – delivery window
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+Duration: Instant · Gesture: Touch target with open hand
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 19 — Cause Wound – delivery window
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+Duration: Instant · Gesture: Touch target with open hand
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 20 — Cause Serious Wounds – delivery window
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+Duration: Instant · Gesture: Touch target with both hands
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until both hands have discharged / Instant effect. Retain both-hand delivery and the original damage rules.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 21 — Cause Grievous Wounds – delivery window
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+Duration: Instant · Gesture: Touch target with both hands
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 22 — Suspend Life – delivery window
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+Duration: Permanent · Gesture: Hands raised in appeal, touch victim
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Permanent until revived. Retain the existing revival, delivery and stopping rules.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 23 — Touch of Death – delivery window
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+Duration: Instant · Gesture: Hands raised in appeal
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 24 — Mummy damage call — creature description
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/undead.html#information-concerning-the-undead)
+
+It inflicts 9 point Double with its hands only and its touch inflicts disease on its victim as per the miracle.
+
+**New wording / implementation direction**
+
+It inflicts 9-point Bastard Double using O-class weapon phys reps to represent its unarmed attacks. If a Cause Disease miracle was cast upon the body as part of its preparation, its blows also inflict disease as per the miracle.
+
+**Reason for change:** Correct the damage grade and replace hand strikes with weapon phys reps under the natural-attack rule (points 75–76).
+
+##### Review point 25 — Create Mummy — reciprocal damage call
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+A mummy inflicts 9 point Double with each blow it strikes or 2 hits of damage to monsters. In addition its targets are diseased, as in the miracle.
+
+**New wording / implementation direction**
+
+A mummy inflicts 9-point Bastard Double using O-class weapon phys reps to represent its unarmed attacks, or 2 hits of damage to monsters. If a Cause Disease miracle was cast upon the body as part of its preparation, its blows also inflict disease as per the miracle.
+
+**Reason for change:** Match the Mummy description; retain 2 monster hits and conditional disease (points 75–76).
+
+##### Review point 26 — Cause Wound hand restriction
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#evil-miracles)
+
+with the palm of his weapon hand
+
+**New wording / implementation direction**
+
+Cause Wound: With the palm of their empty weapon hand.
+
+**Reason for change:** Align hand restriction with the empty-hand delivery rule.
+
+##### Review point 27 — Hospitaller points sanction
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_classes.html#advanced-priestly-classes)
+
+a Hospitaller who willingly accepts combat and violence should be judged very harshly indeed by the referee.
+
+**New wording / implementation direction**
+
+A Hospitaller who willingly accepts combat and violence breaches their vows. A Hospitaller who is not actively seeking to prevent violence at every opportunity loses their Hospitaller status and becomes a Pure Priest.
+
+**Reason for change:** Replace subjective referee judgement with the existing class consequence.
+
+##### Review point 28 — Witch weapon restriction typo
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_classes.html#advanced-priestly-classes)
+
+May use only use Cudgel [O class Staff]
+
+**New wording / implementation direction**
+
+May use only a cudgel (O-class staff).
+
+**Reason for change:** Preserve permitted additional weapon skills gained elsewhere.
+
+##### Review point 29 — Shaman spirit pool after a tribe member dies
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_classes.html#advanced-priestly-classes)
+
+These lost spirits come from the maximum number of spirits he may have, as opposed to the number of spirits remaining.
+
+**New wording / implementation direction**
+
+When a tribe member dies, reduce the Shaman's maximum spirits by the number granted by that tribe member. If their remaining spirits exceed this new maximum, reduce them accordingly.
+
+**Reason for change:** Clarify current spirits when the maximum decreases; leave ELOS/Talthar unresolved.
+
+##### Review point 30 — Spirit Travel range and arrival
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/other_classes.html#other-classes)
+
+allows the caster to travel up to 20’ in distance or within line of sight.
+
+**New wording / implementation direction**
+
+Spirit Travel allows the caster to travel up to 20 feet in any direction or to a destination within line of sight, as per the Blink spell. Retain the existing arrival restrictions.
+
+**Reason for change:** Match the agreed Blink-style alternative destinations.
+
+##### Review point 31 — Total Heal cap formula: parentheses
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/other_classes.html#other-classes)
+
+1 + BASE SPIRITS PER LEVEL (E.G. 3 FOR A WARRIOR-PRIEST) + HIGHEST POINTS THRESHOLD REACHED /2 (ROUND DOWN)
+
+**New wording / implementation direction**
+
+Total Heal cap = 1 + base spirits per level + half the highest table number reached, rounded down (round down the half of the table number).
+
+**Reason for change:** Use table number rather than numerical points threshold; preserve existing example.
+
+##### Review point 32 — Other classes Total Heal cap formula
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/other_classes.html#other-classes)
+
+1 (IF IN PRIEST SUBCLASS) + BASE SPIRITS PER LEVEL + HIGHEST POINTS THRESHOLD REACHED /3 (ROUND DOWN), TO A MINIMUM OF 1.
+
+**New wording / implementation direction**
+
+Other-class Total Heal cap: add 1 if the character is in a priest subclass, their base spirits per level, and a third of the highest table number reached rounded down. Minimum allowance one.
+
+**Reason for change:** Use table number and preserve minimum one.
+
+##### Review point 33 — Silverfolk Hermit not a class
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/races.html#races)
+
+may be Spiritual Warriors, Warrior Priests, Hermit or Pure Priests.
+
+**New wording / implementation direction**
+
+Silverfolk may be Spiritual Warriors, Warrior Priests or Pure Priests, and may choose to act as Hermits.
+
+**Reason for change:** Matches religion chapter: Hermit is not a class. Preserve choice at 1st level pending review.
+
+##### Review point 34 — Half-Elf class eligibility
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/races.html#races)
+
+Half-Elves may be any of the basic priest classes
+
+**New wording / implementation direction**
+
+Half-Elves may be any of the basic priest classes or Hospitallers.
+
+**Reason for change:** Align eligibility with the Appendix I class list.
+
+##### Review point 35 — Half-Elf pricing scope
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/races.html#races)
+
+pay double for all priestly abilities post-8th!
+
+**New wording / implementation direction**
+
+Characters with half a spirit pay double the normal points cost for post-8th spiritual priestly class abilities, unless their own published rules expressly state otherwise.
+
+**Reason for change:** Apply the half-spirit rule consistently, with explicit exceptions.
+
+##### Review point 36 — Alfar class stats
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/races.html#races)
+
+In this case their class stats are identical to those of a half-elven pure priest.
+
+**New wording / implementation direction**
+
+Alfar may be Pure Priests or Spiritual Warriors. Use the appropriate class life scales in Appendix I and the spiritual restrictions applicable to characters with half a spirit. Add Spiritual Warriors to permitted Alfar classes in Evolution: Races to reconcile the books.
+
+**Reason for change:** Reconcile class eligibility and life scales across Words From Above and Evolution (Races).
+
+##### Review point 37 — Standard versus Universal terminology
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres_of_spirituality.html#spheres-of-spirituality)
+
+Standard miracles are universally accessible to Priests of the correct alignment and are hence non Sphere based.
+
+**New wording / implementation direction**
+
+Priests of any Sphere may learn standard miracles appropriate to their alignment, subject to their usual miracle acquisition requirements. Standard miracles retain their associated Sphere and miracle tree for the purposes of applicable abilities.
+
+**Reason for change:** Universal access does not remove a standard miracle’s sphere or tree association.
+
+##### Review point 38 — Sphere description typo
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres_of_spirituality.html#spheres-of-spirituality)
+
+the Sphere that that Priest may specialise in an.
+
+**New wording / implementation direction**
+
+The Sphere in which that priest may specialise.
+
+**Reason for change:** No rules change.
+
+##### Review point 39 — Wings of the Netherworld gesture
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#2nd-level-evil-advanced-miracles)
+
+Duration: Instant · Verbal:
+
+**New wording / implementation direction**
+
+Wings of the Netherworld gesture: Open hands in a giving gesture.
+
+**Reason for change:** Provide agreed gesture for the previously missing field.
+
+##### Review point 40 — Peaceful Dreams gesture
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#goodly-miracles~2)
+
+Duration: 24 hours/Special · Verbal:
+
+**New wording / implementation direction**
+
+Peaceful Dreams gesture: Touch the recipient's head.
+
+**Reason for change:** Provide agreed gesture for the previously missing field.
+
+##### Review point 41 — Touch of Light gesture
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#goodly-miracles~2)
+
+Duration: Until struck · Verbal:
+
+**New wording / implementation direction**
+
+Touch of Light gesture: Bring both palms together. Retain existing duration and termination requirements.
+
+**Reason for change:** Provide agreed gesture without changing the existing duration.
+
+##### Review point 42 — Spiritual Cataclysm timing
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#neutral-miracles~2)
+
+Duration: Instant · Gesture: Clench fists during casting
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 43 — Spiritual Cataclysm sphere
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#neutral-miracles~2)
+
+Sphere: Major Forces
+
+**New wording / implementation direction**
+
+Spiritual Cataclysm Sphere: Major Force.
+
+**Reason for change:** Sphere list names Force, singular.
+
+##### Review point 44 — Cause Critical Wounds timing
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#6th-level-evil-advanced-miracles)
+
+Duration: As Cause Grievous
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 45 — Wither sphere and range field mix-up
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#7th-level-evil-advanced-miracles)
+
+Sphere: Major Necromancy · Range: Touch or Major Causing
+
+**New wording / implementation direction**
+
+Wither — Sphere: Major Necromancy or Major Causing. Range: Touch.
+
+**Reason for change:** Appendix II lists Wither under both spheres. This is a strong structural correction, not a new eligibility rule.
+
+##### Review point 46 — Greater Word of Recall range
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#neutral-miracles~2)
+
+Level: 8th (14sp) · Alignment: Neutral
+Sphere: Universal · Range: N/A
+
+**New wording / implementation direction**
+
+Range: N/A. Area of effect: Within 1 mile of the caster, subject to the recipient restrictions in the miracle's description.
+
+**Reason for change:** Separate range from the area in which recipients may be found.
+
+##### Review point 47 — Spirit Rend duration metadata
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#shamanic-miracles)
+
+Duration: 30 secs
+
+**New wording / implementation direction**
+
+Duration: 30 seconds or until discharged / Instant effect. Retain the existing gesture and delivery/effect mechanics.
+
+**Reason for change:** Separate the delivery window from the resulting effect; no change to the individual miracle’s delivery mechanics.
+
+##### Review point 48 — Denomination miracles and universal sphere
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/denomination_miracles.html#miracles-by-denomination)
+
+The following miracles are Universal miracles but available only to priests of specific faiths.
+
+**New wording / implementation direction**
+
+The following miracles are Universal for Sphere purposes but may only be learned and cast by priests of the specified faith, or by a character expressly permitted in the miracle's description. General abilities permitting the acquisition of published miracles do not override these restrictions.
+
+**Reason for change:** Preserve faith-specific eligibility and express exceptions.
+
+##### Review point 49 — Learning New Miracles – price reference
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#table-1-0pts)
+
+For the above cost, a character may add standard or advanced miracles to their personal miracle list.
+
+**New wording / implementation direction**
+
+For 10 points plus 5 points per spirit of the miracle's stated cost, a character may add a standard or advanced miracle to their personal miracle list, unless the miracle specifies its own acquisition cost.
+
+**Reason for change:** Make acquisition cost explicit; retain bespoke miracle costs.
+
+##### Review point 50 — Priestly Innate Miracles exceptions
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#table-1-0pts)
+
+Only standard miracles may be selected by the Priest, and the miracle must be on the priest’s miracle list.
+
+**New wording / implementation direction**
+
+Only standard miracles on the priest's miracle list may be purchased as innates, unless an ability or rule expressly permits another miracle to be purchased innately.
+
+**Reason for change:** Make specific exceptions to standard-only innates explicit.
+
+##### Review point 51 — Priestly Spiritual Acceptance wording
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#table-1-0pts)
+
+a 0 spirits per level priest
+
+**New wording / implementation direction**
+
+This ability causes the Spiritual Warrior to count as a priest with a base of 0 spirits per level. This base spirit rate may not standardly be increased. They may still acquire and benefit from Spirits and Extra Levels of Spirits where otherwise permitted.
+
+**Reason for change:** Preserve the zero base rate and allow only non-standard routes to increase it.
+
+##### Review point 52 — Spiritual Scribe cap cross-reference
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/post_8th.html#table-5-451pts)
+
+1st-3rd level Scriptures of the Faith do not count towards scripture cap.
+
+**New wording / implementation direction**
+
+1st–3rd-level Scriptures of the Faith do not count towards the Scripture cap (see Scriptures of the Faith).
+
+**Reason for change:** Add the reciprocal cap reference.
+
+##### Review point 53 — Priestly Status lead-in grammar
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/priestly_status.html#priestly-status)
+
+The following Status represent
+
+**New wording / implementation direction**
+
+The following statuses represent.
+
+**Reason for change:** No mechanic change; retain first-class only restriction.
+
+##### Review point 54 — Rite of the Bright God – Major Benediction
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 8th (10sp) | Good | Rite of the Bright God |`
+
+**New wording / implementation direction**
+
+Major Benediction: 8th (14sp) / Good / Rite of the Bright God.
+
+**Reason for change:** Align the Appendix II level and spirit cost with the published miracle.
+
+##### Review point 55 — Spirit Storm – Major Force
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 7sp | Neutral | Spirit Storm |`
+
+**New wording / implementation direction**
+
+Major Force: 7th (8sp) / Neutral / Spirit Storm.
+
+**Reason for change:** Align the Appendix II level and spirit cost with the published miracle.
+
+##### Review point 56 — Bound Force of Power – Major Force
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 8th (10sp) | Neutral | Bound Force of Power |`
+
+**New wording / implementation direction**
+
+Major Force: 8th (12sp) / Neutral / Bound Force of Power.
+
+**Reason for change:** Align the Appendix II level and spirit cost with the published miracle.
+
+##### Review point 57 — Spirit Rend – Shamanic
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 8th (10sp) | Neutral | Spirit Rend |`
+
+**New wording / implementation direction**
+
+Shamanic: 8th (20sp) / Neutral / Spirit Rend.
+
+**Reason for change:** Align the Appendix II level and spirit cost with the published miracle.
+
+##### Review point 58 — Spirit Strike – Good variant
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 8th (10sp) | Good | Spirit Strike |`
+
+**New wording / implementation direction**
+
+Good Universal table: 7th (8sp) / Good / Spirit Strike.
+
+**Reason for change:** Align the Appendix II level and spirit cost with the published miracle.
+
+##### Review point 59 — Spirit Strike – Evil variant
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 8th (10sp) | Evil | Spirit Strike |`
+
+**New wording / implementation direction**
+
+Evil Universal table: 7th (8sp) / Evil / Spirit Strike.
+
+**Reason for change:** Align the Appendix II level and spirit cost with the published miracle.
+
+##### Review point 60 — Wild Evil – variable cost
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 7th (8sp) | Evil | Wild Evil |`
+
+**New wording / implementation direction**
+
+Universal: 7th (variable spirit cost) / Evil / Wild Evil. Retain the 12-spirit casting cap and 50-point acquisition cost.
+
+**Reason for change:** Show variable casting cost rather than a fixed cost.
+
+##### Review point 61 — Animate Life – universal listing
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 8th (14sp) | Evil | Animate Life |`
+
+**New wording / implementation direction**
+
+No change. Retain both published 8th-level variants: Major Necromancy (10sp) and Universal (14sp).
+
+**Reason for change:** Both published variants are intentional; no change.
+
+##### Review point 62 — Strengthen Ward – Minor Warding
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 3sp | Neutral | Strengthen Ward |`
+
+**New wording / implementation direction**
+
+Move the 3sp Neutral Strengthen Ward row to Major Warding; remove it from Minor Warding.
+
+**Reason for change:** Align the appendix with the miracle’s published sphere.
+
+##### Review point 63 — Ward Against the Traveller – Major Warding
+
+**Current wording** [Source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/spheres.html#appendix-ii-spheres)
+
+`| 6sp | Neutral | Ward Against the Traveller |`
+
+**New wording / implementation direction**
+
+Major Warding: 4sp / Neutral / Ward Against the Traveller.
+
+**Reason for change:** Align the appendix with the published 4sp cost.
+
+##### Review points 65–71 — Miracles affecting the undead
+
+**Current wording** ([Advanced Miracles](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html))
+
+“Any of these miracles which do not affect the undead are specifically marked as such.” Individual miracles state exclusions inconsistently, and some replicate effects that exclude undead.
+
+**New wording**
+
+Miracles affect the undead unless their description specifically states otherwise, or they replicate an effect to which the undead are immune. Where a miracle combines multiple effects, each effect is considered independently when determining whether it affects the undead. A miracle's ability to affect the undead is separate from whether it can be cast by the undead. Individual resistances, immunities and restrictions applicable to particular types of undead still apply.
+
+Include the following clarifications in the individual miracle descriptions; preserve their other conditions, costs and restrictions.
+
+- **66. Blessed Watching:** This miracle does not affect the undead. ([Current](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#blessed-watching): “This advanced Bless makes the target immune to all detrimental Curses for the duration of the miracle.”)
+- **67. Commanding Voice:** This miracle does not affect the undead. ([Current](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#commanding-voice): “As Voice of Power except that it will only work on members of the Shaman’s tribe and has no level limit for resistance purposes.”)
+- **68. Wrath of the Lord:** The damage and Knockdown affect the undead; the Stasis effect does not. ([Current](https://christiffer.github.io/labyrinthe_books/words-from-above/denomination_miracles.html#wrath-of-the-lord): damage, Knockdown and non-level based Stasis.)
+- **69. Overwhelming Force:** The Repel and Knockdown affect the undead; Halt does not. ([Current](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#overwhelming-force): “the target suffers the effects of a 20’ Repel, a Knockdown, and a non-level based Halt.”)
+- **70. Invoke Evil:** The damage affects the undead; Halt does not. ([Current](https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_miracles.html#invoke-evil): damage and no-level-limit Halt.)
+- **71. Cure Disease:** This miracle affects undead suffering from an applicable disease. ([Current](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#cure-disease): cures physical or spiritual diseases, excluding magical diseases.) This eligibility clarification also applies to the proposed common Cure Disease effect in NR-0068; it does not override the separate decisions about disease types.
+- **Temporary Curse and Curse:** Both miracles affect the undead. ([Temporary Curse](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#temporary-curse); [Curse](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#curse).) Neither currently expressly excludes them; all other effects and restrictions remain.
+
+**Reason for change:** Distinguish target eligibility from immunities, cast-by-undead restrictions and separate components of combined miracles.
+
+##### Review point 72 — Reference list of miracles that do not affect undead
+
+**Current wording:** No consolidated paragraph; individual exclusions are distributed through the miracles.
+
+**New wording** (insert immediately after general undead rules)
+
+**Miracles that do not affect the undead**
+
+The following miracles do not affect the undead: Animate Life, Befriend Spirit, Beguile Spirit, Benediction, Bless, Bless of Warding, Blessed Watching, Blessing of Life, Bound Force of Stasis, Calming Trance (Other), Calming Trance (Self), Cause Fear, Cloak of Beguilement, Cloak of Fear, Commanding Voice, Cure Critical, Cure Poison, Cure Serious Wounds, Cure Wound, Curse of Death, Curse of Pain, Curse of Unliving, Empower Spirit, Enhance Rune of Power, Enhance Spirit, Enhanced Stasis, Enslaved Spirit, Greater Bless, Halt, Heal, Healing Hand, Identify Spirit, Incarna Mortis, Instant Regeneration, Major Blessing, Mass Halt, Pact of Blood, Passive Heal, Passive Total Heal, Possession, Regeneration, Renewal, Repel Life, Restore Life, Rune of Power, Shaehan’s Mercy, Shield Against the Dark, Song of Blood, Soothe the Pain, Soul Sharing, Spiritual Invisibility, Spiritual Mastery, Stasis, Steal Life Essence, Storm of Power, Strengthen the Spirit, Suspend Life, Temporary Bless, Total Heal, Touch of Death, Touch of Light, Treare’s Harm, Voice of Command, Voice of Power, Voice of Retribution, Weakness, Wither, Wound Staunch.
+
+Cause Disease, Flood of Putrescence and The Black Death do not normally affect the undead, but specific exceptions apply as described within the relevant rules.
+
+**Reason for change:** Provide a definitive quick reference alongside the general undead rules, using the agreed rulings and retaining express exceptions.
+
+##### Review point 73 — Celerity and armour class (no change)
+
+**Current wording:** Arcane and Spiritual Celerity refer to purely magical and purely spiritual weapon blows; Dextrous Celerity likewise retains its published scope.
+
+**Decision:** Retain the current published weapon-blow restrictions on Arcane Celerity, Spiritual Celerity and Dextrous Celerity. Any broader benefits must be acquired through approved non-standard abilities; do not extend the published rule to spells, miracles or other effects.
+
+**Reason for change:** No change to existing published damage/armour interactions; broader benefits require approved non-standard abilities.
+
+##### Review point 74 — Shaman ELOS/Talthar (parked; no change proposed)
+
+The question of base spirits and Extra Levels of Spirits remains open pending specialist clarification. The existing Shaman wording and ELOS mechanics must not be changed under this review.
+
+##### Review point 75 — Mummy natural attacks
+
+See points 24–25 for the full replacement wording in both Mummy and Create Mummy. The agreed 9-point Bastard Double and 2 hits against monsters are retained; disease remains conditional on Cause Disease preparation. The O-class weapon phys reps represent natural attacks and the Mummy is subject to Distancing Combat and its improved forms.
+
+##### Review point 76 — General undead combat wording
+
+**Current wording:** No general wording explaining the relationship between natural attacks represented by weapons and Distancing Combat. The underlying [Distancing Combat rule](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#distancing-combat) already applies to creatures unable to wield weapons, explicitly including ghouls. The removal of unarmed combat was implemented in [PR #465](https://github.com/christiffer/labyrinthe_books/pull/465).
+
+**New wording** (insert under Information Concerning the Undead, before the individual undead descriptions)
+
+Where an undead creature attacks using its natural weapons, suitable O or E-class weapon phys reps, as specified in its description, are used to represent these attacks. These may represent elongated claws, fists, flailing bandages or other natural means of attack.
+
+The use of these phys reps does not constitute wielding a weapon for rules purposes. Distancing Combat and its improved forms apply to undead creatures that cannot wield weapons, such as Ghouls, Mummies and Wights.
+
+Undead creatures capable of wielding actual weapons are subject to the normal rules for the weapons they use.
+
+**Reason for change:** Distinguish natural attacks from actual weapons, retain Distancing Combat, and explain the intended phys reps.
+
+**Integration and sign-off:** Apply these amendments in the relevant official source files only after formal Club approval; reconcile the appropriate appendices, other books, existing #174 and related draft proposals. No canonical rule or release is changed here. Final Club approval, integration PR and published release remain pending.
 
 ## Guilds and faiths
 

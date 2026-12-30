@@ -4,8 +4,32 @@ description: |-
   Those who serve Nature are as varied as any other group, and while some act as the priests, others as the defenders, there are yet some whose nature leads them to serve alone, walking the paths that they find, and aiding those who would aid Nature where they can. These are the Leywalkers, whose dedication to the service of nature grants them certain druidic powers, while their education and inclination give them some skills natural to Pathfinders.
 
   Leywalkers may be Human, Half-Wood Elf, or Alfar.
+at_8th:
+  life: 42/15
+  life_race: Human
+  power: {earthpower: 16}
+  dexterity_ac: 2
+  max_ac: 7
+  armour: Light
+  shield: Small wooden
+  weapon_skills: [O, U, H, E]
+  abilities:
+    - Recognise Earthpower
+    - Tell Animal type
+    - Tell Wounds
+    - Tell Disease
+    - Tell Poison
+  skills:
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 4}
+    - {choose: Standard skill, level: 2}
+  specialist_skills: 'choose 1 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills)'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Human Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 24, 8, 0]
@@ -16,7 +40,8 @@ tables:
       - [6, 37, 13, 1]
       - [7, 40, 14, 2]
       - [8, 42, 15, 2]
-  - columns: [Level, Weapon Skill, Ability, Earthpower]
+  - by_level: true
+    columns: [Level, Weapon Skill, Ability, Earthpower]
     rows:
       - [1, O + U skill, "Recognise Earthpower\\\nTell Animal type", 2]
       - [2, '\-', Tell Wounds, 4]

@@ -6,8 +6,32 @@ description: |-
   Many races have a potential for neuronic activity, a potential which is usually only explored in a few individuals. Spies have an unusually strong potential for neuronic power, but this is mostly untrained, and exhibits itself only in certain ways useful to their profession, often used intuitively or even unconsciously to their benefit.
 
   Spies may be Human, Silver Folk, Elven, Drave, or Half-Elven.
+at_8th:
+  life: 42/15
+  life_race: Human
+  dexterity_ac: 2
+  max_ac: 7
+  armour: Any
+  shield: "Yes"
+  weapon_skills: [O, U, E, H, MP, B]
+  abilities:
+    - Psi-Scan 8/day
+    - Clairvoyance 4/day
+    - Forget 2/day
+    - Utilise Neuronic Items
+  skills:
+    - {skill: Disguise, level: 8}
+    - {choose: Standard skill, level: 7}
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 5}
+    - {choose: Standard skill, level: 3}
+  specialist_skills: 'choose 2 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills)'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Human Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 24, 8, 0]
@@ -19,6 +43,7 @@ tables:
       - [7, 40, 14, 2]
       - [8, 42, 15, 2]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O + U skill, Disguise]

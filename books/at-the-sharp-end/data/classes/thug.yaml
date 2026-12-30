@@ -3,9 +3,24 @@ title: Thug
 description: |-
   Thugs are the bully boys, rousters and bouncers for the shadowy underworld of the streets of the Empire. They have some of the skills of a Pathfinder, but have a more rough-and-ready attitude which has led to the development of some combat skills. However, this extra time spent in pursuit of martial skill, and their general attitude towards life, means that they will not manufacture potions.
 
-  Allowable races are listed within the [life scale section](#appendix-one-life-scales-and-class-variations) at the end of this book. Most commonly found on the streets of the Empire are Human and city Orcs (Orcs have the same life scale as listed below).
+  Allowable races are listed within the [life scale section](#appendix-one-life-scales-and-class-variations) at the end of this book. Most commonly found on the streets of the Empire are Human and city Orcs (Orcs have the same life as listed below).
+at_8th:
+  life: 56/21
+  dexterity_ac: 2
+  max_ac: 8
+  armour: Light and medium
+  shield: "Yes"
+  weapon_skills: [O, U, MP, E, H, B, 1st mastery (O-class weapon)]
+  skills:
+    - {choose: Standard skill, level: 7}
+    - {choose: Standard skill, level: 2}
+  specialist_skills: 'choose 1 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills), and one Warrior skill\*'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 28, 9, 0]
@@ -17,6 +32,8 @@ tables:
       - [7, 52, 19, 2]
       - [8, 56, 21, 2]
   - title: Skills and Abilities
+    by_level: true
+    note: '\*One Warrior skill from the list under [Thug](#at-the-sharp-end:thug).'
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O + U skill, '\-']

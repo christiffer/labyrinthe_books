@@ -2,8 +2,21 @@
 title: Duellist
 description: |-
   The Duellist is an extravagant warrior in the style of the three musketeers. He should at all times be seen in the floppy hat, silk shirt and breeches which were virtually their trademark, or other suitable and impressive costume. He must role-play his excessive lifestyle to the full and at all times must be obsessed with duelling, carousing and being loudly flamboyant, if not in manner then in his fighting prowess.
+at_8th:
+  life: 63/21
+  dexterity_ac: 3
+  max_ac: 9
+  armour: Light
+  shield: "No"
+  weapon_skills:
+    - O (Sword and Dagger only)
+    - E (Sword and Dagger combination only)
+    - H (Dagger only)
+    - 1st Weapon Mastery (Sword or Dagger only)
+  specialist_skills: 'choose 2 from the [Duellist Specialist Skills](#en-garde:duellist-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC, Weapon Skills]
     rows:
       - [1, 28, 9, "", O (Sword and Dagger only)]
@@ -26,7 +39,7 @@ tables:
       - [Relaxed Fall, Athletic Training]
       - [2nd Weapon Mastery, War Cry]
     after: |-
-      The 2nd Weapon Mastery must be taken in the weapon chosen at 5th level.
+      The 2nd Weapon Mastery must be taken in the weapon chosen for the 1st Weapon Mastery above.
 post_8th: |-
   Duellists may buy abilities as per Duellist.\
   Duellists may buy abilities as per Warrior Subclass.\

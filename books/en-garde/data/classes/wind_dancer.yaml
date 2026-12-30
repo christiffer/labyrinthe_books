@@ -6,8 +6,20 @@ description: |-
   Wind Dancers are proud warriors and carry the honour of their Hetyan and Clan with them at all times. They will never back down from a challenge in which they have the capability to inflict damage against an opponent and should they do so they will lose the Innate DAC from their class (for the rest of the day) that comes from their confidence and pride. Only in a direct challenge of arms, not involving supernatural powers will this apply however and Wind Dancers are able to fight in or leave a combat as normal otherwise.
 
   Wind Dancers are always lawful (though may be good, neutral or evil as normal) and take the Laws and Traditions of Ishmaic society extremely seriously. Should they be found guilty of breaking any of the Laws and traditions the power within them is sundered and they will become warriors, but with the lower life gained from this class. They will always seek to uphold the Laws and Traditions in others, especially members of their own Clan and Hetyan.
+at_8th:
+  life: 51/17
+  dexterity_ac: 3
+  max_ac: 9
+  armour: Light
+  shield: "No"
+  weapon_skills: [O, E, H, B]
+  abilities:
+    - Salmon Leap 4/day
+    - Contra Mastery 2/day
+  specialist_skills: 'choose 3 from the [Wind Dancer Specialist Skills](#en-garde:wind-dancer-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
     rows:
       - [1, 30, 10, O, ""]

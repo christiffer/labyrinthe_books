@@ -16,8 +16,23 @@ description: |-
   - Vow of Truth - Should always be true to his word.
   - Vow of Abstinence - Potions restrictions as per monk.
   - Vow of Selfishness - May not be a member of any social guild.
+at_8th:
+  life: 55/18
+  max_ac: 9
+  armour: Any
+  shield: Any
+  weapon_skills: [O, U, E, B]
+  abilities:
+    - Detect Spirit’s Nature @will
+    - Immunity to Alignment Change
+    - Create Neutral Stairway
+    - Immunity to Beguile & Befriend
+    - Recognise Spirit
+    - Immunity to Spiritual Mastery
+  specialist_skills: 'choose 3 from the [Grey Knight Specialist Skills](#en-garde:grey-knight-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, Abilities]
     rows:
       - [1, 27, 9, O & U, "Detect Spirit’s Nature @will\\\nImmunity to Alignment Change\\\nCreate Neutral Stairway"]
@@ -41,7 +56,7 @@ tables:
 
       In a change from previous rules Grey Knights do suffer casting damage from their miracles as a priest does.
 
-      Grey Knights are able to design their own ‘stairway of power’ – as per [Unholy Champion](#unholy-champion-anti-paladin) – but their stairway is made up of 40 spirits of Neutral miracles. Two examples are shown below.
+      Grey Knights are able to design their own ‘stairway of power’ – as per [Unholy Champion](#en-garde:unholy-champion-anti-paladin) – but their stairway is made up of 40 spirits of Neutral miracles. Two examples are shown below.
   - title: Communication List
     columns: [Level, Neutral Miracle, Uses, Spirit Cost, Running Total]
     rows:

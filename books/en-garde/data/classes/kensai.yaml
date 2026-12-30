@@ -8,8 +8,24 @@ description: |-
   A Kensai must choose one particular sword to be proficient with. This may be the No-Dachi (Two Handed), Katana (Bastard), or Wakizashi (Short). A Kensai may only use a sword in each hand if the chosen weapon is a Wakizashi. For game purposes, any one-handed sword is a Wakizashi.
 
   A Kensai will only ever use this weapon, hands, a dagger or bo-sticks. The chosen weapon will always be used in preference.
+at_8th:
+  life: 47/16
+  dexterity_ac: 4
+  max_ac: 8
+  armour: Light
+  shield: "No"
+  weapon_skills:
+    - O
+    - B (Katana or No-Dachi only)
+    - E
+    - 1st and 2nd Weapon Mastery (Chosen Weapon)
+  abilities:
+    - Ki Strike 2/day
 tables:
   - title: Skills and Life Points
+    by_level: true
+    note: |-
+      \*B skill is only gained should the chosen weapon be Katana or No-Dachi – But in either case the Kensai cannot inflict Double until 3rd level is reached.
     columns: [Level, Total Body, Per Location, Weapon Skills, DAC]
     rows:
       - [1, 26, 9, O & B*, ""]
@@ -22,8 +38,6 @@ tables:
       - [8, 47, 16, 2nd Weapon Mastery, 4]
     after: |-
       A Kensai’s maximum armour class is 8. A Kensai cannot ever use a shield and can only ever wear light armour.
-
-      \*B skill is only gained should the chosen weapon be Katana or No-Dachi – But in either case the Kensai cannot inflict Double until 3rd level is reached.
 
       Weapon Mastery is in Chosen Weapon only.
 

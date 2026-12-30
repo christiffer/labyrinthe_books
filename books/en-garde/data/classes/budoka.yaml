@@ -4,8 +4,22 @@ description: |-
   Traditionally the Budoka are the less disciplined, although perhaps more heroic, warriors of the Eastern Lands. Their martial skills are not unlike those of the monk but, where monks contemplate Inner Strength and learn martial arts as a way to achieve better mind over body control, Budoka study martial arts for the sake of skill and fighting prowess, with little or no concern for the inner serenity sought by many from the East.
 
   In more modern times the role of the Budoka has been developed into a style of street fighting called ‘The Doka’ in the west. The citizens of the Empire have their own fighters who partake in no-blows barred pit fighting. The styles are comparable and stats wise identical. As such it is now possible to play a western Budoka. The art has yet to reach the Baronies or Ishma thus only ‘Empire’ or Amlesian Humans may learn this class.
+at_8th:
+  life: 51/17
+  dexterity_ac: 4
+  max_ac: 8
+  armour: None
+  shield: "No"
+  weapon_skills:
+    - O
+    - E
+    - H
+    - B
+    - 1st Weapon Mastery
+  specialist_skills: 'choose 2 from the [Budoka Specialist Skills](#en-garde:budoka-specialist-skills)'
 tables:
   - title: Skills and Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Weapon Skills, DAC]
     rows:
       - [1, 30, 10, O, ""]
@@ -21,7 +35,7 @@ tables:
 
       They have the same potion and money / wealth restrictions as Monks.
 
-      The 1st Weapon Mastery gained at 5th level is in a chosen weapon which must be recorded on character card.
+      The 1st Weapon Mastery above is in a chosen weapon which must be recorded on character card.
   - title: Budoka Specialist Skills
     columns: ["", ""]
     rows:

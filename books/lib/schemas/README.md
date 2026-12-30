@@ -5,7 +5,7 @@ A JSON Schema for each kind of data file and for `book.yaml`. Each schema's `des
 Every post-8th ability, in any book, is a `post-8th-ability.schema.json`: a file of its own, or an item of an `ability-table` or a `race-table` (which may instead give the path of another book's ability file).
 
 - `book`: a book's `book.yaml`.
-- `class`, `cost-table`, `level-table`: classes and their multi-class costs and levels.
+- `class`, `cost-table`, `level-table`: classes (with their "at 8th level" section, `at_8th`, which `scripts/check-at-8th.sh` compares with their by-level tables) and their multi-class costs and levels.
 - `race`, `race-table`, `ability-table`: races and the post-8th ability tables.
 - `power`: a neuronic ability, spell, miracle or evocation.
 - `status`, `status-costs`: social statuses and their shared cost tables.

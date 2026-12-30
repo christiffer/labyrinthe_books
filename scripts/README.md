@@ -9,6 +9,7 @@ The build and maintenance scripts. Run them through Devbox (`devbox run <command
 - `generate.sh`: writes each book's `data/_files.yaml` (`devbox run generate`).
 - `product.sh` and `product.py`: check the product architecture pages (`docs/product/`) against `docs/product/page.schema.json` and each other, and write their generated parts from their front matter (`devbox run product`; `--check` in CI and only reports).
 - `check-schemas.sh`: validates data files against their schemas (pre-commit and CI).
+- `check-at-8th.sh` and `check_at_8th.py`: compare each class's "at 8th level" section (`at_8th`) with its by-level tables: life, dexterity AC, power totals and skill levels (pre-commit and CI, #600).
 - `compare.sh`: compares rendered pages with another git ref (`devbox run compare`). CI passes it the PDFs the check built (`HEAD_DIR`).
 - `changes.sh` and `changes.py`: build PDFs with the rules changes since the last full release (or any ref) highlighted (`devbox run changes`).
 - `new-book.sh`: starts a book from a source rulebook PDF: the folder, `book.yaml`, `main.typ`, the cover and its line at the end of the last group in `books/_order.yaml` (`devbox run new-book`; `COVER_NO_TEXT=1` renders page 1 without its text, for art drawn around the title).

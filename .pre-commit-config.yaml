@@ -43,6 +43,12 @@ repos:
         language: system
         pass_filenames: false
         files: ^books/.*\.(ya?ml|json)$
+      - id: check-at-8th
+        name: Check each class's at-8th-level section against its by-level tables
+        entry: scripts/check-at-8th.sh
+        language: system
+        pass_filenames: false
+        files: ^(books/.*\.ya?ml|scripts/check[-_]at[-_]8th\..*)$
       - id: typstyle
         name: Format Typst files (typstyle)
         entry: scripts/tool.sh typstyle --inplace

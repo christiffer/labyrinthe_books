@@ -91,8 +91,9 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
 - `components.typ`:
   - `ability-table(data, n)`: a post-8th ability table (Title, Description, Available To, Cost), the one style every book's post-8th tables use. Every row is a post-8th ability (`{title, id?, index?, stats, description?}`, `post-8th-ability.schema.json`, the one schema for post-8th abilities in every book): its title (the name on the character card) is in bold in the first column, its description beside it (a dash for an ability the source gives only a name), then its `Available To` and `Cost` stats (a cost may break before `(` and after `/`; a title word too wide for its column hyphenates), and a stat with a list (one Available To and Cost per class) gets a row per item beside one title and description. It indexes each row under its title, or its `index` term.
   - `race-table(data)`: a race's post-8th table (`{title, prerequisite?, entries}`, entries as in `ability-table`), headed "Tribal Table 1 (0pts)".
-  - `class-entry(data)`: a full class: title, `background`, description, levels, `versions` or `tables`, `notes`, `post_6th`, `post_8th` and `post_8th_tables`.
-  - `titled-table(data)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
+  - `class-entry(data, body: none)`: a full class: title, `background`, description, levels, `versions` or `tables`, `notes`, `post_6th`, `post_8th` and `post_8th_tables`. With an `at_8th` section it prints the finished 8th-level character in place of the by-level tables (see "Classes at 8th level"). `body` is content a chapter prints as part of the class.
+  - `by-level-entry(path)`: the by-level tables of the class file at a root-relative path, headed "Assassin by Level", for Evolution (Classes).
+  - `titled-table(data, label: false)`: a table as printed (`{title?, note?, columns, rows}`, rows as lists of cells), for class tables whose columns vary between books (life, skills, ability trees).
   - `level-table(levels)`: a level-progression table (`[{level, life?, description?}]`).
   - `cost-table(data)`: a multi-class cost table (`{title, options: [{class, costs, notes?}]}`).
   - `power-entry(data)`: a neuronic ability, spell, miracle or evocation (`{title, stats, description}`): its stats (Range, TBLP, Duration, …) two to a row above the description.
@@ -101,6 +102,15 @@ So adding a class means adding a file to `data/multiclass_options/` and running 
   - `levelled-entry(data)`: an entry built up in levels, e.g. a Capital Building (`{title, stats?, description?, levels: [{level, score?, score_note?, description?, stats?}]}`): its stats (Council Member, Required Stat) in italics under the title, then each level headed "Level n - score", with its description and its stats (Effect, Upgrade) as labels beside their values.
   - `stat-entry(data)`: a building, ship or troop (`{title, note?, subtitle?, stats?, description?}`): a note in red italics ("Requires 2 squares"), an unlabelled line (a troop's "3/3 - Spiritual"), its stats (Creation Cost, Upkeep, …; Crew, Starboard Flank, …) one to a line, then its description. Stat values are Markdown.
   - `guild-entry(data)`: a guild, church or faction (`{title, faith?, officers?, description?, retained?, sections?}`, `guild.schema.json`): for a church, `faith` names its Divine Guidance file, whose essentials (`faith-essentials`: the lines under its title, its Prerequisites, Restrictions, Membership, Miracle List, Denominational Miracle and Ethos) print first, with a pointer to the whole church or faith; the officer lines under its title ("Guild Head …"), then its sections in order, each a red label (PRE-REQUISITES, ETHOS, Guild Benefits; not a heading, since every guild has them) with a description, a table (a miracle list, a guild status table), `benefits` (a Tier | Benefits table) and `powers` (a denominational miracle, as `power-entry`; or the root-relative path of another book's power file, shared content). `retained: true` on the entry, a section or a benefit row prints it in the source's blue (`retained-colour`).
+
+### Classes at 8th level (#600)
+Characters start at 8th level, so a standard class's page shows the finished 8th-level character, and Evolution (Classes) prints its by-level tables, for characters multi-classing into it. Both are in the class's one file:
+- `at_8th` is written by hand: `life` (`"47/16"`), `life_race`, `power` (`mana`, `spirits`, `earthpower`), `dexterity_ac`, `other_stats`, `max_ac`, `armour`, `shield`, `weapon_skills`, `abilities`, `skills`, `specialist_skills` and `notes`, all optional: leave out what the class doesn't have. Uses per level are totals at 8th, rounded down ("1/3 levels" is "2/day").
+- `skills` has an item per slot of a skill with a skill level (scout skills): `{skill: Disguise, level: 3}`, or `{choose: Standard skill, level: 6}` for one the player chooses. The level is 9 minus the level the skill is gained at.
+- Each by-level table in `tables` is marked `by_level: true`. Its title, `note` and rows move to Evolution (Classes); its `after` text (armour rules, ability descriptions) stays on the class's page, as do the tables without the mark (e.g. Warrior Specialist Skills). A footnote that only explains the by-level table goes in its `note`. A class's `levels` are by-level as they are.
+- Evolution (Classes) takes every class with an `at_8th` section (`at-8th-classes` in `books/lib/data.typ`), so nothing is listed there. The class's page and its by-level tables point at each other (`evolution-classes:assassin-by-level`).
+- A class kept as loose tables between Markdown (Warlock, Druid) becomes a class file in the same place: its by-level tables go under `tables`, and the chapter replaces its heading and tables with `class-entry`, passing the text and other tables that follow as `body`, as the Wizard does in `books/wizards-grimoire/chapters/intro.typ`.
+- `scripts/check-at-8th.sh` (pre-commit and CI) fails if life, dexterity AC, power or a skill level doesn't match the by-level tables.
 
 ### References (#36)
 `books/lib/refs.typ`. Every heading, and every power or post-8th ability, is a target with the label `<book>:<slug>`: the book's folder name, and the title in lower case with each run of other characters than letters and digits made a hyphen (`Stackable Glyphs` → `wizards-grimoire:stackable-glyphs`, `+3 Skill Levels` → `at-the-sharp-end:3-skill-levels`, `Table 3 (250pts)` → `table-3-250pts`). A post-8th ability with an `index` term is a target under that term instead of its title.
@@ -188,6 +198,7 @@ The rulebook content (each `books/<book>/` folder and `books/lib/assets/`) is ©
 Pre-commit hooks run automatically on commit:
 - YAML validation and formatting (`yamlfmt`, which keeps key order; config in `.yamlfmt.yaml`)
 - Schema validation of data files (`scripts/check-schemas.sh`)
+- Each class's at-8th-level section against its by-level tables (`scripts/check-at-8th.sh`)
 - Typst formatting (`typstyle`)
 - JSON validation and formatting (schemas and tool settings)
 - Trailing whitespace removal

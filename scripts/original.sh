@@ -10,8 +10,8 @@
 # doesn't tag, push or release anything: it prints how to. The books come from
 # the commits in scripts/original.yaml, and everything else from HEAD.
 #
-# What isn't the original's words: the covers are today's, and the Evolution
-# books' post-8th tables have today's form (scripts/original.py), and three entries
+# What isn't the original's: the covers are today's, and the Evolution books'
+# post-8th tables have today's form (scripts/original.py), and three entries
 # have an id for the links to them.
 #
 # books/_original.md, which only this edition has, holds its release notes, and
@@ -62,7 +62,11 @@ add_id() { sed -i "0,/^title: /s/^title: .*/&\nid: $2/" "$tree/$1"; }
 add_id words-from-above/data/miracles/standard/neutral/level_4/communication.yaml communication-miracle
 add_id wizards-grimoire/data/grimoire/grey/improved_detect_magic.yaml improved-detect-magic-glyph
 add_id evolution-races/data/races/ishmaic/samila.yaml ishmaic-samila
-python3 scripts/original.py "$tree" "$root/books"
+# The titles are those the rows were first given (#97).
+mkdir "$work/titled"
+git archive 2a3f9065 books/evolution-classes books/evolution-races | tar -x -C "$work/titled"
+python3 scripts/original.py "$tree" "$work/titled/books"
+(cd "$work/tree" && scripts/generate.sh)
 cat >"$tree/_original.md" <<'NOTES'
 The original edition: every rulebook as first transcribed from its source, before any correction, rules answer, Almanac addition or reviewer's change.
 

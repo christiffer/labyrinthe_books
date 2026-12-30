@@ -753,15 +753,25 @@
 // title (officers, deity, prerequisites), then its sections in
 // `faith-sections`, each under a red label, then a pointer to the whole
 // church in Divine Guidance.
-#let faith-essentials(path, label-block, heading-level: 3, ..args) = {
+//
+// `marked` is the file's text with its changes marked, in a changes PDF
+// (scripts/changes.py), for a guild that used to print words of its own.
+#let faith-essentials(
+  path,
+  label-block,
+  heading-level: 3,
+  marked: none,
+  ..args,
+) = {
   shared-from(path, heading: false) // its title isn't printed
-  let lines = read(path).split("\n")
+  let lines = (if marked == none { read(path) } else { marked }).split("\n")
   let title = lines.at(0).trim("#").trim()
   let parts = lines.slice(1).join("\n").split(regex("(?m)^### "))
   prose-with-powers(parts.at(0), heading-level: heading-level, ..args)
   for part in parts.slice(1) {
     let (head, ..body) = part.split("\n")
-    if faith-sections.any(s => lower(head).starts-with(s)) {
+    let plain = lower(head.replace(regex("[\u{e001}-\u{e004}]"), ""))
+    if faith-sections.any(s => plain.starts-with(s)) {
       label-block(head)
       prose-with-powers(body.join("\n"), heading-level: heading-level, ..args)
     }
@@ -797,6 +807,7 @@
         data.faith,
         label-block,
         heading-level: heading-level + 1,
+        marked: data.at("faith-marked", default: none),
         h1-level: heading-level - 1,
       )
     }

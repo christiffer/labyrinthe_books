@@ -49,7 +49,11 @@ CHANGED = INS[0] + INS[1]
 # (a reference, books/lib/refs.typ) or "](url)", is one token, and markup.
 # An include line (shared content, books/lib/markdown.typ) is one token too.
 INCLUDE = re.compile(r"<!-- include: (/books/\S+?)(?:#([\w-]+))? -->")
-TOKEN = re.compile(r"<!-- include: /books/\S+? -->|\\.|\]\([^()\s]*\)|[^\W_]+|\s+|.", re.S)
+# Any other comment (<!-- power: … -->) is markup.
+# So are a reference in a chapter (#xref("…")), a label or tag (<…>), and a
+# stretch of Typst code, which diff_chapter puts a number in place of.
+CODE = re.compile("\uf000(\\d+)\uf001")
+TOKEN = re.compile(r"<!-- .*? -->|\uf000\d+\uf001|#xref\(\"[^\"]*\"\)(?=\[)|</?[a-zA-Z][\w-]*>|\\.|\]\([^()\s]*\)|[^\W_]+|\s+|.", re.S)
 
 # Characters that are markup, not text, when not escaped. A marked run never
 # contains them: they stay outside the markers (insertions) or are dropped
@@ -77,7 +81,7 @@ def is_markup(tok, kind):
         # a space, in Typst) is a line break. Lines are marked one at a time,
         # so a line-end backslash arrives on its own.
         return tok == "\\" or tok[1:].isspace()
-    return tok in MARKUP[kind] or tok.startswith("](")
+    return tok in MARKUP[kind] or tok.startswith(("](", "<!-- ", "#xref(", "\uf000")) or (len(tok) > 2 and tok[0] == "<")
 
 
 # Only the marker of a heading: its level changed, which isn't a rules change.
@@ -131,7 +135,7 @@ def expand_includes(text, op):
         if m.group(2) is None:
             return src.read_text(encoding="utf-8").rstrip()
         return str((load_yaml(src) or {}).get(m.group(2), ""))
-    return INCLUDE.sub(text_of, text) if op in ROOTS else text
+    return INCLUDE.sub(text_of, text)
 
 
 def expand_moved(old, new):
@@ -246,27 +250,28 @@ def line_start(text, pos):
     return pos == 0 or text[pos - 1] == "\n"
 
 
-def diff_text(old, new, kind="md", code_old=None, code_new=None):
-    """`new` with the changes from `old` marked. code_old/code_new: per-line
-    flags (True = a Typst code line); a change touching a code line is left
-    unmarked except for a change bar."""
+def unsafe(text):
+    """Whether Typst text has markup that can't be told from its words."""
+    return any(ch in TYP_UNSAFE for tok in tokens(text) if not is_markup(tok, "typ") or len(tok) == 1 for ch in tok)
+
+
+def diff_text(old, new, kind="md"):
+    """`new` with the changes from `old` marked."""
     if kind == "md":
         old, new = expand_moved(old, new)
     out = []
     pa = pb = 0  # positions in old and new
     pending = False  # an unmarkable change on this line: flag it at the line end
+    after_code = False  # out ends with Typst code: only a line break may follow
     for op, x, y in opcodes(old, new):
         if op == "=":
             if pending and "\n" in y:
                 i = y.index("\n")
                 y, pending = y[:i] + CHANGED + y[i:], False
             out.append(y)
-        elif kind == "typ" and touches_code(old, pa, x, code_old, new, pb, y, code_new):
-            # Code changes are framework changes: shown as they are, unmarked.
-            out.append(y)
-        elif kind == "typ" and any(ch in TYP_UNSAFE for ch in x + y):
-            # Markup that can't be wrapped (labels, maths, inline code): show
-            # the new text, with a change bar for its line.
+        elif kind == "typ" and unsafe(x + y):
+            # Markup that can't be wrapped (maths, inline code): show the new
+            # text, with a change bar for its line.
             out.append(y)
             pending = True
         else:
@@ -281,7 +286,15 @@ def diff_text(old, new, kind="md", code_old=None, code_new=None):
             i = wrap(y, "+", kind, line_start(new, pb))
             # A space between a deletion and its replacement: "~~wirey~~ wiry".
             gap = " " if DEL[1] in d and INS[0] in i and not d[-1:].isspace() and not i[:1].isspace() else ""
+            if DEL[1] in d:
+                # Typst code keeps lines of its own, before and after.
+                if after_code and not d.startswith("\n"):
+                    d = "\n\n" + d
+                if CODE.match(i or new[pb + len(y) :]):
+                    gap = "\n\n"
             out.append(d + gap + i)
+        if out[-1]:
+            after_code = out[-1].endswith("\uf001")
         pa += len(x)
         pb += len(y)
     if pending:
@@ -289,11 +302,34 @@ def diff_text(old, new, kind="md", code_old=None, code_new=None):
     return "".join(out)
 
 
-def touches_code(old, pa, x, code_old, new, pb, y, code_new):
-    la, lb = old.count("\n", 0, pa), new.count("\n", 0, pb)
-    return any(code_old[la : la + x.count("\n") + 1]) or any(
-        code_new[lb : lb + y.count("\n") + 1]
-    )
+def diff_chapter(old, new):
+    """A chapter's Typst source with the changes to its prose marked. Its code
+    (typst_code_lines) is a framework matter: each stretch of it is one token
+    in the diff, kept as it is in `new`, so the prose beside it is compared."""
+    blocks = []
+
+    def without_code(src):
+        out, block = [], []
+
+        def flush():
+            if block:
+                text = "\n".join(block)
+                if text not in blocks:
+                    blocks.append(text)
+                out.append(f"\uf000{blocks.index(text)}\uf001")
+                block.clear()
+
+        for line, code in zip(src.split("\n"), typst_code_lines(src)):
+            if code:
+                block.append(line)
+            else:
+                flush()
+                out.append(line)
+        flush()
+        return "\n".join(out)
+
+    marked = diff_text(without_code(old), without_code(new), "typ")
+    return CODE.sub(lambda m: blocks[int(m.group(1))], marked)
 
 
 def typst_code_lines(src):
@@ -316,9 +352,14 @@ def typst_code_lines(src):
 # Layout settings, not rules text: never marked (a marked number is a string).
 LAYOUT_KEYS = {"widths"}
 
-# The old and new books/ folders, set by main(): a root-relative path in the
+# The old and new books/ folders, set by set_roots(): a root-relative path in the
 # data ("/books/<book>/...") names a file in one of them.
 ROOTS = {}
+
+
+def set_roots(old_root, new_root):
+    """Also run in each worker process, which has a ROOTS of its own."""
+    ROOTS.update({"-": old_root, "+": new_root})
 
 
 def is_path(value):
@@ -331,7 +372,7 @@ def inline_path(value, op):
     """A list item that is the path of a data file (a post-8th row, a guild's
     power) marked as inserted or deleted: the file's data, marked, which the
     components take in place of the path. Any other path stays as it is."""
-    if value.endswith(".yaml") and op in ROOTS:
+    if value.endswith(".yaml"):
         src = ROOTS[op] / Path(value).relative_to("/books")
         if src.is_file():
             return mark_all(load_yaml(src), op)
@@ -416,10 +457,55 @@ def diff_list(old, new):
     return out
 
 
+# The sections of a church's text that a guild prints: `faith-sections` in
+# components.typ. One it doesn't print is removed, if the guild used to have it.
+FAITH_SECTIONS = ("prerequisites", "restrictions", "miraclelist", "denominationalmiracle", "ethos", "membership")
+
+
+def section_name(label):
+    """A faith section's name, however it is spelt ("PRE-REQUISITES")."""
+    return re.sub(r"[^a-z]", "", label.lower())
+
+
+def diff_faith(old, new):
+    """A guild that used to print its church's text itself and now prints
+    Divine Guidance's (`faith`, guild-entry in components.typ): the old entry
+    without the sections that text has too, and the text with its changes from
+    them marked. The rest of the text is all new to the guild."""
+    lines = (ROOTS["+"] / Path(new["faith"]).relative_to("/books")).read_text(encoding="utf-8").split("\n")
+    old = dict(old)
+    sections = list(old.get("sections", []))
+
+    def body(name, text):
+        for k, s in enumerate(sections):
+            if section_name(s.get("label", "")) == name and set(s) <= {"label", "description"}:
+                del sections[k]
+                return True, diff_text(s.get("description", "").rstrip() + "\n", text)
+        return False, wrap(text, "+", "md", True)
+
+    parts = re.split(r"(?m)^### ", "\n".join(lines[1:]))
+    out = [lines[0], "\n"]
+    # The lines under the title: the guild's own officer lines, or new.
+    officers = old.pop("officers", None) if "officers" not in new else None
+    was = "\n\n".join(str(o) for o in officers or [])
+    out.append(diff_text("\n" + was + "\n\n", parts[0]) if was else wrap(parts[0], "+", "md", True))
+    for part in parts[1:]:
+        head, _, text = part.partition("\n")
+        if not section_name(head).startswith(FAITH_SECTIONS):
+            continue
+        kept, marked = body(section_name(head), text)
+        out.append("### " + (head if kept else wrap_line(head, "+", "md")) + "\n" + marked)
+    old["sections"] = sections
+    return old, "".join(out)
+
+
 def diff_value(old, new):
     if old == new and type(old) is type(new):
         return new
     if isinstance(old, dict) and isinstance(new, dict):
+        if "faith" in new and "faith" not in old:
+            old, text = diff_faith(old, new)
+            return {**diff_value({**old, "faith": new["faith"]}, new), "faith-marked": text}
         out = {
             k: v if k in LAYOUT_KEYS else diff_value(old[k], v) if k in old else mark_all(v, "+")
             for k, v in new.items()
@@ -430,6 +516,13 @@ def diff_value(old, new):
         return diff_list(old, new)
     if is_path(old) or is_path(new):
         return new
+    if isinstance(old, list) != isinstance(new, list) and not isinstance(old, dict) and not isinstance(new, dict):
+        # A stat that became a list of them (one cost per class), or was one.
+        as_list = [v if isinstance(v, list) else [] if v is None else [v] for v in (old, new)]
+        if isinstance(new, list):
+            marked = diff_list(as_list[0], new)
+            return marked if len(marked) == len(new) else mark_all(new, "+")
+        return diff_text(" / ".join(str(v) for v in as_list[0]), str(new)) if new is not None else None
     scalar = (int, float, str)
     if isinstance(old, scalar) and isinstance(new, scalar) and not isinstance(old, bool):
         return diff_text(str(old), str(new))
@@ -536,7 +629,7 @@ def mark_file(job):
     old = old_path.read_text(encoding="utf-8") if old_path.is_file() else moved
     new = new_path.read_text(encoding="utf-8")
     if kind == "typ":
-        text = diff_text(old, new, "typ", typst_code_lines(old), typst_code_lines(new))
+        text = diff_chapter(old, new)
     else:
         text = diff_text(old, new, "md")
     out_path.write_text(text, encoding="utf-8")
@@ -544,7 +637,7 @@ def mark_file(job):
 
 def main(old_root, new_root, out_root):
     old_root, new_root, out_root = Path(old_root), Path(new_root), Path(out_root)
-    ROOTS.update({"-": old_root, "+": new_root})
+    set_roots(old_root, new_root)
     if out_root.exists():
         shutil.rmtree(out_root)
     shutil.copytree(new_root, out_root)
@@ -574,7 +667,7 @@ def main(old_root, new_root, out_root):
         counts["changed" if old_path.is_file() else "added"] += 1
         jobs.append((kind, old_path, new_path, out_root / rel, moved_text.get(rel, "")))
     # Each file on its own, on every processor.
-    with ProcessPoolExecutor(initializer=ROOTS.update, initargs=(dict(ROOTS),)) as pool:
+    with ProcessPoolExecutor(initializer=set_roots, initargs=(old_root, new_root)) as pool:
         list(pool.map(mark_file, jobs, chunksize=4))
 
     # Data files removed since the base: put them back, marked as deleted, in

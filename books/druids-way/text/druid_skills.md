@@ -1,4 +1,4 @@
-The Druidic classes develop certain skills as they progress from 1st to 8th level.
+The Druidic classes have certain skills. A new character has all of them; a multi-classer gains them by level.
 
 ## Immunity to Blesses and Curses
 

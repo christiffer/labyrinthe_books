@@ -1,6 +1,6 @@
 Below are listed various post-8th level abilities for Druid classes which may be bought post-8th. The list below supersedes any previous lists – some abilities have been removed – others updated.
 
-Some abilities are listed as being on Table 0. Such abilities must be selected at 1st level and must be recorded on the character’s card. These abilities may ONLY be selected when the character is created; it is not possible to acquire them at a later point in the character’s development. With this in mind it is not possible for a character who multi-classes to a class that could buy any of these abilities to acquire any of them.
+Some abilities are listed as being on Table 0. Such abilities must be selected at character creation and must be recorded on the character’s card. These abilities may ONLY be selected when the character is created; it is not possible to acquire them at a later point in the character’s development. With this in mind it is not possible for a character who multi-classes to a class that could buy any of these abilities to acquire any of them.
 
 It is possible to select more than one such ability, but if so then no other post 8th abilities may be purchased until the character has purchased all of the required abilities. This applies equally to such abilities purchased from this list as to such abilities from elsewhere (Noble by Blood, Imperial Yeoman etc)
 

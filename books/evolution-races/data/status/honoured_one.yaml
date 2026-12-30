@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../../lib/schemas/status.schema.json
 title: Honoured One
 description: |-
-  This Status is available to those of high social standing within the Empire of Amles. A player may only have one character with this Status at any time. It may either be purchased from first level, acquired through a CC contract, or if an individual becomes the Head of a Clan they may purchase it. Individuals that start with this Status are considered to be of equivalent rank to a Samurai. It is intentional that the benefits are tailored to martial characters as those without martial skills often find it more difficult to gain social standing in a system dominated by the Warrior.
+  This Status is available to those of high social standing within the Empire of Amles. A player may only have one character with this Status at any time. It may either be purchased from the start, acquired through a CC contract, or if an individual becomes the Head of a Clan they may purchase it. Individuals that start with this Status are considered to be of equivalent rank to a Samurai. It is intentional that the benefits are tailored to martial characters as those without martial skills often find it more difficult to gain social standing in a system dominated by the Warrior.
 
   It should be noted that unless the character has the Samurai Tradition then this Status is required to hold social rank. If a Clan Head does not have this status (or the Samurai Tradition) they will be viewed as weak and socially inferior.
 ranks:

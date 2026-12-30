@@ -1,6 +1,6 @@
 Little has changed in the rules for multi-racing. A character is only able to multi-race once, so choose wisely. They may take their race to 8th level, though 7th and 8th level of a race are currently specialised and obtained via yellow paper.
 
-A character can commence a published multi-race on reaching 8th level. To start a non-standard multi-race they must first reach 1000 points post 8th.
+A character can commence a published multi-race from the start of play (8th level). To start a non-standard multi-race they must first reach 1000 points post 8th.
 
 While progressing through a standard multi-race it is possible for a character to multi-class freely. The same is true for non-standard races unless noted otherwise.
 

@@ -1,0 +1,25 @@
+# Where each book's original transcription is in the history: the last commit of
+# its conversion from the source rulebook, before any rules answer, copyedit,
+# Almanac addition or reviewer's change. scripts/original.sh assembles the
+# original edition from these. They are history: don't change them, and don't
+# add a book converted later (it is new since the original edition).
+#
+# Obvious typos corrected while transcribing are in the original.
+at-the-sharp-end: "afd8fbe4"
+basic-handbook: "50c09eb7" # as updated to v17, not the 3.5 text it was first transcribed from
+cities-and-wilds: "ab4b8706"
+divine-guidance: "875981e5"
+dominion-of-the-circle: "43472b3b"
+druids-way: "4fc2a74d"
+en-garde: "04232187"
+evolution-classes: "30daa1da" # the first with a book.yaml; the text is 10f377bb's
+evolution-races: "30daa1da" # the first with a book.yaml; the text is bd2c09ef's
+guild-directory: "8be1106a"
+land-of-the-seven-winds: "c92a045e"
+oraculum-insight: "be2c208a" # the next commit applied rules answers
+other-realms: "5cc98ad4" # the introduction only: its chapters are Almanac additions
+wizards-grimoire: "598b7b8f"
+words-from-above: "7cac2989"
+world-of-primus-book-one: "c5bad5a6"
+world-of-primus-book-three: "666b20e1"
+world-of-primus-book-two: "f3499d72"

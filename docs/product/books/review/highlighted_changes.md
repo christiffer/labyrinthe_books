@@ -26,13 +26,14 @@ A book printed with its changes marked: new text in blue, removed text struck th
 ## User stories
 
 - As a reviewer who doesn't read code, I want a proposed change shown in the book itself, so that I can judge it as it will read.
-- As a player, I want to see what changed since the last release, so that I don't have to reread the whole book.
+- As a player, I want to see what changed since the last signed-off edition, so that I don't have to reread the whole book.
 
 ## Business rules
 
 1. Changes to the rules' words are marked; changes to the look aren't.
 2. Removed entries are shown, marked as removed.
 3. A change to shared text is marked in every book that prints it.
+4. Text that only moved isn't marked, except where its words changed.
 
 ## Uses
 

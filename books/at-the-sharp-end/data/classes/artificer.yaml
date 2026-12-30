@@ -3,11 +3,30 @@ title: Artificer
 description: |-
   Craftsmen by nature, Artificers understand how things are made. Be it soaring towers, glorious statues, or fine armour, they excel in building, creating and breaking. In these harsh times when people are driven to adventure, Artificers tend to use their talents to deal with statues, hunt hidden tunnels, and seek out the greatest of treasures.
 
-  Artificers can only wear master crafted armour, but it can be of any type. They may only be Ggrutuck or Dwarves. Ggrutuck use the life scale below, and Dwarves have life as a Dwarven Pathfinder.
+  Artificers can only wear master crafted armour, but it can be of any type. They may only be Ggrutuck or Dwarves. Ggrutuck have the life listed below, and Dwarves have life as a Dwarven Pathfinder.
 
   The extra PAC gained represents an Artificer’s ability to work on their armour and ensure that it fits perfectly. As such, the bonus PAC only applies while wearing armour.
+at_8th:
+  life: 47/16
+  life_race: Ggrutuck
+  other_stats: {Bonus PAC: 3}
+  max_ac: 7
+  armour: Any (master-crafted only)
+  shield: "Yes"
+  weapon_skills: [O, U, MP, E, H, B (not Dwarves)]
+  skills:
+    - {skill: Bandaging, level: 8}
+    - {choose: Standard skill, level: 7}
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 4}
+    - {choose: Standard skill, level: 3}
+  specialist_skills: 'choose 2 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills) or the additional ones below'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Ggrutuck Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Bonus PAC]
     rows:
       - [1, 26, 10, 0]
@@ -19,6 +38,7 @@ tables:
       - [7, 44, 15, 2]
       - [8, 47, 16, 3]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O + U skill, Bandaging Skill]

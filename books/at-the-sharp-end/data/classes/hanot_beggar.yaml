@@ -2,8 +2,27 @@
 title: Hanot Beggar
 description: |-
   Hanot must be human. In general, other races are not tolerated as beggars on the streets of Imperial settlements – either the peons drive them out, or their own kind take them in too soon for them to become full-fledged beggars. They may not join open guilds, due to their low status.
+at_8th:
+  life: 51/17
+  dexterity_ac: 2
+  other_stats: {Rags PAC: 3}
+  max_ac: 8
+  armour: Rags only
+  shield: "Yes"
+  weapon_skills: [O, U, H, E, 1st mastery (one O-class weapon)]
+  abilities:
+    - ½ effect natural cold (from rags)
+  skills:
+    - {choose: Standard skill, level: 7}
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 4}
+  specialist_skills: 'choose 1 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills), and one warrior skill\*'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 30, 10, 0]
@@ -15,6 +34,8 @@ tables:
       - [7, 48, 16, 2]
       - [8, 51, 17, 2]
   - title: Skills and Abilities
+    by_level: true
+    note: '\*One warrior skill from the list under [Hanot Beggar](#at-the-sharp-end:hanot-beggar).'
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O + U skill, '\-']

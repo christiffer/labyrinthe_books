@@ -4,8 +4,28 @@ description: |-
   Kallah must be human, for the same reasons as Hanot Beggars. They have arisen from the same circumstances as the Hanot.
 
   They may not join open guilds, although see below – they gain certain benefits from the City Spirit of the city they are bound to.
+at_8th:
+  life: 42/15
+  dexterity_ac: 3
+  max_ac: 7
+  armour: Light
+  shield: "Yes"
+  weapon_skills: [O, U, H, E, 1st mastery (dagger)]
+  abilities:
+    - 1st Backstab
+    - Improved Message @will (to Kallah Beggars of the same city)
+  skills:
+    - {choose: Standard skill, level: 7}
+    - {choose: Standard skill, level: 6}
+    - {choose: Standard skill, level: 5}
+    - {choose: Standard skill, level: 4}
+  specialist_skills: 'choose 2 from the [Specialist Scout Skills](#at-the-sharp-end:specialist-scout-skills)'
+  notes:
+    - |-
+      <!-- include: /books/at-the-sharp-end/text/at_8th_skills.md -->
 tables:
   - title: Life Points
+    by_level: true
     columns: [Level, Total Body, Per Location, Dexterity AC]
     rows:
       - [1, 24, 8, 0]
@@ -17,6 +37,7 @@ tables:
       - [7, 39, 14, 3]
       - [8, 42, 15, 3]
   - title: Skills and Abilities
+    by_level: true
     columns: [Level, Weapon Skill, Ability]
     rows:
       - [1, O + U skill, '\-']

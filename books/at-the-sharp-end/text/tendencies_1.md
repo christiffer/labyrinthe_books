@@ -121,7 +121,7 @@ All Loners gain:
 Any professional armed force uses advance scouts to watch for the enemy’s own scouts, cut trails and act as observers and messengers.
 
 - Military Scouts may not enter any class bracket other than Warrior or Wizard.
-- Military Scouts may choose to be aligned to an existing Imperial Legion or Official Imperial Warband from 1st level. In this case, they gain the following benefits:
+- Military Scouts may choose to be aligned to an existing Imperial Legion or Official Imperial Warband from the start. In this case, they gain the following benefits:
   - They may choose to carry with them a stamped and official document which proves their membership, and if displayed means that other Imperial legionaries or officials will likely treat the bearer with due respect. These documents are enchanted such that they cannot be tampered with. If they leave the scout’s possession for more than one hour, then they are consumed by flames.
   - It may be possible for a Military Scout not initially aligned to a Legion to join one at a late stage – this would have to occur in an LRP environment.
 - All Military Scouts gain:

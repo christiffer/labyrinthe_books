@@ -1,4 +1,4 @@
-A scout calculates his skill level by counting the number of levels he has had it for. e.g.: If a scout gains a skill at 3rd level and is now 6th level they have 4 levels in it.
+A scout calculates his skill level by counting the number of levels he has had it for. e.g.: If a scout gains a skill at 3rd level and is now 8th level they have 6 levels in it.
 
 ## Athlete
 
@@ -154,7 +154,7 @@ As opposed to making potions using die rolls, a Pathfinder may elect to simply b
 
 The Pathfinder chooses which type of potion he wishes to take on the adventure using this method. He can only choose one type of potion, and then subtracts the difficulty level of the potion from his “Well Equipped” skill level. This is the number of batches he can take. The minimum number is 1, however low the skill level. This skill only applies to Immediately Available potions.
 
-For example: Jim-Bob took ‘Well Equipped’ at 3rd level, and he is now 7th, so has a skill level of 5. At the beginning of an adventure he selects 6pt TBLP Cure potions, which have a difficulty level of 3; so 5-3=2, he begins with 2 batches of 3 doses for free.
+For example: Jim-Bob took ‘Well Equipped’ at 3rd level, and he is now 8th, so has a skill level of 6. At the beginning of an adventure he selects 6pt TBLP Cure potions, which have a difficulty level of 3; so 6-3=3, he begins with 3 batches of 3 doses for free.
 
 The potion recipe may be chosen at the beginning of each adventure. Unlike other skills, this may be taken more than once, in fact as often as desired.
 

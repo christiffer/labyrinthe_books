@@ -28,7 +28,7 @@ Additionally in order to cast an advanced Evocation above 6EP the Druid must hol
 
 ## Casting Evocations
 
-Druid classes may only cast Evocations that are of their own level or lower. Despite having 4 EP, a 1st level Druid cannot cast Druidic Heal for example.
+Druid classes may only cast Evocations that are of their own level or lower.
 
 They may only cast those Evocations that are on their Evocation List.
 

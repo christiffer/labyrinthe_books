@@ -1,10 +1,30 @@
 # yaml-language-server: $schema=../../../../lib/schemas/class.schema.json
 title: Armoured Priest
 restrictions:
-  - May wear light and medium physical armour, they may acquire the ability to wear heavier later.
+  - May acquire the ability to wear heavier armour later.
   - May not use any physical weapon
-  - Does not have the skill to use a shield
-  - Gains O skill for casting
-  - Gains E skill at 3rd level to allow either hand to become the main casting arm
-  - 'Maximum Armour Class: 7'
   - Base 4 spirits per level
+at_8th:
+  life: 39/15
+  power: {spirits: 32}
+  max_ac: 7
+  armour: Light and medium physical
+  shield: "No"
+  weapon_skills:
+    - 'O skill for casting'
+    - 'E skill for casting, to allow either hand to become the main casting arm'
+  abilities:
+    - 'All the [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities)'
+tables:
+  - title: Life Points and Combat Skills
+    by_level: true
+    columns: [Level, Total Body, Per Location, Spirits, Combat skills (Maximum AC = 7)]
+    rows:
+      - [1, 25, 8, 4, 'O skill for casting']
+      - [2, 27, 9, 8, '']
+      - [3, 29, 10, 12, 'E skill for casting, to allow either hand to become the main casting arm']
+      - [4, 31, 11, 16, '']
+      - [5, 33, 12, 20, '']
+      - [6, 35, 13, 24, '']
+      - [7, 37, 14, 28, '']
+      - [8, 39, 15, 32, '']

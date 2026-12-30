@@ -6,16 +6,31 @@ description: |-
   There are a couple of different ways that the Friar class could be played. Some are considered naturally lazy and unmotivated except by the thought of food and drink, whilst alternatively they could be Pilgrims set upon the road, itinerant wanderers. But for whatever reason their spiritual powers are not totally developed, as such the Friar gains spiritual discerns two levels later than other priests, and must be 4th level to read scrolls. He does not gain the skills to make scrolls or runic artefacts.
 restrictions:
   - May wear light armour and may never wear heavier.
-  - Gains weapon skills as noted below
   - Base 3 spirits per level
+at_8th:
+  life: 47/16
+  power: {spirits: 24}
+  max_ac: 6
+  armour: Light
+  weapon_skills:
+    - 'O skill (Staff or Cudgel only)'
+    - 'E skill (casting only)'
+    - 'B skill (Staff only)'
+    - '1st Weapon Mastery Staff'
+  abilities:
+    - 'The [Priests’ Innate Spiritual Abilities](#words-from-above:priests-innate-spiritual-abilities), except making scrolls and runic artefacts'
 tables:
-  - columns: [Level, Combat skills (Maximum AC = 6)]
+  - title: Life Points and Combat Skills
+    by_level: true
+    columns: [Level, Total Body, Per Location, Spirits, Combat skills (Maximum AC = 6)]
     rows:
-      - [1, O – Staff or Cudgel only]
-      - - 3
-        - |-
-          E – Skill for casting only\
-          B – Skill in Staff
-      - [8, 1st Weapon Mastery Staff]
+      - [1, 26, 9, 3, 'O – Staff or Cudgel only']
+      - [2, 29, 10, 6, '']
+      - [3, 32, 11, 9, "E – Skill for casting only\\\nB – Skill in Staff"]
+      - [4, 35, 12, 12, '']
+      - [5, 38, 13, 15, '']
+      - [6, 41, 14, 18, '']
+      - [7, 44, 15, 21, '']
+      - [8, 47, 16, 24, '1st Weapon Mastery Staff']
 post_8th: |-
   Friars progress as priest, except that they cannot buy innate miracles of more than 4th level, nor can they acquire new miracles of higher level than the points threshold they have reached – so that until they reach table 8 (1001 pts) they may not learn new 8th level miracles. Additionally, they may only learn one such miracle per 500 points.

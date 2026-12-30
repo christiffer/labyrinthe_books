@@ -5,6 +5,8 @@
 //   index.html                  the books
 //   <book>/index.html           a book's cover, edition and chapters
 //   <book>/<chapter>.html       one chapter
+//   ref.html                    where the PDFs' references to other books go:
+//                               it sends the reader on to the target's page
 //   style.css, <book>/cover.*   assets
 //   labyrinthe.jpeg             the logo (sidebar, landing page, favicon)
 //   theme.css, fonts/*          the theme's fonts and colours (theme.typ)
@@ -447,6 +449,42 @@
       ] #chapter-label(b, c)]
   }
 }
+
+// Where a PDF's reference to another book goes (xref in refs.typ):
+// ref.html#<book>:<slug> opens the page the target is on, at the target. The
+// PDF can't name the page itself, as it doesn't know the other book's chapters.
+// A target this edition doesn't have opens its book, or else the front page.
+#let ref-script = (
+  "const go = () => {"
+    + "const [book, slug] = decodeURIComponent(location.hash.slice(1)).split(':');"
+    + "const pages = Object.keys(targets).filter(p => p.startsWith(book + '/'));"
+    + "const page = pages.find(p => targets[p].includes(slug));"
+    + "location.replace(page ? page + '.html#' + slug : book && pages.length ? book + '/index.html' : 'index.html');"
+    + "}; go();"
+)
+#site-page("ref.html", title: "Finding the rule", root: "", chat: true)[
+  = Finding the rule
+  If this page doesn't move on by itself, look for the rule in
+  #link(home-label)[the books].
+  #context {
+    let pages = (:)
+    let page = none
+    for m in query(metadata) {
+      let v = m.value
+      if type(v) != dictionary { continue }
+      if "chapter" in v and "book" in v {
+        page = v.book + "/" + v.chapter
+      } else if "anchor" in v and page != none {
+        let slugs = pages.at(page, default: ())
+        if v.anchor not in slugs { pages.insert(page, slugs + (v.anchor,)) }
+      }
+    }
+    el(
+      "script",
+      "const targets = " + json.encode(pages, pretty: false) + ";" + ref-script,
+    )
+  }
+]
 
 #asset("style.css", read("/books/lib/site.css"))
 #asset("theme.css", theme-css(woff2: woff2))

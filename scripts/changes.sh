@@ -50,7 +50,7 @@ mkdir -p "$work/base"
 git -C "$root" archive "$base_ref" books | tar -x -C "$work/base"
 python3 "$root/scripts/changes.py" "$work/base/books" "$root/books" "$work/tree/books"
 
-typst_args=(--root "$work/tree" --input version="$version" --input date="$date" --input changes="$label")
+typst_args=(--root "$work/tree" --input version="$version" --input date="$date" --input changes="$label" --input site-url="$site_url")
 marked=()
 for book in "${books[@]}"; do
   if [[ ! -f "$work/tree/books/$book/main.typ" ]]; then

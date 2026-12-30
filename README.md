@@ -2,7 +2,7 @@
 
 The source of the rulebooks for [Labyrinthe](https://www.labyrinthe.co.uk/), a live role-playing game. The books are written in [Typst](https://typst.app/), a modern typesetting system, and built as PDFs and as a web site.
 
-To read the books, download the PDFs from the [latest release](../../releases/latest). Each release also has a "changes" PDF per book, with what changed since the previous release highlighted.
+To read the books, download the PDFs from the [latest release](../../releases/latest). Until the changes since are signed off, that is the original edition: each book as first transcribed from its source. The [pre-releases](../../releases) have the books with every change since, and a "changes" PDF per book with those changes highlighted, for review.
 
 ## Repository Structure
 
@@ -65,9 +65,13 @@ To release whatever is on `main`, run the **Release** workflow (GitHub → Actio
 gh workflow run release.yml
 ```
 
-It picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs (`<book>-<version>.pdf`) and the web site (`site-<version>.zip`) attached. The same site goes live on [GitHub Pages](https://christiffer.github.io/labyrinthe_books/), replacing the previous release's (a pre-release doesn't). To read an older release's site, unzip it and serve the folder, e.g. `python3 -m http.server -d site`. `scripts/next-version.sh` prints the version the next release would get.
+That makes a pre-release, for review: `YY.MM.N-rc1`, then `-rc2`, … Its changes PDFs highlight every change since the last full release, not only since the last pre-release. Once all of those changes are signed off, release them in full, as `YY.MM.N`: untick **prerelease**, or add `-f prerelease=false`.
 
-The release notes list the pull requests merged since the previous release under each book they change, with a link to that book's changes PDF, and under Framework for everything else. They come from the labels the **Label** workflow puts on every pull request (`book: <book>` for each book it touches, `framework` for anything else): fix a wrong label on the pull request before releasing. `scripts/release-notes.sh <tag>` prints the notes for a release.
+The first full release to compare with is the original edition: every book as first transcribed, on a commit of its own that `scripts/original.sh` makes.
+
+The workflow picks the next version for the current month, tags the commit, builds every book and publishes a GitHub release with the PDFs (`<book>-<version>.pdf`) and the web site (`site-<version>.zip`) attached. The same site goes live on [GitHub Pages](https://christiffer.github.io/labyrinthe_books/), replacing the previous release's (a pre-release changes neither the site nor Rules in chat). To read an older release's site, unzip it and serve the folder, e.g. `python3 -m http.server -d site`. `scripts/next-version.sh` prints the version the next full release would get (`--pre`: the next pre-release).
+
+The release notes list the pull requests merged since the last full release under each book they change, with a link to that book's changes PDF, and under Framework for everything else. They come from the labels the **Label** workflow puts on every pull request (`book: <book>` for each book it touches, `framework` for anything else): fix a wrong label on the pull request before releasing. `scripts/release-notes.sh <tag>` prints the notes for a release.
 
 You can also push a tag by hand (`git tag v26.12.3 && git push origin v26.12.3`). It must be `vYY.MM.N`. A suffix such as `-rc1` publishes it as a pre-release. Every pull request also builds the books: the PDFs and the web site are downloadable artifacts of the "Check" run, and a comment on the PR (updated on every push) lists any pages that render differently from the base branch, with links to the PDF of each changed book and to the same book with its rules changes highlighted.
 

@@ -11,10 +11,13 @@ file that differs from OLD_BOOKS with its changes marked word by word:
                    are kept, marked as deleted. A root-relative path
                    ("/books/...", shared content or an image) is never
                    marked; one added or removed in a list is replaced by its
-                   file's data, marked
+                   file's data, marked. A renamed file is compared with the
+                   one it was, if most of its words are the same
   text/*.md        Markdown prose. An include line (<!-- include: … -->, here
                    or in a data string) added or removed is replaced by the
-                   text it includes, marked
+                   text it includes, marked (only where it differs, if it
+                   replaces a copy of the text). Text moved to a new file, or
+                   a file split up, is compared with where it was
   chapters/*.typ   the prose lines of chapters (code lines are left alone)
 
 A deletion is wrapped in U+E001 … U+E002 and an insertion in U+E003 … U+E004.
@@ -32,6 +35,7 @@ import re
 import shutil
 import subprocess
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -76,10 +80,16 @@ def is_markup(tok, kind):
     return tok in MARKUP[kind] or tok.startswith("](")
 
 
+# Only the marker of a heading: its level changed, which isn't a rules change.
+HEADING_LEVEL = {"md": re.compile(r"#+"), "typ": re.compile(r"=+")}
+
+
 def wrap_line(text, op, kind):
     """Mark one line's worth of changed text (no newlines in it)."""
     if not text:
         return ""
+    if HEADING_LEVEL[kind].fullmatch(text.strip()):
+        return text if op == "+" else ""
     if op == "-" and text.isspace():
         return ""  # deleted whitespace: nothing to show
     if op == "+" and text.isspace():
@@ -124,18 +134,35 @@ def expand_includes(text, op):
     return INCLUDE.sub(text_of, text) if op in ROOTS else text
 
 
-def wrap(text, op, kind, at_line_start):
-    """Mark changed text that may span lines; newlines stay unmarked."""
+def expand_moved(old, new):
+    """Shared content (#161) that took the place of a copy of its text, or the
+    other way round: when only one side has an include line, the text it
+    includes, so that only the words that differ are marked."""
+    a = {m.group(0) for m in INCLUDE.finditer(old)}
+    b = {m.group(0) for m in INCLUDE.finditer(new)}
+
+    def expand(text, op, others):
+        return INCLUDE.sub(lambda m: m.group(0) if m.group(0) in others else expand_includes(m.group(0), op), text)
+
+    return (expand(old, "-", b), expand(new, "+", a)) if a != b else (old, new)
+
+
+def wrap(text, op, kind, at_line_start, joins=False):
+    """Mark changed text that may span lines; newlines stay unmarked. `joins`:
+    the last line is a deletion that runs into text that stays, so its list or
+    heading marker goes, or it would turn that text into a list or heading."""
     if kind == "md":
         text = expand_includes(text, op)
     out = []
-    for i, line in enumerate(text.split("\n")):
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
         if i > 0:
             out.append("\n")
         if i > 0 or at_line_start:
             m = LINE_START[kind].match(line)
             if m:
-                out.append(m.group(0))  # keep list and heading markers
+                if not (joins and i == len(lines) - 1):
+                    out.append(m.group(0))  # keep list and heading markers
                 line = line[m.end() :]
         out.append(wrap_line(line, op, kind))
     return "".join(out)
@@ -223,6 +250,8 @@ def diff_text(old, new, kind="md", code_old=None, code_new=None):
     """`new` with the changes from `old` marked. code_old/code_new: per-line
     flags (True = a Typst code line); a change touching a code line is left
     unmarked except for a change bar."""
+    if kind == "md":
+        old, new = expand_moved(old, new)
     out = []
     pa = pb = 0  # positions in old and new
     pending = False  # an unmarkable change on this line: flag it at the line end
@@ -241,7 +270,14 @@ def diff_text(old, new, kind="md", code_old=None, code_new=None):
             out.append(y)
             pending = True
         else:
-            d = wrap(x, "-", kind, line_start(old, pa))
+            # A deletion that ends within a line that stays, and one that starts
+            # within one too: its line breaks would split the line in two.
+            joins = bool(x) and not x.endswith("\n") and new[pb + len(y) : pb + len(y) + 1] not in ("", "\n")
+            if joins and "\n" in x and not line_start(new, pb):
+                x_shown = " ".join(LINE_START[kind].sub("", line) for line in x.split("\n") if line.strip())
+                d = wrap(x_shown, "-", kind, False)
+            else:
+                d = wrap(x, "-", kind, line_start(old, pa), joins)
             i = wrap(y, "+", kind, line_start(new, pb))
             # A space between a deletion and its replacement: "~~wirey~~ wiry".
             gap = " " if DEL[1] in d and INS[0] in i and not d[-1:].isspace() and not i[:1].isspace() else ""
@@ -319,6 +355,50 @@ def canon(value):
     return json.dumps(value, sort_keys=True, ensure_ascii=False)
 
 
+def similarity(a, b):
+    """How alike two texts are, word by word (0 to 1)."""
+    return SequenceMatcher(None, re.findall(r"\w+", a), re.findall(r"\w+", b), autojunk=False).ratio()
+
+
+# What names an entry in a list, in order of preference.
+NAME_KEYS = ("title", "label", "tier", "class", "level", "name")
+
+
+def name_of(value):
+    if isinstance(value, dict):
+        return next((f"{k}: {value[k]}" for k in NAME_KEYS if k in value), None)
+    return None
+
+
+def pair_up(old, new):
+    """The entries of two differing stretches of a list, paired: (old, new),
+    with None for one that was added or removed. Entries that have a name pair
+    up by it, then by their words; any others by their place."""
+    if not old or not new or any(name_of(x) is None for x in old + new):
+        # A path paired with something else is a removed item and an added one.
+        n = min(len(old), len(new))
+        pairs = []
+        for a, b in zip(old, new):
+            pairs += [(a, b)] if a == b or not (is_path(a) or is_path(b)) else [(a, None), (None, b)]
+        return pairs + [(a, None) for a in old[n:]] + [(None, b) for b in new[n:]]
+    pairs = []
+    sm = SequenceMatcher(None, [name_of(x) for x in old], [name_of(x) for x in new], autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            pairs += zip(old[i1:i2], new[j1:j2])
+            continue
+        left = list(old[i1:i2])
+        for b in new[j1:j2]:
+            k = next((k for k, a in enumerate(left) if similarity(canon(a), canon(b)) >= 0.5), None)
+            if k is None:
+                pairs.append((None, b))
+            else:
+                pairs += [(a, None) for a in left[:k]] + [(left[k], b)]
+                del left[: k + 1]
+        pairs += [(a, None) for a in left]
+    return pairs
+
+
 def diff_list(old, new):
     out = []
     sm = SequenceMatcher(None, [canon(x) for x in old], [canon(x) for x in new], autojunk=False)
@@ -326,13 +406,13 @@ def diff_list(old, new):
         if tag == "equal":
             out.extend(new[j1:j2])
             continue
-        # A path paired with something else is a removed item and an added one.
-        pairs = min(i2 - i1, j2 - j1)
-        for k in range(pairs):
-            a, b = old[i1 + k], new[j1 + k]
-            out.extend(mark_all([a], "-") + mark_all([b], "+") if is_path(a) or is_path(b) else [diff_value(a, b)])
-        out.extend(mark_all(old[i1 + pairs : i2], "-"))
-        out.extend(mark_all(new[j1 + pairs : j2], "+"))
+        for a, b in pair_up(old[i1:i2], new[j1:j2]):
+            if a is None:
+                out.extend(mark_all([b], "+"))
+            elif b is None:
+                out.extend(mark_all([a], "-"))
+            else:
+                out.append(diff_value(a, b))
     return out
 
 
@@ -370,6 +450,98 @@ def is_data(rel):
     return rel.suffix == ".yaml" and "data" in rel.parts and not rel.name.startswith("_")
 
 
+def text_sources(old_root, new_root, book):
+    """The old text of each text file a book has gained, from the files it has
+    lost: {new path: old text}. Each paragraph of a lost file goes with the new
+    file that has it (or most of it), and one that none has with the paragraph
+    before it, so that it shows as deleted there."""
+    def files(root):
+        return {p.relative_to(root): p.read_text(encoding="utf-8") for p in sorted((root / book).glob("text/**/*.md"))}
+
+    old, new = files(old_root), files(new_root)
+    lost = {rel: text for rel, text in old.items() if rel not in new}
+    gained = {rel: text for rel, text in new.items() if rel not in old}
+    if not lost or not gained:
+        return {}
+
+    def paragraphs(text):
+        return [p for p in re.split(r"\n\s*\n", text) if p.strip()]
+
+    def key(par):
+        return tuple(re.findall(r"\w+", par.lower()))
+
+    exact, by_word = {}, {}
+    pars = [(rel, key(p)) for rel, text in gained.items() for p in paragraphs(text)]
+    for n, (rel, k) in enumerate(pars):
+        exact.setdefault(k, rel)
+        for w in set(k):
+            by_word.setdefault(w, set()).add(n)
+
+    def home(k):
+        if len(k) > 3 and k in exact:
+            return exact[k]
+        if len(k) < 8:
+            return None  # too short to tell: goes with its neighbours
+        # Only the paragraphs that share most words with it are worth a diff.
+        shared = {}
+        for w in set(k):
+            for n in by_word.get(w, ()):
+                shared[n] = shared.get(n, 0) + 1
+        likely = sorted(shared, key=shared.get, reverse=True)[:5]
+        score, rel = max(((SequenceMatcher(None, k, pars[n][1], autojunk=False).ratio(), pars[n][0]) for n in likely), default=(0, None))
+        return rel if score >= 0.6 else None
+
+    out = {}
+    for text in lost.values():
+        parts = paragraphs(text)
+        homes = [home(key(p)) for p in parts]
+        for i, p in enumerate(parts):
+            if homes[i] is None:
+                after = next((h for h in homes[i + 1 :] if h), None)
+                before = homes[i - 1] if i else None
+                # A heading goes with the text it heads.
+                homes[i] = (after or before) if p.startswith("#") else (before or after)
+            if homes[i]:
+                out.setdefault(homes[i], []).append(p)
+    return {rel: "\n\n".join(parts) + "\n" for rel, parts in out.items()}
+
+
+def renamed_data(old_root, new_root, book):
+    """The data files a book has renamed: {new path: old path}. A file that
+    went from a folder is taken for the one new there most like it."""
+    def files(root):
+        return {p.relative_to(root) for p in (root / book).glob("data/**/*.yaml") if is_data(p.relative_to(root))}
+
+    old, new = files(old_root), files(new_root)
+    lost, out = sorted(old - new), {}
+    for rel in sorted(new - old):
+        text = (new_root / rel).read_text(encoding="utf-8")
+        score, source = max(
+            ((similarity((old_root / p).read_text(encoding="utf-8"), text), p) for p in lost if p.parent == rel.parent),
+            default=(0, None),
+        )
+        if score >= 0.6:
+            out[rel] = source
+            lost.remove(source)
+    return out
+
+
+def mark_file(job):
+    """Write a new or changed file with its changes marked."""
+    kind, old_path, new_path, out_path, moved = job
+    if kind == "data":
+        new = load_yaml(new_path)
+        write_json(out_path, diff_value(load_yaml(old_path), new) if old_path.is_file() else mark_all(new, "+"))
+        return
+    old = old_path.read_text(encoding="utf-8") if old_path.is_file() else moved
+    new = new_path.read_text(encoding="utf-8")
+    if kind == "typ":
+        text = diff_text(old, new, "typ", typst_code_lines(old), typst_code_lines(new))
+    else:
+        text = diff_text(old, new, "md")
+    out_path.write_text(text, encoding="utf-8")
+
+
 def main(old_root, new_root, out_root):
     old_root, new_root, out_root = Path(old_root), Path(new_root), Path(out_root)
     ROOTS.update({"-": old_root, "+": new_root})
@@ -377,10 +549,16 @@ def main(old_root, new_root, out_root):
         shutil.rmtree(out_root)
     shutil.copytree(new_root, out_root)
     counts = {"changed": 0, "added": 0, "removed": 0}
+    books = [p.name for p in sorted(new_root.iterdir()) if p.is_dir() and (old_root / p.name).is_dir()]
+    moved_text, renamed = {}, {}
+    for book in books:
+        moved_text.update(text_sources(old_root, new_root, book))
+        renamed.update(renamed_data(old_root, new_root, book))
 
+    jobs = []
     for new_path in sorted(new_root.rglob("*")):
         rel = new_path.relative_to(new_root)
-        old_path = old_root / rel
+        old_path = old_root / renamed.get(rel, rel)
         kind = (
             "data" if is_data(rel)
             else "md" if rel.suffix == ".md" and "text" in rel.parts
@@ -394,18 +572,10 @@ def main(old_root, new_root, out_root):
         if not (old_root / rel.parts[0]).is_dir():
             continue  # a whole new book: nothing to compare it with
         counts["changed" if old_path.is_file() else "added"] += 1
-        if kind == "data":
-            new = load_yaml(new_path)
-            value = diff_value(load_yaml(old_path), new) if old_path.is_file() else mark_all(new, "+")
-            write_json(out_root / rel, value)
-        else:
-            old = old_path.read_text(encoding="utf-8") if old_path.is_file() else ""
-            new = new_path.read_text(encoding="utf-8")
-            if kind == "typ":
-                text = diff_text(old, new, "typ", typst_code_lines(old), typst_code_lines(new))
-            else:
-                text = diff_text(old, new, "md")
-            (out_root / rel).write_text(text, encoding="utf-8")
+        jobs.append((kind, old_path, new_path, out_root / rel, moved_text.get(rel, "")))
+    # Each file on its own, on every processor.
+    with ProcessPoolExecutor(initializer=ROOTS.update, initargs=(dict(ROOTS),)) as pool:
+        list(pool.map(mark_file, jobs, chunksize=4))
 
     # Data files removed since the base: put them back, marked as deleted, in
     # their old place in each folder's file list.
@@ -424,7 +594,7 @@ def main(old_root, new_root, out_root):
             for tag, i1, i2, j1, j2 in sm.get_opcodes():
                 out.extend(paths[j1:j2])
                 for p in before[i1:i2]:
-                    if p in paths:
+                    if p in paths or Path(p).relative_to("/books") in renamed.values():
                         continue
                     # Paths are root-relative: /books/<book>/data/...
                     src = old_root / Path(p).relative_to("/books")

@@ -23,7 +23,7 @@ depends_on: []
 
 ## Overview
 
-Each release lists what changed, grouped by book, with changes to the project itself listed separately. Proposals are sorted into those groups automatically.
+Each release lists what changed since the last signed-off edition, grouped by book, with changes to the project itself listed separately. Proposals are sorted into those groups automatically.
 
 ## User stories
 

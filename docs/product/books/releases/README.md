@@ -25,18 +25,21 @@ depends_on: []
 
 ## Overview
 
-Numbered editions of the rules: every book and the site, published together, each book with its changes since the previous edition.
+Numbered editions of the rules: every book and the site, published together. An edition is released once its rules are signed off. Until then, its changes are published in trial releases, each book with every change since the last signed-off edition highlighted. The first signed-off edition is the original one: every book as first transcribed from its source.
 
 ## User stories
 
 - As a player, I want numbered releases, so that everyone plays by the same rules.
+- As a member of the Labyrinthe Club, I want every change since the last signed-off edition highlighted in one place, so that I can review and sign them off without reading each trial release.
 
 ## Business rules
 
 1. Editions are numbered by year and month, then by the release within the month.
 2. Every book and the site are released together, under one edition number.
 3. A trial release is published for review but not put on the web site.
-4. *Planned in Rules in chat:* A release, other than a trial release, also updates the rules chat assistants answer from. Changes accepted since the last release reach chat only with the next release.
+4. Only signed-off rules are released as an edition.
+5. A release highlights every change since the last signed-off edition, whichever trial release it first came in.
+6. *Planned in Rules in chat:* A release, other than a trial release, also updates the rules chat assistants answer from. Changes accepted since the last release reach chat only with the next release.
 
 ## Uses
 

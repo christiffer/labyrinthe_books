@@ -4,7 +4,11 @@
 # each change and a list of the changed pages after the cover. For readers who
 # want to see what changed without reading git logs (#24).
 #
-#   scripts/changes.sh [base-ref] [book…]   # default base: the latest release tag
+#   scripts/changes.sh [base-ref] [book…]   # default base: the latest full release
+#
+# The latest full release is the last edition that was signed off
+# (scripts/previous-release.sh), so by default every change awaiting sign-off is
+# highlighted, whichever pre-release it first came in.
 #
 # Output: build/changes/<book>.pdf (OUT_DIR to change it). A book that doesn't
 # exist in the base is skipped. VERSION, DATE and STRICT work as in build.sh.
@@ -19,11 +23,7 @@ out="${OUT_DIR:-$root/build/changes}"
 # shellcheck source=scripts/env.sh
 source "$root/scripts/env.sh"
 
-latest_release() {
-  git -C "$root" describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "${1:-HEAD}" 2>/dev/null
-}
-
-base_ref="${1:-$(latest_release || true)}"
+base_ref="${1:-$(cd "$root" && scripts/previous-release.sh || true)}"
 [[ $# -gt 0 ]] && shift
 if [[ -z "$base_ref" ]]; then
   echo "No release tag to compare with: pass a base ref (scripts/changes.sh <ref>)." >&2

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Print a release's notes as Markdown: the pull requests merged since the
-# previous release, under a heading per book they change and one for the
+# last full release, under a heading per book they change and one for the
 # framework, with a link to each book's changes PDF.
 #
 #   scripts/release-notes.sh <tag> [previous-tag]   # default previous: the
-#                                                   # release before <tag>
+#                                                   # full release before <tag>
 #
 # A pull request goes under every book it has a "book: <book>" label for, and
 # under Framework if it has the "framework" label (the Label workflow adds them
@@ -36,7 +36,7 @@ for ref in "$tag" ${2:+"$2"}; do
     exit 1
   fi
 done
-prev="${2-$(git describe --tags --abbrev=0 --match 'v[0-9][0-9].[0-9][0-9].*' "$tag^" 2>/dev/null || true)}"
+prev="${2-$(scripts/previous-release.sh "$tag" || true)}"
 version="${tag#v}"
 repo="${GITHUB_REPOSITORY:-$(gh repo view --json nameWithOwner --jq .nameWithOwner)}"
 

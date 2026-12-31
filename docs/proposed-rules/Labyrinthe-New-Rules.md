@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.31 · December 2026**
+**Working draft 0.32 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-four draft proposals await review.
+Eighty-five draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -155,6 +155,7 @@ Eighty-four draft proposals await review.
 | NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 2 | Pending | — |
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
 | NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 1 | Pending | — |
+| NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -258,6 +259,8 @@ If Touch of Death is cast using a snap-cast innate or any other method which sho
 ### Evolution (Classes)
 
 Target: `books/evolution-classes/`
+
+**Oraculum Insight review cross-references:** NR-0085 point 5 (Adept eligibility and level 3 exception); points 8, 37 and 39 where applicable.
 
 #### NR-0078 — Minor Precognition — consistent naming
 
@@ -497,6 +500,8 @@ May rebuy extra levels of spirits for Devout Priest.
 ### Evolution (Races)
 
 Target: `books/evolution-races/`
+
+**Oraculum Insight review cross-references:** NR-0085 points 1–4 (Slav Ratfolk Psi-Master, Enlightened Silverfolk Silver Warden and life scales); points 8 and 37 where applicable.
 
 #### NR-0001 — Bronze Golem
 
@@ -3436,6 +3441,519 @@ Works in the same way as Telekinesis, allowing the user to move one object aroun
 **Review notes:** Telekinetic Finesse is a separately named specialist neuronic power that expressly grants telekinetic weapon wielding. This amendment restricts ordinary and Greater Telekinesis, without removing the specific exception granted by Telekinetic Finesse. Confirm separately if that specialist power is also intended to change.
 
 **Additional audit cross-references:** NR-0071 Forget — instant duration (The Wizards Grimoire).
+
+
+#### NR-0085 — Oraculum Insight review (30–31 December 2026)
+
+**Draft · Revision 1 · Consolidated wording review.** Reviewer: Richard Craig, 30–31 December 2026. Source: *Oraculum-Insight-Review-Notes-v1.md*, final decision register (all 39 numbered points); published edition 26.12.17; baseline repository commit `059fbbd387a92d0ba2f7d168591f4643f8d37671`. Reviewer agreement is not formal Club approval. The final decision register takes precedence over earlier options. Only the affected wording/fields are shown below; all unaltered metadata and mechanics remain as published.
+
+##### Review point 1 — Class eligibility: Ratfolk Psi-Master
+
+**Current wording (affected passage or field):** Psi Masters are always Human.
+
+Source: [Psi-Master, p11](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#psi-master).
+
+**New wording / agreed implementation direction:**
+
+Psi-Masters are normally Human. Slav Ratfolk may also be Psi-Masters, subject to their racial restrictions and the exceptions in the Life Scales appendix. Retain the Ratfolk exception to half incoming neuronic damage and Bless/Curse immunity.
+
+**Reason for change:** [Evolution: Races — Ratfolk](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html#ratfolk) expressly permits Slav Psi-Masters, and the appendix removes their half-damage and Bless/Curse immunities. Retain those explicit exceptions.
+
+##### Review point 2 — Silver Warden eligibility
+
+**Current wording (affected passage or field):** Silver Wardens must be Human and lawful.
+
+Source: [Silver Warden, p20](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#silver-warden).
+
+**New wording / agreed implementation direction:**
+
+Silver Wardens must be Human or Enlightened Silverfolk and must be lawful. For Enlightened Silverfolk, this means Lawful Neutral; retain the racial rule specifying Slayer life points. Update the reciprocal Evolution (Races) entry.
+
+**Reason for change:** [Evolution: Races — Silver Folk](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html#silver-folk) permits Enlightened Silverfolk Silver Wardens, using Slayer life. Confirm whether the lawful condition overrides their general L/N or N/N racial alignment options.
+
+##### Review point 3 — Slayer life scale
+
+**Current wording (affected passage or field):** Silverfolk Slayer \| 25/8 \| 27/9 \| 29/10 \| 31/11 \| 33/12 \| 35/13 \| 37/14 \| 39/15
+
+Source: [Appendix: Life Scales, p82](https://christiffer.github.io/labyrinthe_books/oraculum-insight/life_scales.html#appendix-life-scales).
+
+**New wording / agreed implementation direction:**
+
+Retain the class life scale. Replace the erroneous appendix row with:
+
+| Non-Human Subclass | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th |
+|---|---|---|---|---|---|---|---|---|
+| Silverfolk Slayer | 25/8 | 28/9 | 30/10 | 33/11 | 35/12 | 38/13 | 40/14 | 43/15 |
+
+The Enlightened Silverfolk Silver Warden retains its reference to Slayer life.
+
+**Reason for change:** Class p37 and appendix p82 differ at levels 2–8; Enlightened Silverfolk Silver Warden uses Slayer life too. Class source is confirmed in pinned GitHub.
+
+##### Review point 4 — Missing Psionic Drowe life scale
+
+**Current wording (affected passage or field):** Non-Human Subclass table contains no Psionic Drowe row.
+
+Source: [Appendix: Life Scales, p82](https://christiffer.github.io/labyrinthe_books/oraculum-insight/life_scales.html#appendix-life-scales).
+
+**New wording / agreed implementation direction:**
+
+Add the missing row to the Life Scales appendix:
+
+| Non-Human Subclass | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th |
+|---|---|---|---|---|---|---|---|---|
+| Psionic Drowe | 22/7 | 23/7 | 24/7 | 25/8 | 26/8 | 27/8 | 28/9 | 29/9 |
+
+**Reason for change:** Copy the explicit class scale on p23; no change to class life.
+
+##### Review point 5 — Adept eligibility
+
+**Current wording (affected passage or field):** Adept (Evolution: Classes): Elysian Psychic ... Farfolk Awakeners
+
+Source: [neuronic-classes](https://christiffer.github.io/labyrinthe_books/oraculum-insight/) and [Adept](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#adept).
+
+**New wording / agreed implementation direction:**
+
+In Evolution (Classes), Adept availability: replace Elysian Psychic with Elysian Mind Weaver and Farfolk Awakeners with Awakeners (Human or Farfolk). Retain the existing level 3 exception for Awakeners, applying it to both variants. All other eligibility and levels remain unchanged.
+
+**Reason for change:** Mind Weaver is current class name; Human Awakeners are now explicitly available. Confirm Human eligibility; also check Adept's exception at level 3.
+
+##### Review point 6 — Mystic vs Psycher dagger restrictions
+
+**Current wording (affected passage or field):** They may only ever wear Light Armour and use a dagger.
+
+Source: [Psycher, p33](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#psycher).
+
+**New wording / agreed implementation direction:**
+
+Apply Mystic dagger restriction to Mystic, Psycher, Seer and Psionic Drowe: only a dagger in one hand, which may not be thrown; preserve individual armour and shield restrictions.
+
+**Reason for change:** Mystic specifies one hand, no throwing. Seer and Psi-Drowe also use dagger-only O skill. Harmonise only if intended.
+
+##### Review point 7 — Standard acquisition threshold
+
+**Current wording (affected passage or field):** the character must be at least 600 points to purchase them.
+
+Source: [Active/Passive Neuronic Trees, p41](https://christiffer.github.io/labyrinthe_books/oraculum-insight/trees.html#active-passive-neuronic-trees).
+
+**New wording / agreed implementation direction:**
+
+The character must have reached Table 6 (601 points), unless an applicable class or racial rule allows earlier purchase. Apply the cross-book threshold decision in NR-0084 point 31; retain explicit exceptions.
+
+**Reason for change:** Book Table 6 says 601; class entries permit own trees immediately on reaching 8th; Silver Folk expressly have an earlier threshold.
+
+##### Review point 8 — Advanced purchase table legend
+
+**Current wording (affected passage or field):** No. Uses; rows use numbers, ∞ and At will.
+
+Source: [Seer, p14](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#seer).
+
+**New wording / agreed implementation direction:**
+
+Each purchase grants one additional daily innate at the listed cost; a number is the maximum number of additional purchases, ∞ means no fixed maximum, and At will requires one purchase. Class and racial progression innates do not count towards purchase caps.
+
+**Reason for change:** Silver Folk racial table explicitly defines at will; class table headings do not define numeric and infinity values. Confirm caps and any exceptions before applying to all nine classes.
+
+##### Review point 9 — Mystic duplicated Neuronic Dart
+
+**Current wording (affected passage or field):** Neuronic Dart \| 10 \| 1 \| 6; Neuronic Dart \| 10 \| 9 \| 6
+
+Source: [Mystic, p17](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#mystic).
+
+**New wording / agreed implementation direction:**
+
+Retain the following purchase and remove the duplicated Table 9 row:
+
+| Ability | Cost | Table | Max additional daily innates |
+|---|---:|---:|---:|
+| Neuronic Dart | 10 | 1 | 6 |
+
+**Reason for change:** Identical cost and cap at different tables. Both rows exist in canonical YAML. Do not silently choose.
+
+##### Review point 10 — Slayer Speed of Thought
+
+**Current wording (affected passage or field):** Speed of Thought \| 60 \| 8 \| At will
+
+Source: [Slayer, p37](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#slayer).
+
+**New wording / agreed implementation direction:**
+
+No change: retain Slayer Speed of Thought at 60 points, Table 8, at will.
+
+**Reason for change:** Reviewed and retained without amendment, by explicit reviewer decision.
+
+##### Review point 11 — Awakener passive tree skips Mind Bar
+
+**Current wording (affected passage or field):** Passive Neuronics Tree: Message; Detect Lie; Detect Inanimate.
+
+Source: [Awakener, p29](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#awakener).
+
+**New wording / agreed implementation direction:**
+
+Insert immediately after Message in the Awakener Passive Neuronics Tree:
+
+| Ability | Cost | Table | No. Uses |
+|---|---:|---:|---|
+| Mind Bar (Human Awakener only) | 100 | 1 | At will |
+
+Farfolk Awakeners remain unable to use Mind Bar.
+
+**Reason for change:** Mind Bar absent despite not being a starting innate; Mind Shield expressly excludes Farfolk and others unable to Mind Bar. Human and Farfolk may differ.
+
+##### Review point 12 — All post-8th purchase asterisks
+
+**Current wording (affected passage or field):** A cost marked with an asterisk (e.g. 25pts*) means the ability can be purchased any number of times.
+
+Source: [Post-8th Abilities, p66](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#post-8th-abilities).
+
+**New wording / agreed implementation direction:**
+
+A cost marked with an asterisk (*) means the innate may be purchased more than once, subject to any maximum stated in the entry. Apply existing cross-book convention.
+
+**Reason for change:** Several later entries have explicit maxima; aligns the approved convention across books.
+
+##### Review point 13 — Duration and concentration metadata
+
+**Current wording (affected passage or field):** Power Range: This may be self; TBLP Cost: This may be 0 ... Concentration: Time to use ... Applicable Immunities
+
+Source: [Introduction, p7](https://christiffer.github.io/labyrinthe_books/oraculum-insight/intro.html#introduction).
+
+**New wording / agreed implementation direction:**
+
+Add Duration of Effect to the standard power metadata, distinguishing concentration/activation time from effect duration.
+
+**Reason for change:** Duration missing from declared standard template. Separate preparation, instantaneous resolution, permanent consequences and ongoing effect.
+
+##### Review point 14 — Mental competence missing number
+
+**Current wording (affected passage or field):** No Damage Casting Neuronics which are, or are reduced to, tblp for the duration.
+
+Source: [Neuronic Competence, p54](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#neuronic-competence).
+
+**New wording / agreed implementation direction:**
+
+Neuronics which cost, or are reduced to, 1 TBLP cost no life points to use for the duration. Preserve the existing +3 Neural Foci, non-stacking, and activation-cost restriction; standardise the Neuronic Focus name.
+
+**Reason for change:** The threshold is absent, making the power unworkable; 1 TBLP is a proposal consistent with Imperial Seer and Silent Killer but must be confirmed.
+
+##### Review point 15 — Detect Lie targeting
+
+**Current wording (affected passage or field):** For the duration, the user is aware whether any statements he hears the target make are lies.
+
+Source: [Detect Lie, p44](https://christiffer.github.io/labyrinthe_books/oraculum-insight/standard_abilities.html#detect-lie).
+
+**New wording / agreed implementation direction:**
+
+Option B: For the duration, the user is aware whether any statements they hear are lies. Applies to all statements heard, not one selected target; retain range, cost, duration and applicable immunities.
+
+**Reason for change:** Header says Hearing but target selection absent. Confirm scope and whether changing target is permitted.
+
+##### Review point 16 — Detect Inanimate timing and radius
+
+**Current wording (affected passage or field):** Duration: 10 Seconds/ Instant; The user must concentrate on a single type of object for 10 seconds
+
+Source: [Detect Inanimate, p43](https://christiffer.github.io/labyrinthe_books/oraculum-insight/standard_abilities.html#detect-inanimate).
+
+**New wording / agreed implementation direction:**
+
+Concentration: 10 seconds; Duration: Instant; Range: 20-foot radius. Retain existing effect and cost.
+
+**Reason for change:** Retain exactly the existing calculation and target type; duration is the information resolution.
+
+##### Review point 17 — Precognition timing metadata
+
+**Current wording (affected passage or field):** Duration: 30 seconds / 3 Questions; Major Precognition: 2 Minutes /3 Questions
+
+Source: [Precognition, p58](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#precognition).
+
+**New wording / agreed implementation direction:**
+
+| Power | TBLP | Concentration | Duration | Questions |
+|---|---:|---|---|---|
+| Precognition | 9 | 30 seconds | Instant | Three Yes/No questions |
+| Major Precognition | 18 | 2 minutes | Instant | Three questions, up to seven words per answer |
+
+Preserve range, immunities, existing effects and the Rushed Thoughts and Enlightened Mind exceptions.
+
+**Reason for change:** Both descriptions resolve immediately after prep. Distinguish question count from duration; retain Rushed Thoughts and Enlightened Mind exceptions.
+
+##### Review point 18 — Precognitive Knowledge timing
+
+**Current wording (affected passage or field):** Duration: 2 Minutes; After 2 minutes calm preparation ... all questions must be asked within the two minute period.
+
+Source: [Precognitive Knowledge, p59](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#precognitive-knowledge).
+
+**New wording / agreed implementation direction:**
+
+Option A: Concentration: 2 minutes. Duration: 2 minutes. The question period starts on completion of the concentration period, for a total of 4 minutes.
+
+**Reason for change:** Confirm intended total 4 minutes. Current wording implies two separate intervals.
+
+##### Review point 19 — Neuronic Cluster targeting and caps
+
+**Current wording (affected passage or field):** release a number of damaging offensive neuronics at once ... the innates released must all be of the same type
+
+Source: [Neuronic Cluster, p53](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#neuronic-cluster).
+
+**New wording / agreed implementation direction:**
+
+All released innates must be of the same type, directed at the same target, using the normal range of the released power. Each counts towards any normal use-frequency limit unless explicitly overridden. Retain the existing costs, separate application of defences and worked example.
+
+**Reason for change:** No number cap, targeting or cooldown interaction is stated. Example is four Penetrations; 6 Foci calculation 22 TBLP is correct. Check Silent Killer/status and first-class cooldowns.
+
+##### Review point 20 — Partial immunities on combined attacks
+
+**Current wording (affected passage or field):** Immunities: Repels ... Additionally all suffer damage as per the Neuronic Penetration ability.
+
+Source: [Neuronic Flare, p54](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#neuronic-flare).
+
+**New wording / agreed implementation direction:**
+
+Immunity to Repels prevents forced movement from Neuronic Flare and Neuronic Lance but not their separate damage; applicable neuronic damage defences still apply.
+
+**Reason for change:** Repels metadata could wrongly negate entire combined attack. Contrast Psychic Assault explicitly says stopping immunity prevents damage; no such statement in Flare/Lance.
+
+##### Review point 21 — Neuronic Terror area metadata
+
+**Current wording (affected passage or field):** Range: 10’; All targets within range except the caster
+
+Source: [Neuronic Terror, p56](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#neuronic-terror).
+
+**New wording / agreed implementation direction:**
+
+Range: 10-foot radius centred on the user; affects all targets within range except the caster.
+
+**Reason for change:** Description specifies all other targets, not one creature.
+
+##### Review point 22 — Neuronic damage minimum and NAC
+
+**Current wording (affected passage or field):** to which only NAC applies
+
+Source: [Neuronic Lance, p55](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#neuronic-lance).
+
+**New wording / agreed implementation direction:**
+
+NAC and applicable neuronic damage reductions apply to Neuronic Lance and Psychic Assault; no other armour class applies. Preserve the explicit stopping-immunity exception for Psychic Assault.
+
+**Reason for change:** Standard Neuronic Penetration expressly allows resistance and NAC; Lance and Psychic Assault say only NAC, which could exclude percentage resistance. Confirm intended order and exceptions across all damage powers.
+
+##### Review point 23 — Invisibility detection rule
+
+**Current wording (affected passage or field):** Creatures with Perception can see the user as normal and they also still make noise, smell etc.
+
+Source: [Invisibility, p49](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#invisibility).
+
+**New wording / agreed implementation direction:**
+
+Change Perception to Supernatural Perception for detecting Neuronic Invisibility; retain sound and smell rules and review linked concealment entries.
+
+**Reason for change:** Attack from the Shadows inherits this entry; don't silently alter its effectiveness.
+
+##### Review point 24 — Psychic Spy contradictory movement
+
+**Current wording (affected passage or field):** only active while the user remains still and calm, taking no actions other than speech and moving at a slow walk ... returning to a calm motionless state
+
+Source: [Psychic Spy, p61](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#psychic-spy).
+
+**New wording / agreed implementation direction:**
+
+The Psychic Spy link is active while the user remains calm and takes no actions other than speaking or walking slowly. It can be reaffirmed when these conditions are met; preserve separate terminations.
+
+**Reason for change:** The slow-walk permission is explicit; eliminate contrary still/motionless wording. Confirm whether slow-walking is intended if disputed.
+
+##### Review point 25 — Psychic Cage and movement
+
+**Current wording (affected passage or field):** only functions while the target is in sight of the user ... will not prevent a shift being used if the user cannot see the target
+
+Source: [Psychic Cage, p60](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#psychic-cage).
+
+**New wording / agreed implementation direction:**
+
+Option B: losing sight of the target ends Psychic Cage entirely, rather than suspending it. Each prevented transportation attempt continues to cost 12 TBLP reduced by Neural Foci normally.
+
+**Reason for change:** Unlike some maintained powers, wording doesn't specify whether it resumes. Clarify user inability to maintain it and whether repeated attempts consume life each time.
+
+##### Review point 26 — Neuro-Synaptic Jump phase-in
+
+**Current wording (affected passage or field):** On arrival, there is a 2-second phase-in period ... any on-going effects are extended by 2 seconds
+
+Source: [Neuro-Synaptic Jump, p58](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#neuro-synaptic-jump).
+
+**New wording / agreed implementation direction:**
+
+During the two-second phase-in, the user is immune to external effects and cannot perform any action. Extend all existing beneficial and detrimental effects by two seconds.
+
+**Reason for change:** Compare Trans-Location, magical Blink and agreed jump wording; don't automatically transfer mechanics to a different power.
+
+##### Review point 27 — Potions: adventure vs daily
+
+**Current wording (affected passage or field):** Potion Allowance ... one additional 6 point curing potion per day
+
+Source: [Table 1 (0pts), p66](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-1-0pts).
+
+**New wording / agreed implementation direction:**
+
+Potion allowances are calculated per day, not per adventure. Amend the general neuronic class restriction and related wording accordingly; the post-8th Potion Allowance already correctly specifies per day. Retain the normal 15-minute consumption limit and explicit exceptions.
+
+**Reason for change:** General class limit is per adventure; Awakener says daily, while Adept mentions hour rather than 15 minutes. Confirm multi-day adventure treatment and rate cap.
+
+##### Review point 28 — Harden the Mind rounding
+
+**Current wording (affected passage or field):** For every 3 TBLP the neuronic costs to use ... they lose 1 permanent neural foci for the day.
+
+Source: [Table 9 (1501pts), p72](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-9-1501pts).
+
+**New wording / agreed implementation direction:**
+
+Lose one permanent Neural Focus for the day for every 3 TBLP or part thereof of the published base cost; sufficient permanent foci must be available.
+
+**Reason for change:** 1-point Dart or 4/other nonmultiple cost otherwise raises free recovery question.
+
+##### Review point 29 — Greater Dedication earlier table floor
+
+**Current wording (affected passage or field):** may buy all relevant published innates 2 tables earlier than listed.
+
+Source: [Table 5 (451pts), p68](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-5-451pts).
+
+**New wording / agreed implementation direction:**
+
+No change. Retain Greater Dedication to the Art as published.
+
+**Reason for change:** Reviewed and retained without amendment, by explicit reviewer decision.
+
+##### Review point 30 — Post-8th duplicate power listings
+
+**Current wording (affected passage or field):** Offensive Neural Purge ... Available To: 1st Class Mystic, Psycher or Psi Drowe; Cost: 150pts* (max 2)
+
+Source: [Table 10 (3001pts), p75](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-10-3001pts).
+
+**New wording / agreed implementation direction:**
+
+Move Offensive Neural Purge to Specialist Neuronic Abilities, removing the redundant general Table 10 purchase while retaining the advanced class entries for first-class Mystic, Psycher and Psionic Drowe (150 points per purchase, Table 10, maximum 2). Neuronic Imbalance remains unchanged.
+
+<!-- review-power -->
+**Range:** Touch
+**TBLP:** 48
+**Duration:** Instant
+**Immunities:** Non-published dispelling effects
+
+All on going neuronics on the target are immediately ended. As a neuronic ability this cannot remove Mind-Bar/similar.
+<!-- /review-power -->
+
+**Reason for change:** Offensive Neural Purge already appears in three advanced tables and Table 10; issue #536 discussed an expansion. Avoid double purchase or unapproved widening.
+
+##### Review point 31 — Mental Fortitude wording
+
+**Current wording (affected passage or field):** The neuronicist can now use their neuronics regardless of their location.
+
+Source: [Table 9 (1501pts), p72](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-9-1501pts).
+
+**New wording / agreed implementation direction:**
+
+The neuronicist can now use their neuronics regardless of geographical or planar location, overriding restrictions imposed by that location itself. Other personal conditions, stopping effects and explicit power restrictions remain unaffected. Retain the existing prerequisite and the specific interaction with Neuronic Imbalance.
+
+**Reason for change:** Potentially sweeps in Mind Bar, fear/emotion, stopping effects and planar suppression; Neuronic Imbalance specifically allows use but no Foci if Mental Fortitude owned. Resolved in reviewer decision above.
+
+##### Review point 32 — Duality of the Mind vs Neuro Master
+
+**Current wording (affected passage or field):** This could be used to allow multiple Neuro-Masteries or similar.
+
+Source: [Table 10 (3001pts), p75](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-10-3001pts).
+
+**New wording / agreed implementation direction:**
+
+Duality of the Mind may allow simultaneous Neuro-Masteries of different elements, but Neuro Master is required to stack multiple effects of the same element. Preserve additional-power no-Foci limitation.
+
+**Reason for change:** Neuro Master independently grants two concurrent effects and same/different element stacking for 175 points; Duality is 60 points per innate.
+
+##### Review point 33 — Private Sector Work extra potions
+
+**Current wording (affected passage or field):** May buy extra 6 points for 5 points each.
+
+Source: [Private Sector Work, p80](https://christiffer.github.io/labyrinthe_books/oraculum-insight/neuronic_status.html#private-sector-work).
+
+**New wording / agreed implementation direction:**
+
+May purchase additional 6-point curing potions for 5 character points each. This increases both well-equipped potion stock and daily potion allowance.
+
+**Reason for change:** The noun is missing; avoid granting extra consumable allowances without confirmation.
+
+##### Review point 34 — Open Mind status vs The Open Mind
+
+**Current wording (affected passage or field):** Open Mind (status); The Open Mind (Table 7 ability); Shadow Mind
+
+Source: [Open Mind, p81](https://christiffer.github.io/labyrinthe_books/oraculum-insight/neuronic_status.html#open-mind).
+
+**New wording / agreed implementation direction:**
+
+Retain Open Mind (status) and The Open Mind (Table 7 ability) as distinct names and explicitly distinguish cross-references; correct Shadow Mind to Shadowed Mind.
+
+**Reason for change:** Names risk incorrect purchase links. Status restricts Shadowed Mind; exact ability title is Shadowed Mind.
+
+##### Review point 35 — Wild Talent total Foci limit
+
+**Current wording (affected passage or field):** May never have more than 18 Neural Foci ... 12 ... 6.
+
+Source: [Wild Talent, p80](https://christiffer.github.io/labyrinthe_books/oraculum-insight/neuronic_status.html#wild-talent).
+
+**New wording / agreed implementation direction:**
+
+The maximum number of Neural Foci at Wild Talent Stages One, Two and Three (18, 12 and 6 respectively) applies to all Neural Foci, including permanent, class, status, temporary and item-derived increases. The status's specific maximum-Foci-use ability remains an exception (once per 15 minutes at Stage Two and once per five minutes at Stage Three). Retain all other benefits.
+
+**Reason for change:** Each stage reduces cap, so characters with higher prior investment need a rule; confirm loss/refund/suppression of excess.
+
+##### Review point 36 — Inherent neuronic resistance and Open Mind
+
+**Current wording (affected passage or field):** May never have any reduction or apply NAC to any Neuronic Attack (immunities can be applied...)
+
+Source: [Open Mind, p81](https://christiffer.github.io/labyrinthe_books/oraculum-insight/neuronic_status.html#open-mind).
+
+**New wording / agreed implementation direction:**
+
+Replace the first bullet of Stage One with:
+
+May never benefit from any damage reduction or Neuronic Armour Class against neuronic attacks, including innate racial or class benefits. Applicable immunities may still be applied, subject to the restrictions of this status.
+
+The character's existing resistance benefits are suppressed, not a bar to purchasing the status. Retain remaining stage benefits and restrictions, and correct Shadow Mind to Shadowed Mind under point 34.
+
+**Reason for change:** Class benefits may be automatic. The status already clearly prohibits reductions; wording should define how a character with pre-existing benefits qualifies.
+
+##### Review point 37 — Name and cross-reference standardisation
+
+**Current wording (affected passage or field):** Adrenalin Rush; Reflective Thought; Translocation; Neuro Mastery; Locational DPNA; Neuronic Invisibility
+
+Source: [Specialist Neuronic Abilities, p45](https://christiffer.github.io/labyrinthe_books/oraculum-insight/specialist_abilities.html#specialist-neuronic-abilities).
+
+**New wording / agreed implementation direction:**
+
+Standardise names and reciprocal class/racial references: Adrenaline Rush; Reflective Thoughts; Trans-Location; Neuro-Mastery; Locational Detect Possible Neuronic Activity; Invisibility (neuronic). Preserve aliases, costs and mechanics. Verify the Chameleon spell cross-reference.
+
+**Reason for change:** Use published headings consistently in every table and links, preserving aliases for search. Fix Chameleon's grey-spell reference if incorrectly coloured; do not change mechanics.
+
+##### Review point 38 — Recognise Neuronics susceptibility
+
+**Current wording (affected passage or field):** The user may identify whether any object or creature within 1” of their touch has neuronic powers.
+
+Source: [Table 1 (0pts), p66](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-1-0pts).
+
+**New wording / agreed implementation direction:**
+
+Carry forward NR-0050 Recognise abilities — susceptibility, preserving the one-inch range. Do not duplicate the existing proposal.
+
+**Reason for change:** Already in New Rules draft, check cross-book final implementation.
+
+##### Review point 39 — Existing review decisions
+
+**Current wording (affected passage or field):** casts another spell ... uses any ability
+
+Source: [Table 8 (1001pts), p72](https://christiffer.github.io/labyrinthe_books/oraculum-insight/post_8th.html#table-8-1001pts).
+
+**New wording / agreed implementation direction:**
+
+Carry forward NR-0054 Greater Aware Meditation, NR-0055 Aware Meditation, NR-0066 Telekinesis/Greater Telekinesis, NR-0064 Chameleon, NR-0071 Forget and NR-0078 Precognition naming; reconcile changes with these existing proposals rather than duplicating them.
+
+**Reason for change:** NR-0054 p81; also NR-0055 Aware Meditation, NR-0066 Telekinesis/Greater Telekinesis, NR-0064 Chameleon, NR-0071 Forget and NR-0078 Precognition. Keep existing decisions in draft and don't reopen.
+
+**Integration and sign-off:** The 39 decisions are resolved by the reviewer. Points 10 and 29 retain existing rules; points 7, 12, 38 and 39 carry forward prior decisions. In addition to Oraculum Insight, reconcile the reciprocal Evolution (Classes), Evolution (Races) and any explicitly linked entries. No official rulebook source or publication is changed by this draft. Formal Club approval, integration PR and release remain pending.
 
 ### The Wizards Grimoire
 

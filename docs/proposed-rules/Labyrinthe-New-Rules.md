@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.32 · December 2026**
+**Working draft 0.33 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-five draft proposals await review.
+Eighty-six draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -156,6 +156,7 @@ Eighty-five draft proposals await review.
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
 | NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 1 | Pending | — |
 | NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
+| NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -496,6 +497,617 @@ May rebuy extra levels of spirits for Devout Priest.
 **Cross-references — ability consistency audit:** NR-0058 Wither — common immunity (The Wizards Grimoire); NR-0062 Cold Rage (En-Garde).
 
 **Additional audit cross-references:** NR-0070 Armoured Defence — rename to Armoured Defender (En-Garde); NR-0074 Resistance to Avenging Spirit (Evolution (Races)); NR-0075 Immunity to Level Drain (Evolution (Races)); NR-0076 Protection from Spirits — Strongholds immunity upgrade (Evolution (Races)); NR-0077 Immunity to Bar Spirit — Spiritless (Evolution (Races)).
+
+#### NR-0086 — Evolution (Classes) review (31 December 2026)
+
+**Draft · Revision 1 · Consolidated wording, eligibility and cost-table review.** Reviewer: Richard Craig, 31 December 2026. Source: *Evolution-Classes-Review-Notes-v1.md*, version 12, all 58 numbered points agreed using exception-only feedback; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. The final decision register takes precedence over superseded options. Only affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The general review screened Tables 1–12, all 73 advanced multi-class descriptions and 787 cost rows. No broad cost rebalance was requested.
+
+##### Review point 1 — Threshold alignment
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass.html#multi-classing-rules); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html))
+
+Published headings: Table 1 at 0 points and Tables 2–12 at 200, 250, 275, 450, 600, 650, 1000, 1500, 3000, 5250, 7500. Multi-class slots: 0–449 = 0; 450–1449 = 1; 1450–2449 = 2.
+
+**Agreed wording / implementation direction**
+
+Apply the master thresholds from NR-0084 point 31 (Table 1 remains 0; Tables 2–12 are 201, 251, 276, 451, 601, 651, 1001, 1501, 3001, 5251, 7501). The initial multi-class threshold is 451 points. Multi-class slots: 0–450 = 0; 451–1450 = 1; 1451–2450 = 2; 2451–3450 = 3; and so on in 1000-point increments. Align examples and prerequisites, including Master at Arms Table 10. No other costs change.
+
+##### Review point 2 — Restrictions when multi-classing
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/intro.html#introduction))
+
+It is important to remember that when multi-classing a character retains the restrictions of their base class as well as gaining those of the class they are becoming.
+
+**Agreed wording / implementation direction**
+
+When multi-classing, a character retains the restrictions of their base class as well as gaining those of the class they are becoming, except where specifically stated otherwise.
+
+##### Review point 3 — 8th-level Path and multi-class
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass.html#going-to-8th-level))
+
+It is possible to take one multi-class and one Path to 7th and 8th level in total.
+
+**Agreed wording / implementation direction**
+
+A character may take a maximum of one multi-class and one Path to 8th level. Each requires an additional multi-class slot to progress beyond 6th level. Retain the rule requiring completion to 8th before starting another class or Path.
+
+##### Review point 4 — First-class ability allowance used for another multi-class
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass.html#going-to-8th-level))
+
+They may choose for one of these abilities to be a multi-class (for example a Warrior multi-classing to 8th level Wizard could choose to use one of his 1st class “Slots” to multi-class Arch-Mage at the Wizard’s cost).
+
+**Agreed wording / implementation direction**
+
+When a first-class ability allowance gained by taking a class to 8th level is used to purchase another multi-class, that purchase uses both the first-class ability allowance and a normal multi-class slot.
+
+##### Review point 5 — Master of Colour naming
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/pathing.html#post-6th-level-options))
+
+It is also possible to learn to cast advanced miracles and spells mantically individually rather than buying the ‘Master of Power’ or ‘Devotee of Power’ abilities.
+
+**Agreed wording / implementation direction**
+
+Replace ‘Master of Power’ in Post 6th Level Options with ‘Master of “Colour”’, retaining the reference to Devotee of Power.
+
+##### Review point 6 — Mantic Innates typo
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/pathing.html#mantic-innates))
+
+It is possible for pathed characters to combine their mana with spiritual miracle innates exactly as if they were spirits to cast mantic miracles and to combine their spirits with magical spell innates exactly as if they were spirits to cast mantic spells.
+
+**Agreed wording / implementation direction**
+
+Pathed characters may combine a spiritual miracle innate with mana to cast a mantic miracle, or a magical spell innate with spirits to cast a mantic spell. The complementary power is paid at the applicable cost of casting the innate mantically; see point 7.
+
+##### Review point 7 — Mantic casting cost after reductions
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/pathing.html#casting-combined-magic-spirit-miracles))
+
+The secondary power cost equals the cost to cast the miracle, so power reductions can be applied. Protection from Spirits for 0 spirits with certain conditions - in order to do this mantically the true cost must be matched i.e. 3 mana.
+
+**Agreed wording / implementation direction**
+
+The secondary power cost matches the actual primary power cost after applicable reductions. Where the primary power cost is zero, the secondary power cost is the unreduced cost (e.g. a free Protection from Spirits requires 3 mana to cast mantically). Apply equally to spells and miracles, subject to existing exceptions.
+
+##### Review point 8 — Daily innate choice from advanced classes
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass.html#specific-class-notes))
+
+When multi-classing to a class below that grants power or innates the innates are chosen at the start of each day and may be of any relevant miracle/spell the character can cast within the appropriate restrictions (e.g. healing only for Spiritual Healer).
+
+**Agreed wording / implementation direction**
+
+Where a multi-class grants the choice of extra power or innates, the character may make that choice at the start of each day. If innates are chosen, allocate them at the start of that day from the relevant miracles or spells the character can cast, within the class's existing restrictions.
+
+##### Review point 9 — Well Equipped with Armour
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#table-4-275pts); [Related source 1](https://christiffer.github.io/labyrinthe_books/basic-handbook/game_system.html#money-grulls))
+
+Table 4, 20* points. Current: Character is well equipped with a single suit of standard (may be master crafted) armour.
+
+**Agreed wording / implementation direction**
+
+Remove the 20-point Well Equipped with Armour purchase from Table 4, as standard and master-crafted armour are free under the Basic Handbook. Check treatment of existing purchases at integration; no refund rule has been specified.
+
+##### Review point 10 — Rebirth and Enhanced Rebirth
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#rebirth))
+
+Table 1 Rebirth (10) restarts at 1st level with same memories but no abilities; Table 8 Enhanced Rebirth (+20) permits 8th-level rebirth. Table 10 Survival of a Mercenary requires Enhanced Rebirth.
+
+**Agreed wording / implementation direction**
+
+Rebirth (Table 1, 10 points): when reborn, the character starts at 8th level as a new character with the same memories, losing previous abilities as normal. Enhanced Rebirth (Table 8, +20 points): the character may carry their current Rebirth through when they rebirth again. Preserve Survival of a Mercenary's Enhanced Rebirth prerequisite and existing retained-points calculations. NR-0029 remains the separate teaching-materials proposal; reconcile Survival of a Hero at integration.
+
+##### Review point 11 — War Cry
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#war-cry); [Related source 1](https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#war-cry))
+
+Table 7, 50 points. Current: “War Cry” negates one listed stopping effect and grants immunity to that effect for the following five minutes x1/day (NB this ability can no longer be purchased multiple times).
+
+**Agreed wording / implementation direction**
+
+This ability allows the character to negate one listed stopping effect, and grants immunity to that effect for the following five minutes. It must be used within 2 seconds of the effect occurring and accompanied with a loud shout. This ability is usable 1/day. This ability may only be purchased once. Retain the original listed stopping effects, availability, Table 7 and 50-point cost. Use the complete En-Garde specialist skill description as the source.
+
+##### Review point 12 — Lightning Reactions
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#lightning-reactions))
+
+Table 3, 60 points. Current: Grants Immunity to all Attacks that occur in a Time-Freeze situation.
+
+**Agreed wording / implementation direction**
+
+Retain the current wording: grants immunity to all attacks occurring in a Time Freeze situation. Do not extend to Time Stop.
+
+##### Review point 13 — Psionic Retardation
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#psionic-retardation))
+
+Table 1, 50. Current: Character gains Mind Block (as Monk), but may not buy any neuronic power, or even utilise neuronics from items.
+
+**Agreed wording / implementation direction**
+
+Character gains Mind Block (as Monk), but may not buy or use any neuronic powers, including those already owned, or utilise neuronics from items. Retain Table 1 and 50-point cost.
+
+##### Review point 14 — Strike to Stun / Enhanced Strike to Stun
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#strike-to-stun))
+
+Table 8, 40* / +100. Current: Strike to Stun, as Halt miracle, but it is physical in origin, it will "Halt" a target of 9 levels or lower for ten seconds or until struck. Requires a non damaging blow to inflict, immunity to halt applies. Enhanced: Enhance all of characters Strike to Stun abilities, if bought from above to no level/hit limit.
+
+**Agreed wording / implementation direction**
+
+Strike to Stun (Table 8, 40 points per innate): 1/day per purchase, a non-damaging blow inflicts a physical Halt on a target of 9 levels or lower for ten seconds or until struck. Immunity to Halt applies. Enhanced Strike to Stun (+100 points): all owned Strike to Stun innates become non-level-based and no longer end when the target is struck; retain ten-second duration, non-damaging blow and Halt immunity. No extra uses granted.
+
+##### Review point 15 — Resistance to Touch of Death and Suspend Life
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#resistance-touch-of-death-3rd); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#resistance-touch-of-death))
+
+Table 3 (50): Touch of Death becomes Suspend Life, Suspend Life becomes Cause Grievous; SAC/Resistances to Causing may not be applied to the final effect. Table 10 (50): Touch of Death becomes Cause Grievous; Suspend Life becomes Cause Serious. Table 12 (50): third resistance lacks description.
+
+**Agreed wording / implementation direction**
+
+Retain the existing restriction that SAC and Causing resistances may not be applied to the final effect. Each resistance requires the previous stage. Replace/complete the progression as follows:
+
+| Purchase | Touch of Death becomes | Suspend Life becomes | Cost |
+|---|---|---|---:|
+| 1st (Table 3) | Suspend Life | Cause Grievous | 50 |
+| 2nd (Table 10) | Cause Grievous | Cause Serious | 50 |
+| 3rd (Table 12) | Cause Serious | Cause Wound | 50 |
+
+Use Cause Wound, not Cause Light, at the final stage.
+
+##### Review point 16 — Resistance to Spirit Bolt and Causing
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#resistance-spirit-bolt-3rd); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#resistance-causing-3rd))
+
+1st resistance is half previous effect. Second and third resistances in Tables 10 and 12 lack descriptions.
+
+**Agreed wording / implementation direction**
+
+For both Resistance to Spirit Bolt and Resistance to Causing, each purchase requires the preceding stage and halves the previous effect. The first, second and third stages result in ½, ¼ and ⅛ of the original effect respectively. Use fractional notation for Spirit Bolt, not percentages; retain normal rounding, applicable armour, costs and availability.
+
+##### Review point 17 — Enhanced Traitor's Shield
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#table-11-5250pts))
+
+Table 11, +100. Current: Enhanced Traitors Shield – From Traitors Shield now gains 12 points off the first two blows from behind and 6 points off all blows from behind. The conditions for this to apply are as Traitor’s Shield.
+
+**Agreed wording / implementation direction**
+
+From Traitor's Shield, gains 12 points off each of the first two qualifying blows from behind and 6 points off each subsequent qualifying blow from behind. These reductions are not cumulative with each other. The conditions for the reduction to apply are as Traitor's Shield. Retain Table 11, +100 points.
+
+##### Review point 18 — Act of Faith
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html#act-of-faith))
+
+Table 12, 300 points. Current: This ability grants immunity to an "offensive effect" if that "effect" has no published immunity or resistance available which is not a spell/miracle/Racial Ability etc. Three uses per day, five minutes each, declare within two seconds.
+
+**Agreed wording / implementation direction**
+
+This ability grants immunity to an offensive effect if there is no published points-based immunity or resistance to that effect available to the character to purchase. Spell, miracle, racial abilities and similar non-points-based protections do not count for this purpose. May be used three times per day, each use granting immunity to the specific effect for five minutes and must be declared within two seconds of suffering the effect. An immunity unavailable due to class or racial restrictions does not prevent Act of Faith. Update the example accordingly; do not infer eligibility solely because the character is currently below a purchase threshold. Retain Table 12, 300 points.
+
+##### Review point 19 — Acrobat level 6
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#acrobat))
+
+Only one blow may be struck during a single Leap using this ability.
+
+**Agreed wording / implementation direction**
+
+Only one blow may be struck during a single Leap or Back Flip using this ability. Retain the Hand Spring exception.
+
+##### Review point 20 — Alchemist level 6 potion costs
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#alchemist))
+
+May choose one glyph of grey or own colour of up to 8th level and make one potion of this glyph for each three levels of skill as above, per day, at a cost of 400 Grulls per day.
+
+**Agreed wording / implementation direction**
+
+Level 6: May choose one glyph of Grey or own colour of up to 8th level and make one potion of this glyph for each three levels of skill as above, per day, at a cost of 400 Grulls per dose.
+
+##### Review point 21 — Alchemist Permanence
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#alchemist))
+
+The cost is five times the cost of an adventure-temporary version, 250 Grulls per mana point of the spell.
+
+**Agreed wording / implementation direction**
+
+The cost of manufacturing a permanent potion under Permanence is 250 Grulls per mana point of the spell. Remove the five-times-temporary-price clause. Retain other manufacturing conditions.
+
+##### Review point 22 — Art of Battle level 6
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#art-of-battle); [Related source 1](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#force-majeure))
+
+Daring Deed may now be used for Force Majeure vs. one opponent.
+
+**Agreed wording / implementation direction**
+
+Daring Deed may now be used for Force Majeure against one chosen opponent for that combat. DAC diverted to this ability returns at the end of that combat. Retain Daring Deed frequency and other DAC rules. This class-specific duration is an exception to ordinary Force Majeure (NR-0083 point 38).
+
+##### Review point 23 — Battlemaster variants
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#battlemaster))
+
+Unlike most multi-classes the different class variants may each be purchased by the same character. Each variant specifies its qualifying weapon arrangement and grants Blade-Fury and other innates.
+
+**Agreed wording / implementation direction**
+
+Each Battlemaster variant has its own separate innates, usable only when the character meets that variant's weapon requirements. Multiple variants may still be purchased; retain each variant's slot requirement.
+
+##### Review point 24 — Battlemaster One on One
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#battlemaster))
+
+No longer needs to have a Blade-Fury active to use an Opponent Study vs. a target. This cannot be used in conjunction with Eye for an Opponent.
+
+**Agreed wording / implementation direction**
+
+One on One: May use Opponent Study without an active Blade-Fury, granting a 9-point reduction against weapon blows from the chosen opponent for five minutes. Retain the preparation requirement unless Always Prepared is owned. Cannot be used in conjunction with Eye for an Opponent.
+
+##### Review point 25 — Berserker level 3 strength
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#berserker))
+
+Level 3: +1 grade of strength whilst Berserking [max 2]. Notes: Strength is as per the tables ability – this grade applies at all times, still max 2.
+
+**Agreed wording / implementation direction**
+
+Level 3: Gains +1 grade of strength at all times, whether Berserking or not, to a maximum of +2 grades. Retain the existing Notes and other rage mechanics.
+
+##### Review point 26 — Bounty Hunter Discern Criminal and Enhanced Discern Outlaw
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#bounty-hunter); [Related source 1](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#enhanced-discern-outlaw))
+
+Level 1: Gains Discern Criminal at will, takes 3 seconds inspection, 20' range, discerns degree of outlawhood (e.g. racially outlawed, ‘wolfshead’). This is a physical discern. Post 6th: May purchased Enhanced Discern Outlaw (as Scout ability) for 50 points.
+
+**Agreed wording / implementation direction**
+
+Level 1: Gains Discern Outlaw at will, taking three seconds of inspection, with a 20-foot range. This physical discern reveals the degree of outlawhood (e.g. racially outlawed or wolfshead). This counts as Discern Outlaw for the prerequisite for Enhanced Discern Outlaw, which enhances the existing discern without replacing its timing or range. Retain post-6th Table 8, 50-point cost and applicable Scout upgrade effect.
+
+##### Review point 27 — Disenchanter — pre-existing second colour
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#disenchanter))
+
+Non-Grey wizards who purchase this class may not also purchase the ability 2nd Colour from the tables - Grey Wizards may however do so. At level 1 a non-Grey Wizard gains 2nd-Colour Grey.
+
+**Agreed wording / implementation direction**
+
+At level 1 a non-Grey Wizard gains second-colour Grey. If the character already possesses a second colour other than Grey, that colour is lost and replaced by Grey. No additional colour is gained; an existing second-colour Grey is retained. Preserve the existing exception for first-colour Grey Wizards and other restrictions. No refund or retention of former-colour spells has been specified.
+
+##### Review point 28 — Elemental Student glyph choice
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#elemental-student); [Related source 1](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/classes.html#rogue))
+
+Level 3: May fill one specialist glyph slot with any standard glyph of choice, considered to have been “picked up” somewhere along the way. Level 5: May fill one specialist glyph slot with any published glyph of choice up to 6th level only, of the same elemental colour as chosen in level 3 only.
+
+**Agreed wording / implementation direction**
+
+Level 3 may select any standard glyph including Grey, subject to the character's existing Rogue/racial colour restrictions. Level 5 may fill one specialist slot with a published glyph of up to 6th level of the same colour selected at level 3, including Grey if that was selected.
+
+##### Review point 29 — Focal Mage — Channelling
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#focal-mage))
+
+If Focal Mage “Weapon” has been selected then the Mage may buy innates that allow them to 1/day channel a touch range spell through their focus for 20 points per use.
+
+**Agreed wording / implementation direction**
+
+Focal Mages who have selected the level 4 option allowing them to parry weapon blows with their focus (a safe staff or similar weapon, whether qualifying primary or secondary focus) may buy innates to channel a touch-range spell through that weapon focus 1/day for 20 points per use. If the spell requires two-handed contact, both hands must be on the focus. After five innates have been purchased, may upgrade to at will for 75 points on Table 10.
+
+##### Review point 30 — Focal Mage — extra mana and innates
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#focal-mage))
+
+The user gains an additional 3 mana points per level of this multiclass for casting spells when using the Primary Magical Focus to grant additional casting levels, or 4 mana worth of innates per level.
+
+**Agreed wording / implementation direction**
+
+Whilst in possession of their Primary Magical Focus, the Focal Mage gains an additional 3 mana points per level of this multi-class or 4 mana worth of innates per level. Active use of the focus is not required when casting using that power or those innates. This mana does not stack with mana from other multi-classes or multi-races, such as Arch-Mage.
+
+##### Review point 31 — Guardian of Nature — Warrior of Nature cost
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#guardian-of-nature); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#defender-of-nature))
+
+Guardian of Nature, may buy Warrior of Nature for 150pts. Defender of Nature prices the identically named ability at 60 points. Both give Warrior-subclass access three tables below their own, with differing class provisions.
+
+**Agreed wording / implementation direction**
+
+Retain existing costs: Defender of Nature Warrior of Nature 60 points; Guardian of Nature Warrior of Nature 150 points. No alteration to either class's access restrictions.
+
+##### Review point 32 — Juggernaut — Focussed Determination naming clash
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#juggernaut))
+
+Focussed Determination 1/2 levels – Once determination has been applied to an effect, gains immunity to that effect for 10 seconds and no longer suffers determination damage from it. Must be declared within 2 seconds of the initial attack. Level 6 increases duration to 30 seconds.
+
+**Agreed wording / implementation direction**
+
+Rename the Juggernaut level 2 and level 6 ability Focussed Determination to Juggernaut's Resolve. It remains 1/2 levels; following Determination applied to an effect, gain immunity to that effect and cease suffering Determination damage from it for 10 seconds, declared within 2 seconds of the initial attack. At level 6, duration increases to 30 seconds. No mechanical change; distinguish the Table 11 ability.
+
+##### Review point 33 — Mana Vortex and One with Nature — regeneration
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#mana-vortex); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#one-with-nature); [Related source 2](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#vessel-of-the-spirits))
+
+[Mana/Earthpower] from this pool regenerates at 1pt/60 minutes. This is not cumulative with any other power regen or meditation.
+
+**Agreed wording / implementation direction**
+
+For Mana Vortex, One with Nature and Vessel of the Spirits, normal meditation and power regeneration rules apply. Power regenerated by the separate pool counts towards the character's overall power recovery cap; the pool does not bypass or increase the existing cap. Retain rates at every level and other existing restrictions. Cross-reference the recovery and meditation decisions in NR-0082 point 14 and the relevant power-base books.
+
+##### Review point 34 — Mana Vortex and One with Nature — Power Drawn
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#mana-vortex); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#one-with-nature); [Related source 2](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#vessel-of-the-spirits))
+
+Power drawn ½ levels – With 2 minutes uninterrupted concentration may transfer up to 6 power from this class to the [character's] normal power pool.
+
+**Agreed wording / implementation direction**
+
+For Mana Vortex, One with Nature and Vessel of the Spirits: Power Drawn 1/2 levels. With two minutes of uninterrupted concentration, transfer up to six power from the class's separate pool to the character's normal pool of the same power type. The transfer cannot raise that normal power pool above its normal maximum. Retain all other conditions.
+
+##### Review point 35 — Mancer — access to mantic spells
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#mancer))
+
+the wizard simply casts any spell mantically, but cannot cast miracles. Later explicitly excludes non-standard and Wizard's Grimoire spells from the base class; advanced spells require further purchases.
+
+**Agreed wording / implementation direction**
+
+The wizard gains the ability to cast standard spells of their own colour mantically, as detailed below, but cannot cast miracles. Advanced and non-standard spells require the additional purchases described below. Preserve level progression, Grey Wizard exception, permitted spells and all path restrictions.
+
+##### Review point 36 — Master at Arms — prerequisite
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#master-at-arms))
+
+This class is open to any Monks, Kensai, Budoka, Fighters and Blade Masters who have acquired the ‘Weapon Master’ ability. Other Warrior classes may only acquire it once they have also completed the Battlemaster multi-class.
+
+**Agreed wording / implementation direction**
+
+Master at Arms requires Weapon Master for all entrants. Monks, Kensai, Budoka, Fighters and Blade Masters may purchase it with Weapon Master; other Warrior classes must additionally have completed Battlemaster. Retain the solely Warrior bracket restriction and Table 10 (3001 points) prerequisite.
+
+##### Review point 37 — Mystical Reserves — casting stamina regeneration
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#mystical-reserves))
+
+Casting Stamina now recovers slowly, healing at a rate of 1 per hour, not stacking with other forms of regeneration.
+
+**Agreed wording / implementation direction**
+
+Level 2: All Casting Stamina owned by the character regenerates at 1 point per hour, not stacking with other forms of regeneration. Retain the later improvements (level 3: 1 per 30 minutes; level 5: 1 per 15 minutes; level 6: 1 per 5 minutes). Casting Stamina used for Desperate Survival is lost for the rest of the day and does not regenerate during that day.
+
+##### Review point 38 — Priest of the Runes — Greater Runes of Power
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#priest-of-the-runes))
+
+Level 6: Greater Runes of Power are non-level based. Notes: These Runes of Power are all affected by Immunity to Rune of Power, and are level-based as normal, whether beneficial or otherwise.
+
+**Agreed wording / implementation direction**
+
+All these Runes of Power are affected by Immunity to Rune of Power. They are level-based as normal, whether beneficial or otherwise, except Greater Runes of Power, which are non-level-based. Retain the level 6 eight-spirit cost and other restrictions.
+
+##### Review point 39 — Scholar — scroll-reading
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#scholar); [Related source 1](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/skills.html#read-glyphs); [Related source 2](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#read-spiritual-scrolls))
+
+Gains Read Languages skill, as per Scout skill. This does not allow the use of Mana or Spirit scrolls, unless the character is in the Scout bracket already, in which case they gain the skill and advance in level as appropriate to this multi-class (e.g. 3rd level casting once 6th level is reached).
+
+**Agreed wording / implementation direction**
+
+Level 4: Gains Read Languages as Scout skill. A Scholar already in the Scout bracket additionally gains the ability to read magical scrolls and advances in level as appropriate to this multi-class (e.g. 3rd casting level at 6th). Spiritual scrolls require the ordinary separate Read Spiritual Scrolls ability; other Scholars do not gain scroll use. Retain existing progression.
+
+##### Review point 40 — Spiritual Exorcist and Spiritual Summoner — additional spirits
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-exorcist); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-summoner))
+
+Gains 3 spirits (or 4 spirits worth of innates) per level for use on the relevant Tree/Sphere miracles. Unlike the other priestly specialisations, the non-stacking clause is absent.
+
+**Agreed wording / implementation direction**
+
+Spiritual Exorcist: gains 3 spirits per level for Dismissal Tree/Sphere miracles only, non-cumulative with spirits from other multi-classes, or 4 spirits' worth of innates per level from relevant miracles possessed. Spiritual Summoner: same rule for Necromancy Tree/Sphere miracles. The power-versus-innates choice and allocation are made at the start of each day as in point 8.
+
+##### Review point 41 — Spiritual Exorcist and Spiritual Summoner — spirit cost reductions
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-exorcist); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-summoner))
+
+Level 2 grants 1 spirit off relevant handbook miracles; level 5 extends to advanced miracles, without explicit minimum or non-stacking clause.
+
+**Agreed wording / implementation direction**
+
+Spiritual Exorcist: level 2 grants 1 spirit off handbook Dismissal miracles as published; level 5 extends to all published Dismissal Sphere miracles. Spiritual Summoner: level 2 grants 1 spirit off handbook Necromancy miracles; level 5 extends to all Necromancy Sphere/Tree miracles. Each reduction is non-cumulative with other spirit reductions, minimum 1 spirit. Retain published scope and progression.
+
+##### Review point 42 — Spiritual Maelstrom — Weapon Mastery Spirit Bolt
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-maelstrom))
+
+From above reductions Spirit Bolt now costs 2 spirits to cast at all times. Level 2 enables chained Spirit Bolts at one spirit less; level 6 enables continuing the chain.
+
+**Agreed wording / implementation direction**
+
+Weapon Mastery Spirit Bolt (50 points): Spirit Bolt costs 2 spirits at all times, including subsequent chained casts. Spirit warriors may assign innates as if Spirit Bolt were a 2-spirit miracle. Retain other chain mechanics.
+
+##### Review point 43 — Spiritual Mancer — standard versus advanced miracles
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-mancer))
+
+All Priests spirits may now be cast mantically. Post 6th Devotee of Power: Allows all published advanced miracles owned (of the characters own alignment) to be cast mantically.
+
+**Agreed wording / implementation direction**
+
+Level 6: All the priest's spirits may now be used to cast standard miracles mantically. Advanced and non-standard miracles require the applicable additional purchases (including Devotee of Power for published advanced miracles). Retain alignment and Path restrictions; see point 35.
+
+##### Review point 44 — Spiritual Warden — level 6 Spirit Shield trigger
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-warden); [Related source 1](https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#spirit-shield))
+
+1st Spirit Shield of the day cast on self lasts until triggered, where upon the duration will start as normal.
+
+**Agreed wording / implementation direction**
+
+Level 6: The first Spirit Shield cast on self that day lasts until it actually absorbs damage or an applicable effect; at that point its normal duration starts (60 minutes from level 2). If depleted, it ends as normal. Retain Last Line.
+
+##### Review point 45 — Stalker — Loiter and Hidden
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#stalker))
+
+Gains Loiter 1/day that will enhance an innate Stealth such that it is non-durational. This may not be enhanced further by such abilities as Greater Stealth. Level 6 Hidden grants immunity to all supernatural sights whilst stationary, when Stealth is used.
+
+**Agreed wording / implementation direction**
+
+Loiter renders an innate Stealth non-durational. An innate enhanced by Loiter cannot be further actively enhanced, including by Hidden or Greater Stealth. Retain other base Stealth mechanics and existing innate costs and limits.
+
+##### Review point 46 — Survivor — Hard to Kill duration
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#survivor))
+
+Hard to kill – 1st time it is needed each day the Survivor’s Live to Minus is doubled.
+
+**Agreed wording / implementation direction**
+
+Hard to Kill: the first time it is needed each day, the Survivor's Live to Minus is doubled for that occasion only, until healed out of minus or death. Retain level 3's existing locational application and other restrictions.
+
+##### Review point 47 — Trailbreaker — locational curing
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#trailbreaker); [Related source 1](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#monk-locational-curing-to-2-3))
+
+Gains 1/3 tblp in Locational Curing, this stacks with tables ability First Aid. Post 6th: May increase monk loc from 1/3 to 2/3 for 75 points on table 9.
+
+**Agreed wording / implementation direction**
+
+Level 5: Gains Monk Locational Curing equal to one-third of their own TBLP per day, stacking with the tables ability First Aid. Post-6th: may increase the same daily pool to two-thirds of their own TBLP for 75 points on Table 9. Align with NR-0083 point 19.
+
+##### Review point 48 — Wound Bringer — Focussed Causing and immunity to locational shot
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#wound-bringer))
+
+1/day a Handbook Causing miracle will change so it now inflicts damage to tblp as normal, but half damage to the touched (or chosen if using Lesser Wings of Darkness) ... SAC applies at 2/1 per point. Immunity to Call Locational Shot applies.
+
+**Agreed wording / implementation direction**
+
+Immunity to Call Locational Shot causes the Focussed Causing miracle to revert to its ordinary causing effect, with ordinary defences applying. For a successful focussed effect retain normal TBLP damage, half damage to the touched or chosen location, and SAC at 2/1 per point. Preserve all costs, uses, limits and upgrade requirements.
+
+##### Review point 49 — Weapons-Priest — 7th and 8th costs
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs))
+
+Crusading Priest cost row: 40, 60, 220, 380, 400, 525, 600, 700. The Weapons-Priest description ends at level 6. General Going to 8th Level states advanced classes beyond 6th are individually designed via points request.
+
+**Agreed wording / implementation direction**
+
+In the Crusading Priest cost table change the Weapons-Priest 7th and 8th level costs to N/A. Retain levels 1–6: 40, 60, 220, 380, 400, 525. Further progression remains individually designed by points request; preserve existing authorised characters. Other advanced classes with separately proposed extensions (NR-0007 and NR-0024) are unaffected.
+
+##### Review point 50 — Cumulative cost labels
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs))
+
+The cost tables list each level's cumulative cost but do not expressly label it as cumulative.
+
+**Agreed wording / implementation direction**
+
+All costs shown in the multi-class tables are cumulative. The cost of purchasing the next level is the difference between the cumulative cost of the new level and the previous level. Retain separate Path charges where relevant.
+
+##### Review point 51 — Very Well Equipped — Witch costs
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs))
+
+Description permits scouts and Witches subject to poison alignment restriction, but Witch table has no VWE rows. Existing Any Herbalist Tendency rows: General 10/30/90/200/320/455; Healing 10/50/135/220/325/450; Poison 15/60/150/300/475/610.
+
+**Agreed wording / implementation direction**
+
+Add the following cumulative cost rows for Witches; a Witch need not have the Herbalist tendency. Retain existing class eligibility, including the prohibition on the Poison branch for Goodly characters.
+
+| Class | Lvl 1 | Lvl 2 | Lvl 3 | Lvl 4 | Lvl 5 | Lvl 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| VWE: General | 10 | 30 | 90 | 200 | 320 | 455 |
+| VWE: Healing | 10 | 50 | 135 | 220 | 325 | 450 |
+| VWE: Poison | 15 | 60 | 150 | 300 | 475 | 610 |
+
+Use the agreed daily allowance ruling wherever applicable (NR-0085 point 27), preserving all existing adventure-temporary restrictions.
+
+##### Review point 52 — Devout Believer — non-mana generic heading
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs))
+
+Generic heading is Any Non Mana User; class is only available to non-priests with Lay Believer who meet the bracket and spirit restrictions. Mana user classes have separately published costs.
+
+**Agreed wording / implementation direction**
+
+Change the heading Any Non Mana User to Any Non-Mana-Using, Non-Priest Character. Retain the explicit mana-user cost schedules and all other class prerequisites and restrictions, including Lay Believer.
+
+##### Review point 53 — War-Dancer — Faerie cost
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs))
+
+Description explicitly includes Faeries (also Elves including Drowe, Draves and Alfar). Cost rows: Elf or Drave 40/100/160/240/360/700; Drowe, Ebony or Bronze 40/100/160/250/420/750; Winter Elf or Alfar 40/100/160/240/350/620. No explicit Faerie cost.
+
+**Agreed wording / implementation direction**
+
+In the Warrior War-Dancer cost table, amend the Elf or Drave row to Elf, Drave or Faerie (40, 100, 160, 240, 360, 700). Keep the other racial variants unchanged.
+
+##### Review point 54 — Telekinetic — Awakener
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs); [Related source 1](https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#awakener))
+
+Telekinetic is available to any neuronic class and Psi-Drowe. The Awakener table has no Telekinetic row.
+
+**Agreed wording / implementation direction**
+
+Add the following cumulative cost row to the Awakener table (both Human and Farfolk, subject to their restrictions):
+
+| Class | Lvl 1 | Lvl 2 | Lvl 3 | Lvl 4 | Lvl 5 | Lvl 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Telekinetic | 60 | 110 | 130 | 240 | 330 | 610 |
+
+This is the agreed new schedule copied from the Silver Warden/Slayer schedule, not a previously published Awakener row. Retain applicable racial restrictions.
+
+##### Review point 55 — Vivomancer — Devout Priest
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs); [Related source 1](https://christiffer.github.io/labyrinthe_books/wizards-grimoire/advanced_wizardry.html#elysian-vivomancer))
+
+Vivomancer row 45/90/135/180/225/370. Devout Priest says any first-class priest except Spirit Warrior/Wayfinder; Vivomancers count as second class in priest and wizard.
+
+**Agreed wording / implementation direction**
+
+Explicitly allow Vivomancers to purchase Devout Priest as an exception to the first-class-priest restriction, using the existing 45, 90, 135, 180, 225, 370 costs. Retain their racial and casting restrictions. NR-0024 remains the master separate proposal for the 7th/8th extension; access to those proposed levels is not resolved by this exception.
+
+##### Review point 56 — Vivomancer — Spiritual Celebrant
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-celebrant))
+
+Published Vivomancer cost 35/130/200/300/425/620, but description only refers to priests with all handbook Benediction Tree miracles and Major Sphere Benediction.
+
+**Agreed wording / implementation direction**
+
+Explicitly include Vivomancers among eligible entrants to Spiritual Celebrant if they meet all existing prerequisites (all handbook Benediction Tree miracles and Major Sphere Benediction) and their racial restrictions. Retain published costs 35, 130, 200, 300, 425, 620. No relaxation of miracle-list restrictions.
+
+##### Review point 57 — Forest Guardian — Defender of Nature misprint
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#defender-of-the-faith))
+
+Forest Guardian cost row: Defender of the Faith, 50/60/70/80/90/130.
+
+**Agreed wording / implementation direction**
+
+In the Forest Guardian cost table replace the erroneous row label Defender of the Faith with Defender of Nature. Retain the six cumulative costs: 50, 60, 70, 80, 90, 130. No new eligibility for Defender of the Faith.
+
+##### Review point 58 — Spiritual Mancer — Path fee
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/costs.html#multi-class-tables-of-costs); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#spiritual-mancer); [Related source 2](https://christiffer.github.io/labyrinthe_books/evolution-classes/pathing.html#pathing-and-multi-classing-between-priest-and-wizard))
+
+Mancer class explicitly requires 25 point Path ability and is labelled Path in cost tables; Spiritual Mancer has neither explicit fee in its own description nor Path label in the costs table, but general pathing rules include the Mancer classes and require the initial fee.
+
+**Agreed wording / implementation direction**
+
+Spiritual Mancer, like Mancer, requires the 25-point Path ability (Table 7) before beginning the class. Add the Path label to the Spiritual Mancer cost row, and state the prerequisite in both class descriptions. Preserve the existing cumulative class costs (Spiritual Mancer 150, 300, 450, 600, 700, 800), separate from the Path fee.
+
+**Existing decisions and editorial alignments:** Apply the prior Adept eligibility decision (NR-0085 point 5) rather than duplicate it: Elysian Mind Weaver; Human and Farfolk Awakeners; Awakener level 3 handling consistent with the existing exception. The cost headings Budoka/Fighter and Kensai/Blade Master should show both equivalent class names. Standardise obvious spelling variants in cost headings and entries while preserving all numerical cells and intentional variants. Reconcile War-Mage Mana Rage and War-Dancer Calm Fury with master rage decision NR-0062 without changing distinct duration, frequency or other effects. Preserve NR-0007 and NR-0024 as separate proposals for advanced 7th/8th progression; NR-0078 remains the master Precognition naming decision. Retain the separate proposal NR-0029 for rebirth teaching materials.
+
+**Integration and sign-off:** Review the canonical source and all linked entries before any official integration; source-specific questions recorded above remain for implementation checks. Reviewer agreement recorded 31 December 2026. Formal Club approval, integration PR and published release remain pending. No official rule is changed in this draft.
+
 
 ### Evolution (Races)
 

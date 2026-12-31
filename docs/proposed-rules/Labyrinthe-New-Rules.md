@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.34 · December 2026**
+**Working draft 0.35 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -154,7 +154,7 @@ Eighty-seven draft proposals await review.
 | NR-0081 | Wizards Grimoire review (23–24 December) | The Wizards Grimoire; cross-book | Draft | 1 | Pending | — |
 | NR-0082 | Words From Above review (24–30 December) | Words From Above; cross-book | Draft | 2 | Pending | — |
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
-| NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 1 | Pending | — |
+| NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 2 | Pending | — |
 | NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
 | NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 1 | Pending | — |
 | NR-0087 | Druid’s Way review (31 December) | The Druids Way; cross-book | Draft | 1 | Pending | — |
@@ -204,7 +204,7 @@ The following sections match all 18 book folders in the repository's current boo
 
 Target: `books/basic-handbook/`
 
-**Cross-book threshold decision:** See NR-0084 review point 31 for the increased post-8th table thresholds (Table 1 remains 0; Tables 2–12 use 201, 251, 276, 451, 601, 651, 1001, 1501, 3001, 5251 and 7501). Align the Basic Handbook and all books after approval.
+**Cross-book distinction — dungeon thresholds and purchase tables:** Dungeon thresholds are the maximum character points for an advertised adventure: 8th, 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000 and 15,000 points; No Max is a proposed additional category, pending confirmation. The 8th category is for 8th-level characters with no post-8th points. Purchase tables instead specify the minimum post-8th points needed to buy abilities. See NR-0084 review point 31 for the separate purchase-table requirements and cross-book alignment.
 
 #### NR-0050 — Recognise abilities — susceptibility
 
@@ -503,7 +503,7 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Draft · Revision 1 · Consolidated wording, eligibility and cost-table review.** Reviewer: Richard Craig, 31 December 2026. Source: *Evolution-Classes-Review-Notes-v1.md*, version 12, all 58 numbered points agreed using exception-only feedback; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. The final decision register takes precedence over superseded options. Only affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The general review screened Tables 1–12, all 73 advanced multi-class descriptions and 787 cost rows. No broad cost rebalance was requested.
 
-##### Review point 1 — Threshold alignment
+##### Review point 1 — Purchase-table and multi-class acquisition alignment
 
 **Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass.html#multi-classing-rules); [Related source 1](https://christiffer.github.io/labyrinthe_books/evolution-classes/tables.html))
 
@@ -511,7 +511,7 @@ Published headings: Table 1 at 0 points and Tables 2–12 at 200, 250, 275, 450,
 
 **Agreed wording / implementation direction**
 
-Apply the master thresholds from NR-0084 point 31 (Table 1 remains 0; Tables 2–12 are 201, 251, 276, 451, 601, 651, 1001, 1501, 3001, 5251, 7501). The initial multi-class threshold is 451 points. Multi-class slots: 0–450 = 0; 451–1450 = 1; 1451–2450 = 2; 2451–3450 = 3; and so on in 1000-point increments. Align examples and prerequisites, including Master at Arms Table 10. No other costs change.
+Apply the minimum purchase-table requirements from NR-0084 point 31 (Table 1 remains 0; Tables 2–12 are 201, 251, 276, 451, 601, 651, 1001, 1501, 3001, 5251, 7501). The initial multi-class acquisition requirement is 451 points. Multi-class slots: 0–450 = 0; 451–1450 = 1; 1451–2450 = 2; 2451–3450 = 3; and so on in 1000-point increments. Align examples and prerequisites, including Master at Arms Table 10. These are purchase and multi-class acquisition requirements, not dungeon maximums. No other costs change.
 
 ##### Review point 2 — Restrictions when multi-classing
 
@@ -2000,7 +2000,7 @@ By means of rigorous training, the warrior may learn greater agility in combat, 
 
 #### NR-0084 — At the Sharp End review (24–30 December 2026)
 
-**Draft · Revision 1 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 30 December 2026. Source: *At-the-Sharp-End-Review-Notes-v1.docx*, completed 49-point decision register (published edition 26.12.17; baseline GitHub main 059fbbd387a92d0ba2f7d168591f4643f8d37671). 45 new findings agreed, two existing proposal alignments (points 36 and 38), two existing open issues (points 30 and 49). Reviewer agreement is not formal Labyrinthe Club approval. Unremarked proposals were treated as agreed under the exception-only feedback approach. Retain all unaffected rules, costs, availability, metadata, prerequisites and exceptions. The affected current wording or field is shown before the clean agreed replacement or implementation direction.
+**Draft · Revision 2 · Consolidated review amendments and editorial corrections.** Reviewer: Richard Craig, 30 December 2026. Source: *At-the-Sharp-End-Review-Notes-v1.docx*, completed 49-point decision register (published edition 26.12.17; baseline GitHub main 059fbbd387a92d0ba2f7d168591f4643f8d37671). 45 new findings agreed, two existing proposal alignments (points 36 and 38), two existing open issues (points 30 and 49). Reviewer agreement is not formal Labyrinthe Club approval. Unremarked proposals were treated as agreed under the exception-only feedback approach. Retain all unaffected rules, costs, availability, metadata, prerequisites and exceptions. The affected current wording or field is shown before the clean agreed replacement or implementation direction. Revision 2 (31 December 2026) separates dungeon thresholds from minimum purchase-table requirements following reviewer feedback.
 
 ##### Review point 1 — Leywalker multiclassing
 
@@ -2279,7 +2279,7 @@ Ingredients: [empty]
 
 Leave ingredients outstanding pending confirmation. Do not invent a recipe or open a duplicate issue.
 
-##### Review point 31 — Table thresholds conflict with the Basic Handbook
+##### Review point 31 — Distinguish dungeon thresholds from purchase-table requirements
 
 **Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#table-2-201pts); [Related source](https://christiffer.github.io/labyrinthe_books/basic-handbook/post_8th.html#table-thresholds))
 
@@ -2289,9 +2289,9 @@ The Basic Handbook currently lists Table 1 at 0, then 200, 250, 275, 450, 600, 6
 
 **Agreed wording / implementation direction**
 
-All books must use the increased thresholds: Table 2 (201pts), Table 3 (251pts), Table 4 (276pts), Table 5 (451pts), Table 6 (601pts), Table 7 (651pts), Table 8 (1001pts), Table 9 (1501pts), Table 10 (3001pts), Table 11 (5251pts), Table 12 (7501pts). Align Basic Handbook and all other books, including examples and internal cross-references, to these thresholds.
+**Dungeon thresholds (maximum character points for an advertised dungeon):** 8th; 250; 500; 750; 1,000; 1,500; 3,000; 5,250; 7,500; 10,000; 15,000. No Max (no upper points limit) is a proposed additional category, pending confirmation. At 8th the character has no post-8th points. Neither 276 nor 451 is a dungeon threshold.
 
-Table 1 remains 0 points. Align all table headings, purchasing thresholds, examples (including Ninja and Tinker), and cross-references across every affected book; do not change unrelated ability costs or other point requirements. This is the master cross-book threshold decision.
+**Post-8th purchase tables (minimum character points to access abilities):** Retain Table 1 (0pts), Table 2 (201pts), Table 3 (251pts), Table 4 (276pts), Table 5 (451pts), Table 6 (601pts), Table 7 (651pts), Table 8 (1001pts), Table 9 (1501pts), Table 10 (3001pts), Table 11 (5251pts), Table 12 (7501pts). These figures are minimums, not dungeon maximums. For example, a character on a Max 250 dungeon may access Table 2 if they have at least 201 points, but not Table 3 (251 points). Align the Basic Handbook and all other books' purchase-table headings, purchase requirements, examples (including Ninja and Tinker) and cross-references accordingly; do not change unrelated ability costs or other point requirements. Use “dungeon threshold” for adventure caps and “purchase table” or “minimum points requirement” for ability acquisition. This supersedes the previous ambiguous cross-book threshold wording.
 
 ##### Review point 32 — +2 Maximum AC total
 
@@ -3298,7 +3298,7 @@ The Protectors and Imperial Nature, Appendix One pp108–109. Both list Invisibi
 
 Check original source/approved Almanac for the missing definition. If present, restore it verbatim. If genuinely missing, Richard has agreed to introduce a new 3 EP Self, 5-minute analogue of Invisibility to Animals applying to plants, rather than silently deleting or substituting it. No invented historical wording.
 
-**Cross-book reconciliation and source checks:** NR-0053 already specifies Tell Wounds at one inch; retain its existing cross-book wording. NR-0050 supplies shared Recognise Earthpower susceptibility; NR-0028 relocates Woven Robes; NR-0037 and NR-0038 cover Pure Meditation and Tripled Meditation; NR-0059, NR-0063 and NR-0072 cover Breeze, Salmon Leap and Flame Shower. Apply the master thresholds in NR-0084 point 31. Reconcile NR-0054/NR-0055 (meditation), NR-0049 (Perception and Supernatural Perception), tribal calculations from NR-0082 and Leywalker/advanced classes from NR-0086; do not duplicate those entries. Apply the shared Cure Disease and level-loss rules; cross-check Ancient Folk Druid NR-0043 against the subsequent Races review. Prior 17.4 proof contains Verdant Grove, Eternal Earth and The Unending Web not exposed in the 26.12.18 index; confirm actual repository and approved Almanac source before restoring entries or changing their provenance. Verify original Conclave-specific variants and the Ogham illustrations before publication. Invisibility to Plants is conditionally agreed as a new 3 EP, Self, five-minute counterpart to the animal evocation only if the original definition cannot be recovered; verify source first and distinguish new wording from historical material. All D01–D58 have reviewer agreement; formal Club approval, canonical integration and release remain pending.
+**Cross-book reconciliation and source checks:** NR-0053 already specifies Tell Wounds at one inch; retain its existing cross-book wording. NR-0050 supplies shared Recognise Earthpower susceptibility; NR-0028 relocates Woven Robes; NR-0037 and NR-0038 cover Pure Meditation and Tripled Meditation; NR-0059, NR-0063 and NR-0072 cover Breeze, Salmon Leap and Flame Shower. Apply the minimum purchase-table requirements in NR-0084 point 31; do not treat these as dungeon thresholds. Reconcile NR-0054/NR-0055 (meditation), NR-0049 (Perception and Supernatural Perception), tribal calculations from NR-0082 and Leywalker/advanced classes from NR-0086; do not duplicate those entries. Apply the shared Cure Disease and level-loss rules; cross-check Ancient Folk Druid NR-0043 against the subsequent Races review. Prior 17.4 proof contains Verdant Grove, Eternal Earth and The Unending Web not exposed in the 26.12.18 index; confirm actual repository and approved Almanac source before restoring entries or changing their provenance. Verify original Conclave-specific variants and the Ogham illustrations before publication. Invisibility to Plants is conditionally agreed as a new 3 EP, Self, five-minute counterpart to the animal evocation only if the original definition cannot be recovered; verify source first and distinguish new wording from historical material. All D01–D58 have reviewer agreement; formal Club approval, canonical integration and release remain pending.
 
 ### En-Garde
 
@@ -4728,7 +4728,7 @@ Apply Mystic dagger restriction to Mystic, Psycher, Seer and Psionic Drowe: only
 
 **Reason for change:** Mystic specifies one hand, no throwing. Seer and Psi-Drowe also use dagger-only O skill. Harmonise only if intended.
 
-##### Review point 7 — Standard acquisition threshold
+##### Review point 7 — Standard acquisition requirement
 
 **Current wording (affected passage or field):** the character must be at least 600 points to purchase them.
 
@@ -4736,7 +4736,7 @@ Source: [Active/Passive Neuronic Trees, p41](https://christiffer.github.io/labyr
 
 **New wording / agreed implementation direction:**
 
-The character must have reached Table 6 (601 points), unless an applicable class or racial rule allows earlier purchase. Apply the cross-book threshold decision in NR-0084 point 31; retain explicit exceptions.
+The character must have reached Table 6 (601 points), unless an applicable class or racial rule allows earlier purchase. Apply the cross-book purchase-table decision in NR-0084 point 31; retain explicit exceptions.
 
 **Reason for change:** Book Table 6 says 601; class entries permit own trees immediately on reaching 8th; Silver Folk expressly have an earlier threshold.
 
@@ -7057,7 +7057,7 @@ Spirit Travel allows the caster to travel up to 20 feet in any direction or to a
 
 Total Heal cap = 1 + base spirits per level + half the highest table number reached, rounded down (round down the half of the table number).
 
-**Reason for change:** Use table number rather than numerical points threshold; preserve existing example.
+**Reason for change:** Use table number rather than a numerical points threshold or dungeon threshold; preserve existing example.
 
 ##### Review point 32 — Other classes Total Heal cap formula
 

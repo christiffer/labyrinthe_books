@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.35 · December 2026**
+**Working draft 0.36 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -204,7 +204,7 @@ The following sections match all 18 book folders in the repository's current boo
 
 Target: `books/basic-handbook/`
 
-**Cross-book distinction — dungeon thresholds and purchase tables:** Dungeon thresholds are the maximum character points for an advertised adventure: 8th, 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000 and 15,000 points; No Max is a proposed additional category, pending confirmation. The 8th category is for 8th-level characters with no post-8th points. Purchase tables instead specify the minimum post-8th points needed to buy abilities. See NR-0084 review point 31 for the separate purchase-table requirements and cross-book alignment.
+**Cross-book distinction — dungeon thresholds and purchase tables:** Dungeon thresholds are the maximum character points for an advertised adventure: 8th, 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000 and 15,000 points; No Max (no upper points limit) is also an established dungeon category. The 8th category is for 8th-level characters with no post-8th points. Purchase tables instead specify the minimum post-8th points needed to buy abilities. See NR-0084 review point 31 for the separate purchase-table requirements and cross-book alignment.
 
 #### NR-0050 — Recognise abilities — susceptibility
 
@@ -2289,7 +2289,7 @@ The Basic Handbook currently lists Table 1 at 0, then 200, 250, 275, 450, 600, 6
 
 **Agreed wording / implementation direction**
 
-**Dungeon thresholds (maximum character points for an advertised dungeon):** 8th; 250; 500; 750; 1,000; 1,500; 3,000; 5,250; 7,500; 10,000; 15,000. No Max (no upper points limit) is a proposed additional category, pending confirmation. At 8th the character has no post-8th points. Neither 276 nor 451 is a dungeon threshold.
+**Dungeon thresholds (maximum character points for an advertised dungeon):** 8th; 250; 500; 750; 1,000; 1,500; 3,000; 5,250; 7,500; 10,000; 15,000. No Max (no upper points limit) is also an established dungeon category. At 8th the character has no post-8th points. Neither 276 nor 451 is a dungeon threshold.
 
 **Post-8th purchase tables (minimum character points to access abilities):** Retain Table 1 (0pts), Table 2 (201pts), Table 3 (251pts), Table 4 (276pts), Table 5 (451pts), Table 6 (601pts), Table 7 (651pts), Table 8 (1001pts), Table 9 (1501pts), Table 10 (3001pts), Table 11 (5251pts), Table 12 (7501pts). These figures are minimums, not dungeon maximums. For example, a character on a Max 250 dungeon may access Table 2 if they have at least 201 points, but not Table 3 (251 points). Align the Basic Handbook and all other books' purchase-table headings, purchase requirements, examples (including Ninja and Tinker) and cross-references accordingly; do not change unrelated ability costs or other point requirements. Use “dungeon threshold” for adventure caps and “purchase table” or “minimum points requirement” for ability acquisition. This supersedes the previous ambiguous cross-book threshold wording.
 

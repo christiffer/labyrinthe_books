@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.33 · December 2026**
+**Working draft 0.34 · December 2026**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-six draft proposals await review.
+Eighty-seven draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -157,6 +157,7 @@ Eighty-six draft proposals await review.
 | NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 1 | Pending | — |
 | NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
 | NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 1 | Pending | — |
+| NR-0087 | Druid’s Way review (31 December) | The Druids Way; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -2712,6 +2713,592 @@ This ability allows the character to jump 20 feet forwards, 10 feet backwards or
 **Integration:** Rename the Druid level 3 evocation and all references in field lists, aspects and other Druid abilities. Retain its 20-foot range, instant duration, Point gesture, Searing Flame prerequisite, Summer and Deserts fields and verbal. The Red advanced spell remains Shower of Flame, with its distinct multiple Fire Dart mechanic unchanged.
 
 **Additional audit cross-references:** NR-0068 Cure Disease — common effect (Words From Above); NR-0069 Stoneskin — innate PAC (The Wizards Grimoire).
+
+#### NR-0087 — The Druids Way review (31 December 2026)
+
+**Draft · Revision 1 · Consolidated wording, evocation, Talisman, post-8th ability and Conclave review.** Reviewer: Richard Craig, 31 December 2026. Source: *Druids-Way-Review-Notes-v1.md*, version 7, all 58 numbered decisions agreed; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. Affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The review notes and explicit later feedback take precedence over superseded options. No general purchase-cost rebalance was requested.
+
+##### Review point 1 — Tell Animal Type
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/druid_skills.html#druid-skills-1st-to-8th))
+
+Druid Skills, p17; class tables pp12–15; Improved Tell Animal Type p77. All three Druid classes gain Tell Animal Type at 3rd level, but there is no standard skill description.
+
+**Agreed wording / implementation direction**
+
+Add: “Recognises natural animals. The user can identify the animal’s type and receive some general information about that animal from the adventure’s referee. This ability has a range of line of sight.” Mirrors Tell Plant Type; no extra study time.
+
+##### Review point 2 — Tell Disease range
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/druid_skills.html#tell-disease))
+
+Druid Skills, p17, Tell Disease. Ten seconds' examination but no maximum range; Tell Poison has one inch.
+
+**Agreed wording / implementation direction**
+
+Explicitly set Tell Disease to a range of 1 inch, retaining ten seconds, existing targets and information. Practiced Eye continues to shorten the examination.
+
+##### Review point 3 — Druid weapon skills
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/intro.html#druid))
+
+Druid class, p12; class skills table. H or E skill appears at both 2nd and 3rd levels.
+
+**Agreed wording / implementation direction**
+
+Specify that at 2nd level choose H or E, and at 3rd gain the other skill. No changes to 1st, 5th or 8th-level weapon skills.
+
+##### Review point 4 — Changing Conclaves
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/evocations.html#list-design))
+
+List Design p21; Acceptance and Founder p80. “Even if a Druid leaves a Conclave later ... their base list remains the same.” Acceptance and Founder expressly replace it.
+
+**Agreed wording / implementation direction**
+
+“Leaving a Conclave does not itself change a Druid’s base evocation list. A Druid who purchases Acceptance or Founder replaces their base list as described in those abilities.” Retain the costs and innate restrictions.
+
+##### Review point 5 — Learning powerful evocations
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/evocations.html#learning-evocations))
+
+Powerful Evocations p22; Learning Evocations p23; List Design p21. Learning section says all evocations over 6 EP require a Chosen Field, while casting rule applies only to advanced evocations, and Conclave base lists expressly bypass that restriction.
+
+**Agreed wording / implementation direction**
+
+“Standard evocations may be learned irrespective of Field. Advanced evocations up to 6 EP may be learned irrespective of Field if published. Advanced evocations above 6 EP require a relevant Chosen Field to be learned and cast, except where the evocation is already on a Conclave's base list. Non-standard, unpublished evocations may only be learned from a Field the Druid holds.” Loner advanced evocations already on the base list remain uncastable above 6 EP until a relevant Field is obtained. Preserve bracket restrictions and item exception.
+
+##### Review point 6 — Manufacture Earthpower Talismans
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/druid_skills.html#earthpower-talismans))
+
+Earthpower Talismans p19; class skills tables. Druid, High Druid and Forest Guardian gain manufacture at 8th, but it is missing from their skill progression tables.
+
+**Agreed wording / implementation direction**
+
+Add “Manufacture Earthpower Talismans” as an 8th-level ability for all three. Retain the 70%, costs, weekly limit, standard-evocation restriction and activation mechanics.
+
+##### Review point 7 — Total Heal capping
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/evocations.html#total-heal-capping))
+
+Total Heal Capping p23; Slow Healing p56. “Innates of the Druidic Total Heal Evocation counts as one innate, the Slow Healing Evocation counts as ½ a total heal” — ambiguous whether cast from EP or only innate counts.
+
+**Agreed wording / implementation direction**
+
+“Druidic classes use the total heal cap of a second-class priest. Each innate of Druidic Total Heal counts as one total heal towards the cap; each innate of Slow Healing counts as half a total heal towards the cap.” the cap is on innates, not ordinary EP casting.
+
+##### Review point 8 — Neutrality to Animals metadata
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#neutrality-to-animals))
+
+Neutrality to Animals, p27; Neutrality to Plants p28; Appendix Two pp110–114. Range, duration and Fields are missing. The equivalent plant evocation and three Field lists establish the missing information.
+
+**Agreed wording / implementation direction**
+
+Restore Range: Self; Duration: 5 minutes; Fields: Winter, Forests, Father of the World. Retain level 4, verbal and existing effects.
+
+##### Review point 9 — Predict Weather fields
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#predict-weather))
+
+Predict Weather p24; all four season Field lists pp112–113; 17.4 full evocation reference table. Spell entry lists Skies and Keeper of the Winds only; all four seasonal lists include it and 17.4 reference table says All seasons.
+
+**Agreed wording / implementation direction**
+
+Add Spring, Summer, Autumn and Winter to the entry's existing Fields; no change to other metadata.
+
+##### Review point 10 — Warping and Warping Touch
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#warping))
+
+Warping p25 and Warping Touch p35; Expertise Warping p83; Wizard Warp (Touch) p43. Standard Druid Warping does not expressly restrict the object to non-supernatural wood, but Expertise Warping expressly adds ability to affect supernatural wood. Volume is less than 27 cubic feet versus Wizard's 27 cubic feet.
+
+**Agreed wording / implementation direction**
+
+Both Druid versions: “Warps one normal wooden object of up to 27 cubic feet in volume. The object becomes useless but may be restored by a reshaping effect. Supernatural wooden objects cannot be affected unless the ability explicitly permits this.” Preserve distinct range, Earthpower and duration, and Expertise's temporary exception.
+
+##### Review point 11 — Camouflage
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#camouflage))
+
+Camouflage p26; Expertise Camouflage p83. Touch evocation but wording about being observed casting refers to the caster, not the recipient.
+
+**Agreed wording / implementation direction**
+
+“If the recipient is observed becoming camouflaged, the observer may continue to attack them as they know where the recipient is. The effect ends if the recipient moves away from the cover, moves (unless an ability permits it), or casts another evocation.” Preserve natural vegetation restriction and explicit enhancements; decide separately whether non-evocation powers or attacks should break it if desired.
+
+##### Review point 12 — Animated Trees
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#animate-small-tree))
+
+Animate Small/Medium/Large Tree pp29–31; Distancing Combat (Evolution Classes p18). Attacks are unarmed/branches; inconsistent with current treatment of weapon phys-reps for comparable summoned creatures.
+
+**Agreed wording / implementation direction**
+
+Animated trees use appropriate O-class weapon phys-reps representing branches; their normal attacks remain unarmed for Distancing Combat and other relevant rules. Retain damage grades and stat blocks. This wording follows the elemental/undead approach without assuming weapon attacks have the same mechanical classification.
+
+##### Review point 13 — Neutrality breach restrictions
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/standard_evocations.html#neutrality-to-animals))
+
+Neutrality to Animals/Plants pp27–28; Expertise Neutrality Evocations p81; Protectors Talisman p74. Base evocations refer to caster, but abilities allow casting on another person. Unclear who suffers the one-year recast restriction.
+
+**Agreed wording / implementation direction**
+
+Replace caster with recipient for the attack restriction: “If the recipient attacks an animal/plant while benefiting from this evocation, the effect is broken and that recipient cannot benefit from this evocation for one year (real time).” Preserve the Protectors Talisman's explicit permanent penalty. attacking a plant or animal only breaks the corresponding neutrality.
+
+##### Review point 14 — Handfire
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#handfire))
+
+Handfire p33. Range 10 feet, but description limits flame to 6 feet from caster.
+
+**Agreed wording / implementation direction**
+
+Set range to 6 feet, consistent with the detailed description; retain concentration for moving the flame and failure on running, fighting or casting.
+
+##### Review point 15 — Hasten Venom
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#hasten-venom))
+
+Hasten Venom p33; Poison Facility (At the Sharp End p31). Gesture is “cut palm” while weapon is the target; effect references Poison Facility, which only accelerates blade venom on critical locations and when used by applier. Hasten Venom explicitly says any poison applied to the targeted weapon.
+
+**Agreed wording / implementation direction**
+
+Gesture: mime cutting own palm (never actually cut), then touch weapon. Retain 3 points in-game self-damage. A damaging poisoned blow delivered with that weapon during the 5-minute duration takes effect after 5 seconds, irrespective of location or wielding character. Remove misleading “as if Poison Facility” comparison, unless the restriction to critical locations or applier is intended.
+
+##### Review point 16 — Corroding Touch and Corrosion
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#corroding-touch))
+
+Corroding Touch p33; Corrosion p35; agreed D10 Warping. Both have a volume limit of less than 27 cubic feet, which differs from the now-agreed Warping limit. Corroding Touch prerequisite field is blank.
+
+**Agreed wording / implementation direction**
+
+Align to “one normal ferrous object of up to 27 cubic feet in volume”; set Corroding Touch prerequisite to None. Retain irreparable destruction and normal ferrous object restriction.
+
+##### Review point 17 — Natural Brew
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#natural-brew))
+
+Natural Brew p36; Lesser Water of Life p34; Greater Water of Life p38. Prerequisite “Water of Life” does not correspond exactly to any named evocation.
+
+**Agreed wording / implementation direction**
+
+Set prerequisite to Lesser Water of Life (Greater Water of Life itself requires Lesser Water of Life). Retain all existing potion and curing rules.
+
+##### Review point 18 — Greater Water of Life
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#greater-water-of-life))
+
+Greater Water of Life p38; Basic Handbook, Potions and poisons p13. 100 ml of liquid produces four potions, but core rule requires 50 ml per dose.
+
+**Agreed wording / implementation direction**
+
+Change physical liquid requirement to 200 ml for four 6 TBLP potions; retain level, casting cost, number of doses and 30-second duration.
+
+##### Review point 19 — Slumber of the Trees
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#slumber-of-the-trees))
+
+Slumber of the Trees p39. Range 10 feet, point gesture, effect takes place immediately, but final line says “Hangs on hand 30 seconds”.
+
+**Agreed wording / implementation direction**
+
+retain 10-foot range and point gesture; delete hanging-on-hand clause. Effect lasts 5 minutes, with existing variable EP cost and immunity to Sleep.
+
+##### Review point 20 — Wind Walk
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#wind-walk-self))
+
+Wind Walk (Self) p40; Wind Walk (Other) p44; Basic Handbook, Movement by Mystic Means p31. Refers players to forums for flying rules, which are now in the core book.
+
+**Agreed wording / implementation direction**
+
+Replace forum reference with cross-reference to Basic Handbook, Movement by Mystic Means. Preserve existing flight and load limitations for both versions.
+
+##### Review point 21 — Life’s Memories
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#life-s-memories))
+
+Life's Memories p36. 24-hour duration for own equipment, 5 minutes for another's equipment; says duration “drops to 5 minutes” when someone else uses a Druid's weapon, but does not say when that time begins.
+
+**Agreed wording / implementation direction**
+
+If another person uses the protected equipment for more than five minutes, the evocation ends. Brief use by another person does not by itself reduce its normal duration. Retain the existing 24-hour duration on the Druid’s own equipment and 5-minute duration when cast on another person’s equipment; do not specify cumulative versus continuous use without a further decision.
+
+##### Review point 22 — Calm Animals
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#calm-animals))
+
+Calm Animals p41. Target may be a natural animal of up to caster's level; entire group is affected but individual maximum not stated.
+
+**Agreed wording / implementation direction**
+
+Clarify that only members of the group present at casting whose own resistance level is no greater than caster's level are affected; retain group effect and termination on threatening behaviour.
+
+##### Review point 23 — Lost in the Crowd
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#lost-in-the-crowd))
+
+Lost in the Crowd p42. Immunity to information effects “unless the user is within Line of Sight” is ambiguous as to whose line of sight.
+
+**Agreed wording / implementation direction**
+
+“The recipient is immune to informational effects unless the character using the informational effect has line of sight to the recipient.” Existing urban-only limitation remains.
+
+##### Review point 24 — Spider’s Silk
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#spider-s-silk))
+
+Spider's Silk p43; Climber, At the Sharp End p23. Grants climbing in a manner similar to Climber, which is a skill providing limited innates per level, unlike a 5-minute evocation.
+
+**Agreed wording / implementation direction**
+
+Clarify that the recipient may use Assisted Climb for the entire duration, without expending innates, subject to its normal movement and limb-contact restrictions; vertical, not overhanging surfaces, no ceilings unless explicitly permitted. Retain Sixth Sense and DAC exemption.
+
+##### Review point 25 — Oaken Spear
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#oaken-spear))
+
+Oaken Spear p50; Ensnare p25. Prerequisite is Entangle, which is not a named Druid evocation.
+
+**Agreed wording / implementation direction**
+
+Replace with Ensnare. Retain range, physical thrown-weapon effect, damage and immunities.
+
+##### Review point 26 — Life Bloom
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#life-bloom))
+
+Life Bloom p49. No explicit statement that the spark of life is expended after triggering; could imply repeated automatic healing for a full hour.
+
+**Agreed wording / implementation direction**
+
+“The first time during the duration that the recipient falls to 0 or less TBLP or a location falls to 0 or less, they receive the benefits of a Druidic Heal and this evocation ends.” Retain after-damage timing (including death limitation).
+
+##### Review point 27 — Soothe Wounds
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#soothe-wounds))
+
+Soothe Wounds p46; Recover Permanent Damage, Evolution Classes p16. Permanent damage becomes healable, but for a character who can sleep off permanent damage “all such damage is alleviated” is unclear.
+
+**Agreed wording / implementation direction**
+
+remove permanent nature of all applicable damage, but still require healing. Preserve the on-adventure restriction and normal 36/36 allowance.
+
+##### Review point 28 — Rising Sap
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#rising-sap))
+
+Rising Sap p51; Regenerative Elixir, At the Sharp End p57. Calls itself equivalent to Regenerative Elixir, but explicitly imposes half-effect flesh-and-blood healing only for the hour after expiration; potion imposes a penalty during and after.
+
+**Agreed wording / implementation direction**
+
+Keep the explicit Rising Sap mechanic distinct: half-effect from all flesh-and-blood healing for the hour AFTER expiry only, not during. Remove blanket equivalence, say it grants regeneration as described, not a potion. Correct potion name in cross-reference.
+
+##### Review point 29 — Stout Branches attacks
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#stout-branches))
+
+Stout Branches p46; agreed D12; Cudgel p27. Treants now use O-class phys-reps under D12 while mechanically striking unarmed; Stout Branches changes attacks to O-class.
+
+**Agreed wording / implementation direction**
+
+Clarify that when enhanced they retain physical branch representations but mechanically strike as O-class, rather than unarmed, so relevant O-class Distancing reductions apply instead. Retain +1 damage grade, Earthpower enhancement and all stats.
+
+##### Review point 30 — Grand Howl
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#grand-howl))
+
+Grand Howl p53; main reference table p62; Forests p110; Horned Man p114. Description lists Level 8/8, but appears in the 7 EP group and all three reference lists show 7.
+
+**Agreed wording / implementation direction**
+
+change description to 7th level/7 EP, matching three reference tables and placement. Preserve subsequent 2 EP howls.
+
+##### Review point 31 — Tiger’s Prowl and Puma’s Speed
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/evocations_by_field.html#terrain~2))
+
+Tiger's Prowl p56 and Forests p110; Puma's Speed p46 and Horned Man p114. Forests lists Tiger's Prowl 7 instead of 8; Horned Man lists Puma's Speed 6 instead of 5. Main reference table and corresponding other Field entries agree with the detailed evocations.
+
+**Agreed wording / implementation direction**
+
+Correct Forests to Tiger's Prowl (8) and Horned Man to Puma's Speed (5). No mechanical changes.
+
+##### Review point 32 — Stout Branches fields
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#stout-branches))
+
+Stout Branches p46; main reference table p62; Summer p112. Detailed Fields omit Summer but main table and Summer appendix include it.
+
+**Agreed wording / implementation direction**
+
+Add Summer to detailed entry, so Summer, Forests, Father of the World. Retain D29.
+
+##### Review point 33 — Regrowth and Druidic Total Heal prerequisites
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#regrowth))
+
+Regrowth p54; Druidic Total Heal p57. Both use abbreviated non-exact prerequisite names “Greater Druidic or Slow Heal”.
+
+**Agreed wording / implementation direction**
+
+Replace in both with “Greater Druidic Heal or Slow Healing”.
+
+##### Review point 34 — Druidic Total Heal preparation
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#druidic-total-heal))
+
+Druidic Total Heal p57; priestly Total Heal, Words From Above p32. “Fully if prepped for 30 seconds” does not specify which participants or preparation conditions.
+
+**Agreed wording / implementation direction**
+
+Explicitly require both caster and recipient to spend 30 seconds in calm preparation, neither in combat, before casting for full healing. Otherwise 72 TBLP and 72 locational damage. Preserve flesh-and-blood eligibility and existing innate cap.
+
+##### Review point 35 — Meld With Earth
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#meld-with-earth))
+
+Meld With Earth p53; Release Own Earthpower p78. Meld says caster cannot end early, while Release Own Earthpower generally permits releasing non-permanent/instant evocations.
+
+**Agreed wording / implementation direction**
+
+Clarify that Meld With Earth cannot be voluntarily ended early by the caster, including by Release Own Earthpower. Preserve explicit exception allowing Recognise Earthpower to reveal presence.
+
+##### Review point 36 — Breath of Life
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#breath-of-life))
+
+Breath of Life p57; Restore Life, Words From Above p34. Similar to Restore Life but does not state the starting life points or whether successful casting drains a level from the Druid.
+
+**Agreed wording / implementation direction**
+
+Establish that recipient returns at 7 TBLP/1 per location, fully heals after 5 minutes restful in area as stated; retain 10% on-adventure/20% later and all alignments. caster also temporarily loses one level of casting and resistance for one hour, consistent with shared level-loss rules. Do not import spiritual-specific ritual requirements.
+
+##### Review point 37 — Envenom
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#envenom))
+
+Envenom p52; Basic Handbook, Potions and poisons p13; Serpent Talisman p69. First blow every 30 seconds inflicts BV6, but core blade venom requires a damaging blow (not only bruising).
+
+**Agreed wording / implementation direction**
+
+Explicitly state the first damaging blow from the affected weapon in each 30-second interval inflicts BV6; a blow causing only bruising does not discharge/apply venom. Preserve Serpent Talisman's 10-second interval.
+
+##### Review point 38 — Natural Death
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/advanced_evocations.html#natural-death))
+
+Natural Death p58. Uses “36 points of EP healing” in one clause and “36 points of Druidic Healing” in another; unclear whether several castings may accumulate.
+
+**Agreed wording / implementation direction**
+
+Clarify that 36 TBLP of Earthpower healing received during the five-minute duration, cumulatively, ends the evocation and prevents death, regardless of whether target succumbed to catalepsy. Preserve resistance to Touch of Death and exceptions to incapacitation.
+
+##### Review point 39 — Spring and Autumn Talismans
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#spring-talisman))
+
+Spring and Autumn Talismans p66; standard and advanced evocation titles. Spring requires “Talk to Plants” and “Control Plants”; Autumn requires “Warping (Touch)”. Names do not match entries.
+
+**Agreed wording / implementation direction**
+
+Use exact canonical titles: Speak With Plants, Control Plant, Neutrality to Plants; Warping Touch and Warping. Preserve prerequisites, rates and free castings.
+
+##### Review point 40 — Bear Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#bear-talisman))
+
+Bear Talisman p69. “May not enter any bracket other than warrior” reads as excluding the Druid bracket that is required to purchase it.
+
+**Agreed wording / implementation direction**
+
+“The character may not enter a bracket other than Druid or Warrior.” This is a restriction on multiclassing, not removal of their original Druid bracket. Retain availability Forest Guardian/Druid, cost and warrior purchase permissions.
+
+##### Review point 41 — Birch Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#birch-talisman))
+
+Birch Talisman p67; Cudgel p27. Cudgel states anyone benefiting from a permanent Cudgel through a post-8th ability must be able to cast it. Birch does not repeat this.
+
+**Agreed wording / implementation direction**
+
+Explicitly require the ability to cast Cudgel in order to purchase/benefit from Birch. Preserve the single mundane wooden weapon, switchable during day, and cost.
+
+##### Review point 42 — Oak Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#oak-talisman))
+
+Oak Talisman p67; Weathered Bark p40. Allows two Barkskins, and stacking Weathered Barks, but does not clearly state whether one of each is allowed or whether two of each can stack.
+
+**Agreed wording / implementation direction**
+
+Clarify maximum of two total applicable protective evocations at any one time on self (two Barkskins, two Weathered Barks, or one of each); only one may be permanent. Retain all other restrictions.
+
+##### Review point 43 — Serpent Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#serpent-talisman))
+
+Serpent Talisman p69; Lesser/Greater Water of Spite p34/38; Basic Handbook p13; agreed D18 and D37. Produces double the doses of venom, while base spell requires 50ml for a single dose; core phys-rep rule 50ml per dose.
+
+**Agreed wording / implementation direction**
+
+Require 100ml of represented liquid for two doses (50ml per dose), with no increase in EP cost; Envenom first damaging blow each 10 seconds as per D37.
+
+##### Review point 44 — Tundra Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#tundra-talisman))
+
+Tundra Talisman p72; Desert p72; Cavern p72. Tundra prohibits Desert or Cavern but the other two entries have no reciprocal exclusion.
+
+**Agreed wording / implementation direction**
+
+Make restrictions reciprocal: a character with Tundra may not acquire Desert or Cavern, and neither Desert nor Cavern holders may acquire Tundra. Desert and Cavern not mutually exclusive.
+
+##### Review point 45 — Ainesford Weaver Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#ainesford-weaver-talisman))
+
+Ainesford Weaver Talisman p73; At the Sharp End Poison batch table p99 and Poison Facility p31. Three batches/week but unclear size, and Poison Facility normally requires Make Poison.
+
+**Agreed wording / implementation direction**
+
+Explicitly three batches total per week of BV6 or IV6 in any mix, each up to 3 doses (9 doses maximum, 250G per dose, guaranteed success). Poison Facility functions without the separate Make Poison skill due to this talisman; preserve all its normal usage restrictions.
+
+##### Review point 46 — Sun Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#sun-talisman))
+
+Sun Talisman p72; Handfire p33; agreed D14. Sun makes Handfire 15 min, extends range to 20ft and removes concentration, but unclear whether running/fighting/casting still ends it.
+
+**Agreed wording / implementation direction**
+
+running, fighting or casting no longer ends enhanced Handfire, as it does not require concentration; retain 20ft range and 15min duration.
+
+##### Review point 47 — Warden of the Seasons
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#warden-of-the-seasons-talisman))
+
+Warden of the Seasons Talisman p73; Spring/Autumn/Summer/Winter Talismans p66. Gains seasonal talisman benefits, but unclear whether must possess Spring and Autumn prerequisites to buy Warden, or whether all relevant spells are granted.
+
+**Agreed wording / implementation direction**
+
+No need to own all seasonal prerequisites to purchase Warden; to benefit from each seasonal talisman, meet that talisman's prerequisites. Only Summer expressly grants Dawn's Light, and only when applicable. No automatic grants of other evocations.
+
+##### Review point 48 — Dolphin Talisman
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/talismans.html#dolphin-talisman))
+
+Dolphin Talisman p70; Wizards Grimoire Walk on or through Water p50–51. Refers to green glyph Walk Through Water but no full duration/range metadata, even though evocation has self and other versions.
+
+**Agreed wording / implementation direction**
+
+Explicitly use the through-water part of the published Green spell (5 minutes; self or touch to Joined recipient; 2/4 EP), not its separate walk-on-water effect. Retain River Field and permanent aquatic freedom.
+
+##### Review point 49 — Chosen Field
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#table-1-0pts))
+
+Chosen Field, Table 1 p76; Fields p20. “All three ... within the same Learning or all three ... from different Learnings” does not explicitly address the second purchase.
+
+**Agreed wording / implementation direction**
+
+A character may choose up to three Fields, either all within one Learning or no more than one from each Learning. The restriction applies at each purchase. No change to the 40-point cost or non-stacking EP discount.
+
+##### Review point 50 — Improved Tell Wounds and Practiced Eye
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#table-7-650pts))
+
+Practiced Eye, Table 1 p76; Improved Tell Wounds, Table 7 p88. Both reduce Tell Wounds examination to 2 seconds. Practiced Eye also covers Tell Poison and Tell Disease and is available earlier.
+
+**Agreed wording / implementation direction**
+
+Clarify that Improved Tell Wounds is an alternative cheaper purchase, not an upgrade to Practiced Eye; cannot buy both for a further reduction. If a character already has Improved Tell Wounds, allow upgrading to Practiced Eye for the 10-point difference.
+
+##### Review point 51 — Expertise Speak to Plants
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#table-1-0pts))
+
+Expertise Speak to Plants, Table 1 p84; Speak With Plants p27. Its description names the Speak to Animals evocation but grants communication with plants.
+
+**Agreed wording / implementation direction**
+
+Correct the trigger to Speak With Plants; likewise standardise the heading and animal equivalent to Speak With Plants and Speak With Animals. Preserve the 20-point cost, Field and innate limits.
+
+##### Review point 52 — Barkskin Permanence
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#table-8-1000pts))
+
+Empowered Barkskin, Table 1 p78; Barkskin Permanence, Table 8 p91; Expertise Barkskin, Table 1 p83. Earlier High Druid ability makes standard, unenhanced Barkskins permanent; later Any ability omits “standard, unenhanced.”
+
+**Agreed wording / implementation direction**
+
+Both permanence abilities apply only to standard, unenhanced Barkskin, with the existing check-in countersignature. High Druids retain earlier access; later purchase confers no extra effect if already owned. Oak Talisman D42 remains an explicit stacking exception.
+
+##### Review point 53 — Zero EP casting
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#notes))
+
+Post-8th Notes p75; No Damage Casting Table 2 p85; Joining p32; Child of the Rivers p101–102; Disciple of Keeper of the Winds p103–104. The blanket minimum of 1 EP conflicts with specifically authorised 0 EP castings. No Damage Casting also specifies 4 TBLP for 0 EP, although Joining expressly costs 1 TBLP.
+
+**Agreed wording / implementation direction**
+
+General reductions have a minimum of 1 EP unless an ability expressly authorises a 0 EP casting. Explicit life costs take precedence (e.g. Joining 1, Create Water 1 irreducible, and the specified Wind Walk cost); otherwise preserve the published no-damage-casting rule of 4 TBLP for 0 EP. No new cost-free casting introduced.
+
+##### Review point 54 — Familiar
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#table-4-275pts))
+
+Familiar, Table 4 p86; Neutrality to Animals p27; Animal Ally, Table 3 p86. Familiar grants permanent neutrality to a selected animal type without repeating the usual requirement to be able to cast Neutrality to Animals.
+
+**Agreed wording / implementation direction**
+
+Require the ability to cast Neutrality to Animals to gain the permanent neutrality component of Familiar. The agreed D13 breach rule applies to the relevant animal neutrality; preserve the communication benefit and Familiar Symbolism.
+
+##### Review point 55 — Field Devotion
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/post_8th.html#table-8-1000pts))
+
+Field Devotion, Table 8 p91; Advocate of Field, Table 9 p93; Learn Innates p78; stage 3 status abilities pp98–105. “Innates of other evocations are now bought at the higher EP cost” is unclear; reductions dependent on target are expressly restricted but temporary free-casting benefits are not distinguished.
+
+**Agreed wording / implementation direction**
+
+Price eligible innates using the regular reduced EP cost for the relevant Field or other agreed standing discount; if it is target-conditional, the innate is restricted to those targets. Other innates use their applicable normal or increased EP cost, including Advocacy surcharge. One-off free castings do not reduce innate purchase prices. Field Devotion does not itself extend the set of learnable innates or stack with points discounts, except where status explicitly permits it.
+
+##### Review point 56 — Servant of Primus
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/status.html#servant-of-primus))
+
+Druidic Status opening p98; Servant of Primus p105; Fields p20. All statuses require Chosen of the relevant Field, but Primus is not a named Field.
+
+**Agreed wording / implementation direction**
+
+Servant of Primus requires at least one Chosen Field of the character's choice rather than a nonexistent Primus Field. Retain 1st-class eligibility and all other benefits and drawbacks.
+
+##### Review point 57 — Conclave list costs and titles
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/conclaves.html#appendix-one-conclaves))
+
+Appendix One pp106–109; Slumber of the Trees p39; Cat’s Grace p37; Neutrality p27–28; Wind Walk p40/44; Oak Nature p50; Toughen Hide p51. Wardens list Slumber of the Trees as 4, Custodians list Cat’s Grace as 4, Protectors and Imperial Nature list both neutralities as 3. Some evocation titles are inconsistent.
+
+**Agreed wording / implementation direction**
+
+correct to published base costs (Slumber 3, Cat’s Grace 3, both Neutralities 4), unless an original approved Conclave list expressly grants a variant. Standardise Wind Walk (Self) at level 3, Oak Nature, Toughen Hide and Wolf’s Howl; verify original Conclave list and totals before applying changes.
+
+##### Review point 58 — Invisibility to Plants
+
+**Current wording / field** ([Published source](https://christiffer.github.io/labyrinthe_books/druids-way/conclaves.html#the-protectors))
+
+The Protectors and Imperial Nature, Appendix One pp108–109. Both list Invisibility to Plants (3), but no evocation write-up appears in the published connector; title search only finds the Conclave lists.
+
+**Agreed wording / implementation direction**
+
+Check original source/approved Almanac for the missing definition. If present, restore it verbatim. If genuinely missing, Richard has agreed to introduce a new 3 EP Self, 5-minute analogue of Invisibility to Animals applying to plants, rather than silently deleting or substituting it. No invented historical wording.
+
+**Cross-book reconciliation and source checks:** NR-0053 already specifies Tell Wounds at one inch; retain its existing cross-book wording. NR-0050 supplies shared Recognise Earthpower susceptibility; NR-0028 relocates Woven Robes; NR-0037 and NR-0038 cover Pure Meditation and Tripled Meditation; NR-0059, NR-0063 and NR-0072 cover Breeze, Salmon Leap and Flame Shower. Apply the master thresholds in NR-0084 point 31. Reconcile NR-0054/NR-0055 (meditation), NR-0049 (Perception and Supernatural Perception), tribal calculations from NR-0082 and Leywalker/advanced classes from NR-0086; do not duplicate those entries. Apply the shared Cure Disease and level-loss rules; cross-check Ancient Folk Druid NR-0043 against the subsequent Races review. Prior 17.4 proof contains Verdant Grove, Eternal Earth and The Unending Web not exposed in the 26.12.18 index; confirm actual repository and approved Almanac source before restoring entries or changing their provenance. Verify original Conclave-specific variants and the Ogham illustrations before publication. Invisibility to Plants is conditionally agreed as a new 3 EP, Self, five-minute counterpart to the animal evocation only if the original definition cannot be recovered; verify source first and distinguish new wording from historical material. All D01–D58 have reviewer agreement; formal Club approval, canonical integration and release remain pending.
 
 ### En-Garde
 

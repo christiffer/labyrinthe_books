@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.38 · January 2027**
+**Working draft 0.39 · January 2027**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -114,7 +114,7 @@ Eighty-eight draft proposals await review.
 | NR-0041 | Undead – Wraith | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0042 | Angel of Mercy | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0043 | Ancient Folk Druid | Evolution (Races) / The Druids Way | Draft | 1 | Pending | — |
-| NR-0044 | Damage Reductions: Changes for 2027 | En-Garde | Draft | 1 | Pending | — |
+| NR-0044 | Damage Reductions: Changes for 2027 | En-Garde; Evolution (Races); Basic Handbook | Draft | 2 | Pending | — |
 | NR-0045 | Upper Arm Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0046 | Foreleg Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0047 | Accuracy | En-Garde | Draft | 3 | Pending | — |
@@ -159,6 +159,7 @@ Eighty-eight draft proposals await review.
 | NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 2 | Pending | — |
 | NR-0087 | Druid’s Way review (31 December) | The Druids Way; cross-book | Draft | 1 | Pending | — |
 | NR-0088 | Standardised book covers, class subtitles and World of Primus numbering | Series-wide presentation | Draft | 1 | Pending | — |
+| NR-0089 | Evolution (Races) review (31 December–1 January) | Evolution (Races); cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -204,6 +205,8 @@ The following sections match all 18 book folders in the repository's current boo
 ### Basic Handbook
 
 Target: `books/basic-handbook/`
+
+**Evolution (Races) review cross-references — NR-0089:** Racial appearance and make-up (33), standard Level Drain (45), weapon/DAC clarifications (10–12, 21), and shared damage reduction rule NR-0044 revision 2 (75, 99).
 
 **Cross-book distinction — dungeon thresholds and purchase tables:** Dungeon thresholds are the maximum character points for an advertised adventure: 8th, 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000 and 15,000 points; No Max (no upper points limit) is also an established dungeon category. The 8th category is for 8th-level characters with no post-8th points. Purchase tables instead specify the minimum post-8th points needed to buy abilities. See NR-0084 review point 31 for the separate purchase-table requirements and cross-book alignment.
 
@@ -264,6 +267,8 @@ If Touch of Death is cast using a snap-cast innate or any other method which sho
 ### Evolution (Classes)
 
 Target: `books/evolution-classes/`
+
+**Evolution (Races) review cross-references — NR-0089:** Standard Level Drain and immunity interplay (45; NR-0075 remains the master immunity purchase proposal), Half-spirit priest progression and costs (27–30, NR-0082 point 35).
 
 **Oraculum Insight review cross-references:** NR-0085 point 5 (Adept eligibility and level 3 exception); points 8, 37 and 39 where applicable.
 
@@ -1775,11 +1780,1164 @@ No existing Spiritless purchase. The general purchase is shown for comparison.
 
 ---
 
+#### NR-0089 — Evolution (Races) review (31 December 2026–1 January 2027)
+
+**Draft · Revision 1 · Consolidated racial rules, regional races, social status, post-8th abilities and Multi-Race review.** Reviewer: Richard Craig, 31 December 2026–1 January 2027. Source: *Races-Review-Notes-v1.md*, Library version 27; all 108 numbered decisions agreed, including explicit final corrections and agreed-by-omission recommendations. Published baseline edition 26.12.18; editable main baseline `e2cb67f22874bef499e0c6d3fadd9efe657b8d56`. Regional material is from editable main/Almanac imports, not necessarily in the published edition. Reviewer agreement is not formal Labyrinthe Club approval. The agreed directions supersede rejected alternatives; only affected passages or fields are shown. Retain all unaffected costs, uses, thresholds, prerequisites, eligibility and exceptions. No general cost rebalance was requested. Do not duplicate existing proposals or already-integrated source changes.
+
+##### Review point 1 — Halfling — mana
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html))
+
+Source: chapters/races/halflings.typ; published p10. Cross-check chapters/races/dwarves.typ.
+Current: “The exception to this is that should they enter the wizard bracket they only gain half their base mana (in a similar manner to a Dwarf).”
+Compare Dwarves: “Dwarven wizards only gain half the mana after calculations, for example +10 mana would provide +5.”
+
+**Agreed wording / implementation direction**
+
+“The exception to this is that should they enter the wizard bracket, they only gain half their mana after calculations, in the same manner as a Dwarf.”
+
+##### Review point 2 — Ratfolk — compulsory clan
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html))
+
+Source: chapters/races/ratfolk.typ, introductory and Clans paragraphs.
+Current: “All Ratfolk must choose a Breed, and they may choose a Clan from those listed below.” Later: “When choosing to play a Ratfolk, you need to choose a Clan from which to have come.”
+
+**Agreed wording / implementation direction**
+
+“All Ratfolk must choose a Breed and a Clan from those listed below.”
+
+##### Review point 3 — Ancient Folk — elven pacts
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html))
+
+Source: chapters/races/ancient_folk.typ, Ward Pacts.
+Current: “May be any one of fire, air, earth, water, light, dark, drowe, winter, twilight or wood elves. Draves and Faeries may not be pacted, nor may Seasonal, Onyx or Jade Elves.”
+The list does not name Aquatic, Ebony, Ivory or Nebulaïc; the Alignment Restrictions table names all four. Confirm if “water” is the Aquatic Elf, and whether the other omissions are deliberate.
+
+**Agreed wording / implementation direction**
+
+Elvenkind — May be any one of fire, air, earth, water, light, dark, drowe, winter, twilight or wood elves. No other types of elf, Draves or Faeries may be pacted. Preserve the printed term water; do not introduce Aquatic as an additional option.
+
+##### Review point 4 — Elysians — self-defence
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html))
+
+Source: chapters/races/elysians.typ.
+Current: “They have a strong repugnance for violence, and will only cause direct harm to others in self-defence - if they willingly do so they gain no level or points for the adventure.”
+
+**Agreed wording / implementation direction**
+
+They have a strong repugnance for violence and will only cause direct harm to others in self-defence. If they willingly cause direct harm to others, even in self-defence, they gain no level or points for the adventure. Apply to Gielgood where their description incorporates Elysian restrictions.
+
+##### Review point 5 — Ratfolk — immunity to disease
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html))
+
+Source: chapters/races/ratfolk.typ, Breeds.
+Current: “Ratfolk are immune to the negative effects of disease, and will never die as a result of one; the Ratfolk can be diseased, they simply do not suffer disbenefits from being so.”
+
+**Agreed wording / implementation direction**
+
+Leave mechanic unchanged; clarify “Ratfolk may contract and carry diseases but suffer no negative effects from them, including death.” No assumption of ability to transmit a particular disease.
+
+##### Review point 6 — Dwarves — magical item limit
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/standard_races.html))
+
+Source: chapters/races/dwarves.typ.
+Current: “They can only utilise (battleboard) 3 magical items at a time unless they are within the wizard bracket.”
+
+**Agreed wording / implementation direction**
+
+They can only battleboard three magical items at a time, unless they are in the wizard bracket (including through multi-classing).
+
+##### Review point 7 — Leaving a tribe — permission
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: chapters/tribals.typ. Current: “it is not possible to leave a tribe without the permission of the Chief, Shaman, Witch Doctor and Druid, though there are certain spells and miracles that can remove this need.”
+
+**Agreed wording / implementation direction**
+
+“A tribal creature may not leave a tribe without the permission of each of the tribe’s existing Chief, Shaman, Witch Doctor and Druid, unless a spell or miracle removes this requirement.” No permission required from an office that is not occupied.
+
+##### Review point 8 — Skinning — shared rules
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: chapters/tribals/barbarians.typ, chapters/tribals/ogres.typ, data/races/tribals/troll.yaml; also Athfanal Armour Restrictions.
+Current: Barbarians “can skin monsters to use those skins as armour”; Ogres “gain the skill to make such armour at 3rd level”; Trolls explicitly have Skinning at 3rd level with 30 seconds examination, five minutes phys-repped skinning and max PAC 4 at referee discretion. Existing Troll rule already updated.
+
+**Agreed wording / implementation direction**
+
+Use the Troll Skinning description as the shared definition for everyone with Skinning; cross-reference for Barbarians, Ogres, Athfanal and other holders. Retain existing levels of access (Barbarians no specified level, Ogres/Trolls 3rd, Athfanal 6th).
+
+##### Review point 9 — Troll — regenerating severed limbs
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: data/races/tribals/troll.yaml.
+Current: “It cannot regenerate fire or spiritual damage however and neither can it regenerate once it is dead. Limbs will also regenerate if severed, after 12 hours.”
+
+**Agreed wording / implementation direction**
+
+Trolls cannot regenerate severed limbs. Delete the 12-hour limb-regeneration sentence. Preserve all ordinary regeneration restrictions, including fire/spiritual damage and no regeneration after death, subject to expressly published or separately proposed upgrades.
+
+##### Review point 10 — Goblin — weapon restrictions
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: data/races/tribals/goblin.yaml; Basic Handbook Weapon Skills (https://christiffer.github.io/labyrinthe_books/basic-handbook/game_system.html#weapon-skills).
+Current: “Goblins are also too small and physically weak to wield two-handed weapons, including bastard-length, or even a weapon in either hand - they do not gain B or E skill as they normally would from their class, and may not use bastard weapons in one hand. They can use shields as normal.”
+
+**Agreed wording / implementation direction**
+
+“Goblins may not wield two-handed or bastard-length weapons, use a weapon in each hand, or use E-class weapon skill. They do not gain B or E weapon skill from their class and may use shields as normal.” This makes it explicit that one-handed weapons are permitted.
+
+##### Review point 11 — Goblin — doubling DAC when fleeing
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: data/races/tribals/goblin.yaml; Basic Handbook Armour Class (AC).
+Current: “at second they gain double DAC whilst in full retreat, performing no action other than fleeing.”
+
+**Agreed wording / implementation direction**
+
+“Whilst in full retreat, performing no action other than fleeing, double their applicable DAC, subject to their normal Max AC.” This includes racial and class DAC and retains ordinary Max AC rules.
+
+##### Review point 12 — Orc — light penalties
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: data/races/tribals/orc.yaml.
+Current: “They suffer DAC penalties (or bonuses) as follows” then labels modifiers -2 AC, -1 AC, normal, +1 AC.
+
+**Agreed wording / implementation direction**
+
+Replace the four AC modifier labels with DAC, retaining their values. These penalties may reduce an Orc’s DAC below zero.
+
+##### Review point 13 — Farfolk — tribal power users
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: data/races/farfolk.yaml.
+Current: “Farfolk are tribal, but may not have a Shaman or a Witch Doctor.” Later: “The only classes available to Farfolk are Warriors (Raiders), Pathfinders (Travellers), and Awakeners.”
+
+**Agreed wording / implementation direction**
+
+“Farfolk are tribal, but their Reeds may not have a Shaman, Witch Doctor or Druid.” Awakeners serve the role described in their class entry.
+
+##### Review point 14 — Farfolk Awakeners — neuronic development tables
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/tribals.html))
+
+Source: data/races/farfolk.yaml, text/farfolk_neuronics.md; Oraculum Insight Awakener (https://christiffer.github.io/labyrinthe_books/oraculum-insight/classes.html#awakener).
+Current: Races — “Farfolk of any class may skip some abilities on the active and passive neuronics trees, and buy others at reduced cost ... These tables replace the standard active and passive neuronics trees for Farfolk.” Oraculum — “These tables replace the standard active and passive neuronics trees for Awakeners.”
+
+**Agreed wording / implementation direction**
+
+Farfolk Awakeners may purchase from both their racial and Awakener class neuronic development trees, observing the prerequisites and purchase order of each tree. They remain unable to use Mind Bar (NR-0085). Apply to both Evolution (Races) and Oraculum Insight.
+
+##### Review point 15 — Lembas — manufacturing allowance
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “They may make as many Lembas as they have levels.” No time period is given. At the Sharp End's separate Lembas potion recipe explicitly supplements the racial allowance, but does not set its frequency.
+
+**Agreed wording / implementation direction**
+
+“They may manufacture a number of Lembas equal to their character level per week.” Retain Make Lembas +1/+2 upgrades and separate potion-making rules.
+
+##### Review point 16 — Elven enchanted equipment — scope
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “All equipment used by elves must be specially constructed and enchanted.”
+
+**Agreed wording / implementation direction**
+
+All weapons, armour and shields used by elves must be specially constructed and enchanted. Ordinary mundane items, tools and consumables are not subject to this restriction. Retain the existing construction cost and enchantment rules; retain the express Magical Radiance exception.
+
+##### Review point 17 — Elven bodies and Dispel Magic
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “A Dispel ‘n’ spell when cast at an Elf reduces its total body life points by 2 times ‘n’ ... to which MAC does not apply.”
+Grimoire Dispels: dispels can be directed at an Elf regardless of other spells on the target but are stopped by a passive dispel of the same level or higher; Dispel Magic targets the specific spell named.
+
+**Agreed wording / implementation direction**
+
+“A Dispel Magic directed at the Elf's body inflicts twice the dispel level in TBLP damage, ignoring MAC. It does not remove other active spells. A passive Dispel can intercept it in the usual manner.” Preserve the existing half-max-TBLP body spell rule and existing dispel restrictions.
+
+##### Review point 18 — Winter Elf — Javelin of Ice
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “This has a range of 20' and does 8 hits to a monster or 24/4 points of damage to a character.”
+Grimoire Javelin of Ice (https://christiffer.github.io/labyrinthe_books/wizards-grimoire/advanced_grimoire.html#javelin-of-ice): explicitly 24/4 magical cold damage, MAC stops 6/1 per point.
+
+**Agreed wording / implementation direction**
+
+“This has a range of 20 feet and inflicts 8 hits on a monster or 24/4 magical cold damage on a character, to which MAC and applicable cold resistance apply.” Seasonal Elf version follows the same description.
+
+##### Review point 19 — Winter Elf — Skinning level
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “Winter Elves also gain the Skinning ability, but the only fur they will wear is that of bugbears.” No level is specified.
+
+**Agreed wording / implementation direction**
+
+Winter Elves gain Skinning at 1st level. Use the shared Skinning rules (point 8); retain the bugbear-only fur restriction and other normal armour eligibility.
+
+##### Review point 20 — Seasonal Elf — winter cold immunity
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Winter Elf: “Immunity to all forms of cold which is not subject to dispel.”
+Seasonal Elf winter, level 3: “Immunity to all forms of cold.”
+
+**Agreed wording / implementation direction**
+
+Explicitly state Seasonal Elf winter immunity is also not subject to dispel.
+
+##### Review point 21 — Drowe — daylight penalty
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “Drowe hate daylight and suffer a -2 reduction to their armour class in it.”
+
+**Agreed wording / implementation direction**
+
+Drowe suffer a −2 penalty to DAC in daylight. This may reduce their DAC below zero.
+
+##### Review point 22 — Aquatic Elf — Vanish
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: 6th level “Vanish 1/day”.
+Grimoire Vanish (https://christiffer.github.io/labyrinthe_books/wizards-grimoire/elemental_spells.html#vanish) targets a non-living object without a spirit; Vanish Animate is a separate 13th-level spell.
+
+**Agreed wording / implementation direction**
+
+“Vanish 1/day (as the standard Green spell, on an inanimate item).”
+
+##### Review point 23 — Drave Wizards — second colour
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Source: text/draves.md. Current: “Wizards are limited to being of their own colour only, though they may acquire second colours freely.”
+
+**Agreed wording / implementation direction**
+
+Drave Wizards must start as their own colour but may acquire second colours under the normal applicable Wizard rules, including alignment and racial opposite-colour restrictions. No blanket exemption or cost change.
+
+##### Review point 24 — Drave makeup — Silver/Gold
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Source: text/children_of_magic.md, Make Up Restrictions.
+Current main: “A Drave must always wear pointed ears and complete facial makeup appropriate to their colour. In addition a Bronze Drave must have black hair whilst a Gold Elf needs white hair.” Published 26.12.18 had “Golden Drave”, already corrected to Gold Elf in main. Silver Draves currently have no specific hair-colour requirement.
+
+**Agreed wording / implementation direction**
+
+Move the Gold Elf white-hair rule to the Elf makeup paragraph. Preserve existing Bronze Drave black-hair and other distinguishing requirements; do not introduce a Silver Drave hair requirement. The general appearance rule in point 33 supersedes mandatory full facial coverage.
+
+##### Review point 25 — Faeries — innate spell selection
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Source: data/races/faeries/faeries.yaml. Current: “From third level, they can cast any one standard 2nd level spell once per two levels. At sixth level they may cast a standard 3rd level spell once per 2 levels. These spells cannot be of the same colour, nor may they be of opposite colours.”
+
+**Agreed wording / implementation direction**
+
+Faeries may select standard published spells of the newer Drake colours as racial innates, subject to the same level, distinct-colour and opposite-colour restrictions. Advanced/non-standard spells remain excluded.
+
+##### Review point 26 — Faeries — strength
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Source: data/races/faeries/faeries.yaml. Current: “their light frames preclude them from developing strength.”
+
+**Agreed wording / implementation direction**
+
+Faeries may not purchase grades of strength from the Tables. Do not prohibit other sources of strength or temporary strength.
+
+##### Review point 27 — Half-Draves — shared rules
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Source: data/shared/half_elves_and_draves.yaml. Heading covers both Half-Elves and Draves, but all body text names only Half-Elves.
+
+**Agreed wording / implementation direction**
+
+Title “Half-Elves and Half-Draves”; explicitly apply the same restrictions, racial benefits and statistics to both, including half-spirit and no full-race innates.
+
+##### Review point 28 — Half-Elf and Half-Drave — equipment costs
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “This means all their equipment costs are doubled.” Agreed point 16 limits full-Elven special construction/enchantment to weapons, armour and shields.
+
+**Agreed wording / implementation direction**
+
+Delete the sentence doubling equipment costs entirely. Normal equipment costs apply to Half-Elves and Half-Draves. No new enchantment requirement.
+
+##### Review point 29 — Half-spirit priests — spirit calculations
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “If they are priests they only receive half the normal amount of spirits.”
+Words From Above: “round up by level, so that a half-elven warrior-priest gains 2 spirits per level.” Cross-reference existing WFA review point 35 for post-8th spiritual priestly ability pricing.
+
+**Agreed wording / implementation direction**
+
+“Half-Elven and Half-Drave priests receive half the normal spirits per level, rounded up per level (e.g. a Warrior Priest gains 2 spirits per level).” Retain existing restriction on 8th-level miracles.
+
+##### Review point 30 — Half-Elf priest progression
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “Half elven priests take twice as many adventures to advance their priestly level.” Standard play now starts at 8th level.
+
+**Agreed wording / implementation direction**
+
+Delete the obsolete clause requiring twice as many adventures to advance Half-Elven priests. Retain other restrictions, including post-8th costs (NR-0082 point 35) and the restriction on 8th-level miracles.
+
+##### Review point 31 — Healing limits for Half-Elves and Half-Draves
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: Total Heal 72 TBLP and 72 locational prepared, 36 unprepared; Healing Hand 36 prepared and Wound Staunch 72 TBLP, but the latter two unprepared values omitted.
+WFA full entries confirm prepared/unprepared values: Total Heal 72/72 vs 36/36; Healing Hand 36 TBLP and 36 to one location vs 18/18; Wound Staunch 72 TBLP vs 36 TBLP.
+
+**Agreed wording / implementation direction**
+
+Use the following caps for half-spirit recipients in both Evolution (Races) and Words From Above. These replace conflicting values in the relevant miracle entries; retain all other preparation, casting and healing rules.
+
+| Miracle | Prepared | Unprepared |
+|---|---|---|
+| Total Heal | 72 TBLP and 72 locational | 36 TBLP and 36 locational |
+| Healing Hand | 72 TBLP and 72 to one location | 36 TBLP and 36 to one location |
+| Wound Staunch | 72 TBLP | 36 TBLP |
+
+##### Review point 32 — Half-effect spirits — level-based effects
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Current: “However if a 2nd level Half Elf was halted by a fifth level priest the maximum duration of effect would still be 10 seconds, a fourth level priest would be unable, of course, to halt the half elf.”
+
+**Agreed wording / implementation direction**
+
+“For level-based spiritual effects, a Half-Elf or Half-Drave resists at twice their level. If affected, the effect lasts its normal duration unless the effect specifies otherwise; e.g. a 2nd-level Half-Elf resists Halt as a 4th-level character, but if Halted by a 5th-level priest the effect lasts 10 seconds.” Restrict clarification to level-based effects; other half-effects work normally.
+
+##### Review point 33 — Racial appearance and makeup
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/children_of_magic.html))
+
+Source: Evolution (Races), Children of Magic — Make Up Restrictions (text/children_of_magic.md); race-specific descriptions including Jade/Onyx and Half-Elves/Draves. Add shared wording in Basic Handbook and Evolution (Races).
+Current rules include mandatory full facial and exposed-skin colouring for some races, and half-face coverage for Half-Elves. These must be aligned with the general rule rather than retained as contradictory mandatory coverage.
+
+**Agreed wording / implementation direction**
+
+**Racial Appearance and Make-up**
+
+When playing a non-human character, players are expected to make a reasonable effort to represent their chosen race. The aim is for other players, monsters and referees to be able to recognise that the character is not human and, where appropriate, identify their race or elemental heritage.
+
+Players are no longer required to completely colour their faces or all exposed skin, nor to cover a prescribed proportion of their face. Swirls, patterns, markings, stripes, highlights or other distinctive designs using the colours appropriate to the race are entirely acceptable. Suitable prosthetics, hair, costume and other visual features can also help convey the character's appearance.
+
+For example, a Dark Elf or Drowe does not need to paint their entire face black; distinctive dark markings, together with other appropriate racial features, are sufficient.
+
+The racial descriptions in Evolution (Races) should be used as a guide to the colours and features associated with each race, rather than as a requirement for full skin coverage. Players should ensure that their character remains visibly distinct from a human during play, unless they are using a recognised disguise or ability that allows them to conceal their racial appearance.
+
+Other race-specific costume and appearance requirements, where applicable, remain unchanged.
+
+**Integration:** Use same general principle in both books; replace mandatory full/partial skin-coverage language in individual racial descriptions (especially Draves, Drowe, Jade/Onyx Elves and Half-Elves) with references to recognisable appropriate-colour markings; preserve distinguishing colour, hair, ears and other racial features unless separately changed. No new minimum percentage or precise design requirement.
+
+Apply the same approach to Athfanal, Half-Athfanal and all affected regional racial descriptions; retain appropriate elemental markings and distinctive traditional costume.
+
+##### Review point 34 — Ishmaic Humans — ninth-level life
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Source: data/races/ishmaic/ishmaic_humans.yaml.
+Current: “calculates their life as if they were one level higher, even when they have attained the 8th level of progression.”
+Individual class life tables generally end at 8th level (e.g. Wind Dancer 51/17; 7th 48/16).
+
+**Agreed wording / implementation direction**
+
+Specify that where no 9th-level life entry exists, extend the published class life progression by the increment between levels 7 and 8 (for Wind Dancer 54/18).
+
+##### Review point 35 — Wind Dancer — Clan eligibility
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current Clan starting class lists omit Wind Dancer entirely; En-Garde explicitly states “Wind Dancers may only be Ishmaic Humans.” The Land of the Seven Winds also describes the class.
+
+**Agreed wording / implementation direction**
+
+All Ishmaic Human Clans may start as Wind Dancers, subject to the published class restrictions. Align the Clan class lists and relevant En-Garde and Seven Winds descriptions.
+
+##### Review point 36 — Rainfinders — offensive power use
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “Rainfinders may only be Wizards, High Wizards, Druids or High Druids and may only use offensive magic versus supernatural creatures or in purest self-defence.”
+
+**Agreed wording / implementation direction**
+
+“Rainfinders may only use offensive spells or evocations against supernatural creatures or in purest self-defence.” This makes the restriction apply equally to both available power bases.
+
+##### Review point 37 — Vaidlemir — absorbing mana from a slain creature
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Source: data/races/ishmaic/athfanal.yaml, Hetyan.
+Current: “gain back 1 mana per level of the victim's base magical class ...” and “The definition of a mana user is a class or race with innate magical power.”
+
+**Agreed wording / implementation direction**
+
+For a victim with innate racial magic but no wizardly class, recover 1 mana per racial/character level (up to their relevant level), retaining thirty seconds feeding within a minute of death and once every three hours.
+
+##### Review point 38 — Half-Athfanal — tribal status
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “If a Half-Athfanal has decided to join an Athfanal Hetyan (tribe) then they suffer the same ostracism ... If they have shunned their Athfanal parents then they are not ostracised.” Later: “Half Athfanal are tribal like their Athfanal cousins.”
+
+**Agreed wording / implementation direction**
+
+Explicitly separate the mechanics: all Half-Athfanal count as tribal for post-8th ability eligibility, but only those belonging to an Athfanal Hetyan are ostracised.
+
+##### Review point 39 — Calabrim — daily uses of The Touch
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “the touch cannot be used more than once for every two levels possessed in any given day regardless of success or failure.” Successful uses cause a self-inflicted level drain, and Facility with the Touch grants extra innates.
+
+**Agreed wording / implementation direction**
+
+Calculate the racial daily allowance from the normally possessed level at the start of the day. A successful use causes one temporary level of resistance and casting-level loss, recovered under the standard Level Drain rule (point 45). Neither that loss nor subsequent level loss removes unused innates. A failed use expends an innate but not a level. Preserve the immunity exception and purchased additional innates.
+
+##### Review point 40 — Samila — defensive staff and shields
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current Races: “They may never acquire the ability to use weapons of any type.” Druids Way specifies no weapons, armour or shields, but Defensive Technique (40 pts, T1) expressly allows High Druid/Samila to use a staff to parry only and buy Distancing Combat-related abilities.
+
+**Agreed wording / implementation direction**
+
+Clarify “Samila may not use weapons to inflict damage and cannot use shields. They may acquire Defensive Technique, allowing a staff for parrying only as described in The Druids Way.” Preserve existing no armour/strength rules, Woven Robes and other express exceptions.
+
+##### Review point 41 — Crol — Immunity to Poison talent
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “They are also immune to poisons unless they are crafted specifically against the Crol race.” Yashtar major talent: “Immunity to Poison.”
+
+**Agreed wording / implementation direction**
+
+Explicitly state that the major talent extends immunity to poisons specifically crafted to affect Crol.
+
+##### Review point 42 — Crol — potions
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “Crol gain no benefit from any form of potion as their physiology is just too different to drink them.”
+
+**Agreed wording / implementation direction**
+
+Clarify that they cannot benefit from any potion, including ingestive and contact beneficial potions, but can use potions on others (e.g. Kaerssor Acid Potions). Poison exception remains separately stated.
+
+##### Review point 43 — Crol — severe cold
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “lose 4 DAC and 1 grade of strength (to a minimum of 0) in severe cold environments (ref's discretion).”
+
+**Agreed wording / implementation direction**
+
+Lose 4 DAC (which may become negative) and one grade of strength (to a minimum of zero) in severe cold environments, at the referee’s discretion.
+
+##### Review point 44 — Yashtar Crol — Freedom and domination
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current Races: “Yashtar may only adventure if there is an Athfanal on the adventure with them” and they start the next adventure dominated again if freed. Ishmaic Table 1 Freedom, 50 pts, expressly allows a Yashtar to adventure independently and to start the next adventure free of domination, although it can still be imposed during play.
+
+**Agreed wording / implementation direction**
+
+Cross-reference Freedom from the Yashtar racial rules as an explicit exception to both restrictions; retain the ability's cost and other mechanics.
+
+##### Review point 45 — Level Drain — standard rule across all books
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#level-drain))
+
+Basic Handbook, Appendix VI, Level Drain (26.12.18 p30): “The target’s resistance level to all effects is reduced by 1. Losing a level will reduce your effective level for casting spells, miracles and other level-based powers. Lost levels normally return at a rate of one per hour.” https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#level-drain
+
+**Agreed wording / implementation direction**
+
+Each level drained temporarily reduces the character's resistance level to all effects and their casting level for spells, miracles, evocations and other level-based powers by one. It does not reduce their actual character or class levels, life points, power pools, skills, or the number of innates available. Lost levels return at a rate of one per hour unless an effect explicitly specifies otherwise.
+
+Self-inflicted level loss as a casting cost cannot be prevented by Immunity to Level Drain. Retain existing explicit exceptions and methods of restoring drained levels.
+
+**Cross-book implementation and verification:**
+- Basic Handbook: use this central definition; preserve existing rate of one level per hour (rather than all lost levels recovering together). Implementation check: retain the published one-level-per-hour cadence unless a later explicit decision changes it.
+- Evolution (Races): Calabrim The Touch (point 39), Undead multi-race touch effects and other racial references; link to central rule. NR-0075 already aligns immunity wording with Evolution (Classes); do not duplicate.
+- Words From Above: Wraith and Vampire, Wraith's Touch (Level Drain), Devour the Spirit, Incarna Mortis, Torrent of the Netherworld, etc. Wraith's Touch currently labels duration Permanent; replace with standard Level Drain recovery, retaining separate 30-second hand-hang and non-levelled monster damage rule. Restoration continues to restore eligible lost levels early; do not extend to self-inflicted loss.
+- Song of Blood in Words From Above and Guild Directory: explicit special 15-minute recovery remains as an explicit exception.
+- Oraculum Insight: Memory Death is an explicitly different effect that reduces resistance by two for one hour and has a specified death-at-zero consequence; do not silently turn its narrower effect into standard Level Drain. Audit related effects.
+- En-Garde: Unholy Word — Necromancy can inflict the standard undead touch effect; link to shared definition.
+- Wizards Grimoire, At the Sharp End, The Druids Way, Evolution (Classes), and all regional, guild and setting books: inventory every reference to level drain, level loss, lost/drained levels and resistance-only effects. Update duplicate generic definitions and link to Basic Handbook; flag conflicting special durations or costs, not unrelated strength/dexterity drain or specifically different effects. No changes to damage, power-base, immunity, restoration or use limits unless explicitly agreed.
+- This is an implementation inventory, not a claim that every reference in every published book has already been audited.
+
+##### Review point 46 — Ggrutuck — shields
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “Ggrutuck Warriors have life as per a Half Ogre (except the additional life to the abdomen), however they may not utilise a shield.”
+En-Garde Table 1 explicitly sells Utilise Shield to Ggrutuck Warriors (20 pts*).
+
+**Agreed wording / implementation direction**
+
+“Ggrutuck Warriors may not utilise a shield unless they purchase the Utilise Shield ability in En-Garde.” Retain the existing life and cost rules.
+
+##### Review point 47 — Baronial Druids — Hedge status
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “Druids (and Leywalkers) must always be Hedge” and elsewhere “Druids must always be Hedge.” The class list includes High Druid and Forest Guardian as well.
+
+**Agreed wording / implementation direction**
+
+Explicitly require all permitted Baronial characters in the Druid bracket (Druid, High Druid, Leywalker and Forest Guardian) to be Hedge.
+
+##### Review point 48 — Hedge — benefits and Talthar
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “A Baronies Human who is not a member of the circle and uses mystical powers has the word ‘Hedge’ prefixed to their class name. e.g. Hedge Mystic, Hedge Rogue etc.” The benefits and guild restrictions then refer to a “Hedge Wizard”. Talthar states that its priests are neither Hedge nor Circle.
+
+**Agreed wording / implementation direction**
+
+Use “Hedge character” consistently, making its existing benefits (Disguise, informational immunity, +1 resistance to primary power base and extra level of life) and restrictions apply to all Hedge power users, not just Wizards. Explicitly exclude Talthar worshippers from the definition of Hedge.
+
+##### Review point 49 — Circle — Censure
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “Should a member of the Circle perform a mystic event which is in breach of the ethos of the Circle, then the above benefits are reversed until the end of the adventure. For example level based miracles have one less level of effect unless double casting damage is taken.”
+
+**Agreed wording / implementation direction**
+
+If a Circle member performs a mystic event breaching the Circle ethos, any benefit without an expressly defined reversal ceases to function for the rest of the adventure. Retain the expressly defined reversal of the miracle benefit. Do not invent extra casting damage or negative Neural Foci.
+
+##### Review point 50 — Blauz — Terror Scream
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “The Terror Scream causes fear (in a similar way to the miracle) in all creatures of the Blauz's level or below for one minute.” It affects non-physical beings capable of hearing the sound and excludes mindless creatures and other Blauz.
+
+**Agreed wording / implementation direction**
+
+Specify that the effect applies to creatures within hearing of the scream, retaining all existing eligibility and immunity rules.
+
+##### Review point 51 — Duidoin — Consume Primal Vitae
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “leaving the victim suffering the first, five-minute stage of Disease for 15 minutes (i.e. they are unable to run, shout, cast, use DAC or fight. They may still walk and talk).”
+
+**Agreed wording / implementation direction**
+
+Clarify that the first-stage Disease penalties apply immediately after a successful use, last for fifteen minutes and do not progress through the later stages of Disease. Retain all existing immunity, healing, contact and repeat-use rules.
+
+##### Review point 52 — Baronial Humans — immunity to neuronics
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “this prevents them ever becoming immune to neuronics.” Baronial Humans can start as neuronic classes, and temporary neuronic immunity effects exist.
+
+**Agreed wording / implementation direction**
+
+Distinguish permanent/general immunity (which they cannot acquire) from temporary immunity granted by a power or ability, which may affect them normally.
+
+##### Review point 53 — Amlesian Goblins — Fortune eligibility
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/amles.html))
+
+Current race: “These however are always evil, and must purchase the Oni Status.”
+Fortune Status lists goodly Humans, Ogres, Fairies, Trolls and Goblins.
+
+**Agreed wording / implementation direction**
+
+Amlesian Goblins may be goodly or evil. Goodly Amlesian Goblins purchase Fortune; evil Amlesian Goblins purchase Oni. Retain existing Fortune eligibility for Goblins.
+
+##### Review point 54 — Amlesian Humans — Oni eligibility
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/amles.html))
+
+Current Human section includes “Oni — A creature born from the Shadowlands. They purchase the Oni Status rather than a Caste.” Oni Status eligibility specifies evil Ogres, Fairies, Trolls and Goblins, not Humans.
+
+**Agreed wording / implementation direction**
+
+Evil Amlesian Humans may purchase Oni Status instead of a caste. Add them to the Oni eligibility list.
+
+##### Review point 55 — Amlesian Goblins, Trolls and Ogres — replacement classes
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/amles.html))
+
+Current: “Witch Doctors become Wizards, and Shaman Pure Priests.” Does not specify whether restrictions applicable to tribal casting classes also carry across.
+
+**Agreed wording / implementation direction**
+
+Characters start as ordinary Wizards or Pure Priests in place of Witch Doctors or Shaman, using the normal class progression and casting rules; retain any otherwise applicable racial, alignment, tribal and status restrictions (including no tribe for Ogre Magi).
+
+##### Review point 56 — Amlesian Ratfolk — breed and clan
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/amles.html))
+
+Current: “They function as normal Ratfolk except don’t gain benefits from Breed or Clan. Instead they can join appropriate Amlesian guilds, but not the normal human clans.” Standard Ratfolk choose both Breed and Clan (agreed point 2).
+
+**Agreed wording / implementation direction**
+
+Amlesian Ratfolk do not choose an Imperial Clan; choose a Breed to determine class eligibility but receive no associated Breed or Clan benefits.
+
+##### Review point 57 — Caeruin — Ice Tribes
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “Ice Tribe characters are human barbarians” and later in the same entry “They may be humans, elves, halflings, dwarves or faeries.” The latter also occurs in the earlier Free League refugee entry.
+
+Retain non-primal status, later guild benefits, and the cold abilities (the current full passage is in the decision register).
+
+**Agreed wording / implementation direction**
+
+Retain human Barbarians only; delete the conflicting trailing race list. Preserve non-primal status, later guild benefits, cold innate and its Table 3 upgrade.
+
+##### Review point 58 — Draconians — death vengeance
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current introduction: “when they are killed each Draconian has a death vengeance that is carried out at the end of their life.” Rokeen Stone Form and Myriak Venom Blossom are gained at 1st level, but Gloozin Bone Storm, Acriden Acid Splash and Eldricen Eldritch Surge are gained on Table 3.
+
+**Agreed wording / implementation direction**
+
+Clarify that death vengeance is only available once the specific ability has been gained at its listed level or table. No change to timing or mechanics of individual effects.
+
+##### Review point 59 — Gloozin — Blinding Breath
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “1/day one target is magically blinded unlimited levels for 1 min.” No range is specified; Poison Spit and other targeted Draconian breath abilities name 20 feet.
+
+**Agreed wording / implementation direction**
+
+Explicitly add 20-foot range, retaining unlimited levels, one minute and existing purchase restrictions.
+
+##### Review point 60 — Eldricen — Shadow Breath
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “1/day one target within 20ft has MAC and SAC reduced by 2 for 5 minutes, immunity to shadow plate applies. This stacks with itself but no other reductions in MAC/SAC.”
+Published Shadow Plate expressly sets a minimum of zero MAC (Wizards Grimoire 26.12.18 p128).
+
+**Agreed wording / implementation direction**
+
+Make minimum zero for both MAC and SAC explicit; preserve stacking and immunity. This is distinct from approved racial environmental negative DAC penalties.
+
+##### Review point 61 — Myriak — Swarm Form
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current background: “makes them immune to anything but area damage, for 30 secs.” Mechanical ability: “During this time they cannot be damaged by weapon blows. While active they cannot move from the point it was triggered.”
+
+**Agreed wording / implementation direction**
+
+Retain the narrower stated mechanical effect (immune to weapon-blow damage only; other effects and direct-damage powers function normally); align background wording. Retain immobility and the 30-second duration.
+
+##### Review point 62 — Myriak — Bear form
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “Bear - Thick Hide - grants 25% of physical weapon Blows.” There is a missing defensive-effect term.
+
+**Agreed wording / implementation direction**
+
+Correct to “25% damage reduction against physical weapon blows”, subject to the standard damage-reduction rules.
+
+##### Review point 63 — Shriel — Path options
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “Each Shriel may choose one of the following statuses on Tribal Table 1. The two numbers in brackets after an ability give its cost in points and the maximum number of times it may be bought.” Nest Weaver and Azure Talon have priced innates, while Lost Pilgrim and Primal Acceptance have unpriced benefits. Nest Weaver separately requires Noble Exhumanitus status.
+
+**Agreed wording / implementation direction**
+
+Clarify that a Shriel selects one path at Table 1, gains the path's unpriced benefits without additional cost and purchases only the abilities with listed costs/limits; Noble Exhumanitus remains a separate required purchase for Nest Weaver.
+
+##### Review point 64 — Grinners — Bite in Half and Strong Teeth
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “½ levels a Grinner may physically shatter an object” by touch; at 8th level may shatter at will with two minutes per object, without healing. Strong Teeth upgrades a single innate to a “Grand Weapon Blow”.
+
+**Agreed wording / implementation direction**
+
+Specify normal physical Shatter (Touch) rules, including the ordinary discrete-object limit. Correct Strong Teeth to Grand Weapon Break (as the analogous supernatural-object-breaking effect), not Grand Weapon Blow; upgrade only the purchased innate, not at-will shattering. Preserve touch, healing, 30 pts/T9/max 2 and timing.
+
+##### Review point 65 — Stormvale — elven innates
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “They may select either Air or Aquatic Elf innates and start with these innate at character creation (as an elf). They may not buy double or triple innates but may buy the set of innates which they did not start with for 80 points post 8th on table 5.”
+
+**Agreed wording / implementation direction**
+
+Clarify that they gain the chosen set at the same racial levels as the relevant elf, rather than receiving all the innates at 1st level. T5 purchase adds the other normal set at the character's attained level.
+
+##### Review point 66 — Wyrm Kin — Power Warriors
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current six colours: White, Red, Blue, Brown, Green and Black. Eligible classes include Power Warrior of the Jewel. The published class uses White mana (see En-Garde; Wizards Grimoire Power Warrior). Racial description expressly ties Wizard and Warlock colour to Draconic nature but not Power Warrior.
+
+**Agreed wording / implementation direction**
+
+White Wyrm Kin only may be Power Warriors of the Jewel, matching their colour.
+
+##### Review point 67 — Tivorian Qadena — selection of innates
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “Gains 3 mana of magical innates per table. These may be any standard elemental spell (except cantrips). Does not suffer casting damage for these innates.”
+
+**Agreed wording / implementation direction**
+
+The 3 mana of magical innates per table is a cumulative daily allowance. The player chooses the allocation of eligible spells afresh each day at battleboard; preserve standard elemental spell eligibility, opposing-colour restrictions, exemption from casting damage and separate cantrip rules.
+
+##### Review point 68 — Tivorian Pheka — earning Earthpower
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races/data/races))
+
+Current: “Touch of the Cycle, usable 1/15 minutes – Acts as Body Rot vs a flesh and blood target, additionally disintegrates the bones (meaning they require a reform before the regeneration works). Each use of this adds 1 EP to a pool of EP.”
+
+**Agreed wording / implementation direction**
+
+Grant 1 EP only upon successfully affecting an eligible target; no EP is earned when the target is immune or the effect otherwise fails. Keep pool cap, recharge frequency, upgrade and Mother Nature casting rules.
+
+##### Review point 69 — Status costs
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: Imperial Noble notes say “These costs are a running total, not a cost for each level.” Other status cost tables do not consistently state this.
+
+**Agreed wording / implementation direction**
+
+Introduce the general convention in Social Status: values in cumulative rank-cost tables are running totals, not additional costs for each successive rank. Preserve explicitly incremental costs and special discounts.
+
+##### Review point 70 — Noble Exhumanitas — Shriel
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: imperial_noble.yaml excludes Tribals from Noble Exhumanitas, but Shriel Nest Weaver (point 63) expressly requires it.
+
+**Agreed wording / implementation direction**
+
+Cross-reference the explicit exception for Shriel Nest Weavers in the general Noble Exhumanitas eligibility.
+
+##### Review point 71 — Knowledge of the Blood
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Yeoman rank 10 identifies Noble of the Blood only but permits both Nobles Antiquitus and of the Blood to buy specific immunity. The Noble Antiquitus version identifies both.
+
+**Agreed wording / implementation direction**
+
+Allow Yeoman rank 10 to identify both Nobles of the Blood and Antiquitus; retain 3-foot range, Y/N answer and immunity mechanics.
+
+##### Review point 72 — Yeoman — Strength of the Nagrech
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Rank 8 grants an extra level of skill for power calculation and casting purposes to a first-class power user/neuronicist, but examples omit Druid.
+
+**Agreed wording / implementation direction**
+
+Expressly include Druids, calculating Earthpower and casting level as if one level higher. Retain all other rank 8 effects.
+
+##### Review point 73 — Ritter Drachyul — undead progression
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Ranks 7–12 currently grant undead levels 4, 5, 5, 7, 8, 9.
+
+**Agreed wording / implementation direction**
+
+Change rank 9 to level 6 Undead, retaining name Drachyul. Other ranks unchanged.
+
+##### Review point 74 — Ritter Drachyul — feeding
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Rank 2 requires consumption of 6 TBLP blood per adventure; rank 7 grants a feeding ability that inflicts 24 TBLP and heals the Ritter.
+
+**Agreed wording / implementation direction**
+
+Successful rank 7 use also satisfies rank 2 feeding.
+
+##### Review point 75 — Djinn — Resilience
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current text defines a permanent numerical damage reduction, including elemental damage from nonmagical sources; highest applicable resilience, does not stack with other numerical reductions.
+
+**Agreed wording / implementation direction**
+
+Apply master proposal NR-0044 revision 2: the published Resilience ability available through Ishmaic Djinn statuses is an express exception to the numerical damage reduction caps, alongside Combat Wary, and continues to function as published. Rank 5: 3; rank 7: 4; rank 9: 5; rank 10: 6; rank 12: 7. Preserve its elemental scope, highest applicable reduction, non-stacking, locational calculation and other applicable damage reduction rules. No blanket exception for racial or status reductions.
+
+##### Review point 76 — Pasha — Command Element
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Rank 11 Pasha of Fire and all cross-references grant magical three-word Voice of Power cast at level 9 (affects level 8), once/hour, once/target/day, lasts three hours; no explicit range. Published Voice of Power has 20-foot range.
+
+**Agreed wording / implementation direction**
+
+Specify 20-foot range; preserve all other restrictions, including eligible elemental targets.
+
+##### Review point 77 — Fortune's Favour
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Current: “Grants one dead, goodly person Immunity to Slayer, Fortified Spirit and Fated Hero.” Ambiguous punctuation. Published Death Rites expressly grants Fortified Spirit, immunity to Slayer and Fated Hero until restored to life.
+
+**Agreed wording / implementation direction**
+
+“Grants one dead, goodly person Immunity to Slayer, together with the benefits of Fortified Spirit and Fated Hero, until they are restored to life.” Preserve level cost and upgrades.
+
+##### Review point 78 — Fortune — Casting on others
+
+**Current wording / field** ([Source](https://github.com/christiffer/labyrinthe_books/tree/e2cb67f22874bef499e0c6d3fadd9efe657b8d56/books/evolution-races))
+
+Rank 7: “Can cast a published self only spell or miracle on someone else goodly, usable 1/4 ranks.”
+
+**Agreed wording / implementation direction**
+
+Fortune must know and be able to cast the spell or miracle; incur normal power/casting costs. Preserve target eligibility and frequency.
+
+##### Review point 79 — Goblin — No Maximum Armour Class When Running Away
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: tribal_table_2.yaml, 50 pts. Current: “No maximum armour class when solely running away screaming (not verbals!)”.
+
+**Agreed wording / implementation direction**
+
+Retain as printed; expressly cross-reference the 50-point Tribal Table 2 purchase as an exception to point 11's normal Max AC limit. It applies only while solely running away screaming, not casting.
+
+##### Review point 80 — Additional Tribe Member
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: tribal_table_5.yaml, two purchases, 125 pts each. Current Shaman version counts as additional tribe member for spirit allowance and states “the character does not contribute to the Witch Doctors allowance”; Witch Doctor version is inverse.
+
+**Agreed wording / implementation direction**
+
+For each 125-point Tribal Table 5 purchase, count the character as an additional tribe member for the chosen Shaman or Witch Doctor; the character does not count at all towards the other named power user’s allowance.
+
+##### Review point 81 — Spiritless — acquiring a spirit
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: text/spiritless.md. Current Spiritless immunities/resistances become obsolete if the character gains a spirit, with no refund; same section contains specifically racial purchases.
+
+**Agreed wording / implementation direction**
+
+Explicitly restrict loss to abilities acquired on the basis of being Spiritless. Retain race-specific purchases unless their separate rules/eligibility say otherwise. No refund for lost purchases.
+
+##### Review point 82 — Layered Affirms
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: spiritless_table_7.yaml and spiritless_table_9.yaml. Base ability “Layered Affirms” (75 pts T7), successor “Greater Layered Defence” (+100 T9), Draw on Strength refers to Layered/Greater Layered Defence.
+
+**Agreed wording / implementation direction**
+
+Standardise to Layered Affirm and Greater Layered Affirm; update prerequisite and Draw on Strength references. Retain two/three stacked Affirms and all costs/availability.
+
+##### Review point 83 — Lembas Dependency
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: spiritless_table_9.yaml, 80 pts. Current “Must eat at least eight lembas per day (or four per section on non- double-lengths), or loses all strength and two levels of life till next eats. Lembas now cure 3/3.”
+
+**Agreed wording / implementation direction**
+
+Failure to eat the prescribed number of Lembas causes temporary loss of all grades of Strength and life points equivalent to two levels until the character next eats Lembas. This is not Level Drain; resistance and casting levels remain unchanged. Preserve eight Lembas/day (four per section on non-double-lengths), healing of 3/3 and cost of 80.
+
+##### Review point 84 — Athfanal — Elemental Resistance
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: ishmaic_table_1.yaml, 100* pts. Current “Gains Elemental Resistance (as power master) vs. their own element. May be purchased once per Pasha Status owned.” Power Master Resistance to Own Element grants immunity to natural manifestations and half-effect from supernatural attacks of that element.
+
+**Agreed wording / implementation direction**
+
+Each purchase names an individual Pasha Status owned and grants resistance against its corresponding element rather than always the racial element.
+
+##### Review point 85 — Calabrim — Mastery of the Touch
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: ishmaic_table_4.yaml, 75 pts. “Use of The Touch now only causes the loss of ½ a level.” Point 45 central Level Drain reduces casting and resistance level only.
+
+**Agreed wording / implementation direction**
+
+Each successful use incurs half a level of drain; two outstanding half-level losses combine to reduce casting/resistance levels by one. Apply point 45 standard recovery; exact handling of half-level recovery remains to be clarified at implementation if required. Preserve added 12 locational and equivalent TBLP magical cold damage (4 hits to monsters), successful-use trigger, other restrictions and cost of 75.
+
+##### Review point 86 — Ishmaic — Glaive Mastery
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: ishmaic_table_1.yaml, 40 pts, any Ishmaic. Provides first mastery in glaive, or +3 base damage if already owned.
+
+**Agreed wording / implementation direction**
+
+No amendment. Retain the published Ishmaic Table 1 Glaive Mastery entry and costs as written.
+
+##### Review point 87 — Amlesian — Take Killing Blow
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: amlesian_table_7.yaml, 100* max 2. Published 26.12.18 p110 and current editable text specify no usage frequency despite repeatable purchase.
+
+**Agreed wording / implementation direction**
+
+1/day per purchase, maximum two daily innates; retain transfer of damage at time of death, own Clan eligibility, Seppuku exception, Take Killing Blow for Effects and Twins Protection upgrades.
+
+##### Review point 88 — Scion of Primus — Primal Binding
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html))
+
+Source: other_table_1.yaml and other_table_8.yaml (100 pts). Base grants +1 resistance to racial power-base and physical stopping effects per purchase, or +2 physical stopping resistance for races with no racial innates. Primal Binding upgrades to +1 resistance to all effects per stage.
+
+**Agreed wording / implementation direction**
+
+Primal Binding grants +1 resistance to all effects per stage in addition to the original Scion of Primus bonus. For an Ogre this means +3 per stage versus physical stopping effects and +1 versus other effects; for an Elf +2 versus physical and magical stopping effects and +1 versus others. Preserve costs and availability.
+
+##### Review point 89 — Multi-Race — Complete immunity
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: text/multi_race_rules.md and data/multi_races/golem.yaml. General rule: if no hits from any power base, character dies; Stone Golem Statue minor talent expressly renders invulnerable to all effects/damage for 15 minutes, once/day, with no actions except observing, can end early.
+
+**Agreed wording / implementation direction**
+
+Exempt published abilities that expressly grant complete temporary invulnerability, such as Statue, from retain-hits rule. No exemption for combining separate immunities or powers to become invulnerable; retain specific ability restrictions.
+
+##### Review point 90 — Angel Touched — eligibility
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: data/multi_races/angel_touched.yaml and corresponding cost table (All). No alignment/spirit restrictions are stated; Angel of War/Mercy and Demon Bound expressly have restrictions.
+
+**Agreed wording / implementation direction**
+
+Angel Touched is available to all non-evil characters, subject to normal Multi-Race rules. No requirement to possess a spirit or half-spirit. Change cost-table heading from All to All non-evil; preserve all costs.
+
+##### Review point 91 — Angel Touched — Angelic Halo
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: angel_touched.yaml, Minor Halo of Light and Medium Halo of Heaven expressly affect undead based on dismiss level; Major Angelic Halo 1/day fears evil up to 8 levels for 5 minutes, no undead statement.
+
+**Agreed wording / implementation direction**
+
+Add that Major Angelic Halo also specifically affects undead based on dismiss level; retain existing usage, duration and level limit.
+
+##### Review point 92 — Demon Bound — Demonic Infusion
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: demon_bound.yaml, post-6th, 60 points per purchase, maximum three. Current either inflict Demonic (Black/Red/Evil spirit) damage with one weapon for five minutes or cast a single evil handbook miracle mantically; frequency absent.
+
+**Agreed wording / implementation direction**
+
+Each purchase grants 1/day; choose weapon infusion or mantic miracle on activation. Preserve weapon duration, miracle eligibility and max 3.
+
+##### Review point 93 — Elder Fey — Draves
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: elder_fey.yaml. “Elves/Faeries may choose to purchase this race and not gain any benefits from level two. In this case it is purchased at the same cost as a Half-Elf.” Draves are also spiritless but omitted from exception.
+
+**Agreed wording / implementation direction**
+
+Explicitly include Draves in this option, at same Half-Elf cost, foregoing all level 2 benefits.
+
+##### Review point 94 — Elder Fey — additional talent categories
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: elder_fey.yaml. Original minor and major may not be same category; extra minor must differ from original minor, extra major from original major. Ambiguity about cross-category restrictions after additional purchases.
+
+**Agreed wording / implementation direction**
+
+Original Minor and Major talents must be from different categories. Additional Minor must differ from the original Minor; additional Major must differ from the original Major. No new cross-grade restriction on additional purchases. Retain the distinct later proposed extensions in NR-0008.
+
+##### Review point 95 — Elements Bound — Medium talent innate
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: elements_bound.yaml. Minor grants standard innate up to 5th level 1/2 levels; Medium grants standard innate (chosen on selection) of own colour 1/3 levels (100, unlimited) without spell-level cap.
+
+**Agreed wording / implementation direction**
+
+Clarify any published standard spell of chosen colour, no added spell-level cap. Preserve choice at purchase, usage and purchase cost.
+
+##### Review point 96 — Fire Daimon — Immunity to Natural Fire
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: fire_daimon.yaml. Level 1 grants half supernatural fire and immunity to natural fire. Level 2 expressly requires purchase of the tables ability Immunity to Natural Fire separately before purchase and upgrades to complete fire immunity.
+
+**Agreed wording / implementation direction**
+
+No mechanical amendment: retain the explicit separate Table purchase of Immunity to Natural Fire as a level 2 prerequisite; the level 1 racial immunity does not satisfy this purchase.
+
+##### Review point 97 — Full Elf — Half-Draves
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: full_elf.yaml intro names Half-Elves and Half-Draves, eligibility wording names only Half-Elves. Cost table full_elf.yaml only names Half Elf; Full Drowe separate.
+
+**Agreed wording / implementation direction**
+
+Include Half-Draves in eligibility, existing Full Elf costs and ancestry restriction, treating Drave type appropriately. Keep separate Full Drowe costs and preserve other mechanics.
+
+##### Review point 98 — Golem — eligibility and costs
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: golem.yaml says any character with magical power from class or race, explicitly including magic acquired by multi-classing. Cost table golem.yaml labelled Mana User only, costs [75, 210, 340, 380, 690, 810].
+
+**Agreed wording / implementation direction**
+
+Relabel cost table as characters with magical power (class or race), including racial innates without mana pool and eligible multiclass mana users. No change to numbers or substantive eligibility.
+
+##### Review point 99 — Immortal, Spiritual Vessel and Vessel of the Dragons — permanent physical immunity
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: immortal.yaml, spiritual_vessel.yaml, vessel_of_the_dragons.yaml. Each provides complete permanent physical damage immunity at 6th level; True Immortal (100pts post-6th) further grants immunity to physical effects. NR-0044 caps permanent physical damage immunity at 5/6 reduction until Table 10 (3,001 points).
+
+**Agreed wording / implementation direction**
+
+For Immortal, Spiritual Vessel and Vessel of the Dragons, all benefits granted at 6th level of the Multi-Race only become effective upon reaching Table 10 (3,001 points). Any innates granted by level 6 may only be used once Table 10 is achieved, even if purchased beforehand. Characters may purchase level 6 earlier, including to enable purchasing additional innates from levels 1–5. Those earlier-level innates remain usable under their normal rules. Retain the general permanent physical immunity cap in NR-0044; do not add a blanket exception. No costs altered.
+
+##### Review point 100 — Rock Troll — racial PAC
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: rock_troll.yaml. +1 PAC (total) at level 2 rising to +5 PAC (total) at level 6; standard Troll gains innate racial PAC.
+
+**Agreed wording / implementation direction**
+
+The Rock Troll bonus is additional to original Troll racial PAC. At levels 2–6 it grants a total additional +1/+2/+3/+4/+5 PAC respectively; these increments do not sum with one another. An eighth-level Troll with sixth-level Rock Troll therefore has 8 racial PAC (3 original + 5 additional). Apply the same convention to NR-0016’s proposed level 7 additional +6 from Rock Troll.
+
+##### Review point 101 — Rock Troll — regeneration to each injured location
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: rock_troll.yaml level 2 and tribal regeneration purchases. Level 2 already regenerates one TBLP and one to every injured location every five minutes.
+
+**Agreed wording / implementation direction**
+
+Count racial regeneration to all locations as owning the equivalent separately purchased ability for subsequent prerequisites, without requiring a redundant purchase. Preserve the existing rate and additive rate improvements.
+
+##### Review point 102 — Servants of the Spirits — Insight of the Spirits
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: servants_of_the_spirits.yaml, level 4, 1/day (75,2). With 30 seconds concentration gains the ability to cast any one published neutral miracle for the remainder of the dungeon, provided it could normally be learnt (sphere etc.).
+
+**Agreed wording / implementation direction**
+
+Expressly requires normal spirit expenditure and casting requirements; grants knowledge of the selected miracle, not a free casting. Preserve choice, duration, eligibility, costs and use.
+
+##### Review point 103 — Snaga Hai — DAC in darkness
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: snaga_hai.yaml level 2 (+2 DAC total) and level 4 (+3 DAC total). Standard Orc and tribal Table 9 darkness DAC improvement.
+
+**Agreed wording / implementation direction**
+
+The Multi-Race darkness DAC (+2 at level 2, +3 at level 4) is the total racial darkness bonus, not cumulative with the separately purchased Orc improvement. Treat NR-0010’s proposed later darkness DAC upgrades consistently; retain their specifically stated other effects.
+
+##### Review point 104 — Undead Wraith — Strength Drain
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: undead.yaml, Wraith third innate, 75* points. Current: “drains target of one grade of strength (minimum 0) for five minutes. If target falls below 0, unable to move or speak for duration”.
+
+**Agreed wording / implementation direction**
+
+Strength Drain (t), 1/day: drains one grade of Strength for five minutes. Strength can be reduced below zero; a target reduced below zero cannot move or speak for the duration. Retain 75* points and other existing restrictions.
+
+##### Review point 105 — Spiritual Vessel / Vessel of the Dragons — Formless Being
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: spiritual_vessel.yaml and vessel_of_the_dragons.yaml, post-6th Table 10, 250pts. No locational damage; effects calculated using notional locational life of one-third TBLP; permanent TBLP maximum 48, excess becomes live to minus.
+
+**Agreed wording / implementation direction**
+
+Explicitly apply damage from locational-life-based effects to TBLP, using the notional one-third TBLP location to calculate damage. No location is severed; applicable resistances and the other racial restrictions still apply. Preserve cost, table and life cap.
+
+##### Review point 106 — Vessel of the Dead — Twist the Form
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: vessel_of_the_dead.yaml level 2. Transformation lasts 15 minutes or until slain. On being slain in undead form, the living Vessel reappears and is halted regardless of resistance. No Halt duration specified.
+
+**Agreed wording / implementation direction**
+
+When the transformed undead is slain, the living Vessel reappears and suffers a 10-second Halt regardless of resistances. Preserve the 15-minute transformation, the separate death consequence for Dismiss (or similar), cost and other mechanics.
+
+##### Review point 107 — Winter Barbarian — Witch Doctor mana
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: winter_barbarian.yaml post-6th. Current “Witch Doctor Winter Barbarians are able to draw mana from all non-Drowe & Dark Elves (not Draves or Faeries), on adventure with them, at a rate of 2 mana per wizard level. This is enhanced to 4 mana per wizard level if the Elf in question is a Winter Barbarian in their tribe.”
+
+**Agreed wording / implementation direction**
+
+Winter Barbarian Witch Doctors may draw mana from eligible Elves and goodly Draves on their adventure, at 2 mana per Witch Doctor's wizard level. Drowe, Dark Elves, other Draves and Faeries are excluded. This is increased to 4 mana per wizard level for a Winter Barbarian in their own tribe; other eligible contributors need not be tribe members. Retain all other conditions.
+
+##### Review point 108 — Multi-Race cost tables — general eligibility
+
+**Current wording / field** ([Source](https://christiffer.github.io/labyrinthe_books/evolution-races/multi_races.html))
+
+Source: multi_race_costs/; e.g. Demon Bound “All” despite evil/spirit qualification in description, Frost Giant “Any” despite part-human eligibility, Shadow Daimon “Black Mana User” despite race/alignment restrictions.
+
+**Agreed wording / implementation direction**
+
+Add general clarification that cost-table headings identify applicable costs only and do not override the eligibility or prerequisites in the Multi-Race description. Clarify labels as necessary (e.g. “Any eligible character”). No changes to cost values or existing eligibility; retain specific agreed changes in points 90, 97 and 98.
+
+**Integration notes:** Retain existing standard source changes already in main, including start-of-play multi-racing, one-race restriction, power-base damage restriction and retain-hits rule (subject to point 89), base Troll Skinning, and Onyx/Jade/Nebulaïc entries. Apply point 33 across all racial appearance descriptions, point 34's extra-level life calculation also to Magefold and Cairns, and point 45 to generic Level Drain only (not permanent racial adjustments). Check Frost Giant death on actual Sever against the existing general resistance rule. Cross-reference NR-0063 (Seasonal Elf Salmon Leap), NR-0058 (Wither), NR-0082 points 34–36 (Half-Elf priest-related eligibility/pricing), NR-0085 (Farfolk Mind Bar and Adept), NR-0044 revision 2 (Resilience and level-six restrictions), NR-0074–0077 (Spiritless abilities) and relevant 7th/8th Multi-Race extensions without reproducing them as new proposals. Editorial follow-through: punctuation after Dwarves’ normal vision and consistent two-handed/master-crafted hyphenation; retain corrected Halfling spelling. No numerical changes to the existing Multi-Race cost progression; the 75 rows reviewed were cumulative and monotonic, not assessed for game balance. Points 79, 86 and 96 expressly retain existing mechanics. Exact treatment of fractional drained-level recovery in point 85 remains an implementation check. Formal Club approval, official source integration, publication layout and release remain pending.
+
+---
+
 ## Class books
 
 ### At the Sharp End
 
 Target: `books/at-the-sharp-end/`
+
+**Evolution (Races) review cross-references — NR-0089:** Lembas racial manufacturing allowance (15; separate potion recipe unchanged); standard Level Drain (45).
 
 #### NR-0079 — Attack from the Shadows
 
@@ -2500,6 +3658,8 @@ Leave the chart outstanding pending verification of the canonical glyph inventor
 ### The Druids Way
 
 Target: `books/druids-way/`
+
+**Evolution (Races) review cross-references — NR-0089:** Rainfinder offensive evocations and Samila Defensive Technique (36, 40); standard Level Drain (45), Baronial Druid bracket Hedge (47).
 
 **NR-0043 — Ancient Folk Druid · Druid post-8th abilities**
 
@@ -3318,6 +4478,8 @@ Check original source/approved Almanac for the missing definition. If present, r
 
 Target: `books/en-garde/`
 
+**Evolution (Races) review cross-references — NR-0089:** Wind Dancer clan eligibility (35), Ggrutuck Utilise Shield (46), standard Level Drain (45), damage reductions (75, 99; master NR-0044 revision 2).
+
 #### NR-0005 — Warrior subclasses – Lucky Dip Apps 2015
 
 **Draft · Revision 1 · Addition to warrior subclass post-8th abilities.**
@@ -3402,7 +4564,7 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 
 #### NR-0044 — Damage Reductions: Changes for 2027
 
-**Draft · Revision 1 · Amendment to Damage Reductions and Resistance Levels.** Source: *Damage Reductions V3.docx*, supplied 17 December 2026. Proposed target: En-Garde, Appendix Three — Damage Reductions and Resistance Levels.
+**Draft · Revision 2 · Amendment to Damage Reductions and Resistance Levels.** Source: *Damage Reductions V3.docx*, supplied 17 December 2026; Races review NR-0089 points 75 and 99, agreed 1 January 2027. Proposed target: En-Garde, Appendix Three — Damage Reductions and Resistance Levels, shared Basic Handbook source and Evolution (Races).
 
 **Existing rule — En-Garde, Appendix Three: Damage Reductions** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#damage-reductions))
 
@@ -3432,6 +4594,8 @@ When you multi-race (or achieve this through any other permanent means) to be im
 
 Power forms (Mana Form, Spirit Form, etc.) now have a maximum duration of 15 minutes until Table 11 (5,251 points).
 
+For Immortal, Spiritual Vessel and Vessel of the Dragons, all sixth-level Multi-Race benefits (including use of sixth-level innates) take effect only at Table 10 (3,001 points). Sixth level may be purchased beforehand, including to enable additional purchases of innates from levels 1–5, which remain usable normally. See NR-0089 point 99. The general permanent physical immunity cap still applies.
+
 ##### Numerical Damage Reductions
 
 Characters who do not buy as a warrior subclass are now restricted in the numerical damage reductions they can apply.
@@ -3450,6 +4614,8 @@ Caps for 24/7 damage reductions are as follows:
 | Up to 10,001 points | 12 |
 
 An exception to this is the scout skill Combat Wary, which may be taken up to 12 points and can be applied to multiple blows using the published system where appropriate.
+
+The published Resilience ability available through the Ishmaic Djinn statuses is also an exception to these numerical damage reduction caps and continues to function as published. This is a specific exception; all other applicable damage reduction rules remain unchanged. See NR-0089 point 75.
 
 ##### Fourth Damage Reductions
 
@@ -4541,6 +5707,8 @@ Use fractional equivalents for the rounded rage labels: 33% = 1/3, 66% = 2/3, 87
 
 Target: `books/oraculum-insight/`
 
+**Evolution (Races) review cross-references — NR-0089:** Farfolk Awakeners may use both trees, preserving Mind Bar restriction (14); Circle/Hedge and Baronial immunity (47–49, 52); standard Level Drain distinct from Memory Death (45).
+
 **Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0056 Detect Possible Neuronic Activity (At the Sharp End).
 
 **Additional audit cross-references:** NR-0063 Salmon Leap — Jump (Self) wording (The Druids Way); NR-0064 Chameleon (Self) — duration and termination (The Wizards Grimoire).
@@ -5171,6 +6339,8 @@ Carry forward NR-0054 Greater Aware Meditation, NR-0055 Aware Meditation, NR-006
 ### The Wizards Grimoire
 
 Target: `books/wizards-grimoire/`
+
+**Evolution (Races) review cross-references — NR-0089:** Elven body Dispels, Javelin of Ice, Seasonal Elf and Aquatic Elf effects (17–22), Drake-colour Faerie spells (25), Shatter (64), standard Level Drain (45).
 
 #### NR-0006 — Force of Destruction
 
@@ -6456,6 +7626,8 @@ Approve proportional mana glyph image sizing subject to testing. Keep two column
 
 Target: `books/words-from-above/`
 
+**Evolution (Races) review cross-references — NR-0089:** Half-spirit healing caps, including revised Healing Hand cap of 72/72 prepared and 36/36 unprepared (31); half-spirit calculation and level-based effects (29, 32); standard Level Drain and affected undead powers (45); Fortune’s Favour (77), Angelic Halo and Undead Strength Drain (91, 104).
+
 #### NR-0022 — First-class goodly priest — Lucky Dip 2015
 
 **Draft · Revision 1 · New miracle and post-8th abilities.** Source: photographed Lucky Dip 2015 application supplied 16 December 2026.
@@ -7552,6 +8724,8 @@ Target: `books/divine-guidance/`
 
 Target: `books/guild-directory/`
 
+**Evolution (Races) review cross-references — NR-0089:** Cross-check shared regional and faction wording, including Baronial Hedge/Circle, Talthar and Amlesian eligibility (47–56, 70), and Song of Blood’s explicit Level Drain exception (45).
+
 *No proposals recorded yet.*
 
 ---
@@ -7567,6 +8741,8 @@ Target: `books/dominion-of-the-circle/`
 ### The Land of the Seven Winds
 
 Target: `books/land-of-the-seven-winds/`
+
+**Evolution (Races) review cross-references — NR-0089:** Ishmaic eligibility, Wind Dancer, Rainfinder, Athfanal, Calabrim and Crol clarifications (34–44), Djinn Resilience/Command Element (75–76).
 
 *No proposals recorded yet.*
 

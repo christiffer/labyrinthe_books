@@ -1,0 +1,34 @@
+name: New Rules preview
+
+on:
+  pull_request:
+    paths:
+      - docs/proposed-rules/**
+      - books/lib/**
+      - .github/workflows/new-rules-preview.yml
+      - devbox.json
+      - devbox.lock
+
+permissions:
+  contents: read
+
+concurrency:
+  group: new-rules-preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: jetify-com/devbox-install-action@v0.16.0
+        with:
+          enable-cache: true
+      - name: Build the unapproved review book
+        run: devbox run -- bash docs/proposed-rules/build-review.sh
+      - name: Upload the draft PDF
+        uses: actions/upload-artifact@v7
+        with:
+          name: new-rules-draft.pdf
+          path: build/review/new-rules-draft.pdf
+          archive: false

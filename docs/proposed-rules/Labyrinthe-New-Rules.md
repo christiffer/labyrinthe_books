@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.39 · January 2027**
+**Working draft 0.40 · January 2027**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -96,10 +96,10 @@ Eighty-eight draft proposals await review.
 | NR-0023 | Scout subclasses — Xmas Points App 2014 | At the Sharp End | Draft | 2 | Pending | — |
 | NR-0024 | Devout Priest | Evolution (Classes) | Draft | 2 | Pending | — |
 | NR-0025 | One-handed B class | Evolution (Classes) | Draft | 2 | Pending | — |
-| NR-0026 | Head armour calculation | Evolution (Classes) | Draft | 2 | Pending | — |
+| NR-0026 | Head armour calculation — free general rule | Basic Handbook; cross-book | Draft | 3 | Pending | — |
 | NR-0027 | Learning using a make slot | Evolution (Classes) | Draft | 2 | Pending | — |
 | NR-0028 | Woven Robes | Evolution (Classes) | Draft | 1 | Pending | — |
-| NR-0029 | Rebirth — retained teaching materials | Evolution (Classes) | Draft | 2 | Pending | — |
+| NR-0029 | Rebirth — retained teaching materials | Evolution (Classes); Basic Handbook | Draft | 3 | Pending | — |
 | NR-0030 | Spell Reduction | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0031 | Miracle Reduction | Words From Above | Draft | 1 | Pending | — |
 | NR-0032 | Miracles retained on death | Words From Above | Draft | 1 | Pending | — |
@@ -114,7 +114,7 @@ Eighty-eight draft proposals await review.
 | NR-0041 | Undead – Wraith | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0042 | Angel of Mercy | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0043 | Ancient Folk Druid | Evolution (Races) / The Druids Way | Draft | 1 | Pending | — |
-| NR-0044 | Damage Reductions: Changes for 2027 | En-Garde; Evolution (Races); Basic Handbook | Draft | 2 | Pending | — |
+| NR-0044 | Damage Reductions: Changes for 2027 | En-Garde; Evolution (Races); Basic Handbook | Draft | 3 | Pending | — |
 | NR-0045 | Upper Arm Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0046 | Foreleg Parry | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0047 | Accuracy | En-Garde | Draft | 3 | Pending | — |
@@ -156,10 +156,11 @@ Eighty-eight draft proposals await review.
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
 | NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 2 | Pending | — |
 | NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
-| NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 2 | Pending | — |
+| NR-0086 | Evolution (Classes) review (31 December–1 January) | Evolution (Classes); cross-book | Draft | 3 | Pending | — |
 | NR-0087 | Druid’s Way review (31 December) | The Druids Way; cross-book | Draft | 1 | Pending | — |
 | NR-0088 | Standardised book covers, class subtitles and World of Primus numbering | Series-wide presentation | Draft | 1 | Pending | — |
 | NR-0089 | Evolution (Races) review (31 December–1 January) | Evolution (Races); cross-book | Draft | 1 | Pending | — |
+| NR-0090 | Basic Handbook review (1 January 2027) | Basic Handbook; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -210,7 +211,7 @@ Target: `books/basic-handbook/`
 
 **Cross-book distinction — dungeon thresholds and purchase tables:** Dungeon thresholds are the maximum character points for an advertised adventure: 8th, 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000 and 15,000 points; No Max (no upper points limit) is also an established dungeon category. The 8th category is for 8th-level characters with no post-8th points. Purchase tables instead specify the minimum post-8th points needed to buy abilities. See NR-0084 review point 31 for the separate purchase-table requirements and cross-book alignment.
 
-**Armour rules — feedback for the Basic Handbook review (30 December, decision pending):** Document that normal worn armour is assessed by its physical representation, subject to the character's armour limits, and an enchanted/item suit must have a suitable physical representation. A proposed layering formula grants the highest layer's PAC plus +2 for each additional predominantly metal layer and +1 for each additional non-metal layer (including studded); confirm master-crafting, caps, furs and any allowance for unrepresented padding before adopting it. Do not treat the proposal as an approved rule. See NR-0026 and NR-0035 for separate head AC and DAC conversion decisions.
+**Armour rules — reviewer decisions (1 January 2027):** Retain ordinary PAC up to 3 without a physrep, suitable physreps for master-crafted, enchanted and item armour, existing coverage/referee discretion, master-crafted +2 and existing layering. The proposed per-metal/non-metal layering formula is not adopted. Head worn PAC equals chest worn PAC as a free general rule (NR-0026 revision 3). See NR-0090 points 5–10. NR-0035 remains a separate unresolved proposal.
 
 #### NR-0050 — Recognise abilities — susceptibility
 
@@ -264,9 +265,1000 @@ If Touch of Death is cast using a snap-cast innate or any other method which sho
 
 **Integration:** Replace the unconditional Touch of Death sentence in `books/basic-handbook/text/appendices/2.md` under Dead Bodies and Death. Keep all other corpse definitions and rules intact. The full miracle description in Words From Above is unchanged; its rules governing casting, resistance, chance of success, Suspend Life fallback and costs continue to apply.
 
+#### NR-0026 — Head armour calculation — free general rule
+
+**Draft · Revision 3 · Amendment to Basic Handbook.** Original 16 December 2026 proposal was a 40-point purchase. Richard Craig agreed a free general rule during Basic Handbook review point 9 on 1 January 2027; formal Club approval pending.
+
+**Existing rule:** Worn head armour is assessed separately under the ordinary armour rules. The draft's 40-point proposed purchase has not been published.
+
+**Proposed rule:** For worn physical armour, the head's PAC is equal to the chest's worn PAC, subject to normal armour restrictions and caps. Other locational defences are unaffected. This is a general rule with no points cost. Do not introduce the previous 40-point purchase.
+
+**Integration:** Basic Handbook life and armour section; cross-check En-Garde and Evolution (Classes). See NR-0090 point 9. No refund or transition policy is implied.
+
+#### NR-0090 — Basic Handbook review (1 January 2027)
+
+**Draft · Revision 1 · Consolidated semantic review and cross-book amendments.** Reviewer: Richard Craig, 1 January 2027. Source: *Basic-Handbook-Review-Notes-v1.md*, Library version 19; all 88 numbered decisions agreed, including amended points and the established exception-only convention. Published edition 26.12.18; editable main baseline `e2cb67f22874bef499e0c6d3fadd9efe657b8d56`; newer main legal and reincarnation material was read directly. Reviewer agreement is not formal Club approval. The clean agreed directions below supersede rejected alternatives. Only affected passages or fields are shown; preserve all unaffected rules, costs, metadata, prerequisites and specific exceptions.
+
+**Existing master proposals:** NR-0026 revision 3 (free head armour), NR-0029 revision 3 (teaching materials), NR-0044 revision 3 (damage reductions), NR-0086 revision 3 point 10 (Survival), NR-0065 (duration), NR-0067 (Touch of Death), NR-0062 (rage), NR-0089 point 45 (level drain), NR-0084 point 31 (thresholds), and NR-0083 points 64–66 (life caps and rage resistance). Use these master entries rather than duplicate purchases. Preserve independently unresolved NR-0025, NR-0035, NR-0075 and other open questions.
+
+##### Review point 1 — Unarmed combat: remaining contradiction
+
+**Current wording / field and source**
+
+Sources: text/game_system/1.md (published p9), text/appendices/3_advanced_1.md (p29).
+Current main already states no character or creature may strike with hands; Unarmed Combat skill withdrawn. Appendix still says “The system maximum damage for any hand or weapon blow…”.
+
+**Agreed wording / implementation direction**
+
+Remove the reference to hand blows from Appendix VI; the withdrawn Unarmed Combat skill is not restored. The ordinary weapon maximum remains 24 (Quad), subject to explicit exceptions. See point 71.
+
+##### Review point 2 — Hand in the air / Stealth
+
+**Current wording / field and source**
+
+Source: text/game_system/1.md, Game mechanics.
+Current: “Do not interact with or react to them unless your character has an appropriate ability.”
+
+**Agreed wording / implementation direction**
+
+“Do not interact with or react to them unless your character has an appropriate ability that allows them to perceive or interact with the individual. Follow the specific rules of the effect in use.” Link to Stealth; avoid treating every hand-raised person as physically absent.
+
+##### Review point 3 — Severing a location
+
+**Current wording / field and source**
+
+Source: text/game_system/1.md, p10.
+Current: “If a location suffers damage equal to twice its starting maximum, it is severed.”
+
+**Agreed wording / implementation direction**
+
+“A location is severed when its current Locational Life Points reach the negative of its applicable maximum Locational Life Points, unless an ability states otherwise.” Clarifies net damage/healing rather than cumulative damage. Preserve critical location and dwarf rules, plus special sever resistance.
+
+##### Review point 4 — Bleeding
+
+**Current wording / field and source**
+
+Source: text/game_system/1.md p10.
+Current: “A location reduced below zero bleeds until the bleeding is staunched, the character is healed or dies.” No rate or damage allocation given here.
+
+**Agreed wording / implementation direction**
+
+Delete the general rule that a location below zero bleeds. Do not introduce a bleeding rate. Retain all other life/death rules and named specialist effects.
+
+##### Review point 5 — Physical representation of armour
+
+**Current wording / field and source**
+
+Source: text/game_system/1.md and 1b.md, p11; pending New Rules armour feedback (30 December).
+Current: ordinary armour up to AC3 needs no physrep, above AC3 and all master-crafted do; suitable representation normally covers 50% of location.
+
+**Agreed wording / implementation direction**
+
+Worn armour is assessed according to its physical representation, subject to racial, class and other armour restrictions, except that ordinary armour up to PAC 3 does not require a physical representation. Master-crafted, enchanted and item armour require a suitable physical representation. Retain 50% coverage where a physrep is required and existing referee discretion.
+
+##### Review point 6 — Unrepresented armour
+
+**Current wording / field and source**
+
+Same source. The draft feedback did not settle whether the existing up-to-AC3 allowance survives.
+
+**Agreed wording / implementation direction**
+
+Retain ordinary PAC up to 3 without a physrep; all master-crafted, enchanted and item armour require a suitable physical representation (point 5).
+
+##### Review point 7 — Layering
+
+**Current wording / field and source**
+
+Source: text/game_system/1b.md and data/game_system_1/pac.yaml, p11; draft feedback 30 December.
+Current: master-crafted leather under >=4+2 adds +1; master-crafted 4+2 under higher value adds +2.
+
+**Agreed wording / implementation direction**
+
+Retain the existing master-crafted layering rules, including master-crafted leather under armour of at least 4+2 granting +1 and master-crafted 4+2 under higher-value armour granting +2, subject to existing caps and restrictions. Do not adopt the proposed metal/non-metal layering formula.
+
+##### Review point 8 — Master-crafted bonus
+
+**Current wording / field and source**
+
+Source: text/game_system/1.md and data/game_system_1/pac.yaml, p11.
+Current: master-crafted grants +2 PAC over ordinary; both types free and master-crafted requires physrep.
+
+**Agreed wording / implementation direction**
+
+Retain the existing +2 master-crafted bonus, free ordinary and master-crafted armour rules, and existing layering (point 7). No new layering formula.
+
+##### Review point 9 — Head armour
+
+**Current wording / field and source**
+
+Source: text/game_system/1.md p10 and draft NR-0026 (40pt ability, alternative free rule preferred in 31 December feedback).
+
+**Agreed wording / implementation direction**
+
+Implement NR-0026 revision 3: worn head PAC equals worn chest PAC subject to normal armour restrictions; free general rule, not a 40-point purchase. Other locational defences remain unchanged.
+
+##### Review point 10 — Pure weapons and empowered armour
+
+**Current wording / field and source**
+
+Sources: text/game_system/1.md, text/game_system/2_1.md (p10,12), Advanced Game System Resisting Damage (p29+).
+Current core rule says Worn PAC does not protect against pure supernatural weapons; later same chapter explicitly permits PAC of appropriately empowered +0 magical/spiritual armour against matching pure weapon blows. Advanced System says “PAC may not be applied, while DAC can be.”
+
+**Agreed wording / implementation direction**
+
+clarify in both places “Ordinary worn PAC does not protect against pure supernatural weapon blows; appropriately empowered armour may apply its PAC against a pure weapon blow of the matching power base. Applicable DAC and supernatural AC may also apply, subject to normal restrictions.” Preserve specific exceptions.
+
+##### Review point 11 — Class-granted DAC
+
+**Current wording / field and source**
+
+Sources: text/game_system/1b.md p12 and text/appendices/3_advanced_1.md p29.
+Current basic rule: “DAC from multiple sources usually stacks, subject to specific restrictions and Max AC.” Appendix: only highest class-granted DAC is used.
+
+**Agreed wording / implementation direction**
+
+bring this exception into the main rule: “DAC from different sources may stack, subject to Max AC and any specific restrictions. Where DAC is granted by multiple classes, use only the highest class-granted amount unless expressly stated otherwise.” Preserve existing racial and other specific modifiers.
+
+##### Review point 12 — MAC and SAC — exceptions to armour
+
+**Current wording / field and source**
+
+Source: text/game_system/2_1.md p12; compare Supermissile and Dessication in Wizards Grimoire.
+Current: MAC protects against pure magical weapons and spell damage; SAC protects against pure spiritual weapons and miracle damage. Specific effects may explicitly bypass supernatural AC.
+
+**Agreed wording / implementation direction**
+
+add “MAC and SAC apply to pure weapon blows and spell or miracle damage of their relevant power base, respectively, unless the effect specifically states otherwise.” Keep the existing area-blast 6/1 and point-for-point targeted damage examples; no change to explicit exceptions.
+
+##### Review point 13 — TBLP-only spiritual damage
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_1.md p12; Words From Above Spirit Bolt p41, Spiritual Invigorate Armour p151.
+Current Basic Handbook: SAC2 reduces 18-point Spirit Bolt to 16 TBLP. Spirit Bolt specifies SAC of least protected location; Spiritual Invigorate Armour has a four-location coverage exception.
+
+**Agreed wording / implementation direction**
+
+“For TBLP-only spiritual damage, use the SAC of the least-protected location unless a specific ability states otherwise. For example, Spirit Bolt deals 18 TBLP, reduced to 16 if the applicable SAC is 2.” Preserve specific exceptions, including Spiritual Invigorate Armour.
+
+##### Review point 14 — Neuronic armour class
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_1.md p12; Oraculum Insight Neuronic Armour Class p10.
+Current handbook gives only cross-reference.
+
+**Agreed wording / implementation direction**
+
+“NAC reduces damage from neuronic attacks on a point-for-point basis before other applicable damage reductions. For example, NAC 1 reduces Neuronic Penetration from 6 TBLP and 6 head damage to 5 TBLP and 5 head damage. Other AC does not apply to neuronic damage unless specifically stated.” Preserve specific exceptions and existing Oraculum review on Lance/Assault.
+
+##### Review point 15 — Mantic AC
+
+**Current wording / field and source**
+
+Sources: text/appendices/2.md p27; Evolution (Classes), Examples of how mantic spells work p34.
+Current: “defence against both are required in order to apply to a mantic effect.” Example Mantic Disruption uses lowest of MAC and SAC.
+
+**Agreed wording / implementation direction**
+
+Resolve each mantic facet independently and apply the worse outcome, for both damage and level resistance, following Evolution (Classes) Resisting Mantics. Immunity constitutes infinite resistance on that facet but does not stop the other facet. Where both facets have equal incoming damage and only MAC/SAC is involved, this is equivalent to using the lower applicable MAC/SAC rather than their sum (e.g. MAC 5 and SAC 2 grant 2 against point-for-point mantic damage). Preserve the full specialist calculation and all other applicable defences.
+
+##### Review point 16 — Immunity to bruising and damage reductions
+
+**Current wording / field and source**
+
+Sources: text/game_system/1.md p10; text/appendices/3_advanced_3.md; En-Garde Post 8th Abilities p46; NR-0083 point 50.
+Current basic wording gives 1 bruising when a weapon blow would otherwise be reduced to zero, unless ability states otherwise. En-Garde bars combining bruising immunity with damage reductions; it does not prevent non-damage effects.
+
+**Agreed wording / implementation direction**
+
+expressly distinguish the minimum damage rule from bruising immunity: “Immunity to Bruising only applies under its stated conditions and cannot be combined with damage reductions to negate a blow unless an ability expressly permits this. It does not prevent associated effects, such as knock-back or paralysis. Blade venom still requires a damaging blow beyond bruising.” Retain True Armour Mastery exception.
+
+##### Review point 17 — Rounding damage
+
+**Current wording / field and source**
+
+Source: text/game_system/2_1.md p12. Current “Round fractional and percentile damage up.” Unclear when both reductions apply.
+
+**Agreed wording / implementation direction**
+
+Apply relevant AC, numerical, fractional and percentile reductions in that order. Round remaining damage up after each fractional or percentile reduction before applying the next; 5 after AC, then half effect = 3, then 25% rage = 3. See NR-0044 revision 3.
+
+##### Review point 18 — Stacking fractional resistances versus level-based effects
+
+**Current wording / field and source**
+
+Sources: text/appendices/damage_reductions.md; text/appendices/combining_resistances.md; text/appendices/3_advanced_3.md.
+Current shared damage rules allow half-effect magic and half-effect fire to stack for magical fire damage, while combining resistance levels allows only one applicable fractional and one percentage resistance unless stated otherwise.
+
+**Agreed wording / implementation direction**
+
+explicitly distinguish damage from level-resistance calculations. Multiple genuinely applicable power/element resistances can apply to damage where permitted by shared rules; only one fractional and one percentile resistance may increase level resistance unless specifically permitted. Preserve weapon-blow restrictions and Dwarf/Half-Elf specific exceptions.
+
+##### Review point 19 — Numerical damage reductions — cap boundaries
+
+**Current wording / field and source**
+
+Source: separate 2027 proposal NR-0044 revision 2, shared Basic Handbook/En-Garde source. Existing draft table “Up to 1,501 points” = 3, “Up to 3,001” = 6, “Up to 5,251” = 9, “Up to 10,001” = 12. No band specified above 10,001.
+
+**Agreed wording / implementation direction**
+
+See NR-0044 revision 3, master cap table. The agreed caps are 0–1,500 = 3; 1,501–3,000 = 6; 3,001–5,250 = 9; 5,251 onwards = 12. No higher band. Preserve existing duration, eligibility, and specific Combat Wary and Resilience exceptions.
+
+##### Review point 20 — Fourth-type damage reduction — Table 10 boundary
+
+**Current wording / field and source**
+
+Source: NR-0044 revision 2. Current separate proposal: “Below 3,001 points, a character not in the warrior bracket cannot have both a numerical damage reduction and a fourth-type damage reduction (such as Bedazzle). ... Above 3,001 points there is no restriction.” Exactly 3,001 is omitted.
+
+**Agreed wording / implementation direction**
+
+See NR-0044 revision 3: the non-warrior-bracket restriction on combining numerical and fourth-type reductions ends upon attaining Table 10 (3,001 points), not one point later.
+
+##### Review point 21 — Starting potions and daily purchase allowance
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_3.md p13; At the Sharp End Open Market p65 (https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#open-market).
+Current Basic Handbook: five single-strength curative doses for first outing, if eligible, each 6 TBLP. Specialist book has daily purchase limit, base 5 with spirit/fraction of spirit, base 10 spiritless, +8 for neuronicists; 200G per dose subject to system effects.
+
+**Agreed wording / implementation direction**
+
+A new eligible character receives five single-strength curative doses (6 TBLP each) for the first outing. Separately, the base daily market purchase allowance is 5 doses for characters with a spirit or fraction of a spirit, 10 for spiritless characters, and +8 for neuronicists; existing price (200G per dose) and specific modifiers in At the Sharp End apply. This is a purchase allowance, not free daily potions or permission to exceed consumption restrictions.
+
+##### Review point 22 — Potion physical representations
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_3.md; At the Sharp End Potion Making p45 (https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/potions.html#potion-making).
+Current basic rule: “Potions must be represented by 50ml of appropriate liquid per dose and drunk to benefit.” Specialist rule: drinkable 50ml per dose; salves, blade venoms and other non-ingestive potions 25ml liquid or 5ml more solid physrep.
+
+**Agreed wording / implementation direction**
+
+“Drinkable potions require 50ml of suitable drinkable liquid per dose and are drunk when used. Salves, blade venoms and other non-ingestive potions require 25ml of suitable liquid or 5ml of a more solid physrep per dose, and are visibly roleplayed when used. Follow the specific application rules.” These are safe fictional props only; preserve prohibition on applying salves to unwilling non-helpless targets and approved Druid changes.
+
+##### Review point 23 — Potion consumption restrictions
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_3.md; At the Sharp End Potion Making p45; Oraculum review point 27, En-Garde review point 12.
+Current basic rule merely says “if the character can use them.” Specialist rules distinguish characters with daily curing limits, special restrictions and kick-outs.
+
+**Agreed wording / implementation direction**
+
+“Characters may be subject to restrictions on the type and number of potions from which they can benefit. Daily consumption limits and consequences of exceeding them are specified in the relevant class or racial rules. An allowance to purchase potions does not override these restrictions.” Cross-link to Potion Making, class restrictions and applicable exceptions.
+
+##### Review point 24 — Poison onset — exceptions
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_3.md p13; At the Sharp End Slow-Acting Venom p50; New Rules Druid review point 15 Hasten Venom.
+Current “Poison takes effect 30 seconds after exposure.” Specific effects can be quicker or slower.
+
+**Agreed wording / implementation direction**
+
+“Poison normally takes effect 30 seconds after exposure unless its description or an applicable ability specifies a different time.” Preserve the existing default damage, delivery and specific timing rules, including approved Hasten Venom.
+
+##### Review point 25 — Blade venom — qualifying blows
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_3.md p13; At the Sharp End Poisons p47; approved Druid review 37 Envenom.
+Current: “Blade venom applied to a blade must injure a flesh-and-blood creature within five minutes.” Specialist book confines normal BV to bladed/piercing weapons, at least 1 real damage, not bruising.
+
+**Agreed wording / implementation direction**
+
+“Ordinary blade venom must be applied to an appropriate bladed or piercing weapon. The dose is delivered on the first qualifying blow against a flesh-and-blood target within five minutes of application. A parried blow or one inflicting only bruising does not deliver the dose. Specific abilities may modify these rules.” Retain applicable poison resistances and special effects.
+
+##### Review point 26 — Item destruction on death
+
+**Current wording / field and source**
+
+Source: text/game_system/2_3.md p13.
+Current: “Only the person whose details match those on the item card may use it; when the owner dies the item is destroyed.”
+
+**Agreed wording / implementation direction**
+
+An item usable only by the character whose details match its item card is destroyed on that character’s death, even if subsequently restored to life, unless specifically exempt.
+
+##### Review point 27 — Item use — other power bases
+
+**Current wording / field and source**
+
+Sources: text/game_system/2_3.md p13; Oraculum Insight Neuronic Items p10 (https://christiffer.github.io/labyrinthe_books/oraculum-insight/neuronics.html#neuronic-items); Evolution (Classes) Utilise Neuronic Items, Utilise Spirit/Mantic Items; approved Words From Above point 4.
+Current basic rule covers magical and spiritual items but omits neuronics and other power bases.
+
+**Agreed wording / implementation direction**
+
+“The use of an item is subject to the character's race, class, applicable power-base restrictions and any conditions on the item. Magical items normally require no separate utilise skill; spiritual and neuronic items require their relevant Utilise Item ability (including restrictions on alignment where applicable). Mantic and Earthpower items follow their relevant specialist rules.” Link to specialist books; preserve any specific exemptions, e.g. item-specific abilities.
+
+##### Review point 28 — Item AC stacking
+
+**Current wording / field and source**
+
+Source: text/game_system/2_3.md p13 and Appendix IV Stackable. Current: life bonuses from items can stack if both permit it; “AC of the same type from multiple supernatural items does not stack; use the highest of each type.”
+
+**Agreed wording / implementation direction**
+
+Item AC of the same type and scope does not stack unless expressly stated; use the highest applicable bonus. Distinct AC benefits stack when applicable, even within the same broad power base: +2 MAC and +2 MAC against fire grant +4 MAC against magical fire and +2 MAC otherwise. Normal AC caps apply. Retain existing item life-stacking rules and explicit exceptions; do not make all DAC cumulative.
+
+##### Review point 29 — B-class and bastard weapons
+
+**Current wording / field and source**
+
+Source: text/game_system/2_3.md p14; Evolution (Classes) Battlemaster B Class version p48 (https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#b-class-version).
+Current: B adds one grade, hand-and-a-half used with both hands adds a bastard grade. Evolution states a B-class weapon counts as B only when wielded in both hands.
+
+**Agreed wording / implementation direction**
+
+A weapon normally counts as B class only when wielded in both hands with the appropriate skill. A suitable hand-and-a-half (bastard) weapon may be used one-handed where permitted, but does not confer B-class damage or abilities when used this way unless specifically granted. Retain +6 for full B, +3 for bastard in two hands, applicable maximum damage and specific restrictions. NR-0025 remains separately open.
+
+##### Review point 30 — Shield skills and restrictions
+
+**Current wording / field and source**
+
+Source: text/game_system/2_3.md p14 (https://christiffer.github.io/labyrinthe_books/basic-handbook/game_system.html#u-utilise-shield).
+Existing U 42x24 inches, UL roughly up to 32x24, UB 24 inches high or 20 inches diameter when round; UXB may never use larger than buckler, UX may never gain shield skill. The latter two are restrictions rather than granted skills.
+
+**Agreed wording / implementation direction**
+
+Remove UL, UB, UXB and UX codes and their unused definitions. Retain U (Utilise Shield), standard maximum shield size 42 × 24 inches, all explicit class/racial restrictions, safety requirements and prohibition on door shields. Apply agreed Ggrutuck restrictions.
+
+##### Review point 31 — Magic and spirits — outdated interference rule
+
+**Current wording / field and source**
+
+Source: text/game_system/3.md p14; Words From Above, Magic and Spirits p12 (https://christiffer.github.io/labyrinthe_books/words-from-above/intro.html#magic-and-spirits); Evolution (Classes), Pathing p30.
+Current Basic Handbook says a Priest's beneficial magical effect is dissipated immediately on using spiritual power, magical artefacts prevent casting, and Wizards suffer similarly. Words From Above expressly allows both types of effects to coexist and says Priest classes (including Spiritual Warriors) do not gain magical item use as standard; such access requires entering Wizard bracket normally via pathing.
+
+**Agreed wording / implementation direction**
+
+“Magic and spirits are separate power bases. A priest may benefit from spells without losing them when using spiritual powers, and a wizard may likewise benefit from miracles. Priestly classes do not automatically gain the ability to utilise magical items; the relevant restrictions on item use still apply. Characters who develop both types of power should consult the rules for multi-classing and pathing in Evolution (Classes).” Distinguish item utilisation from benefiting from another character's casting; retain specific exceptions. Correct item section cross-reference in packet 3 so it does not imply automatic use.
+
+##### Review point 32 — Magical colour and alignment
+
+**Current wording / field and source**
+
+Source: text/game_system/3.md p14; Wizards Grimoire Magic Colours p20 (https://christiffer.github.io/labyrinthe_books/wizards-grimoire/intro.html#magic-colours).
+Current Basic Handbook states White Dragon only accepts Lawful Good mages. Grimoire lists White as any Goodly; Black is any Evil.
+
+**Agreed wording / implementation direction**
+
+“White magic is available to any Goodly wizard, and Black magic to any Evil wizard, subject to the normal class and racial restrictions. Consult the colour and alignment tables in The Wizards Grimoire for the remaining colours and any exceptions.” Do not duplicate a full colour table.
+
+##### Review point 33 — Starting wizard glyphs
+
+**Current wording / field and source**
+
+Source: text/game_system/3.md p14; Wizards Grimoire text/intro_wizard.md main and draft NR-0081 points 2, 2a, 3 and 9.
+Current basic rule “all spells of his own colour and grey up to 8th level” could include advanced spells. Main Wizard source already starts at 8th. Previously agreed standard spells only; automatic glyphs to starting level (8th first-class, 6th normal multiclass at 6th), subsequent automatic standard glyphs as casting level increases and no learning damage for automatic glyphs; ten runes for automatically acquired standard stackable glyphs.
+
+**Agreed wording / implementation direction**
+
+“A new 8th-level Wizard knows all standard spells of their own colour and Grey up to 8th level. Advanced spells and specialist glyphs must be learned separately under the applicable rules. See The Wizards Grimoire for glyph acquisition, including multi-class progression and stackable glyphs.” Retain existing draft exceptions and class restrictions; do not reopen prior decisions.
+
+##### Review point 34 — Unsuccessful wizard spell casting
+
+**Current wording / field and source**
+
+Sources: text/game_system/3.md p14; Wizards Grimoire Spell Casting p22 (https://christiffer.github.io/labyrinthe_books/wizards-grimoire/intro.html#spell-casting); current text/intro_casting.md; previously agreed NR-0081 points 10–12.
+Current basic rule only mentions insufficient mana/life. Grimoire explicitly distinguishes unknown glyph (caster dies, no spell), insufficient mana/TBLP (caster dies, spell happens), incorrect verbal or required gesture (spell fails, mana and life lost).
+
+**Agreed wording / implementation direction**
+
+Attempting to cast an unknown glyph kills the caster and the spell fails. Insufficient mana or life kills the caster but the spell takes effect. An incorrect verbal or required gesture causes failure but the mana and casting life are expended. Follow the Wizard’s Grimoire casting formula and separate rules for valid scrolls and innates.
+
+##### Review point 35 — Neutral priest alignment and miracle access
+
+**Current wording / field and source**
+
+Sources: text/game_system/3.md p14–15; Words From Above Religion, Churches, Miracles and Alignments p20–23 (https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#religion-churches-miracles-and-alignments); current text/religion.md.
+Current: “A Goodly or Lawful Neutral priest can typically cast Good and Neutral miracles. An Evil or Chaotic Neutral priest can typically cast Neutral and Evil miracles.” Specialist expressly permits CN to use goodly miracles or LN to use evil miracles, according to faith/list.
+
+**Agreed wording / implementation direction**
+
+“A priest's permitted miracles depend on their class, alignment and miracle list. Neutral priests may align to the spirits of Light or Darkness under the applicable rules; their Lawful or Chaotic alignment does not by itself determine which they may choose. Grey Wardens and other specific classes follow their own restrictions.” Preserve Church/Independent/Hermit rules.
+
+##### Review point 36 — Priests casting while being struck
+
+**Current wording / field and source**
+
+Source: text/game_system/3.md p15; Words From Above Special Notes on Miracles p23 (https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#special-notes-on-miracles); current text/religion.md.
+Current Basic Handbook: “a priest is unable to cast whilst he is taking damage.” Specialist expressly permits casting while being struck if the correct verbal and gesture are maintained.
+
+**Agreed wording / implementation direction**
+
+“Priests may cast miracles while being struck, provided they can maintain the correct verbal and gesture and meet the other requirements of the miracle.”
+
+##### Review point 37 — Priest miracle level and casting cost
+
+**Current wording / field and source**
+
+Sources: text/game_system/3.md p15; Words From Above Power Points [Spirits] p13 (https://christiffer.github.io/labyrinthe_books/words-from-above/intro.html#power-points-spirits).
+Current basic “provided he has sufficient spirits is able to cast them. A priest suffers 1 TBLP casting damage for each Spirit cast.” Missing distinction level versus spirit cost and own-power restriction.
+
+**Agreed wording / implementation direction**
+
+“A priest may normally cast miracles on their permitted list up to their own level using their spirits. Standard 1st–6th level miracles cost their level in spirits; 7th-level miracles cost 8 and 8th-level miracles cost 10 or more as specified. Casting damage is normally 1 TBLP per spirit actually expended. Scrolls, innates and other abilities follow their specific rules.” Preserve actual effect costs and reductions.
+
+##### Review point 38 — Druid evocation lists
+
+**Current wording / field and source**
+
+Sources: text/game_system/3.md p15; The Druids Way List Design p21 (https://christiffer.github.io/labyrinthe_books/druids-way/evocations.html#list-design).
+Current: “All Druids have the same basic evocations.” The Druid book expressly offers Traditionalist, Loner, or Conclave lists.
+
+**Agreed wording / implementation direction**
+
+“A Druid's starting evocation list is determined by their chosen approach: Traditionalist, Loner or Conclave. Druids gain the evocations on their own base list as they reach the appropriate level, subject to Field and other restrictions.” Refer to specialist book; do not change list design choices or field costs.
+
+##### Review point 39 — Druid casting — level, power and failed casting
+
+**Current wording / field and source**
+
+Sources: text/game_system/3.md p15; The Druids Way Casting Evocations p23 (https://christiffer.github.io/labyrinthe_books/druids-way/evocations.html#casting-evocations) and Powerful Evocations p22.
+Current general summary omits failure conditions and doesn't distinguish EP from evocation level. Specialist says casts only list and own level or lower; 1 TBLP per EP; insufficient EP/TBLP kills character but effect occurs; incorrect verbal/gesture/target fails while losing both EP and TBLP. Powerful evocations costing more than 8 EP are treated as 8th level with Druid-bracket and field restrictions.
+
+**Agreed wording / implementation direction**
+
+A Druid normally casts evocations on their permitted list up to their own level. Casting damage is 1 TBLP per EP actually expended. Insufficient EP or life kills the caster but the evocation takes effect; an incorrect verbal, required gesture or target causes failure and EP and life are expended. Powerful evocations costing more than 8 EP are treated as eighth level, subject to bracket and field restrictions. Preserve the individual exceptions and earlier Druid review.
+
+##### Review point 40 — Neuronics — silent and out-of-character declaration
+
+**Current wording / field and source**
+
+Sources: text/game_system/3.md p15; Oraculum Insight Neuronics p10 (https://christiffer.github.io/labyrinthe_books/oraculum-insight/neuronics.html#neuronics).
+Current basic description says only that powers are innate and tire the user. Specialist rule declares power out of character, requires no in-character speech or movement; usable while paralysed/frozen, not whilst asleep or cataleptic; garbled declaration causes failure and offensive effect rebounds.
+
+**Agreed wording / implementation direction**
+
+“Neuronic powers are normally silent in character. The user must clearly declare the power out of character. They do not normally require speech or movement, but cannot be used while unconscious, asleep, cataleptic or otherwise unable to concentrate, unless specifically permitted. If the declaration is garbled or unclear, it fails and an offensive power is suffered by the user instead.” Preserve published individual restrictions, concentration and damage costs.
+
+##### Review point 41 — Starting characters and adventure points
+
+**Current wording / field and source**
+
+Source: game_system/3.md p16, https://christiffer.github.io/labyrinthe_books/basic-handbook/game_system.html#character-development.
+Main already says new characters start at 8th level with 0 points, then 50 per section played. Retain the agreed starting rule and existing award.
+
+**Agreed wording / implementation direction**
+
+“New characters start at 8th level with 0 post-8th points. A character normally earns 50 points for each section of an adventure that they play, subject to applicable awards and restrictions.” Remove remaining references to new characters adventuring through levels 1–7; preserve class progression tables and exceptions.
+
+##### Review point 42 — Points loss on extended adventures
+
+**Current wording / field and source**
+
+Source: Basic Handbook Appendix VI Points Loss p31, https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#points-loss.
+This applies only to the day of the infraction for loss-of-points restrictions, e.g. Elysian causing harm, including standard and non-standard abilities.
+
+**Agreed wording / implementation direction**
+
+“Where a points-loss restriction applies to a character on an extended-length adventure, it normally affects only the points that would have been earned on the day the infraction occurred, unless the rule specifies otherwise.” Add cross-reference from character development. Preserve named restrictions and separate administrative penalties.
+
+##### Review point 43 — Lost character cards
+
+**Current wording / field and source**
+
+Source: game_system/3.md p16. Current replacement not guaranteed, character number assists recovery; 2–4 week processing; loses 20% of all post-8th points and 10% Vitae.
+
+**Agreed wording / implementation direction**
+
+Retain existing lost-card policy provisionally: replacement is not guaranteed; the character number assists recovery; current stated turnaround is 2–4 weeks and penalty 20% of all post-8th points earned and 10% Vitae. Encourage keeping a separate copy of the character number, card and purchases. Verify administrative policy before release.
+
+##### Review point 44 — Multiple characters
+
+**Current wording / field and source**
+
+Source: game_system/3.md p16, https://christiffer.github.io/labyrinthe_books/basic-handbook/game_system.html#multiple-characters.
+Current personal characters are independent, may never meet, exchange equipment or otherwise interact.
+
+**Agreed wording / implementation direction**
+
+retain prohibition and clarify it cannot be circumvented via other characters acting as intermediaries to transfer items or grulls. Do not prohibit normal independent participation in shared organisations where otherwise allowed.
+
+##### Review point 45 — Vitae — resurrection requirements and cost
+
+**Current wording / field and source**
+
+Sources: background/1.md p17 (https://christiffer.github.io/labyrinthe_books/basic-handbook/background.html#vitae); Words From Above Restore Life p34 (https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#restore-life), Animate Life p118.
+Basic says having some Vitae remaining is sufficient; gives general costs 10% non-evil and 20% evil, and fixed estimates of 10 or 5 restorations. Restore Life explicitly requires full Vitae cost, 10% on adventure and 20% off adventure unless Fated Hero or similar. Animate Life duplicates Restore Life except stated differences and works on evil/neutral spirits. Alignment-based generalisation potentially conflicts with specific miracles.
+
+**Agreed wording / implementation direction**
+
+“Characters start with 100% Vitae. A character must have at least the full Vitae cost of the applicable resurrection effect remaining for it to work. Restore Life normally costs 10% on adventure and 20% off adventure, subject to applicable exceptions. Other forms of restoration follow their own costs and requirements.” Remove fixed estimates of number of resurrections and generic alignment-cost assertion; retain specific costs and restrictions. 
+
+##### Review point 46 — Progression above 8th level
+
+**Current wording / field and source**
+
+Source: post_8th/1.md p23; draft NR-0086 advanced class entries (Devout Priest 8th grants 9th-level priest for all purposes).
+Current main “Characters start at 8th level and do not attain any levels above it” is too absolute.
+
+**Agreed wording / implementation direction**
+
+“Characters start at 8th level. Further progression is normally through post-8th points purchases rather than additional base class levels. Specific abilities and advanced classes may grant higher effective levels, casting levels or other level-based benefits.” Preserve level drain and advanced class rules.
+
+##### Review point 47 — Character card and points spending
+
+**Current wording / field and source**
+
+Source: post_8th/1.md p23, https://christiffer.github.io/labyrinthe_books/basic-handbook/post_8th.html#post-8th-level-development.
+Current records total accrued and spent, says purchases cannot be changed.
+
+**Agreed wording / implementation direction**
+
+make distinction explicit: total post-8th points determine purchase-table access and dungeon threshold, while available unspent points are used to pay for purchases. Buying abilities does not decrease total earned points or remove access to a table. Record every purchase and cost; retain policy that purchases cannot normally be changed unless specifically authorised.
+
+##### Review point 48 — Update purchase-table requirements and separate dungeon thresholds
+
+**Current wording / field and source**
+
+Source: post_8th/1.md, post_8th/1_after_thresholds.md p23 and existing draft NR-0084 point 31; NR-0086 point 1. Existing printed table 0/200/250/275/450/600/650/1000/1500/3000/5250/7500.
+
+**Agreed wording / implementation direction**
+
+Use the minimum purchase-table requirements and separate dungeon maximums in NR-0084 point 31 and NR-0086 point 1. Rename the heading “Purchase tables — minimum points”. A character with 282 points may access Tables 1–4; a 250-point character may use Tables 1–2 but not Table 3. Correct references to Evolution (Classes), Evolution (Races) and relevant class books. Do not alter unrelated costs.
+
+| Purchase table | Minimum points |
+|---|---:|
+| 1 | 0 |
+| 2 | 201 |
+| 3 | 251 |
+| 4 | 276 |
+| 5 | 451 |
+| 6 | 601 |
+| 7 | 651 |
+| 8 | 1,001 |
+| 9 | 1,501 |
+| 10 | 3,001 |
+| 11 | 5,251 |
+| 12 | 7,501 |
+
+Dungeon thresholds: 8th (0 points), 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000, 15,000 and No Max.
+
+##### Review point 49 — Non-standard abilities and points apps
+
+**Current wording / field and source**
+
+Source: post_8th/2_c.md p24, https://christiffer.github.io/labyrinthe_books/basic-handbook/post_8th.html#non-standard-post-8th-level-development.
+Published index old; main now specifies one free points application per time monstering, otherwise £5 paid at desk; email pointsapp@labyrinthe.com; GSM/CMT signature; usual 2–6 weeks and collection at check-in.
+
+**Agreed wording / implementation direction**
+
+Retain existing eligibility, application types and capacity, one free points application per time monstering and otherwise £5 paid at the Desk. Correct purchase-table terminology. Require GSM/CMT approval and signature onto card, plus payment of character points before use; approved non-standards must be ready to show the referee. Refer to current club guidance for submission/fees/turnaround rather than treating estimates as guaranteed; verify administrative details before release.
+
+##### Review point 50 — Rebirth and reincarnation
+
+**Current wording / field and source**
+
+Source: main post_8th/3.md and follow-on sections; Evolution (Classes) Rebirth p6 and Enhanced Rebirth p21; draft NR-0086 point 10.
+Main already says character without Rebirth cannot be reborn after permanent death; existing reincarnation trades in the old character and forfeits memories and equipment; distinct from rebirth as same memories.
+
+**Agreed wording / implementation direction**
+
+Rebirth retains memories and requires the Rebirth ability; the character returns at 8th level losing previous abilities as normal. Reincarnation trades in the old character, does not retain memories, and requires surrender of old card/equipment. Apply NR-0086 point 10 revision 3: Rebirth 10 points, optional Enhanced Rebirth +20 points; Survival of a Mercenary at Table 10 costs 50 with Enhanced Rebirth or 70 without, retains 10%, and no longer requires Enhanced Rebirth. Preserve other requirements and Survival of a Hero. See points 51–56 and NR-0029 for equipment and materials.
+
+##### Review point 51 — Reincarnation percentage bands and exactly 1,000 points
+
+**Current wording / field and source**
+
+Source: three data/post_8th/3_*.yaml tables. All omit exactly 1000; current bands below 1000, 1001–2999, 3000–5249, 5250–7499, 7500+.
+
+**Agreed wording / implementation direction**
+
+Fix exactly 1,000 points without moving other boundaries.
+
+| Current points | Standard | Non-standard | Rebirth-style |
+|---|---:|---:|---:|
+| 0–1,000 | 10% | — | — |
+| 1,001–2,999 | 30% | 20% | 0% |
+| 3,000–5,249 | 40% | 30% | 10% |
+| 5,250–7,499 | 50% | 40% | 20% |
+| 7,500+ | 60% | 50% | 30% |
+
+A dash means unavailable. These are reincarnation bands, not purchase tables or dungeon thresholds.
+
+##### Review point 52 — Reincarnation ISP and point rounding
+
+**Current wording / field and source**
+
+Source: post_8th/3_rebirth.md, 3_after.md and three reincarnation tables. Rebirth-style reincarnation receives approximately 75% of normal rebirth ISP, no crypt/obituary bonus. Percentages can produce fractional points, and “approximately” implies discretion.
+
+**Agreed wording / implementation direction**
+
+retain approximate 75% ISP as GSM discretion, calculated against normal rebirth ISP without crypt/obituary bonuses. For percentage of points retained by reincarnation, round down to a whole point (no fractional character points). Preserve lower voluntary points option. Example 1001 points at 30% returns at 300.
+
+##### Review point 53 — Rebirth ISP calculation
+
+**Current wording / field and source**
+
+Source: post_8th/3.md. Normal 10 ISP per full 1000 points up to 10,000, then “additional 10isp per full 5000 points they are”, crypt and obituary 10 ISP, total maximum 150.
+
+**Agreed wording / implementation direction**
+
+express formula as 10 ISP per complete 1,000 post-8th points up to 10,000, plus 10 per complete additional 5,000 points above 10,000; e.g. 10,000–14,999 = 100 ISP, 15,000–19,999 = 110 ISP, 20,000–24,999 = 120 ISP before bonuses. Total inclusive of applicable bonuses capped at 150. Preserve existing crypt and obituary eligibility and process.
+
+##### Review point 54 — Permanent death and surrendering items
+
+**Current wording / field and source**
+
+Source: post_8th/3.md and draft NR-0029 feedback, decision register 4. Reincarnation explicitly requires card and equipment surrender; permanent death/rebirth does not expressly state same rule.
+
+**Agreed wording / implementation direction**
+
+On permanent death, hand the character card and all remaining character-owned equipment, items, teaching scrolls, scriptures and recipe books into the Desk before processing rebirth. Approved rebirth retention abilities are exceptions. No trading between own characters; do not retrospectively reclaim legitimately lost or transferred items. Game items are not personally owned physical props. See NR-0029 revision 3.
+
+##### Review point 55 — Retained teaching materials on rebirth
+
+**Current wording / field and source**
+
+Source: NR-0029 revision 2 and decision register 4. New proposal 30 points paid from rebirth to retain teaching scrolls, scriptures and recipe books. Feedback suggests 75 points or Calligrapher restriction.
+
+**Agreed wording / implementation direction**
+
+Implement NR-0029 revision 3: 75 points normally or 30 points post-Calligrapher, paid from rebirth. Teaching scrolls, scriptures and recipe books only may be retained by this ability; no general equipment retention.
+
+##### Review point 56 — One rebirth/reincarnation per character
+
+**Current wording / field and source**
+
+Source: post_8th/3_after.md: “It is not possible to reincarnate and merge multiple characters into one. One rebirth/reincarnation per character.” Enhanced Rebirth explicitly contemplates future rebirths.
+
+**Agreed wording / implementation direction**
+
+clarify one outgoing character produces at most one new/reborn character; a legitimately reborn character may rebirth subsequently if they meet the normal requirements, including optional Enhanced Rebirth. No merging or splitting character points. Preserve reincarnation conditions.
+
+##### Review point 57 — Party killing and criminal exceptions
+
+**Current wording / field and source**
+
+Source: main background/1.md Recognition of Mercenary Caste and Party Killing. First section says automatic Wolfshead regardless of circumstances; later OOC rule excludes Criminal targets. Say character not player.
+
+**Agreed wording / implementation direction**
+
+Rename Legal Changes to Mercenary Law and Criminal Status and use the new preface: “The following rules govern the legal status of mercenaries, party killing and the handling of crimes in the game world. They distinguish in-character national laws from the out-of-character rules that apply to all player characters. For the laws of individual nations, consult the relevant world sourcebooks.”
+
+A character who kills another mercenary is automatically declared Wolfshead, unless the victim was a criminal whom the killer was permitted to kill under the relevant rules. An Outlaw or Wolfshead may be killed without automatic Wolfshead status; an Ostracised mercenary is unprotected only in the nation or nations where ostracised. This is an out-of-character game mechanic regardless of the character’s motives. Nation-specific IC crimes remain separate. Update links and do not restore obsolete victim-forgiveness rules.
+
+##### Review point 58 — Criminal statuses and pardons
+
+**Current wording / field and source**
+
+Source: background/1.md Types of Criminal, System Criminal Status and Trials of Wolfsheads. Current text distinguishes Ostracised (single nation, no bounty), Outlaw (worldwide bounty), Wolfshead (party killing, otherwise Outlaw); local pardon does not remove global Wolfshead status; status granted by system can only be removed by points ability.
+
+**Agreed wording / implementation direction**
+
+summarise these distinctions together, retaining 100 grulls per level bounty and black-market restrictions where applicable. Make explicit that a local pardon does not remove global Wolfshead status and may still make killing the character a local IC crime. System-granted criminal status cannot be removed by magistrates or Covenant, only by a relevant points ability. Preserve existing class/race/guild restrictions.
+
+##### Review point 59 — Trials and custody
+
+**Current wording / field and source**
+
+Source: background/1.md Committing Crime, Handing yourself in for trial, Trial, Trials of Wolfsheads. Existing OOC rules: players involved in dungeon cannot act as magistrates in same case; custody for party killing cannot be escaped; must hand in and accept verdict for removal of Wolfshead. Jurisdiction: place of party killing if recognised nation, otherwise nation of hire, otherwise Empire.
+
+**Agreed wording / implementation direction**
+
+group these under one clear OOC rules heading; distinguish other IC crimes and sentences, and preserve the jurisdiction order, inability to escape party-killing custody, requirement to accept outcome and magistrate conflict restriction. No new penalty or fictional law.
+
+##### Review point 60 — Guilds and independent priests
+
+**Current wording / field and source**
+
+Source: background/2.md p21, https://christiffer.github.io/labyrinthe_books/basic-handbook/background.html#guilds; Guild Directory Using this Directory (26.12.18 p6 https://christiffer.github.io/labyrinthe_books/guild-directory/intro.html#using-this-directory); Words From Above Independent Priests (p21 https://christiffer.github.io/labyrinthe_books/words-from-above/religion.html#independent-priests). Basic says all non-hermit priests must belong to a church to gain spiritual powers. Independent priests have restricted access to standard miracles.
+
+**Agreed wording / implementation direction**
+
+“Churches are professional guilds for the purposes of guild membership, although listed separately in the Guild Directory. Priests who have not joined a church may be Independent or Hermit Priests, with the miracle access and restrictions stated in Words From Above.” Keep three types Political, Professional and Social unless specific guild rules differ; refer to Guild Directory for Factions and guild eligibility. Do not grant extra guild slot.
+
+##### Review point 61 — Dead bodies and Touch of Death
+
+**Current wording / field and source**
+
+Source: Appendix IV Dead Bodies and Death, NR-0067 already agreed, Words From Above Touch of Death p59. Current basic unconditional Touch of Death makes corpse no longer recently-dead.
+
+**Agreed wording / implementation direction**
+
+Apply NR-0067 as the master wording: outright death from a full-verbal Touch of Death or another spirit-destroying effect prevents restoration and removes recently-dead status; shortened/snap-cast Touch of Death or lethal damage from resisting it is normal death, barring independent restrictions. Preserve all remaining corpse rules and the existing specialist miracle mechanics.
+
+##### Review point 62 — Default duration
+
+**Current wording / field and source**
+
+Source: Appendix IV Durations and Appendix VI Combat System, NR-0065 already agreed. Current two slightly different definitions, one says all durational abilities.
+
+**Agreed wording / implementation direction**
+
+Use NR-0065 as the master rule in Definitions: unspecified durational ability lasts five minutes from activation. Explicitly instant, permanent, passive or unlimited at-will effects remain unaffected. Replace the duplicate Appendix VI Combat System wording with a cross-reference.
+
+##### Review point 63 — Being in Light, Darkness or Twilight
+
+**Current wording / field and source**
+
+Source: Appendix IV Being “In Element”, p26. Daylight/night, glowstick radius and dusk/dawn overlap under grammatical reading. Current wording says Light spell/daylight/within 10ft of glowstick, Darkness spell/night/more than 10ft from any light; Twilight dusk/dawn or neither. Supernatural light-altering effects override mundane lighting.
+
+**Agreed wording / implementation direction**
+
+explicit precedence: the actual relevant supernatural lighting effect determines Light/Darkness/Twilight; normal ambient conditions determine element when none applies, including glowstick 10ft rule. Dusk and dawn normally count as Twilight; do not treat being outside glowstick radius in daylight as Darkness or standing by glowstick at night as Darkness simultaneously. Referee adjudicates uncertain ambient conditions. Preserve existing other element criteria and interactions of competing spells (not assume most recent wins).
+
+##### Review point 64 — Multiple domination effects
+
+**Current wording / field and source**
+
+Sources: Appendix IV Domination Effects p27; Words From Above Spiritual Mastery p55, https://christiffer.github.io/labyrinthe_books/words-from-above/standard_miracles.html#spiritual-mastery. General rule applies recent commands first, higher level takes precedence when conflict; Spiritual Mastery specifically permits only one spirit at a time, equal/higher new caster replaces existing.
+
+**Agreed wording / implementation direction**
+
+distinguish overlapping different domination effects from repeated Spiritual Mastery. Follow compatible orders; if conflicting, higher-level active domination takes precedence, and if equal level, the most recent applies. Where the effect specifically replaces another (e.g. Spiritual Mastery), apply its own replacement rules, rather than assuming old effect resumes. Individual power restrictions, including non-suicidal orders where applicable, remain.
+
+##### Review point 65 — Embody
+
+**Current wording / field and source**
+
+Source: Appendix IV Embody p27; Wizards Grimoire Embody Elemental p178 https://christiffer.github.io/labyrinthe_books/wizards-grimoire/advanced_grimoire.html#embody-elemental~2. Basic says all supernatural abilities conferred, but higher-level Embody Elemental grants only shifting and elemental sight, explicitly no other abilities.
+
+**Agreed wording / implementation direction**
+
+“Embody allows a character to take a summoned creature into their own body and gain the benefits stated by the particular Embody ability. It does not automatically grant the creature’s life/hits, attacks, or all supernatural abilities; follow the individual description.” Ensure wording does not remove benefits explicitly granted by named powers. Flag separately if any generic Embody source relies on blanket rule; preserve established general default where a specific effect has no list of benefits pending verification.
+
+##### Review point 66 — Innates and at-will powers
+
+**Current wording / field and source**
+
+Source: Appendix IV Innate p27; Oraculum Insight Neuronics, Basic description Psionicists. Current innate means ability usable a certain number of times per day; not necessarily spell or miracle, and descriptions may state other frequencies.
+
+**Agreed wording / implementation direction**
+
+“An innate is an ability a character can use by virtue of possessing it, subject to its stated uses, costs, conditions and refresh period. Innates normally have a specified number of uses per day; at-will powers have no daily use limit unless stated otherwise.” Explicitly distinguish frequency from activation and duration; no universal free casting or no-verbal rule. Preserve innate vs scroll/casting requirements.
+
+##### Review point 67 — Mana user of a colour
+
+**Current wording / field and source**
+
+Source: Appendix IV Mana User (Colour) p27; draft NR-0089 points 38, 89 and other eligibility decisions. Basic lists elves, wizards, warlocks, powermasters and others but not all classes/races; holding a specialist spell of a colour is expressly insufficient.
+
+**Agreed wording / implementation direction**
+
+general mana-user definition includes a character with magical power from their class or race (including applicable multi-class); a specified-colour mana user must have that colour as a recognised colour of their magical power, not merely own a specialist spell or magical item of that colour. Preserve ability-specific raw mana, first-colour or class restrictions. No change to already agreed individual eligibility.
+
+##### Review point 68 — Pathing versus ordinary multiclassing
+
+**Current wording / field and source**
+
+Source: Appendix IV Path p28; Evolution (Classes) Pathing and Multi-Classing between Priest and Wizard p30 https://christiffer.github.io/labyrinthe_books/evolution-classes/pathing.html#pathing-and-multi-classing-between-priest-and-wizard. Basic definition only describes learning opposing power base; ordinary multiclass now allows separate use of magic and spirits, no mantics. Path option grants mantics under specialist rules and colour/alignment restrictions.
+
+**Agreed wording / implementation direction**
+
+define Path as a post-8th option combining magic and spirits to permit applicable mantic powers. A character multiclassing between Priest and Wizard without pathing instead uses their powers separately. Refer to Evolution (Classes) for rules, costs, restrictions, and other pathways to mantics. Preserve approved multirace and class exceptions.
+
+##### Review point 69 — Self-defence and Purest Self-defence
+
+**Current wording / field and source**
+
+Source: Appendix IV Self Defence and Purest Self Defence pp28–29. Existing distinction self or ally attacked vs self attacked only. Relevant to Elysian, Rainfinder, non-weapon-using priest proposals.
+
+**Agreed wording / implementation direction**
+
+put together; “Self-defence permits responding with violence when the character or an ally is attacked. Purest self-defence permits responding with violence only when the character themselves is attacked.” Neither allows initiating an attack merely because they anticipate danger. Specific restrictions may be narrower and take precedence; preserve Elysian loss of points even in self-defence and current non-weapon-using priest proposal wording.
+
+##### Review point 70 — Listed stopping effects — Touch of Death fallback
+
+**Current wording / field and source**
+
+Source: Appendix IV Stopping Effects p29; Words From Above Suspend Life (p57) and Touch of Death (p59). Standalone Suspend Life is listed; if Touch of Death fails its success roll, target suffers Suspend Life with no further resistance, excluded in Appendix.
+
+**Agreed wording / implementation direction**
+
+explicitly separate “Suspend Life cast in its own right is a listed stopping effect; Suspend Life imposed as the fallback effect by Touch of Death cannot be negated by listed stopping-effect defences.” Preserve complete existing list (Sleep, Catalepsy, Halt, Petrifaction, Stasis, Paralysis, stunning effects, Freeze, Voice of Power, Spasm, Thrall, Suspend Life except fallback, Slow, equivalent effects and referee discretion). No new effects or immunities added; names and explicit exceptions unchanged.
+
+##### Review point 71 — Maximum damage — Witch exception and spell effects
+
+**Current wording / field and source**
+
+Sources: Appendix VI Inflicting Damage p30; Words From Above Witch p64 https://christiffer.github.io/labyrinthe_books/words-from-above/advanced_classes.html#witch. Basic says Mystics, Seers, Psi-Drowe and Witches max Single. Witch entry explicitly “They are no longer limited to single.”
+
+**Agreed wording / implementation direction**
+
+remove Witches from blanket Single list. Keep Mystics, Seers, Psi-Drowe and any other explicit class-specific caps unless ability specifically increases maximum. Retain ordinary weapon damage ceiling Quad (24) and separately distinguish supernatural effects replacing weapon damage from bonuses to weapon damage, which do not raise maximum unless specifically granted. Preserve Rejection of the Art and other individual class restrictions; remove obsolete unarmed hand-blow reference (point 1).
+
+##### Review point 72 — Level Drain — shared rule
+
+**Current wording / field and source**
+
+Source: Appendix VI Level Drain p30, NR-0089 point 45 already agreed.
+
+**Agreed wording / implementation direction**
+
+Apply NR-0089 point 45 to the shared Basic Handbook rule: each drained level reduces resistance to all effects and effective casting/power level by one, not actual character/class level, life, power pools, skills or innates. Recover one level per hour unless specified. Self-inflicted casting level loss cannot be prevented by immunity. Preserve explicit exceptions and distinct effects such as Memory Death. NR-0075 remains separately open on the general immunity exception wording.
+
+##### Review point 73 — Life cap bands and base 29 row
+
+**Current wording / field and source**
+
+Sources: 3_life_capping_1.md and data/appendices_3/life_cap.yaml; NR-0083 points 64–65, NR-0084 point 31. Current overlapping “below T8”, “below T10”, “below T11”, “below T12” headings and values.
+
+**Agreed wording / implementation direction**
+
+Use the following non-overlapping bands for permanent/at-will TBLP (round down):
+
+| Total points | Base multiplier |
+|---|---:|
+| 0–1,000 | 3/2 |
+| 1,001–3,000 | 5/3 |
+| 3,001–5,250 | 2 |
+| 5,251 onwards | 7/3 plus point 75 increments |
+
+Correct base 29 row to 43/48/58/67, as NR-0083 point 65; other nine rows unchanged. First-class warrior subclasses below base 51 at 8th may use 51. These are TBLP caps, not locational caps.
+
+##### Review point 74 — Temporary life and life caps
+
+**Current wording / field and source**
+
+Source: 3_life_capping_1.md; current maximum permanent or at-will TBLP includes items/guild life. Another player's temporary life-granting ability can exceed cap (Blessing, Warhaft of Host); ambiguity regarding own limited-use temporary life buffs.
+
+**Agreed wording / implementation direction**
+
+Own temporary, limited-use life buffs may exceed life cap unless the ability specifies otherwise. Temporary life granted by other characters remains eligible to exceed the cap. Permanent or at-will life remains capped, including permanent item and guild life, except specific named exceptions (such as racial life explicitly above cap).
+
+##### Review point 75 — Above Table 12 life caps
+
+**Current wording / field and source**
+
+Source: 3_life_capping_2.md and prior NR-0083 point 64: calculate from each complete 1000 post-8th points above 7500.
+
+**Agreed wording / implementation direction**
+
+apply +6 TBLP first-class warriors, +4 first-class priests/scouts/druids/warlocks, +3 first-class neuronicists/wizards (Sorcerer counts as Wizard for these purposes). 7501–8499 no extra, 8500–9499 one increment, 9500–10499 two; retain special Power-Monger and equivalent base life 41 at 6th/47 at 8th; use same base cap 7/3. No new rates or conversion of class restrictions.
+
+##### Review point 76 — Meditation modes and maximum rates
+
+**Current wording / field and source**
+
+Source: 3_advanced_2.md Meditation System Limits; NR-0054/0055. Current “active and able to travel” x3 and Greater Aware x5 sometimes conflated. System limit transcription note in source not checked against original #520 photo.
+
+**Agreed wording / implementation direction**
+
+distinguish stationary meditation up to ×7 (6 increases), Greater Aware at most ×5 (4 increases, within 30ft), travelling meditation up to ×3 (2 increases). Ordinary Aware Meditation allows small movements but not active movement or speech. Greater Aware permits talking and passive abilities under agreed wording; breaks on casting/psychic power, attack, damage, faster than slow walk or leaving radius. Retain rate increase and source-specific restrictions. Verify original meditation reference sheet (#520) before publication.
+
+##### Review point 77 — Multiple power bases, regeneration and meditation
+
+**Current wording / field and source**
+
+Source: 3_advanced_2.md, notes 1–9,13.
+
+**Agreed wording / implementation direction**
+
+Separate power brackets may be meditated simultaneously, sharing total increase allowance. Meditation above triple rate applies to one power base unless otherwise specified; pools in the same bracket cannot be meditated simultaneously (mana and mantic mana, spirits and healing-only spirits). Pure Meditation and Clear Meditation count as one increase. Regeneration and meditation may operate simultaneously without express permission; regeneration counts as one increase towards the applicable combined meditation limit, including any rate increases against system limits. Only one type of power regeneration at a time unless both abilities specifically allow otherwise. Keep one temporary and one external increase limits unless expressly cumulative; preserve power-base applicability. Apply NR-0037/0038 and NR-0054/0055.
+
+##### Review point 78 — Moving through walls and shifting
+
+**Current wording / field and source**
+
+Source: 3_advanced_2.md p31; Appendix IV dead bodies; Wizards Grimoire Walk through Walls p150 and Druids Way Walk Through Earth p60.
+
+**Agreed wording / implementation direction**
+
+standard Walk Through Walls allows only eligible walls not floors unless expressly specified; two-second disorientation on emerging, vulnerable to attack, and any specific restrictions on casting from within walls remain. Living individuals (including unconscious) cannot be carried by a Blink or shift unless power expressly permits; dead bodies may be shifted as objects under corpse rules. Do not alter source-specific material limitations.
+
+##### Review point 79 — Soar and high-step flight
+
+**Current wording / field and source**
+
+Source: 3_advanced_2.md Movement by Mystic Means, p31. Current: more than 1ft steps/Soar On... cannot fight/attack/use concentration abilities, falls back to normal flight on breaking conditions, max one 5-minute period in any 15 minutes.
+
+**Agreed wording / implementation direction**
+
+restate as existing mechanic: enhanced Soar or greater-than-1ft steps may be used for up to five minutes in any 15-minute period. Attacking, fighting or using abilities requiring concentration immediately reduces enhanced flight to normal flight for remaining duration. Preserve specific spell or ability exceptions; no new cooldown or movement rules.
+
+##### Review point 80 — Shared rage rules and resistance calculations
+
+**Current wording / field and source**
+
+Source: 3_advanced_2.md, resistance_levels.md, combining_resistances.md, data/appendices_3/resistance_levels_by_rage.yaml, existing NR-0062 and NR-0083 points 62,66.
+
+**Agreed wording / implementation direction**
+
+Apply NR-0062 and NR-0083 points 62 and 66: all standard rages apply to magical damage for all races. Remove redundant racial exception and Mystical Rages/Mana Rage purchases, preserving Cold Rage offensive-power and ally-targeting rules. Correct shared resistance table using 33%=1/3, 66%=2/3 and 87%=7/8; round resistance up.
+
+| Rage | Base 8 | Base 12 | Base 16 | Base 32 | Base 62 |
+|---|---:|---:|---:|---:|---:|
+| 25% | 11 | 16 | 22 | 43 | 83 |
+| 33% | 12 | 18 | 24 | 48 | 93 |
+| 50% | 16 | 24 | 32 | 64 | 124 |
+| 66% | 24 | 36 | 48 | 96 | 186 |
+| 75% | 32 | 48 | 64 | 128 | 248 |
+| 87% | 64 | 96 | 128 | 256 | 496 |
+
+One applicable fractional and one percentage resistance to level effects unless expressly permitted (point 18); retain NR-0044 caps and separate damage calculation. No refund policy presumed.
+
+##### Review point 81 — Casting languages and declarations
+
+**Current wording / field and source**
+
+Source: Appendix VI Casting Languages. Current all verbals generally common tongue; mandatory OOC declaration of effect, neuronics declaration replaces spoken verbal; time-in introduction says everything said/done in character.
+
+**Agreed wording / implementation direction**
+
+distinguish IC spoken verbals from OOC effect declarations, referee communications and safety calls. Clearly declare relevant effect and power base where required, following individual casting rules. Hearing/recognising a verbal does not give the character the power to cast it. Preserve silence, innate, scroll and mantic declaration exceptions and point 40.
+
+##### Review point 82 — Contracts and alignment
+
+**Current wording / field and source**
+
+Source: Appendix VI Contracts p30 https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#contracts. Goodly characters never hire assassins, Neutral only extreme circumstances and must justify.
+
+**Agreed wording / implementation direction**
+
+rename “Hiring Assassins” and present existing in-game alignment restriction explicitly. Goodly characters may not hire assassins; Neutral characters may do so only in extreme circumstances and must justify their actions under applicable rules. Leave other characters' class, guild and roleplaying restrictions unchanged; do not introduce new contract system.
+
+##### Review point 83 — Permanent off-adventure effects
+
+**Current wording / field and source**
+
+Source: Appendix VI Post Adventure Effects p32 https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#post-adventure-effects. Current permanent effects continuing off-adventure should be countersigned by Desk, except standard permanent damage or missing limbs.
+
+**Agreed wording / implementation direction**
+
+record and have any permanent effects intended to persist between adventures countersigned by the Desk before carrying them forward, except standard permanent damage/missing limbs. Preserve separate off-adventure Restore Life signature and named power-specific conditions. Do not extend duration of an effect simply because recorded.
+
+##### Review point 84 — Pure weapons and forearm parry
+
+**Current wording / field and source**
+
+Source: Appendix VI Pure: Sharp & Blunt, Pure: Weapon Masteries, Resisting Damage; En-Garde Forearm Parry p35 https://christiffer.github.io/labyrinthe_books/en-garde/skills.html#forearm-parry and agreed NR-0083 point 20.
+
+**Agreed wording / implementation direction**
+
+pure weapon damage is neither sharp nor blunt; weapon masteries still apply where the character has the relevant weapon type. Forearm Parry only parries weapon blows with a physical component, not pure weapons/touch/spell/miracle effects. Free movement of arms remains required. It can be used whilst wielding any weapon under previous decision, but not with a shield. Attached effects (e.g. Knock Back or stunning) still apply to successful parries according to specific effect. Preserve empowered armour ruling point 10 and existing normal weapon parry rules; do not automatically extend Forearm-specific weapon change to other skills.
+
+##### Review point 85 — Returners
+
+**Current wording / field and source**
+
+Source: Appendix IV Returner and Appendix VI Returners p32 https://christiffer.github.io/labyrinthe_books/basic-handbook/appendices.html#returners.
+
+**Agreed wording / implementation direction**
+
+combine generic definition with restrictions: Returner exists solely to slay its killer, can attack others only if they attack it or obstruct its goal, disappears or dies once killer is dead. Must follow specific variant if different; no extra restrictions on abilities required to pursue stated goal beyond existing rule. Preserve separate Avenging Spirit and other individual variants.
+
+##### Review point 86 — Introductory party-killing and time-in wording
+
+**Current wording / field and source**
+
+Source: intro.md Party Killing and Live Role-playing; current “no Game rules preventing such an occurrence” and “if you do or say something during Time In ... no way to take it back”.
+
+**Agreed wording / implementation direction**
+
+update core introduction to explain character-on-character conflict is allowed under game rules but killing a mercenary may automatically result in Wolfshead status, subject to criminal exceptions in points 57–59. Remove dated William the Bloody example and use concise new-player guidance. Explicitly exempt safety calls, referee communications and effect declarations from in-character speech (point 81), preserve respect and conduct policies. Do not suggest characters may ignore roleplaying consequences or physical safety.
+
+##### Review point 87 — Battle School preface
+
+**Current wording / field and source**
+
+Source: intro.md Battle School, copied announcement language “Young Player games were previously ...”, “We are initially inviting...”.
+
+**Agreed wording / implementation direction**
+
+rewrite as permanent handbook guidance explaining Battle School age range 13–17, adult system from 18, existing exceptions/grandfathering; variable adventure thresholds; current monstering arrangement and existing DBS/safeguarding and safe combat conditions for adult participation. Remove historic announcement framing and verify current administrative policy with club before publication. No policy change proposed or independent claim that this administrative policy is current beyond working main.
+
+##### Review point 88 — Fourth-type damage reductions and shared calculation
+
+**Current wording / field and source**
+
+Source: shared damage_reduction_order.md, 3_advanced_3.md and NR-0044 revision 2, prior points 17–20 and 80. Existing core order AC, numerical, fractional, percentage. Draft introduces separate fourth-type category including Bedazzle/Torrents but does not state a universal calculation order for fourth-type effects. Bedazzle specifically removes weapon masteries and grants MAC; cannot simply treat as a further numeric damage reduction.
+
+**Agreed wording / implementation direction**
+
+Implement NR-0044 revision 3 and points 17–20/80. Preserve AC → numerical → fractional → percentage, rounding remaining damage up at each fractional or percentage stage. Fourth-type effects operate at the stage specified by their individual mechanics, not as a uniform arithmetic step. Apply master cap bands, Table 10 boundary, all other eligibility and duration rules, Combat Wary/Resilience exceptions, and the proposed affected-character CMT review/respend policy. Reconcile duplicate shared source wording and keep distinctions between warrior bracket, buying as a warrior subclass and bracket-locked warrior.
+
+**Integration and sign-off:** Preserve all 88 agreed decisions, including administrative policy verification for lost cards, points applications and Battle School before release, and verification of original meditation sheet #520 and generic Embody variants. Apply shared source once, cross-check affected class/race books, tables, page links and terminology. This is an unapproved working draft; formal Club approval, official integration, visual/layout QA and published release remain pending.
+
 ### Evolution (Classes)
 
 Target: `books/evolution-classes/`
+
+**Basic Handbook review cross-reference — NR-0090:** Points 9–11, 27, 47–50, 55, 68, 72–75; apply shared rules and retain specialist exceptions. 
 
 **Evolution (Races) review cross-references — NR-0089:** Standard Level Drain and immunity interplay (45; NR-0075 remains the master immunity purchase proposal), Half-spirit priest progression and costs (27–30, NR-0082 point 35).
 
@@ -429,19 +1421,7 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Review notes:** Confirm availability and table. 31 December feedback: confirm whether the wielded weapon must itself be B class (rather than allowing any weapon to count as B class). Pending Richard's decision; do not infer a weapon-type change.
 
-#### NR-0026 — Head armour calculation
-
-**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
-
-**Existing rule:** New addition or extension; no replacement wording proposed.
-
-**Proposed rule**
-
-| Title | Description | Available To | Cost |
-|---|---|---|---:|
-| Head armour calculation | Head armour is now calculated as armour worn to the chest. | — | 40 |
-
-**Review notes:** Alternative preferred by proposer: make this a free general rule rather than a purchased ability. 31 December feedback strongly favours a free general rule: head AC is calculated as chest AC, removing any incentive to receive head blows. Retain the existing proposal pending a decision on whether to replace the paid ability with the free rule.
+**Cross-reference — NR-0026:** Head armour calculation is a free Basic Handbook rule, not a 40-point Evolution purchase. See NR-0026 in Basic Handbook and NR-0090 point 9.
 
 #### NR-0027 — Learning using a make slot
 
@@ -479,17 +1459,17 @@ May rebuy extra levels of spirits for Devout Priest.
 
 #### NR-0029 — Rebirth — retained teaching materials
 
-**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+**Draft · Revision 3 · Proposed post-8th ability.** Source: 16 December 2026 proposal and Basic Handbook review points 54–55, agreed by Richard Craig 1 January 2027. Formal Club approval pending.
 
-**Existing rule:** New addition or extension; no replacement wording proposed.
+**Existing rule:** New addition; no published replacement.
 
 **Proposed rule**
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Rebirth — retained teaching materials | Teaching scrolls, scriptures and recipe books are no longer lost on rebirth. | — | 30 |
+| Rebirth — retained teaching materials | Teaching scrolls, scriptures and recipe books are retained on rebirth. No other equipment retention is granted. Cost is paid from rebirth. | — | 75 (30 post-Calligrapher) |
 
-**Review notes:** Cost is paid from rebirth. Confirm placement in rebirth rules. 31 December feedback queried the cost (75 points suggested, or restriction to calligraphers); retain 30 pending a decision. Consider the separate suggestion that all items, scriptures and other materials must be handed in with the character card on permanent death before rebirth is processed; not adopted without approval.
+**Integration:** See NR-0090 points 54–55. On permanent death the character card and all remaining character-owned equipment/materials are surrendered to the Desk before processing rebirth, with approved retention exceptions. This does not require surrendering personally owned physical props. Preserve other rebirth requirements; no other purchase metadata inferred.
 
 #### NR-0035 — DAC conversion to worn armour
 
@@ -509,9 +1489,9 @@ May rebuy extra levels of spirits for Devout Priest.
 
 **Additional audit cross-references:** NR-0070 Armoured Defence — rename to Armoured Defender (En-Garde); NR-0074 Resistance to Avenging Spirit (Evolution (Races)); NR-0075 Immunity to Level Drain (Evolution (Races)); NR-0076 Protection from Spirits — Strongholds immunity upgrade (Evolution (Races)); NR-0077 Immunity to Bar Spirit — Spiritless (Evolution (Races)).
 
-#### NR-0086 — Evolution (Classes) review (31 December 2026)
+#### NR-0086 — Evolution (Classes) review (31 December 2026–1 January 2027)
 
-**Draft · Revision 2 · Consolidated wording, eligibility and cost-table review.** Reviewer: Richard Craig, 31 December 2026. Source: *Evolution-Classes-Review-Notes-v1.md*, version 12, all 58 numbered points agreed using exception-only feedback; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. The final decision register takes precedence over superseded options. Only affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The general review screened Tables 1–12, all 73 advanced multi-class descriptions and 787 cost rows. No broad cost rebalance was requested. Revision 2 records subsequent feedback from the 31 December WhatsApp review. Open decisions below supersede any prior claim that the affected wording is settled.
+**Draft · Revision 3 · Consolidated wording, eligibility and cost-table review.** Reviewer: Richard Craig, 31 December 2026. Source: *Evolution-Classes-Review-Notes-v1.md*, version 12, all 58 numbered points agreed using exception-only feedback; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. The final decision register takes precedence over superseded options. Only affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The general review screened Tables 1–12, all 73 advanced multi-class descriptions and 787 cost rows. No broad cost rebalance was requested. Revision 2 records subsequent feedback from the 31 December WhatsApp review; revision 3 incorporates the agreed Survival of a Mercenary prerequisite and cost decision (Basic Handbook point 50). Other open decisions below remain open.
 
 ##### Review point 1 — Purchase-table and multi-class acquisition alignment
 
@@ -611,7 +1591,7 @@ Table 1 Rebirth (10) restarts at 1st level with same memories but no abilities; 
 
 **Agreed wording / implementation direction**
 
-Rebirth (Table 1, 10 points): when reborn, the character starts at 8th level as a new character with the same memories, losing previous abilities as normal. Enhanced Rebirth (Table 8, +20 points): the character may choose to carry their current Rebirth through when they rebirth again. The choice is optional; they need not retain their current Rebirth. Preserve Survival of a Mercenary's Enhanced Rebirth prerequisite and existing retained-points calculations. NR-0029 remains the separate teaching-materials proposal; reconcile Survival of a Hero at integration. **Open:** feedback suggests optionally removing Enhanced Rebirth as a prerequisite to Survival and adjusting Survival cost by 20 points where Enhanced Rebirth is not owned. No prerequisite or cost change made pending Richard's decision.
+Rebirth (Table 1, 10 points): when reborn, the character starts at 8th level as a new character with the same memories, losing previous abilities as normal. Enhanced Rebirth (Table 8, +20 points): the character may choose to carry their current Rebirth through when they rebirth again. This is optional. Survival of a Mercenary (Table 10) no longer requires Enhanced Rebirth: costs 50 points if Enhanced Rebirth is already owned, or 70 points if not; retains 10% of points and all other applicable prerequisites and requirements. Survival of a Hero continues to require Survival of a Mercenary and retains its existing cost, 20% retention, time limit and rebirth ISP rules. See NR-0090 point 50 and NR-0029 revision 3. Reviewer agreed 1 January 2027; this supersedes the earlier open issue.
 
 ##### Review point 11 — War Cry
 
@@ -1133,6 +2113,8 @@ Rename the warrior ability Discipline. Write each applicable ability's effect di
 ### Evolution (Races)
 
 Target: `books/evolution-races/`
+
+**Basic Handbook review cross-reference — NR-0090:** Points 5–18, 30, 42, 63, 67, 69, 72–75, 80; apply shared rules and retain specialist exceptions. 
 
 **Oraculum Insight review cross-references:** NR-0085 points 1–4 (Slav Ratfolk Psi-Master, Enlightened Silverfolk Silver Warden and life scales); points 8 and 37 where applicable.
 
@@ -2937,6 +3919,8 @@ Add general clarification that cost-table headings identify applicable costs onl
 
 Target: `books/at-the-sharp-end/`
 
+**Basic Handbook review cross-reference — NR-0090:** Points 2, 21–25, 28, 48, 71, 88; apply shared rules and retain specialist exceptions. 
+
 **Evolution (Races) review cross-references — NR-0089:** Lembas racial manufacturing allowance (15; separate potion recipe unchanged); standard Level Drain (45).
 
 #### NR-0079 — Attack from the Shadows
@@ -3658,6 +4642,8 @@ Leave the chart outstanding pending verification of the canonical glyph inventor
 ### The Druids Way
 
 Target: `books/druids-way/`
+
+**Basic Handbook review cross-reference — NR-0090:** Points 24, 38–39, 67, 76–79; apply shared rules and retain specialist exceptions. 
 
 **Evolution (Races) review cross-references — NR-0089:** Rainfinder offensive evocations and Samila Defensive Technique (36, 40); standard Level Drain (45), Baronial Druid bracket Hedge (47).
 
@@ -4478,6 +5464,8 @@ Check original source/approved Almanac for the missing definition. If present, r
 
 Target: `books/en-garde/`
 
+**Basic Handbook review cross-reference — NR-0090:** Points 1, 5–20, 29–30, 71, 73–75, 80, 84, 88; apply shared rules and retain specialist exceptions. 
+
 **Evolution (Races) review cross-references — NR-0089:** Wind Dancer clan eligibility (35), Ggrutuck Utilise Shield (46), standard Level Drain (45), damage reductions (75, 99; master NR-0044 revision 2).
 
 #### NR-0005 — Warrior subclasses – Lucky Dip Apps 2015
@@ -4564,7 +5552,7 @@ Source: photographed Lucky Dip Apps 2015 application. An asterisk indicates a re
 
 #### NR-0044 — Damage Reductions: Changes for 2027
 
-**Draft · Revision 2 · Amendment to Damage Reductions and Resistance Levels.** Source: *Damage Reductions V3.docx*, supplied 17 December 2026; Races review NR-0089 points 75 and 99, agreed 1 January 2027. Proposed target: En-Garde, Appendix Three — Damage Reductions and Resistance Levels, shared Basic Handbook source and Evolution (Races).
+**Draft · Revision 3 · Amendment to Damage Reductions and Resistance Levels.** Source: *Damage Reductions V3.docx*, supplied 17 December 2026; Races review NR-0089 points 75 and 99, and Basic Handbook review NR-0090 points 17–20 and 88, agreed 1 January 2027. Proposed target: En-Garde, Appendix Three — Damage Reductions and Resistance Levels, shared Basic Handbook source and Evolution (Races).
 
 **Existing rule — En-Garde, Appendix Three: Damage Reductions** ([published entry](https://christiffer.github.io/labyrinthe_books/en-garde/appendices.html#damage-reductions))
 
@@ -4608,10 +5596,10 @@ Caps for 24/7 damage reductions are as follows:
 
 | Table | Maximum reduction |
 |---|---:|
-| Up to 1,501 points | 3 |
-| Up to 3,001 points | 6 |
-| Up to 5,251 points | 9 |
-| Up to 10,001 points | 12 |
+| 0–1,500 points | 3 |
+| 1,501–3,000 points | 6 |
+| 3,001–5,250 points | 9 |
+| 5,251 points onwards | 12 |
 
 An exception to this is the scout skill Combat Wary, which may be taken up to 12 points and can be applied to multiple blows using the published system where appropriate.
 
@@ -4619,7 +5607,7 @@ The published Resilience ability available through the Ishmaic Djinn statuses is
 
 ##### Fourth Damage Reductions
 
-Below 3,001 points, a character not in the warrior bracket cannot have both a numerical damage reduction and a fourth-type damage reduction (such as Bedazzle). This also applies to other fourth types of damage reduction, such as Torrents or similar. If in doubt, it is probably a fourth damage reduction. Above 3,001 points there is no restriction.
+Until achieving Table 10 (3,001 points), a character not in the warrior bracket cannot benefit from both a numerical and a fourth-type damage reduction (such as Bedazzle, Torrents or similar). From Table 10 onwards this restriction no longer applies. Resolve fourth-type effects at the stage specified by their individual mechanics; they are not a uniform additional arithmetic step.
 
 ##### Rages / percentile
 
@@ -4631,7 +5619,7 @@ No character who is not a bracket-locked warrior may ever benefit from a rage/pe
 
 Pre-Table 10 (3,001 points) characters can only use permanent numerical damage reductions from abilities that they could buy — for example, Armour Mastery and Counter Mastery.
 
-**Review notes:** Wording retained from V3, with minor punctuation, spelling and number-formatting adjustments. The empty Notes column and blank final table row have been omitted; no additional cap above 10,001 points was specified. Confirm the fourth-reduction rule at exactly 3,001 points (the source says below/above), how the numerical cap bands apply at their boundaries and above 10,001 points, and retain the distinct eligibility terms (buy as a warrior subclass, warrior bracket, bracket-locked warrior) pending approval. The existing damage-reduction order and other rules remain in force except where explicitly amended. En-Garde's appendix is sourced from the Basic Handbook (`books/basic-handbook/text/game_system/damage_reduction_order.md` and `books/basic-handbook/text/appendices/damage_reductions.md`, referenced by `books/en-garde/chapters/appendices.typ`); integrate the approved revision in the relevant shared source and cross-check the affected books, including racial physical immunity and the Scout Combat Wary exception.
+**Review notes:** Reviewer agreed precise cap bands and Table 10 boundary, including the final cap of 12 from 5,251 points onwards. Apply relevant AC first, then numerical reductions, then fractional reductions, then percentage reductions; round remaining damage up after each fractional or percentage reduction before applying the next. Distinguish applicable stacking resistances for damage from the one fractional and one percentage resistance to level-based effects unless expressly permitted otherwise. Retain the distinct terms 'buy as a warrior subclass', 'warrior bracket' and 'bracket-locked warrior', all duration and eligibility rules, named specialist exceptions, and the proposed affected-character CMT review/respend policy. En-Garde shares the Basic Handbook source; use NR-0090 and NR-0083 points 64–66 for consistent shared calculations.
 
 #### NR-0047 — Accuracy
 
@@ -5707,6 +6695,8 @@ Use fractional equivalents for the rounded rage labels: 33% = 1/3, 66% = 2/3, 87
 
 Target: `books/oraculum-insight/`
 
+**Basic Handbook review cross-reference — NR-0090:** Points 14, 23, 27, 40, 64, 71–72, 76–77; apply shared rules and retain specialist exceptions. 
+
 **Evolution (Races) review cross-references — NR-0089:** Farfolk Awakeners may use both trees, preserving Mind Bar restriction (14); Circle/Hedge and Baronial immunity (47–49, 52); standard Level Drain distinct from Memory Death (45).
 
 **Cross-references — ability consistency audit:** NR-0050 Recognise abilities — susceptibility (Basic Handbook); NR-0054 Greater Aware Meditation (The Wizards Grimoire); NR-0055 Aware Meditation (The Wizards Grimoire); NR-0056 Detect Possible Neuronic Activity (At the Sharp End).
@@ -6339,6 +7329,8 @@ Carry forward NR-0054 Greater Aware Meditation, NR-0055 Aware Meditation, NR-006
 ### The Wizards Grimoire
 
 Target: `books/wizards-grimoire/`
+
+**Basic Handbook review cross-reference — NR-0090:** Points 10, 12, 15, 27, 31–34, 63, 65, 67–68, 71, 76–80, 84; apply shared rules and retain specialist exceptions. 
 
 **Evolution (Races) review cross-references — NR-0089:** Elven body Dispels, Javelin of Ice, Seasonal Elf and Aquatic Elf effects (17–22), Drake-colour Faerie spells (25), Shatter (64), standard Level Drain (45).
 
@@ -7625,6 +8617,8 @@ Approve proportional mana glyph image sizing subject to testing. Keep two column
 ### Words From Above
 
 Target: `books/words-from-above/`
+
+**Basic Handbook review cross-reference — NR-0090:** Points 10, 12–13, 27, 31, 35–37, 45, 60–61, 64, 69–72, 76–77; apply shared rules and retain specialist exceptions. 
 
 **Evolution (Races) review cross-references — NR-0089:** Half-spirit healing caps, including revised Healing Hand cap of 72/72 prepared and 36/36 unprepared (31); half-spirit calculation and level-based effects (29, 32); standard Level Drain and affected undead powers (45); Fortune’s Favour (77), Angelic Halo and Undead Strength Drain (91, 104).
 

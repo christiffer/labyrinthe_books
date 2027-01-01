@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.36 · December 2026**
+**Working draft 0.37 · January 2027**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -74,17 +74,17 @@ Eighty-seven draft proposals await review.
 | NR-0001 | Bronze Golem | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0002 | Great Ogre | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0003 | Fire Demon | Evolution (Races) | Draft | 1 | Pending | — |
-| NR-0004 | Radiate Benefits | Evolution (Classes) — All Tables | Draft | 3 | Pending | — |
+| NR-0004 | Radiate Benefits | Evolution (Classes) — All Tables | Draft | 4 | Pending | — |
 | NR-0005 | Warrior subclasses – Lucky Dip Apps 2015 | En-Garde | Draft | 1 | Pending | — |
 | NR-0006 | Force of Destruction | The Wizards Grimoire | Draft | 1 | Pending | — |
-| NR-0007 | Arch-Mage | Evolution (Classes) | Draft | 2 | Pending | — |
+| NR-0007 | Arch-Mage | Evolution (Classes) | Draft | 3 | Pending | — |
 | NR-0008 | Elder Fey | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0009 | Shadow Demon (Shadow Daimon) | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0010 | Snaga Hai | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0011 | High Elf | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0012 | Angel of War | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0013 | Winter Barbarian | Evolution (Races) | Draft | 1 | Pending | — |
-| NR-0014 | Orc Kallah — 2018 Lucky Dip | At the Sharp End | Draft | 1 | Pending | — |
+| NR-0014 | Orc Kallah — 2018 Lucky Dip | At the Sharp End | Draft | 2 | Pending | — |
 | NR-0015 | Aligned Elf | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0016 | Rock Troll | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0017 | Iron Golem | Evolution (Races) | Draft | 1 | Pending | — |
@@ -93,19 +93,19 @@ Eighty-seven draft proposals await review.
 | NR-0020 | Ogre Magi | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0021 | Hob-Goblin | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0022 | First-class goodly priest — Lucky Dip 2015 | Words From Above | Draft | 1 | Pending | — |
-| NR-0023 | Scout subclasses — Xmas Points App 2014 | At the Sharp End | Draft | 1 | Pending | — |
-| NR-0024 | Devout Priest | Evolution (Classes) | Draft | 1 | Pending | — |
-| NR-0025 | One-handed B class | Evolution (Classes) | Draft | 1 | Pending | — |
-| NR-0026 | Head armour calculation | Evolution (Classes) | Draft | 1 | Pending | — |
-| NR-0027 | Learning using a make slot | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0023 | Scout subclasses — Xmas Points App 2014 | At the Sharp End | Draft | 2 | Pending | — |
+| NR-0024 | Devout Priest | Evolution (Classes) | Draft | 2 | Pending | — |
+| NR-0025 | One-handed B class | Evolution (Classes) | Draft | 2 | Pending | — |
+| NR-0026 | Head armour calculation | Evolution (Classes) | Draft | 2 | Pending | — |
+| NR-0027 | Learning using a make slot | Evolution (Classes) | Draft | 2 | Pending | — |
 | NR-0028 | Woven Robes | Evolution (Classes) | Draft | 1 | Pending | — |
-| NR-0029 | Rebirth — retained teaching materials | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0029 | Rebirth — retained teaching materials | Evolution (Classes) | Draft | 2 | Pending | — |
 | NR-0030 | Spell Reduction | The Wizards Grimoire | Draft | 1 | Pending | — |
 | NR-0031 | Miracle Reduction | Words From Above | Draft | 1 | Pending | — |
 | NR-0032 | Miracles retained on death | Words From Above | Draft | 1 | Pending | — |
 | NR-0033 | Fury Within — enhanced timed rage | En-Garde | Draft | 1 | Pending | — |
 | NR-0034 | Master of Celerity | En-Garde | Draft | 1 | Pending | — |
-| NR-0035 | DAC conversion to worn armour | Evolution (Classes) | Draft | 1 | Pending | — |
+| NR-0035 | DAC conversion to worn armour | Evolution (Classes) | Draft | 2 | Pending | — |
 | NR-0036 | Extended Trapwary | At the Sharp End | Draft | 1 | Pending | — |
 | NR-0037 | Pure Meditation | The Druids Way | Draft | 1 | Pending | — |
 | NR-0038 | ×3 Meditation Rate | The Druids Way | Draft | 1 | Pending | — |
@@ -144,8 +144,8 @@ Eighty-seven draft proposals await review.
 | NR-0071 | Forget — instant duration | The Wizards Grimoire | Draft | 2 | Pending | — |
 | NR-0072 | Shower of Flame — rename to Flame Shower | The Druids Way | Draft | 1 | Pending | — |
 | NR-0073 | Hand of Purity — life cost only on success | En-Garde | Draft | 1 | Pending | — |
-| NR-0074 | Resistance to Avenging Spirit | Evolution (Races) | Draft | 1 | Pending | — |
-| NR-0075 | Immunity to Level Drain | Evolution (Races) | Draft | 1 | Pending | — |
+| NR-0074 | Resistance to Avenging Spirit | Evolution (Races) | Draft | 2 | Pending | — |
+| NR-0075 | Immunity to Level Drain | Evolution (Races) | Draft | 2 | Pending | — |
 | NR-0076 | Protection from Spirits — Strongholds immunity upgrade | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0077 | Immunity to Bar Spirit — Spiritless | Evolution (Races) | Draft | 1 | Pending | — |
 | NR-0078 | Minor Precognition — consistent naming | Evolution (Classes) | Draft | 1 | Pending | — |
@@ -156,7 +156,7 @@ Eighty-seven draft proposals await review.
 | NR-0083 | En Garde! review (25–30 December) | En-Garde; cross-book | Draft | 1 | Pending | — |
 | NR-0084 | At the Sharp End review (24–30 December) | At the Sharp End; cross-book | Draft | 2 | Pending | — |
 | NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
-| NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 1 | Pending | — |
+| NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 2 | Pending | — |
 | NR-0087 | Druid’s Way review (31 December) | The Druids Way; cross-book | Draft | 1 | Pending | — |
 
 ## Contents
@@ -205,6 +205,8 @@ The following sections match all 18 book folders in the repository's current boo
 Target: `books/basic-handbook/`
 
 **Cross-book distinction — dungeon thresholds and purchase tables:** Dungeon thresholds are the maximum character points for an advertised adventure: 8th, 250, 500, 750, 1,000, 1,500, 3,000, 5,250, 7,500, 10,000 and 15,000 points; No Max (no upper points limit) is also an established dungeon category. The 8th category is for 8th-level characters with no post-8th points. Purchase tables instead specify the minimum post-8th points needed to buy abilities. See NR-0084 review point 31 for the separate purchase-table requirements and cross-book alignment.
+
+**Armour rules — feedback for the Basic Handbook review (30 December, decision pending):** Document that normal worn armour is assessed by its physical representation, subject to the character's armour limits, and an enchanted/item suit must have a suitable physical representation. A proposed layering formula grants the highest layer's PAC plus +2 for each additional predominantly metal layer and +1 for each additional non-metal layer (including studded); confirm master-crafting, caps, furs and any allowance for unrepresented padding before adopting it. Do not treat the proposal as an approved rule. See NR-0026 and NR-0035 for separate head AC and DAC conversion decisions.
 
 #### NR-0050 — Recognise abilities — susceptibility
 
@@ -285,13 +287,13 @@ Target: `books/evolution-classes/`
 
 #### NR-0004 — Radiate Benefits
 
-**Draft · Revision 3 · Evolution (Classes) — Post-8th Abilities for All or Most.** Sources: *Radiated Benefits.pdf*, p. 1, headed “2019 Xmas Lucky Dip”, and photographed “2018 Xmas Lucky Dip” application shared 15 December 2026. Both use the heading **Radiate Benefits**. Shared abilities are listed once; the 2018 sheet adds I armour their spirit and They give me Power.
+**Draft · Revision 4 · Evolution (Classes) — Post-8th Abilities for All or Most.** Sources: *Radiated Benefits.pdf*, p. 1, headed “2019 Xmas Lucky Dip”, and photographed “2018 Xmas Lucky Dip” application shared 15 December 2026. Both use the heading **Radiate Benefits**. Shared abilities are listed once; the 2018 sheet adds I armour their spirit and They give me Power.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
 **Proposed rule**
 
-Select the specific guild to which each purchase applies. These abilities function only while the purchasing character is on dungeon. The sheet states: “It is not possible to purchase the abilities multiple times, but purchases could be for different guilds.”
+Select the specific guild to which each purchase applies and record that guild against the ability on the character card. These abilities function only while the purchasing character is on dungeon. The sheet states: “It is not possible to purchase the abilities multiple times, but purchases could be for different guilds.”
 
 ##### Table 7 (651pts)
 
@@ -320,7 +322,7 @@ Select the specific guild to which each purchase applies. These abilities functi
 
 #### NR-0007 — Arch-Mage
 
-**Draft · Revision 2 · Extension to Multi-Class Options.** Sources: photographed non-standard abilities/class application, shared 15 December 2026; revised proposal supplied 16 December 2026. The published Arch-Mage currently ends at level 6.
+**Draft · Revision 3 · Extension to Multi-Class Options.** Sources: photographed non-standard abilities/class application, shared 15 December 2026; revised proposal supplied 16 December 2026. The published Arch-Mage currently ends at level 6.
 
 **Existing rule — levels 1–6 (unchanged)** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#arch-mage))
 
@@ -343,8 +345,8 @@ Takes an additional multi-class slot.
 
 | Level | Abilities | Cost |
 |---|---|---:|
-| 7 | Mana/innates continue. Gains +1 level of mana and casting, stacking only with published increases. Cannot leave the Wizard bracket except to Path Mancer. | 400 |
-| 8 | Mana/innates continue. Gains Advocacy in first colour (not dual colour): 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells of 13 mana or more. | +350 |
+| 7 | The normal mana or innate progression continues (+6 mana or 8 mana worth of innates per additional level). Gains +1 level of mana and casting, stacking only with published increases. Cannot leave the Wizard bracket except to Path Mancer. | 400 |
+| 8 | The normal mana or innate progression continues (+6 mana or 8 mana worth of innates per additional level). Gains Advocacy in first colour (not dual colour): 1 mana off 1st–4th level spells, 2 off 5th–7th, 3 off 8th–12th and 4 off spells of 13 mana or more. | +350 |
 
 **Post-8th:** May extend Advocacy to the second (or dual) colour for 150 points on Table 10; however, all spells not of the first or second colour cost +2 mana.
 
@@ -352,7 +354,7 @@ Takes an additional multi-class slot.
 
 ##### Option B — Alternative proposal
 
-Mana and innates progress as per levels 1–6.
+The normal mana or innate progression continues as per levels 1–6: at level 7, +42 mana total or 56 mana worth of innates; at level 8, +48 mana total or 64 mana worth of innates. These are separate from the additional casting-level benefits below.
 
 | Level | Abilities | Cost |
 |---|---|---:|
@@ -366,12 +368,12 @@ Mana and innates progress as per levels 1–6.
 | Innate spells | May buy innates of all published spells of the first colour, including applicable dual-colour spells. | Advocacy cost | — | — |
 | Arch-Mage mana rebuy | May rebuy 34 mana for Arch-Mage. | — | — | — |
 
-**Review notes:** Option B is an alternative to Option A, not an additional cumulative purchase. The original level costs are retained provisionally. Confirm whether the original additional multi-class slot requirement and restriction on leaving the Wizard bracket except to Path Mancer are intended to remain; neither is specified in the revised submission. Confirm the mana rebuy cost and applicable table, if any. No new costs or purchase limits have been inferred.
+**Review notes:** Option B is an alternative to Option A, not an additional cumulative purchase. The original level costs are retained provisionally. Confirm whether the original additional multi-class slot requirement and restriction on leaving the Wizard bracket except to Path Mancer are intended to remain; neither is specified in the revised submission. Confirm the mana rebuy cost and applicable table, if any. No new costs or purchase limits have been inferred. Feedback on 31 December requesting repricing levels 1–6 was declined by Richard; retain published costs.
 
 
 #### NR-0024 — Devout Priest
 
-**Draft · Revision 1 · Alternative extension to Multi-Class Options.** Source: proposal supplied 16 December 2026. Target: `books/evolution-classes/data/multiclass_options/devout_priest.yaml`. This is an additional option for review, not a replacement for existing rules or other proposals.
+**Draft · Revision 2 · Alternative extension to Multi-Class Options.** Source: proposal supplied 16 December 2026. Target: `books/evolution-classes/data/multiclass_options/devout_priest.yaml`. This is an additional option for review, not a replacement for existing rules or other proposals.
 
 **Existing rule — levels 1–6 (unchanged)** ([published entry](https://christiffer.github.io/labyrinthe_books/evolution-classes/multiclass_options.html#devout-priest))
 
@@ -394,6 +396,8 @@ May buy innates of published Advanced Miracles at 10 points per spirit point.
 
 **Proposed additions / wording**
 
+The normal additional power or innate progression from levels 1–6 continues at levels 7 and 8, subject to the increased spirits-per-level benefits stated below. The extra spirits from the base priest class are additional to the Devout Priest progression. Confirm whether the alternative innate allowance increases correspondingly; no new conversion rate is inferred.
+
 | Level | Abilities | Cost |
 |---|---|---:|
 | 7 | Spirits gained per level of Devout Priest increase from 3 to 4. Gains 1 additional spirit per level of the base priest class. | — |
@@ -407,7 +411,7 @@ May rebuy extra levels of spirits for Devout Priest.
 
 #### NR-0025 — One-handed B class
 
-**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
@@ -415,13 +419,13 @@ May rebuy extra levels of spirits for Devout Priest.
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| One-handed B class | Whilst wielding a weapon in one hand and nothing system-relevant in the other, the weapon counts as B class. | — | 40 |
+| One-handed B class | Whilst wielding a weapon in one hand and the other hand empty, the weapon counts as B class. | — | 40 |
 
-**Review notes:** Confirm availability and table.
+**Review notes:** Confirm availability and table. 31 December feedback: confirm whether the wielded weapon must itself be B class (rather than allowing any weapon to count as B class). Pending Richard's decision; do not infer a weapon-type change.
 
 #### NR-0026 — Head armour calculation
 
-**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
@@ -431,11 +435,11 @@ May rebuy extra levels of spirits for Devout Priest.
 |---|---|---|---:|
 | Head armour calculation | Head armour is now calculated as armour worn to the chest. | — | 40 |
 
-**Review notes:** Alternative preferred by proposer: make this a free general rule rather than a purchased ability. Confirm which approach and target rule.
+**Review notes:** Alternative preferred by proposer: make this a free general rule rather than a purchased ability. 31 December feedback strongly favours a free general rule: head AC is calculated as chest AC, removing any incentive to receive head blows. Retain the existing proposal pending a decision on whether to replace the paid ability with the free rule.
 
 #### NR-0027 — Learning using a make slot
 
-**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
@@ -445,7 +449,7 @@ May rebuy extra levels of spirits for Devout Priest.
 |---|---|---|---:|
 | Learning using a make slot | May use a make slot to learn a spell, miracle or evocation using the Thaumaturgy cost reduction. | — | 40 |
 
-**Review notes:** Confirm eligible classes and table.
+**Review notes:** Confirm eligible classes and table. 31 December feedback proposes excluding advanced makes; clarify whether advanced make slots cannot be used for learning, or whether the character must not be able to manufacture advanced makes at all. Pending decision.
 
 #### NR-0028 — Woven Robes
 
@@ -469,7 +473,7 @@ May rebuy extra levels of spirits for Devout Priest.
 
 #### NR-0029 — Rebirth — retained teaching materials
 
-**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
@@ -479,11 +483,11 @@ May rebuy extra levels of spirits for Devout Priest.
 |---|---|---|---:|
 | Rebirth — retained teaching materials | Teaching scrolls, scriptures and recipe books are no longer lost on rebirth. | — | 30 |
 
-**Review notes:** Cost is paid from rebirth. Confirm placement in rebirth rules.
+**Review notes:** Cost is paid from rebirth. Confirm placement in rebirth rules. 31 December feedback queried the cost (75 points suggested, or restriction to calligraphers); retain 30 pending a decision. Consider the separate suggestion that all items, scriptures and other materials must be handed in with the character card on permanent death before rebirth is processed; not adopted without approval.
 
 #### NR-0035 — DAC conversion to worn armour
 
-**Draft · Revision 1 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
+**Draft · Revision 2 · Proposed post-8th ability.** Source: proposal supplied 16 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
@@ -493,7 +497,7 @@ May rebuy extra levels of spirits for Devout Priest.
 |---|---|---|---:|
 | DAC conversion to worn armour | May not own DAC. All DAC purchased from Tables abilities instead increases worn armour PAC. | — | 50 |
 
-**Review notes:** Confirm availability, table and interaction with armour caps.
+**Review notes:** Confirm availability, table and interaction with armour caps. 30 December feedback disputed both publication and the scope of this proposal, including all DAC versus table-purchased DAC and worn armour PAC versus innate PAC. Richard suggested Table 11 for contentious standard non-standards; confirm whether this entry should move to Table 11, be withdrawn or remain as drafted. No innate-PAC conversion has been added.
 
 **Cross-references — ability consistency audit:** NR-0058 Wither — common immunity (The Wizards Grimoire); NR-0062 Cold Rage (En-Garde).
 
@@ -501,7 +505,7 @@ May rebuy extra levels of spirits for Devout Priest.
 
 #### NR-0086 — Evolution (Classes) review (31 December 2026)
 
-**Draft · Revision 1 · Consolidated wording, eligibility and cost-table review.** Reviewer: Richard Craig, 31 December 2026. Source: *Evolution-Classes-Review-Notes-v1.md*, version 12, all 58 numbered points agreed using exception-only feedback; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. The final decision register takes precedence over superseded options. Only affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The general review screened Tables 1–12, all 73 advanced multi-class descriptions and 787 cost rows. No broad cost rebalance was requested.
+**Draft · Revision 2 · Consolidated wording, eligibility and cost-table review.** Reviewer: Richard Craig, 31 December 2026. Source: *Evolution-Classes-Review-Notes-v1.md*, version 12, all 58 numbered points agreed using exception-only feedback; published edition 26.12.18. Reviewer agreement does not constitute formal Labyrinthe Club approval. The final decision register takes precedence over superseded options. Only affected passages or fields are shown below; retain all unaffected metadata, costs, prerequisites, exceptions and mechanics. The general review screened Tables 1–12, all 73 advanced multi-class descriptions and 787 cost rows. No broad cost rebalance was requested. Revision 2 records subsequent feedback from the 31 December WhatsApp review. Open decisions below supersede any prior claim that the affected wording is settled.
 
 ##### Review point 1 — Purchase-table and multi-class acquisition alignment
 
@@ -601,7 +605,7 @@ Table 1 Rebirth (10) restarts at 1st level with same memories but no abilities; 
 
 **Agreed wording / implementation direction**
 
-Rebirth (Table 1, 10 points): when reborn, the character starts at 8th level as a new character with the same memories, losing previous abilities as normal. Enhanced Rebirth (Table 8, +20 points): the character may carry their current Rebirth through when they rebirth again. Preserve Survival of a Mercenary's Enhanced Rebirth prerequisite and existing retained-points calculations. NR-0029 remains the separate teaching-materials proposal; reconcile Survival of a Hero at integration.
+Rebirth (Table 1, 10 points): when reborn, the character starts at 8th level as a new character with the same memories, losing previous abilities as normal. Enhanced Rebirth (Table 8, +20 points): the character may choose to carry their current Rebirth through when they rebirth again. The choice is optional; they need not retain their current Rebirth. Preserve Survival of a Mercenary's Enhanced Rebirth prerequisite and existing retained-points calculations. NR-0029 remains the separate teaching-materials proposal; reconcile Survival of a Hero at integration. **Open:** feedback suggests optionally removing Enhanced Rebirth as a prerequisite to Survival and adjusting Survival cost by 20 points where Enhanced Rebirth is not owned. No prerequisite or cost change made pending Richard's decision.
 
 ##### Review point 11 — War Cry
 
@@ -611,7 +615,7 @@ Table 7, 50 points. Current: “War Cry” negates one listed stopping effect an
 
 **Agreed wording / implementation direction**
 
-This ability allows the character to negate one listed stopping effect, and grants immunity to that effect for the following five minutes. It must be used within 2 seconds of the effect occurring and accompanied with a loud shout. This ability is usable 1/day. This ability may only be purchased once. Retain the original listed stopping effects, availability, Table 7 and 50-point cost. Use the complete En-Garde specialist skill description as the source.
+This ability allows the character to negate one listed stopping effect, and grants immunity to that effect for the following five minutes. It must be used within 2 seconds of the effect occurring and accompanied with a loud shout. This ability is usable 1/day. Retain the original listed stopping effects, availability, Table 7 and 50-point cost. Use the complete En-Garde specialist skill description as the source.
 
 ##### Review point 12 — Lightning Reactions
 
@@ -641,7 +645,7 @@ Table 8, 40* / +100. Current: Strike to Stun, as Halt miracle, but it is physica
 
 **Agreed wording / implementation direction**
 
-Strike to Stun (Table 8, 40 points per innate): 1/day per purchase, a non-damaging blow inflicts a physical Halt on a target of 9 levels or lower for ten seconds or until struck. Immunity to Halt applies. Enhanced Strike to Stun (+100 points): all owned Strike to Stun innates become non-level-based and no longer end when the target is struck; retain ten-second duration, non-damaging blow and Halt immunity. No extra uses granted.
+Strike to Stun (Table 8, 40 points per innate): 1/day per purchase, a non-damaging blow inflicts a physical Halt on a target of 9 levels or lower for ten seconds or until struck. Resistance and Immunity to Halt apply. Enhanced Strike to Stun (+100 points): all owned Strike to Stun innates become non-level-based and no longer end when the target is struck; retain ten-second duration, non-damaging blow and resistance/immunity to Halt. No extra uses granted.
 
 ##### Review point 15 — Resistance to Touch of Death and Suspend Life
 
@@ -689,7 +693,7 @@ Table 12, 300 points. Current: This ability grants immunity to an "offensive eff
 
 **Agreed wording / implementation direction**
 
-This ability grants immunity to an offensive effect if there is no published points-based immunity or resistance to that effect available to the character to purchase. Spell, miracle, racial abilities and similar non-points-based protections do not count for this purpose. May be used three times per day, each use granting immunity to the specific effect for five minutes and must be declared within two seconds of suffering the effect. An immunity unavailable due to class or racial restrictions does not prevent Act of Faith. Update the example accordingly; do not infer eligibility solely because the character is currently below a purchase threshold. Retain Table 12, 300 points.
+This ability grants immunity to an offensive effect if there is no published points-based immunity or resistance to that effect available to the character to purchase. Spell, miracle, racial abilities and similar non-points-based protections do not count for this purpose. May be used three times per day, each use granting immunity to the specific effect for five minutes and must be declared within two seconds of suffering the effect. An immunity or resistance unavailable to that character due to class or racial restrictions does not prevent Act of Faith. If a character loses levels and can no longer apply a published resistance or immunity to an effect, Act of Faith may be used against that effect, provided the other conditions are met. Update the example accordingly; do not infer eligibility solely because the character is currently below a purchase threshold. Retain Table 12, 300 points.
 
 ##### Review point 19 — Acrobat level 6
 
@@ -759,7 +763,7 @@ Level 3: +1 grade of strength whilst Berserking [max 2]. Notes: Strength is as p
 
 **Agreed wording / implementation direction**
 
-Level 3: Gains +1 grade of strength at all times, whether Berserking or not, to a maximum of +2 grades. Retain the existing Notes and other rage mechanics.
+**Changes requested:** the published level row says the strength applies whilst Berserking, but the published Notes say it applies at all times. Feedback disputes the prior resolution (at all times). Do not integrate this point until Richard confirms which wording is intended. Maximum +2 grades and other rage mechanics remain unchanged.
 
 ##### Review point 26 — Bounty Hunter Discern Criminal and Enhanced Discern Outlaw
 
@@ -879,7 +883,7 @@ Casting Stamina now recovers slowly, healing at a rate of 1 per hour, not stacki
 
 **Agreed wording / implementation direction**
 
-Level 2: All Casting Stamina owned by the character regenerates at 1 point per hour, not stacking with other forms of regeneration. Retain the later improvements (level 3: 1 per 30 minutes; level 5: 1 per 15 minutes; level 6: 1 per 5 minutes). Casting Stamina used for Desperate Survival is lost for the rest of the day and does not regenerate during that day.
+Level 2: All Casting Stamina owned by the character regenerates at 1 point per hour, not stacking with other forms of regeneration. Retain the later improvements (level 3: 1 per 30 minutes; level 5: 1 per 15 minutes; level 6: 1 per 5 minutes). Casting Stamina used for Desperate Survival is lost for the rest of the day and does not regenerate during that day. **Open:** confirm whether this regeneration includes Casting Stamina supplied by items, or only the character's own pool.
 
 ##### Review point 38 — Priest of the Runes — Greater Runes of Power
 
@@ -919,7 +923,7 @@ Level 2 grants 1 spirit off relevant handbook miracles; level 5 extends to advan
 
 **Agreed wording / implementation direction**
 
-Spiritual Exorcist: level 2 grants 1 spirit off handbook Dismissal miracles as published; level 5 extends to all published Dismissal Sphere miracles. Spiritual Summoner: level 2 grants 1 spirit off handbook Necromancy miracles; level 5 extends to all Necromancy Sphere/Tree miracles. Each reduction is non-cumulative with other spirit reductions, minimum 1 spirit. Retain published scope and progression.
+Spiritual Exorcist: level 2 grants 1 spirit off handbook Dismissal miracles as published; level 5 extends to all published Dismissal Sphere miracles. Spiritual Summoner: level 2 grants 1 spirit off handbook Necromancy miracles; level 5 extends to all Necromancy Sphere/Tree miracles. Retain published scope and progression. **Changes requested:** the published class entries do not specify non-stacking; the draft's blanket non-stacking clause has been challenged in the WhatsApp feedback (referred to as review 43, apparently point 41 in this revision). Do not impose a new non-stacking rule without approval. Wisdom in the Scriptures itself expressly does not stack with any other reduction; confirm if the intended clarification differs.
 
 ##### Review point 42 — Spiritual Maelstrom — Weapon Mastery Spirit Bolt
 
@@ -1104,6 +1108,16 @@ Mancer class explicitly requires 25 point Path ability and is labelled Path in c
 **Agreed wording / implementation direction**
 
 Spiritual Mancer, like Mancer, requires the 25-point Path ability (Table 7) before beginning the class. Add the Path label to the Spiritual Mancer cost row, and state the prerequisite in both class descriptions. Preserve the existing cumulative class costs (Spiritual Mancer 150, 300, 450, 600, 700, 800), separate from the Path fee.
+
+##### Review point 59 — Discipline / Disciplined — cross-book terminology and explicit effects
+
+**Current wording / field** ([Warrior Table 5](https://christiffer.github.io/labyrinthe_books/en-garde/post_8th.html#disciplined); [Military Scout tendency](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/tendencies.html#military-scout); [Scout Table 6](https://christiffer.github.io/labyrinthe_books/at-the-sharp-end/post_8th.html#discipline); [Amlesian Table 3](https://christiffer.github.io/labyrinthe_books/evolution-races/post_8th.html#do-not-fear-while-i-stand-with-you); [Monastic tradition](https://christiffer.github.io/labyrinthe_books/en-garde/traditions.html#monastic))
+
+The warrior ability is named Disciplined and grants five minutes' immunity to Fear, Emotion Attacks and Insanity, declared within two seconds (1/day; 60 points, maximum 2). The Military Scout tendency's Discipline ignores Fear, Emotion Attack or Domination twice per day unless from the scout's own military superior; Table 6 grants an additional use and +1 level of resistance to Domination (same superior exception; 40 points). Monastic Discipline acts as War Cry for a listed Domination, Emotion or Fear effect. Do Not Fear While I Stand With You refers to a Discipline innate without specifying which variant (1/day, 20ft, lower-standing Amlesian; 50 points, max 3).
+
+**Proposed wording / implementation direction — awaiting clarification**
+
+Rename the warrior ability Discipline. Write each applicable ability's effect directly into its own entry, retaining its published costs, limits, availability and restrictions. In Scout Table 6, specify the extra Military Scout use and superior exception explicitly. Before unifying the affected rules, confirm which effects and duration are intended for the warrior, Monastic and Amlesian versions, particularly Insanity versus Domination, and whether they negate one effect or grant immunity to the full group. Do not silently merge different mechanics. Source: Matt Loren, 31 December 2026 WhatsApp feedback.
 
 **Existing decisions and editorial alignments:** Apply the prior Adept eligibility decision (NR-0085 point 5) rather than duplicate it: Elysian Mind Weaver; Human and Farfolk Awakeners; Awakener level 3 handling consistent with the existing exception. The cost headings Budoka/Fighter and Kensai/Blade Master should show both equivalent class names. Standardise obvious spelling variants in cost headings and entries while preserving all numerical cells and intentional variants. Reconcile War-Mage Mana Rage and War-Dancer Calm Fury with master rage decision NR-0062 without changing distinct duration, frequency or other effects. Preserve NR-0007 and NR-0024 as separate proposals for advanced 7th/8th progression; NR-0078 remains the master Precognition naming decision. Retain the separate proposal NR-0029 for rebirth teaching materials.
 
@@ -1636,7 +1650,7 @@ Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Pr
 
 #### NR-0074 — Resistance to Avenging Spirit
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
 
 **Resistance to Avenging Spirit — Evolution (Classes), Table 8, p21**
 
@@ -1650,7 +1664,7 @@ Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Pr
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Resistance to Avenging Spirit | Instead of being slain by Avenging Spirit, the character is knocked unconscious for 5 minutes. | ALL | 50 |
+| Resistance to Avenging Spirit | Instead of being slain by Avenging Spirit, the character may choose to apply this resistance by falling unconscious for 5 minutes. | ALL | 50 |
 
 **Resistance to Avenging Spirit — Evolution (Races), Table 8, p131**
 
@@ -1664,13 +1678,13 @@ Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Pr
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Resistance to Avenging Spirit | Instead of being slain by Avenging Spirit, the character is knocked unconscious for 5 minutes. | ALL Spiritless | 30 |
+| Resistance to Avenging Spirit | Instead of being slain by Avenging Spirit, the character may choose to apply this resistance by falling unconscious for 5 minutes. | ALL Spiritless | 30 |
 
 **Integration:** Add this description to the blank Spiritless Table 8 entry in Evolution (Races), using the effect already printed in Evolution (Classes). Retain different costs and availability: ALL 50 points; ALL Spiritless 30 points. Retain the Spiritless purchase rules, including loss of use without refund upon acquiring a spirit. Enhanced Avenging Spirit's separately stated effects are unchanged.
 
 #### NR-0075 — Immunity to Level Drain
 
-**Draft · Revision 1 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending.
+**Draft · Revision 2 · Ability consistency audit amendment.** Source: *Labyrinthe Ability Consistency Audit v5* and reviewer decisions supplied 17 December 2026. Final review and Club sign-off pending. 31 December feedback proposes the broader 'not self-inflicted' wording; confirm whether intended to include non-casting self-inflicted effects.
 
 **Immunity to Level Drain — Evolution (Classes), Table 3, p15**
 
@@ -1684,7 +1698,7 @@ Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Pr
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Immunity to Level Drain | Grants immunity to Level Drain, except from the character's own casting. | ALL | 100 |
+| Immunity to Level Drain | Grants immunity to Level Drain, provided the effect is not self-inflicted. | ALL | 100 |
 
 **Immunity to Level Drain — Evolution (Races), Table 3, p127**
 
@@ -1698,7 +1712,7 @@ Ancient Folk may be Warriors, Wizards, High Wizards, Spirit Warriors, Warrior Pr
 
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
-| Immunity to Level Drain | Grants immunity to Level Drain, except from the character's own casting. | ALL Spiritless | 80 |
+| Immunity to Level Drain | Grants immunity to Level Drain, provided the effect is not self-inflicted. | ALL Spiritless | 80 |
 
 **Integration:** Amend the empty Spiritless Table 3 description to match the general Table 3 purchase, explicitly retaining the own-casting exception. Preserve costs (ALL 100 points; ALL Spiritless 80 points) and existing Spiritless restrictions. No change to the normal recovery of lost levels.
 
@@ -1787,13 +1801,13 @@ Target: `books/at-the-sharp-end/`
 
 #### NR-0014 — Orc Kallah — 2018 Lucky Dip
 
-**Draft · Revision 1 · Kallah class variant and post-8th abilities.** Source: photographed 2018 Xmas Lucky Dip application shared 15 December 2026.
+**Draft · Revision 2 · Kallah class variant and post-8th abilities.** Source: photographed 2018 Xmas Lucky Dip application shared 15 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
 **Proposed rule**
 
-Allows the player to start the following character at 4th level without the normal requirements of monster points/playing on a day, etc. Class: Kallah. Race: Orc. Life scale: as Orc Pathfinder. Notes: None.
+Class: Kallah. Race: Orc. Life scale: as Orc Pathfinder. Notes: None. The historical 4th-level character-start concession is withdrawn; normal character creation applies.
 
 ##### Table 0
 
@@ -1824,7 +1838,7 @@ Allows the player to start the following character at 4th level without the norm
 
 #### NR-0023 — Scout subclasses — Xmas Points App 2014
 
-**Draft · Revision 1 · Addition to Scout subclass post-8th abilities.** Source: photographed Xmas Points App 2014 supplied 16 December 2026.
+**Draft · Revision 2 · Addition to Scout subclass post-8th abilities.** Source: photographed Xmas Points App 2014 supplied 16 December 2026.
 
 **Existing rule:** New addition or extension; no replacement wording proposed.
 
@@ -1837,7 +1851,6 @@ Allows the player to start the following character at 4th level without the norm
 | Title | Description | Available To | Cost |
 |---|---|---|---:|
 | Danger Sense | As Tomb Robber ability. | 1st class Scout subclass | 50 |
-| Well Equipped Armour | Is well equipped with a suit of standard armour. This [damaged text] master crafted, and no cards are issued. | 1st class Scout subclass | 20 |
 | Well Equipped Potions | The character's standard imperial potion allowance is [damaged text]. If the allowance is being provided by the brief then they gain an additional five 6-point [damaged text]. | 1st class Scout subclass | 40 |
 
 ##### Table 2
@@ -1865,7 +1878,7 @@ Allows the player to start the following character at 4th level without the norm
 |---|---|---|---:|
 | Scrimp and Save | The Scout manages to find ways to reduce the herbs they need to make potions. The final cost of manufacturing standard (basic) potions is reduced by 5% (rounded to the nearest 10 grulls). Not stacking with any other cost reductions. | 1st class Scout subclass | 50 |
 
-**Review notes:** The photograph is torn across Well Equipped Armour and Well Equipped Potions. The armour wording appears to say “This can't be master crafted”, but the missing text must be confirmed. The first sentence of the potion allowance and the end of its second sentence are incomplete; do not infer an allowance amount or potion type. Evasion has minor abrasion but the surrounding wording supports the transcription. “A Back Ally Dealer” is retained as printed; confirm whether “Alley” was intended. Check existing published abilities for duplication before approval.
+**Review notes:** The photograph is torn across Well Equipped Armour and Well Equipped Potions. The historical 20-point Well Equipped Armour row (standard armour, damaged text concerning master crafting and no cards) is omitted from the proposed purchases to align with NR-0086 point 9: standard/master-crafted armour is free. It remains part of the historical source. The first sentence of the potion allowance and the end of its second sentence are incomplete; do not infer an allowance amount or potion type. Evasion has minor abrasion but the surrounding wording supports the transcription. “A Back Ally Dealer” is retained as printed; confirm whether “Alley” was intended. Check existing published abilities for duplication before approval.
 
 #### NR-0036 — Extended Trapwary
 

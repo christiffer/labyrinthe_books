@@ -62,6 +62,13 @@
       heading(level: row.level, row.title)
     } else if row.kind == "prose" {
       prose(row.text)
+    } else if row.kind == "cover-proof" {
+      pagebreak(weak: true)
+      block(breakable: false, [
+        #align(center, text(11pt, weight: "bold", row.caption))
+        #v(0.5em)
+        #align(center, image("/docs/proposed-rules/assets/" + row.file, width: 100%))
+      ])
     } else if row.kind == "review-label" {
       block(sticky: true, prose(row.text))
     } else if row.kind == "review-power" {

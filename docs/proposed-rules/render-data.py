@@ -69,6 +69,11 @@ def blocks(source):
                 level = 2
             output.append({"kind": "heading", "level": level, "title": heading})
             continue
+        cover = re.fullmatch(r"!\[(Cover proof sheet [1-3] of 3)\]\(assets/(cover-preview-[1-3]\.jpg)\)", line)
+        if cover:
+            flush()
+            output.append({"kind": "cover-proof", "caption": cover.group(1), "file": cover.group(2)})
+            continue
         if line == "**Post-8th Great Ogre abilities**":
             flush()
             output.append({"kind": "heading", "level": 4, "title": "Post-8th Great Ogre abilities"})

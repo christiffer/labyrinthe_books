@@ -1,6 +1,6 @@
 # Labyrinthe — New Rules
 
-**Working draft 0.37 · January 2027**
+**Working draft 0.38 · January 2027**
 **UNAPPROVED — NOT CURRENT GAME RULES**
 
 ## Purpose
@@ -67,7 +67,7 @@ Copy this under the appropriate book section for each distinct proposal.
 
 ### Proposal index
 
-Eighty-seven draft proposals await review.
+Eighty-eight draft proposals await review.
 
 | ID | Title | Target book | Status | Revision | Approval reference | Integration reference |
 |---|---|---|---|---|---|---|
@@ -158,6 +158,7 @@ Eighty-seven draft proposals await review.
 | NR-0085 | Oraculum Insight review (30–31 December) | Oraculum Insight; cross-book | Draft | 1 | Pending | — |
 | NR-0086 | Evolution (Classes) review (31 December) | Evolution (Classes); cross-book | Draft | 2 | Pending | — |
 | NR-0087 | Druid’s Way review (31 December) | The Druids Way; cross-book | Draft | 1 | Pending | — |
+| NR-0088 | Standardised book covers, class subtitles and World of Primus numbering | Series-wide presentation | Draft | 1 | Pending | — |
 
 ## Contents
 
@@ -7602,6 +7603,93 @@ Target: `books/other-realms/`
 Target: `books/cities-and-wilds/`
 
 *No proposals recorded yet.*
+
+---
+
+## Publication and cover design
+
+#### NR-0088 — Standardised book covers, class subtitles and World of Primus numbering
+
+- **Status:** Draft — reviewer direction recorded; formal Labyrinthe Club publication approval pending.
+- **Revision:** 1
+- **Type:** Publication presentation and catalogue naming (no mechanical rules change).
+- **Submitted by / date:** Richard Craig, 31 December 2026–1 January 2027.
+- **Source or evidence:** GitHub shared cover template and current book catalogue; revised 17-cover working proof, including the corrected Dark Baronies and Arabian-inspired Seven Winds illustrations.
+- **Target:** Shared cover presentation in `books/lib/book.typ`, book metadata in `books/*/book.yaml`, ordering in `books/_order.yaml`, and corresponding website catalogue and PDF metadata.
+
+**Existing presentation**
+
+The books use the shared Labyrinthe title page and separate book-specific cover images. The World of Primus source books are numbered One to Three; Dominion of the Circle and The Land of the Seven Winds are separate unnumbered titles. Four specialist class books do not identify their class family in their title.
+
+**Proposed presentation**
+
+Retain the existing GitHub title-page layout, logo, dark-red typography, copyright wording and release metadata treatment. Use a white background and a distinct, consistent black-and-white fantasy pencil-and-ink illustration on each of the 17 covers in scope. The illustration should fill nearly all the available area above the title block, with the strongest detail in the bottom-right, progressively lighter surrounding detail extending towards the top and left, and clean feathered edges blending into the white page. Preserve the existing title, logo, edition and copyright alignment. The working proof uses Edition 17.0, Published December 2026; the official build must use the release metadata applicable at publication.
+
+##### Class-book titles
+
+Add a bracketed class-family descriptor where the existing title does not make the subject apparent. The two already-clear titles remain unchanged.
+
+| Current title | Proposed title |
+|---|---|
+| At the Sharp End | At the Sharp End (The Scouts Handbook) |
+| The Druids Way | The Druids Way |
+| En-Garde | En-Garde (The Warriors Handbook) |
+| Oraculum Insight | Oraculum Insight (The Neuronics Handbook) |
+| The Wizards Grimoire | The Wizards Grimoire |
+| Words From Above | Words From Above (The Priests Handbook) |
+
+##### World of Primus source books
+
+The source books are to read in consecutive order, with the existing Books One to Three unchanged and the two formerly separate titles becoming Books Four and Five.
+
+| Current title | Proposed title |
+|---|---|
+| The World of Primus: Book One — The Realm of Glass | The World of Primus: Book One — The Realm of Glass |
+| The World of Primus: Book Two | The World of Primus: Book Two |
+| The World of Primus: Book Three — The Jade Empire | The World of Primus: Book Three — The Jade Empire |
+| Dominion of the Circle | The World of Primus: Book Four — Dominion of the Circle |
+| The Land of the Seven Winds | The World of Primus: Book Five — The Land of the Seven Winds |
+| Other Realms | Other Realms |
+
+##### Illustration catalogue
+
+The artwork in the working proof follows these themes, in the intended cover order.
+
+- Basic Handbook: adventurer exploring a ruined arch with a lantern.
+- Evolution (Classes): a group of adventurers representing different classes.
+- Evolution (Races): contrasting fantasy races.
+- At the Sharp End (The Scouts Handbook): a hooded scout in ruins.
+- The Druids Way: a woodland druid, deer and owl.
+- En-Garde (The Warriors Handbook): an armoured warrior with a sword over the shoulder.
+- Oraculum Insight (The Neuronics Handbook): a seer with a crystal sphere and psychic imagery.
+- The Wizards Grimoire: a wizard studying a grimoire.
+- Words From Above (The Priests Handbook): a priest giving a blessing.
+- Divine Guidance: an angel and kneeling pilgrim.
+- Guild Directory: guild representatives and heraldic banners.
+- The World of Primus: Book One — The Realm of Glass: crystalline fantasy city.
+- The World of Primus: Book Two: a medieval landscape and distant walled city.
+- The World of Primus: Book Three — The Jade Empire: an East Asian-inspired palace and landscape.
+- The World of Primus: Book Four — Dominion of the Circle: the Dark Baronies, a brooding fortified keep and walled settlement in a misty valley, not a circle of standing stones.
+- The World of Primus: Book Five — The Land of the Seven Winds: an Arabian-inspired desert realm, with dunes, camel caravan, oasis and sandstone city, not a mountain landscape.
+- Other Realms: an adventurer at a supernatural portal.
+
+Cities and Wilds is excluded from this cover redesign; retain the existing book and its published cover. This decision does not remove Cities and Wilds from the official catalogue.
+
+##### Cover proof previews
+
+The following three sheets show all 17 proposed title pages in their revised order. They are working visual proofs, not final print-resolution assets.
+
+![Cover proof sheet 1 of 3](assets/cover-preview-1.jpg)
+![Cover proof sheet 2 of 3](assets/cover-preview-2.jpg)
+![Cover proof sheet 3 of 3](assets/cover-preview-3.jpg)
+
+**Integration instructions**
+
+After sign-off, retain existing book slugs and source history; update the six renamed books' title metadata, order Books One through Five consecutively in the source-books group, and use their new titles consistently wherever the current catalogue title is presented (including the website and PDF metadata). Replace only the 17 in-scope cover assets with individually prepared print-resolution versions of the approved artwork. Keep Cities and Wilds unchanged. Use the existing shared template typography and official release metadata; validate layout and white blending in all final PDFs, and check catalogue ordering, links and title consistency. Do not alter mechanical rules as part of this proposal. The existing book folders and draft proposal headings remain identifiable by their current names until official integration.
+
+**Sign-off and integration**
+
+Reviewer direction recorded 1 January 2027; final artwork, subtitles (including the inferred Warriors, Neuronics and Priests wording), formal Club approval, integration pull request and release pending. The 17-page full-size working cover proof is maintained separately as `Labyrinthe-Cover-Working-Proof.pdf`.
 
 ---
 
